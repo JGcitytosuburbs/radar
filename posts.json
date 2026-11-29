@@ -1,5 +1,5 @@
 {
-"checked": 1795993751,
+"checked": 1795994653,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -927,7 +927,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 21
+"count": 20
 },
 {
 "key": "commute",
@@ -948,21 +948,9 @@
 {
 "key": "coop",
 "count": 2
-},
-{
-"key": "towns",
-"count": 1
 }
 ],
 "seen": [
-{
-"id": "t3_1y31ncy",
-"t": 1795389425,
-"topics": [
-"towns",
-"afford"
-]
-},
 {
 "id": "t3_1y2sken",
 "t": 1795449351,
@@ -10324,6 +10312,6 @@
 "snippet": "Westfield vs. Eastern girls soccer in the NJSIAA Group 4 Final at Franklin High School in Somerset, N.J. on Saturday, November 21, 2026."
 }
 ],
-"checked_week": 531,
+"checked_week": 530,
 "checked_today": 80
 }
