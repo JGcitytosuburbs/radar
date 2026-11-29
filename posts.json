@@ -1,8 +1,21 @@
 {
-"checked": 1795914230,
+"checked": 1795920161,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1y7oi0n",
+"title": "Where to buy Christmas Tree?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1y7oi0n/where_to_buy_christmas_tree/",
+"t": 1795888817,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Where do locals recommend buying an affordable Christmas tree, is the church on Willow a good option?"
+},
 {
 "id": "t3_1y775j4",
 "title": "ISO a studio or 1-bed in Brooklyn, ~$3K",
@@ -797,7 +810,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 18
+"count": 19
 },
 {
 "key": "commute",
@@ -3248,6 +3261,13 @@
 "id": "t3_1y7weil",
 "t": 1795912302,
 "topics": []
+},
+{
+"id": "t3_1y7oi0n",
+"t": 1795888817,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
@@ -9852,6 +9872,6 @@
 "snippet": "If you have a driveway (asphalt or concrete) or sidewalks adding to the total, consider pavers. In my town, they are not considered an impervious\u2026"
 }
 ],
-"checked_week": 467,
-"checked_today": 101
+"checked_week": 468,
+"checked_today": 81
 }
