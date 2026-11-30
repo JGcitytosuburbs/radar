@@ -1,5 +1,5 @@
 {
-"checked": 1796046406,
+"checked": 1796047309,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -17,6 +17,19 @@
 "snippet": "Seven Valleys is good but their menu hasn't changed in forever !! ... it's traditional Persian/Iranian food, so it doesn't lend itself to seasonal but ..."
 },
 {
+"id": "t3_1y8wk5d",
+"title": "Bloomfield NJ experience, specifically to west of Watsessing Park",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1y8wk5d/bloomfield_nj_experience_specifically_to_west_of/",
+"t": 1796027480,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Comments Section \u00b7 West Orange and Bloomfield \u00b7 Honest opinions about moving to NJ over NY \u00b7 Cusp of Montclair/bloomfield \u00b7 Considering a move from Jersey ..."
+},
+{
 "id": "https://www.youtube.com/watch?v=o4hY9rExR9c",
 "title": "Wrestling 8th grade Ridgewood vs Cranford PAL February 2017 - YouTube",
 "sub": "",
@@ -28,6 +41,19 @@
 "nj"
 ],
 "snippet": "Wrestling 8th grade Ridgewood vs Cranford PAL February 2017. @MrTrenna No likes 16 views 1h ago. more. Subscribe. Comments. Comment."
+},
+{
+"id": "t3_1y8chxt",
+"title": "Looking for a roomates(couples are welcome too), Moving to maplewood, nj",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1y8chxt/looking_for_a_roomatescouples_are_welcome_too/",
+"t": 1795959847,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hi, my girlfriend and I want to get an apartment that can commute to a lot of places. Also to get a luxury apartment is ideal, we currently have ..."
 },
 {
 "id": "t3_1y841y3",
@@ -957,7 +983,7 @@
 },
 {
 "key": "commute",
-"count": 13
+"count": 14
 },
 {
 "key": "family",
@@ -3866,6 +3892,18 @@
 "id": "https://www.youtube.com/watch?v=o4hY9rExR9c",
 "t": 1795999079,
 "topics": []
+},
+{
+"id": "t3_1y8wk5d",
+"t": 1796027480,
+"topics": []
+},
+{
+"id": "t3_1y8chxt",
+"t": 1795959847,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
@@ -10470,6 +10508,6 @@
 "snippet": "Our newborn's birth certificate was amended through NJ Vital Statistics to reflect a different first name. For her first U.S. passport, ..."
 }
 ],
-"checked_week": 556,
-"checked_today": 45
+"checked_week": 558,
+"checked_today": 46
 }
