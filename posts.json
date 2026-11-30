@@ -1,8 +1,34 @@
 {
-"checked": 1796074497,
+"checked": 1796075400,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1y9ejlu",
+"title": "Living in Verona experiences",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1y9ejlu/living_in_verona_experiences/",
+"t": 1796075352,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "As a non white, liberal couple in our 30s, with no kids, will we encounter any issues living there? Are there many communiy events there or is social ..."
+},
+{
+"id": "t3_1y9d5of",
+"title": "New room listing New Brunswick NJ",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1y9d5of/new_room_listing_new_brunswick_nj/",
+"t": 1796075352,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "A great room listed for 900 a month in New Brunswick. It would be a lease take over from now until May 2027. (Women only) The rental has a ..."
+},
 {
 "id": "t3_1y8yaa3",
 "title": "Considering a move to NJ from Washington State",
@@ -1013,7 +1039,7 @@
 },
 {
 "key": "family",
-"count": 9
+"count": 10
 },
 {
 "key": "schools",
@@ -3533,6 +3559,18 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1y9ejlu",
+"t": 1796075352,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1y9d5of",
+"t": 1796075352,
+"topics": []
 }
 ],
 "held": [
@@ -10137,6 +10175,6 @@
 "snippet": "Comments Section ; I need to make some mid 30s friends this year. 32. 20 ; Starland Ballroom. 101. 165 ; 70+ New Jersey November events & festivals \u00b7 21."
 }
 ],
-"checked_week": 481,
-"checked_today": 31
+"checked_week": 483,
+"checked_today": 33
 }
