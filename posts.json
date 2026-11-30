@@ -1,8 +1,34 @@
 {
-"checked": 1796054533,
+"checked": 1796056260,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1y8yaa3",
+"title": "Considering a move to NJ from Washington State",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1y8yaa3/considering_a_move_to_nj_from_washington_state/",
+"t": 1796056254,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Another thing, I have a degree in ecology and evolution and want to persue a career in research, what is the job market like and would the pay be ..."
+},
+{
+"id": "t3_1y8di9a",
+"title": "It approaches",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1y8di9a/it_approaches/",
+"t": 1796056254,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "By December 2027 My goal is to purchase a house in central ish nj with a budget maxing out at 400k and that's at the financial equivalent of ..."
+},
 {
 "id": "t3_1y8pvbl",
 "title": "what is good in town, other than italian?",
@@ -27,7 +53,7 @@
 "lists": [
 "nj"
 ],
-"snippet": "Comments Section \u00b7 West Orange and Bloomfield \u00b7 Honest opinions about moving to NJ over NY \u00b7 Cusp of Montclair/bloomfield \u00b7 Considering a move from Jersey ..."
+"snippet": "Have seen a few posts about the Watsessing Park area, mostly noting that it can be a bit shady. However mos tof those posts are 2+years old. Just\u2026"
 },
 {
 "id": "https://www.youtube.com/watch?v=o4hY9rExR9c",
@@ -979,7 +1005,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 17
+"count": 18
 },
 {
 "key": "commute",
@@ -3867,9 +3893,37 @@
 "id": "t3_1y9780c",
 "t": 1796053313,
 "topics": []
+},
+{
+"id": "t3_1y8yaa3",
+"t": 1796056254,
+"topics": []
+},
+{
+"id": "t3_1y90c5s",
+"t": 1796056254,
+"topics": []
+},
+{
+"id": "t3_1y8di9a",
+"t": 1796056254,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1y90c5s",
+"title": "Looking for roommate",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1y90c5s/looking_for_roommate/",
+"t": 1796056254,
+"author": "",
+"lists": [],
+"snippet": "I'm 22 year old guy moving from CA to NJ in January looking for a roommate. Moving because of a job out of Elizabeth but open to living anywhere\u2026"
+},
 {
 "id": "t3_1y9780c",
 "title": "Moving from NYC to LA to pursue a music career Looking for advice and personal experiences!",
@@ -10458,19 +10512,8 @@
 "author": "",
 "lists": [],
 "snippet": "Comments Section ; I need to make some mid 30s friends this year. 32. 20 ; Starland Ballroom. 101. 165 ; 70+ New Jersey November events & festivals \u00b7 21."
-},
-{
-"id": "t3_1y3sbb2",
-"title": "I need help recovering my parents lost ornaments",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y3sbb2/i_need_help_recovering_my_parents_lost_ornaments/",
-"t": 1795530507,
-"author": "",
-"lists": [],
-"snippet": "193 votes, 36 comments. I'm just firing this into the dark, praying someone who can help sees this. I lost both of my parents this past year."
 }
 ],
-"checked_week": 553,
-"checked_today": 47
+"checked_week": 556,
+"checked_today": 31
 }
