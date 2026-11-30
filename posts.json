@@ -1,5 +1,5 @@
 {
-"checked": 1796053636,
+"checked": 1796054533,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -979,72 +979,30 @@
 "topics": [
 {
 "key": "afford",
-"count": 20
+"count": 17
 },
 {
 "key": "commute",
-"count": 14
-},
-{
-"key": "family",
-"count": 10
+"count": 13
 },
 {
 "key": "schools",
 "count": 9
 },
 {
-"key": "selling",
-"count": 2
+"key": "family",
+"count": 9
 },
 {
 "key": "coop",
 "count": 2
+},
+{
+"key": "selling",
+"count": 1
 }
 ],
 "seen": [
-{
-"id": "t3_1y2sken",
-"t": 1795449351,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1y2ut2x",
-"t": 1795449353,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y2z5k7",
-"t": 1795449355,
-"topics": [
-"selling"
-]
-},
-{
-"id": "t3_1y313nw",
-"t": 1795449358,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1y37rzq",
-"t": 1795449358,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y36hmv",
-"t": 1795449362,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1y35p5k",
 "t": 1795454147,
@@ -3904,9 +3862,25 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1y9780c",
+"t": 1796053313,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1y9780c",
+"title": "Moving from NYC to LA to pursue a music career Looking for advice and personal experiences!",
+"sub": "MovingToLosAngeles",
+"where": "r/MovingToLosAngeles",
+"url": "https://www.reddit.com/r/MovingToLosAngeles/comments/1y9780c/moving_from_nyc_to_la_to_pursue_a_music_career/",
+"t": 1796053313,
+"author": "",
+"lists": [],
+"snippet": "Moving from NYC to LA to pursue a music career Looking for advice and personal experiences! I'm an aspiring artist currently living in Manhattan ..."
+},
 {
 "id": "t3_1y95uom",
 "title": "Where to get a 100% buy to let mortgage on equity?",
@@ -10495,19 +10469,8 @@
 "author": "",
 "lists": [],
 "snippet": "193 votes, 36 comments. I'm just firing this into the dark, praying someone who can help sees this. I lost both of my parents this past year."
-},
-{
-"id": "t3_1y437m4",
-"title": "Passport name change",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y437m4/passport_name_change/",
-"t": 1795530507,
-"author": "",
-"lists": [],
-"snippet": "Our newborn's birth certificate was amended through NJ Vital Statistics to reflect a different first name. For her first U.S. passport, ..."
 }
 ],
-"checked_week": 558,
-"checked_today": 46
+"checked_week": 553,
+"checked_today": 47
 }
