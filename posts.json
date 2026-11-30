@@ -1,5 +1,5 @@
 {
-"checked": 1796038768,
+"checked": 1796039669,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -15,6 +15,19 @@
 "nj"
 ],
 "snippet": "Seven Valleys is good but their menu hasn't changed in forever !! ... it's traditional Persian/Iranian food, so it doesn't lend itself to seasonal but ..."
+},
+{
+"id": "https://www.youtube.com/watch?v=o4hY9rExR9c",
+"title": "Wrestling 8th grade Ridgewood vs Cranford PAL February 2017 - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=o4hY9rExR9c",
+"t": 1795999079,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Wrestling 8th grade Ridgewood vs Cranford PAL February 2017. @MrTrenna No likes 16 views 1h ago. more. Subscribe. Comments. Comment."
 },
 {
 "id": "t3_1y841y3",
@@ -3853,6 +3866,11 @@
 "id": "https://www.maxpreps.com/pa/basketball/game/maplewood-guys-mills-vs-titusville/jv/12-5-2026/?c=2ce25de0-b22b-4ee6-9a8a-88997e61c3e4",
 "t": 1795957042,
 "topics": []
+},
+{
+"id": "https://www.youtube.com/watch?v=o4hY9rExR9c",
+"t": 1795999079,
+"topics": []
 }
 ],
 "held": [
@@ -4020,6 +4038,17 @@
 "author": "",
 "lists": [],
 "snippet": "I was in the process of purchasing our commercial property from my landlord. I paid for pest inspection report, home inspection, survey, appraisal etc ..."
+},
+{
+"id": "https://www.holytrinityschools.org/apps/events/2026/12/1/51697040/?REC_ID=51697040&id=0",
+"title": "Girls Basketball: Holy Trinity Catholic Fort Madison vs Central Lee (Junior Varsity)",
+"sub": "",
+"where": "holytrinityschools.org",
+"url": "https://www.holytrinityschools.org/apps/events/2026/12/1/51697040/?REC_ID=51697040&id=0",
+"t": 1796006023,
+"author": "",
+"lists": [],
+"snippet": "What: Girls Basketball: Holy Trinity Catholic Fort Madison vs Central Lee (Junior Varsity); When: 12/1/2026, 4:30 PM \u2013 5:30 PM; Where: Central Lee ..."
 },
 {
 "id": "t3_1y8evdm",
@@ -4273,6 +4302,28 @@
 "author": "",
 "lists": [],
 "snippet": "The Madison varsity basketball team has an away non-conference game @ Northwest (Jackson, MI) on Wednesday, December 30 @ 1p."
+},
+{
+"id": "https://w.athletic.net/TrackAndField/meet/105199/results/f/1/4x400m",
+"title": "Summit Vs Kaiser 2010 - Womens Varsity 4x400 Relay Results - Track & Field Meet",
+"sub": "",
+"where": "w.athletic.net",
+"url": "https://w.athletic.net/TrackAndField/meet/105199/results/f/1/4x400m",
+"t": 1795985157,
+"author": "",
+"lists": [],
+"snippet": "Womens Varsity 4x400 Relay results from Summit Vs Kaiser 2010 on April 1, 2010 at HJ Kaiser HS, Fontana, CA. Full results and PRs on Athletic.net."
+},
+{
+"id": "https://aipredict.io/basketball/h2h/james-madison-vs-william-mary/",
+"title": "James Madison vs William & Mary - AI Basketball Predictions Online",
+"sub": "",
+"where": "aipredict.io",
+"url": "https://aipredict.io/basketball/h2h/james-madison-vs-william-mary/",
+"t": 1795980026,
+"author": "",
+"lists": [],
+"snippet": "Who will win James Madison vs William & Mary? AI Basketball prediction with correct score tip, confidence % and match analysis."
 },
 {
 "id": "https://www.maxpreps.com/la/basketball/game/block-jonesville-vs-madison-tallulah/12-15-2026/?c=126bf2c3-b7ea-40f3-aeed-9c20b600da86",
@@ -10422,41 +10473,8 @@
 "author": "",
 "lists": [],
 "snippet": "Duplex, 1996, FHA, one side already rented out at 65% of the monthly mortgage payment, 40 mins from new job compared to 1 hour from current house\u2026"
-},
-{
-"id": "t3_1y3y3x1",
-"title": "Looking for honest advice: Are we stretching ourselves too far on a $430K home?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y3y3x1/looking_for_honest_advice_are_we_stretching/",
-"t": 1795516876,
-"author": "",
-"lists": [],
-"snippet": "Planned vehicle loan included in our purchase budget. We are also considering negotiating seller-paid closing costs or a 2-1 temporary rate buydown."
-},
-{
-"id": "t3_1y3rioj",
-"title": "Does this look right? 440K @ 4.99 new build",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y3rioj/does_this_look_right_440k_499_new_build/",
-"t": 1795516876,
-"author": "",
-"lists": [],
-"snippet": "Looking for input on if this all looks standard? CO, USA - Townhome new build ~1750sqft, no metro tax, 0.65% property tax Developer contributing ..."
-},
-{
-"id": "t3_1y41w1j",
-"title": "Closed Today! TX, $250K, 5.75%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y41w1j/closed_today_tx_250k_575/",
-"t": 1795516876,
-"author": "",
-"lists": [],
-"snippet": "We got a 6.5 rate from our lender then used leftover seller concessions to buy the rate down."
 }
 ],
-"checked_week": 556,
-"checked_today": 47
+"checked_week": 557,
+"checked_today": 48
 }
