@@ -1,5 +1,5 @@
 {
-"checked": 1796003676,
+"checked": 1796004580,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -3790,9 +3790,25 @@
 "id": "t3_1y8iyst",
 "t": 1795998221,
 "topics": []
+},
+{
+"id": "t3_1y8evdm",
+"t": 1796004547,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1y8evdm",
+"title": "Rutgers street, Maplewood",
+"sub": "Maplewood",
+"where": "r/Maplewood",
+"url": "https://www.reddit.com/r/Maplewood/comments/1y8evdm/rutgers_street_maplewood/",
+"t": 1796004547,
+"author": "",
+"lists": [],
+"snippet": "I had some work used on set, in the film A Good Person, filmed in Maplewood. This painting was inspired by my morning view out the window, ..."
+},
 {
 "id": "t3_1y85fcp",
 "title": "Jewlery repair",
@@ -10381,19 +10397,8 @@
 "author": "",
 "lists": [],
 "snippet": "Never gonna happen but wish it would. In this instance in Jersey City/Hoboken just serve as the 6th borough of NYC informally."
-},
-{
-"id": "t3_1y3q8oh",
-"title": "New Indie Theater in the Heights",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y3q8oh/new_indie_theater_in_the_heights/",
-"t": 1795480106,
-"author": "",
-"lists": [],
-"snippet": "I would love an indie cinema here but a bit wary that their only listed screening are a hallmark Christmas movie and a Christian friendly Walt Disney ..."
 }
 ],
-"checked_week": 546,
-"checked_today": 76
+"checked_week": 547,
+"checked_today": 75
 }
