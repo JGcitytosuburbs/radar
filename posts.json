@@ -1,8 +1,21 @@
 {
-"checked": 1796134808,
+"checked": 1796135713,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ya21q3",
+"title": "Any recommendations for social groups or communities in NYC?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ya21q3/any_recommendations_for_social_groups_or/",
+"t": 1796135671,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "31M currently in Hoboken and thinking about moving to the city in 2027. I already spend a decent amount of time in NYC and want to start ..."
+},
 {
 "id": "t3_1y8y0pz",
 "title": "Do you drink the tapwater in your building?",
@@ -1206,106 +1219,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y4dmif",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y3q4nh",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y3w4bq",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y41kxf",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y3vwpl",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y3x9tq",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y44bp1",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y3xsni",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y3sbb2",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y437m4",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y3q2rl",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y43bn2",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y40ygl",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y44ufh",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y3seve",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y4atug",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y42vzj",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y41dlf",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y3lljm",
-"t": 1795530507,
-"topics": []
-},
-{
-"id": "t3_1y3wqod",
-"t": 1795530507,
-"topics": []
-},
 {
 "id": "t3_1y4fc5g",
 "t": 1795573707,
@@ -3908,6 +3821,11 @@
 {
 "id": "https://kewaneevoice.com/kewanee-voice-sports-report-for-nov-30/?print=print",
 "t": 1796116177,
+"topics": []
+},
+{
+"id": "t3_1ya21q3",
+"t": 1796135671,
 "topics": []
 }
 ],
@@ -10513,6 +10431,6 @@
 "snippet": "I live about 45-60 mins away from our family where we are supposed to have Thanksgiving starting around 3. I'm worried about the weather - are any ..."
 }
 ],
-"checked_week": 519,
-"checked_today": 95
+"checked_week": 500,
+"checked_today": 96
 }
