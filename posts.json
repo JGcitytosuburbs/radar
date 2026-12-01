@@ -1,5 +1,5 @@
 {
-"checked": 1796147243,
+"checked": 1796148153,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1265,19 +1265,19 @@
 "topics": [
 {
 "key": "afford",
-"count": 19
+"count": 20
+},
+{
+"key": "schools",
+"count": 14
+},
+{
+"key": "family",
+"count": 13
 },
 {
 "key": "commute",
 "count": 13
-},
-{
-"key": "schools",
-"count": 13
-},
-{
-"key": "family",
-"count": 12
 },
 {
 "key": "towns",
@@ -4387,9 +4387,62 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ya7zyw",
+"t": 1796148103,
+"topics": []
+},
+{
+"id": "t3_1ya8yj8",
+"t": 1796148103,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1ya7uug",
+"t": 1796148103,
+"topics": [
+"afford",
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ya7zyw",
+"title": "Old Pictures of fountains at Deptford Mall",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya7zyw/old_pictures_of_fountains_at_deptford_mall/",
+"t": 1796148103,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have different photos of the old tri-fountain setup that the Deptford Mall had up until its renovation in the 90s?"
+},
+{
+"id": "t3_1ya8yj8",
+"title": "BEST school districts around Princeton that won't break the bank??",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya8yj8/best_school_districts_around_princeton_that_wont/",
+"t": 1796148103,
+"author": "",
+"lists": [],
+"snippet": "Born & raised in Sayreville, my PA wife & I were living in Plainsboro before we moved to NC. Wife wants to move back to Jersey for better ..."
+},
+{
+"id": "t3_1ya7uug",
+"title": "Growing family, low mortgage rate, can't afford to move?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya7uug/growing_family_low_mortgage_rate_cant_afford_to/",
+"t": 1796148103,
+"author": "",
+"lists": [],
+"snippet": "I posted about this earlier and wanted to share it once more, as we're still looking for the right people. I'm a producer with KBS, South Korea's\u2026"
+},
 {
 "id": "t3_1ya7uma",
 "title": "There seem to be a fair number of DPA Programs. I'm curious what options there are to help ...",
@@ -10956,41 +11009,8 @@
 "author": "",
 "lists": [],
 "snippet": "Been looking into Fort Lee lately and it amazes me at how you can technically walk into Manhattan whenever you feel like it but also have a ..."
-},
-{
-"id": "t3_1y59lmd",
-"title": "Moving from Colorado",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1y59lmd/moving_from_colorado/",
-"t": 1795740354,
-"author": "",
-"lists": [],
-"snippet": "Hello, I am moving from Colorado and want to stay close to south jersey for the beach and Philadelphia. What are the best towns for young\u2026"
-},
-{
-"id": "t3_1y5f0wu",
-"title": "How is a leased propane tank supposed to be handled at closing?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y5f0wu/how_is_a_leased_propane_tank_supposed_to_be/",
-"t": 1795740326,
-"author": "",
-"lists": [],
-"snippet": "doing some reading, it seems this may not have been correct? It seems like the company credits the seller after the sale for what's left in the tank, ..."
-},
-{
-"id": "t3_1y5kiy9",
-"title": "Anyone under 2 years in making a living without a referral network?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y5kiy9/anyone_under_2_years_in_making_a_living_without_a/",
-"t": 1795740326,
-"author": "",
-"lists": [],
-"snippet": "I got licensed last year and figured I'd be at 2-3 closings a month by now. I did open houses every weekend, cold called expireds, knocked doors ..."
 }
 ],
-"checked_week": 592,
-"checked_today": 185
+"checked_week": 595,
+"checked_today": 188
 }
