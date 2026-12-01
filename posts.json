@@ -1,8 +1,34 @@
 {
-"checked": 1796138928,
+"checked": 1796139828,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1y9qy89",
+"title": "How to find LOFT apartment in NYC",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9qy89/how_to_find_loft_apartment_in_nyc/",
+"t": 1796139793,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "ISO ADVICE: I'm looking for a classic loft-style apartment in NYC. I am open to any price, really, I just have not had any luck finding charm ..."
+},
+{
+"id": "t3_1y9mtpa",
+"title": "3 Bdr apartment January Start",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9mtpa/3_bdr_apartment_january_start/",
+"t": 1796139793,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi everyone! Posting because me and two friends are moving to nyc this January. We're looking to take over a 3bdr or find an apartment for a ..."
+},
 {
 "id": "t3_1ya21q3",
 "title": "Any recommendations for social groups or communities in NYC?",
@@ -1187,19 +1213,19 @@
 "topics": [
 {
 "key": "afford",
-"count": 17
+"count": 18
 },
 {
 "key": "commute",
 "count": 12
 },
 {
-"key": "schools",
+"key": "family",
 "count": 11
 },
 {
-"key": "family",
-"count": 10
+"key": "schools",
+"count": 11
 },
 {
 "key": "coop",
@@ -3931,9 +3957,295 @@
 "id": "t3_1y9hhiu",
 "t": 1796137974,
 "topics": []
+},
+{
+"id": "t3_1ya3g5h",
+"t": 1796139787,
+"topics": []
+},
+{
+"id": "t3_1ya2jju",
+"t": 1796139787,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1y9qy89",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1ya5n58",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1ya3a3n",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1ya50x4",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1ya48tu",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9jjjz",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9scbe",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9ku1u",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9ln4k",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9n84c",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9krxv",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9dh06",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9qa3q",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9mtpa",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9dcsa",
+"t": 1796139793,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1y9gpnx",
+"t": 1796139793,
+"topics": []
+},
+{
+"id": "t3_1y9kz99",
+"t": 1796139793,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ya5n58",
+"title": "ISO: Studio or 1BR lease or lease takeover asap but flexible to january 1st!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ya5n58/iso_studio_or_1br_lease_or_lease_takeover_asap/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking for a year lease or to take over a lease of a studio or 1BR. Manhattan only (not opposed to a central neighborhood, HK, Chelsea\u2026"
+},
+{
+"id": "t3_1ya3a3n",
+"title": "Electricity Suppliers?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ya3a3n/electricity_suppliers/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "So it looks like I'm getting this apartment to myself as the roommate who held the electricity account with ConEd has moved out. Still waiting to\u2026"
+},
+{
+"id": "t3_1ya50x4",
+"title": "Why would you ever firegut a rent-stabilized home?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ya50x4/why_would_you_ever_firegut_a_rentstabilized_home/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "i dont think its done on purpose is it? she had a fire then never cleaned up."
+},
+{
+"id": "t3_1ya48tu",
+"title": "Your NYC building got sold. What happens to your lease, deposit, and rent",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ya48tu/your_nyc_building_got_sold_what_happens_to_your/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "Your lease survives the sale. The new owner buys the building with the existing leases in place. They can't make you sign a new one or treat you as ..."
+},
+{
+"id": "t3_1y9jjjz",
+"title": "Looking for someone to enjoy a new place to call home!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9jjjz/looking_for_someone_to_enjoy_a_new_place_to_call/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "I'm sharing details about an apartment that is currently available for rent. I'd love to connect with someone who is genuinely interested and looking ..."
+},
+{
+"id": "t3_1y9scbe",
+"title": "[Sublet] Private Room + Private Bathroom in Fresh Meadows, Queens",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9scbe/sublet_private_room_private_bathroom_in_fresh/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm looking for someone to sublet a private room in Fresh Meadows, Queens. Rent: $1600/month Private bedroom and private bathroom, ..."
+},
+{
+"id": "t3_1y9ku1u",
+"title": "Williamsburg furnished 1BR near Bedford L | Dec. 1 move-in | 1\u20132 months | $4500 for December",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9ku1u/williamsburg_furnished_1br_near_bedford_l_dec_1/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "Entire furnished 1BR/1BA near Bedford Ave & N. 6th St., one block from the Bedford L. Available Dec. 1, 2026, for up to two guests, ..."
+},
+{
+"id": "t3_1y9ln4k",
+"title": "Breaking a lease in NYC: Pay a 3-month termination fee or vacate and let management re-rent?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9ln4k/breaking_a_lease_in_nyc_pay_a_3month_termination/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "I'm relocating internationally in early January and need to break my lease at a large, professionally managed apartment building in LIC. Some\u2026"
+},
+{
+"id": "t3_1y9n84c",
+"title": "DUMBO| BROOKLYN HEIGHTS $3600| JANUARY SUBLET",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9n84c/dumbo_brooklyn_heights_3600_january_sublet/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to sublet my 2BR beautiful rooms well furnished and simple and matured classic taste 2 bath lake view apartment for the month ..."
+},
+{
+"id": "t3_1y9krxv",
+"title": "AVAILABLE IMMEDIATELY- Lease Takeover - Rent Stabilized 1BD 1BA in Bushwick | Dec 1",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9krxv/available_immediately_lease_takeover_rent/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "Urgently looking for someone to take over my lease (with option to renew August 1st) on my rent-stabilized 1 bed/1 bath in Bushwick, ..."
+},
+{
+"id": "t3_1y9dh06",
+"title": "Ridgewood | 3 Bed / 1 Bath | $2,995 | Available Now or Dec 15, 2026",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9dh06/ridgewood_3_bed_1_bath_2995_available_now_or_dec/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "Rent: $2,995/month + a one time $500 addendum fee. Apartment Features - 3 bedrooms (or 2 bedrooms + a home office), 1 bathroom, a kitchen and a ..."
+},
+{
+"id": "t3_1y9qa3q",
+"title": "Thoughts on Related Management",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9qa3q/thoughts_on_related_management/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "I'm looking at an apartment in The Westminster (180 W 20th) which is managed by Related and was wondering if anyone has lived there or has any\u2026"
+},
+{
+"id": "t3_1y9dcsa",
+"title": "ISO of room 1/1-1/4 or 1/5",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9dcsa/iso_of_room_1114_or_15/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm Wolfe I'm searching for a room that's within 30 minutes of union square, my budget is around 1300-4. Preferably a sublease for this time ..."
+},
+{
+"id": "t3_1y9gpnx",
+"title": "IMMEDIATE MOVE IN: Bushwick - Loft-style bedroom w/ private bathroom in 2 bed, 2 bath",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9gpnx/immediate_move_in_bushwick_loftstyle_bedroom_w/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to take over a room in my 2-bed/2-bath apartment in Bushwick (Grove/Myrtle), available through May 31, 2027 (end of lease)\u2026"
+},
+{
+"id": "t3_1y9kz99",
+"title": "HUGE furnished room in 2B1B in East Village | $3,000/mo all-in",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9kz99/huge_furnished_room_in_2b1b_in_east_village/",
+"t": 1796139793,
+"author": "",
+"lists": [],
+"snippet": "Subletting my room in the East Village from January 1 through March 31 (dates flexible). $3000/month with EVERYTHING included all utilities, wifi\u2026"
+},
+{
+"id": "t3_1ya3g5h",
+"title": "PSA: Your dog does not belong in the coffeeshop, the grocery store, the post office, the library, etc.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ya3g5h/psa_your_dog_does_not_belong_in_the_coffeeshop/",
+"t": 1796139787,
+"author": "",
+"lists": [],
+"snippet": "74 votes, 32 comments. As a dog owner, I agree with this PSA. I love my dog but she has no business being inside any of these places, especially\u2026"
+},
+{
+"id": "t3_1ya2jju",
+"title": "Big film shoot at Washington and Grand\u2026",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ya2jju/big_film_shoot_at_washington_and_grand/",
+"t": 1796139787,
+"author": "",
+"lists": [],
+"snippet": "Looks like they were using the row of houses between the old St Peter and Paul Church and the corner playground. Hogging up the bus stop for kids."
+},
 {
 "id": "https://www.myradiolink.com/2026/12/01/local-sports-schedule-tuesday-december-1-2026/",
 "title": "Local Sports Schedule: Tuesday, December 1, 2026 | MyRadioLink.com",
@@ -10346,195 +10658,8 @@
 "author": "",
 "lists": [],
 "snippet": "160 votes, 18 comments. Finally we did it! And the best part is\u2026 we already live here! After learning, absorbing all we could about home buying ..."
-},
-{
-"id": "t3_1y4ujbt",
-"title": "Pizza time in our 1910 home",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4ujbt/pizza_time_in_our_1910_home/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "Congratulations! If you have are in the US, contact your electric company and schedule a home energy audit. Ok_Childhood_9694."
-},
-{
-"id": "t3_1y4p3kd",
-"title": "Approach with delusional sellers in this market",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4p3kd/approach_with_delusional_sellers_in_this_market/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "The process of purchasing our first home has been exhausting dealing with sellers refusing to budge. Would you change anything below with how ..."
-},
-{
-"id": "t3_1y4qiqy",
-"title": "Got the keys Vaudreuil 429,000, 4.2%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4qiqy/got_the_keys_vaudreuil_429000_42/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "268 votes, 35 comments. Vaudreuil, Quebec, Canada 4.2% fixed (4 years) Negotiated for 429,00 from 469000 Minor work to be done (ladies get\u2026"
-},
-{
-"id": "t3_1y4icn8",
-"title": "Bad credit, good Job",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4icn8/bad_credit_good_job/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "Is it possible to get a house with bad credit, but good job history? I really want o move out of my apt this coming April but I have those two\u2026"
-},
-{
-"id": "t3_1y5d51g",
-"title": "Current mortgage rates - if you got yours below 7% - where & how?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y5d51g/current_mortgage_rates_if_you_got_yours_below_7/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "When I bought I believe rates were around 6.5% but builder bought it down to 3.75% 30 year fixed. Yeah, the price of the house is inflated to offset ..."
-},
-{
-"id": "t3_1y4fnrn",
-"title": "Honest opinion\u2026how willing would you be to buy a house across the street from your ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4fnrn/honest_opinionhow_willing_would_you_be_to_buy_a/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "113 votes, 396 comments. Husband and I are looking at houses, and we have been eyeing several in the area, including one that is literally across ..."
-},
-{
-"id": "t3_1y4si4j",
-"title": "Advise on how to approach seller's counteroffer",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4si4j/advise_on_how_to_approach_sellers_counteroffer/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "The sellers said they were considering options and asked us for our best offer so we said 496k with 5k in concessions. They counteroffered with: 5 day ..."
-},
-{
-"id": "t3_1y4xald",
-"title": "We did it! Vancouver, BC. 793K, 3.99% fixed 5 year",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4xald/we_did_it_vancouver_bc_793k_399_fixed_5_year/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "Unlike the US, where 30-year fixed rate mortgages are common, in Canada mortgage rates are typically fixed for terms of 3 to 5 years, with ..."
-},
-{
-"id": "t3_1y5eufk",
-"title": "inspection found foundation movement, whole-house polybutylene, and a sewer the camera ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y5eufk/under_contract_inspection_found_foundation/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "Inspector recommended a structural engineer. The sellers hired their own engineer, who inspected and (per the agents) says repairs are needed \u2014 but ..."
-},
-{
-"id": "t3_1y4ukbp",
-"title": "free shoprite turkey donations",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y4ukbp/free_shoprite_turkey_donations/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "85 votes, 14 comments. if you have qualified for a free shoprite turkey but don't plan to use it, let me bring it to the hoboken shelter for you!"
-},
-{
-"id": "t3_1y4tekl",
-"title": "FRIENDSGIVING KARAOKE! - THIS SAT NOV 28TH!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y4tekl/friendsgiving_karaoke_this_sat_nov_28th/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "Sometimes it's challenging to practice gratitude when circumstances and people around us can suck. Which is a great reason why we should look ..."
-},
-{
-"id": "t3_1y4vmg9",
-"title": "Where can I meet new people?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y4vmg9/where_can_i_meet_new_people/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "Also want to know. Going to random bars and sitting alone gets old quickly."
-},
-{
-"id": "t3_1y509o5",
-"title": "Cat killed, tortured on cottage",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y509o5/cat_killed_tortured_on_cottage/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "87 votes, 15 comments. It took me a whole day to write this post and I apologize for that but just putting this in writing\u2026ugh it was something I\u2026"
-},
-{
-"id": "t3_1y4u0fy",
-"title": "30s singles bar crawl that ends at 11pm",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y4u0fy/30s_singles_bar_crawl_that_ends_at_11pm/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "56 votes, 55 comments. I (33F) am looking for a group of single friends in their 30s to hang out with. It seems like there are 5 of us in JC so I ..."
-},
-{
-"id": "t3_1y4zpim",
-"title": "Trash pickup on Thanksgiving",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y4zpim/trash_pickup_on_thanksgiving/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "Anecdotally, they never miss a pickup. They will miss their target when tossing trash bags into the truck and tossing cans towards the curb."
-},
-{
-"id": "t3_1y5karg",
-"title": "Macy's Thanksgiving Day Parade postponed due to nor'easter",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y5karg/macys_thanksgiving_day_parade_postponed_due_to/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "Wow first time in history to be canceled, disappointing but glad it will be on Saturday :) I'm old enough to remember being a kid in 1971 when the ..."
-},
-{
-"id": "t3_1y4v7i7",
-"title": "any awesome guys want awesome new hiking boots?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y4v7i7/any_awesome_guys_want_awesome_new_hiking_boots/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "Bf ended up not wanting to keep them cause they didn't agree w his feet lol. Receipt is in last picture to prove they're new & proof of price\u2026"
 }
 ],
-"checked_week": 520,
-"checked_today": 116
+"checked_week": 539,
+"checked_today": 134
 }
