@@ -1,5 +1,5 @@
 {
-"checked": 1796137120,
+"checked": 1796138020,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1194,15 +1194,19 @@
 "count": 12
 },
 {
+"key": "schools",
+"count": 11
+},
+{
 "key": "family",
 "count": 10
 },
 {
-"key": "schools",
-"count": 10
+"key": "coop",
+"count": 2
 },
 {
-"key": "coop",
+"key": "taxes",
 "count": 2
 },
 {
@@ -1211,10 +1215,6 @@
 },
 {
 "key": "selling",
-"count": 1
-},
-{
-"key": "taxes",
 "count": 1
 }
 ],
@@ -3827,9 +3827,333 @@
 "id": "t3_1ya21q3",
 "t": 1796135671,
 "topics": []
+},
+{
+"id": "t3_1y9pn82",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1ya39wh",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y8kgdl",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y8ua94",
+"t": 1796137974,
+"topics": [
+"taxes"
+]
+},
+{
+"id": "t3_1y8i9r8",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y8uepd",
+"t": 1796137974,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1y8frub",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y9psbk",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y9rgvb",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y9cy11",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y8u2h3",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y9c356",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y8gqqz",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y9er9g",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y9spob",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y99ply",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y8mqha",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y8nnfn",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y9anhn",
+"t": 1796137974,
+"topics": []
+},
+{
+"id": "t3_1y9hhiu",
+"t": 1796137974,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1y9pn82",
+"title": "Has anyone noticed that the construction at the I-295/I-76 interchange has made more ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9pn82/has_anyone_noticed_that_the_construction_at_the/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "there was a major failure in the earthen mounds that they built for the raised roadways. they had to be repaired and tested many times before ..."
+},
+{
+"id": "t3_1ya39wh",
+"title": "Johnny Gaudreau's Family is Not Happy With Murderer Pleading Guilty",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya39wh/johnny_gaudreaus_family_is_not_happy_with/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "The family of NHL star Johnny Gaudreau releases a statement after the driver's guilty plea following the fatal crash."
+},
+{
+"id": "t3_1y8kgdl",
+"title": "NJ students: programming competition at Bergen County",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y8kgdl/nj_students_programming_competition_at_bergen/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm a student at Bergen County Academies in Hackensack, and I'm running DHPMCC, a programming competition for students across New Jersey, on\u2026"
+},
+{
+"id": "t3_1y8ua94",
+"title": "Sports betting taxes",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y8ua94/sports_betting_taxes/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "Over the past two years I've probably spent a few hundred dollars on FanDuel. I've lost most of the time but recently I've won $1900 that came ..."
+},
+{
+"id": "t3_1y8i9r8",
+"title": "Shot in the dark request for Vineland, NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y8i9r8/shot_in_the_dark_request_for_vineland_nj/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "Hey! Hoping this post is allowed \u2014 I'm looking for someone in and around the Vineland, NJ area to take a few 60s videos outside of the OneData ..."
+},
+{
+"id": "t3_1y8uepd",
+"title": "where are the lesbians / sapphics in central nj going out!!!!!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y8uepd/where_are_the_lesbians_sapphics_in_central_nj/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "Georgie's in Asbury Park usually has a large percentage of women. Much more than most gay bars in my experience. It's an old school style gay dive bar ..."
+},
+{
+"id": "t3_1y8frub",
+"title": "Any Jersey millennial tech workers around?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y8frub/any_jersey_millennial_tech_workers_around/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "113 votes, 121 comments. Hey all, I'm a 33 yo millennial living in Somerville who works in tech. I am looking for other millennials in tech who ..."
+},
+{
+"id": "t3_1y9psbk",
+"title": "American Kestrel at The Great Swamp. Morris County, NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9psbk/american_kestrel_at_the_great_swamp_morris_county/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "274 votes, 10 comments. Nice shot. How far away were you. What kind of camera and lens did you use?"
+},
+{
+"id": "t3_1y9rgvb",
+"title": "jobs",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9rgvb/jobs/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "njsullyalex \u00b7 in 3h. Rutgers raised my rent nearly $3,000 a year for my on campus apartment and did not raise my PhD stipend at ALL since I started in ..."
+},
+{
+"id": "t3_1y9cy11",
+"title": "Action Park 1984 advertisement",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9cy11/action_park_1984_advertisement/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "252 votes, 62 comments. I got to go in 1981 during a joint Playboy Club / Action Park promotion. If you weren't around back then: Playboy briefly\u2026"
+},
+{
+"id": "t3_1y8u2h3",
+"title": "Up and starting program in NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y8u2h3/up_and_starting_program_in_nj/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "https://www.facebook.com/share/1FhjQB6KTV/ Hey jersey, ever heard of adaptive sports? If not, it's the grassroots to becoming a paralympian."
+},
+{
+"id": "t3_1y9c356",
+"title": "I could use a transmission shop recommendation for down the shore",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9c356/i_could_use_a_transmission_shop_recommendation/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "Little known fact: The overwhelming majority of auto shops are honest and decent. The rare scoundrel is outweighed by the sheer number of mechanics ..."
+},
+{
+"id": "t3_1y8gqqz",
+"title": "What are the Steps to Becoming a Vendor @ Bell Works in Holmdel, NJ ???",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y8gqqz/what_are_the_steps_to_becoming_a_vendor_bell/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "Good beautiful morning New Jersey (specifically Central NJ). I am throwing up the bat-signal on Reddit because I (25M) need advice."
+},
+{
+"id": "t3_1y9er9g",
+"title": "Looking to take advantage of Orange theory Black Friday sale",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9er9g/looking_to_take_advantage_of_orange_theory_black/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "If anyone is based in Central NJ (near Princeton/ New Brunswick) & is a new member looking to join or is an inactive member (more than 60 days)\u2026"
+},
+{
+"id": "t3_1y9spob",
+"title": "Asbury Park's Musical Legacy \u2014 And the Story of Southside Johnny",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9spob/asbury_parks_musical_legacy_and_the_story_of/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "Great to hear about this book! As you mention, Bruce is obviously a big part but its history certainly extends much longer."
+},
+{
+"id": "t3_1y99ply",
+"title": "N.J. has 21 county vocational systems. Why do taxpayers pay for them 21 different ways?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y99ply/nj_has_21_county_vocational_systems_why_do/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "An educator calls for full transparency on admissions, funding and access across all of the state's county vocational systems before deciding ..."
+},
+{
+"id": "t3_1y8mqha",
+"title": "Point Pleasant Beach Boardwalk after the Nor'easter",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y8mqha/point_pleasant_beach_boardwalk_after_the_noreaster/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "Is that how high the tide was or is that from wind?"
+},
+{
+"id": "t3_1y8nnfn",
+"title": "NJ family desperate for help: My severely autistic adult brother is dangerously violent, my ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y8nnfn/nj_family_desperate_for_help_my_severely_autistic/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "150 votes, 76 comments. I used to work in this field at a residential community provider that was a DDD vendor. You need to call 911 when he has\u2026"
+},
+{
+"id": "t3_1y9anhn",
+"title": "Looking for recommendations for parks with paved pathways to take my dog to. We live in ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9anhn/looking_for_recommendations_for_parks_with_paved/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "Does it have to be paved, or hard packed dirt? The Delaware-Raritan Canal trail runs from Johnson Park to Trenton. If you want paved, the Henry Hudson ..."
+},
+{
+"id": "t3_1y9hhiu",
+"title": "Typical Cyber truck driver",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9hhiu/typical_cyber_truck_driver/",
+"t": 1796137974,
+"author": "",
+"lists": [],
+"snippet": "I feel like if you have one if these things, you shouldn't be allowed to use a handicap space."
+},
 {
 "id": "t3_1ya3rmz",
 "title": "Would you give up a house due to missing HOA documents?",
@@ -10209,228 +10533,8 @@
 "author": "",
 "lists": [],
 "snippet": "189 votes, 25 comments. Did they really leave that much vibranium just laying around unguarded for a holiday weekend? Sounds like a heist movie."
-},
-{
-"id": "t3_1y4ysrp",
-"title": "LEASE TAKEOVER - 255 Warren Street - 1B1B - Jersey City - Exchange place/Paulus Hook",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y4ysrp/lease_takeover_255_warren_street_1b1b_jersey_city/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "Due to an unexpected international move, I need to relocate hence, I am looking for someone to take over my lease for a 1-Bedroom (true 1B1B - 71\u2026"
-},
-{
-"id": "t3_1y5espn",
-"title": "Why do you celeberate consumerism?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y5espn/why_do_you_celeberate_consumerism/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "Many posts about that Captain America shitshow, who cares? you're normalizing corporate consumerism in your own city!"
-},
-{
-"id": "t3_1y5hvpe",
-"title": "LEASE TAKEOVER | 2 BED / 2 BATH | NORTH BERGEN, NJ | PARKING + LUXURY AMENITIES",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y5hvpe/lease_takeover_2_bed_2_bath_north_bergen_nj/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "We're looking for someone to take over our lease in North Bergen, NJ! Flexible move-in: January 15 \u2013 February 1, 2027 Lease through October ..."
-},
-{
-"id": "t3_1y5gct6",
-"title": "$110 Parking Ticket Spree in JSQ area day off Thanksgiving ko",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y5gct6/110_parking_ticket_spree_in_jsq_area_day_off/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "JERSEY CITY RESIDENTS, BE AWARE! It's the Wednesday right before Thanksgiving, and apparently the parking ticket authority decided to go on a\u2026"
-},
-{
-"id": "t3_1y4ydpg",
-"title": "please return my aritzia package?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y4ydpg/please_return_my_aritzia_package/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "total shot in the dark but if you live in everton and you picked up a package from Aritzia and its for unit 1110 can you please return it to me??"
-},
-{
-"id": "t3_1y5cgqm",
-"title": "Staying at Bergen-Lafayette Jersey City(Garfield Ave Light Rail) VS. E. 126st and Madison Harlem",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y5cgqm/staying_at_bergenlafayette_jersey_citygarfield/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "Going to stay in New York City with my wife and mom for my mom's birthday. I am in between these two locations. How is this specific block?"
-},
-{
-"id": "t3_1y5a62h",
-"title": "Community Garden blocking affordable housing goes awry in NYC (RE: 128 Glenwood)",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y5a62h/community_garden_blocking_affordable_housing_goes/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "https://www.curbed.com/article/elizabeth-street-garden-public-park-sixpenny-city-agreement-rules.html."
-},
-{
-"id": "t3_1y5itjy",
-"title": "anything fun happening tonight?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y5itjy/anything_fun_happening_tonight/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "i know Porta and Boots and Bones have stuff going on tonight but any other recommendations for nightlife tonight? thanks in advance ;)"
-},
-{
-"id": "t3_1y4ve2j",
-"title": "Lost GreenCard",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y4ve2j/lost_greencard/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "That is so kind!! I did try to retrace my steps: from Jersey Avenue through Columbus all the way to Wholefoods and back (through Newark Ave Pedestrian ..."
-},
-{
-"id": "t3_1y4vmya",
-"title": "3 bedroom 2 bath Bayonne Apt - No Broker's Fee",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y4vmya/3_bedroom_2_bath_bayonne_apt_no_brokers_fee/",
-"t": 1795654084,
-"author": "",
-"lists": [],
-"snippet": "Back rooms ahh apartment."
-},
-{
-"id": "t3_1y4ba9g",
-"title": "77 Park Avenue",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y4ba9g/77_park_avenue/",
-"t": 1795654082,
-"author": "",
-"lists": [],
-"snippet": "23 votes, 11 comments. Heads up for all who are considering living here - with high rents, soon to be constant construction inside of lobby/gym, ..."
-},
-{
-"id": "t3_1y4axaf",
-"title": "Date night ideas for december, hoboken or a quick PATH ride into the city",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y4axaf/date_night_ideas_for_december_hoboken_or_a_quick/",
-"t": 1795654082,
-"author": "",
-"lists": [],
-"snippet": "Try Puttery or Swingers(indoor mini Golf with bars and food), Flight Club (very cool dart place in Union Square) or Cellar Dog in West Village\u2026 pool ..."
-},
-{
-"id": "t3_1y4smyo",
-"title": "Parked truck on First and Jackson/Monroe - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y4smyo/parked_truck_on_first_and_jacksonmonroe/",
-"t": 1795654082,
-"author": "",
-"lists": [],
-"snippet": "If you have a white/grey/silver pickup parked on first street around Jackson and Monroe, your front bumper just got smacked by an older man trying ..."
-},
-{
-"id": "t3_1y4kbmw",
-"title": "Breaking lease with applied housing",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y4kbmw/breaking_lease_with_applied_housing/",
-"t": 1795654082,
-"author": "",
-"lists": [],
-"snippet": "They've also informed me that they'll be keeping my security deposit as an \u201cadministration fee.\u201d Since I'm breaking the lease toward the end of the ..."
-},
-{
-"id": "t3_1y5kpu3",
-"title": "Temporary NJ Transit Stops Still in Place - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y5kpu3/temporary_nj_transit_stops_still_in_place/",
-"t": 1795654082,
-"author": "",
-"lists": [],
-"snippet": "They've restored the 14th St stop towards NY but going towards Hoboken, the temporary stops are still in effect."
-},
-{
-"id": "t3_1y4uph9",
-"title": "free shoprite turkey donations",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y4uph9/free_shoprite_turkey_donations/",
-"t": 1795654082,
-"author": "",
-"lists": [],
-"snippet": "let me redeem your free shoprite turkey and donate it to the hoboken shelter on your behalf! see details in original post :)"
-},
-{
-"id": "t3_1y4v7wv",
-"title": "any awesome guys want awesome new hiking boots?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y4v7wv/any_awesome_guys_want_awesome_new_hiking_boots/",
-"t": 1795654082,
-"author": "",
-"lists": [],
-"snippet": "any awesome guys want awesome new hiking boots? \u00b7 Comments Section."
-},
-{
-"id": "t3_1y4rpfi",
-"title": "Help stop FlyNYON helicopter tours over Hudson County, New Jersey",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y4rpfi/help_stop_flynyon_helicopter_tours_over_hudson/",
-"t": 1795654082,
-"author": "",
-"lists": [],
-"snippet": "FlyNYON also Hummingbyrd helicopters, same company different name, South Kearny Heliport, HHI heliport, loud, low flying, nightmarish, tourist\u2026"
-},
-{
-"id": "t3_1y5afly",
-"title": "Lobby Check",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y5afly/lobby_check/",
-"t": 1795654082,
-"author": "",
-"lists": [],
-"snippet": "I had a package delivered to the wrong place. Does anyone recognize this lobby? Possibly around 6th and Monroe."
-},
-{
-"id": "t3_1y4tipo",
-"title": "Silver Necklace",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y4tipo/silver_necklace/",
-"t": 1795654082,
-"author": "",
-"lists": [],
-"snippet": "Found silver necklace at 11 street pier on November 23rd, 2026; if you can describe it correctly, DM me and you can claim it. Thanks."
 }
 ],
-"checked_week": 500,
-"checked_today": 96
+"checked_week": 520,
+"checked_today": 116
 }
