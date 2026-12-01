@@ -1,8 +1,21 @@
 {
-"checked": 1796117638,
+"checked": 1796120871,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "https://hiseyesports.org/event/hoboken-vs-westfield-2/",
+"title": "Hoboken vs Westfield - Hi's Eye Sports",
+"sub": "",
+"where": "hiseyesports.org",
+"url": "https://hiseyesports.org/event/hoboken-vs-westfield-2/",
+"t": 1796093577,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hoboken vs Westfield. Details. Date, Time, League, Season. December 8 ... Westfield vs Roselle Catholic \u00b7 December 4, 2026 \u00b7 8:00 pm. Boys Ice Hockey."
+},
 {
 "id": "t3_1y9juob",
 "title": "3 bedroom / 2 bathroom in Jersey City Heights for Rent!",
@@ -1057,11 +1070,11 @@
 "topics": [
 {
 "key": "afford",
-"count": 18
+"count": 17
 },
 {
 "key": "commute",
-"count": 14
+"count": 12
 },
 {
 "key": "family",
@@ -1069,7 +1082,7 @@
 },
 {
 "key": "schools",
-"count": 7
+"count": 8
 },
 {
 "key": "coop",
@@ -1085,91 +1098,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y3xt9s",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y3vkpk",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y3wsg2",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y441tp",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y428st",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y43mkv",
-"t": 1795515982,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1y3zc8x",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y42viu",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y44egz",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y47o7q",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y444o3",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y3nn7t",
-"t": 1795515982,
-"topics": [
-"commute",
-"afford"
-]
-},
-{
-"id": "t3_1y3m5ns",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y413p8",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y3z118",
-"t": 1795515982,
-"topics": []
-},
-{
-"id": "t3_1y42fkh",
-"t": 1795515982,
-"topics": []
-},
 {
 "id": "t3_1y4dmif",
 "t": 1795530507,
@@ -1985,11 +1913,6 @@
 {
 "id": "https://www.maxpreps.com/il/basketball/game/latin-chicago-vs-ridgewood-norridge/freshman/11-30-2026/?c=b25cc1a6-c51f-4dbe-8ad8-3981a788cd60",
 "t": 1795522376,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/girls/game/edgewood-west-covina-vs-montclair/11-30-2026/?c=690b6261-0c42-4608-b240-dee5b8409b00",
-"t": 1795515404,
 "topics": []
 },
 {
@@ -3586,9 +3509,89 @@
 "id": "t3_1y9gtxa",
 "t": 1796117599,
 "topics": []
+},
+{
+"id": "t3_1y9vb0p",
+"t": 1796120828,
+"topics": []
+},
+{
+"id": "t3_1y9obko",
+"t": 1796120828,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/11/returning-all-state-boys-basketball-players-for-the-2026-27-season.html",
+"t": 1796119622,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-san-dimas/jv/11-30-2026/?c=291ec5a0-4152-46a9-bb64-e091cddffc08",
+"t": 1796103385,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/mn/basketball/girls/game/mayer-lutheran-vs-waterville-elysian-morristown/12-1-2026/?c=029d27ac-572b-4e32-b43c-59be4f8a5c54",
+"t": 1796099122,
+"topics": []
+},
+{
+"id": "https://hiseyesports.org/event/westfield-vs-roselle-park/",
+"t": 1796094306,
+"topics": []
+},
+{
+"id": "https://hiseyesports.org/event/hoboken-vs-westfield-2/",
+"t": 1796093577,
+"topics": []
+},
+{
+"id": "https://www.facebook.com/ClaxonSports/posts/11-brooke-tubbs-for-ridgewood-lays-in-a-three-against-john-glenn-halftime-score/1578020497682999/",
+"t": 1796085142,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/11/final-union-county-conference-boys-soccer-season-stat-leaders-for-2026.html",
+"t": 1796081481,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1y9vb0p",
+"title": "Yahtzee, Anyone?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9vb0p/yahtzee_anyone/",
+"t": 1796120828,
+"author": "",
+"lists": [],
+"snippet": "Would anyone be interested in joining a YAHTZEE league????? 7 upvotes \u00b7 6 comments."
+},
+{
+"id": "t3_1y9obko",
+"title": "Why do I need a damn gun ID???",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9obko/why_do_i_need_a_damn_gun_id/",
+"t": 1796120828,
+"author": "",
+"lists": [],
+"snippet": "In other states it's just a simple background check. In NJ you have to make a whole seperate gun ID along with guns and ammo being incredibly\u2026"
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/11/returning-all-state-boys-basketball-players-for-the-2026-27-season.html",
+"title": "Returning All-State boys basketball players for the 2026-27 season - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/11/returning-all-state-boys-basketball-players-for-the-2026-27-season.html",
+"t": 1796119622,
+"author": "",
+"lists": [],
+"snippet": "Published: Nov. 30, 2026, 11:04 a.m.. Boys Basketball: NJSIAA N1G4 Semifinal - Montclair vs. East Orange, March 3, James Roberts (2) of East Orange ..."
+},
 {
 "id": "t3_1y9hel7",
 "title": "New condo can't lease?",
@@ -3942,6 +3945,50 @@
 "snippet": "Hey everyone! I'm a dental hygiene student at Eastern International College, currently accepting new patients. Whether you haven't had a cleaning ..."
 },
 {
+"id": "https://www.maxpreps.com/tn/basketball/girls/game/christ-presbyterian-academy-nashville-vs-summit-spring-hill/12-1-2026/?c=babecff0-ea73-40bf-b2e9-3de54d633963",
+"title": "Summit vs Christ Presbyterian Academy | Basketball | 12/01/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/tn/basketball/girls/game/christ-presbyterian-academy-nashville-vs-summit-spring-hill/12-1-2026/?c=babecff0-ea73-40bf-b2e9-3de54d633963",
+"t": 1796105754,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Summit (Spring Hill, TN) vs Christ Presbyterian Academy (Nashville, TN) Non-Conference ..."
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-san-dimas/jv/11-30-2026/?c=291ec5a0-4152-46a9-bb64-e091cddffc08",
+"title": "Montclair vs San Dimas | Basketball | 11/30/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-san-dimas/jv/11-30-2026/?c=291ec5a0-4152-46a9-bb64-e091cddffc08",
+"t": 1796103385,
+"author": "",
+"lists": [],
+"snippet": "On 11/30, the Montclair JV basketball team lost their away tournament game against San Dimas (CA) by a score of 64-47. RecapMatchupRoster."
+},
+{
+"id": "https://www.maxpreps.com/mn/basketball/girls/game/mayer-lutheran-vs-waterville-elysian-morristown/12-1-2026/?c=029d27ac-572b-4e32-b43c-59be4f8a5c54",
+"title": "Waterville-Elysian-Morristown vs Mayer Lutheran | Basketball | 12/01/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/mn/basketball/girls/game/mayer-lutheran-vs-waterville-elysian-morristown/12-1-2026/?c=029d27ac-572b-4e32-b43c-59be4f8a5c54",
+"t": 1796099122,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Waterville-Elysian-Morristown (Waterville, MN) vs Mayer Lutheran (Mayer, MN) Non-Conference ..."
+},
+{
+"id": "https://www.maxpreps.com/va/basketball/game/chatham-vs-smith-mountain-lake-christian-academy-moneta/2-12-2027/?c=753594a4-8818-44f2-8517-b38ca7035b6c&ftag=MPM-06-10aaa0j%2F1000",
+"title": "Smith Mountain Lake Christian Academy vs Chatham | Basketball | 02/12/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/va/basketball/game/chatham-vs-smith-mountain-lake-christian-academy-moneta/2-12-2027/?c=753594a4-8818-44f2-8517-b38ca7035b6c&ftag=MPM-06-10aaa0j%2F1000",
+"t": 1796098514,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Smith Mountain Lake Christian Academy (Moneta, VA) vs Chatham (VA) Conference Basketball Game ..."
+},
+{
 "id": "t3_1y9gghz",
 "title": "Do you dumpsterdive in JC?",
 "sub": "jerseycity",
@@ -3973,6 +4020,39 @@
 "author": "",
 "lists": [],
 "snippet": "Hellooo! 23 year old here looking for restaurant/venue recommendations to ring in the new year with my boyfriend and our friends (4 in total)."
+},
+{
+"id": "https://hiseyesports.org/event/westfield-vs-roselle-park/",
+"title": "Westfield vs Roselle Park - Hi's Eye Sports",
+"sub": "",
+"where": "hiseyesports.org",
+"url": "https://hiseyesports.org/event/westfield-vs-roselle-park/",
+"t": 1796094306,
+"author": "",
+"lists": [],
+"snippet": "Westfield vs Roselle Park. Details. Date, Time ... Scotch Plains-Fanwood vs Westfield \u00b7 December 8, 2026 \u00b7 4:45 pm. Girls Ice Hockey. N/A. Hoboken vs ..."
+},
+{
+"id": "https://www.gobound.com/wi/wiaa/boysbasketball/2026-27/comps/h202610190522444592837359eea6546",
+"title": "Milwaukee Madison vs. Milwaukee Juneau | Boys Basketball | 2026-27 | 11/30/2026 - Bound",
+"sub": "",
+"where": "gobound.com",
+"url": "https://www.gobound.com/wi/wiaa/boysbasketball/2026-27/comps/h202610190522444592837359eea6546",
+"t": 1796094298,
+"author": "",
+"lists": [],
+"snippet": "Milwaukee Madison vs Milwaukee Juneau (Milwaukee Madison vs Milwaukee Juneau). Varsity C. Monday, November 30, 2026 - 5:30 PM CT. Game Stats. FG Made ..."
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/d2f7d418-9e92-490a-89d4-24012a1edd07/",
+"title": "James Madison vs Longwood: Second Half College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/d2f7d418-9e92-490a-89d4-24012a1edd07/",
+"t": 1796093862,
+"author": "",
+"lists": [],
+"snippet": "Who will win the Second Half of the James Madison vs Longwood college basketball game originally scheduled for Dec 6, 2026?"
 },
 {
 "id": "t3_1y9qinp",
@@ -4039,6 +4119,28 @@
 "author": "",
 "lists": [],
 "snippet": "Recently I made a real-time (and scheduled) arrival API for the PATH trains. This API uses the same source as the RidePATH app, so the information ..."
+},
+{
+"id": "https://hardwoodcourtiq.com/games/james-madison-vs-app-state-374361",
+"title": "James Madison vs App State Prediction \u2014 February 26, 2027 | Hardwood Court IQ",
+"sub": "",
+"where": "hardwoodcourtiq.com",
+"url": "https://hardwoodcourtiq.com/games/james-madison-vs-app-state-374361",
+"t": 1796088141,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs App State prediction for February 26, 2027: the model gives App State a 51% win probability and projects a 72\u201372 final."
+},
+{
+"id": "https://www.facebook.com/ClaxonSports/posts/11-brooke-tubbs-for-ridgewood-lays-in-a-three-against-john-glenn-halftime-score/1578020497682999/",
+"title": "Brooke Tubbs Lays In a Three for Ridgewood vs John Glenn - Facebook",
+"sub": "",
+"where": "facebook.com",
+"url": "https://www.facebook.com/ClaxonSports/posts/11-brooke-tubbs-for-ridgewood-lays-in-a-three-against-john-glenn-halftime-score/1578020497682999/",
+"t": 1796085142,
+"author": "",
+"lists": [],
+"snippet": "Brooke Tubbs Lays In a Three for Ridgewood vs John Glenn. Summarized by ... Hoboken vs Ridgefield Memorial high school basketball playoff. High ..."
 },
 {
 "id": "t3_1y9ctg7",
@@ -4206,6 +4308,50 @@
 "snippet": "I'd love to connect with like-minded people who are curious about spirituality, mindfulness, astrology, self-discovery, or simply finding a ..."
 },
 {
+"id": "https://www.youtube.com/watch?v=tSUnJpIsKuY",
+"title": "Upcoming high school football playoff previews - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=tSUnJpIsKuY",
+"t": 1796084231,
+"author": "",
+"lists": [],
+"snippet": "37:23. Go to channel KTXP SPORTS \u00b7 Spring WESTFIELD vs LONGVIEW HS | TEXAS HS Football Playoffs Round 3. KTXP SPORTS. New. 1.5K views \u00b7 18:32."
+},
+{
+"id": "https://m.youtube.com/watch?v=Ymhx-_VPC3I&pp=0gcJCUYIAYcqIYzv",
+"title": "LIVE : Madison vs Bastrop Basketball - YouTube",
+"sub": "",
+"where": "m.youtube.com",
+"url": "https://m.youtube.com/watch?v=Ymhx-_VPC3I&pp=0gcJCUYIAYcqIYzv",
+"t": 1796084022,
+"author": "",
+"lists": [],
+"snippet": "LIVE : Madison vs Bastrop Basketball. @dOiRgnWVr No likes ..."
+},
+{
+"id": "https://www.eventticketscenter.com/lovb-madison-vs-lovb-atlanta-madison-01-01-2027/8360321/t",
+"title": "LOVB Madison vs. LOVB Atlanta Tickets - Veterans Memorial Coliseum At Alliant Energy ...",
+"sub": "",
+"where": "eventticketscenter.com",
+"url": "https://www.eventticketscenter.com/lovb-madison-vs-lovb-atlanta-madison-01-01-2027/8360321/t",
+"t": 1796083827,
+"author": "",
+"lists": [],
+"snippet": "Tickets for LOVB Madison vs. LOVB Atlanta at Veterans Memorial Coliseum At Alliant Energy Center in Madison on 01/01/2027 7:00 PM are on sale now!"
+},
+{
+"id": "https://betbetter.world/james-madison-vs-longwood-prediction-picks-odds-dec-6-3252",
+"title": "James Madison vs Longwood Prediction, Picks & Odds (Dec 6) - Bet Better",
+"sub": "",
+"where": "betbetter.world",
+"url": "https://betbetter.world/james-madison-vs-longwood-prediction-picks-odds-dec-6-3252",
+"t": 1796082726,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Longwood prediction: our model has James Madison winning 85-75. Every pick in plain English, with the reason."
+},
+{
 "id": "t3_1y9il8h",
 "title": "Town recommendations for Somerset County (or nearby), relocating from California",
 "sub": "MovingtoNewJersey",
@@ -4215,6 +4361,61 @@
 "author": "",
 "lists": [],
 "snippet": "Hello! In the spring, I'll be relocating to the Branchburg/Bridgewater area for work, and was wondering what options would be good for me ..."
+},
+{
+"id": "https://www.maxpreps.com/va/basketball/girls/game/james-madison-vienna-vs-robinson-fairfax/12-5-2026/?c=6ddc82e6-aa0c-47e3-bd6d-83f2689e7d52",
+"title": "James Madison vs Robinson | Basketball | 12/05/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/va/basketball/girls/game/james-madison-vienna-vs-robinson-fairfax/12-5-2026/?c=6ddc82e6-aa0c-47e3-bd6d-83f2689e7d52",
+"t": 1796082036,
+"author": "",
+"lists": [],
+"snippet": "The James Madison varsity basketball team has an away non-conference game @ Robinson (Fairfax, VA) on Saturday, December 5 @ 1p."
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/11/final-union-county-conference-boys-soccer-season-stat-leaders-for-2026.html",
+"title": "Final Union County Conference boys soccer season stat leaders for 2026 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/11/final-union-county-conference-boys-soccer-season-stat-leaders-for-2026.html",
+"t": 1796081481,
+"author": "",
+"lists": [],
+"snippet": "30, 2026, 6:30 a.m.. 54. 1/54. Boys Soccer: Summit vs Elizabeth Union County Championship, October 31, 2026Ed Murray. Set as Google Preferred Source ..."
+},
+{
+"id": "https://www.maxpreps.com/tx/basketball/girls/game/clemens-schertz-vs-westfield-houston/12-3-2026/?c=c20acb6d-c2ae-4774-89b6-df18ac484b9d",
+"title": "Westfield vs Clemens | Basketball | 12/03/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/tx/basketball/girls/game/clemens-schertz-vs-westfield-houston/12-3-2026/?c=c20acb6d-c2ae-4774-89b6-df18ac484b9d",
+"t": 1796079987,
+"author": "",
+"lists": [],
+"snippet": "The Westfield varsity basketball team has a neutral tournament game vs. Clemens (Schertz, TX) on Thursday, December 3 @ 7:10p."
+},
+{
+"id": "https://www.youtube.com/watch?v=EDGqlqc3tEU",
+"title": "LIVE : James Madison vs McLean Girls Basketball - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=EDGqlqc3tEU",
+"t": 1796078035,
+"author": "",
+"lists": [],
+"snippet": "LIVE : James Madison vs McLean Girls Basketball. @tZYLvkckd No ..."
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/game/madison-vs-st-martin-de-porres-cleveland/jv/12-3-2026/?c=74953e7c-dfa3-4747-a118-1f875edea697",
+"title": "St. Martin de Porres vs Madison | Basketball | 12/03/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/oh/basketball/game/madison-vs-st-martin-de-porres-cleveland/jv/12-3-2026/?c=74953e7c-dfa3-4747-a118-1f875edea697",
+"t": 1796075116,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the St. Martin de Porres (Cleveland, OH) vs Madison (OH) Non-Conference Basketball Game on Thu, ..."
 },
 {
 "id": "t3_1y90c5s",
@@ -9957,239 +10158,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hoboken has plenty of good people but the entitlement of the worst people here is one of the most extreme I've seen...the dog poop might be the ..."
-},
-{
-"id": "https://www.si.com/high-school/stats/texas/football/games/7056965-westfield-vs-longview",
-"title": "Westfield vs Longview Football - Nov 28, 2026 - High School On SI - Sports Illustrated",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/texas/football/games/7056965-westfield-vs-longview",
-"t": 1795577064,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Westfield vs Longview Texas game on Nov 28, 2026."
-},
-{
-"id": "t3_1y4w18b",
-"title": "Looking to rent a 2B/1B place anywhere in Hoboken!",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y4w18b/looking_to_rent_a_2b1b_place_anywhere_in_hoboken/",
-"t": 1795576805,
-"author": "",
-"lists": [],
-"snippet": "Hello! Me (25/F) and my boyfriend (25/M) are planning to move together and are looking for 2 bed/1bath units starting March 2027. Would highly\u2026"
-},
-{
-"id": "t3_1y3vbhe",
-"title": "FSBO pending, waiting on appraisal",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y3vbhe/fsbo_pending_waiting_on_appraisal/",
-"t": 1795574612,
-"author": "",
-"lists": [],
-"snippet": "I listed my house privately (FSBO) and received an offer from a buyer who is also not using a real estate agent. The buyer was pre-approved for a\u2026"
-},
-{
-"id": "t3_1y3u391",
-"title": "RBFCU requiring land to be cleared of all vehicles before purchase?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y3u391/rbfcu_requiring_land_to_be_cleared_of_all/",
-"t": 1795574612,
-"author": "",
-"lists": [],
-"snippet": "Idk if this is the right sub for this, but here goes. My partner is trying to buy 2.5 acres in Texas that was probate. It's covered in junk."
-},
-{
-"id": "t3_1y4u32l",
-"title": "I have a question about a small house that is in my backyard that we just remodeled",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y4u32l/i_have_a_question_about_a_small_house_that_is_in/",
-"t": 1795574612,
-"author": "",
-"lists": [],
-"snippet": "I talked to a local realtor and he said it would've needed to be permitted when it was built for it to raise my property valve and for me to market it ..."
-},
-{
-"id": "t3_1y3mwuq",
-"title": "How to see old home listing photos?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y3mwuq/how_to_see_old_home_listing_photos/",
-"t": 1795574612,
-"author": "",
-"lists": [],
-"snippet": "I loved the website lotside, but now you can only see old listing photos in certain states. I can't find any photos besides an exterior shot of ..."
-},
-{
-"id": "t3_1y44ew6",
-"title": "Is it legal for a listing agent not to disclose he is also the seller?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y44ew6/is_it_legal_for_a_listing_agent_not_to_disclose/video/",
-"t": 1795574612,
-"author": "",
-"lists": [],
-"snippet": "160 votes, 94 comments. Whenever I'd give an offer to the listing agent while self represented, he would say let me sit down with the sellers and ..."
-},
-{
-"id": "t3_1y40sq7",
-"title": "Is escrow scamming us",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y40sq7/is_escrow_scamming_us/",
-"t": 1795574612,
-"author": "",
-"lists": [],
-"snippet": "Why is my escrow fee so high? I feel like the seller (flipper) picked the most expensive one, and the escrow officer said they offer the seller a\u2026"
-},
-{
-"id": "t3_1y3vijy",
-"title": "Seller asking for 2 days past closing to move out",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y3vijy/seller_asking_for_2_days_past_closing_to_move_out/",
-"t": 1795574612,
-"author": "",
-"lists": [],
-"snippet": "294 votes, 436 comments. First time home buyers here. We are set to close in a week and out of no where the seller's realtor (who is our realtor ..."
-},
-{
-"id": "t3_1y3z9jn",
-"title": "Question for any real estate agents out there. I'm dealing with a complicated situation and ...",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y3z9jn/question_for_any_real_estate_agents_out_there_im/",
-"t": 1795574612,
-"author": "",
-"lists": [],
-"snippet": "But I also see a house sitting empty and deteriorating that could become a wonderful home for my family. There is a listing agent involved, and I've ..."
-},
-{
-"id": "t3_1y3wisc",
-"title": "Redfin estimate searches comps by geographic radius, and doesn't account for school districts",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y3wisc/redfin_estimate_searches_comps_by_geographic/",
-"t": 1795574612,
-"author": "",
-"lists": [],
-"snippet": "I noticed that the Redfin app bases sales estimates on geographic disance and does not take borders or school districts into account."
-},
-{
-"id": "t3_1y1ny2y",
-"title": "What is reasonable to ask sellers to repair?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y1ny2y/what_is_reasonable_to_ask_sellers_to_repair/video/",
-"t": 1795574612,
-"author": "",
-"lists": [],
-"snippet": "30 votes, 82 comments. I am a first time homebuyer, so this is all new to me. Our inspector found the following: \u2022 Missing carbon monoxide ..."
-},
-{
-"id": "t3_1y3rfjd",
-"title": "Flex bedroom apartments?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y3rfjd/flex_bedroom_apartments/",
-"t": 1795573714,
-"author": "",
-"lists": [],
-"snippet": "Planning to relocate to NYC with two roommates in early 2027. We are all women in our mid-late 20s. Budget is $6000 total and we are flexible on\u2026"
-},
-{
-"id": "t3_1y3seq6",
-"title": "My landlord wants me to pay the broker's fee for my lease takeover. Advice?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y3seq6/my_landlord_wants_me_to_pay_the_brokers_fee_for/",
-"t": 1795573714,
-"author": "",
-"lists": [],
-"snippet": "Hi y'all \u2014 I've been working on trying to get a lease takeover for my 1br/1b in Crown Heights for about two months. My management company offered ..."
-},
-{
-"id": "t3_1y3q1dy",
-"title": "Looking for Summer Housing",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y3q1dy/looking_for_summer_housing/",
-"t": 1795573714,
-"author": "",
-"lists": [],
-"snippet": "I'm a student looking for summer housing in nyc for my internship. Any recommendations for where to look or how to find short-term subleases?"
-},
-{
-"id": "t3_1y3pl4k",
-"title": "Fidi Room for Rent - $2100",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y3pl4k/fidi_room_for_rent_2100/",
-"t": 1795573714,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I am searching for a roommate. Ideally looking for a gay male, who is open with casual nudity in the house and around my age (28) ..."
-},
-{
-"id": "t3_1y4qzxe",
-"title": "Subletting: 1 Bed, 1 Home Office, 2 Bath in Fidi/Seaport. Dec 15-Feb 28.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4qzxe/subletting_1_bed_1_home_office_2_bath_in/",
-"t": 1795573714,
-"author": "",
-"lists": [],
-"snippet": "Beautiful large apartment, great natural light. Amazing building, great neighbourhood. I have lived here for 6 years and almost stayed for ..."
-},
-{
-"id": "t3_1y4kwgf",
-"title": "Lease takeover in Greenpoint!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4kwgf/lease_takeover_in_greenpoint/",
-"t": 1795573714,
-"author": "",
-"lists": [],
-"snippet": "One bed in a three-bedroom apartment available! Two big windows and lots of light. Looking for a woman of similar age\u2014between 28 and 32\u2014who wants ..."
-},
-{
-"id": "t3_1y4lq1q",
-"title": "Looking for lease takeover/Advice",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4lq1q/looking_for_lease_takeoveradvice/",
-"t": 1795573714,
-"author": "",
-"lists": [],
-"snippet": "Hi all! Looking for a 2 bedroom preferably in Forest hills, or astoria. I declared bankruptcy back in February so it's on my record and am ..."
-},
-{
-"id": "t3_1y3vjvg",
-"title": "Room Wanted \u2013 NYC (Manhattan / Astoria / Long Island City)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y3vjvg/room_wanted_nyc_manhattan_astoria_long_island_city/",
-"t": 1795573714,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for a clean, quiet, and comfortable room in New York City for a long-term stay. My priority is finding a peaceful, ..."
-},
-{
-"id": "t3_1y4o389",
-"title": "child support as income for 40x rent?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4o389/child_support_as_income_for_40x_rent/",
-"t": 1795573714,
-"author": "",
-"lists": [],
-"snippet": "I'm starting my new life as a single parent with low income, for now. Has anyone used child support payments to help them reach the 40x rent\u2026"
 }
 ],
-"checked_week": 480,
-"checked_today": 37
+"checked_week": 472,
+"checked_today": 46
 }
