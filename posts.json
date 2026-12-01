@@ -1,5 +1,5 @@
 {
-"checked": 1796101475,
+"checked": 1796104087,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1065,7 +1065,7 @@
 },
 {
 "key": "family",
-"count": 10
+"count": 9
 },
 {
 "key": "schools",
@@ -1085,13 +1085,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y3r80f",
-"t": 1795496802,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1y3xsrw",
 "t": 1795507846,
@@ -10207,6 +10200,6 @@
 "snippet": "according to the NJ transit app, buses are subject to an up to 60 minute delay due to heavy volume on 495. did overhear one of the nj transit ..."
 }
 ],
-"checked_week": 483,
+"checked_week": 482,
 "checked_today": 39
 }
