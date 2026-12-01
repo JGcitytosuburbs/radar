@@ -1,5 +1,5 @@
 {
-"checked": 1796149054,
+"checked": 1796150274,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -4450,9 +4450,47 @@
 "id": "t3_1ya87yt",
 "t": 1796149017,
 "topics": []
+},
+{
+"id": "t3_1ya5mgn",
+"t": 1796150227,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ya8dz9",
+"title": "Chimney Question",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya8dz9/chimney_question/",
+"t": 1796150233,
+"author": "",
+"lists": [],
+"snippet": "Good morning all, So we bought the house a few months ago. One thing that popped up in our inspection is that the chimney flashing needed to be\u2026"
+},
+{
+"id": "t3_1ya7y6t",
+"title": "First night visiting the houee",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya7y6t/first_night_visiting_the_houee/",
+"t": 1796150233,
+"author": "",
+"lists": [],
+"snippet": "When we got back that night we found a mysterious puddle of water in the basement. Only seemed to be the ground that was wet (nothing on the walls or ..."
+},
+{
+"id": "t3_1ya5mgn",
+"title": "Keys found near Maxwell Place Park - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ya5mgn/keys_found_near_maxwell_place_park/",
+"t": 1796150227,
+"author": "",
+"lists": [],
+"snippet": "My friend works there. I'll reach out to them. Tatar_Kulchik. \u2022. in 15h. Might belong to Brad Carter. Endless dog barking on 6th and Washington."
+},
 {
 "id": "t3_1ya900n",
 "title": "Anyone know a broker who deals with 1bd/studio apts in Brooklyn rent stabilized",
@@ -11019,41 +11057,8 @@
 "author": "",
 "lists": [],
 "snippet": "49 votes, 131 comments. Going to high school in Jersey, we grew up eating at diners in the 2000's? Now I'm back living in North Jersey I finally ..."
-},
-{
-"id": "t3_1y6avqb",
-"title": "NJ Turkey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y6avqb/nj_turkey/",
-"t": 1795741215,
-"author": "",
-"lists": [],
-"snippet": "I'm from NJ eating NJ shaped turkey in S FL."
-},
-{
-"id": "t3_1y62qhs",
-"title": "I know there have been similar questions here about this storm but is it worth it to drive to Brick today?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y62qhs/i_know_there_have_been_similar_questions_here/",
-"t": 1795741215,
-"author": "",
-"lists": [],
-"snippet": "To be fair manasquan floods everytime a seagull stops to take a piss. But yea its not great here at the Shore right now."
-},
-{
-"id": "t3_1y5n9xq",
-"title": "Gottheimer says that he is losing staffers \u2026.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y5n9xq/gottheimer_says_that_he_is_losing_staffers/",
-"t": 1795741215,
-"author": "",
-"lists": [],
-"snippet": "610 votes, 82 comments. Rep. Gottheimer says that he is losing staffers because of his loyalty to Israel. One of his staffers said that his close\u2026"
 }
 ],
-"checked_week": 601,
-"checked_today": 194
+"checked_week": 602,
+"checked_today": 195
 }
