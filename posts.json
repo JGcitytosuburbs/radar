@@ -1,8 +1,99 @@
 {
-"checked": 1796123458,
+"checked": 1796124356,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1y8y0pz",
+"title": "Do you drink the tapwater in your building?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8y0pz/do_you_drink_the_tapwater_in_your_building/",
+"t": 1796124316,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "11 votes, 129 comments. I'm moving my daughter into an apartment that was converted from an office space two years ago, but the building was built ..."
+},
+{
+"id": "t3_1y90sd9",
+"title": "Are there any particular areas in NY that feel unsafe and you would not recommend living there?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y90sd9/are_there_any_particular_areas_in_ny_that_feel/",
+"t": 1796124316,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "I don't really know NY that well outside of Manhattan, Dumbo, and Flushing. It seems like majority of spots are decent and the bigger issue is\u2026"
+},
+{
+"id": "t3_1y8jsur",
+"title": "Is morningside heights a good neighborhood?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8jsur/is_morningside_heights_a_good_neighborhood/",
+"t": 1796124316,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "Looking at a few places in my price range. Heard good things about morningside. I especially value quiet (I know it's NYC but the quieter the ..."
+},
+{
+"id": "t3_1y8ti3k",
+"title": "Would you give up a $90K salary in Atlanta for $185K in NYC? Is it really worth the move",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8ti3k/would_you_give_up_a_90k_salary_in_atlanta_for/",
+"t": 1796124316,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "I'm 30, married, and currently living in Atlanta, making $90K annually with no bonus and fairly limited benefits. I've recently received a job ..."
+},
+{
+"id": "t3_1y8rojt",
+"title": "Thoughts?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8rojt/thoughts/",
+"t": 1796124316,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "Hello, I'm currently a High School student close to graduating this May of 2027, I talked to my mom about moving out after my studies in ..."
+},
+{
+"id": "t3_1y8ubhn",
+"title": "Best NYC Neighbourhoods to Raise A Child?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8ubhn/best_nyc_neighbourhoods_to_raise_a_child/",
+"t": 1796124316,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "Hi, We are planning to move to NYC from Canada with our child and would love your recommendation. I know everyone is going to jump on our ..."
+},
+{
+"id": "t3_1y9hlby",
+"title": "How do you cut costs after moving to NYC?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y9hlby/how_do_you_cut_costs_after_moving_to_nyc/",
+"t": 1796124316,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "Hi all, I have just moved from Amsterdam to NYC and the prices here are absurd. Ok, true, salaries are much higher too but I am used to pay $50 ..."
+},
 {
 "id": "t3_1y9d9r9",
 "title": "Why buy in Manhattan?",
@@ -1091,14 +1182,18 @@
 },
 {
 "key": "family",
-"count": 9
+"count": 10
 },
 {
 "key": "schools",
-"count": 8
+"count": 9
 },
 {
 "key": "coop",
+"count": 2
+},
+{
+"key": "towns",
 "count": 2
 },
 {
@@ -3669,9 +3764,260 @@
 "id": "t3_1y8iwky",
 "t": 1796122513,
 "topics": []
+},
+{
+"id": "t3_1y9vx8h",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y8rnyw",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y928r4",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y8y0pz",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y8juqk",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y8leyj",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y8rwyh",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y90sd9",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y8hzhz",
+"t": 1796124316,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1y8p77d",
+"t": 1796124316,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1y8jsur",
+"t": 1796124316,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1y8fgs0",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y8ti3k",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y8kzay",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y8ofmq",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y8rojt",
+"t": 1796124316,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1y8ubhn",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y9r743",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y9hlby",
+"t": 1796124316,
+"topics": []
+},
+{
+"id": "t3_1y9erq8",
+"t": 1796124316,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1y9vx8h",
+"title": "Making friends in a new city",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y9vx8h/making_friends_in_a_new_city/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "I recently visited NYC and so many people spoke to me, men and women. I felt something there. My lease ends in December and I think I've decided on ..."
+},
+{
+"id": "t3_1y8rnyw",
+"title": "Moving in January. Bars for (mid) 30s crowd?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8rnyw/moving_in_january_bars_for_mid_30s_crowd/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "I like in general all kinds of bars (fancy bars, dive bars, jazz clubs, pubs, etc) except nightclubs. Do you have any suggestions? Edit: Thanks ..."
+},
+{
+"id": "t3_1y928r4",
+"title": "Any rat pet lovers?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y928r4/any_rat_pet_lovers/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "Giving away some rat babies! Near Crown Heights! NO SNAKE OWNERS! Would love to meet and see if I could rehome some lovable pets!"
+},
+{
+"id": "t3_1y8juqk",
+"title": "Is nyc the worst dating market for introverted homebodies?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8juqk/is_nyc_the_worst_dating_market_for_introverted/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "Native new yorker from deep outer boroughs. Decided to try dating apps, but I feel homebodies just don't exist here. Is it just that there are\u2026"
+},
+{
+"id": "t3_1y8leyj",
+"title": "Restarting my life in NYC at 28 after leaving a stable job and apartment. Any advice?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8leyj/restarting_my_life_in_nyc_at_28_after_leaving_a/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "I'm turning 28 soon and seriously considering moving back after taking a year or so break abroad. I previously lived in Queens, had a studio for\u2026"
+},
+{
+"id": "t3_1y8rwyh",
+"title": "Moving to NYC soon! Looking to make new friends and connections",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8rwyh/moving_to_nyc_soon_looking_to_make_new_friends/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm moving to New York City soon, and honestly, it's going to be a completely new chapter of my life. New city, new environment, ..."
+},
+{
+"id": "t3_1y8hzhz",
+"title": "Neighborhoods for non-drinking married couple in early 30s wanting friends?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8hzhz/neighborhoods_for_nondrinking_married_couple_in/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "We are open to all of nyc except for Staten Island haha. Income - 250k hhi Wfh situation, no kids."
+},
+{
+"id": "t3_1y8p77d",
+"title": "Best neighborhoods outside Manhattan for a single 30M with an under $4k rent?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8p77d/best_neighborhoods_outside_manhattan_for_a_single/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "- Active dating and social scene with people in their late 20s and early 30s. - Safe, walkable neighborhood with restaurants, cafes and gyms. - One- ..."
+},
+{
+"id": "t3_1y8fgs0",
+"title": "Calibrate your NYC rent expectations",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8fgs0/calibrate_your_nyc_rent_expectations/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "I made a free daily guess the rent game. I've been having fun with friends and getting competitive with our rental market knowledge and also ..."
+},
+{
+"id": "t3_1y8kzay",
+"title": "People who moved to NYC and gave up their cars, how did your life change?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8kzay/people_who_moved_to_nyc_and_gave_up_their_cars/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "I live in Astoria and having a car here would be a huge pain, for the expense and the worry and general hassle. I rent a car occasionally for trips ..."
+},
+{
+"id": "t3_1y8ofmq",
+"title": "Experience with getting survival jobs in NYC",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8ofmq/experience_with_getting_survival_jobs_in_nyc/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "I was wondering if these jobs are also ridiculously competitive and if it could also take a while to find one. To define a survival job it's the\u2026"
+},
+{
+"id": "t3_1y9r743",
+"title": "want to rent a house + yard for up to $4k, safe, great food/bar scene. Where should I look?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y9r743/relocating_from_ga_to_nyc_area_in_january_job_in/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone, I'm moving from Georgia to the New York area in January. My job will be in Long Island City, but I'd rather not live in the city."
+},
+{
+"id": "t3_1y9erq8",
+"title": "How much is valid to spend on a studio sublet?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1y9erq8/how_much_is_valid_to_spend_on_a_studio_sublet/",
+"t": 1796124316,
+"author": "",
+"lists": [],
+"snippet": "I'm moving to nyc to work fulltime and need to find a studio sublet 20-30 mins away from SoHo asap, but everything I see is crazy expensive."
+},
 {
 "id": "t3_1y9kvzg",
 "title": "$780 Riverdale Room Lease Takeover January 2027 ASAP (Repost)",
@@ -10128,151 +10474,8 @@
 "author": "",
 "lists": [],
 "snippet": "Not to mention the broken elevators, I had to go across the Harlem Bridge in 90 degree heat one time because the Yankee Stadium Subway elevator was ..."
-},
-{
-"id": "t3_1y4vkcm",
-"title": "Astoria or Sunnyside?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y4vkcm/astoria_or_sunnyside/",
-"t": 1795606276,
-"author": "",
-"lists": [],
-"snippet": "I am concerned that Sunnyside is going to be less transit friendly, and I will not have a car while I'm there. What do you all think?"
-},
-{
-"id": "t3_1y53m6o",
-"title": "Am I being irrational?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y53m6o/am_i_being_irrational/",
-"t": 1795606276,
-"author": "",
-"lists": [],
-"snippet": "London to NYC - am i jumping the gun? I moved to London from another country (think Aus, NZ, etc), and am now hitting the 18month mark here."
-},
-{
-"id": "t3_1y4vk4g",
-"title": "Friends",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y4vk4g/friends/",
-"t": 1795606276,
-"author": "",
-"lists": [],
-"snippet": "Hello! Argentino here!! I'm in nyc until 1 december, looking for someone to make activitys or clubbing/bar whatever, all activities are open."
-},
-{
-"id": "t3_1y4s7q9",
-"title": "Why do people like manhattan so much?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y4s7q9/why_do_people_like_manhattan_so_much/",
-"t": 1795606276,
-"author": "",
-"lists": [],
-"snippet": "I'm a native new yorker, born and raised, grew up in bensonhurst and sheepshead bay, atttended a CUNY, and eventually moved to downtown JC."
-},
-{
-"id": "t3_1y4x37t",
-"title": "Would it be dumb to move to NYC at 25 while keeping my job in South Jersey?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y4x37t/would_it_be_dumb_to_move_to_nyc_at_25_while/",
-"t": 1795606276,
-"author": "",
-"lists": [],
-"snippet": "Late Sunday/Monday morning: NJ Transit back to NJ, then drive to work. Monday\u2013Wednesday nights: Stay at my parents' house. Thursday after work(Can ..."
-},
-{
-"id": "t3_1y4opsv",
-"title": "Just launched an enclosed vintage inspired photobooth. Are there any businesses you think ...",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y4opsv/just_launched_an_enclosed_vintage_inspired/",
-"t": 1795606276,
-"author": "",
-"lists": [],
-"snippet": "Ipad, dslr, and prints 6x20 panoramic strips but can do 2x6 or 4x6 traditional strips. Any businesses you know that could use a booth?"
-},
-{
-"id": "t3_1y4tyj8",
-"title": "any tips on mitigating weed smell from stairwell?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4tyj8/any_tips_on_mitigating_weed_smell_from_stairwell/",
-"t": 1795604474,
-"author": "",
-"lists": [],
-"snippet": "hi all, as the title says, wondering if anyone has any tips on mitigating weed smell from entering our apartment. my partner and i moved to a new\u2026"
-},
-{
-"id": "t3_1y4xebq",
-"title": "real estate agent casually disclosed another guarantor's income \u2014 is this normal or reportable?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4xebq/real_estate_agent_casually_disclosed_another/",
-"t": 1795604474,
-"author": "",
-"lists": [],
-"snippet": "I recently agreed to be a guarantor for a family member renting a shared apartment in NYC. When I received the guarantor agreement, I noticed that ..."
-},
-{
-"id": "t3_1y4tktb",
-"title": "Looking For A NYC Real Estate Lawyer",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4tktb/looking_for_a_nyc_real_estate_lawyer/",
-"t": 1795604474,
-"author": "",
-"lists": [],
-"snippet": "The NYC Bar Legal Referral Service sets up low-cost 30-minute consults with vetted tenant attorneys. Also ask them about NY RPL 227-e (landlord's duty ..."
-},
-{
-"id": "t3_1y4sh6n",
-"title": "Massive 1Br 1BA $2400 available Jan 1st in Riverdale",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4sh6n/massive_1br_1ba_2400_available_jan_1st_in/",
-"t": 1795604474,
-"author": "",
-"lists": [],
-"snippet": "Massive one bedroom apartment available for rent $2400 available January 1st. $500 broker fee applies per listing agency. Perfect for Manhattan\u2026"
-},
-{
-"id": "t3_1y4y7o7",
-"title": "Brighton Beach, Brooklyn \u2014 The Bay (2971 Shell Rd) | Doorman, Pool, Gym, Tennis | No Fee",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4y7o7/listing_3350mo_2br2ba_brighton_beach_brooklyn_the/",
-"t": 1795604474,
-"author": "",
-"lists": [],
-"snippet": "2 Bed / 2 Bath at The Bay \u2014 2971 Shell Rd, Brighton Beach, Brooklyn, NY 11224. Exclusive brokerage listing (Nooklyn NYC LLC)."
-},
-{
-"id": "t3_1y4su3w",
-"title": "Queer couple ISO cat-friendly roommates!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4su3w/queer_couple_iso_catfriendly_roommates/",
-"t": 1795604474,
-"author": "",
-"lists": [],
-"snippet": "Myself (Jasper, 29yr old transandrogynous nonbinary person) and my partner (Chelsea, 35yr old nonbinary trans woman) are seeking roommates to\u2026"
-},
-{
-"id": "t3_1y4mil8",
-"title": "One Bed Apartment available for Sublet",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y4mil8/one_bed_apartment_available_for_sublet/",
-"t": 1795604474,
-"author": "",
-"lists": [],
-"snippet": "Looking to sublet my fully furnished 1-bedroom apartment in Downtown Brooklyn, available from December 5 to December 28. Prime Location \u2013 Jay ..."
 }
 ],
-"checked_week": 492,
-"checked_today": 66
+"checked_week": 512,
+"checked_today": 86
 }
