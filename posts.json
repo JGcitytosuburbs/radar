@@ -1,5 +1,5 @@
 {
-"checked": 1796088637,
+"checked": 1796090602,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1061,7 +1061,7 @@
 },
 {
 "key": "commute",
-"count": 13
+"count": 14
 },
 {
 "key": "family",
@@ -3568,9 +3568,91 @@
 "id": "t3_1y8t6kn",
 "t": 1796084718,
 "topics": []
+},
+{
+"id": "t3_1y9o0nc",
+"t": 1796090558,
+"topics": []
+},
+{
+"id": "t3_1y9ar9h",
+"t": 1796090558,
+"topics": []
+},
+{
+"id": "t3_1y9l9n8",
+"t": 1796090558,
+"topics": []
+},
+{
+"id": "t3_1y9gk39",
+"t": 1796090558,
+"topics": []
+},
+{
+"id": "t3_1y9p3uu",
+"t": 1796090558,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1y9o0nc",
+"title": "Verizon outage - anyone know what's going on?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9o0nc/verizon_outage_anyone_know_whats_going_on/",
+"t": 1796090558,
+"author": "",
+"lists": [],
+"snippet": "We have Fios home internet (JC Heights neighborhood) and have been offline for two days now. I get intermittent updates that service will be back\u2026"
+},
+{
+"id": "t3_1y9ar9h",
+"title": "New Years Eve Music + Art Show",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9ar9h/new_years_eve_music_art_show/",
+"t": 1796090558,
+"author": "",
+"lists": [],
+"snippet": "Tickets: https://partiful.com/e/XWZqxGVN0F8GyrMBcmcU?c=aFUu_yNe Performances by: Offworld Narcotics https://www.instagram.com/offworld.narcotics\u2026"
+},
+{
+"id": "t3_1y9l9n8",
+"title": "Did someone see the hot couple fighting at the mezzanine at JSQ path stop?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9l9n8/did_someone_see_the_hot_couple_fighting_at_the/",
+"t": 1796090558,
+"author": "",
+"lists": [],
+"snippet": "75 votes, 19 comments. They were fighting but damn were they good looking lol."
+},
+{
+"id": "t3_1y9gk39",
+"title": "Holiday tipping - large building",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9gk39/holiday_tipping_large_building/",
+"t": 1796090558,
+"author": "",
+"lists": [],
+"snippet": "How much are you all tipping at the large buildings? There are over 25 staff members ... at only $25 each thats over $600......"
+},
+{
+"id": "t3_1y9p3uu",
+"title": "I Made a Real-time Arrival API for the PATH",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9p3uu/i_made_a_realtime_arrival_api_for_the_path/",
+"t": 1796090558,
+"author": "",
+"lists": [],
+"snippet": "Recently I made a real-time (and scheduled) arrival API for the PATH trains. This API uses the same source as the RidePATH app, so the information ..."
+},
 {
 "id": "t3_1y9ctg7",
 "title": "Looking to start a local fertility support & meetup group in the Heights!",
@@ -10115,63 +10197,8 @@
 "author": "",
 "lists": [],
 "snippet": "895.4K posts. Discover videos related to Westfield Vs Cy Falls on TikTok. See more videos about Cypress Falls Vs Westfield, East Vs Honeyoye Falls ..."
-},
-{
-"id": "https://www.youtube.com/playlist?list=PLd7GVHja8T9U",
-"title": "Mansfield Summit VS. Bartlett - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/playlist?list=PLd7GVHja8T9U",
-"t": 1795556331,
-"author": "",
-"lists": [],
-"snippet": "Tap to unmute. Your browser can't play this video. Learn more. Mansfield Summit VS. Bartlett. Home. Shorts."
-},
-{
-"id": "https://www.on3.com/college/basketball/scoreboard/28773/team-stats/",
-"title": "James Madison vs William & Mary - College Basketball Team Stats - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/basketball/scoreboard/28773/team-stats/",
-"t": 1795556186,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs William & Mary."
-},
-{
-"id": "https://streameastl.live/watch-live/ncaab/ncaa-division-i-basketball-mens/james-madison-vs-charleston-southern/61227",
-"title": "James Madison vs Charleston Southern - Streameast",
-"sub": "",
-"where": "streameastl.live",
-"url": "https://streameastl.live/watch-live/ncaab/ncaa-division-i-basketball-mens/james-madison-vs-charleston-southern/61227",
-"t": 1795555932,
-"author": "",
-"lists": [],
-"snippet": "How to Watch James Madison vs Charleston Southern Live Stream. Streaming live sports has never been easier with streameast. Our platform aggregates ..."
-},
-{
-"id": "https://knup.com/sports/cbb/predictions/james-madison-vs-charleston-southern-prediction-betting-tips-11-24-2026/",
-"title": "Charleston Southern vs James Madison Prediction & Betting Tips for CBB on 11/24/2026",
-"sub": "",
-"where": "knup.com",
-"url": "https://knup.com/sports/cbb/predictions/james-madison-vs-charleston-southern-prediction-betting-tips-11-24-2026/",
-"t": 1795555365,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Charleston Southern prediction, free tips & betting odds for CBB on 11/24/2026. Knup has all your CBB predictions."
-},
-{
-"id": "https://kalshi.com/markets/kxncaawbgame/womens-college-basketball-game/kxncaawbgame-26nov24jmuwin",
-"title": "James Madison vs. Winthrop Odds & Prediction, Nov 24 | Kalshi",
-"sub": "",
-"where": "kalshi.com",
-"url": "https://kalshi.com/markets/kxncaawbgame/womens-college-basketball-game/kxncaawbgame-26nov24jmuwin",
-"t": 1795555127,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Winthrop odds for Tuesday, Nov. 24: James Madison 95%, Winthrop 5%. Live prices, spread and total on Kalshi."
 }
 ],
-"checked_week": 476,
-"checked_today": 32
+"checked_week": 481,
+"checked_today": 37
 }
