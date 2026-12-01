@@ -1,8 +1,21 @@
 {
-"checked": 1796139828,
+"checked": 1796140925,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1y9knk3",
+"title": "What are the most well known towns/cities from non-jersey resident?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9knk3/what_are_the_most_well_known_townscities_from/",
+"t": 1796140878,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "35 votes, 67 comments. I've lived in NJ my whole life so I'm always curious what towns and cities in our states are known to outsiders? Would it\u2026"
+},
 {
 "id": "t3_1y9qy89",
 "title": "How to find LOFT apartment in NYC",
@@ -1217,6 +1230,10 @@
 },
 {
 "key": "commute",
+"count": 13
+},
+{
+"key": "schools",
 "count": 12
 },
 {
@@ -1224,8 +1241,8 @@
 "count": 11
 },
 {
-"key": "schools",
-"count": 11
+"key": "towns",
+"count": 3
 },
 {
 "key": "coop",
@@ -1233,10 +1250,6 @@
 },
 {
 "key": "taxes",
-"count": 2
-},
-{
-"key": "towns",
 "count": 2
 },
 {
@@ -4056,9 +4069,346 @@
 "id": "t3_1y9kz99",
 "t": 1796139793,
 "topics": []
+},
+{
+"id": "t3_1ya58jo",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9gl6z",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9sb88",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9i7ih",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9jrln",
+"t": 1796140878,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1y9a04p",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9loc1",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9jxbv",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1ya5f4u",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9hr7c",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9m36x",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9knk3",
+"t": 1796140878,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1y9fncr",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1ya1yk2",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1ya3x56",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9aalo",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1ya24fn",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9a6hp",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1ya4wmd",
+"t": 1796140878,
+"topics": []
+},
+{
+"id": "t3_1y9kzmq",
+"t": 1796140878,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1y9yncq",
+"title": "Is most real estate \"marketing\" just paid lead matching?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1y9yncq/is_most_real_estate_marketing_just_paid_lead/",
+"t": 1796140891,
+"author": "",
+"lists": [],
+"snippet": "Most lead platforms just pass along a form fill from someone who's never heard of you. I've been doing webinars on RECODemand for a few months ..."
+},
+{
+"id": "t3_1ya5ejb",
+"title": "What is negative leverage, and what does it have to do with Blackstone pulling their ...",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1ya5ejb/what_is_negative_leverage_and_what_does_it_have/",
+"t": 1796140891,
+"author": "",
+"lists": [],
+"snippet": "Valuations got so out of control that you could see the combo of values falling enough to wipe out most real estate investors who bought in the last ..."
+},
+{
+"id": "t3_1ya58jo",
+"title": "I love how they wrote SPK as one word gotta love it",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya58jo/i_love_how_they_wrote_spk_as_one_word_gotta_love/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "In Central Jersey (the northern part, I know, it's confusing, but like Somerset/Hunterdon) where we mostly call it Pork Roll, or PEC abv in the ..."
+},
+{
+"id": "t3_1y9gl6z",
+"title": "Cat mom",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9gl6z/cat_mom/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "47 votes, 40 comments. Hi everyone, I was recently evicted and currently staying at a motel with my 2 kittens. I am low on funds until payday ..."
+},
+{
+"id": "t3_1y9sb88",
+"title": "got my first ever ticket in NJ and need help",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9sb88/got_my_first_ever_ticket_in_nj_and_need_help/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "problem is i have a provisional license and the officer gave me two tickets, one for speeding and \u201ccareless driving\u201d, both worth $172 dollars. the ..."
+},
+{
+"id": "t3_1y9i7ih",
+"title": "Nutley's 18th-century Van Riper House named to National Register",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9i7ih/nutleys_18thcentury_van_riper_house_named_to/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "A listing on the National Register will now open up the organization to grants that could lead to a full restoration."
+},
+{
+"id": "t3_1y9jrln",
+"title": "N.J. teens smoked cigars after high school football championship. Now they're under investigation.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9jrln/nj_teens_smoked_cigars_after_high_school_football/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "222 votes, 114 comments. The NJSIAA says it's waiting on the two schools to finish their own investigations. Under its rules, tobacco at a game ..."
+},
+{
+"id": "t3_1y9a04p",
+"title": "The driver who killed Johnny Gaudreau turned down 28 years \u2014 now a jury could decide his fate",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9a04p/the_driver_who_killed_johnny_gaudreau_turned_down/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "And not only was he driving drunk, but the dude admitted to drinking more beers while driving. So, drinking while intoxicated, actively drinking ..."
+},
+{
+"id": "t3_1y9loc1",
+"title": "Do I have to update license on Ez Pass?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9loc1/do_i_have_to_update_license_on_ez_pass/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "I got a new car and license plate and I keep getting billed. I am crossing the new hope bridge with the Ez Pass transporter, but I am getting ..."
+},
+{
+"id": "t3_1y9jxbv",
+"title": "11-30-2026 _ Route 4_",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9jxbv/11302026_route_4/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "Yeah see this one is an actual policy topic on which reasonable people can disagree. I'd stick to the black and white moral issues like ICE terror ..."
+},
+{
+"id": "t3_1ya5f4u",
+"title": "New Jersey lawmakers look to reform lax homeschool rules: A large crowd of Moms For ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya5f4u/new_jersey_lawmakers_look_to_reform_lax/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "Moms for Liberty is a crock and anyone associated with them or who even speaks of them in a favorable way should not be trusted with the health ..."
+},
+{
+"id": "t3_1y9hr7c",
+"title": "NJ doctor traveled to meet with '14-year-old girl' for sex in NY; told to have a seat right over there",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9hr7c/nj_doctor_traveled_to_meet_with_14yearold_girl/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "78 votes, 22 comments. Mohammad Harun Rashid, 39, of Old Bridge, was arrested on Tuesday, Nov. 24, in Orange County, according to the US ..."
+},
+{
+"id": "t3_1y9m36x",
+"title": "fix the damn bridge West Windsor!!!!!!!!!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9m36x/fix_the_damn_bridge_west_windsor/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "It's going on 2 years and the Clarksville rd bridge is still out of service!!!! I live and work in the area near the train station and my short\u2026"
+},
+{
+"id": "t3_1y9fncr",
+"title": "Visiting American Dream Sunday, there's a Giants game, what to expect?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9fncr/visiting_american_dream_sunday_theres_a_giants/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "A while back I bought tickets for the Minecraft Experience this Sunday at ADM. Didn't think about it at the time, but there's a football game the\u2026"
+},
+{
+"id": "t3_1ya1yk2",
+"title": "The 37th Governor of the great state of New Jersey, and Hudson County legend Edward I ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya1yk2/the_37th_governor_of_the_great_state_of_new/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "His parents really missed the opportunity to name him Edward Edward Edwards."
+},
+{
+"id": "t3_1ya3x56",
+"title": "Good Mexican food around Somerville, Raritan, Bridgewater, Bound Brook?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya3x56/good_mexican_food_around_somerville_raritan/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "I have a few hours to kill before meeting someone near Somerville and I've been craving Mexican food, specifically fish tacos. Any good\u2026"
+},
+{
+"id": "t3_1y9aalo",
+"title": "PSA - beware of ticks at Rutgers Gardens",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9aalo/psa_beware_of_ticks_at_rutgers_gardens/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "62 votes, 27 comments. Went there for the first time yesterday. Not sure if this is common knowledge, but this place is completely overrun by ..."
+},
+{
+"id": "t3_1ya24fn",
+"title": "Random iphone photos from the holy land pt.15",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya24fn/random_iphone_photos_from_the_holy_land_pt15/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "62 votes, 10 comments. These are some great pics! Can you tell me what's in the last pic tho? Some kinda bug? The Mothman in the wrong Point ..."
+},
+{
+"id": "t3_1y9a6hp",
+"title": "Early June or early September- which time of year has better weather ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9a6hp/early_june_or_early_september_which_time_of_year/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "Deciding when I want my wedding to be, want to make sure odds of a nice evening will be the highest. Will be on jersey shore."
+},
+{
+"id": "t3_1ya4wmd",
+"title": "New Jersey map from today",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya4wmd/new_jersey_map_from_today/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "EDIT: For anyone wondering how towns got picked: it's ranked by population first (source:geonames.org), then filtered by label collision (so highways, ..."
+},
+{
+"id": "t3_1y9kzmq",
+"title": "Middlesex rt1 e-bike usage",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1y9kzmq/middlesex_rt1_ebike_usage/",
+"t": 1796140878,
+"author": "",
+"lists": [],
+"snippet": "Was just curious, you think it's possible to commute on an e-bike on rt1? I've been looking at street legal dirt ebikes on Amazon that says they ..."
+},
 {
 "id": "t3_1ya5n58",
 "title": "ISO: Studio or 1BR lease or lease takeover asap but flexible to january 1st!",
@@ -10427,239 +10777,8 @@
 "author": "",
 "lists": [],
 "snippet": "I asked chat gpt but it is such a piece of shit so who knows if it is a good idea of average Anyone else have averages? 1 bed to 1 bed. Both are\u2026"
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-wilson-hacienda-heights/jv/12-2-2026/?c=4d514113-9ad5-4e9e-956b-39dd7b12d5cb",
-"title": "Montclair vs Wilson | Basketball | 12/02/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-wilson-hacienda-heights/jv/12-2-2026/?c=4d514113-9ad5-4e9e-956b-39dd7b12d5cb",
-"t": 1795688401,
-"author": "",
-"lists": [],
-"snippet": "The Montclair JV basketball team has an away tournament game @ Wilson (Hacienda Heights, CA) on Wednesday, December 2 @ 4:55p."
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/e2df38d0-d08c-4fc7-9bde-e6a4ee3a19af",
-"title": "Watch East Tennessee State vs Charleston Southern - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/e2df38d0-d08c-4fc7-9bde-e6a4ee3a19af",
-"t": 1795685298,
-"author": "",
-"lists": [],
-"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs Charleston Southern. On Demand. Aired Tue ..."
-},
-{
-"id": "https://www.vamoseventos.com/event/lovb-madison-vs-lovb-nebraska-7f3a79ce-8c13-496e-8129-8846fa49ba47",
-"title": "LOVB Madison vs. LOVB Nebraska (21 Dec) | Verified Tickets From $30.30 (15% OFF)",
-"sub": "",
-"where": "vamoseventos.com",
-"url": "https://www.vamoseventos.com/event/lovb-madison-vs-lovb-nebraska-7f3a79ce-8c13-496e-8129-8846fa49ba47",
-"t": 1795678163,
-"author": "",
-"lists": [],
-"snippet": "Get tickets, schedule, and venue details for LOVB Madison vs. LOVB Nebraska at Veterans Memorial Coliseum At Alliant Energy Center, 1919 Alliant ..."
-},
-{
-"id": "https://fan.hudl.com/usa/tn/spring-hill/organization/7343/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjA3MDg5ZTk2N2M5NmExODVjYTIwZjc%3D&ot=TEAM&oi=224097",
-"title": "Highlight - Watch - Summit vs Lafayette, GA \u2022 Game Recap \u2022 Nov 23, 2026 - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/tn/spring-hill/organization/7343/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjA3MDg5ZTk2N2M5NmExODVjYTIwZjc%3D&ot=TEAM&oi=224097",
-"t": 1795672955,
-"author": "",
-"lists": [],
-"snippet": "Watch - Summit vs Lafayette, GA \u2022 Game Recap \u2022 Nov 23, 2026 on - Mon, Nov 23, 2026 @ 12:30 PM. Located in Spring Hill, TN."
-},
-{
-"id": "https://www.flohockey.tv/leagues/10826743-united-states-hockey-league-ushl/videos?playing=16467774",
-"title": "United States Hockey League (USHL) - Videos - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/leagues/10826743-united-states-hockey-league-ushl/videos?playing=16467774",
-"t": 1795670409,
-"author": "",
-"lists": [],
-"snippet": "Replay: Home - 2026 Tri-City vs Fargo | Nov 25 @ 7 PM ; Replay: Away - 2026 Madison vs Chicago | Nov 25 @ 6 PM. 3:28:24 ; Replay: Home - 2026 Madison vs ..."
-},
-{
-"id": "https://sports.deseret.com/high-school/boys-basketball/game/2027-01-29/south-summit-boys-basketball-vs-gunnison-valley-boys-basketball/278330",
-"title": "South Summit vs. Gunnison Valley - Boys Basketball Game - Deseret News",
-"sub": "",
-"where": "sports.deseret.com",
-"url": "https://sports.deseret.com/high-school/boys-basketball/game/2027-01-29/south-summit-boys-basketball-vs-gunnison-valley-boys-basketball/278330",
-"t": 1795668142,
-"author": "",
-"lists": [],
-"snippet": "Scores and updates from the South Summit vs. Gunnison Valley Boys Basketball game in Utah."
-},
-{
-"id": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16467809",
-"title": "Replay: Home - 2026 Madison vs Chicago | Nov 25 @ 6 PM - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16467809",
-"t": 1795665862,
-"author": "",
-"lists": [],
-"snippet": "Watch the Home - 2026 Madison vs Chicago replay on FloHockey, where every live and on-demand game is at your fingertips."
-},
-{
-"id": "https://fueledbysports.com/cfb/series/james-madison-vs-massachusetts-football-series/home-games/?from=james-madison",
-"title": "James Madison vs Massachusetts Football Series - Home Games - Fueled by Sports",
-"sub": "",
-"where": "fueledbysports.com",
-"url": "https://fueledbysports.com/cfb/series/james-madison-vs-massachusetts-football-series/home-games/?from=james-madison",
-"t": 1795660274,
-"author": "",
-"lists": [],
-"snippet": "Explore James Madison home games in the James Madison vs Massachusetts football series, with meeting results, scores and historical head-to-head ..."
-},
-{
-"id": "https://www.ncaa.com/game/6652183",
-"title": "James Madison vs Arkansas Basketball Women Game Summary - November 25, 2026",
-"sub": "",
-"where": "ncaa.com",
-"url": "https://www.ncaa.com/game/6652183",
-"t": 1795656545,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Arkansas Basketball Women Game Summary - November 25, 2026 | NCAA.com. DI Women's Basketball."
-},
-{
-"id": "https://www.scorelab.tech/Bncbasketballleague/match/69cb3c020243a0c96120deb5",
-"title": "\u58fd\u661f\u516c\u91ab\u7642\u7528\u54c1Jr. Summit vs AMBITION | BNC Basketball League - ScoreLab",
-"sub": "",
-"where": "scorelab.tech",
-"url": "https://www.scorelab.tech/Bncbasketballleague/match/69cb3c020243a0c96120deb5",
-"t": 1795654734,
-"author": "",
-"lists": [],
-"snippet": "Live stats and analysis for \u58fd\u661f\u516c\u91ab\u7642\u7528\u54c1Jr. Summit vs AMBITION."
-},
-{
-"id": "t3_1y4wtcp",
-"title": "Got the keys! Northwest Boston Suburbs, $887k @ 6.875% 30yr",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4wtcp/got_the_keys_northwest_boston_suburbs_887k_6875/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "283 votes, 32 comments. Most exciting thing today was showing our dog his new digs!"
-},
-{
-"id": "t3_1y55nla",
-"title": "Vent",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y55nla/vent/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "After a couple months of searching I decided on a condo. All of my docs have been sent & clear last thing needed is for the condo to send ..."
-},
-{
-"id": "t3_1y57h2w",
-"title": "Buying next to an abandoned house?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y57h2w/buying_next_to_an_abandoned_house/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "I'm a young FTHB and I've been looking at a bunch of different houses with a real estate agent. Recently, I found a house that I fell in love with ..."
-},
-{
-"id": "t3_1y4h754",
-"title": "If you want to buy a property and live in the ADU and rent out the house, can you count 75 ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4h754/if_you_want_to_buy_a_property_and_live_in_the_adu/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "You need 2 years of rental income to show them to be able to count it as income. If you're buying a duplex there is already someone renting one of the ..."
-},
-{
-"id": "t3_1y4umdx",
-"title": "Are condos or mobile homes the new \"starter house?\"",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4umdx/are_condos_or_mobile_homes_the_new_starter_house/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "29 votes, 55 comments. Title is my question. My spouse and I are not actively looking to buy a home, but hopefully in the next few years once we ..."
-},
-{
-"id": "t3_1y4n4sh",
-"title": "When will you be able timo buy a house",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4n4sh/when_will_you_be_able_timo_buy_a_house/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "Year = Year of the highest fertility rate after 1936\\ + Life expectancy today* \\*to match with boomer era and also people born before 1936 are\u2026"
-},
-{
-"id": "t3_1y4x227",
-"title": "Three entrances, one first-house budget, trying not to buy three cameras",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4x227/three_entrances_one_firsthouse_budget_trying_not/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "The yard diagram I inherited: front door path, side gate on the driveway, and a pedestrian gate at the fence, all leading to the same house, ..."
-},
-{
-"id": "t3_1y4jhgv",
-"title": "Finally got the keys! Texas, 274k, 7.1%.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4jhgv/finally_got_the_keys_texas_274k_71/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "I'm in Dallas prob and my property taxes are $6k. I would imagine this would be around 4k. I have some industrial properties in this area so ..."
-},
-{
-"id": "t3_1y4xmia",
-"title": "We did it!!! Idaho, 354k, 5.5%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y4xmia/we_did_it_idaho_354k_55/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "Worth every penny. He's also been to the Oregon beach, Montana (Glacier national park) and Utah. Next Colorado and then Florida."
-},
-{
-"id": "t3_1y5a3ri",
-"title": "I'm creating a spreadsheet with a bunch of info about difference homebuyer assistance ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y5a3ri/im_creating_a_spreadsheet_with_a_bunch_of_info/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "Lists like this exist, but I haven't found anything super comprehensive and laid out in spreadsheet form so it's easy to see minimum credit score ..."
-},
-{
-"id": "t3_1y5l4xq",
-"title": "We did it! Texas $280k at 6.6%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y5l4xq/we_did_it_texas_280k_at_66/",
-"t": 1795654088,
-"author": "",
-"lists": [],
-"snippet": "160 votes, 18 comments. Finally we did it! And the best part is\u2026 we already live here! After learning, absorbing all we could about home buying ..."
 }
 ],
-"checked_week": 539,
-"checked_today": 134
+"checked_week": 559,
+"checked_today": 154
 }
