@@ -1,5 +1,5 @@
 {
-"checked": 1796090602,
+"checked": 1796092868,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1069,7 +1069,7 @@
 },
 {
 "key": "schools",
-"count": 8
+"count": 7
 },
 {
 "key": "coop",
@@ -1085,13 +1085,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y3jj0r",
-"t": 1795485832,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1y3r80f",
 "t": 1795496802,
@@ -10199,6 +10192,6 @@
 "snippet": "895.4K posts. Discover videos related to Westfield Vs Cy Falls on TikTok. See more videos about Cypress Falls Vs Westfield, East Vs Honeyoye Falls ..."
 }
 ],
-"checked_week": 481,
-"checked_today": 37
+"checked_week": 480,
+"checked_today": 36
 }
