@@ -1,5 +1,5 @@
 {
-"checked": 1796109511,
+"checked": 1796110411,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -3611,9 +3611,25 @@
 "id": "t3_1y9mz35",
 "t": 1796106763,
 "topics": []
+},
+{
+"id": "t3_1y9r2to",
+"t": 1796110368,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1y9r2to",
+"title": "Wow\u2026 what has society become these days lol",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9r2to/wow_what_has_society_become_these_days_lol/",
+"t": 1796110368,
+"author": "",
+"lists": [],
+"snippet": "I don't get it. Looks like someone threatened their firm's CEO and the police are responding to it. I think that's the right response?"
+},
 {
 "id": "t3_1y9qeep",
 "title": "Toki replaced Gemini",
@@ -10202,19 +10218,8 @@
 "author": "",
 "lists": [],
 "snippet": "Chatham vs Dickinson prediction from our D3 College Basketball simulation model. View projected spread, win probability, and total, or run custom ..."
-},
-{
-"id": "https://www.tiktok.com/@rosalesfilms/video/7711824057691295006",
-"title": "Editing time Madison vs La Jolla season opener #football #footy #socce... | TikTok",
-"sub": "",
-"where": "tiktok.com",
-"url": "https://www.tiktok.com/@rosalesfilms/video/7711824057691295006",
-"t": 1795569066,
-"author": "",
-"lists": [],
-"snippet": "TikTok video from rosalesfilms (@rosalesfilms): \u201cEditing time Madison vs La Jolla season opener #football #footy #soccertiktok #editing\u201d."
 }
 ],
-"checked_week": 485,
-"checked_today": 42
+"checked_week": 486,
+"checked_today": 43
 }
