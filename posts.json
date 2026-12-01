@@ -1,5 +1,5 @@
 {
-"checked": 1796144533,
+"checked": 1796145443,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1252,7 +1252,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 18
+"count": 19
 },
 {
 "key": "commute",
@@ -4340,9 +4340,59 @@
 "id": "t3_1ya5a5c",
 "t": 1796144490,
 "topics": []
+},
+{
+"id": "t3_1y9ja3d",
+"t": 1796145408,
+"topics": []
+},
+{
+"id": "t3_1y9dlfc",
+"t": 1796145408,
+"topics": []
+},
+{
+"id": "t3_1y9hoqu",
+"t": 1796145408,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1y9ja3d",
+"title": "1 bed available on w131st!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9ja3d/1_bed_available_on_w131st/",
+"t": 1796145408,
+"author": "",
+"lists": [],
+"snippet": "4th floor in elevator building, laundry in the basement, ASAP move-in, 12-month lease. $2595."
+},
+{
+"id": "t3_1y9dlfc",
+"title": "East Harlem 411 E 118th street. Is this area safe?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9dlfc/east_harlem_411_e_118th_street_is_this_area_safe/",
+"t": 1796145408,
+"author": "",
+"lists": [],
+"snippet": "A student looking to rent near here and wondering if this is a bad area to live in. Would love to hear any insights. Thank you."
+},
+{
+"id": "t3_1y9hoqu",
+"title": "ISO Roommate: 26M, January 2027 Start (2-3k Budget)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9hoqu/iso_roommate_26m_january_2027_start_23k_budget/",
+"t": 1796145408,
+"author": "",
+"lists": [],
+"snippet": "Hello all! I'm a 26-year-old male who works in the Film+TV industry, and I'm seeking a roommate to share a place. I've lived in the city for the ..."
+},
 {
 "id": "t3_1ya55n4",
 "title": "Councilman Ephros's response to street safety enforcement & infrastructure in the Heights",
@@ -5057,6 +5107,17 @@
 "author": "",
 "lists": [],
 "snippet": "Looks like they were using the row of houses between the old St Peter and Paul Church and the corner playground. Hogging up the bus stop for kids."
+},
+{
+"id": "https://www.si.com/high-school/stats/california/softball/games/7093664-madison-vs-christian",
+"title": "Madison vs Christian Softball - Feb 24, 2027 - High School On SI - Sports Illustrated",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/california/softball/games/7093664-madison-vs-christian",
+"t": 1796139669,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Christian California game on Feb 24, 2027."
 },
 {
 "id": "https://www.myradiolink.com/2026/12/01/local-sports-schedule-tuesday-december-1-2026/",
@@ -10898,52 +10959,8 @@
 "author": "",
 "lists": [],
 "snippet": "Their ghost cities aren't built in existing cities - they're built in mostly empty places - whichis why ppl don't want to live there."
-},
-{
-"id": "t3_1y5f8wq",
-"title": "Furnished 2BR2BA with River Views on Roosevelt Island | Jan\u2013July 31 | $5300/mo",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y5f8wq/furnished_2br2ba_with_river_views_on_roosevelt/",
-"t": 1795740324,
-"author": "",
-"lists": [],
-"snippet": "Second year living in this room yet graduated. Looking for someone to take over my fully furnished 2BR/2BA at Manhattan Park on Roosevelt Island\u2026"
-},
-{
-"id": "t3_1y5rlpw",
-"title": "Moving to NYC looking for Queer Freindly Sublet Near Morningside",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y5rlpw/moving_to_nyc_looking_for_queer_freindly_sublet/",
-"t": 1795740324,
-"author": "",
-"lists": [],
-"snippet": "I'm a transgender woman 21, moving from Saint Louis Missouri because I was amitted to Columbia GS. I am looking for other queer or trans people\u2026"
-},
-{
-"id": "t3_1y5dner",
-"title": "Downtown Brooklyn, 1 Bed / 1 Bath \u2013 [Entire Apartment] [Fully Furnished]",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y5dner/downtown_brooklyn_1_bed_1_bath_entire_apartment/",
-"t": 1795740324,
-"author": "",
-"lists": [],
-"snippet": "Move in: December 23, 2026 Move out: January 23, 2027 Rent: $4200/month Security deposit: $3700 (refundable) Utilities: Included Features: Fully\u2026"
-},
-{
-"id": "t3_1y5a2cs",
-"title": "$3000 1 Bedroom Apt in Upper East Side",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y5a2cs/3000_1_bedroom_apt_in_upper_east_side/",
-"t": 1795740324,
-"author": "",
-"lists": [],
-"snippet": "We are subletting our large spacious 1 bedroom apartment in the Upper East Side from December 1st to mid-February ( move out date flexible to end ..."
 }
 ],
-"checked_week": 586,
-"checked_today": 178
+"checked_week": 589,
+"checked_today": 181
 }
