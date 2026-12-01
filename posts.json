@@ -1,5 +1,5 @@
 {
-"checked": 1796141827,
+"checked": 1796142727,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -4205,9 +4205,68 @@
 "id": "t3_1ya60l9",
 "t": 1796141785,
 "topics": []
+},
+{
+"id": "t3_1ya6ouz",
+"t": 1796142692,
+"topics": []
+},
+{
+"id": "t3_1y9oc23",
+"t": 1796142692,
+"topics": []
+},
+{
+"id": "t3_1y9s24c",
+"t": 1796142692,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ya6ouz",
+"title": "Sublet to private room + bath in BK",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ya6ouz/sublet_to_private_room_bath_in_bk/",
+"t": 1796142692,
+"author": "",
+"lists": [],
+"snippet": "3 bed apt in Crown Heights, in-unit washer/dryer and dishwasher, furnished with queen-sized bed and desk, 5-min walk from the 2, 3, and 5 train."
+},
+{
+"id": "t3_1y9oc23",
+"title": "Heating issues",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9oc23/heating_issues/",
+"t": 1796142692,
+"author": "",
+"lists": [],
+"snippet": "Anyone dealing with their radiator not coming on? My apartment is freezing. I emailed my landlord and he told me to be patient."
+},
+{
+"id": "t3_1y9s24c",
+"title": "Bright private room in new 2025 building, 5 min to F train | Jamaica, Queens | Feb 1",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1y9s24c/1700_bright_private_room_in_new_2025_building_5/",
+"t": 1796142692,
+"author": "",
+"lists": [],
+"snippet": "Bright private room in a new 2BR, 5 min to the F train (Feb 1 \u2013 Jun 30) I'm subletting my private bedroom in a 2-bedroom, 1-bathroom apartment at\u2026"
+},
+{
+"id": "t3_1ya5pw6",
+"title": "We did it! Michigan 399k 5.875%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya5pw6/we_did_it_michigan_399k_5875/",
+"t": 1796142690,
+"author": "",
+"lists": [],
+"snippet": "Pizza Hut and fries on the island before a single piece of furniture is moved in is pretty much the official closing day uniform."
+},
 {
 "id": "t3_1y9ma2a",
 "title": "ICE in Bayonne this morning (11/30/26)",
@@ -10763,52 +10822,8 @@
 "author": "",
 "lists": [],
 "snippet": "Box score and stats for James Madison vs. Hofstra, women's college lacrosse, Mar 17, 2027."
-},
-{
-"id": "https://www.insidelacrosse.com/ncaa/game/20387367-7b64-4a88-897f-c8bdea8c38b7",
-"title": "James Madison vs. Virginia Tech, Women's Lacrosse, Feb 10, 2027",
-"sub": "",
-"where": "insidelacrosse.com",
-"url": "https://www.insidelacrosse.com/ncaa/game/20387367-7b64-4a88-897f-c8bdea8c38b7",
-"t": 1795711277,
-"author": "",
-"lists": [],
-"snippet": "Box score and stats for James Madison vs. Virginia Tech, women's college lacrosse, Feb 10, 2027."
-},
-{
-"id": "https://www.secsports.com/scores/33334/live",
-"title": "James Madison vs. Arkansas Nov 25, 2026 - Live Scores - Southeastern Conference",
-"sub": "",
-"where": "secsports.com",
-"url": "https://www.secsports.com/scores/33334/live",
-"t": 1795701846,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Arkansas Nov 25, 2026 - Live Scores - Southeastern Conference ; 1*, Maddie Leach, 3, 1-2, 50.0% ; 11*, Bree Robinson, 20, 8-26, 30.8% ..."
-},
-{
-"id": "https://www.secsports.com/boxscore/33334",
-"title": "James Madison vs. Arkansas Nov 25, 2026 - Game Summary - Southeastern Conference",
-"sub": "",
-"where": "secsports.com",
-"url": "https://www.secsports.com/boxscore/33334",
-"t": 1795700074,
-"author": "",
-"lists": [],
-"snippet": "Women's Basketball: James Madison vs Arkansas, 11/25/2026 ; James Madison, 15, 10, 18, 24 ; Arkansas, 18, 21, 24, 12 ..."
-},
-{
-"id": "https://projectsummit.app/compare",
-"title": "Summit comparisons",
-"sub": "",
-"where": "projectsummit.app",
-"url": "https://projectsummit.app/compare",
-"t": 1795698560,
-"author": "",
-"lists": [],
-"snippet": "AI or rules engineSeveral apps call themselves an AI cycling coach; in Summit, with Elite, a rules engine decides. \u00b7 7 adaptive platforms \u00b7 Summit vs ..."
 }
 ],
-"checked_week": 562,
+"checked_week": 565,
 "checked_today": 157
 }
