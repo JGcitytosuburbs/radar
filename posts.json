@@ -1,5 +1,5 @@
 {
-"checked": 1796105900,
+"checked": 1796106805,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -3596,9 +3596,57 @@
 "id": "t3_1y9re1n",
 "t": 1796097253,
 "topics": []
+},
+{
+"id": "t3_1y9qeep",
+"t": 1796106763,
+"topics": []
+},
+{
+"id": "t3_1y9otm2",
+"t": 1796106763,
+"topics": []
+},
+{
+"id": "t3_1y9mz35",
+"t": 1796106763,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1y9qeep",
+"title": "Toki replaced Gemini",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9qeep/toki_replaced_gemini/",
+"t": 1796106763,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know why Gemini was replaced by Toki? Upvote 0. Downvote 1 Go to comments. Share. Comments Section."
+},
+{
+"id": "t3_1y9otm2",
+"title": "Cobbler downtown JC?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9otm2/cobbler_downtown_jc/",
+"t": 1796106763,
+"author": "",
+"lists": [],
+"snippet": "Following but avoid Bob's Shoe Repair! Brought suede shoes with a stain and asked them to remove/clean stain and a leather bag for same."
+},
+{
+"id": "t3_1y9mz35",
+"title": "$50 Dental Cleaning, Exam & X-rays \u2013 Jersey City, NJ",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9mz35/50_dental_cleaning_exam_xrays_jersey_city_nj/",
+"t": 1796106763,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm a dental hygiene student at Eastern International College, currently accepting new patients. Whether you haven't had a cleaning ..."
+},
 {
 "id": "t3_1y9gghz",
 "title": "Do you dumpsterdive in JC?",
@@ -10165,41 +10213,8 @@
 "author": "",
 "lists": [],
 "snippet": "TikTok video from rosalesfilms (@rosalesfilms): \u201cEditing time Madison vs La Jolla season opener #football #footy #soccertiktok #editing\u201d."
-},
-{
-"id": "https://knup.com/sports/cfb/predictions/james-madison-vs-coastal-carolina-prediction-betting-tips-week-13-11-28-2026/",
-"title": "James Madison vs Coastal Carolina Prediction & Betting Tips for Week 13 on 11/28/2026",
-"sub": "",
-"where": "knup.com",
-"url": "https://knup.com/sports/cfb/predictions/james-madison-vs-coastal-carolina-prediction-betting-tips-week-13-11-28-2026/",
-"t": 1795567968,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Coastal Carolina prediction, free tips & betting odds for Week 13 on 11/28/2026. Knup Sports has all your CFB predictions."
-},
-{
-"id": "https://www.coacht.com/tennessee/inside/game.cfm?eventid=911079",
-"title": "Summit vs. Cannon County (Nov. 24, 2026) :: CoachT.com Tennessee High School Sports",
-"sub": "",
-"where": "coacht.com",
-"url": "https://www.coacht.com/tennessee/inside/game.cfm?eventid=911079",
-"t": 1795565068,
-"author": "",
-"lists": [],
-"snippet": "Girls' Basketball \u00b7 November 24, 2026. Summit vs. Cannon County. Game Photos. Live Coverage. Sign in to add audio/video links. Previous Meetings ..."
-},
-{
-"id": "t3_1y4s5nf",
-"title": "PABT buses - 11/24",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y4s5nf/pabt_buses_1124/",
-"t": 1795563725,
-"author": "",
-"lists": [],
-"snippet": "according to the NJ transit app, buses are subject to an up to 60 minute delay due to heavy volume on 495. did overhear one of the nj transit ..."
 }
 ],
-"checked_week": 482,
-"checked_today": 39
+"checked_week": 485,
+"checked_today": 42
 }
