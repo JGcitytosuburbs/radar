@@ -1,5 +1,5 @@
 {
-"checked": 1796143630,
+"checked": 1796144533,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -4325,9 +4325,57 @@
 "id": "t3_1y9mymx",
 "t": 1796143585,
 "topics": []
+},
+{
+"id": "t3_1ya55n4",
+"t": 1796144490,
+"topics": []
+},
+{
+"id": "t3_1ya4yow",
+"t": 1796144490,
+"topics": []
+},
+{
+"id": "t3_1ya5a5c",
+"t": 1796144490,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ya55n4",
+"title": "Councilman Ephros's response to street safety enforcement & infrastructure in the Heights",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ya55n4/councilman_ephross_response_to_street_safety/",
+"t": 1796144490,
+"author": "",
+"lists": [],
+"snippet": "I reached out to Ward D Councilman Jake Ephros regarding street safety/parking enforcement and infrastructure at the corners of Sherman Pl/Summit ..."
+},
+{
+"id": "t3_1ya4yow",
+"title": "Toured 485 Marin and the leasing agent clearly did not want to be there",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ya4yow/toured_485_marin_and_the_leasing_agent_clearly/",
+"t": 1796144490,
+"author": "",
+"lists": [],
+"snippet": "Genuinely kind of fuming, so bear with me. Went to tour 485 Marin the other day. I booked the appointment ahead of time, showed up on time, ..."
+},
+{
+"id": "t3_1ya5a5c",
+"title": "Friendly face looking for part-time waiter work in Jersey City \ud83c\udf7d\ufe0f",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ya5a5c/friendly_face_looking_for_parttime_waiter_work_in/",
+"t": 1796144490,
+"author": "",
+"lists": [],
+"snippet": "Hey JC! Bit of a long shot, but this sub always comes through. I'm looking for part-time waiter/server work anywhere around Jersey City ..."
+},
 {
 "id": "t3_1y9e0q5",
 "title": "30M Looking to make new friends and explore the city together!",
@@ -10894,41 +10942,8 @@
 "author": "",
 "lists": [],
 "snippet": "We are subletting our large spacious 1 bedroom apartment in the Upper East Side from December 1st to mid-February ( move out date flexible to end ..."
-},
-{
-"id": "t3_1y5pifi",
-"title": "[Listing] Washington Heights, Studio / 1 Bath - [Entire Apartment] [Fully Furnished ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y5pifi/listing_washington_heights_studio_1_bath_entire/",
-"t": 1795740324,
-"author": "",
-"lists": [],
-"snippet": "Separate, fully equipped kitchen with a gas stove, oven, refrigerator, and microwave. Private bathroom with a bathtub and window. Furnished living and ..."
-},
-{
-"id": "t3_1y5qmzj",
-"title": "East New York / Brooklyn \u2014 Private Mini Space ($1,800/mo)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y5qmzj/east_new_york_brooklyn_private_mini_space_1800mo/",
-"t": 1795740324,
-"author": "",
-"lists": [],
-"snippet": "Title: [Brooklyn - East New York / Lindenwood] Private mini unit w/ private bath & entrance \u2014 $1800/mo (utilities included) Rent: $1800/month ..."
-},
-{
-"id": "t3_1y5jv61",
-"title": "2BD 1 BA Crown Heights Lease Takeover with massive private backyard $3400",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y5jv61/2bd_1_ba_crown_heights_lease_takeover_with/",
-"t": 1795740324,
-"author": "",
-"lists": [],
-"snippet": "Hi all I am relocating out of state and am looking for someone to take over my lease. This is a 2 bedroom 1 bath apartment with two equal size ..."
 }
 ],
-"checked_week": 583,
-"checked_today": 175
+"checked_week": 586,
+"checked_today": 178
 }
