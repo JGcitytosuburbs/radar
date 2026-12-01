@@ -1,5 +1,5 @@
 {
-"checked": 1796150274,
+"checked": 1796150964,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1555,11 +1555,6 @@
 "topics": [
 "family"
 ]
-},
-{
-"id": "https://watch.bigstatesports.com/programs/live-a_fjzoysh8c?category_id=298707",
-"t": 1795545769,
-"topics": []
 },
 {
 "id": "https://www.maxpreps.com/in/basketball/girls/game/morristown-vs-triton-central-fairland/11-25-2026/?c=9d49ba9b-ee54-42cf-8c35-eb95f2e64746",
@@ -4455,9 +4450,73 @@
 "id": "t3_1ya5mgn",
 "t": 1796150227,
 "topics": []
+},
+{
+"id": "t3_1ya6hc8",
+"t": 1796150918,
+"topics": []
+},
+{
+"id": "t3_1ya9xr5",
+"t": 1796150918,
+"topics": []
+},
+{
+"id": "t3_1ya61ll",
+"t": 1796150922,
+"topics": []
+},
+{
+"id": "t3_1ya743y",
+"t": 1796150922,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ya61ll",
+"title": "r/jerseycity on Reddit: Crossing guard at Spruce & JFK in the Heights just lost his mom. Let's ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ya61ll/crossing_guard_at_spruce_jfk_in_the_heights_just/",
+"t": 1796150922,
+"author": "",
+"lists": [],
+"snippet": "GoFundMe: https://www.gofundme.com/f/neddie-mattie-funeral-and-burial-fund If you live in the Heights, there's a good chance you know Fabian."
+},
+{
+"id": "t3_1ya743y",
+"title": "Best way to donate CDs and DVDs",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ya743y/best_way_to_donate_cds_and_dvds/",
+"t": 1796150922,
+"author": "",
+"lists": [],
+"snippet": "Pick up preferred. 100s of CDs mostly folk, rock from 70s-80s, and independent artists. Few dozen DVDs, a lot of box sets (West Wing, SNL, ..."
+},
+{
+"id": "t3_1ya6hc8",
+"title": "PSEG knocked on my door at 7:15 AM",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya6hc8/pseg_knocked_on_my_door_at_715_am/",
+"t": 1796150918,
+"author": "",
+"lists": [],
+"snippet": "Workers knocked for a good 3 full mins at 7:15 in the morning, waking me and my pregnant wife up. When I left 40 mins later for work one of the\u2026"
+},
+{
+"id": "t3_1ya9xr5",
+"title": "Food recommendations in Plainsboro, NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya9xr5/food_recommendations_in_plainsboro_nj/",
+"t": 1796150918,
+"author": "",
+"lists": [],
+"snippet": "I moved to Plainsboro, NJ recently. I'm from Philly so I am only sort of familiar with this area. I'm used to good food. Any good Italian\u2026"
+},
 {
 "id": "t3_1ya8dz9",
 "title": "Chimney Question",
@@ -11013,52 +11072,8 @@
 "author": "",
 "lists": [],
 "snippet": "I'm looking for recommendations for my 73-year-old mother, who has mild cognitive impairment (suspected early-stage Alzheimer's), anxiety, ..."
-},
-{
-"id": "t3_1y60f0s",
-"title": "r/newjersey - Updated Thanksgiving morning weather forecast for this powerful NJ storm",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y60f0s/updated_thanksgiving_morning_weather_forecast_for/",
-"t": 1795741215,
-"author": "",
-"lists": [],
-"snippet": "If you're headed to Thanksgiving dinner at the Jersey Shore, the tide could decide when you get there and when you get home."
-},
-{
-"id": "t3_1y6cco7",
-"title": "Commodore Bary bridge to be closed",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y6cco7/commodore_bary_bridge_to_be_closed/",
-"t": 1795741215,
-"author": "",
-"lists": [],
-"snippet": "A vehicle drives through a damaged section of a bridge, with the roof structure severely compromised and debris visible."
-},
-{
-"id": "t3_1y65wdm",
-"title": "r/newjersey on Reddit: I've been invited to a thanksgiving dinner in asbury park - I live about ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y65wdm/ive_been_invited_to_a_thanksgiving_dinner_in/",
-"t": 1795741215,
-"author": "",
-"lists": [],
-"snippet": "Might want to find out if they still have power. My sister lives in AP, but came over last night to avoid traveling today and has been getting ..."
-},
-{
-"id": "t3_1y645r8",
-"title": "What happened to the quality of diner food?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y645r8/what_happened_to_the_quality_of_diner_food/",
-"t": 1795741215,
-"author": "",
-"lists": [],
-"snippet": "49 votes, 131 comments. Going to high school in Jersey, we grew up eating at diners in the 2000's? Now I'm back living in North Jersey I finally ..."
 }
 ],
-"checked_week": 602,
-"checked_today": 195
+"checked_week": 605,
+"checked_today": 199
 }
