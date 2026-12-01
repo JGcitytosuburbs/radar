@@ -1,5 +1,5 @@
 {
-"checked": 1796132485,
+"checked": 1796133916,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1186,7 +1186,7 @@
 },
 {
 "key": "schools",
-"count": 9
+"count": 10
 },
 {
 "key": "coop",
@@ -3862,9 +3862,67 @@
 "id": "t3_1y9erq8",
 "t": 1796124316,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/field-hockey-all-group-1-teams-2026.html",
+"t": 1796133198,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/12-7-2026/?c=38b76ae6-b7eb-467a-bd57-a6fa03bdf134",
+"t": 1796124181,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/jv/12-7-2026/?c=ce3a4a27-4d78-4b51-b71b-1250acd628cf",
+"t": 1796124181,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/oh/cortland/maplewood-rockets/basketball/girls/media/videos/?videoid=a96ff30b-3169-4ece-a001-4d3ec4a332ab",
+"t": 1796124179,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/northwest-jersey-athletic-conference-field-hockey-season-in-review-for-2026.html",
+"t": 1796122088,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/charter-oak-covina-vs-montclair/jv/12-3-2026/?c=8f274c9e-efe3-4439-9931-aead26c7803c",
+"t": 1796120676,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/girls/game/charter-oak-covina-vs-montclair/12-3-2026/?c=322a0cbb-c8e6-4a77-abc6-06e5886a3017",
+"t": 1796120676,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/depaul-catholic-wayne-vs-montclair/freshman/12-7-2026/?c=f709d0d4-d687-46d6-b9bf-3e2ad413f064",
+"t": 1796116714,
+"topics": []
+},
+{
+"id": "https://kewaneevoice.com/kewanee-voice-sports-report-for-nov-30/?print=print",
+"t": 1796116177,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/field-hockey-all-group-1-teams-2026.html",
+"title": "Field Hockey: All-Group 1 Teams, 2026 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/field-hockey-all-group-1-teams-2026.html",
+"t": 1796133198,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 01, 2026, 5:49 a.m.. Field Hockey: NJSIAA Group 1 State Final - Madison vs. West Deptford, November Mia Morrell (10) of West ..."
+},
 {
 "id": "t3_1ya2cm2",
 "title": "We did it! Budapest 228k 3%",
@@ -3897,6 +3955,28 @@
 "author": "",
 "lists": [],
 "snippet": "r/FirstTimeHomeBuyer: Buying your first home can be exciting, confusing, and everything in between - and you don't have to go through it alone."
+},
+{
+"id": "https://www.si.com/high-school/stats/massachusetts/boys-volleyball/games/7094232-westfield-vs-west-springfield",
+"title": "Westfield vs West Springfield Boys Volleyball - Apr 5, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/massachusetts/boys-volleyball/games/7094232-westfield-vs-west-springfield",
+"t": 1796128847,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Westfield vs West Springfield Massachusetts game on Apr 5, 2027."
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/summit-fontana-vs-vista-murrieta/12-3-2026/?c=7e35a5fa-2b34-4997-bc0e-82d03afdde0a",
+"title": "Summit vs Vista Murrieta | Basketball | 12/03/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/summit-fontana-vs-vista-murrieta/12-3-2026/?c=7e35a5fa-2b34-4997-bc0e-82d03afdde0a",
+"t": 1796126661,
+"author": "",
+"lists": [],
+"snippet": "The Summit varsity basketball team has a neutral tournament game vs. Vista Murrieta (Murrieta, CA) on Thursday, December 3 @ 6p."
 },
 {
 "id": "t3_1y9vx8h",
@@ -4040,6 +4120,72 @@
 "author": "",
 "lists": [],
 "snippet": "I'm moving to nyc to work fulltime and need to find a studio sublet 20-30 mins away from SoHo asap, but everything I see is crazy expensive."
+},
+{
+"id": "https://www.maxpreps.com/nc/basketball/girls/game/madison-marshall-vs-mountain-heritage-burnsville/jv/12-7-2026/?c=9798f06b-bd4b-4d8d-9490-cae7292868ca",
+"title": "Madison vs Mountain Heritage | Basketball | 12/07/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nc/basketball/girls/game/madison-marshall-vs-mountain-heritage-burnsville/jv/12-7-2026/?c=9798f06b-bd4b-4d8d-9490-cae7292868ca",
+"t": 1796124191,
+"author": "",
+"lists": [],
+"snippet": "The Madison JV basketball team has an away conference game @ Mountain Heritage (Burnsville, NC) on Monday, December 7 @ 4p."
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/12-7-2026/?c=38b76ae6-b7eb-467a-bd57-a6fa03bdf134",
+"title": "Maplewood vs Cardinal | Basketball | 12/07/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/12-7-2026/?c=38b76ae6-b7eb-467a-bd57-a6fa03bdf134",
+"t": 1796124181,
+"author": "",
+"lists": [],
+"snippet": "The Maplewood varsity basketball team has an away non-conference game @ Cardinal (Middlefield, OH) on Monday, December 7 @ 7p."
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/jv/12-7-2026/?c=ce3a4a27-4d78-4b51-b71b-1250acd628cf",
+"title": "Maplewood vs Cardinal | Basketball | 12/07/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/jv/12-7-2026/?c=ce3a4a27-4d78-4b51-b71b-1250acd628cf",
+"t": 1796124181,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Maplewood (Cortland, OH) vs Cardinal (Middlefield, OH) Non-Conference Basketball Game on Mon, ..."
+},
+{
+"id": "https://www.maxpreps.com/oh/cortland/maplewood-rockets/basketball/girls/media/videos/?videoid=a96ff30b-3169-4ece-a001-4d3ec4a332ab",
+"title": "Videos - Maplewood Rockets (Cortland, OH) Girls Basketball - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/oh/cortland/maplewood-rockets/basketball/girls/media/videos/?videoid=a96ff30b-3169-4ece-a001-4d3ec4a332ab",
+"t": 1796124179,
+"author": "",
+"lists": [],
+"snippet": "2024-25. (2 Videos). 3:18. Maplewood vs Howland Girls Var... Jan 31, 2025. 0.8k Views. 2:45. Maplewood Girls Varsity Basket... Jan 31, 2025."
+},
+{
+"id": "https://www.maxpreps.com/mi/basketball/game/madison-madison-heights-vs-royal-oak/jv/12-2-2026/?c=c9729261-74e8-4fdb-9812-a4c3ccf32dca",
+"title": "Madison vs Royal Oak | Basketball | 12/02/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/mi/basketball/game/madison-madison-heights-vs-royal-oak/jv/12-2-2026/?c=c9729261-74e8-4fdb-9812-a4c3ccf32dca",
+"t": 1796123475,
+"author": "",
+"lists": [],
+"snippet": "The Madison JV basketball team has an away non-conference game @ Royal Oak (MI) on Wednesday, December 2 @ 5:30p."
+},
+{
+"id": "https://www.nfhsnetwork.com/events/royal-oak-high-school-royal-oak-mi/game4cb95045a?maxpreps=maxpreps&utm_campaign=school-home&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
+"title": "Royal Oak vs Madison - Boys Junior Varsity Basketball 12/02/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/royal-oak-high-school-royal-oak-mi/game4cb95045a?maxpreps=maxpreps&utm_campaign=school-home&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
+"t": 1796123314,
+"author": "",
+"lists": [],
+"snippet": "Madison vs Royal Oak. Wed, Dec 2, 2026 \u00b7 5:30 PM EST. Royal Oak, MI. Unlock this matchup, plus every game from your favorite teams all season. Watch ..."
 },
 {
 "id": "t3_1y9kvzg",
@@ -4251,6 +4397,28 @@
 "snippet": "Lease Takeover for Prime Bushwick Duplex Apartment! 2 bed, 1.5 bath unit off Central Ave (M train) and Kosciusko St (J train)."
 },
 {
+"id": "https://www.nfhsnetwork.com/highlights/hlt21b8f2f620",
+"title": "Team Highlights: Varsity Girls Basketball Westfield High School vs. Riverside High School",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlt21b8f2f620",
+"t": 1796122208,
+"author": "",
+"lists": [],
+"snippet": "Westfield vs. Riverside. TEAM HIGHLIGHTS. Varsity Girls Basketball. Nov 30, 2026 | 3:45 PM PST | Leesburg, VA. Explore More. Basketball Riverside High ..."
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/northwest-jersey-athletic-conference-field-hockey-season-in-review-for-2026.html",
+"title": "Northwest Jersey Athletic Conference field hockey season in review for 2026 - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/northwest-jersey-athletic-conference-field-hockey-season-in-review-for-2026.html",
+"t": 1796122088,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs. Madison in the Morris County high school field hockey final on Tuesday night in Boonton. 10/27/2026. Set as Google Preferred Source."
+},
+{
 "id": "t3_1y9vb0p",
 "title": "Yahtzee, Anyone?",
 "sub": "jerseycity",
@@ -4271,6 +4439,28 @@
 "author": "",
 "lists": [],
 "snippet": "In other states it's just a simple background check. In NJ you have to make a whole seperate gun ID along with guns and ammo being incredibly\u2026"
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/charter-oak-covina-vs-montclair/jv/12-3-2026/?c=8f274c9e-efe3-4439-9931-aead26c7803c",
+"title": "Montclair vs Charter Oak | Basketball | 12/03/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/charter-oak-covina-vs-montclair/jv/12-3-2026/?c=8f274c9e-efe3-4439-9931-aead26c7803c",
+"t": 1796120676,
+"author": "",
+"lists": [],
+"snippet": "The Montclair JV basketball team has an away tournament game @ Charter Oak (Covina, CA) on Thursday, December 3 @ 7:45p."
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/girls/game/charter-oak-covina-vs-montclair/12-3-2026/?c=322a0cbb-c8e6-4a77-abc6-06e5886a3017",
+"title": "Montclair vs Charter Oak | Basketball | 12/03/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/girls/game/charter-oak-covina-vs-montclair/12-3-2026/?c=322a0cbb-c8e6-4a77-abc6-06e5886a3017",
+"t": 1796120676,
+"author": "",
+"lists": [],
+"snippet": "The Montclair varsity basketball team has an away tournament game @ Charter Oak (Covina, CA) on Thursday, December 3 @ 8p."
 },
 {
 "id": "https://www.nj.com/highschoolsports/2026/11/returning-all-state-boys-basketball-players-for-the-2026-27-season.html",
@@ -4504,6 +4694,17 @@
 "snippet": "I bought a condo in Louisville with generous seller concessions and repairs. It needs some cosmetic work but has charming character and a great\u2026"
 },
 {
+"id": "https://www.maxpreps.com/nj/basketball/game/depaul-catholic-wayne-vs-montclair/freshman/12-7-2026/?c=f709d0d4-d687-46d6-b9bf-3e2ad413f064",
+"title": "Montclair vs DePaul Catholic | Basketball | 12/07/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/depaul-catholic-wayne-vs-montclair/freshman/12-7-2026/?c=f709d0d4-d687-46d6-b9bf-3e2ad413f064",
+"t": 1796116714,
+"author": "",
+"lists": [],
+"snippet": "The Montclair freshman basketball team has an away non-conference game @ DePaul Catholic (Wayne, NJ) on Monday, December 7 @ 4p."
+},
+{
 "id": "t3_1y9kzds",
 "title": "Gift deed help",
 "sub": "RealEstate",
@@ -4590,6 +4791,17 @@
 "author": "",
 "lists": [],
 "snippet": "So I was recently watching a TikTok from a popular realtor that said that supposedly loan officers are getting so desperate to push people to buy\u2026"
+},
+{
+"id": "https://kewaneevoice.com/kewanee-voice-sports-report-for-nov-30/?print=print",
+"title": "Kewanee Voice sports report for Nov. 30",
+"sub": "",
+"where": "kewaneevoice.com",
+"url": "https://kewaneevoice.com/kewanee-voice-sports-report-for-nov-30/?print=print",
+"t": 1796116177,
+"author": "",
+"lists": [],
+"snippet": "Ridgewood vs. Elmwood 5:30 p.m.. Thursday, Dec. 3. Kewanee at Princeton 5:30 p.m.. Stark County at Peoria Christian 5:30 p.m.. Geneseo at Moline 5:30 ..."
 },
 {
 "id": "t3_1y9r2to",
@@ -10299,173 +10511,8 @@
 "author": "",
 "lists": [],
 "snippet": "I live about 45-60 mins away from our family where we are supposed to have Thanksgiving starting around 3. I'm worried about the weather - are any ..."
-},
-{
-"id": "t3_1y4mlig",
-"title": "My movie is coming to New Jersey!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y4mlig/my_movie_is_coming_to_new_jersey/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "166 votes, 16 comments. Hope this is ok to post, but wanted to let people know my indie comedy, CONCESSIONS will be playing at Kevin Smith's\u2026"
-},
-{
-"id": "t3_1y59u8u",
-"title": "Top 12 NJ arts events of the week: Rock the Bells, '2 Pianos 4 Hands,' 'The Nutcracker,' more",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y59u8u/top_12_nj_arts_events_of_the_week_rock_the_bells/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "Also 'Giants of Jazz,' 'Jitney,' 'The Debut,' more."
-},
-{
-"id": "t3_1y5gs06",
-"title": "There's a high chance of power outages with tomorrow's storm",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y5gs06/theres_a_high_chance_of_power_outages_with/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "121 votes, 31 comments. If you'll be cooking for Thanksgiving, try to finish up before the heavy winds drop a tree on your power line."
-},
-{
-"id": "t3_1y4no4t",
-"title": "Senate Democrats vote on their leader Tues. Dec. 1. NJ's senators haven't said who they're backing.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y4no4t/senate_democrats_vote_on_their_leader_tues_dec_1/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "96 votes, 61 comments. Senate Democrats will pick their leader for the next Congress in a secret-ballot vote on Dec. 1 . Chris Van Hollen (MD) is\u2026"
-},
-{
-"id": "t3_1y4hcmj",
-"title": "Join the New Nationalists of America!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y4hcmj/join_the_new_nationalists_of_america/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "Help oppose the Islamization of the state of New Jersey! Arrest Corey Booker, arrest Mikie Sherrill! Newnationalists.org WE are active in NJ!"
-},
-{
-"id": "t3_1y4pg6a",
-"title": "r/newjersey - Rep. Frank Pallone received over 69% of the vote, the highest percentage of ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y4pg6a/rep_frank_pallone_received_over_69_of_the_vote/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "63 votes, 14 comments. Two years ago, Donald Trump carried Loch Arbour by 34 percentage points, and Republican congressional candidate Scott ..."
-},
-{
-"id": "t3_1y5ih6r",
-"title": "Gov. Sherrill declares state of emergency ahead of a Thanksgiving storm expected to wallop ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y5ih6r/gov_sherrill_declares_state_of_emergency_ahead_of/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "370 votes, 36 comments. Sherrill encouraged people to reach their Thanksgiving destinations on Wednesday."
-},
-{
-"id": "t3_1y5empt",
-"title": "Local food drives holding up West Orange food pantry in difficult year of federal cuts",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y5empt/local_food_drives_holding_up_west_orange_food/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "The holiday season is always a busy time at the Holy Trinity Episcopal Church's food pantry, but this week it is especially so."
-},
-{
-"id": "t3_1y4yj1v",
-"title": "Dentist Recommendation",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y4yj1v/dentist_recommendation/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "Looking for new dentist. Bridgewater area. In network with fepblue dental, preferably but am considering different plan during open season."
-},
-{
-"id": "t3_1y5lx3r",
-"title": "I am thankful for the good people working the catering counter at Stew Leonard's in Clifton",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y5lx3r/i_am_thankful_for_the_good_people_working_the/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "They have their sh!t wired, and made this TG not only easy to have, but also easier to not sweat all my guests having to cancel due to the storm\u2026"
-},
-{
-"id": "t3_1y4pg0p",
-"title": "Mystery solved! Purple streak across New Jersey and New York roadways revealed",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y4pg0p/mystery_solved_purple_streak_across_new_jersey/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "The New York State Department of Environmental Conservation says a tractor-trailer owned by XPO Logistics leaked a water-soluble organic car wash ..."
-},
-{
-"id": "t3_1y4mhgd",
-"title": "Update: Predator Cop Admits to Lying to Secure a Better Plea Deal; Threatens to Sue Media ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y4mhgd/update_predator_cop_admits_to_lying_to_secure_a/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "Original Article: Woodbridge Police Officer Prosecuted for Sexual Abuse in Two States Original Post: Former Woodbridge Cop Pleads Guilty to ..."
-},
-{
-"id": "t3_1y5l7jp",
-"title": "North Jersey anyone out tonight?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y5l7jp/north_jersey_anyone_out_tonight/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "We are going out tonight to a cigar lounge for some pre Thanksgiving Fun. Looking to meet new people and enjoy good company."
-},
-{
-"id": "t3_1y4w4uf",
-"title": "Will visiting the ER get you into a specialist faster?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y4w4uf/will_visiting_the_er_get_you_into_a_specialist/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "Depending on their age and the facility, frequent falls meets admission criteria. It will not get them an appointment with the specialist of their ..."
-},
-{
-"id": "t3_1y5gxwb",
-"title": "The purple splatter hit a Pequannock strip mall",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y5gxwb/the_purple_splatter_hit_a_pequannock_strip_mall/",
-"t": 1795654080,
-"author": "",
-"lists": [],
-"snippet": "117 votes, 36 comments. Next-level video content from one of our Instagram followers, who is a huge Young Sheldon fan."
 }
 ],
-"checked_week": 510,
-"checked_today": 86
+"checked_week": 519,
+"checked_today": 95
 }
