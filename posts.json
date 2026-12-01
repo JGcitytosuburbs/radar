@@ -1,8 +1,21 @@
 {
-"checked": 1796146338,
+"checked": 1796147243,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ya38z2",
+"title": "Bergen County Schools",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ya38z2/bergen_county_schools/",
+"t": 1796147237,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Looking for a town to move to for its education system. Lived in fort lee my whole life and can really praise flhs for the diversity you grow up ..."
+},
 {
 "id": "t3_1y9knob",
 "title": "Does Allendale have the best town seal? The stiff arm from the white guy is hilarious, as if to ...",
@@ -1259,11 +1272,11 @@
 "count": 13
 },
 {
-"key": "family",
-"count": 12
+"key": "schools",
+"count": 13
 },
 {
-"key": "schools",
+"key": "family",
 "count": 12
 },
 {
@@ -1533,11 +1546,6 @@
 {
 "id": "https://watch.bigstatesports.com/programs/live-a_fjzoysh8c?category_id=298707",
 "t": 1795545769,
-"topics": []
-},
-{
-"id": "https://www.flofootball.com/leagues/12808214-njac-football/videos",
-"t": 1795541790,
 "topics": []
 },
 {
@@ -4372,6 +4380,13 @@
 "id": "t3_1ya703k",
 "t": 1796146292,
 "topics": []
+},
+{
+"id": "t3_1ya38z2",
+"t": 1796147237,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -4418,6 +4433,17 @@
 "author": "",
 "lists": [],
 "snippet": "\"NJ21st was the recipient of a grant from the NJ Center for Cooperative Media that gives it access to Civilio; a powerful AI-driven meeting\u2026"
+},
+{
+"id": "https://www.tiktok.com/@chillluhtayy/video/7713850795069902093",
+"title": "Westfield beat Longview 20-17 #fyp #txfb #westfieldhighschool #longvie... - TikTok",
+"sub": "",
+"where": "tiktok.com",
+"url": "https://www.tiktok.com/@chillluhtayy/video/7713850795069902093",
+"t": 1796145476,
+"author": "",
+"lists": [],
+"snippet": "... westfield vs longview. Westfield beat Longview 20-17original sound - averyandon ... westfield vs longview. westfield football. Football Game. Long ..."
 },
 {
 "id": "t3_1y9ja3d",
@@ -10963,19 +10989,8 @@
 "author": "",
 "lists": [],
 "snippet": "I got licensed last year and figured I'd be at 2-3 closings a month by now. I did open houses every weekend, cold called expireds, knocked doors ..."
-},
-{
-"id": "t3_1y50jl8",
-"title": "Just a few hours before closing, seller asks for extra money for unused propane in leased ...",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y50jl8/just_a_few_hours_before_closing_seller_asks_for/",
-"t": 1795740326,
-"author": "",
-"lists": [],
-"snippet": "224 votes, 774 comments. Closed on a house this week for way too much money. But right as the deed was being recorded, the seller (not his agent)\u2026"
 }
 ],
 "checked_week": 592,
-"checked_today": 184
+"checked_today": 185
 }
