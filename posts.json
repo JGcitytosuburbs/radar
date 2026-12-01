@@ -1,5 +1,5 @@
 {
-"checked": 1796083860,
+"checked": 1796084760,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1077,6 +1077,10 @@
 },
 {
 "key": "selling",
+"count": 1
+},
+{
+"key": "taxes",
 "count": 1
 }
 ],
@@ -3587,9 +3591,246 @@
 "id": "t3_1y9grfp",
 "t": 1796082530,
 "topics": []
+},
+{
+"id": "t3_1y9ctg7",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y98m83",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y8v5iy",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y9htvc",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y9h2yj",
+"t": 1796084718,
+"topics": [
+"taxes"
+]
+},
+{
+"id": "t3_1y9huh6",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y8tlev",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y9hv6t",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y9bhfj",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y9dzgj",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y9jtgt",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y8xohr",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y8uw6u",
+"t": 1796084718,
+"topics": []
+},
+{
+"id": "t3_1y8t6kn",
+"t": 1796084718,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1y9ctg7",
+"title": "Looking to start a local fertility support & meetup group in the Heights!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9ctg7/looking_to_start_a_local_fertility_support_meetup/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "I recently saw a group being formed for women navigating their fertility journeys, and it inspired me to see if there's interest in starting\u2026"
+},
+{
+"id": "t3_1y98m83",
+"title": "State board to weigh retroactive approval of Christ Hospital closure",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y98m83/state_board_to_weigh_retroactive_approval_of/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "jerseyvindicator.org. State board to weigh retroactive approval of Christ Hospital closure Thursday. Open. Upvote 2. Downvote 0 Go to comments"
+},
+{
+"id": "t3_1y8v5iy",
+"title": "Mice Problem in Downtown",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y8v5iy/mice_problem_in_downtown/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "11 votes, 48 comments. Hi, We live on Jersey Ave (corner with Columbus) and we keep having issues with mice. The landlord eventually agreed to ..."
+},
+{
+"id": "t3_1y9htvc",
+"title": "Starting a D&D Group",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9htvc/starting_a_dd_group/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "I'm looking to start/DM an in-person D&D group. I plan to run a few one-shots before starting an ongoing campaign. The campaign would ideally be ..."
+},
+{
+"id": "t3_1y9h2yj",
+"title": "My property taxes is 40% more than my friend's in upper west",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9h2yj/my_property_taxes_is_40_more_than_my_friends_in/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "A quick research showing: Jersey City homeowners pay roughly double the effective property tax rate of UWS owners. Think we have a bunch of fools ..."
+},
+{
+"id": "t3_1y9huh6",
+"title": "Working Fire (395 Westside Ave )",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9huh6/working_fire_395_westside_ave/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "Watching out my window, at least 6 trucks out here. Sounds like fire on the roof of the laundromat from the scanner."
+},
+{
+"id": "t3_1y8tlev",
+"title": "Giant raccoon trying to enjoy my backyard fire",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y8tlev/giant_raccoon_trying_to_enjoy_my_backyard_fire/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "What is your setup for the backyard fire? Do your neighbors ever complain?"
+},
+{
+"id": "t3_1y9hv6t",
+"title": "NYT Super Mega Crossword",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9hv6t/nyt_super_mega_crossword/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "Long shot here but does anyone downtown have a print copy of last Sunday's NYT (11/22) and would be willing to part with it (or part with the ..."
+},
+{
+"id": "t3_1y9bhfj",
+"title": "Jersey City tap water ranks 92nd out of the 100 biggest US cities",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9bhfj/jersey_city_tap_water_ranks_92nd_out_of_the_100/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "96 votes, 49 comments. I run TapWaterData, and I made a ranking of tap water in the 100 biggest US cities from EPA and utility data, scoring lead\u2026"
+},
+{
+"id": "t3_1y8yn8k",
+"title": "looking for a SmartLink card",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y8yn8k/looking_for_a_smartlink_card/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "Hi all! I'm visiting from chicago and been having a lovely time exploring this city. I like collecting transit cards for cities Ive visited; ive\u2026"
+},
+{
+"id": "t3_1y9dzgj",
+"title": "30M Looking to make new friends and explore the city together!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9dzgj/30m_looking_to_make_new_friends_and_explore_the/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm a 30M originally from India, currently living in Jersey City, NJ. I work remotely as a software engineer, and while working ..."
+},
+{
+"id": "t3_1y9jtgt",
+"title": "Overdue: A Sapphic Mixer + Free Clothing Swap in Jersey City",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9jtgt/overdue_a_sapphic_mixer_free_clothing_swap_in/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "Looking for a cozy way to meet other sapphic folks in Jersey City while giving your winter wardrobe a refresh? Join us for \"Overdue,\" an evening ..."
+},
+{
+"id": "t3_1y8xohr",
+"title": "Drop-in pet sitter recs?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y8xohr/dropin_pet_sitter_recs/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "I have a hamster and a fish, so not much to do. But I need someone who is trustworthy and will actually feed/care for them."
+},
+{
+"id": "t3_1y8uw6u",
+"title": "housekeeper needed for tidying and light cleaning",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y8uw6u/housekeeper_needed_for_tidying_and_light_cleaning/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "can someone rec an independent contractor to me in JSQ? i pay 20/hr. primarily tidying, very light cleaning."
+},
+{
+"id": "t3_1y8t6kn",
+"title": "Anyone exploring spirituality, meditation?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y8t6kn/anyone_exploring_spirituality_meditation/",
+"t": 1796084718,
+"author": "",
+"lists": [],
+"snippet": "I'd love to connect with like-minded people who are curious about spirituality, mindfulness, astrology, self-discovery, or simply finding a ..."
+},
 {
 "id": "t3_1y9il8h",
 "title": "Town recommendations for Somerset County (or nearby), relocating from California",
@@ -10024,173 +10265,8 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. Winthrop odds for Tuesday, Nov. 24: James Madison 95%, Winthrop 5%. Live prices, spread and total on Kalshi."
-},
-{
-"id": "https://og.com/markets/detroit-vs-omaha-2026-11-27-pk63q7",
-"title": "Detroit vs Omaha Prediction & Odds - College Basketball W - OG.com",
-"sub": "",
-"where": "og.com",
-"url": "https://og.com/markets/detroit-vs-omaha-2026-11-27-pk63q7",
-"t": 1795552286,
-"author": "",
-"lists": [],
-"snippet": "... and share your beliefs and wins. Related Combos. Picks for you. James Madison vs Winthrop. Today, 1:00 pm PST. JM. James Madison. \u2014. WI. Winthrop. \u2014."
-},
-{
-"id": "https://watch.bigstatesports.com/programs/live-a_fjzoysh8c?category_id=298707",
-"title": "Boys Ice Hockey: Morristown vs West Morris Regional - Big State Sports",
-"sub": "",
-"where": "watch.bigstatesports.com",
-"url": "https://watch.bigstatesports.com/programs/live-a_fjzoysh8c?category_id=298707",
-"t": 1795545769,
-"author": "",
-"lists": [],
-"snippet": "Boys Ice Hockey: Morristown vs West Morris Regional."
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt7e8e1d2878",
-"title": "Game Recap: Varsity Boys Basketball Suburban Baptist School vs. Columbus Christian ...",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlt7e8e1d2878",
-"t": 1795543971,
-"author": "",
-"lists": [],
-"snippet": "Suburban Bap. vs. Columbus \u00b7 Explore More \u00b7 Game Recap: 2026 Girls Basketball Postseason Tournament Christian Academy of Madison vs. \u00b7 Game Recap: 2026 ..."
-},
-{
-"id": "https://www.youtube.com/watch?v=HDhkiyaEUFk",
-"title": "LIVE: South Summit vs North Sanpete | Varsity Basketball - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=HDhkiyaEUFk",
-"t": 1795541956,
-"author": "",
-"lists": [],
-"snippet": "South Summit vs North Sanpete | Varsity Basketball Matchup: South Summit Wildcats @ North Sanpete Hawks Location: North Sanpete High School ..."
-},
-{
-"id": "https://www.flofootball.com/leagues/12808214-njac-football/videos",
-"title": "NJAC Football - Videos - FloFootball",
-"sub": "",
-"where": "flofootball.com",
-"url": "https://www.flofootball.com/leagues/12808214-njac-football/videos",
-"t": 1795541790,
-"author": "",
-"lists": [],
-"snippet": "Replay: Salisbury vs VTSU-Castleton | Oct 17 @ 12 PM. Replay: Montclair vs Wilkes | Sep 26 @ 7 PM. 3:09:47. Sep 26, 2026. Replay: Montclair vs Wilkes ..."
-},
-{
-"id": "https://sports.betmgm.com/en/blog/ncaab/charleston-southern-james-madison-prediction-odds-picks-nov-24-college-basketball-jaa/",
-"title": "Charleston Southern vs James Madison Prediction, Odds & Best Bets Today - NCAAB, Nov. 24",
-"sub": "",
-"where": "sports.betmgm.com",
-"url": "https://sports.betmgm.com/en/blog/ncaab/charleston-southern-james-madison-prediction-odds-picks-nov-24-college-basketball-jaa/",
-"t": 1795538584,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Charleston Southern prediction, best bets, picks against the spread, betting odds, over/under & moneyline for Nov."
-},
-{
-"id": "https://www.si.com/high-school/stats/texas/basketball/games/7053014-madison-vs-the-covenant-preparatory-school",
-"title": "Madison vs The Covenant Preparatory School Boys Basketball - Nov 25, 2026 - Sports Illustrated",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/texas/basketball/games/7053014-madison-vs-the-covenant-preparatory-school",
-"t": 1795532922,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs The Covenant Preparatory School Texas game on Nov 25, 2026."
-},
-{
-"id": "https://www.ncaa.com/game/6663440",
-"title": "Chatham vs Stevenson DIII Icehockey Women Game Summary - November 24, 2026",
-"sub": "",
-"where": "ncaa.com",
-"url": "https://www.ncaa.com/game/6663440",
-"t": 1795532716,
-"author": "",
-"lists": [],
-"snippet": "Chatham vs Stevenson DIII Icehockey Women Game Summary - November 24, 2026 | NCAA.com. DIII Women's Ice Hockey."
-},
-{
-"id": "t3_1y4dmif",
-"title": "Can we finally have a statewide leaf blower ban?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y4dmif/can_we_finally_have_a_statewide_leaf_blower_ban/",
-"t": 1795530507,
-"author": "",
-"lists": [],
-"snippet": "So everyone will have to pick up their leaves with a rake? We're in 2026, we have all these gadgets to make our lives better."
-},
-{
-"id": "t3_1y3q4nh",
-"title": "Registration Expired",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y3q4nh/registration_expired/",
-"t": 1795530507,
-"author": "",
-"lists": [],
-"snippet": "My NJ registration expired last November. I'm out of state and finally got around to addressing this\u2014 I can't register my car in the new state ..."
-},
-{
-"id": "t3_1y3w4bq",
-"title": "Just in case you needed to know...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y3w4bq/just_in_case_you_needed_to_know/",
-"t": 1795530507,
-"author": "",
-"lists": [],
-"snippet": "If you were wondering about the purple streak across much of I-287 through Northern Jersey (and beyond), here is the culprit\u2026"
-},
-{
-"id": "t3_1y41kxf",
-"title": "Give me a GOOD nj themed Thanksgiving side dish.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y41kxf/give_me_a_good_nj_themed_thanksgiving_side_dish/",
-"t": 1795530507,
-"author": "",
-"lists": [],
-"snippet": "I made this for years on Thanksgiving. Had to give it up because after eating the lasagna nobody wanted to eat the turkey."
-},
-{
-"id": "t3_1y3vwpl",
-"title": "Salami, ham and provolone sub fromthe local NJ deli and some cold PBR",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y3vwpl/salami_ham_and_provolone_sub_fromthe_local_nj/",
-"t": 1795530507,
-"author": "",
-"lists": [],
-"snippet": "221 votes, 38 comments. How much this going for these days? Probably less than the 4 cans of one of local beers at the only liquor store I can ..."
-},
-{
-"id": "t3_1y3x9tq",
-"title": "Deaf / hard of hearing community in north jersey?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y3x9tq/deaf_hard_of_hearing_community_in_north_jersey/",
-"t": 1795530507,
-"author": "",
-"lists": [],
-"snippet": "My sister is 25 and lost part of her hearing due to an illness. Does anyone know of any communities for people who are hard of hearing? Thank you!"
-},
-{
-"id": "t3_1y44bp1",
-"title": "Newark, New Jersey: Shocked Flyers Watch Unidentified Plainclothes Agents Pin Traveler ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y44bp1/newark_new_jersey_shocked_flyers_watch/",
-"t": 1795530507,
-"author": "",
-"lists": [],
-"snippet": "391 votes, 60 comments. What people will do to each other for a $50000 sign on bonus under engineered mass poverty. Imagine if the government was\u2026"
 }
 ],
-"checked_week": 481,
-"checked_today": 35
+"checked_week": 495,
+"checked_today": 33
 }
