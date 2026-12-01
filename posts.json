@@ -1,5 +1,5 @@
 {
-"checked": 1796110411,
+"checked": 1796111313,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -3616,6 +3616,11 @@
 "id": "t3_1y9r2to",
 "t": 1796110368,
 "topics": []
+},
+{
+"id": "t3_1y9qinp",
+"t": 1796092979,
+"topics": []
 }
 ],
 "held": [
@@ -3695,6 +3700,17 @@
 "author": "",
 "lists": [],
 "snippet": "Hellooo! 23 year old here looking for restaurant/venue recommendations to ring in the new year with my boyfriend and our friends (4 in total)."
+},
+{
+"id": "t3_1y9qinp",
+"title": "Realtor wants to meet at office instead of unit?",
+"sub": "NYCApartmentHunting",
+"where": "r/NYCApartmentHunting",
+"url": "https://www.reddit.com/r/NYCApartmentHunting/comments/1y9qinp/realtor_wants_to_meet_at_office_instead_of_unit/",
+"t": 1796092979,
+"author": "",
+"lists": [],
+"snippet": ": r/NYCApartmentHunting. Neighborhoods for first-time renters in NYC. Clear search. Search Reddit. Neighborhoods for first-time renters in NYC."
 },
 {
 "id": "t3_1y9o0nc",
@@ -10207,19 +10223,8 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the M'field Summit vs Red Oak - Girls Freshman Basketball 12/08/2026 live and on demand online on the NFHS Network."
-},
-{
-"id": "https://www.versussportssimulator.com/CBB/D3/simulations/Chatham-vs-Dickinson",
-"title": "D3 College Basketball Game Prediction: Chatham vs Dickinson - Versus Sports Simulator",
-"sub": "",
-"where": "versussportssimulator.com",
-"url": "https://www.versussportssimulator.com/CBB/D3/simulations/Chatham-vs-Dickinson",
-"t": 1795570098,
-"author": "",
-"lists": [],
-"snippet": "Chatham vs Dickinson prediction from our D3 College Basketball simulation model. View projected spread, win probability, and total, or run custom ..."
 }
 ],
-"checked_week": 486,
-"checked_today": 43
+"checked_week": 487,
+"checked_today": 44
 }
