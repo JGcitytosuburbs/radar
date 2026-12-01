@@ -1,5 +1,5 @@
 {
-"checked": 1796092868,
+"checked": 1796097295,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -3588,9 +3588,57 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1y9gghz",
+"t": 1796097253,
+"topics": []
+},
+{
+"id": "t3_1y9euk6",
+"t": 1796097253,
+"topics": []
+},
+{
+"id": "t3_1y9re1n",
+"t": 1796097253,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1y9gghz",
+"title": "Do you dumpsterdive in JC?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9gghz/do_you_dumpsterdive_in_jc/",
+"t": 1796097253,
+"author": "",
+"lists": [],
+"snippet": "There's a spot behind BJ's where there's frequently quite a bit of furniture, but it's often mixed with other trash to make it far less desirable."
+},
+{
+"id": "t3_1y9euk6",
+"title": "Dia Bryant: \u201cWe didn't want to make new Parks\u2026new promises\u201d",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9euk6/dia_bryant_we_didnt_want_to_make_new_parksnew/",
+"t": 1796097253,
+"author": "",
+"lists": [],
+"snippet": "10 votes, 27 comments. She's the deputy mayor of education explaining the 2027 Parks Improvement Plan. So we didn't want to make \u201cnew parks\u201d and\u2026"
+},
+{
+"id": "t3_1y9re1n",
+"title": "New Years Eve Recs",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9re1n/new_years_eve_recs/",
+"t": 1796097253,
+"author": "",
+"lists": [],
+"snippet": "Hellooo! 23 year old here looking for restaurant/venue recommendations to ring in the new year with my boyfriend and our friends (4 in total)."
+},
 {
 "id": "t3_1y9o0nc",
 "title": "Verizon outage - anyone know what's going on?",
@@ -10157,41 +10205,8 @@
 "author": "",
 "lists": [],
 "snippet": "according to the NJ transit app, buses are subject to an up to 60 minute delay due to heavy volume on 495. did overhear one of the nj transit ..."
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/11/who-are-the-top-returning-skyland-conference-boys-hockey-saves-leaders-in-2026-27.html",
-"title": "Who are the top returning Skyland Conference boys hockey saves leaders in 2026-27?",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/11/who-are-the-top-returning-skyland-conference-boys-hockey-saves-leaders-in-2026-27.html",
-"t": 1795562523,
-"author": "",
-"lists": [],
-"snippet": "Published: Nov. 24, 2026, 6:17 a.m.. Boys Hockey: NJSIAA Public Final- Ridgewood vs Bridgewater-Raritan, March 9, Justin Madison (34) of ..."
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt7c28bc423c",
-"title": "Team Highlights: Varsity Boys Basketball Westfield High School vs. Gainesville ... - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlt7c28bc423c",
-"t": 1795558971,
-"author": "",
-"lists": [],
-"snippet": "Westfield vs. Gainesville. TEAM HIGHLIGHTS. Varsity Boys Basketball. Nov 23, 2026 | 4:30 PM PST | Gainesville, VA. Explore More. Cardinals Basketball ..."
-},
-{
-"id": "https://www.tiktok.com/discover/westfield-vs-cy-falls",
-"title": "Westfield Vs Cy Falls - TikTok",
-"sub": "",
-"where": "tiktok.com",
-"url": "https://www.tiktok.com/discover/westfield-vs-cy-falls",
-"t": 1795558031,
-"author": "",
-"lists": [],
-"snippet": "895.4K posts. Discover videos related to Westfield Vs Cy Falls on TikTok. See more videos about Cypress Falls Vs Westfield, East Vs Honeyoye Falls ..."
 }
 ],
-"checked_week": 480,
-"checked_today": 36
+"checked_week": 483,
+"checked_today": 39
 }
