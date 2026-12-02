@@ -1,5 +1,5 @@
 {
-"checked": 1796185907,
+"checked": 1796186817,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -4826,9 +4826,57 @@
 "id": "t3_1yaglrr",
 "t": 1796184950,
 "topics": []
+},
+{
+"id": "t3_1yaotul",
+"t": 1796186782,
+"topics": []
+},
+{
+"id": "t3_1yao04r",
+"t": 1796186782,
+"topics": []
+},
+{
+"id": "t3_1yaombb",
+"t": 1796186782,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yaotul",
+"title": "350 W 43rd St",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaotul/350_w_43rd_st/",
+"t": 1796186782,
+"author": "",
+"lists": [],
+"snippet": "Did anyone end up touring or moving fwd with some of the units they had on StreetEasy & their website?"
+},
+{
+"id": "t3_1yao04r",
+"title": "Scammer Alert Named Cole D'Amato - fake name, KSM Residential Fake website",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yao04r/scammer_alert_named_cole_damato_fake_name_ksm/",
+"t": 1796186782,
+"author": "",
+"lists": [],
+"snippet": "hi everyone! I recently nearly fell for a pretty high level scam but through some research discovered the ruse. There are two fake people on ..."
+},
+{
+"id": "t3_1yaombb",
+"title": "East Harlem safety",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaombb/east_harlem_safety/",
+"t": 1796186782,
+"author": "",
+"lists": [],
+"snippet": "Hello! I am moving from California and looking at apartments primarily in Harlem. I was wondering specifically what is East Harlem like?"
+},
 {
 "id": "t3_1yahs4l",
 "title": "Endodontist",
@@ -11395,41 +11443,8 @@
 "author": "",
 "lists": [],
 "snippet": "Subleazing for the month of January, few days before or after flexible. Centrally located between MJL and G trains. Building has laundry on site\u2026"
-},
-{
-"id": "t3_1y75i2a",
-"title": "Amelie's 11/24",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y75i2a/amelies_1124/",
-"t": 1795871042,
-"author": "",
-"lists": [],
-"snippet": "We met up, I was late per usual, and you were looking like a smoke show. I couldn't get over your eyes and how piercing they are."
-},
-{
-"id": "t3_1y73g5o",
-"title": "Property Management Companies",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y73g5o/property_management_companies/",
-"t": 1795871042,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have a property management company that they like and does a good job? The one we currently use seems pretty awful but we've heard ..."
-},
-{
-"id": "t3_1y75r2q",
-"title": "community/meetup recommendations in Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y75r2q/communitymeetup_recommendations_in_hoboken/",
-"t": 1795871042,
-"author": "",
-"lists": [],
-"snippet": "Hello everyone. I am a 24M Dominican-American working in the tech industry. I recently moved to the area, and I enjoy reading, working out, and\u2026"
 }
 ],
-"checked_week": 645,
-"checked_today": 250
+"checked_week": 648,
+"checked_today": 253
 }
