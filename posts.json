@@ -1,5 +1,5 @@
 {
-"checked": 1796200361,
+"checked": 1796201266,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1435,7 +1435,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 22
+"count": 24
 },
 {
 "key": "schools",
@@ -4941,9 +4941,77 @@
 "topics": [
 "coop"
 ]
+},
+{
+"id": "t3_1yaqz8a",
+"t": 1796201228,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yaqq7l",
+"t": 1796201228,
+"topics": []
+},
+{
+"id": "t3_1yaqveh",
+"t": 1796201228,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yaq1ul",
+"t": 1796201228,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yaqz8a",
+"title": "Looking for sublet budget 1700",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaqz8a/looking_for_sublet_budget_1700/",
+"t": 1796201228,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm at 25F paralegal and grad student! Looking for a room with a budget of 1700. I'm open to any neighborhood as long as there's a decent ..."
+},
+{
+"id": "t3_1yaqq7l",
+"title": "Hells Kitchen 2 BR lease takeover OR room for rent!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaqq7l/hells_kitchen_2_br_lease_takeover_or_room_for_rent/",
+"t": 1796201228,
+"author": "",
+"lists": [],
+"snippet": "Looking to do a lease takeover for the full 2 bedroom as early as Jan 31, or one room sublet as soon as jan1. Lease is through August 1. Doorman\u2026"
+},
+{
+"id": "t3_1yaqveh",
+"title": "ISO | 1 bedroom in the Astoria area. Cats allowed. Budget 2000",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaqveh/iso_1_bedroom_in_the_astoria_area_cats_allowed/",
+"t": 1796201228,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, my name is Robyn. I currently live in Connecticut but my family is moving out of the family house and I'm looking for a room to rent ..."
+},
+{
+"id": "t3_1yaq1ul",
+"title": "Two apartments available in Woodside/Sunnyside",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaq1ul/two_apartments_available_in_woodsidesunnyside/",
+"t": 1796201228,
+"author": "",
+"lists": [],
+"snippet": "Hello, I am a property manager for a small NYC landlord with a few units and periodically we have vacancies. I last posted here back in September ..."
+},
 {
 "id": "t3_1yarlls",
 "title": "Car Towed while Abroad",
@@ -11499,52 +11567,8 @@
 "author": "",
 "lists": [],
 "snippet": "I'm moving out to a rent-stabilized apartment and am looking for someone to take over the remaining ~7 months of my lease. Move-in Date: Flexible\u2026"
-},
-{
-"id": "t3_1y78n9b",
-"title": "Feeling like a stranger in my own city",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y78n9b/feeling_like_a_stranger_in_my_own_city/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "Right now, I'm living with roommates; I'm the only woman in a bachelor pad, and honestly, it's a struggle. I keep getting locked out of the apartment ..."
-},
-{
-"id": "t3_1y6yhyc",
-"title": "Lease Takeover - Midtown East Studio $2750",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y6yhyc/lease_takeover_midtown_east_studio_2750/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone - looking for somebody to takeover my studio apartment! Rent: $2750/month + utilities Location: Midtown East Move in: ASAP 5th floor\u2026"
-},
-{
-"id": "t3_1y7ceip",
-"title": "$1,260 ROOM IN KILLER LOCATION OF GREENPOINT!!! 4 STOP TO MANHATTAN (Greenpoint ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y7ceip/1260_room_in_killer_location_of_greenpoint_4_stop/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "India Str, Greenpoint, NY 11222 ALL UTILITIES and WIFI INCLUDED!!! AC in the summer time. The price of the room bases of 4 factors\u2026"
-},
-{
-"id": "t3_1y7a3us",
-"title": "Looking for 5 other roommates for this apartment in Bushwick.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y7a3us/looking_for_5_other_roommates_for_this_apartment/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "Hi! My name is Dave (33) and I've currently got my eye on this 6 bedroom townhouse apartment in Bushwick for at least the next year (I'm planning ..."
 }
 ],
-"checked_week": 665,
-"checked_today": 269
+"checked_week": 669,
+"checked_today": 273
 }
