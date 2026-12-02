@@ -1,5 +1,5 @@
 {
-"checked": 1796182272,
+"checked": 1796183180,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1434,7 +1434,7 @@
 },
 {
 "key": "commute",
-"count": 12
+"count": 13
 },
 {
 "key": "towns",
@@ -4789,9 +4789,86 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yamwuw",
+"t": 1796183143,
+"topics": []
+},
+{
+"id": "t3_1yan136",
+"t": 1796183143,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yan95u",
+"t": 1796183143,
+"topics": []
+},
+{
+"id": "t3_1yagp3n",
+"t": 1796183174,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yagp3n",
+"title": "Find public and municipal parking in the Northeast (NJ/NY/CT/MA/PA) (FREE online tool)",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yagp3n/find_public_and_municipal_parking_in_the/",
+"t": 1796183174,
+"author": "",
+"lists": [],
+"snippet": "Hey y'all. Couldn't find a parking app that shows the cheap city-run lots, only the private garages, so I built one: City Lots ."
+},
+{
+"id": "t3_1yakcxn",
+"title": "Houses hardly come available in our desired neighborhood.",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yakcxn/houses_hardly_come_available_in_our_desired/",
+"t": 1796183145,
+"author": "",
+"lists": [],
+"snippet": "Almost everyone who has bought a home recently (according to the Facebook page) says they've been off market sales or through word of mouth. The\u2026"
+},
+{
+"id": "t3_1yamwuw",
+"title": "243 Henry st",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yamwuw/243_henry_st/",
+"t": 1796183143,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm hoping to hear about people's experience living in 243 Henry street building in LES. I'm thinking of moving here and would love to hear ..."
+},
+{
+"id": "t3_1yan136",
+"title": "Midtown West Furnished Studio, Starting Dec 11",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yan136/midtown_west_furnished_studio_starting_dec_11/",
+"t": 1796183143,
+"author": "",
+"lists": [],
+"snippet": "Subletting my furnished studio for one to two month while I'm traveling. Starting Dec 11. $4300/month, utilities + Wi-Fi included (electricity\u2026"
+},
+{
+"id": "t3_1yan95u",
+"title": "Subletting Private Room on Henry St, Downtown Manhattan | Dec 9 \u2013 Feb 15 | $450/week ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yan95u/subletting_private_room_on_henry_st_downtown/",
+"t": 1796183143,
+"author": "",
+"lists": [],
+"snippet": "I'm subletting my room on Henry Street in the Lower East Side from December 9 to Feb 15 while I'm away. The Details: Dates: Dec 9 \u2013 Feb 1\u2026"
+},
 {
 "id": "t3_1yakoew",
 "title": "Recommendations for home inspection?",
@@ -11336,63 +11413,8 @@
 "author": "",
 "lists": [],
 "snippet": "... in 7m. u/Skittering_Nonsense. Locked post. Stickied post. Archived post. Join. For sale: co-op board game, never used. Upvote 33. Downvote"
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/game/east-knox-howard-vs-ridgewood-west-lafayette/jv/12-4-2026/?c=e0f2a234-686e-4dd5-a541-202cb71bf066",
-"title": "Ridgewood vs East Knox | Basketball | 12/04/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/oh/basketball/game/east-knox-howard-vs-ridgewood-west-lafayette/jv/12-4-2026/?c=e0f2a234-686e-4dd5-a541-202cb71bf066",
-"t": 1795857694,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Ridgewood (West Lafayette, OH) vs East Knox (Howard, OH) Non-Conference Basketball Game on ..."
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/85fa13fd-fac1-4692-baf8-6d258ee3177a",
-"title": "Watch James Madison vs William & Mary - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/85fa13fd-fac1-4692-baf8-6d258ee3177a",
-"t": 1795856820,
-"author": "",
-"lists": [],
-"snippet": "Watch the James Madison vs William & Mary game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks."
-},
-{
-"id": "https://www.bleachernation.com/how-to-watch/2026/11/27/james-madison-vs-coastal-carolina-free-live-stream-tv-channel-how-to-watch-2/",
-"title": "James Madison vs. Coastal Carolina: Free Live Stream, TV Channel, How to Watch",
-"sub": "",
-"where": "bleachernation.com",
-"url": "https://www.bleachernation.com/how-to-watch/2026/11/27/james-madison-vs-coastal-carolina-free-live-stream-tv-channel-how-to-watch-2/",
-"t": 1795854034,
-"author": "",
-"lists": [],
-"snippet": "Where to watch James Madison vs. Coastal Carolina. The Dukes and Chanticleers will take to the field at Bridgeforth Stadium/Zane Showker Field for ..."
-},
-{
-"id": "https://www.on3.com/college/football/scoreboard/3789/chat/",
-"title": "James Madison vs Old Dominion - College Football Game Chat - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/football/scoreboard/3789/chat/",
-"t": 1795850923,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs Old Dominion."
-},
-{
-"id": "https://prepgirlshoops.com/game/oh/madison-vs-monroe-november-28-2026/",
-"title": "Madison vs Monroe - November 28, 2026 | Prep Girls Hoops",
-"sub": "",
-"where": "prepgirlshoops.com",
-"url": "https://prepgirlshoops.com/game/oh/madison-vs-monroe-november-28-2026/",
-"t": 1795849662,
-"author": "",
-"lists": [],
-"snippet": "... \u2190 All Ohio Scores. Madison vs Monroe \u2013 November 28, 2026. Madison. 0-0. Upcoming. Nov 28. Monroe. 0-1. Monroe. Madison Monroe. \u200b. Close modal."
 }
 ],
-"checked_week": 638,
-"checked_today": 247
+"checked_week": 642,
+"checked_today": 251
 }
