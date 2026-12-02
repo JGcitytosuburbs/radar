@@ -1,5 +1,5 @@
 {
-"checked": 1796186817,
+"checked": 1796187716,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1426,15 +1426,15 @@
 },
 {
 "key": "schools",
-"count": 16
-},
-{
-"key": "family",
-"count": 13
+"count": 17
 },
 {
 "key": "commute",
 "count": 13
+},
+{
+"key": "family",
+"count": 12
 },
 {
 "key": "towns",
@@ -1454,13 +1454,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y4yb92",
-"t": 1795582385,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1y4zv4p",
 "t": 1795590799,
@@ -4841,9 +4834,139 @@
 "id": "t3_1yaombb",
 "t": 1796186782,
 "topics": []
+},
+{
+"id": "t3_1yal37t",
+"t": 1796187670,
+"topics": []
+},
+{
+"id": "t3_1yammpy",
+"t": 1796187670,
+"topics": []
+},
+{
+"id": "t3_1yal1zv",
+"t": 1796187670,
+"topics": []
+},
+{
+"id": "t3_1yao855",
+"t": 1796187670,
+"topics": []
+},
+{
+"id": "t3_1yamin3",
+"t": 1796187670,
+"topics": []
+},
+{
+"id": "t3_1yakf1e",
+"t": 1796187670,
+"topics": []
+},
+{
+"id": "t3_1yaoema",
+"t": 1796187670,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yalyu6",
+"t": 1796187670,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yal37t",
+"title": "Where to meet new people in Jersey besides dating apps?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yal37t/where_to_meet_new_people_in_jersey_besides_dating/",
+"t": 1796187670,
+"author": "",
+"lists": [],
+"snippet": "I attend mass sometimes but only ever see families there, never any single men my age. I'm looking to date for marriage, and I'm honestly not a huge ..."
+},
+{
+"id": "t3_1yammpy",
+"title": "Lost Bird in Fairfield NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yammpy/lost_bird_in_fairfield_nj/",
+"t": 1796187670,
+"author": "",
+"lists": [],
+"snippet": "His name is Cheeto, he was hand raised so he's really friendly. Please dm me let me know if you see him or find him. He was lost this morning ..."
+},
+{
+"id": "t3_1yal1zv",
+"title": "In fact, this was NJ today. And NYC in the distance.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yal1zv/in_fact_this_was_nj_today_and_nyc_in_the_distance/",
+"t": 1796187670,
+"author": "",
+"lists": [],
+"snippet": "That area is so much fun to hike. So many trails to take, the peaks are open so you get 360 degree views too. And it's usually pretty quiet too!"
+},
+{
+"id": "t3_1yao855",
+"title": "Timothy Chalamet says the Nets should go back to Jersey on Jimmy Kimmel",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yao855/timothy_chalamet_says_the_nets_should_go_back_to/",
+"t": 1796187670,
+"author": "",
+"lists": [],
+"snippet": "106 votes, 28 comments. Crazy to think it's already been 14 years since New Jersey lost their NBA team."
+},
+{
+"id": "t3_1yamin3",
+"title": "Princeton Medical Center vs. Saint Peter's \u2013 Delivery Experiences & OB-GYN Recommendations?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yamin3/princeton_medical_center_vs_saint_peters_delivery/",
+"t": 1796187670,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking for recommendations between Penn Medicine Princeton Medical Center and Saint Peter's University Hospital in New Brunswick for\u2026"
+},
+{
+"id": "t3_1yakf1e",
+"title": "events in NJ from December 1-7, 2026",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yakf1e/events_in_nj_from_december_17_2026/",
+"t": 1796187670,
+"author": "",
+"lists": [],
+"snippet": "Here is a look at upcoming events taking place from December 1-7, 2026 along with our featured listings. New Jersey Stage offers previews of ..."
+},
+{
+"id": "t3_1yaoema",
+"title": "High school football player suspended for a game for holding an unlit cigar in postgame celebration",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yaoema/high_school_football_player_suspended_for_a_game/",
+"t": 1796187670,
+"author": "",
+"lists": [],
+"snippet": "AJ Lopez of Paramus Catholic will sit the 1st game of next season after violating state high school sports rules that prohibit tobacco at ..."
+},
+{
+"id": "t3_1yalyu6",
+"title": "Weekend Trip",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yalyu6/weekend_trip/",
+"t": 1796187670,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! Looking to get away from north jersey for about 4 days and i've had a few ideas like an airbnb in the catskills/poconos with a hot ..."
+},
 {
 "id": "t3_1yaotul",
 "title": "350 W 43rd St",
@@ -11355,96 +11478,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hire a structural engineer to examine and produce a quote to mitigate/fix. Everyone is okay with different levels of risk."
-},
-{
-"id": "t3_1y76t5r",
-"title": "My USDA 502 Rural Direct Experience [Northeast USA, 305k, 5.25%]",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y76t5r/my_usda_502_rural_direct_experience_northeast_usa/",
-"t": 1795871048,
-"author": "",
-"lists": [],
-"snippet": "Hi, I wanted to share my USDA 502 Rural Direct home buying experience. Quick facts: Me: ~25-30k self employment gross, ~10-12k part time ..."
-},
-{
-"id": "t3_1y77zjm",
-"title": "Closing on our first home Tuesday! Final walkthrough, closing day and what to prioritize ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y77zjm/closing_on_our_first_home_tuesday_final/",
-"t": 1795871048,
-"author": "",
-"lists": [],
-"snippet": "We had a full home inspection done and negotiated a seller credit. One of my first projects will be addressing the original electrical panels and ..."
-},
-{
-"id": "t3_1y7bwt7",
-"title": "We did it!! Scarborough 825K @4.09.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y7bwt7/we_did_it_scarborough_825k_409/",
-"t": 1795871048,
-"author": "",
-"lists": [],
-"snippet": "Edit: We're on steeles and Brimley. Loving the neighborhood and the school. Ours is a 5yr fixed mortgage."
-},
-{
-"id": "t3_1y6xu86",
-"title": "Where in the US can I buy a house for $250k or less?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y6xu86/where_in_the_us_can_i_buy_a_house_for_250k_or_less/",
-"t": 1795871048,
-"author": "",
-"lists": [],
-"snippet": "The median price in Indianapolis is around that amount. There's a good variety of neighborhoods depending how flexible you are on commute and ..."
-},
-{
-"id": "t3_1y74gwj",
-"title": "Advice for job certifications.",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y74gwj/advice_for_job_certifications/",
-"t": 1795871046,
-"author": "",
-"lists": [],
-"snippet": "I've been applying to many positions at NYC hospitals for non medicine related positions such as being an office clerk, front desk, custodial, ..."
-},
-{
-"id": "t3_1y78ufv",
-"title": "how do i find a sublet in NYC?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y78ufv/how_do_i_find_a_sublet_in_nyc/",
-"t": 1795871046,
-"author": "",
-"lists": [],
-"snippet": "im moving to nyc to work fulltime and need to find a sublet 20-30 mins away from SoHo asap, but everything I see is crazy expensive."
-},
-{
-"id": "t3_1y70mf7",
-"title": "What is up with all the sh*t in subways nowadays?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y70mf7/what_is_up_with_all_the_sht_in_subways_nowadays/",
-"t": 1795871046,
-"author": "",
-"lists": [],
-"snippet": "I grew up in the city and moved away for a number of years and just recently moved back. And I can't help but notice the overwhelming amount of ..."
-},
-{
-"id": "t3_1y6g127",
-"title": "$2350 Room W Pvt Bathroom in Williamsburg for month of Jan 2027",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y6g127/2350_room_w_pvt_bathroom_in_williamsburg_for/",
-"t": 1795871046,
-"author": "",
-"lists": [],
-"snippet": "Subleazing for the month of January, few days before or after flexible. Centrally located between MJL and G trains. Building has laundry on site\u2026"
 }
 ],
-"checked_week": 648,
-"checked_today": 253
+"checked_week": 655,
+"checked_today": 261
 }
