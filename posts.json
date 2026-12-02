@@ -1,5 +1,5 @@
 {
-"checked": 1796225655,
+"checked": 1796226553,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -4959,9 +4959,57 @@
 "id": "t3_1yaz9yb",
 "t": 1796225616,
 "topics": []
+},
+{
+"id": "t3_1yay4vv",
+"t": 1796226518,
+"topics": []
+},
+{
+"id": "t3_1yb0bx8",
+"t": 1796226518,
+"topics": []
+},
+{
+"id": "t3_1yb0nxd",
+"t": 1796226518,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yay4vv",
+"title": "UES studio available",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yay4vv/ues_studio_available/",
+"t": 1796226518,
+"author": "",
+"lists": [],
+"snippet": "I broke my lease and they are looking for a new tenant. Happy to answer questions about the building or unit. I have no say in the price\u2026"
+},
+{
+"id": "t3_1yb0bx8",
+"title": "Huge 1-bed in luxury building near Central Park and subways + DECEMBER RENT FREE",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yb0bx8/huge_1bed_in_luxury_building_near_central_park/",
+"t": 1796226518,
+"author": "",
+"lists": [],
+"snippet": "Looking for a lease assignment for January 2026 through June 2027 in a fantastic building. Here is the SE link: The Monterey at Lexington ..."
+},
+{
+"id": "t3_1yb0nxd",
+"title": "Help Negotiating Rental Increase?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yb0nxd/help_negotiating_rental_increase/",
+"t": 1796226518,
+"author": "",
+"lists": [],
+"snippet": "A new leasing company took over just before the most recent lease renewal from the beginning of this year. They raised the rent 5%. Yesterday, I got a ..."
+},
 {
 "id": "t3_1yazun4",
 "title": "Residents say FlyNYON tourist helicopters from hell are shaking their homes and setting off ...",
@@ -11528,30 +11576,8 @@
 "author": "",
 "lists": [],
 "snippet": "Westfield vs Longview football live updates: Score, highlights, predictions, analysis ... The Westfield Mustangs (10-2) and Longview Lobos (11-1) meet ..."
-},
-{
-"id": "https://www.notllocal.com/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2183783",
-"title": "Madison vs South Lakes football live updates: Score, highlights, predictions, analysis",
-"sub": "",
-"where": "notllocal.com",
-"url": "https://www.notllocal.com/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2183783",
-"t": 1795890248,
-"author": "",
-"lists": [],
-"snippet": "Madison vs South Lakes football live updates: Score, highlights, predictions, analysis. Sunday, November 29, 2026 12:21 AM - Monday, November 30 ..."
-},
-{
-"id": "https://www.tallahatchienews.ms/node/481392",
-"title": "WEEK 13: James Madison vs Coastal Carolina LIVE FREE College Football ... - The Sun-Sentinel",
-"sub": "",
-"where": "tallahatchienews.ms",
-"url": "https://www.tallahatchienews.ms/node/481392",
-"t": 1795881105,
-"author": "",
-"lists": [],
-"snippet": "WEEK 13: James Madison vs Coastal Carolina LIVE FREE College Football Week 13 Saturday, November 28, 2026. new. College Football Playoff Bracket ..."
 }
 ],
-"checked_week": 654,
-"checked_today": 217
+"checked_week": 657,
+"checked_today": 201
 }
