@@ -1,5 +1,5 @@
 {
-"checked": 1796196747,
+"checked": 1796197652,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1447,7 +1447,7 @@
 },
 {
 "key": "family",
-"count": 12
+"count": 11
 },
 {
 "key": "towns",
@@ -1467,13 +1467,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y4muzh",
-"t": 1795592767,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1y4tyj8",
 "t": 1795604474,
@@ -11552,6 +11545,6 @@
 "snippet": "Hi! My name is Dave (33) and I've currently got my eye on this 6 bedroom townhouse apartment in Bushwick for at least the next year (I'm planning ..."
 }
 ],
-"checked_week": 666,
-"checked_today": 270
+"checked_week": 665,
+"checked_today": 269
 }
