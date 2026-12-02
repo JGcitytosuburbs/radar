@@ -1,8 +1,22 @@
 {
-"checked": 1796210264,
+"checked": 1796211200,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yans12",
+"title": "Living in hotels in need of a room or studio",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yans12/living_in_hotels_in_need_of_a_room_or_studio/",
+"t": 1796211153,
+"author": "",
+"lists": [
+"nj",
+"rent"
+],
+"snippet": "Hey Reddit. Going to make a long story short here. Im in a need of a room or studio with a month to month for $1000 or less per month in north or\u2026"
+},
 {
 "id": "t3_1yan6tm",
 "title": "In this situation is moving to NYC worth it or not?",
@@ -1443,7 +1457,7 @@
 },
 {
 "key": "commute",
-"count": 13
+"count": 11
 },
 {
 "key": "family",
@@ -1460,94 +1474,9 @@
 {
 "key": "taxes",
 "count": 3
-},
-{
-"key": "selling",
-"count": 1
 }
 ],
 "seen": [
-{
-"id": "t3_1y4t7hf",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y508ky",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y4vkcm",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y4l1qt",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y4e1wo",
-"t": 1795606276,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1y4sgqy",
-"t": 1795606276,
-"topics": [
-"selling"
-]
-},
-{
-"id": "t3_1y4fuds",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y53m6o",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y4xg2d",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y4vk4g",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y4s7q9",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y4x37t",
-"t": 1795606276,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1y4rd02",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y4opsv",
-"t": 1795606276,
-"topics": []
-},
-{
-"id": "t3_1y4bhzv",
-"t": 1795606276,
-"topics": []
-},
 {
 "id": "t3_1y573s6",
 "t": 1795623618,
@@ -4882,6 +4811,11 @@
 {
 "id": "t3_1yauhr3",
 "t": 1796210216,
+"topics": []
+},
+{
+"id": "t3_1yans12",
+"t": 1796211153,
 "topics": []
 }
 ],
@@ -11487,6 +11421,6 @@
 "snippet": "662 votes, 121 comments. I'm getting sick and tired of seeing these sketchy cars all over NJ. This car is outfitted with a police package ..."
 }
 ],
-"checked_week": 653,
-"checked_today": 246
+"checked_week": 639,
+"checked_today": 224
 }
