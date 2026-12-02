@@ -1,5 +1,5 @@
 {
-"checked": 1796238715,
+"checked": 1796239747,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -5247,9 +5247,25 @@
 "id": "t3_1yb6iqv",
 "t": 1796238667,
 "topics": []
+},
+{
+"id": "t3_1yb625y",
+"t": 1796239706,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yb625y",
+"title": "In need of roommate for January",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yb625y/in_need_of_roommate_for_january/",
+"t": 1796239706,
+"author": "",
+"lists": [],
+"snippet": "Hello I need a roommate to move in to a spare room in my apartment for January. Zip code is 10466. All utilities and rent is $1000 a month."
+},
 {
 "id": "t3_1yb65ck",
 "title": "Sacramento area or similarly stable markets, how's morale?",
@@ -11838,19 +11854,8 @@
 "author": "",
 "lists": [],
 "snippet": "406 votes, 170 comments. im 20F and I rent a small two-bedroom house with my best friend. last week our landlord came by to replace the kitchen\u2026"
-},
-{
-"id": "t3_1y7p265",
-"title": "I did it! Hungary, 125.00\u20ac 3%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y7p265/i_did_it_hungary_12500_3/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "It might look cheap in euros, especially for a place with a balcony, but in Hungary it really isn't\u2014especially unrenovated."
 }
 ],
-"checked_week": 704,
-"checked_today": 179
+"checked_week": 705,
+"checked_today": 178
 }
