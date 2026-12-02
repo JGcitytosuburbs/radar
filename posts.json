@@ -1,5 +1,5 @@
 {
-"checked": 1796248566,
+"checked": 1796249473,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -5380,9 +5380,68 @@
 "id": "t3_1ybauma",
 "t": 1796248531,
 "topics": []
+},
+{
+"id": "t3_1yb5j3x",
+"t": 1796249426,
+"topics": []
+},
+{
+"id": "t3_1yba5yt",
+"t": 1796249426,
+"topics": []
+},
+{
+"id": "t3_1yb8t9b",
+"t": 1796249426,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yb5j3x",
+"title": "Sculptra at filir",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yb5j3x/sculptra_at_filir/",
+"t": 1796249426,
+"author": "",
+"lists": [],
+"snippet": "Hi, has anyone done sculptra at filir? Were you happy with it and is there anyone you recommend to do it there?"
+},
+{
+"id": "t3_1yba5yt",
+"title": "Also lookin for my Spotify twin, all the way from Finland",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yba5yt/also_lookin_for_my_spotify_twin_all_the_way_from/",
+"t": 1796249426,
+"author": "",
+"lists": [],
+"snippet": "We seem to have many common artists and even a Finnish one. Who are you mysterious Hoboken person?"
+},
+{
+"id": "t3_1yb8p68",
+"title": "Looking for my Spotify twin\u263a\ufe0f\u2764\ufe0f",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yb8p68/looking_for_my_spotify_twin/",
+"t": 1796249426,
+"author": "",
+"lists": [],
+"snippet": "Not sure what the location of mine would be, but maybe Bradford, Leeds, Cleckheaton? England, UK Sunset Sons and Alex Warren fans?"
+},
+{
+"id": "t3_1yb8t9b",
+"title": "33M in Jersey City, Hoping to Meet Some Hoboken Locals",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yb8t9b/33m_in_jersey_city_hoping_to_meet_some_hoboken/",
+"t": 1796249426,
+"author": "",
+"lists": [],
+"snippet": "I'm usually up for grabbing food or coffee, going for a walk along the waterfront, biking, or checking out somewhere new. I also enjoy hiking, ..."
+},
 {
 "id": "t3_1ybaql8",
 "title": "35+ New Jersey Christmas tree and menorah lightings + parades for 2026",
@@ -11938,52 +11997,8 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the Madison vs Centreville - Girls Junior Varsity Lacrosse 05/03/2027 live and on demand online on the NFHS Network."
-},
-{
-"id": "https://www.maxpreps.com/ga/basketball/game/morgan-county-madison-vs-social-circle/jv/12-5-2026/?c=fd209711-9ba3-4c43-aa1d-19f346fd3965",
-"title": "Morgan County vs Social Circle | Basketball | 12/05/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ga/basketball/game/morgan-county-madison-vs-social-circle/jv/12-5-2026/?c=fd209711-9ba3-4c43-aa1d-19f346fd3965",
-"t": 1795966187,
-"author": "",
-"lists": [],
-"snippet": "The Morgan County JV basketball team has an away non-conference game @ Social Circle (GA) on Saturday, December 5 @ 10:30a."
-},
-{
-"id": "https://www.maxpreps.com/il/basketball/game/argo-summit-vs-chicago-christian-palos-heights/freshman/12-5-2026/?c=ea0b2dc5-c7c2-4da7-92d0-e84586af95b4",
-"title": "Argo vs Chicago Christian | Basketball | 12/05/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/il/basketball/game/argo-summit-vs-chicago-christian-palos-heights/freshman/12-5-2026/?c=ea0b2dc5-c7c2-4da7-92d0-e84586af95b4",
-"t": 1795963732,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Argo (Summit, IL) vs Chicago Christian (Palos Heights, IL) Non-Conference Basketball Game on ..."
-},
-{
-"id": "https://www.si.com/high-school/stats/california/baseball/games/6924396-madison-vs-point-loma",
-"title": "Madison vs Point Loma JV Baseball - Apr 27, 2027 - High School On SI - Sports Illustrated",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/california/baseball/games/6924396-madison-vs-point-loma",
-"t": 1795960863,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs Point Loma California game on Apr 27, 2027."
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/game/cannelton-vs-christian-academy-of-madison/12-5-2026/?c=03828bb3-f1a0-49f4-8070-540e3e6feb23",
-"title": "Christian Academy of Madison vs Cannelton | Basketball | 12/05/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/in/basketball/game/cannelton-vs-christian-academy-of-madison/12-5-2026/?c=03828bb3-f1a0-49f4-8070-540e3e6feb23",
-"t": 1795957141,
-"author": "",
-"lists": [],
-"snippet": "The Christian Academy of Madison varsity basketball team has an away conference game @ Cannelton (IN) on Saturday, December 5 @ 6:30p."
 }
 ],
-"checked_week": 725,
-"checked_today": 174
+"checked_week": 728,
+"checked_today": 168
 }
