@@ -1,5 +1,5 @@
 {
-"checked": 1796189522,
+"checked": 1796190429,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -4894,9 +4894,41 @@
 "id": "t3_1yan6tm",
 "t": 1796189483,
 "topics": []
+},
+{
+"id": "t3_1yap1y3",
+"t": 1796190391,
+"topics": []
+},
+{
+"id": "t3_1yaoyyp",
+"t": 1796190391,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yap1y3",
+"title": "Help for rentals that allows 4 small dogs",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yap1y3/help_for_rentals_that_allows_4_small_dogs/",
+"t": 1796190391,
+"author": "",
+"lists": [],
+"snippet": "I know four dogs is a big ask, even in pet-friendly buildings, and I'm happy to pay a pet fee for each dog. Has anyone rented in NYC with multiple ..."
+},
+{
+"id": "t3_1yaoyyp",
+"title": "OFFERING: Large Bedroom in StuyTown \u2013 3 Bed / 1 Bath Apartment",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaoyyp/offering_large_bedroom_in_stuytown_3_bed_1_bath/",
+"t": 1796190391,
+"author": "",
+"lists": [],
+"snippet": "Price: $2317/month + $40 A/C + $25\u201330/month Wi-Fi. Base rent includes gas, heat, and electricity. \u2022 Dates Available: Around December 7, ..."
+},
 {
 "id": "t3_1yal37t",
 "title": "Where to meet new people in Jersey besides dating apps?",
@@ -11474,30 +11506,8 @@
 "author": "",
 "lists": [],
 "snippet": "Joint Gross Income: $130,000/year (~$10,833/month). Current Home: Townhome in MD bought in 2024 on an FHA loan (planning to keep and rent out; ..."
-},
-{
-"id": "t3_1y73l33",
-"title": "Help me choose: Should I buy an existing larger home or a new small home?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y73l33/help_me_choose_should_i_buy_an_existing_larger/",
-"t": 1795871048,
-"author": "",
-"lists": [],
-"snippet": "The two options I see as practical for myself are: Buying some land for 30% of the budget, and buying a small but well-built modular home with the ..."
-},
-{
-"id": "t3_1y71gvj",
-"title": "Would this make you nervous?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y71gvj/would_this_make_you_nervous/",
-"t": 1795871048,
-"author": "",
-"lists": [],
-"snippet": "Hire a structural engineer to examine and produce a quote to mitigate/fix. Everyone is okay with different levels of risk."
 }
 ],
-"checked_week": 656,
-"checked_today": 262
+"checked_week": 658,
+"checked_today": 263
 }
