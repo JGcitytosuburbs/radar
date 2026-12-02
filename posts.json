@@ -1,5 +1,5 @@
 {
-"checked": 1796194941,
+"checked": 1796195847,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1439,7 +1439,7 @@
 },
 {
 "key": "schools",
-"count": 17
+"count": 18
 },
 {
 "key": "commute",
@@ -1467,11 +1467,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y4zv4p",
-"t": 1795590799,
-"topics": []
-},
 {
 "id": "t3_1y4muzh",
 "t": 1795592767,
@@ -4939,6 +4934,13 @@
 "id": "t3_1yaqdg8",
 "t": 1796192190,
 "topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/california/volleyball/games/6929149-montclair-vs-ontario",
+"t": 1796191076,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -5031,6 +5033,17 @@
 "snippet": "Hi! I am apartment sitting for a family member by the waterfront. Anyone tryna crash to pass the time??"
 },
 {
+"id": "https://www.si.com/high-school/stats/california/volleyball/games/6929149-montclair-vs-ontario",
+"title": "Montclair vs Ontario JV Girls Volleyball - Sep 16, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/california/volleyball/games/6929149-montclair-vs-ontario",
+"t": 1796191076,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Montclair vs Ontario California game on Sep 16, 2027."
+},
+{
 "id": "t3_1yap1y3",
 "title": "Help for rentals that allows 4 small dogs",
 "sub": "NYCapartments",
@@ -5051,6 +5064,28 @@
 "author": "",
 "lists": [],
 "snippet": "Price: $2317/month + $40 A/C + $25\u201330/month Wi-Fi. Base rent includes gas, heat, and electricity. \u2022 Dates Available: Around December 7, ..."
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/uc-irvine-vs-uc-san-diego-dec-05-2026/",
+"title": "UC Irvine vs UC San Diego Women's College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/uc-irvine-vs-uc-san-diego-dec-05-2026/",
+"t": 1796190234,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Penn St.: Spread \u00b7 Incarnate Word vs Southeastern Louisiana \u00b7 Texas St. vs North Dakota \u00b7 East Carolina vs Coastal Carolina: Point ..."
+},
+{
+"id": "https://www.maxpreps.com/in/basketball/game/pendleton-heights-vs-westfield/jv/12-1-2026/?c=bd733245-e978-45a2-ba15-ea29d603e214",
+"title": "Westfield vs Pendleton Heights | Basketball | 12/01/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/in/basketball/game/pendleton-heights-vs-westfield/jv/12-1-2026/?c=bd733245-e978-45a2-ba15-ea29d603e214",
+"t": 1796189935,
+"author": "",
+"lists": [],
+"snippet": "No result has been reported for the Westfield JV basketball away non-conference game @ Pendleton Heights (Pendleton, IN)."
 },
 {
 "id": "t3_1yal37t",
@@ -5174,6 +5209,17 @@
 "snippet": "Hello! I am moving from California and looking at apartments primarily in Harlem. I was wondering specifically what is East Harlem like?"
 },
 {
+"id": "https://www.maxpreps.com/ct/football/game/hand-madison-vs-law-milford/12-6-2026/?c=325752f4-63f8-4c9c-baa4-7d06c843b841",
+"title": "Hand vs Law | Football | 12/06/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ct/football/game/hand-madison-vs-law-milford/12-6-2026/?c=325752f4-63f8-4c9c-baa4-7d06c843b841",
+"t": 1796186468,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Hand (Madison, CT) vs Law (Milford, CT) Playoff Football Game on Sun, 12/06/2026."
+},
+{
 "id": "t3_1yahs4l",
 "title": "Endodontist",
 "sub": "Hoboken",
@@ -5205,6 +5251,17 @@
 "author": "",
 "lists": [],
 "snippet": "Looking for a dog walker for 3 days a week. Need someone reliable and communicative."
+},
+{
+"id": "https://www.nfhsnetwork.com/events/madison-high-school-san-diego-ca/gam6bb6ad257c",
+"title": "Madison vs Canyon Hills - Girls Junior Varsity Soccer 12/02/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/madison-high-school-san-diego-ca/gam6bb6ad257c",
+"t": 1796183598,
+"author": "",
+"lists": [],
+"snippet": "Watch the Madison vs Canyon Hills - Girls Junior Varsity Soccer 12/02/2026 live and on demand online on the NFHS Network."
 },
 {
 "id": "t3_1yagp3n",
@@ -5260,6 +5317,17 @@
 "author": "",
 "lists": [],
 "snippet": "I'm subletting my room on Henry Street in the Lower East Side from December 9 to Feb 15 while I'm away. The Details: Dates: Dec 9 \u2013 Feb 1\u2026"
+},
+{
+"id": "https://www.maxpreps.com/in/basketball/girls/game/bloomington-north-vs-westfield/jv/12-5-2026/?c=c4354000-6f52-48eb-a1c2-0dd17115af53",
+"title": "Westfield vs Bloomington North | Basketball | 12/05/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/in/basketball/girls/game/bloomington-north-vs-westfield/jv/12-5-2026/?c=c4354000-6f52-48eb-a1c2-0dd17115af53",
+"t": 1796182624,
+"author": "",
+"lists": [],
+"snippet": "The Westfield JV basketball team has an away non-conference game @ Bloomington North (Bloomington, IN) on Saturday, December 5 @ 12p."
 },
 {
 "id": "t3_1yakoew",
@@ -5339,6 +5407,17 @@
 "snippet": "McNair students and staff in Jersey City after a threatening phone call turned out to be a swatting attempt and therefore \"was a false alarm.\""
 },
 {
+"id": "https://www.si.com/high-school/stats/missouri/girls-basketball/games/7077906-lees-summit-vs-raymorepeculiar",
+"title": "Lee's Summit vs Raymore-Peculiar Girls Basketball - Dec 1, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/missouri/girls-basketball/games/7077906-lees-summit-vs-raymorepeculiar",
+"t": 1796182143,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Lee's Summit vs Raymore-Peculiar Missouri game on Dec 1, 2026."
+},
+{
 "id": "t3_1yajtgu",
 "title": "Astoria, Queens | 1BR, 723 sq ft | Available Jan 1, 2027",
 "sub": "NYCapartments",
@@ -5416,6 +5495,17 @@
 "snippet": "Resolves Yes if James Madison wins the James Madison vs Penn St. women's college basketball game originally scheduled for Dec 2, 2026.Outcome verified ..."
 },
 {
+"id": "https://www.maxpreps.com/in/basketball/girls/game/east-central-st-leon-vs-madison/jv/12-5-2026/?c=97db212a-0b95-495c-91f1-a4cfae9bbe91",
+"title": "Madison vs East Central | Basketball | 12/05/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/in/basketball/girls/game/east-central-st-leon-vs-madison/jv/12-5-2026/?c=97db212a-0b95-495c-91f1-a4cfae9bbe91",
+"t": 1796178556,
+"author": "",
+"lists": [],
+"snippet": "The Madison JV basketball team has an away non-conference game @ East Central (St. Leon, IN) on Saturday, December 5 @ 1p."
+},
+{
 "id": "https://6amcity.com/ca/san-jose/events/summit-vs-oak-hills-girls-varsity-basketball-14582136",
 "title": "Summit vs. Oak Hills | Girls Varsity Basketball | Events in San Jose | SJtoday - 6AM City",
 "sub": "",
@@ -5458,6 +5548,17 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Penn St.: Spread. James Madison wins by over 1.5 points0\u00a2. James Madison wins by over 12.5 points0\u00a2. James Madison wins by over 15.5 ..."
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/girls/game/madison-san-diego-vs-pacific-ridge-carlsbad/12-2-2026/?c=9766d0a0-fc59-4db2-ae92-66ef7d178ba1",
+"title": "Madison vs Pacific Ridge | Basketball | 12/02/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/girls/game/madison-san-diego-vs-pacific-ridge-carlsbad/12-2-2026/?c=9766d0a0-fc59-4db2-ae92-66ef7d178ba1",
+"t": 1796176253,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Madison (San Diego, CA) vs Pacific Ridge (Carlsbad, CA) Non-Conference Basketball Game on Wed ..."
 },
 {
 "id": "t3_1yajul3",
@@ -5713,6 +5814,17 @@
 "snippet": "12.7M posts. Discover videos related to Madison Vs Milby on TikTok. See more videos about Madison Vs Mccall, Madison V, Madison and Mila, ..."
 },
 {
+"id": "https://www.nfhsnetwork.com/events/summit-high-school-frisco-co/gam84419c0559?maxpreps=maxpreps&utm_campaign=school-home&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa1g",
+"title": "Summit vs Bear Creek - Boys Freshman Basketball 12/05/2026 | Live & On Demand - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/summit-high-school-frisco-co/gam84419c0559?maxpreps=maxpreps&utm_campaign=school-home&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa1g",
+"t": 1796175131,
+"author": "",
+"lists": [],
+"snippet": "Watch the Summit vs Bear Creek - Boys Freshman Basketball 12/05/2026 live and on demand online on the NFHS Network."
+},
+{
 "id": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/chattanooga-vs-charleston-southern-dec-05-2026/",
 "title": "Chattanooga vs Charleston Southern Women's College Basketball Prediction Market - Robinhood",
 "sub": "",
@@ -5722,6 +5834,17 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Penn St.: Point Total \u00b7 Tulane vs UCF \u00b7 Western Michigan vs Wisconsin \u00b7 Southern Illinois vs Southeast Missouri St.: Spread \u00b7 BYU vs ..."
+},
+{
+"id": "https://www.nfhsnetwork.com/events/madison-high-school-rexburg-id/gam0c601039aa",
+"title": "Madison vs Twin Falls - Girls Freshman Basketball 12/01/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/madison-high-school-rexburg-id/gam0c601039aa",
+"t": 1796172711,
+"author": "",
+"lists": [],
+"snippet": "Watch the Madison vs Twin Falls - Girls Freshman Basketball 12/01/2026 live and on demand online on the NFHS Network."
 },
 {
 "id": "https://sports.yahoo.com/high-school-sports/articles/bracket-set-2026-first-financial-230708650.html",
@@ -11420,129 +11543,8 @@
 "author": "",
 "lists": [],
 "snippet": "first, I know what I signed up for but I just want some advice or insights. I moved here about 9months ago. I live on the 4th floor of a building\u2026"
-},
-{
-"id": "t3_1y6skpi",
-"title": "LEASE TAKEOVER | Greenwich Village / West Village | 1 Bed, 1 Bath",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y6skpi/lease_takeover_greenwich_village_west_village_1/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "108 votes, 49 comments. Hi everyone! I'm looking for someone to take over the lease of our absolutely lovely one-bedroom apartment in Greenwich\u2026"
-},
-{
-"id": "t3_1y6ze6n",
-"title": "Best way to apartment hunt?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y6ze6n/best_way_to_apartment_hunt/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "I browsed on Zillow and other apartment sites. At the same time I would religiously check NYC Housing Connect for new lottery units. I applied like ..."
-},
-{
-"id": "t3_1y7cpmk",
-"title": "Location is the greatest asset of this apartment! No broker's fee. (Greenpoint, Williamsburg",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y7cpmk/3550_2br_location_is_the_greatest_asset_of_this/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "Greenpoint is New York City's most populous borough. Its neighborhoods range from waterfront towers in Williamsburg and Dumbo\u2026"
-},
-{
-"id": "t3_1y7bxex",
-"title": "Bedroom Sublet | Astoria, Queens | Dec 23 \u2013 Jan 23",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y7bxex/bedroom_sublet_astoria_queens_dec_23_jan_23/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "Subletting a spacious master bedroom in a 2-bedroom apartment in Astoria over winter break! Female roommates only! Dates: December 23, 2026\u2026"
-},
-{
-"id": "t3_1y76ahh",
-"title": "LAST SUBLET AVAILABLE | DECEMBER 1\u201314 | HELL'S KITCHEN, MANHATTAN \ud83c\udfd9\ufe0f",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y76ahh/last_sublet_available_december_114_hells_kitchen/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "Looking to sublet my room in a beautiful duplex apartment in Hell's Kitchen for two weeks, from December 1st to December 14th!"
-},
-{
-"id": "t3_1y73hhu",
-"title": "2 Bedroom, $3,700 - Flexible Move in! LEASE TAKEOVER!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y73hhu/2_bedroom_3700_flexible_move_in_lease_takeover/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "A 2 BEDROOM WITH ALL AMENITIES INCLUDED, LESS THAN 4K - Located by Brooklyn Museum - 2 Bed 1 Bath - Dishwasher & Laundry In Unit ~10 Minutes to ..."
-},
-{
-"id": "t3_1y73ga1",
-"title": "r/NYCapartments - Brooklyn Room Sublet | January\u2013April 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y73ga1/brooklyn_room_sublet_januaryapril_2027_1100month/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "I am subletting a room in my three-bedroom apartment in Prospect Lefferts Garden (Nostrand Ave and Hawthorne St) from January 1\u2013April 30, 2027, ..."
-},
-{
-"id": "t3_1y6q0wg",
-"title": "Potential flooding",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y6q0wg/potential_flooding/",
-"t": 1795871048,
-"author": "",
-"lists": [],
-"snippet": "We're under contract and set to close on Monday (11/30), but the home is in an area currently being slammed by this Thanksgiving nor'easter."
-},
-{
-"id": "t3_1y6x5un",
-"title": "Found a home with an amazing layout I like in a good location but have hesitations, looking ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y6x5un/found_a_home_with_an_amazing_layout_i_like_in_a/",
-"t": 1795871048,
-"author": "",
-"lists": [],
-"snippet": "House was built in 1925, normal for this area. The first couple pics I'm pretty sure is asbestos tape. But it also looks like black mold spots? The ..."
-},
-{
-"id": "t3_1y6yr27",
-"title": "Lack of building regs",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y6yr27/lack_of_building_regs/",
-"t": 1795871048,
-"author": "",
-"lists": [],
-"snippet": "We haven't been able to obtain anything from the sellers yet and it's causing a lot of concern. We are already going to have to replace the roof not ..."
-},
-{
-"id": "t3_1y7a1q8",
-"title": "Our appraisal came in $12k below the agreed purchase price, leaving us with an ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y7a1q8/our_appraisal_came_in_12k_below_the_agreed/",
-"t": 1795871048,
-"author": "",
-"lists": [],
-"snippet": "That being said, I'd personally never buy for more than the appraised value for a home. But I still see it done..."
 }
 ],
 "checked_week": 665,
-"checked_today": 268
+"checked_today": 269
 }
