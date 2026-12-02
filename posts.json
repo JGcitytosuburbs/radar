@@ -1,5 +1,5 @@
 {
-"checked": 1796184096,
+"checked": 1796184996,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -4811,9 +4811,57 @@
 "id": "t3_1yagp3n",
 "t": 1796183174,
 "topics": []
+},
+{
+"id": "t3_1yahs4l",
+"t": 1796184950,
+"topics": []
+},
+{
+"id": "t3_1yam1m1",
+"t": 1796184950,
+"topics": []
+},
+{
+"id": "t3_1yaglrr",
+"t": 1796184950,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yahs4l",
+"title": "Endodontist",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yahs4l/endodontist/",
+"t": 1796184950,
+"author": "",
+"lists": [],
+"snippet": "I know there's a dozen dentist posts, but Im looking for an Endodontist, just for a specific opinion. I have a dentist in the city and trying to\u2026"
+},
+{
+"id": "t3_1yam1m1",
+"title": "A good new \"used\" car for Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yam1m1/a_good_new_used_car_for_hoboken/",
+"t": 1796184950,
+"author": "",
+"lists": [],
+"snippet": "Looks like my 2013 Hyundai is on its way out the door.. lol. Its got about 170k miles on it. Banged up a bit, starting to show signs of age Since ..."
+},
+{
+"id": "t3_1yaglrr",
+"title": "Dog walker",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yaglrr/dog_walker/",
+"t": 1796184950,
+"author": "",
+"lists": [],
+"snippet": "Looking for a dog walker for 3 days a week. Need someone reliable and communicative."
+},
 {
 "id": "t3_1yagp3n",
 "title": "Find public and municipal parking in the Northeast (NJ/NY/CT/MA/PA) (FREE online tool)",
@@ -11380,41 +11428,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hello everyone. I am a 24M Dominican-American working in the tech industry. I recently moved to the area, and I enjoy reading, working out, and\u2026"
-},
-{
-"id": "t3_1y74rkp",
-"title": "After the Storm",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y74rkp/after_the_storm/",
-"t": 1795871042,
-"author": "",
-"lists": [],
-"snippet": "Lots of leaves and garbage piled up on the sidewalks. Everybody do their civil duty and get out there with a broom and clean your section of ..."
-},
-{
-"id": "t3_1y77kot",
-"title": "What was the worst part of finding a room or roommate in Hoboken?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y77kot/what_was_the_worst_part_of_finding_a_room_or/",
-"t": 1795871042,
-"author": "",
-"lists": [],
-"snippet": "Before building more, I want to hear from people who've actually searched here: stale listings, ghosting, broker chaos, or meeting strangers with no ..."
-},
-{
-"id": "t3_1y7bpap",
-"title": "Van Leeuwen Ice cream?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y7bpap/van_leeuwen_ice_cream/",
-"t": 1795871042,
-"author": "",
-"lists": [],
-"snippet": "So, I'm near the talking stage with this girl I'm really into, and I want to know if I should take her out on a small date to this ice cream place ..."
 }
 ],
-"checked_week": 642,
-"checked_today": 248
+"checked_week": 645,
+"checked_today": 251
 }
