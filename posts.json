@@ -1,5 +1,5 @@
 {
-"checked": 1796236055,
+"checked": 1796237483,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1540,7 +1540,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 24
+"count": 25
 },
 {
 "key": "schools",
@@ -5210,9 +5210,91 @@
 "id": "t3_1yb24oj",
 "t": 1796236011,
 "topics": []
+},
+{
+"id": "t3_1yb5b4m",
+"t": 1796237446,
+"topics": []
+},
+{
+"id": "t3_1yb5u77",
+"t": 1796237446,
+"topics": []
+},
+{
+"id": "t3_1yb54zx",
+"t": 1796237446,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yb5xqi",
+"t": 1796237446,
+"topics": []
+},
+{
+"id": "t3_1yb26t2",
+"t": 1796237446,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yb5b4m",
+"title": "Sublet: 2BR, 1BA; Carroll Gardens",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yb5b4m/sublet_2br_1ba_carroll_gardens/",
+"t": 1796237446,
+"author": "",
+"lists": [],
+"snippet": "Subletting my 2-bedroom, 1 bathroom apartment in Carroll Gardens, Brooklyn. 1 year lease (ongoing if needed). It's furnished (can pick and choose\u2026"
+},
+{
+"id": "t3_1yb5u77",
+"title": "LF Roommate in 3 Bed/1.5 bath apartment in Roosavelt Island",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yb5u77/lf_roommate_in_3_bed15_bath_apartment_in/",
+"t": 1796237446,
+"author": "",
+"lists": [],
+"snippet": "Hi my name is Ryan. Me (26M) and my other roommate Shun (23M) are looking for a third roommate ASAP to sign a lease with starting January 1st, ..."
+},
+{
+"id": "t3_1yb54zx",
+"title": "21M LFA - February First Move-In, Budget: 1500 - 2100",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yb54zx/21m_lfa_february_first_movein_budget_1500_2100/",
+"t": 1796237446,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone. I'm a 21M who works in tech around the Wall Street area. I currently live in the UES and I am looking to move to the LES, Chinatown\u2026"
+},
+{
+"id": "t3_1yb5xqi",
+"title": "Looking for Short Term Sub Lease in Brooklyn",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yb5xqi/looking_for_short_term_sub_lease_in_brooklyn/",
+"t": 1796237446,
+"author": "",
+"lists": [],
+"snippet": "Hi there, looking for a short term sub lease or lease takeover, Ideally from Feb - May. But open to when it ends. Married. Employed. Great credit\u2026"
+},
+{
+"id": "t3_1yb26t2",
+"title": "Is my broker hustling me?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yb26t2/is_my_broker_hustling_me/",
+"t": 1796237446,
+"author": "",
+"lists": [],
+"snippet": "I'm relatively new to the NYC apartment search and would really appreciate some advice from anyone familiar with the FARE Act. I responded to a\u2026"
+},
 {
 "id": "t3_1yb5p43",
 "title": "Thoughts on pulling from retirement to purchase first home.",
@@ -11757,63 +11839,8 @@
 "author": "",
 "lists": [],
 "snippet": "Just need a piece of advice or lending a hand.Im only sure I can achieve it & I need to find if it's worth noting for my future self."
-},
-{
-"id": "t3_1y81urf",
-"title": "What would be a fair offer?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y81urf/what_would_be_a_fair_offer/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "Hello everyone, longtime lurker here! We are planning on making an offer on a 12 year old condo here in Vancouver, CA."
-},
-{
-"id": "t3_1y7rhie",
-"title": "Navy Federal nightmare",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y7rhie/navy_federal_nightmare/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "We looked at a house and put in an offer 2 months ago. We did a 60 day close because we were told VA loans can be longer and the seller appreciated ..."
-},
-{
-"id": "t3_1y82zb5",
-"title": "Questions/timeline",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y82zb5/questionstimeline/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "Hey guys! I am under contract for my first home! I have been pre-approved and submitted lots of paperwork to my loan officer as well as singed ..."
-},
-{
-"id": "t3_1y7ukfp",
-"title": "Are these issues common?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y7ukfp/are_these_issues_common/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "Foundation: Cracked brick, uneven floors, and sticking doors. The yard slopes toward the house on one side. Inspector is recommending to have a ..."
-},
-{
-"id": "t3_1y85x3i",
-"title": "Potential first time home buyer. Can I afford it?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y85x3i/potential_first_time_home_buyer_can_i_afford_it/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "The home price is 900k, the monthly mortgage is 7k after 20% down due to high property taxes. It has an apartment that can be rented for approx 2400k ..."
 }
 ],
-"checked_week": 697,
-"checked_today": 178
+"checked_week": 702,
+"checked_today": 177
 }
