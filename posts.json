@@ -1,5 +1,5 @@
 {
-"checked": 1796239747,
+"checked": 1796240651,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -5252,9 +5252,25 @@
 "id": "t3_1yb625y",
 "t": 1796239706,
 "topics": []
+},
+{
+"id": "t3_1yb7oe7",
+"t": 1796240613,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yb7oe7",
+"title": "Cozy West village studio!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yb7oe7/cozy_west_village_studio/",
+"t": 1796240613,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! Looking to sublet my studio apartment in the heart of the West Village starting December 22nd until end of Feb (for 3600$ a month)."
+},
 {
 "id": "t3_1yb625y",
 "title": "In need of roommate for January",
@@ -11843,19 +11859,8 @@
 "author": "",
 "lists": [],
 "snippet": "By December 2027 My goal is to purchase a house in central ish nj with a budget maxing out at 400k and that's at the financial equivalent of ..."
-},
-{
-"id": "t3_1y7p3jm",
-"title": "My landlord offered to sell me the house I rent. I'm 20 and have no clue where to start",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y7p3jm/my_landlord_offered_to_sell_me_the_house_i_rent/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "406 votes, 170 comments. im 20F and I rent a small two-bedroom house with my best friend. last week our landlord came by to replace the kitchen\u2026"
 }
 ],
-"checked_week": 705,
-"checked_today": 178
+"checked_week": 706,
+"checked_today": 179
 }
