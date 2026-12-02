@@ -1,5 +1,5 @@
 {
-"checked": 1796208493,
+"checked": 1796209401,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1435,7 +1435,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 24
+"count": 23
 },
 {
 "key": "schools",
@@ -1467,103 +1467,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y4tyj8",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4xebq",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4tktb",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4sh6n",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4y7o7",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4su3w",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4mil8",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4v7n5",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4vn9t",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4ul8b",
-"t": 1795604474,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y4tycx",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4t5au",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4br5w",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4e7pr",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4lgaf",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4zkk0",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4jkc8",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4i3si",
-"t": 1795604474,
-"topics": []
-},
-{
-"id": "t3_1y4rnax",
-"t": 1795604474,
-"topics": []
-},
 {
 "id": "t3_1y4t7hf",
 "t": 1795606276,
@@ -11579,6 +11482,6 @@
 "snippet": "73 votes, 34 comments. A pretty large tree fell on my family's Honda last night while it was parked. Thankfully, nobody was inside. The tree was\u2026"
 }
 ],
-"checked_week": 671,
-"checked_today": 265
+"checked_week": 652,
+"checked_today": 245
 }
