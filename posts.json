@@ -1,5 +1,5 @@
 {
-"checked": 1796207593,
+"checked": 1796208493,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -4970,9 +4970,25 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/who-are-top-returning-union-county-conference-girls-basketball-steals-leaders-in-2026-27.html",
 "t": 1796206096,
 "topics": []
+},
+{
+"id": "t3_1yauhlc",
+"t": 1796208456,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yauhlc",
+"title": "Greenpoint room with a private bathroom right next to McCarren Park",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yauhlc/greenpoint_room_with_a_private_bathroom_right/",
+"t": 1796208456,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for someone to take my room in our 3 bed / 3 bath apartment. I've loved living here and I'm only leaving because I'm moving in with ..."
+},
 {
 "id": "https://www.nj.com/highschoolsports/2026/12/who-are-top-returning-union-county-conference-girls-basketball-steals-leaders-in-2026-27.html",
 "title": "Who are top returning Union County Conference girls basketball steals leaders in 2026-27?",
@@ -11561,19 +11577,8 @@
 "author": "",
 "lists": [],
 "snippet": "73 votes, 34 comments. A pretty large tree fell on my family's Honda last night while it was parked. Thankfully, nobody was inside. The tree was\u2026"
-},
-{
-"id": "t3_1y6uksz",
-"title": "r/newjersey on Reddit: It's time people learn borders of actual towns. What are borders ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y6uksz/its_time_people_learn_borders_of_actual_towns/",
-"t": 1795873747,
-"author": "",
-"lists": [],
-"snippet": "This is for all parts of NJ so if you have borders that people get wrong, post them. I bring this up so people can learn the correct borders, but\u2026"
 }
 ],
-"checked_week": 670,
+"checked_week": 671,
 "checked_today": 265
 }
