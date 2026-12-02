@@ -1,5 +1,5 @@
 {
-"checked": 1796195847,
+"checked": 1796196747,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1454,12 +1454,12 @@
 "count": 5
 },
 {
-"key": "taxes",
+"key": "coop",
 "count": 3
 },
 {
-"key": "coop",
-"count": 2
+"key": "taxes",
+"count": 3
 },
 {
 "key": "selling",
@@ -4941,9 +4941,27 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yarlls",
+"t": 1796196701,
+"topics": [
+"coop"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yarlls",
+"title": "Car Towed while Abroad",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yarlls/car_towed_while_abroad/",
+"t": 1796196701,
+"author": "",
+"lists": [],
+"snippet": "I'm currently traveling abroad and my car was towed from my condo in NJ. I emailed the HOA and they said they were not aware of anyone calling a ..."
+},
 {
 "id": "t3_1yaox61",
 "title": "NJ health chief spars with health system over plan to reopen Jersey City hospital",
@@ -11532,19 +11550,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hi! My name is Dave (33) and I've currently got my eye on this 6 bedroom townhouse apartment in Bushwick for at least the next year (I'm planning ..."
-},
-{
-"id": "t3_1y7ab5t",
-"title": "Should I talk to new upstairs neighbor?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y7ab5t/should_i_talk_to_new_upstairs_neighbor/",
-"t": 1795871050,
-"author": "",
-"lists": [],
-"snippet": "first, I know what I signed up for but I just want some advice or insights. I moved here about 9months ago. I live on the 4th floor of a building\u2026"
 }
 ],
-"checked_week": 665,
-"checked_today": 269
+"checked_week": 666,
+"checked_today": 270
 }
