@@ -1,8 +1,21 @@
 {
-"checked": 1796247666,
+"checked": 1796248566,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ybauma",
+"title": "ISO: apt under $2.5k in Crown Heights, BK",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ybauma/iso_apt_under_25k_in_crown_heights_bk/",
+"t": 1796248531,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi everyone! I am hoping to find an apartment in Crown Heights for under $2.5k with a Jan 2026 move-in, in case anyone has any leads! BIG plus if\u2026"
+},
 {
 "id": "t3_1yb8670",
 "title": "Sped Teacher Looking for a studio or 1 bedroom",
@@ -5357,9 +5370,30 @@
 "id": "t3_1yb637h",
 "t": 1796246588,
 "topics": []
+},
+{
+"id": "t3_1ybaql8",
+"t": 1796248520,
+"topics": []
+},
+{
+"id": "t3_1ybauma",
+"t": 1796248531,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ybaql8",
+"title": "35+ New Jersey Christmas tree and menorah lightings + parades for 2026",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ybaql8/35_new_jersey_christmas_tree_and_menorah/",
+"t": 1796248520,
+"author": "",
+"lists": [],
+"snippet": "NJIB's Guide to New Jersey Christmas Tree and Menorah Lightings + Parades. Here is our guide for December 2026."
+},
 {
 "id": "t3_1yb9vp7",
 "title": "Brokerage vs Mortgage Payoff",
@@ -11948,19 +11982,8 @@
 "author": "",
 "lists": [],
 "snippet": "The Christian Academy of Madison varsity basketball team has an away conference game @ Cannelton (IN) on Saturday, December 5 @ 6:30p."
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/girls/game/cannelton-vs-christian-academy-of-madison/12-5-2026/?c=32f03594-ac59-4582-8ee1-6f1b4fce3325",
-"title": "Christian Academy of Madison vs Cannelton | Basketball | 12/05/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/in/basketball/girls/game/cannelton-vs-christian-academy-of-madison/12-5-2026/?c=32f03594-ac59-4582-8ee1-6f1b4fce3325",
-"t": 1795957141,
-"author": "",
-"lists": [],
-"snippet": "The Christian Academy of Madison varsity basketball team has an away conference game @ Cannelton (IN) on Saturday, December 5 @ 5p."
 }
 ],
-"checked_week": 723,
-"checked_today": 172
+"checked_week": 725,
+"checked_today": 174
 }
