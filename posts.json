@@ -1,8 +1,21 @@
 {
-"checked": 1796243364,
+"checked": 1796244260,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yb8670",
+"title": "Sped Teacher Looking for a studio or 1 bedroom",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yb8670/sped_teacher_looking_for_a_studio_or_1_bedroom/",
+"t": 1796244224,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi! I'm looking for a studio or 1 bedroom no more than 2k maybe 2.2k. Would love lower Manhattan or Williamsburg, East Williamsburg, or Bushwick\u2026"
+},
 {
 "id": "t3_1yb2592",
 "title": "ATL to NYC in 8 weeks",
@@ -5312,9 +5325,36 @@
 "id": "t3_1yb3ygh",
 "t": 1796243322,
 "topics": []
+},
+{
+"id": "t3_1yb8670",
+"t": 1796244224,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yb4ind",
+"title": "Should my brother do a short sale or just let his house foreclose?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yb4ind/should_my_brother_do_a_short_sale_or_just_let_his/",
+"t": 1796244227,
+"author": "",
+"lists": [],
+"snippet": "I can't guarantee there will be options as I've never been on the servicing side of mortgage banking, but the lender probably really doesn't want the ..."
+},
+{
+"id": "t3_1yayj2g",
+"title": "HUD foreclosure purchase",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yayj2g/hud_foreclosure_purchase/",
+"t": 1796244227,
+"author": "",
+"lists": [],
+"snippet": "Good morning. Got our offer accepted on a HUD foreclosure in the extended bidding period this past Monday (HUD wanted $68k, our $54k offer won)."
+},
 {
 "id": "t3_1yb8sdi",
 "title": "Why is there \"luxury housing\"???",
@@ -10226,11 +10266,11 @@
 "title": "Looking to sell distressed hoarder home, as is. Siblings debating best way to go about it.",
 "sub": "RealEstate",
 "where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y9mv0h/looking_to_sell_distressed_hoarder_home_as_is/",
+"url": "https://www.reddit.com/r/RealEstate/comments/1y9mv0h/looking_to_sell_distressed_hoarder_home_as_is/video/",
 "t": 1796116696,
 "author": "",
 "lists": [],
-"snippet": "My brother thinks going through a quick-sale home buyer (some kind of Ugly Houses/Cash4Houses situation) is the way to go, just to quickly get it over ..."
+"snippet": "68 votes, 120 comments. My brother and I need to sell our late family member's home, and we need to do so fairly quickly due to significant ..."
 },
 {
 "id": "t3_1y9gl8s",
@@ -11892,30 +11932,8 @@
 "author": "",
 "lists": [],
 "snippet": "195 votes, 15 comments. !!!!LEASE TAKEOVER!!!! Looking for someone to take over my lease for this stunning 1 bedroom apartment on the Upper West\u2026"
-},
-{
-"id": "t3_1y7sxem",
-"title": "$1500 room for rent in crown heights",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y7sxem/1500_room_for_rent_in_crown_heights/",
-"t": 1795950298,
-"author": "",
-"lists": [],
-"snippet": "Room for rent in nice building 4 blocks from the Utica A/C six blocks from 3/4 - Roomate is an easy going gay guy. He's a high school teacher and\u2026"
-},
-{
-"id": "t3_1y7kx78",
-"title": "ASAP - 2028 1 BED MIDTOWN EAST",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y7kx78/asap_2028_1_bed_midtown_east/",
-"t": 1795950298,
-"author": "",
-"lists": [],
-"snippet": "Around 1st and 55th ASAP - March 28, 2028 No additional charges for electricity, water, and heat. You only pay for gas and WiFi. 875 sqf\u2026"
 }
 ],
-"checked_week": 717,
-"checked_today": 188
+"checked_week": 718,
+"checked_today": 189
 }
