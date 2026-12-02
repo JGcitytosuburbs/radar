@@ -1,5 +1,5 @@
 {
-"checked": 1796234928,
+"checked": 1796236055,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1548,7 +1548,7 @@
 },
 {
 "key": "family",
-"count": 13
+"count": 14
 },
 {
 "key": "commute",
@@ -1560,7 +1560,7 @@
 },
 {
 "key": "taxes",
-"count": 3
+"count": 4
 },
 {
 "key": "coop",
@@ -5181,9 +5181,104 @@
 "id": "t3_1yb44dj",
 "t": 1796234884,
 "topics": []
+},
+{
+"id": "t3_1yb50q1",
+"t": 1796236007,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yb57gz",
+"t": 1796236007,
+"topics": []
+},
+{
+"id": "t3_1yb588t",
+"t": 1796236007,
+"topics": [
+"taxes"
+]
+},
+{
+"id": "t3_1yb1r8b",
+"t": 1796236011,
+"topics": []
+},
+{
+"id": "t3_1yb24oj",
+"t": 1796236011,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yb5p43",
+"title": "Thoughts on pulling from retirement to purchase first home.",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yb5p43/thoughts_on_pulling_from_retirement_to_purchase/",
+"t": 1796236015,
+"author": "",
+"lists": [],
+"snippet": "Turning 30 soon in Jersey with a stable state job but still have student loans and a car payment. I have a retirement fund I would like to pull ..."
+},
+{
+"id": "t3_1yb1r8b",
+"title": "How are we supposed the local DSA \u2122\ufe0f seriously when they often make boneheaded ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yb1r8b/how_are_we_supposed_the_local_dsa_seriously_when/",
+"t": 1796236011,
+"author": "",
+"lists": [],
+"snippet": "bro is talking about taking the land away , geez. They are not even hiding their Marxist wet dreams of seizing land lol."
+},
+{
+"id": "t3_1yb24oj",
+"title": "Does anyone live in the downtown part of Ward F?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yb24oj/does_anyone_live_in_the_downtown_part_of_ward_f/",
+"t": 1796236011,
+"author": "",
+"lists": [],
+"snippet": "Eleana Little is SUPER-RESPONSIVE to her Harsimus Cove constituents."
+},
+{
+"id": "t3_1yb50q1",
+"title": "Pediatricians in Central Jersey?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb50q1/pediatricians_in_central_jersey/",
+"t": 1796236007,
+"author": "",
+"lists": [],
+"snippet": "Anyone know of any good pediatricians in central NJ ? I am pro fully vaccinating my kid but would like delayed vaccination. (Not to give multiple\u2026"
+},
+{
+"id": "t3_1yb57gz",
+"title": "Racist rant at Old Bridge council meeting",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb57gz/racist_rant_at_old_bridge_council_meeting/",
+"t": 1796236007,
+"author": "",
+"lists": [],
+"snippet": "This was one man's response to Muslim residents requesting a Crescent lighting in Old Bridge this upcoming February."
+},
+{
+"id": "t3_1yb588t",
+"title": "EV Car Registration is $341 per year?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb588t/ev_car_registration_is_341_per_year/",
+"t": 1796236007,
+"author": "",
+"lists": [],
+"snippet": "i dont think thats \"common knowledge\" at all, most people are not well versed in the economics of vehicle registration and gas taxes."
+},
 {
 "id": "t3_1yb3liv",
 "title": "Need some encouragement / good recs - Hoboken",
@@ -5645,6 +5740,17 @@
 "author": "",
 "lists": [],
 "snippet": "Besides people for pets in hillside, does anyone have any emergency pet care resources? I have a boy, 4, short hair domestic, vomiting over the ..."
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/pacifica-christian-oc-newport-beach-vs-summit-fontana/12-8-2026/?c=fe32ace6-fa93-4745-9872-a0a129888acd",
+"title": "Summit vs Pacifica Christian/OC | Basketball | 12/08/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/pacifica-christian-oc-newport-beach-vs-summit-fontana/12-8-2026/?c=fe32ace6-fa93-4745-9872-a0a129888acd",
+"t": 1796224664,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Summit (Fontana, CA) vs Pacifica Christian/OC (Newport Beach, CA) Non-Conference Basketball ..."
 },
 {
 "id": "https://prepgirlshoops.com/game/wi/milwaukee-madison-vs-barack-obama-career-tech-december-2-2026/",
@@ -11706,85 +11812,8 @@
 "author": "",
 "lists": [],
 "snippet": "The home price is 900k, the monthly mortgage is 7k after 20% down due to high property taxes. It has an apartment that can be rented for approx 2400k ..."
-},
-{
-"id": "t3_1y7mhlm",
-"title": "is it better to buy a house with a spouse rather than a bf/gf?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y7mhlm/is_it_better_to_buy_a_house_with_a_spouse_rather/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "pretty much as the question says. i'm about to break up with my boyfriend for reasons i don't feel necessary to explain. i'm almost ready to ..."
-},
-{
-"id": "t3_1y82kc3",
-"title": "Hostility towards HCOL buyers in LCOL areas?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y82kc3/hostility_towards_hcol_buyers_in_lcol_areas/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "Backstory: We are from California and moved to a cheaper state in a small town surrounded by lakes. High tourist area in the summer."
-},
-{
-"id": "t3_1y7zooh",
-"title": "Adding wife to purchase agreement?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y7zooh/adding_wife_to_purchase_agreement/video/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "10 votes, 33 comments. Lender now wants to add wife but earlier were told not to because of zero income, sahm. What do you guys think?"
-},
-{
-"id": "t3_1y82mwu",
-"title": "Lowball offer?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y82mwu/lowball_offer/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "The house is outdated and will need full kitchen and bathrooms reno. Roof is 9 yo, HVAC is 7yo and water heater is 13yo. AC vents are full of dust and ..."
-},
-{
-"id": "t3_1y67oca",
-"title": "What are the forgotten To Do's of moving?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y67oca/what_are_the_forgotten_to_dos_of_moving/video/",
-"t": 1795950296,
-"author": "",
-"lists": [],
-"snippet": "11 votes, 32 comments. We close in 13 days. We have finished our inspections. We are trying to pack up where we are now to move."
-},
-{
-"id": "t3_1y7w3cs",
-"title": "Please vote on the S4640 bill to help stop FlyNYON and Hummingbyrd helicopter tours over ...",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y7w3cs/please_vote_on_the_s4640_bill_to_help_stop/",
-"t": 1795950290,
-"author": "",
-"lists": [],
-"snippet": "If you can make it to Trenton Monday to vote yes on the S4640 bill, please do. Friends in JERSEY CITY, NORTH BERGEN, UNION CITY and WEEHAWKEN! We\u2026"
-},
-{
-"id": "t3_1y84yxs",
-"title": "Yahtzee, Anyone?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y84yxs/yahtzee_anyone/",
-"t": 1795950290,
-"author": "",
-"lists": [],
-"snippet": "Does Yahtzee ever lead to sex? Like is there hooking up in the Yahtzee league like Zog sports back in the day? Favorite Yahtzee coined idioms?"
 }
 ],
-"checked_week": 692,
-"checked_today": 179
+"checked_week": 697,
+"checked_today": 178
 }
