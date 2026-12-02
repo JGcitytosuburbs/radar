@@ -1,5 +1,5 @@
 {
-"checked": 1796230062,
+"checked": 1796231268,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1531,7 +1531,7 @@
 },
 {
 "key": "schools",
-"count": 18
+"count": 19
 },
 {
 "key": "family",
@@ -5085,9 +5085,32 @@
 "id": "t3_1yb2qzd",
 "t": 1796230026,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-recaps-and-photos-for-wednesday-dec-2.html",
+"t": 1796230812,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-goalies-to-watch-in-2026-27.html",
+"t": 1796229651,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-recaps-and-photos-for-wednesday-dec-2.html",
+"title": "Ice Hockey: Results, recaps and photos for Wednesday, Dec. 2 - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-recaps-and-photos-for-wednesday-dec-2.html",
+"t": 1796230812,
+"author": "",
+"lists": [],
+"snippet": "Morristown vs. Newark East Side at Newark - Ironbound Rec Center, 4:30pm. Glen Rock/Ridgewood vs. Princeton Day at Princeton Day School, 5:15pm ..."
+},
 {
 "id": "t3_1yb2k05",
 "title": "Cobble Hill 1 bed, Available 1/15",
@@ -5131,6 +5154,17 @@
 "author": "",
 "lists": [],
 "snippet": "Trying to determine how noisy of a block it is. I am a light sleeper and work from home most of the time, so would like the perspective of ..."
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-goalies-to-watch-in-2026-27.html",
+"title": "Skyland Conference hockey goalies to watch in 2026-27 - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-goalies-to-watch-in-2026-27.html",
+"t": 1796229651,
+"author": "",
+"lists": [],
+"snippet": "| Published: Dec. 02, 2026, 11:26 a.m.. Boys Hockey: NJSIAA Public Final- Ridgewood vs Bridgewater-Raritan, March 9, Justin Madison (34) of ..."
 },
 {
 "id": "t3_1yavv4e",
@@ -5417,6 +5451,17 @@
 "author": "",
 "lists": [],
 "snippet": "Lease Takeover \u2013 Prospect Heights 2BR/2BA | $6700/month 662 Pacific St, Apt 16M Move-in: January 1, 2027 Rent: $6700/month Lease through: May 31\u2026"
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/uc-santa-barbara-vs-cal-poly-dec-05-2026/",
+"title": "UC Santa Barbara vs Cal Poly Women's College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/uc-santa-barbara-vs-cal-poly-dec-05-2026/",
+"t": 1796221218,
+"author": "",
+"lists": [],
+"snippet": "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract. Similar events. James Madison vs ..."
 },
 {
 "id": "https://www.maxpreps.com/nj/basketball/girls/game/east-brunswick-vs-morristown/jv/12-8-2026/?c=dd57380f-91b0-407b-b174-520f0cdf666d",
@@ -11654,41 +11699,8 @@
 "author": "",
 "lists": [],
 "snippet": "Who will win the James Madison vs Penn St. women's college basketball game originally scheduled for Dec 2, 2026? Get paid $1 per contract when ..."
-},
-{
-"id": "https://www.si.com/high-school/stats/virginia/basketball/games/7065605-westfield-vs-south-county",
-"title": "Westfield vs South County Boys Basketball - Nov 28, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/virginia/basketball/games/7065605-westfield-vs-south-county",
-"t": 1795923979,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Westfield vs South County Virginia game on Nov 28, 2026."
-},
-{
-"id": "t3_1y833an",
-"title": "JC Book Club Babes is Helping Hoboken Shelter",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y833an/jc_book_club_babes_is_helping_hoboken_shelter/",
-"t": 1795920424,
-"author": "",
-"lists": [],
-"snippet": "Every winter The Hoboken Shelter runs low on the things people need most- and this year the Book Club Babes are helping them restock. We're\u2026"
-},
-{
-"id": "https://www.si.com/high-school/stats/texas/football/games/7070007-westfield-vs-north-crowley",
-"title": "Westfield vs North Crowley Football - Dec 3, 2026 - High School On SI - Sports Illustrated",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/texas/football/games/7070007-westfield-vs-north-crowley",
-"t": 1795918282,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Westfield vs North Crowley Texas game on Dec 3, 2026."
 }
 ],
-"checked_week": 677,
-"checked_today": 177
+"checked_week": 679,
+"checked_today": 176
 }
