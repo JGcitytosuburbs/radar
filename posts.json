@@ -1,8 +1,21 @@
 {
-"checked": 1796222040,
+"checked": 1796222947,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yaxkle",
+"title": "ISO | Pre-war 2BR < $6K (Park Slope or nearby)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaxkle/iso_prewar_2br_6k_park_slope_or_nearby/",
+"t": 1796222911,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "My partner and I are looking for a 2br pre-war (the older the better) in Park Slope or nearby (Prospect Heights, Cobble Hill, Carroll Gardens, ..."
+},
 {
 "id": "t3_1yans12",
 "title": "Living in hotels in need of a room or studio",
@@ -4829,9 +4842,78 @@
 "id": "t3_1yawloi",
 "t": 1796216573,
 "topics": []
+},
+{
+"id": "t3_1yaxkle",
+"t": 1796222911,
+"topics": []
+},
+{
+"id": "t3_1yazbz6",
+"t": 1796222911,
+"topics": []
+},
+{
+"id": "t3_1yayr77",
+"t": 1796222911,
+"topics": []
+},
+{
+"id": "t3_1yaxvro",
+"t": 1796222911,
+"topics": []
+},
+{
+"id": "t3_1yaw9be",
+"t": 1796222911,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yazbz6",
+"title": "1 Bed 1 Bath in Greenwich Village",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yazbz6/1_bed_1_bath_in_greenwich_village/",
+"t": 1796222911,
+"author": "",
+"lists": [],
+"snippet": "1 Bed 1 Bath - Apartment 177 Bleecker St, New York, NY 10012-1442, United States Lease Takeover: 1 Bedroom Apartment \u2013 Greenwich Village Looking ..."
+},
+{
+"id": "t3_1yayr77",
+"title": "More than 75,000 apartments will lose their rent stabilization when tax credits for landlords ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yayr77/more_than_75000_apartments_will_lose_their_rent/",
+"t": 1796222911,
+"author": "",
+"lists": [],
+"snippet": "Look up when your building was built. Anything under 421A usually last about 15-20 years I believe ? Or is it 15-30?"
+},
+{
+"id": "t3_1yaxvro",
+"title": "Lease start date was yesterday and have no keys.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaxvro/lease_start_date_was_yesterday_and_have_no_keys/",
+"t": 1796222911,
+"author": "",
+"lists": [],
+"snippet": "I went through a broker to get this apartment and they said they would have the keys ready for pick up by last week Friday or this past Monday. I ..."
+},
+{
+"id": "t3_1yaw9be",
+"title": "Prospect Heights 2BD/2BA Luxury Building",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaw9be/prospect_heights_2bd2ba_luxury_building/",
+"t": 1796222911,
+"author": "",
+"lists": [],
+"snippet": "Lease Takeover \u2013 Prospect Heights 2BR/2BA | $6700/month 662 Pacific St, Apt 16M Move-in: January 1, 2027 Rent: $6700/month Lease through: May 31\u2026"
+},
 {
 "id": "t3_1ya59db",
 "title": "Montclair Art Museum presents \"What, Me Worry? The Art and Humor of MAD Magazine ...",
@@ -11387,52 +11469,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hello everybody, I just moved to New Jersey for the first time by myself and I would love to meet New Jersey people."
-},
-{
-"id": "t3_1y6g0i5",
-"title": "Here is what's happening in Jersey this weekend \u2013 11/27-11/29 \u2013 Broken out by county",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y6g0i5/here_is_whats_happening_in_jersey_this_weekend/",
-"t": 1795873747,
-"author": "",
-"lists": [],
-"snippet": "For upcoming activities across the state check out our atlas: https://rmn.pub/event-atlas Atlantic County Christmas Fantasy with Lights \u2014 Fri Nov ..."
-},
-{
-"id": "t3_1y7bnta",
-"title": "Passaic river proximity and flooding risk",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y7bnta/passaic_river_proximity_and_flooding_risk/",
-"t": 1795873747,
-"author": "",
-"lists": [],
-"snippet": "Hey, I'm traveling Fair lawn NJ in January and I'm staying in Essex place at a ground-level accommodation. How significant is the risk of ..."
-},
-{
-"id": "t3_1y75dgs",
-"title": "Christmas Table",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y75dgs/christmas_table/",
-"t": 1795873747,
-"author": "",
-"lists": [],
-"snippet": "Put the whole holiday together by county-The Christmas Eve fish, the roast, sides, cookie trays and local wine and cider, with order-by dates and\u2026"
-},
-{
-"id": "t3_1y6qlna",
-"title": "Dentists that take Medicaid for Dentures",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y6qlna/dentists_that_take_medicaid_for_dentures/",
-"t": 1795873747,
-"author": "",
-"lists": [],
-"snippet": "I am in Elizabeth, any dentist that does dentures and takes Medicaid."
 }
 ],
-"checked_week": 641,
-"checked_today": 225
+"checked_week": 646,
+"checked_today": 229
 }
