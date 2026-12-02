@@ -1,8 +1,21 @@
 {
-"checked": 1796231268,
+"checked": 1796232168,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yb2592",
+"title": "ATL to NYC in 8 weeks",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yb2592/atl_to_nyc_in_8_weeks/",
+"t": 1796232128,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "I have a medium dog, a partner who is an ER nurse, areas to live when working in Midtown. Thinking Jersey City, Hoboken, Astoria or Bushwick areas."
+},
 {
 "id": "t3_1yb2qzd",
 "title": "Hey, i am 18 looking for a place to stay. I need a place / roomates asap and my familys ...",
@@ -1535,11 +1548,11 @@
 },
 {
 "key": "family",
-"count": 12
+"count": 13
 },
 {
 "key": "commute",
-"count": 11
+"count": 12
 },
 {
 "key": "towns",
@@ -5097,9 +5110,146 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-goalies-to-watch-in-2026-27.html",
 "t": 1796229651,
 "topics": []
+},
+{
+"id": "t3_1yb36cq",
+"t": 1796232121,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yb3i5q",
+"t": 1796232121,
+"topics": []
+},
+{
+"id": "t3_1yb0tj2",
+"t": 1796232121,
+"topics": []
+},
+{
+"id": "t3_1yb20hv",
+"t": 1796232121,
+"topics": []
+},
+{
+"id": "t3_1yb18vv",
+"t": 1796232121,
+"topics": []
+},
+{
+"id": "t3_1yb18yp",
+"t": 1796232121,
+"topics": []
+},
+{
+"id": "t3_1yb2fm6",
+"t": 1796232121,
+"topics": []
+},
+{
+"id": "t3_1yb36db",
+"t": 1796232126,
+"topics": []
+},
+{
+"id": "t3_1yb2592",
+"t": 1796232128,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yb36db",
+"title": "I found this BMW key in Jersey City, next to the City Diner restaurant",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yb36db/i_found_this_bmw_key_in_jersey_city_next_to_the/",
+"t": 1796232126,
+"author": "",
+"lists": [],
+"snippet": "That's nice of you. There may be a serial number on it somewhere. A BMW dealership may be able to locate the owner based on that, too."
+},
+{
+"id": "t3_1yb36cq",
+"title": "New Jersey man kills 2 children and a police officer, then dies in gunfight, authorities say",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb36cq/new_jersey_man_kills_2_children_and_a_police/",
+"t": 1796232121,
+"author": "",
+"lists": [],
+"snippet": "STAFFORD TOWNSHIP, N.J. - A New Jersey man killed two children and a police officer before being shot dead by other law enforcement officials in ..."
+},
+{
+"id": "t3_1yb3i5q",
+"title": "Have you had trouble with the New Brunswick Parking Authority? Here's some important ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb3i5q/have_you_had_trouble_with_the_new_brunswick/",
+"t": 1796232121,
+"author": "",
+"lists": [],
+"snippet": "https://www.instagram.com/p/DgbmKzgFQxr/?gwpx=bW5iazByaTNqcjJi."
+},
+{
+"id": "t3_1yb0tj2",
+"title": "Gunman Struggles with Montclair State University Police in University Hall: Prosecutor",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb0tj2/gunman_struggles_with_montclair_state_university/",
+"t": 1796232121,
+"author": "",
+"lists": [],
+"snippet": "Pretty scary to see. Credit to the police for being able to stop him. What are your thoughts?"
+},
+{
+"id": "t3_1yb20hv",
+"title": "ICE's Delaney Hall Hit With Second Hunger Strike",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb20hv/ices_delaney_hall_hit_with_second_hunger_strike/",
+"t": 1796232121,
+"author": "",
+"lists": [],
+"snippet": "Less than 24 hours after a bombshell lawsuit, dozens of detainees are protesting the center's dangerous conditions."
+},
+{
+"id": "t3_1yb18vv",
+"title": "Enormous Hindu temple was built by deadly forced labor, workers claim. Why did the feds ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb18vv/enormous_hindu_temple_was_built_by_deadly_forced/",
+"t": 1796232121,
+"author": "",
+"lists": [],
+"snippet": "Another one coming up in Fair Lawn. BAPS is like a cult that has a class hierarchy based on the amount of donations."
+},
+{
+"id": "t3_1yb18yp",
+"title": "New Jersey debates legalizing boycotts",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb18yp/new_jersey_debates_legalizing_boycotts/",
+"t": 1796232121,
+"author": "",
+"lists": [],
+"snippet": "The Garden State was one of the first to ban boycotting Israel, opening the way for antiboycott laws on other issues. Now it might be one of the\u2026"
+},
+{
+"id": "t3_1yb2fm6",
+"title": "Sojo Spa in Winter?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb2fm6/sojo_spa_in_winter/",
+"t": 1796232121,
+"author": "",
+"lists": [],
+"snippet": "Curious if anyone has experience with going to Sojo Spa in Edgwater during winter season on a weekend. I'm hoping to go this month with folks ..."
+},
 {
 "id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-recaps-and-photos-for-wednesday-dec-2.html",
 "title": "Ice Hockey: Results, recaps and photos for Wednesday, Dec. 2 - nj.com",
@@ -11611,96 +11761,8 @@
 "author": "",
 "lists": [],
 "snippet": "... madison vs william mary. Ad Disclosure. Ad Disclosure. Content on this site will contain reference to products or services from one or more of our ..."
-},
-{
-"id": "t3_1y7ux5z",
-"title": "[NY] [Co-Op] On a co-op board with a nightmare neighbor. What actually worked for you?",
-"sub": "HOA",
-"where": "r/HOA",
-"url": "https://www.reddit.com/r/HOA/comments/1y7ux5z/ny_coop_on_a_coop_board_with_a_nightmare_neighbor/",
-"t": 1795940631,
-"author": "",
-"lists": [],
-"snippet": "[NY] [Co-Op] On a co-op board with a nightmare neighbor. What actually worked for you? Help: Enforcement, Violations, Fines. I'm on the board of a ..."
-},
-{
-"id": "https://www.maxpreps.com/tx/football/game/north-crowley-fort-worth-vs-westfield-houston/tba/?c=241e5f37-199d-4f46-9b73-072577eaaa1f",
-"title": "Westfield vs North Crowley | Football | 12/05/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tx/football/game/north-crowley-fort-worth-vs-westfield-houston/tba/?c=241e5f37-199d-4f46-9b73-072577eaaa1f",
-"t": 1795931146,
-"author": "",
-"lists": [],
-"snippet": "The Westfield varsity football team has a neutral playoff game vs. North Crowley (Fort Worth, TX) on Saturday, December 5 @ 2p."
-},
-{
-"id": "https://www.bleachernation.com/picks/2026/11/28/james-madison-vs-william-mary-prediction-expert-picks-odds-stats-and-best-bets-sunday-november-29-2026/",
-"title": "James Madison vs. William & Mary Prediction: Expert Picks, Odds, Stats and Best Bets",
-"sub": "",
-"where": "bleachernation.com",
-"url": "https://www.bleachernation.com/picks/2026/11/28/james-madison-vs-william-mary-prediction-expert-picks-odds-stats-and-best-bets-sunday-november-29-2026/",
-"t": 1795931096,
-"author": "",
-"lists": [],
-"snippet": "The Dukes have won five games in a row. The matchup has an over/under set at 159.5 points. James Madison vs. William & Mary Odds."
-},
-{
-"id": "https://www.flohockey.tv/leagues/10826743-united-states-hockey-league-ushl/videos?playing=16479173",
-"title": "United States Hockey League (USHL) - Videos - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/leagues/10826743-united-states-hockey-league-ushl/videos?playing=16479173",
-"t": 1795929135,
-"author": "",
-"lists": [],
-"snippet": "Replay: Away - 2026 Madison vs Muskegon | Nov 28 @ 5 PM. 3:19:05. Replay: Away - 2026 Madison vs Muskegon | Nov 28 @ 5 PM. Pro \u00b7 3h ago. Replay: Home ..."
-},
-{
-"id": "https://www.si.com/high-school/stats/indiana/basketball/games/7065019-morristown-vs-traders-point-christian-academy",
-"title": "Morristown vs Traders Point Christian Academy Boys Basketball - Nov 28, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/indiana/basketball/games/7065019-morristown-vs-traders-point-christian-academy",
-"t": 1795927273,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Morristown vs Traders Point Christian Academy Indiana game on Nov 28, 2026."
-},
-{
-"id": "https://www.rotowire.com/cfootball/box-score/james-madison-vs-coastal-carolina-2026-11-28-2973265",
-"title": "Coastal Carolina at James Madison (Week 13) - RotoWire",
-"sub": "",
-"where": "rotowire.com",
-"url": "https://www.rotowire.com/cfootball/box-score/james-madison-vs-coastal-carolina-2026-11-28-2973265",
-"t": 1795925816,
-"author": "",
-"lists": [],
-"snippet": "1, 2, 3, 4, T. COASTC, 3, 7, 0, 0, 10. JMU, 14, 10, 28, 14, 66. Stadium: Showker Field at Bridgeforth Stadium - Harrisonburg, Virginia."
-},
-{
-"id": "https://www.flohockey.tv/teams/7940567-chicago-steel/videos?playing=16479268",
-"title": "Replay: Home - 2026 Chicago vs Des Moines | Nov 28 @ 6 PM - FloHockey - Hockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/teams/7940567-chicago-steel/videos?playing=16479268",
-"t": 1795924805,
-"author": "",
-"lists": [],
-"snippet": "Replay: Home - 2026 Madison vs Chicago | Nov 25 @ 6 PM. 3:28:24. Replay: Home - 2026 Madison vs Chicago | Nov 25 @ 6 PM. Pro \u00b7 3d ago \u00b7 Replay: Away ..."
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-penn-st-dec-02-2026/",
-"title": "James Madison vs Penn St. Women's College Basketball Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-penn-st-dec-02-2026/",
-"t": 1795924583,
-"author": "",
-"lists": [],
-"snippet": "Who will win the James Madison vs Penn St. women's college basketball game originally scheduled for Dec 2, 2026? Get paid $1 per contract when ..."
 }
 ],
-"checked_week": 679,
-"checked_today": 176
+"checked_week": 688,
+"checked_today": 182
 }
