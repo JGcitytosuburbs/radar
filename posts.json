@@ -1,8 +1,21 @@
 {
-"checked": 1796188622,
+"checked": 1796189522,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yan6tm",
+"title": "In this situation is moving to NYC worth it or not?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yan6tm/in_this_situation_is_moving_to_nyc_worth_it_or_not/",
+"t": 1796189483,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "So I am 27. I lived in the Rockland area just 30 minutes outside of Manhattan for 23 years before I jumped all over the tri state area for like\u2026"
+},
 {
 "id": "t3_1yahj9g",
 "title": "ISO new roomie",
@@ -4875,6 +4888,11 @@
 {
 "id": "t3_1yalyu6",
 "t": 1796187670,
+"topics": []
+},
+{
+"id": "t3_1yan6tm",
+"t": 1796189483,
 "topics": []
 }
 ],
@@ -11480,6 +11498,6 @@
 "snippet": "Hire a structural engineer to examine and produce a quote to mitigate/fix. Everyone is okay with different levels of risk."
 }
 ],
-"checked_week": 655,
-"checked_today": 261
+"checked_week": 656,
+"checked_today": 262
 }
