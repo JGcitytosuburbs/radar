@@ -1,5 +1,5 @@
 {
-"checked": 1796177540,
+"checked": 1796181358,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1422,7 +1422,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 25
+"count": 21
 },
 {
 "key": "schools",
@@ -1430,7 +1430,7 @@
 },
 {
 "key": "family",
-"count": 14
+"count": 13
 },
 {
 "key": "commute",
@@ -1454,216 +1454,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y4fc5g",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y4dskk",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y4bpzm",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y49oys",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y42uut",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y4oqat",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y4ell1",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y3yy29",
-"t": 1795573707,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1y4huw0",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y4ddqk",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y41vyf",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y4f5r3",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y4sepy",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y4jxit",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y43hg6",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y3zy6p",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y40zte",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y4nf1m",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y42ufc",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y4qaup",
-"t": 1795573707,
-"topics": []
-},
-{
-"id": "t3_1y3rfjd",
-"t": 1795573714,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y4e7vu",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y3seq6",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y3q1dy",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y3pl4k",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y4qzxe",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y4myyc",
-"t": 1795573714,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y4kwgf",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y3tasg",
-"t": 1795573714,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y4lq1q",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y3vjvg",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y3kszl",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y4o389",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y4m47t",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y4h6q6",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y3xg3f",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y3uu08",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y3yxd1",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y4jr8q",
-"t": 1795573714,
-"topics": []
-},
-{
-"id": "t3_1y4jo60",
-"t": 1795573714,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1y4yb92",
 "t": 1795582385,
@@ -4955,9 +4745,90 @@
 "id": "https://sports.yahoo.com/high-school-sports/articles/bracket-set-2026-first-financial-230708650.html",
 "t": 1796169664,
 "topics": []
+},
+{
+"id": "t3_1yajtgu",
+"t": 1796181322,
+"topics": []
+},
+{
+"id": "t3_1yaki1e",
+"t": 1796181322,
+"topics": []
+},
+{
+"id": "t3_1yakyww",
+"t": 1796181322,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yajtgu",
+"title": "Astoria, Queens | 1BR, 723 sq ft | Available Jan 1, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yajtgu/3700_astoria_queens_1br_723_sq_ft_available_jan_1/",
+"t": 1796181322,
+"author": "",
+"lists": [],
+"snippet": "mo \u00b7 1BR, 723 sq ft \u00b7 Astoria \u00b7 Available Jan 1, 2027 \u00b7 New lease Hi all! My partner and I have lived in #6F at The Marx (34-32 35th St, by\u2026"
+},
+{
+"id": "t3_1yaki1e",
+"title": "Lease Takeover | Astoria (Broadway & 31st Street) | 2 Bed, 2 Bath",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yaki1e/lease_takeover_astoria_broadway_31st_street_2_bed/",
+"t": 1796181322,
+"author": "",
+"lists": [],
+"snippet": "We're moving and looking for someone to take over our lease at Astoria Central on 31st Street, steps from the N/W. \u2022 Available February 4th. The\u2026"
+},
+{
+"id": "t3_1yakyww",
+"title": "Furnished One Bedroom for Rent in Crown Heights",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yakyww/furnished_one_bedroom_for_rent_in_crown_heights/",
+"t": 1796181322,
+"author": "",
+"lists": [],
+"snippet": "I have a furnished bedroom in my two bedroom apartment available. There's a queen-size bed, working desk, large closet, and a ceiling fan on a\u2026"
+},
+{
+"id": "t3_1yak9oe",
+"title": "We did it! MI 265k 6.3%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yak9oe/we_did_it_mi_265k_63/",
+"t": 1796181320,
+"author": "",
+"lists": [],
+"snippet": "183 votes, 18 comments. After 3 long months! We got the keys Our closing timeline didn't go exactly as planned. Dates shifted, we waited on final\u2026"
+},
+{
+"id": "t3_1yaku5r",
+"title": "At what point do you feel like you are putting way too much money down for a 30 year mortgage?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaku5r/at_what_point_do_you_feel_like_you_are_putting/",
+"t": 1796181320,
+"author": "",
+"lists": [],
+"snippet": "I am working on buying a 375k townhome in 2027, and currently have 60k to put down. By mid 2027 I would be putting 75k down."
+},
+{
+"id": "t3_1yakkyt",
+"title": "First home-Regret",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yakkyt/first_homeregret/",
+"t": 1796181320,
+"author": "",
+"lists": [],
+"snippet": "Hey y'all! First time home owner regret. Bought in June, moved closer to family but farther from work. Currently I'm fully remote but things can\u2026"
+},
 {
 "id": "t3_1yaej04",
 "title": "Tottenham Hotspur Watch Party - 12/3 3PM - Grapevine Tavern",
@@ -11491,74 +11362,8 @@
 "author": "",
 "lists": [],
 "snippet": "I'm located in NY and a house went on the market for sale in my area. It checks every box as far as size, street, property, location etc. the ..."
-},
-{
-"id": "t3_1y6tv33",
-"title": "Rent or keep trying to sell?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y6tv33/rent_or_keep_trying_to_sell/",
-"t": 1795833751,
-"author": "",
-"lists": [],
-"snippet": "18 votes, 55 comments. I'm 32. I bought a condo in 2020 for 120k, 3.5 rate. I currently owe about 90k. Payment is 700/month plus 200 for HOA fee\u2026"
-},
-{
-"id": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gam57967138fb",
-"title": "Madison vs McLean - Girls Freshman Basketball 11/30/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gam57967138fb",
-"t": 1795833319,
-"author": "",
-"lists": [],
-"snippet": "Watch the Madison vs McLean - Girls Freshman Basketball 11/30/2026 live and on demand online on the NFHS Network."
-},
-{
-"id": "t3_1y5n396",
-"title": "cool lighting before the storm rolls in",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y5n396/cool_lighting_before_the_storm_rolls_in/",
-"t": 1795831032,
-"author": "",
-"lists": [],
-"snippet": "Beautiful but ominous picture."
-},
-{
-"id": "t3_1y6jbo8",
-"title": "Fire and Oak",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y6jbo8/fire_and_oak/",
-"t": 1795831032,
-"author": "",
-"lists": [],
-"snippet": "Chicken and pecan pie were good, mashed potatoes, green beans, mashed sweet and cranberry sauce were standard. The stuffing was mushy and disgusting."
-},
-{
-"id": "t3_1y61egz",
-"title": "Jersey City Weekly Roundup \u2014 November 23\u201329, 2026",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y61egz/jersey_city_weekly_roundup_november_2329_2026/",
-"t": 1795831032,
-"author": "",
-"lists": [],
-"snippet": "Hey JC! Happy Thanksgiving! A little late with the roundup this week, but here's what's happening around Jersey City from Thursday through Sunday\u2026"
-},
-{
-"id": "t3_1y5s7ev",
-"title": "Jersey City Ranked #11 Among the 25 Best U.S. Cities for Young Professionals!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y5s7ev/jersey_city_ranked_11_among_the_25_best_us_cities/",
-"t": 1795831032,
-"author": "",
-"lists": [],
-"snippet": "Ranked #11 nationally, JC beat out Austin, Chicago and Atlanta in the 2026 rankings. Not bad for our little city across the river!"
 }
 ],
-"checked_week": 670,
+"checked_week": 633,
 "checked_today": 240
 }
