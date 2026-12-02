@@ -1,5 +1,5 @@
 {
-"checked": 1796244260,
+"checked": 1796245160,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1577,7 +1577,7 @@
 },
 {
 "key": "coop",
-"count": 2
+"count": 3
 }
 ],
 "seen": [
@@ -5330,9 +5330,75 @@
 "id": "t3_1yb8670",
 "t": 1796244224,
 "topics": []
+},
+{
+"id": "t3_1yb817q",
+"t": 1796245114,
+"topics": []
+},
+{
+"id": "t3_1yb85js",
+"t": 1796245114,
+"topics": []
+},
+{
+"id": "t3_1yb8io2",
+"t": 1796245114,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1yb7t03",
+"t": 1796245114,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yb817q",
+"title": "Looking for my Spotify Audio Twin!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb817q/looking_for_my_spotify_audio_twin/",
+"t": 1796245114,
+"author": "",
+"lists": [],
+"snippet": "If your twin is 24 and from Santiago, Chile\u2026 let me know\u2026 (sorry if I'm using the wrong flair!)"
+},
+{
+"id": "t3_1yb85js",
+"title": "Are there any health food groceries in the Hunterdon County area besides Basil Bandwagon?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb85js/are_there_any_health_food_groceries_in_the/",
+"t": 1796245114,
+"author": "",
+"lists": [],
+"snippet": "There's also The Dutch County Farmers Market, but I haven't been there yet. The Whole Earth Center in Princeton is too far."
+},
+{
+"id": "t3_1yb8io2",
+"title": "Listed for $1.195m sold for $1.995m",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb8io2/listed_for_1195m_sold_for_1995m/",
+"t": 1796245114,
+"author": "",
+"lists": [],
+"snippet": "Sounds about right for Montclair. Beautiful houses on quiet, tree lined streets, no McMansions, and relatively few ugly condo buildings, ..."
+},
+{
+"id": "t3_1yb7t03",
+"title": "45+ New Jersey December holiday markets",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yb7t03/45_new_jersey_december_holiday_markets/",
+"t": 1796245114,
+"author": "",
+"lists": [],
+"snippet": "New Jersey Isn't Boring's Guide to 45+ New Jersey December Holiday Markets for 2026. Lots of great opportunities to shop local this year."
+},
 {
 "id": "t3_1yb4ind",
 "title": "Should my brother do a short sale or just let his house foreclose?",
@@ -11888,52 +11954,8 @@
 "author": "",
 "lists": [],
 "snippet": "The basics** Studio lease takeover near Columbus Circle, Upper West Side, 10023. $3000 a month, minimum 1 year, starts December 18. It is a\u2026"
-},
-{
-"id": "t3_1y87axw",
-"title": "Has anyone dealt with K&R Reality Management",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y87axw/has_anyone_dealt_with_kr_reality_management/",
-"t": 1795950298,
-"author": "",
-"lists": [],
-"snippet": "What was the timeline like and what was your experience? Upvote 2. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave."
-},
-{
-"id": "t3_1y7uqb8",
-"title": "Trying to break lease, advice?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y7uqb8/trying_to_break_lease_advice/",
-"t": 1795950298,
-"author": "",
-"lists": [],
-"snippet": "I sent the police report to my landlord. It's been crickets. Any advice? I contacted tenant-lawyers. From the free attorney, they told me since the ..."
-},
-{
-"id": "t3_1y7mdww",
-"title": "Mid 20s male seeking roommates in Manhattan early 2027 | ~2.5k budget",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y7mdww/mid_20s_male_seeking_roommates_in_manhattan_early/",
-"t": 1795950298,
-"author": "",
-"lists": [],
-"snippet": "Hey - planning to move to NYC early next year. Looking for 20s-30s yo potential roommates. I typically bond well with guys who are confident and\u2026"
-},
-{
-"id": "t3_1y7lwa8",
-"title": "UWS LEASE TAKEOVER!!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y7lwa8/uws_lease_takeover/",
-"t": 1795950298,
-"author": "",
-"lists": [],
-"snippet": "195 votes, 15 comments. !!!!LEASE TAKEOVER!!!! Looking for someone to take over my lease for this stunning 1 bedroom apartment on the Upper West\u2026"
 }
 ],
-"checked_week": 718,
-"checked_today": 189
+"checked_week": 722,
+"checked_today": 172
 }
