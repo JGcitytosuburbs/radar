@@ -1,5 +1,5 @@
 {
-"checked": 1796215717,
+"checked": 1796216622,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1456,11 +1456,11 @@
 "count": 18
 },
 {
-"key": "commute",
-"count": 11
+"key": "family",
+"count": 12
 },
 {
-"key": "family",
+"key": "commute",
 "count": 11
 },
 {
@@ -4817,9 +4817,43 @@
 "id": "t3_1yans12",
 "t": 1796211153,
 "topics": []
+},
+{
+"id": "t3_1ya59db",
+"t": 1796216573,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yawloi",
+"t": 1796216573,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ya59db",
+"title": "Montclair Art Museum presents \"What, Me Worry? The Art and Humor of MAD Magazine ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya59db/montclair_art_museum_presents_what_me_worry_the/",
+"t": 1796216573,
+"author": "",
+"lists": [],
+"snippet": "I'm not sure if I am more stoked or if my kids will be when I tell them about this."
+},
+{
+"id": "t3_1yawloi",
+"title": "Tragic morning in Ocean County: Barnegat Township police officer fatally shot",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yawloi/tragic_morning_in_ocean_county_barnegat_township/",
+"t": 1796216573,
+"author": "",
+"lists": [],
+"snippet": "Link: https://6abc.com/post/officer-shot-killed-barnegat-township-ocean-county-suspect-custody-police/20109809/ Waking up to devastating news out ..."
+},
 {
 "id": "t3_1yauhr3",
 "title": "Tudu is learning computer programming!",
@@ -11397,30 +11431,8 @@
 "author": "",
 "lists": [],
 "snippet": "I am in Elizabeth, any dentist that does dentures and takes Medicaid."
-},
-{
-"id": "t3_1y6yo7x",
-"title": "Where are you, and do you have power?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y6yo7x/where_are_you_and_do_you_have_power/",
-"t": 1795873747,
-"author": "",
-"lists": [],
-"snippet": "Trenton, the lights flickered last night but we kept power. Lotta downed trees and street signs though."
-},
-{
-"id": "t3_1y6oxcy",
-"title": "Little Manny wants to know why we didn't have turkey for Thanksgiving!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y6oxcy/little_manny_wants_to_know_why_we_didnt_have/",
-"t": 1795873747,
-"author": "",
-"lists": [],
-"snippet": "Livestock is very often infected with Toxoplasma. People are much more likely to catch Toxoplasmosis from undercooked meat than from a litter box. If ..."
 }
 ],
-"checked_week": 639,
-"checked_today": 224
+"checked_week": 641,
+"checked_today": 226
 }
