@@ -1,5 +1,5 @@
 {
-"checked": 1796274706,
+"checked": 1796275619,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1609,11 +1609,11 @@
 },
 {
 "key": "schools",
-"count": 19
+"count": 20
 },
 {
 "key": "family",
-"count": 13
+"count": 14
 },
 {
 "key": "commute",
@@ -5350,9 +5350,77 @@
 "id": "t3_1ybhzu0",
 "t": 1796273749,
 "topics": []
+},
+{
+"id": "t3_1ybhf2p",
+"t": 1796275575,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ybenru",
+"t": 1796275575,
+"topics": []
+},
+{
+"id": "t3_1ybiiqs",
+"t": 1796275575,
+"topics": []
+},
+{
+"id": "t3_1ybglt6",
+"t": 1796275575,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ybhf2p",
+"title": "r/jerseycity on Reddit: Too many free Leow's holiday concert tickets were wasted on parents ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybhf2p/too_many_free_leows_holiday_concert_tickets_were/",
+"t": 1796275575,
+"author": "",
+"lists": [],
+"snippet": "If your kids can't be courteous in a performance venue, don't bring them. Those tickets were coveted and plenty of people deserved them more than ..."
+},
+{
+"id": "t3_1ybenru",
+"title": "Unemployment lawyer",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybenru/unemployment_lawyer/",
+"t": 1796275575,
+"author": "",
+"lists": [],
+"snippet": "Any recs for an unemployment lawyer familiar in the hospitality industry?"
+},
+{
+"id": "t3_1ybiiqs",
+"title": "Audi/ house keys",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybiiqs/audi_house_keys/",
+"t": 1796275575,
+"author": "",
+"lists": [],
+"snippet": "Anyone find a set of Audi keys and apt keys? Lost by Marin/morgan. Fingers crossed."
+},
+{
+"id": "t3_1ybglt6",
+"title": "Bergen-Lafayette Daycare Reviews",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybglt6/bergenlafayette_daycare_reviews/",
+"t": 1796275575,
+"author": "",
+"lists": [],
+"snippet": "Can anyone share their experiences with the Bergen Lafayette Montessori School, Pee Wee Prep and/or World of Wonder? All the reviews for BLMS ..."
+},
 {
 "id": "t3_1ybjh9e",
 "title": "24F, $175k salary, moving to NYC. Where should I live??",
@@ -11243,11 +11311,11 @@
 "title": "My property taxes is 40% more than my friend's in upper west",
 "sub": "jerseycity",
 "where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y9h2yj/my_property_taxes_is_40_more_than_my_friends_in/",
+"url": "https://www.reddit.com/r/jerseycity/comments/1y9h2yj/my_property_taxes_is_40_more_than_my_friends_in/video/",
 "t": 1796084718,
 "author": "",
 "lists": [],
-"snippet": "A quick research showing: Jersey City homeowners pay roughly double the effective property tax rate of UWS owners. Think we have a bunch of fools ..."
+"snippet": "32 votes, 88 comments. I just compared with my friend who has a property in similar price range in upper west and I'm shocked to find out my ..."
 },
 {
 "id": "t3_1y9huh6",
@@ -11908,52 +11976,8 @@
 "author": "",
 "lists": [],
 "snippet": "I had some work used on set, in the film A Good Person, filmed in Maplewood. This painting was inspired by my morning view out the window, ..."
-},
-{
-"id": "https://www.nfhsnetwork.com/events/mansfield-summit-high-school-arlington-tx/gambd39a75bf0",
-"title": "M'field Summit vs Burleson - Girls Varsity Basketball 01/15/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/mansfield-summit-high-school-arlington-tx/gambd39a75bf0",
-"t": 1796002783,
-"author": "",
-"lists": [],
-"snippet": "Watch the M'field Summit vs Burleson - Girls Varsity Basketball 01/15/2027 live and on demand online on the NFHS Network."
-},
-{
-"id": "t3_1y85fcp",
-"title": "Jewlery repair",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y85fcp/jewlery_repair/",
-"t": 1795998221,
-"author": "",
-"lists": [],
-"snippet": "Hi, I am missing a tiny diamond in my wedding ring band and a prong on an earing snapped. Does anyone have any local recommendations for a jeweler ..."
-},
-{
-"id": "t3_1y8mkam",
-"title": "Please vote on the S4640 bill to help stop FlyNYON and Hummingbyrd helicopter tours over ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y8mkam/please_vote_on_the_s4640_bill_to_help_stop/",
-"t": 1795998221,
-"author": "",
-"lists": [],
-"snippet": "The FAA has jurisdiction. No one else."
-},
-{
-"id": "t3_1y8qu98",
-"title": "Grove pointe apartments facing Columbus Dr, how loud is it?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y8qu98/grove_pointe_apartments_facing_columbus_dr_how/",
-"t": 1795998221,
-"author": "",
-"lists": [],
-"snippet": "I'm sure you'll always hear honks/ sirens anywhere, but do you hear every car driving by? Anyone in apartments on 16th+ floors opine please?"
 }
 ],
-"checked_week": 712,
-"checked_today": 145
+"checked_week": 716,
+"checked_today": 149
 }
