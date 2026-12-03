@@ -1,5 +1,5 @@
 {
-"checked": 1796321231,
+"checked": 1796326221,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1734,7 +1734,7 @@
 },
 {
 "key": "commute",
-"count": 12
+"count": 13
 },
 {
 "key": "towns",
@@ -1754,11 +1754,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y5ftp8",
-"t": 1795721334,
-"topics": []
-},
 {
 "id": "t3_1y6c2rv",
 "t": 1795740324,
@@ -5806,9 +5801,182 @@
 "id": "t3_1ybyhqg",
 "t": 1796321192,
 "topics": []
+},
+{
+"id": "t3_1ybzdqt",
+"t": 1796326172,
+"topics": []
+},
+{
+"id": "t3_1ybxxek",
+"t": 1796326174,
+"topics": []
+},
+{
+"id": "t3_1ybwfl5",
+"t": 1796326174,
+"topics": []
+},
+{
+"id": "t3_1yby76f",
+"t": 1796326174,
+"topics": []
+},
+{
+"id": "t3_1yc0xug",
+"t": 1796326177,
+"topics": []
+},
+{
+"id": "t3_1ybz5ks",
+"t": 1796326177,
+"topics": []
+},
+{
+"id": "t3_1ybzfvf",
+"t": 1796326177,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yc0vho",
+"t": 1796326184,
+"topics": []
+},
+{
+"id": "t3_1yc1jkc",
+"t": 1796326184,
+"topics": []
+},
+{
+"id": "t3_1yc17vf",
+"t": 1796326184,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1y9mv0h",
+"title": "Looking to sell distressed hoarder home, as is. Siblings debating best way to go about it.",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1y9mv0h/looking_to_sell_distressed_hoarder_home_as_is/video/",
+"t": 1796326186,
+"author": "",
+"lists": [],
+"snippet": "68 votes, 120 comments. My brother and I need to sell our late family member's home, and we need to do so fairly quickly due to significant ..."
+},
+{
+"id": "t3_1yc0vho",
+"title": "Prime Greenpoint 1bdrm, with a private yard sublet",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc0vho/prime_greenpoint_1bdrm_with_a_private_yard_sublet/",
+"t": 1796326184,
+"author": "",
+"lists": [],
+"snippet": "Hi! My one-bedroom apartment in prime Greenpoint is available to sublet again starting January 15 through at least July, with some flexibility on ..."
+},
+{
+"id": "t3_1yc1jkc",
+"title": "Lease is up at the end of January. Should I wait for my landlord to reach out?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc1jkc/lease_is_up_at_the_end_of_january_should_i_wait/",
+"t": 1796326184,
+"author": "",
+"lists": [],
+"snippet": "I'm a timid jerk, and I've never met my landlord and I've heard he's a real piece of work. Should reach out to him and get the ball rolling or ..."
+},
+{
+"id": "t3_1yc17vf",
+"title": "11.5k apartment wasn't properly cleaned and has roaches at move-in. How would you handle this?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc17vf/115k_apartment_wasnt_properly_cleaned_and_has/",
+"t": 1796326184,
+"author": "",
+"lists": [],
+"snippet": "The lease specifically requires professional deep cleaning before move-in, and there's a rider requiring visible pest infestations and underlying ..."
+},
+{
+"id": "t3_1yc0xug",
+"title": "Live music in JC?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc0xug/live_music_in_jc/",
+"t": 1796326177,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking for bars in Downtown JC that have live music. Which places do you recommend, and what days of the week do they usually have it?\u2026"
+},
+{
+"id": "t3_1ybz5ks",
+"title": "Any neetbros near JSQ?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybz5ks/any_neetbros_near_jsq/",
+"t": 1796326177,
+"author": "",
+"lists": [],
+"snippet": "According to the internet this refers to young people, and they can be neet for many reasons including caring for family members."
+},
+{
+"id": "t3_1ybzfvf",
+"title": "nj transit bus map?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybzfvf/nj_transit_bus_map/",
+"t": 1796326177,
+"author": "",
+"lists": [],
+"snippet": "where do I find a bus map? not the schedule, not the real time map, and not maps for individual lines. I want just a map that shows all the lines ..."
+},
+{
+"id": "t3_1ybxxek",
+"title": "Delight Deli (SW Hoboken)",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ybxxek/delight_deli_sw_hoboken/",
+"t": 1796326174,
+"author": "",
+"lists": [],
+"snippet": "Delight deli is gone - they suddenly closed a few weeks ago and since then every day the storefront gets emptier and emptier with all trash and\u2026"
+},
+{
+"id": "t3_1ybwfl5",
+"title": "Park + Garden Garage Reviews",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ybwfl5/park_garden_garage_reviews/",
+"t": 1796326174,
+"author": "",
+"lists": [],
+"snippet": "I'm looking to leave Laz because the price increase is up to $488. I'm considering Park + Garden but am a little nervous about the automated ..."
+},
+{
+"id": "t3_1yby76f",
+"title": "Does anyone have a standard poodle breeder recommendation?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yby76f/does_anyone_have_a_standard_poodle_breeder/",
+"t": 1796326174,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have a standard poodle breeder recommendation? Recommendations. Thank you! Upvote 0. Downvote 1 Go to comments"
+},
+{
+"id": "t3_1ybzdqt",
+"title": "Wawa, QuickChek, other gas retailers accused of using AI to inflate gasoline prices",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ybzdqt/wawa_quickchek_other_gas_retailers_accused_of/",
+"t": 1796326172,
+"author": "",
+"lists": [],
+"snippet": "Lawsuit seeks compensation for drivers who bought gasoline at participating gas stations since November 2022."
+},
 {
 "id": "t3_1yc09j8",
 "title": "Lease Takeover",
@@ -6336,6 +6504,28 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Elon prediction and college basketball picks for Dec 3: Tony Tellez takes the under 148.5, backing a stingy James Madison defense ..."
+},
+{
+"id": "https://chsaanow.com/sports/ice-hockey/games/2027/01/22/summit-at-mullen",
+"title": "Summit vs. Mullen: Colorado High School Ice Hockey, Jan. 22, 2027 | CHSAANow.com",
+"sub": "",
+"where": "chsaanow.com",
+"url": "https://chsaanow.com/sports/ice-hockey/games/2027/01/22/summit-at-mullen",
+"t": 1796314221,
+"author": "",
+"lists": [],
+"snippet": "Summit vs. Mullen, Colorado high school ice hockey, Jan. 22, 2027. Game information. Friday, Jan. 22, 2027; 8:30 PM MT. 4A. Non-League. Scoreboard ..."
+},
+{
+"id": "https://www.si.com/high-school/stats/texas/basketball/games/7141471-madison-vs-houston-math-science-tech",
+"title": "Madison vs Houston Math Science & Tech Boys Basketball - Dec 4, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/texas/basketball/games/7141471-madison-vs-houston-math-science-tech",
+"t": 1796313804,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Houston Math Science & Tech Texas game on Dec 4, 2026."
 },
 {
 "id": "https://www.nj.com/highschoolsports/2026/12/njiihl-boys-hockey-defensemen-to-watch-in-2026-27.html",
@@ -12265,151 +12455,8 @@
 "author": "",
 "lists": [],
 "snippet": "The Montclair JV basketball team has an away tournament game @ Charter Oak (Covina, CA) on Thursday, December 3 @ 7:45p."
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/girls/game/charter-oak-covina-vs-montclair/12-3-2026/?c=322a0cbb-c8e6-4a77-abc6-06e5886a3017",
-"title": "Montclair vs Charter Oak | Basketball | 12/03/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/girls/game/charter-oak-covina-vs-montclair/12-3-2026/?c=322a0cbb-c8e6-4a77-abc6-06e5886a3017",
-"t": 1796120676,
-"author": "",
-"lists": [],
-"snippet": "The Montclair varsity basketball team has an away tournament game @ Charter Oak (Covina, CA) on Thursday, December 3 @ 8p."
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/11/returning-all-state-boys-basketball-players-for-the-2026-27-season.html",
-"title": "Returning All-State boys basketball players for the 2026-27 season - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/11/returning-all-state-boys-basketball-players-for-the-2026-27-season.html",
-"t": 1796119622,
-"author": "",
-"lists": [],
-"snippet": "Published: Nov. 30, 2026, 11:04 a.m.. Boys Basketball: NJSIAA N1G4 Semifinal - Montclair vs. East Orange, March 3, James Roberts (2) of East Orange ..."
-},
-{
-"id": "t3_1y9hel7",
-"title": "New condo can't lease?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y9hel7/new_condo_cant_lease/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "We bought and moved into a new condo in southeast Michigan back at the end of October and are super hype. We planned to live here for 3-5 years ..."
-},
-{
-"id": "t3_1y9iiwm",
-"title": "Got The Keys! - 305k @ 5.49% Dayton, Oh",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y9iiwm/got_the_keys_305k_549_dayton_oh/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "569 votes, 27 comments. You get a lot of house for the money in Ohio. Congrats. I was born in Springfield and have family and friends in Dayton."
-},
-{
-"id": "t3_1y9nhm3",
-"title": "Marcus By Goldman Sachs Will Not Allow Wires",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y9nhm3/marcus_by_goldman_sachs_will_not_allow_wires/video/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "20 votes, 26 comments. I am closing on a house TOMORROW. We got the wiring instructions an hour ago (5:30PM). I did not know Marcus does not ..."
-},
-{
-"id": "t3_1y9lp6v",
-"title": "We did it! Columbia, SC $239K 6.6%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y9lp6v/we_did_it_columbia_sc_239k_66/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "735 votes, 48 comments. Who did you get 6.6 through? I'm in Charleston and staring down a 7.125 with the ability to buy down a point for $2800."
-},
-{
-"id": "t3_1y9ktsp",
-"title": "Making and offer under asking and wanting long closing date",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y9ktsp/making_and_offer_under_asking_and_wanting_long/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "Would it be dumb to make an offer for 20 ish% under asking while also asking for 90 days closing date? The house has been listed for 2.5 months ..."
-},
-{
-"id": "t3_1y9gtxa",
-"title": "At what point would you consider switching realtors?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y9gtxa/at_what_point_would_you_consider_switching/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "My husband and I are looking to buy in northern NJ. We chose our realtor because she has extensive local knowledge and a lot of connections in ..."
-},
-{
-"id": "t3_1y9hwio",
-"title": "After 9 months, the buyers remorse has not improved",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y9hwio/after_9_months_the_buyers_remorse_has_not_improved/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "136 votes, 86 comments. About 9 months ago I moved into my first home. It was a new construction that I had gone under contract to build in ..."
-},
-{
-"id": "t3_1y9evqo",
-"title": "How much should I save for the down payment, closing costs, etc.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y9evqo/how_much_should_i_save_for_the_down_payment/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "I'm 23 and looking at trying to purchase a home for the first time. I'm looking at buying for 65k, but I need to know how much I should have in ..."
-},
-{
-"id": "t3_1y9jzok",
-"title": "I did it! Dublin, 305k, 3.2%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y9jzok/i_did_it_dublin_305k_32/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "1.2K votes, 65 comments. Solo first time buyer. Time to spend the next couple of weekends at ikea."
-},
-{
-"id": "t3_1y9uoqy",
-"title": "Scared and excited",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y9uoqy/scared_and_excited/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "560k 7% roughly 22% post tax income monthly. Still worried about the payment. But it's in a location I like and fairly updated but needs ..."
-},
-{
-"id": "t3_1y96ubr",
-"title": "How much should I save for a downpayment for my first home?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y96ubr/how_much_should_i_save_for_a_downpayment_for_my/",
-"t": 1796117599,
-"author": "",
-"lists": [],
-"snippet": "I saved 100k, and it seems like it was barely enough to buy a 300k home. 58k down payment (20%). 12k closing costs. 15k for initial repairs, ..."
 }
 ],
-"checked_week": 775,
-"checked_today": 149
+"checked_week": 784,
+"checked_today": 143
 }
