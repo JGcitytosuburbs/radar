@@ -1,5 +1,5 @@
 {
-"checked": 1796329838,
+"checked": 1796330860,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1734,7 +1734,7 @@
 },
 {
 "key": "commute",
-"count": 13
+"count": 14
 },
 {
 "key": "towns",
@@ -5898,9 +5898,75 @@
 "id": "t3_1yc141x",
 "t": 1796327977,
 "topics": []
+},
+{
+"id": "t3_1ybwon2",
+"t": 1796330819,
+"topics": []
+},
+{
+"id": "t3_1yc25ux",
+"t": 1796330825,
+"topics": []
+},
+{
+"id": "t3_1yc3tjb",
+"t": 1796330825,
+"topics": []
+},
+{
+"id": "t3_1yc3reh",
+"t": 1796330825,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yc25ux",
+"title": "[Lease Takeover] 4BR / 2BA Furnished Apartment in FiDi",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc25ux/lease_takeover_4br_2ba_furnished_apartment_in/",
+"t": 1796330825,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm looking for someone to take over the lease for my apartment at 136 William Street in the Financial District. It's a furnished\u2026"
+},
+{
+"id": "t3_1yc3tjb",
+"title": "Mystery screaming child(ren?) in apartment building, or apartments next door (I can't tell!). Now what?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc3tjb/mystery_screaming_children_in_apartment_building/",
+"t": 1796330825,
+"author": "",
+"lists": [],
+"snippet": "I've lived for 10 months in Harlem in a very nice space with very easygoing landlords. However, I've been PLAGUED with the sounds of screaming\u2026"
+},
+{
+"id": "t3_1yc3reh",
+"title": "Moving out of our waterfront 2BR at RiverHouse 9 \u2014 the view from Unit 901",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc3reh/moving_out_of_our_waterfront_2br_at_riverhouse_9/",
+"t": 1796330825,
+"author": "",
+"lists": [],
+"snippet": "We're moving out of our 2-bedroom at RiverHouse 9 in Port Imperial (Weehawken, NJ - great commute to NYC). It's unit 901, 1261 sq ft, with two\u2026"
+},
+{
+"id": "t3_1ybwon2",
+"title": "Favorite Breakfast Burrito",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybwon2/favorite_breakfast_burrito/",
+"t": 1796330819,
+"author": "",
+"lists": [],
+"snippet": "Been a few years since the last post about this. Looking for a quality breakfast burrito. Bonus points if it's made with crunchy hash brown."
+},
 {
 "id": "t3_1yc3jun",
 "title": "Bought a house in Florida with a leaking roof. Can I sue the seller or realtor?",
@@ -6164,6 +6230,28 @@
 "author": "",
 "lists": [],
 "snippet": "Lawsuit seeks compensation for drivers who bought gasoline at participating gas stations since November 2022."
+},
+{
+"id": "https://x.com/BBustersHoops/status/2128481654272618808",
+"title": "Bracket Busters on X: \"Games of the day (12/3): All times CT - Princeton vs Vermont (5pm)",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/BBustersHoops/status/2128481654272618808",
+"t": 1796324111,
+"author": "",
+"lists": [],
+"snippet": "Games of the day (12/3): All times CT - Princeton vs Vermont (5pm) - James Madison vs Elon (6pm) - Missouri St vs Arkansas St (7pm) - Washington ..."
+},
+{
+"id": "https://www.sports-reference.com/cbb/boxscores/2026-12-02-18-penn-state_w.html",
+"title": "James Madison vs. Penn State Box Score (Women), December 2, 2026 - Sports Reference",
+"sub": "",
+"where": "sports-reference.com",
+"url": "https://www.sports-reference.com/cbb/boxscores/2026-12-02-18-penn-state_w.html",
+"t": 1796322981,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Penn State Box Score (Women), December 2, 2026."
 },
 {
 "id": "https://www.maxpreps.com/nj/ice-hockey/game/chatham-vs-morristown-beard/12-9-2026/?c=80ca9f00-ac58-4ed8-bf72-a9932ad03afd",
@@ -12434,74 +12522,8 @@
 "author": "",
 "lists": [],
 "snippet": "mo NET (Jan 1 start \u00b7 16 mos) | $4627/mo NET (Dec 16 start \u00b7 16.5 mos) 2-21 Malt Drive, Hunters Point South \u2022 No Broker Fee \ud83d\uddd3\ufe0f Move-in\u2026"
-},
-{
-"id": "t3_1y8k4bp",
-"title": "Crown Heights 1BR in 2BR/1BA | Lease Takeover | Dec/Jan Start",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y8k4bp/1350mo_crown_heights_1br_in_2br1ba_lease_takeover/",
-"t": 1796122513,
-"author": "",
-"lists": [],
-"snippet": "95 votes, 15 comments. Please fill out this form to apply: https://forms.gle/nCQS1ZvUyDnUhXtm9 Looking for a lease transfer for my unicorn find of ..."
-},
-{
-"id": "t3_1y9n3xf",
-"title": "Anyone familiar with 570 Nostrand Avenue in Bedford-Stuyvesant?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9n3xf/anyone_familiar_with_570_nostrand_avenue_in/",
-"t": 1796122513,
-"author": "",
-"lists": [],
-"snippet": "I am having trouble finding reviews for 570 Nostrand Avenue in Bedford-Stuyvesant. If anyone knows someone who lives there or is familiar with ..."
-},
-{
-"id": "t3_1y8zlgz",
-"title": "Is now too early to look for apartments for april?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y8zlgz/is_now_too_early_to_look_for_apartments_for_april/",
-"t": 1796122513,
-"author": "",
-"lists": [],
-"snippet": "Hi I'm thinking of moving to NYC around April of next year. I have started looking at apartments on Streeteasy and other places but these mostly ..."
-},
-{
-"id": "t3_1y8mgon",
-"title": "Looking for a Private Room in NYC",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y8mgon/looking_for_a_private_room_in_nyc/",
-"t": 1796122513,
-"author": "",
-"lists": [],
-"snippet": "Furnished rooms in shared apartments or townhouse rentals in Brooklyn and Manhattan could be a good place to start. Some landlords offer flexible ..."
-},
-{
-"id": "t3_1y9ixxq",
-"title": "The Gotham, Paulus Hook 1BR (17th fl) \u2014 $3400 locked thru Aug 2028 \u2014 6 min to PATH",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9ixxq/the_gotham_paulus_hook_1br_17th_fl_3400_locked/",
-"t": 1796122513,
-"author": "",
-"lists": [],
-"snippet": "I've loved living here, and I'm moving \u2014 so I'm looking for someone to take over the lease, properly through the building, and hopefully love ..."
-},
-{
-"id": "t3_1y8q9bh",
-"title": "Top floor studio in FiDi (35th fl) $4200 per month",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y8q9bh/top_floor_studio_in_fidi_35th_fl_4200_per_month/",
-"t": 1796122513,
-"author": "",
-"lists": [],
-"snippet": "Hello! My job is asking me to move away so I figure I'd try here before letting my building relist it. I was the first person to live in this ..."
 }
 ],
-"checked_week": 793,
-"checked_today": 140
+"checked_week": 797,
+"checked_today": 143
 }
