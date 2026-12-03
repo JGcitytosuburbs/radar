@@ -1,5 +1,5 @@
 {
-"checked": 1796292783,
+"checked": 1796293676,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1631,7 +1631,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 24
+"count": 23
 },
 {
 "key": "schools",
@@ -1639,7 +1639,7 @@
 },
 {
 "key": "family",
-"count": 14
+"count": 13
 },
 {
 "key": "commute",
@@ -1659,70 +1659,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y5cp59",
-"t": 1795688861,
-"topics": []
-},
-{
-"id": "t3_1y5sucw",
-"t": 1795688861,
-"topics": []
-},
-{
-"id": "t3_1y5rktz",
-"t": 1795688861,
-"topics": []
-},
-{
-"id": "t3_1y5i3dv",
-"t": 1795688861,
-"topics": []
-},
-{
-"id": "t3_1y5sire",
-"t": 1795688861,
-"topics": []
-},
-{
-"id": "t3_1y5wu5x",
-"t": 1795688861,
-"topics": []
-},
-{
-"id": "t3_1y5qqsr",
-"t": 1795688861,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y58lkl",
-"t": 1795688861,
-"topics": []
-},
-{
-"id": "t3_1y56jfl",
-"t": 1795688861,
-"topics": []
-},
-{
-"id": "t3_1y5htza",
-"t": 1795688861,
-"topics": []
-},
-{
-"id": "t3_1y5pxme",
-"t": 1795688861,
-"topics": []
-},
-{
-"id": "t3_1y55os4",
-"t": 1795688861,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1y5ftp8",
 "t": 1795721334,
@@ -1971,11 +1907,6 @@
 {
 "id": "https://www.nj.com/highschoolsports/2026/11/who-are-the-top-returning-statewide-girls-basketball-points-leaders-in-2026-27.html",
 "t": 1795737754,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-wilson-hacienda-heights/jv/12-2-2026/?c=4d514113-9ad5-4e9e-956b-39dd7b12d5cb",
-"t": 1795688401,
 "topics": []
 },
 {
@@ -12066,6 +11997,6 @@
 "snippet": "I'm 18F and my parents, mainly my mom, recently bought a house. She basically used most of her 401k to buy it, and honestly, I thought it was a ..."
 }
 ],
-"checked_week": 728,
-"checked_today": 143
+"checked_week": 715,
+"checked_today": 142
 }
