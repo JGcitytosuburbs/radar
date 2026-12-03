@@ -1,5 +1,5 @@
 {
-"checked": 1796286452,
+"checked": 1796287360,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -5399,9 +5399,57 @@
 "id": "https://www.nj.com/galleries/WVVOFOS7IBFSPIZTSTGWV22TOE/",
 "t": 1796267397,
 "topics": []
+},
+{
+"id": "t3_1ybn5g2",
+"t": 1796287317,
+"topics": []
+},
+{
+"id": "t3_1ybeenb",
+"t": 1796287317,
+"topics": []
+},
+{
+"id": "t3_1ybjh9y",
+"t": 1796287317,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ybn5g2",
+"title": "Looking for a direct auto transport carrier from California to New Jersey (NO BROKERS)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybn5g2/looking_for_a_direct_auto_transport_carrier_from/",
+"t": 1796287317,
+"author": "",
+"lists": [],
+"snippet": "Hi! Looking for recommendations for a reliable auto transport company to ship a car from California to Jersey City, NJ. I'm specifically looking ..."
+},
+{
+"id": "t3_1ybeenb",
+"title": "Gift Help",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybeenb/gift_help/",
+"t": 1796287317,
+"author": "",
+"lists": [],
+"snippet": "Anyone local to downtown have a resin printer and willing to print a model of rocky from project hail mary for me? I want to paint it for my wife ..."
+},
+{
+"id": "t3_1ybjh9y",
+"title": "Lowe's Theathre",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybjh9y/lowes_theathre/",
+"t": 1796287317,
+"author": "",
+"lists": [],
+"snippet": "Hi! Does anyone know why there were so many police officers and police cars today by the Lowe's Theatre, around 3-4:00pm? The only thing I could\u2026"
+},
 {
 "id": "https://pickdawgz.com/college-basketball-picks/james-madison-vs-elon-prediction-12-3-2026-todays-college-basketball-picks/",
 "title": "James Madison vs Elon Prediction 12/3/2026 Today's College Basketball Picks - PickDawgz",
@@ -11968,41 +12016,8 @@
 "author": "",
 "lists": [],
 "snippet": "We're pretty lucky with some great thrift stores in town for clothes, but where do you all go to find stuff for home? Furniture/decor like funky\u2026"
-},
-{
-"id": "t3_1y8wykw",
-"title": "Looking to move out after my lease into a building\u2014any recommendations?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y8wykw/looking_to_move_out_after_my_lease_into_a/",
-"t": 1796028479,
-"author": "",
-"lists": [],
-"snippet": "So I live in one of LaBarbera's buildings\u2014he's done a nice job maintaining the joint but have a few reasons why I want out: -Roomates aren't my\u2026"
-},
-{
-"id": "t3_1y8kw1u",
-"title": "I made a free app that shows what's up at Hoboken bars tonight: trivia, karaoke, live music ...",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y8kw1u/i_made_a_free_app_that_shows_whats_up_at_hoboken/",
-"t": 1796028479,
-"author": "",
-"lists": [],
-"snippet": "It also has a map of 60+ Hoboken bars you can filter by pool, darts, rooftop, dog-friendly and more, plus each bar's hours and weekly nights. Karaoke, ..."
-},
-{
-"id": "t3_1y8w3j1",
-"title": "Guy running from cops?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1y8w3j1/guy_running_from_cops/",
-"t": 1796028479,
-"author": "",
-"lists": [],
-"snippet": "Anyone know why this guy was running from the cops near 4th and Jefferson?? SO MANY cop cars were around after, what happened ??"
 }
 ],
-"checked_week": 718,
-"checked_today": 138
+"checked_week": 721,
+"checked_today": 141
 }
