@@ -1,5 +1,5 @@
 {
-"checked": 1796305426,
+"checked": 1796306431,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1631,7 +1631,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 23
+"count": 24
 },
 {
 "key": "schools",
@@ -5428,9 +5428,43 @@
 "id": "t3_1ybhwtu",
 "t": 1796304481,
 "topics": []
+},
+{
+"id": "t3_1ybt5cq",
+"t": 1796306396,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ybtqzj",
+"t": 1796306396,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ybt5cq",
+"title": "Help with first time rental agreement",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ybt5cq/help_with_first_time_rental_agreement/",
+"t": 1796306396,
+"author": "",
+"lists": [],
+"snippet": "Looking for some advice on how to approach this situation. After months of searching, I finally found an apartment that fits my budget and checks ..."
+},
+{
+"id": "t3_1ybtqzj",
+"title": "Previous tenant warned of leaks when upstairs neighbor runs their AC, what should I do?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ybtqzj/previous_tenant_warned_of_leaks_when_upstairs/",
+"t": 1796306396,
+"author": "",
+"lists": [],
+"snippet": "Hi, so the previous tenant stopped by for mail and warned me that there were leaks from upstairs when they ran their AC in the summer and he ..."
+},
 {
 "id": "t3_1ybl041",
 "title": "Found someone's ID and belonging near Exchange Place \u2013 trying to return them",
@@ -12008,30 +12042,8 @@
 "author": "",
 "lists": [],
 "snippet": "30, 2026, 6:30 a.m.. 54. 1/54. Boys Soccer: Summit vs Elizabeth Union County Championship, October 31, 2026Ed Murray. Set as Google Preferred Source ..."
-},
-{
-"id": "https://www.maxpreps.com/tx/basketball/girls/game/clemens-schertz-vs-westfield-houston/12-3-2026/?c=c20acb6d-c2ae-4774-89b6-df18ac484b9d",
-"title": "Westfield vs Clemens | Basketball | 12/03/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tx/basketball/girls/game/clemens-schertz-vs-westfield-houston/12-3-2026/?c=c20acb6d-c2ae-4774-89b6-df18ac484b9d",
-"t": 1796079987,
-"author": "",
-"lists": [],
-"snippet": "The Westfield varsity basketball team has a neutral tournament game vs. Clemens (Schertz, TX) on Thursday, December 3 @ 7:10p."
-},
-{
-"id": "https://www.youtube.com/watch?v=EDGqlqc3tEU",
-"title": "LIVE : James Madison vs McLean Girls Basketball - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=EDGqlqc3tEU",
-"t": 1796078035,
-"author": "",
-"lists": [],
-"snippet": "LIVE : James Madison vs McLean Girls Basketball. @tZYLvkckd No ..."
 }
 ],
-"checked_week": 722,
-"checked_today": 143
+"checked_week": 724,
+"checked_today": 145
 }
