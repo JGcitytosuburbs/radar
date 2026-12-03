@@ -1,5 +1,5 @@
 {
-"checked": 1796258077,
+"checked": 1796258984,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1592,7 +1592,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 25
+"count": 24
 },
 {
 "key": "schools",
@@ -1600,11 +1600,11 @@
 },
 {
 "key": "family",
-"count": 14
+"count": 13
 },
 {
 "key": "commute",
-"count": 12
+"count": 11
 },
 {
 "key": "towns",
@@ -1620,262 +1620,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y5k5d9",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y5cyc4",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y5mdtp",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y4mlig",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y59u8u",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y5gs06",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y4no4t",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y4hcmj",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y4pg6a",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y5ih6r",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y5empt",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y4yj1v",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y5lx3r",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y4pg0p",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y4mhgd",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y5l7jp",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y4w4uf",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y5gxwb",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y5fqv7",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y5bdbv",
-"t": 1795654080,
-"topics": []
-},
-{
-"id": "t3_1y4ba9g",
-"t": 1795654082,
-"topics": []
-},
-{
-"id": "t3_1y4axaf",
-"t": 1795654082,
-"topics": []
-},
-{
-"id": "t3_1y4smyo",
-"t": 1795654082,
-"topics": []
-},
-{
-"id": "t3_1y4kbmw",
-"t": 1795654082,
-"topics": []
-},
-{
-"id": "t3_1y5kpu3",
-"t": 1795654082,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1y4uph9",
-"t": 1795654082,
-"topics": []
-},
-{
-"id": "t3_1y4v7wv",
-"t": 1795654082,
-"topics": []
-},
-{
-"id": "t3_1y4rpfi",
-"t": 1795654082,
-"topics": []
-},
-{
-"id": "t3_1y5afly",
-"t": 1795654082,
-"topics": []
-},
-{
-"id": "t3_1y4tipo",
-"t": 1795654082,
-"topics": []
-},
-{
-"id": "t3_1y4ukbp",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y4tekl",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y4vmg9",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y509o5",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y4u0fy",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y4zpim",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y5karg",
-"t": 1795654084,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1y4v7i7",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y597fl",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y4ygex",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y4ysrp",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y5espn",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y5hvpe",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y5gct6",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y4ydpg",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y5cgqm",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y5a62h",
-"t": 1795654084,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y5itjy",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y4ve2j",
-"t": 1795654084,
-"topics": []
-},
-{
-"id": "t3_1y4vmya",
-"t": 1795654084,
-"topics": []
-},
 {
 "id": "t3_1y5cp59",
 "t": 1795688861,
@@ -12140,6 +11884,6 @@
 "snippet": "56 votes, 51 comments. Anyone know what happened with the pastry team there that caused them to shutter their bombolini operation?"
 }
 ],
-"checked_week": 751,
+"checked_week": 701,
 "checked_today": 186
 }
