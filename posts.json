@@ -1,5 +1,5 @@
 {
-"checked": 1796296390,
+"checked": 1796297288,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -5393,9 +5393,25 @@
 "id": "t3_1ybh2dl",
 "t": 1796292740,
 "topics": []
+},
+{
+"id": "t3_1ybpxug",
+"t": 1796297246,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ybpxug",
+"title": "Lost an earring while out in JC tonight :(",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybpxug/lost_an_earring_while_out_in_jc_tonight/",
+"t": 1796297246,
+"author": "",
+"lists": [],
+"snippet": "They're gold leverback clasp earrings with an amethyst in the setting, and they were made for her by a friend as a gift, so I don't think I will ever ..."
+},
 {
 "id": "t3_1yblvpc",
 "title": "Looking for my twin here",
@@ -11984,19 +12000,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hello everyone: Thought you'd like to see the following statistics for a recent high traffic day in this community. one million two hundred ..."
-},
-{
-"id": "t3_1y8z12g",
-"title": "Did my parents make a mistake buying a home?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1y8z12g/did_my_parents_make_a_mistake_buying_a_home/",
-"t": 1796040535,
-"author": "",
-"lists": [],
-"snippet": "I'm 18F and my parents, mainly my mom, recently bought a house. She basically used most of her 401k to buy it, and honestly, I thought it was a ..."
 }
 ],
-"checked_week": 715,
+"checked_week": 716,
 "checked_today": 141
 }
