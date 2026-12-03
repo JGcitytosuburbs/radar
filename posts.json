@@ -1,8 +1,21 @@
 {
-"checked": 1796330860,
+"checked": 1796334670,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yc40j6",
+"title": "Moving Next May - Where To/Any Moving Tips?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yc40j6/moving_next_may_where_toany_moving_tips/",
+"t": 1796334628,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "Me (31M) and my boyfriend (32M) are moving to New York next May and we are very excited! I'll work in midtown near bryant park and he will wfh."
+},
 {
 "id": "t3_1ybz4ii",
 "title": "moving to nyc at 18",
@@ -1722,7 +1735,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 26
+"count": 25
 },
 {
 "key": "schools",
@@ -1734,7 +1747,7 @@
 },
 {
 "key": "commute",
-"count": 14
+"count": 15
 },
 {
 "key": "towns",
@@ -1742,7 +1755,7 @@
 },
 {
 "key": "coop",
-"count": 4
+"count": 5
 },
 {
 "key": "taxes",
@@ -1754,43 +1767,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y6c2rv",
-"t": 1795740324,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y5f8wq",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5rlpw",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5dner",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5a2cs",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5pifi",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5qmzj",
-"t": 1795740324,
-"topics": []
-},
 {
 "id": "t3_1y5jv61",
 "t": 1795740324,
@@ -5920,9 +5896,206 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1ybuyr7",
+"t": 1796334620,
+"topics": []
+},
+{
+"id": "t3_1yc2qts",
+"t": 1796334622,
+"topics": []
+},
+{
+"id": "t3_1yc3mmr",
+"t": 1796334622,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1ybynw3",
+"t": 1796334626,
+"topics": []
+},
+{
+"id": "t3_1yc4pse",
+"t": 1796334626,
+"topics": []
+},
+{
+"id": "t3_1ybzylf",
+"t": 1796334626,
+"topics": []
+},
+{
+"id": "t3_1yc4vy6",
+"t": 1796334626,
+"topics": []
+},
+{
+"id": "t3_1yc40j6",
+"t": 1796334628,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yc4ral",
+"t": 1796334633,
+"topics": []
+},
+{
+"id": "t3_1yc4qhl",
+"t": 1796334633,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yby5ir",
+"title": "Renter Advice",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yby5ir/renter_advice/",
+"t": 1796334635,
+"author": "",
+"lists": [],
+"snippet": "I am renting a single family home with a detached garage. The home is small (1000 sq ft) so we use the garage as storage. We are in coastal\u2026"
+},
+{
+"id": "t3_1yc1u52",
+"title": "In a major dry spell and need advice getting out\u2026",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yc1u52/in_a_major_dry_spell_and_need_advice_getting_out/",
+"t": 1796334635,
+"author": "",
+"lists": [],
+"snippet": "I'm a leasing agent selling apartments. While it's a sales job, I take a very consultant-like approach - I don't consider myself a salesman but\u2026"
+},
+{
+"id": "t3_1yc2lpe",
+"title": "Semi-rural HOA which was not disclosed and is functionally inactive",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yc2lpe/semirural_hoa_which_was_not_disclosed_and_is/",
+"t": 1796334635,
+"author": "",
+"lists": [],
+"snippet": "Moved into a home on a few acres in Virginia, a few months have passed and the neighbor came by to let us know there is an HOA for maintenance of ..."
+},
+{
+"id": "t3_1yc4ral",
+"title": "Elevator Building | 5 Blocks to Columbia Medical Center | Jan 1",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc4ral/2150_studio_in_washington_heights_elevator/",
+"t": 1796334633,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm Darwin with Bohemia Realty Group. I'm showing a $2150/month studio at 3901 Broadway, right by West 163rd Street in Washington\u2026"
+},
+{
+"id": "t3_1yc4qhl",
+"title": "$1350, Room sublet, Jan 1 move in, in the PLG area right across the street from Prospect ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc4qhl/1350_room_sublet_jan_1_move_in_in_the_plg_area/",
+"t": 1796334633,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm M26 teacher in Brooklyn looking for a roomate to sublet a room in my 2bd 1 bth apartment on Ocean Ave and Lincoln Road right across from ..."
+},
+{
+"id": "t3_1yc5e4v",
+"title": "First time home buyer. What upgrades under $2000 actually made a difference?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yc5e4v/first_time_home_buyer_what_upgrades_under_2000/",
+"t": 1796334631,
+"author": "",
+"lists": [],
+"snippet": "Just bought my first home and I'm working through the smaller upgrades first before anything big. So far I've done: Toto heated toilet seat with\u2026"
+},
+{
+"id": "t3_1ybynw3",
+"title": "18 park apt in JC",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybynw3/18_park_apt_in_jc/",
+"t": 1796334626,
+"author": "",
+"lists": [],
+"snippet": "Has anyone lived in 18 park apt or currently living? I would like to know about this apartment. How is sound proof, roaches or mice?"
+},
+{
+"id": "t3_1yc4pse",
+"title": "Jersey City brokers want a month's rent to do absolutely nothing",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc4pse/jersey_city_brokers_want_a_months_rent_to_do/",
+"t": 1796334626,
+"author": "",
+"lists": [],
+"snippet": "38 votes, 19 comments. I've been apartment hunting in Jersey City and I have to vent about the brokers here. Almost every listing I'm interested ..."
+},
+{
+"id": "t3_1ybzylf",
+"title": "Couch Disassemble and Reassemble",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ybzylf/couch_disassemble_and_reassemble/",
+"t": 1796334626,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have recommendations for a couch doctor that can get to Jersey city today? My crate and barrel sofa won't fit n the service elevator ..."
+},
+{
+"id": "t3_1yc4vy6",
+"title": "Rehoming a Lovely Cat (from Parsippany, NJ)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc4vy6/rehoming_a_lovely_cat_from_parsippany_nj/",
+"t": 1796334626,
+"author": "",
+"lists": [],
+"snippet": "Echo needs a new home! He is currently located in Parsippany, NJ. Please DM me if you are interested in adopting this very good boy! :)"
+},
+{
+"id": "t3_1yc2qts",
+"title": "My girlfriend treated me to a nice bacon cheeseburger at Amys in Long Branch-they dont ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc2qts/my_girlfriend_treated_me_to_a_nice_bacon/",
+"t": 1796334622,
+"author": "",
+"lists": [],
+"snippet": "12 votes, 12 comments. I THINK it is Caputo's. I mean that is the only one there. (I grew up in Tinton Falls)"
+},
+{
+"id": "t3_1yc3mmr",
+"title": "Can my condo building change access to the building/common areas from key fobs to Face ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc3mmr/can_my_condo_building_change_access_to_the/",
+"t": 1796334622,
+"author": "",
+"lists": [],
+"snippet": "I agree with you but never buy with HOA. They ruled and now you're SOL. Maybe consult with an attorney and see what you can do."
+},
+{
+"id": "t3_1ybuyr7",
+"title": "Looking for apartments under 1500 in central to north nj",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ybuyr7/looking_for_apartments_under_1500_in_central_to/",
+"t": 1796334620,
+"author": "",
+"lists": [],
+"snippet": "Anybody know any apartments in north to central nj."
+},
 {
 "id": "t3_1yc25ux",
 "title": "[Lease Takeover] 4BR / 2BA Furnished Apartment in FiDi",
@@ -6111,6 +6284,17 @@
 "snippet": "I have student loans and a car payment and good credit but I, alone, can't qualify for $250k that I'm asking for. At this point I'm going to keep ..."
 },
 {
+"id": "https://www.on3.com/college/basketball/scoreboard/1937866/",
+"title": "College Basketball - James Madison vs Louisiana - On3",
+"sub": "",
+"where": "on3.com",
+"url": "https://www.on3.com/college/basketball/scoreboard/1937866/",
+"t": 1796326408,
+"author": "",
+"lists": [],
+"snippet": "Box score, team stats and play-by-play for James Madison vs Louisiana."
+},
+{
 "id": "t3_1y9mv0h",
 "title": "Looking to sell distressed hoarder home, as is. Siblings debating best way to go about it.",
 "sub": "RealEstate",
@@ -6232,6 +6416,17 @@
 "snippet": "Lawsuit seeks compensation for drivers who bought gasoline at participating gas stations since November 2022."
 },
 {
+"id": "https://www.actionnetwork.com/ncaab/thursday-dec-3-college-basketball-combo-picks",
+"title": "College Basketball Combo Picks for Thursday, Dec. 3 - Action Network",
+"sub": "",
+"where": "actionnetwork.com",
+"url": "https://www.actionnetwork.com/ncaab/thursday-dec-3-college-basketball-combo-picks",
+"t": 1796326116,
+"author": "",
+"lists": [],
+"snippet": "Thursday, Dec. 3 College Basketball Combo Picks Start With James Madison vs Elon \u00b7 South Dakota vs North Florida Prediction: Expect a Fast One \u00b7 Wright ..."
+},
+{
 "id": "https://x.com/BBustersHoops/status/2128481654272618808",
 "title": "Bracket Busters on X: \"Games of the day (12/3): All times CT - Princeton vs Vermont (5pm)",
 "sub": "",
@@ -6252,6 +6447,17 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. Penn State Box Score (Women), December 2, 2026."
+},
+{
+"id": "https://www.dallasnews.com/high-school-sports/girls-basketball/game/2026/168964/mansfield-summit-vs-tbd/",
+"title": "Mansfield Summit 0, TBD 0 - Girls' Basketball Game Summary - Dallas Morning News",
+"sub": "",
+"where": "dallasnews.com",
+"url": "https://www.dallasnews.com/high-school-sports/girls-basketball/game/2026/168964/mansfield-summit-vs-tbd/",
+"t": 1796322220,
+"author": "",
+"lists": [],
+"snippet": "1, 2, 3, 4, T. SUM, \u2014, \u2014, \u2014, \u2014, \u2014. TB, \u2014, \u2014, \u2014, \u2014, \u2014. TBD. TBD. Mansfield Summit: Scoring. Currently no stats available. TBD: Scoring."
 },
 {
 "id": "https://www.maxpreps.com/nj/ice-hockey/game/chatham-vs-morristown-beard/12-9-2026/?c=80ca9f00-ac58-4ed8-bf72-a9932ad03afd",
@@ -12346,184 +12552,8 @@
 "author": "",
 "lists": [],
 "snippet": "Native new yorker from deep outer boroughs. Decided to try dating apps, but I feel homebodies just don't exist here. Is it just that there are\u2026"
-},
-{
-"id": "t3_1y8leyj",
-"title": "Restarting my life in NYC at 28 after leaving a stable job and apartment. Any advice?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8leyj/restarting_my_life_in_nyc_at_28_after_leaving_a/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "I'm turning 28 soon and seriously considering moving back after taking a year or so break abroad. I previously lived in Queens, had a studio for\u2026"
-},
-{
-"id": "t3_1y8rwyh",
-"title": "Moving to NYC soon! Looking to make new friends and connections",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8rwyh/moving_to_nyc_soon_looking_to_make_new_friends/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm moving to New York City soon, and honestly, it's going to be a completely new chapter of my life. New city, new environment, ..."
-},
-{
-"id": "t3_1y8hzhz",
-"title": "Neighborhoods for non-drinking married couple in early 30s wanting friends?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8hzhz/neighborhoods_for_nondrinking_married_couple_in/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "We are open to all of nyc except for Staten Island haha. Income - 250k hhi Wfh situation, no kids."
-},
-{
-"id": "t3_1y8fgs0",
-"title": "Calibrate your NYC rent expectations",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8fgs0/calibrate_your_nyc_rent_expectations/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "I made a free daily guess the rent game. I've been having fun with friends and getting competitive with our rental market knowledge and also ..."
-},
-{
-"id": "t3_1y8kzay",
-"title": "People who moved to NYC and gave up their cars, how did your life change?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8kzay/people_who_moved_to_nyc_and_gave_up_their_cars/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "I live in Astoria and having a car here would be a huge pain, for the expense and the worry and general hassle. I rent a car occasionally for trips ..."
-},
-{
-"id": "t3_1y8ofmq",
-"title": "Experience with getting survival jobs in NYC",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8ofmq/experience_with_getting_survival_jobs_in_nyc/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "I was wondering if these jobs are also ridiculously competitive and if it could also take a while to find one. To define a survival job it's the\u2026"
-},
-{
-"id": "t3_1y9r743",
-"title": "want to rent a house + yard for up to $4k, safe, great food/bar scene. Where should I look?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y9r743/relocating_from_ga_to_nyc_area_in_january_job_in/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone, I'm moving from Georgia to the New York area in January. My job will be in Long Island City, but I'd rather not live in the city."
-},
-{
-"id": "t3_1y9erq8",
-"title": "How much is valid to spend on a studio sublet?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y9erq8/how_much_is_valid_to_spend_on_a_studio_sublet/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "I'm moving to nyc to work fulltime and need to find a studio sublet 20-30 mins away from SoHo asap, but everything I see is crazy expensive."
-},
-{
-"id": "https://www.maxpreps.com/nc/basketball/girls/game/madison-marshall-vs-mountain-heritage-burnsville/jv/12-7-2026/?c=9798f06b-bd4b-4d8d-9490-cae7292868ca",
-"title": "Madison vs Mountain Heritage | Basketball | 12/07/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nc/basketball/girls/game/madison-marshall-vs-mountain-heritage-burnsville/jv/12-7-2026/?c=9798f06b-bd4b-4d8d-9490-cae7292868ca",
-"t": 1796124191,
-"author": "",
-"lists": [],
-"snippet": "The Madison JV basketball team has an away conference game @ Mountain Heritage (Burnsville, NC) on Monday, December 7 @ 4p."
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/12-7-2026/?c=38b76ae6-b7eb-467a-bd57-a6fa03bdf134",
-"title": "Maplewood vs Cardinal | Basketball | 12/07/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/12-7-2026/?c=38b76ae6-b7eb-467a-bd57-a6fa03bdf134",
-"t": 1796124181,
-"author": "",
-"lists": [],
-"snippet": "The Maplewood varsity basketball team has an away non-conference game @ Cardinal (Middlefield, OH) on Monday, December 7 @ 7p."
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/jv/12-7-2026/?c=ce3a4a27-4d78-4b51-b71b-1250acd628cf",
-"title": "Maplewood vs Cardinal | Basketball | 12/07/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/jv/12-7-2026/?c=ce3a4a27-4d78-4b51-b71b-1250acd628cf",
-"t": 1796124181,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Maplewood (Cortland, OH) vs Cardinal (Middlefield, OH) Non-Conference Basketball Game on Mon, ..."
-},
-{
-"id": "https://www.maxpreps.com/oh/cortland/maplewood-rockets/basketball/girls/media/videos/?videoid=a96ff30b-3169-4ece-a001-4d3ec4a332ab",
-"title": "Videos - Maplewood Rockets (Cortland, OH) Girls Basketball - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/oh/cortland/maplewood-rockets/basketball/girls/media/videos/?videoid=a96ff30b-3169-4ece-a001-4d3ec4a332ab",
-"t": 1796124179,
-"author": "",
-"lists": [],
-"snippet": "2024-25. (2 Videos). 3:18. Maplewood vs Howland Girls Var... Jan 31, 2025. 0.8k Views. 2:45. Maplewood Girls Varsity Basket... Jan 31, 2025."
-},
-{
-"id": "https://www.maxpreps.com/mi/basketball/game/madison-madison-heights-vs-royal-oak/jv/12-2-2026/?c=c9729261-74e8-4fdb-9812-a4c3ccf32dca",
-"title": "Madison vs Royal Oak | Basketball | 12/02/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/mi/basketball/game/madison-madison-heights-vs-royal-oak/jv/12-2-2026/?c=c9729261-74e8-4fdb-9812-a4c3ccf32dca",
-"t": 1796123475,
-"author": "",
-"lists": [],
-"snippet": "The Madison JV basketball team has an away non-conference game @ Royal Oak (MI) on Wednesday, December 2 @ 5:30p."
-},
-{
-"id": "https://www.nfhsnetwork.com/events/royal-oak-high-school-royal-oak-mi/game4cb95045a?maxpreps=maxpreps&utm_campaign=school-home&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"title": "Royal Oak vs Madison - Boys Junior Varsity Basketball 12/02/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/royal-oak-high-school-royal-oak-mi/game4cb95045a?maxpreps=maxpreps&utm_campaign=school-home&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"t": 1796123314,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Royal Oak. Wed, Dec 2, 2026 \u00b7 5:30 PM EST. Royal Oak, MI. Unlock this matchup, plus every game from your favorite teams all season. Watch ..."
-},
-{
-"id": "t3_1y9kvzg",
-"title": "$780 Riverdale Room Lease Takeover January 2027 ASAP (Repost)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9kvzg/780_riverdale_room_lease_takeover_january_2027/",
-"t": 1796122513,
-"author": "",
-"lists": [],
-"snippet": "ASAP\u2014Lease takeover in Riverdale/North Bronx for January 2027. Lease ends at the end of August 2027. I'm moving out and seeking someone to take ..."
-},
-{
-"id": "t3_1y9cp3q",
-"title": "Corner 1BR / Convertible 2BR (Flex 2) | Hunters Point (Long Island City)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9cp3q/3_months_free_16965_off_corner_1br_convertible/",
-"t": 1796122513,
-"author": "",
-"lists": [],
-"snippet": "mo NET (Jan 1 start \u00b7 16 mos) | $4627/mo NET (Dec 16 start \u00b7 16.5 mos) 2-21 Malt Drive, Hunters Point South \u2022 No Broker Fee \ud83d\uddd3\ufe0f Move-in\u2026"
 }
 ],
-"checked_week": 797,
-"checked_today": 143
+"checked_week": 800,
+"checked_today": 147
 }
