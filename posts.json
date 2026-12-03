@@ -1,5 +1,5 @@
 {
-"checked": 1796272875,
+"checked": 1796273784,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1621,7 +1621,7 @@
 },
 {
 "key": "towns",
-"count": 5
+"count": 6
 },
 {
 "key": "taxes",
@@ -5333,9 +5333,59 @@
 "id": "t3_1yakew2",
 "t": 1796268304,
 "topics": []
+},
+{
+"id": "t3_1ybjh9e",
+"t": 1796273749,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1ybinow",
+"t": 1796273749,
+"topics": []
+},
+{
+"id": "t3_1ybhzu0",
+"t": 1796273749,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ybjh9e",
+"title": "24F, $175k salary, moving to NYC. Where should I live??",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ybjh9e/24f_175k_salary_moving_to_nyc_where_should_i_live/",
+"t": 1796273749,
+"author": "",
+"lists": [],
+"snippet": "I've only been to NYC once (super unfamiliar with it) && most importantly, I will be working hybrid near Madison Square Garden. I'm starting to ..."
+},
+{
+"id": "t3_1ybinow",
+"title": "1 Bed 1 Bath Apartment - Sublet, West Village, $5,250/mo",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ybinow/1_bed_1_bath_apartment_sublet_west_village_5250mo/",
+"t": 1796273749,
+"author": "",
+"lists": [],
+"snippet": "Hi all! I'm subletting my sweet 1 bedroom in West Village, on Bleecker St and Cornelia, for Dec/Jan/Feb (dates are flexible)."
+},
+{
+"id": "t3_1ybhzu0",
+"title": "1085 Willoughby Avenue Brooklyn apts",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ybhzu0/1085_willoughby_avenue_brooklyn_apts/",
+"t": 1796273749,
+"author": "",
+"lists": [],
+"snippet": "Yeah.. sick lofts. BUT, after 1 year of living there, wished I could have broken the lease. I should have known as I looked up the building on ..."
+},
 {
 "id": "t3_1yakew2",
 "title": "Thurs 12/3 - Town Hall on ICE, Rights, Resources (In person & on Zoom)",
@@ -11902,41 +11952,8 @@
 "author": "",
 "lists": [],
 "snippet": "I'm sure you'll always hear honks/ sirens anywhere, but do you hear every car driving by? Anyone in apartments on 16th+ floors opine please?"
-},
-{
-"id": "t3_1y8n8fw",
-"title": "My last glizzy at the OG Boulevard Drinks",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y8n8fw/my_last_glizzy_at_the_og_boulevard_drinks/",
-"t": 1795998221,
-"author": "",
-"lists": [],
-"snippet": "65 votes, 22 comments. So they're closing for good? My Dad and I love going there. They have a great chili dog. So sad."
-},
-{
-"id": "t3_1y8fx63",
-"title": "Kind granola recall",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y8fx63/kind_granola_recall/",
-"t": 1795998221,
-"author": "",
-"lists": [],
-"snippet": "Got a call this morning about a recall for kind granola containing peanuts. So this is for anyone who bought it and has a peanut allergy."
-},
-{
-"id": "t3_1y8lwge",
-"title": "Comedy Toy Drive | Saturday, December 5th",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y8lwge/comedy_toy_drive_saturday_december_5th/",
-"t": 1795998221,
-"author": "",
-"lists": [],
-"snippet": "Join us for a night of laughter and help fundraise for Jersey City's Triangle Park Community Center. Joshua Lay, Alex Grubard, GL Douglas, ..."
 }
 ],
-"checked_week": 709,
+"checked_week": 712,
 "checked_today": 153
 }
