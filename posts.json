@@ -1,5 +1,5 @@
 {
-"checked": 1796408273,
+"checked": 1796410045,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1963,11 +1963,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y6j5lu",
-"t": 1795873747,
-"topics": []
-},
 {
 "id": "t3_1y790fb",
 "t": 1795873747,
@@ -6141,9 +6136,36 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-4.html",
 "t": 1796407747,
 "topics": []
+},
+{
+"id": "t3_1yctkpw",
+"t": 1796410010,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yctkpw",
+"title": "Looking to switch neighborhoods if anyone needs to break their lease in the next few months etc",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yctkpw/looking_to_switch_neighborhoods_if_anyone_needs/",
+"t": 1796410010,
+"author": "",
+"lists": [],
+"snippet": "I'm here to make a plug for myself. I currently live in a lovely rent-stabilized apartment, but it's pretty far out and I'm looking to switch\u2026"
+},
+{
+"id": "t3_1ycvdai",
+"title": "Purchasing a home 5k over our hard set budget?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycvdai/purchasing_a_home_5k_over_our_hard_set_budget/",
+"t": 1796410008,
+"author": "",
+"lists": [],
+"snippet": "My partner and I have been house hunting and we fell in love with a particular place. We submitted an offer, and the seller countered at $5k more\u2026"
+},
 {
 "id": "t3_1ycqqwe",
 "title": "The Well-Stocked Icebox \u2014 Jersey City grocery bargains, December 4, 2026",
@@ -12721,30 +12743,8 @@
 "author": "",
 "lists": [],
 "snippet": "I'm buying an apartment in Hoboken and need a lot of little things fixed, including electrical, plumbing, drywall repairs."
-},
-{
-"id": "t3_1yaayop",
-"title": "In-person baby sleep consultant",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yaayop/inperson_baby_sleep_consultant/",
-"t": 1796162684,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have any recommendations for in an-home sleep consultant + night nurse? Not sure this really exists, but we haven't slept more than ..."
-},
-{
-"id": "t3_1yae482",
-"title": "in the past 10 years i have had 3 flat tires. all of them in west windsor",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yae482/in_the_past_10_years_i_have_had_3_flat_tires_all/",
-"t": 1796162682,
-"author": "",
-"lists": [],
-"snippet": "on rabbit hill road, on clarksville road near north post road, at intersection of north post and village road west is there a place like that in\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 164
+"checked_today": 165
 }
