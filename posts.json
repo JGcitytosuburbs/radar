@@ -1,8 +1,60 @@
 {
-"checked": 1796334670,
+"checked": 1796356697,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yc4pza",
+"title": "Jersey City brokers want a month's rent to do absolutely nothing",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yc4pza/jersey_city_brokers_want_a_months_rent_to_do/",
+"t": 1796356691,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Many mom and pop landlords use a realtor nowadays due to Covid rules of no evictions for non payment of rent."
+},
+{
+"id": "t3_1yc8q7y",
+"title": "What's it like living here? UWS",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yc8q7y/whats_it_like_living_here_uws/",
+"t": 1796356655,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "It's one of the most desirable neighborhoods in the entire city. People are messing with you because it's very well known among NYers that this is ..."
+},
+{
+"id": "t3_1yc66py",
+"title": "Roaches, bugs facebook marketplace",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yc66py/roaches_bugs_facebook_marketplace/",
+"t": 1796356655,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "Hi! A new fear has been unlocked for me as i'm moving soon and was planning on redo my apt with used furniture from fb marketplace. i'm told that\u2026"
+},
+{
+"id": "t3_1ycafat",
+"title": "Less evil apartment buildings?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycafat/less_evil_apartment_buildings/",
+"t": 1796356653,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I'm looking for a spacious 2BR in the PS16 school district for two years and it's overwhelming how anti-consumer most apartment buildings are."
+},
 {
 "id": "t3_1yc40j6",
 "title": "Moving Next May - Where To/Any Moving Tips?",
@@ -197,6 +249,19 @@
 "rent"
 ],
 "snippet": "Hi! I'm looking for a studio or 1 bedroom no more than 2k maybe 2.2k. Would love lower Manhattan or Williamsburg, East Williamsburg, or Bushwick\u2026"
+},
+{
+"id": "t3_1yb2sk7",
+"title": "HUD application for NJ (south amboy , Somerset , etc)",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yb2sk7/hud_application_for_nj_south_amboy_somerset_etc/",
+"t": 1796243316,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Can we afford a $1M home in NJ? \u00b7 How high are the property taxes in NJ? \u00b7 Downpayment for houses in Northern Jersey \u00b7 Honest opinions about moving to NJ ..."
 },
 {
 "id": "t3_1yb2592",
@@ -1735,19 +1800,19 @@
 "topics": [
 {
 "key": "afford",
-"count": 25
+"count": 23
 },
 {
 "key": "schools",
-"count": 21
-},
-{
-"key": "family",
-"count": 15
+"count": 20
 },
 {
 "key": "commute",
-"count": 15
+"count": 16
+},
+{
+"key": "family",
+"count": 14
 },
 {
 "key": "towns",
@@ -1767,291 +1832,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y5jv61",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y65qyt",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y6144j",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5f9s7",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5gikw",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5i65e",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5b69h",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5hfj3",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y6djn6",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y54vte",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5ecwg",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y58k33",
-"t": 1795740324,
-"topics": []
-},
-{
-"id": "t3_1y5rgzb",
-"t": 1795740324,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y5jhzi",
-"t": 1795740354,
-"topics": []
-},
-{
-"id": "t3_1y5nf8n",
-"t": 1795740354,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y6fdm4",
-"t": 1795740354,
-"topics": []
-},
-{
-"id": "t3_1y6ap0z",
-"t": 1795740354,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1y5vsln",
-"t": 1795741213,
-"topics": []
-},
-{
-"id": "t3_1y5nsph",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y6erqa",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y5vjw3",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y6912m",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y6cia1",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y6cajb",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y69jvz",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y691aj",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y5mzc9",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y5nbz5",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y6ec9h",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y6e1ei",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y60f0s",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y6cco7",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y65wdm",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y645r8",
-"t": 1795741215,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1y6avqb",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y62qhs",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y5n9xq",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "t3_1y5r17s",
-"t": 1795741215,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/11/nj-boys-ice-hockeys-all-time-stat-leaders-entering-the-2026-27-season.html",
-"t": 1795737754,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/11/who-are-the-top-returning-statewide-girls-basketball-points-leaders-in-2026-27.html",
-"t": 1795737754,
-"topics": []
-},
-{
-"id": "t3_1y67sv6",
-"t": 1795752469,
-"topics": []
-},
-{
-"id": "t3_1y63423",
-"t": 1795748768,
-"topics": []
-},
-{
-"id": "t3_1y63xco",
-"t": 1795772284,
-"topics": []
-},
-{
-"id": "t3_1y66lvq",
-"t": 1795772284,
-"topics": []
-},
-{
-"id": "t3_1y5p4y2",
-"t": 1795772284,
-"topics": []
-},
-{
-"id": "t3_1y63d15",
-"t": 1795772284,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1y6jfrc",
-"t": 1795772284,
-"topics": []
-},
-{
-"id": "t3_1y6c53m",
-"t": 1795772284,
-"topics": []
-},
-{
-"id": "t3_1y6j3dp",
-"t": 1795772284,
-"topics": []
-},
-{
-"id": "t3_1y6hjhg",
-"t": 1795772284,
-"topics": []
-},
-{
-"id": "t3_1y5n396",
-"t": 1795831032,
-"topics": []
-},
-{
-"id": "t3_1y6jbo8",
-"t": 1795831032,
-"topics": []
-},
-{
-"id": "t3_1y61egz",
-"t": 1795831032,
-"topics": []
-},
-{
-"id": "t3_1y5s7ev",
-"t": 1795831032,
-"topics": []
-},
-{
-"id": "t3_1y63w1y",
-"t": 1795831032,
-"topics": []
-},
 {
 "id": "t3_1y6c3ej",
 "t": 1795831032,
@@ -5950,9 +5730,959 @@
 "id": "t3_1yc4qhl",
 "t": 1796334633,
 "topics": []
+},
+{
+"id": "t3_1ybvnu7",
+"t": 1796323892,
+"topics": []
+},
+{
+"id": "t3_1ycd9q7",
+"t": 1796356648,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ycd8zj",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1ycd7bs",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1ycdl9r",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1ycdd5d",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yccf40",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1ycag92",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1ycamhz",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yc9lav",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yc8o7g",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yc3njl",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yca9an",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1ycbkae",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yc895x",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yc82k3",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yc8rke",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yc7c0p",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yc7k9b",
+"t": 1796356648,
+"topics": []
+},
+{
+"id": "t3_1yc82ve",
+"t": 1796356650,
+"topics": []
+},
+{
+"id": "t3_1yc88ji",
+"t": 1796356650,
+"topics": []
+},
+{
+"id": "t3_1yc832u",
+"t": 1796356650,
+"topics": []
+},
+{
+"id": "t3_1yc733u",
+"t": 1796356650,
+"topics": []
+},
+{
+"id": "t3_1yc63cp",
+"t": 1796356650,
+"topics": []
+},
+{
+"id": "t3_1yc4vm8",
+"t": 1796356650,
+"topics": []
+},
+{
+"id": "t3_1yc2thf",
+"t": 1796356650,
+"topics": []
+},
+{
+"id": "t3_1ycauj6",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1ycdj1j",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1ycajbp",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yca40o",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1ycafq8",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc70ke",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1ycafat",
+"t": 1796356653,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yc9vq4",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc91wb",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc3wkj",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc7oub",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc8vnn",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc2tta",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc3hzq",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc6b00",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc47k3",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc62rn",
+"t": 1796356653,
+"topics": []
+},
+{
+"id": "t3_1yc8q7y",
+"t": 1796356655,
+"topics": []
+},
+{
+"id": "t3_1yca9fe",
+"t": 1796356655,
+"topics": []
+},
+{
+"id": "t3_1yc66py",
+"t": 1796356655,
+"topics": []
+},
+{
+"id": "t3_1ycbe10",
+"t": 1796356660,
+"topics": []
+},
+{
+"id": "t3_1ycc1ez",
+"t": 1796356660,
+"topics": []
+},
+{
+"id": "t3_1yc8yxy",
+"t": 1796356660,
+"topics": []
+},
+{
+"id": "t3_1ycc45t",
+"t": 1796356660,
+"topics": []
+},
+{
+"id": "t3_1yc86cd",
+"t": 1796356660,
+"topics": []
+},
+{
+"id": "t3_1yc839x",
+"t": 1796356660,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-recaps-and-photos-for-thursday-dec-3.html",
+"t": 1796346957,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/morristown-vs-north-hunterdon-annandale/jv/12-7-2026/?c=cba46bf4-9032-4b6a-a2db-03c2e02959f3",
+"t": 1796329292,
+"topics": []
+},
+{
+"id": "t3_1yc4pza",
+"t": 1796356691,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ycbe10",
+"title": "[Room Available] Jamaica, Queens \u2013 $800/mo + Electric | available now",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycbe10/room_available_jamaica_queens_800mo_electric/",
+"t": 1796356660,
+"author": "",
+"lists": [],
+"snippet": "Unfurnished private room available right now .in Jamaica, Queens. It has large windows and gets plenty of natural light."
+},
+{
+"id": "t3_1ycc1ez",
+"title": "ISO sublet for Jan/Feb",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycc1ez/iso_sublet_for_janfeb/",
+"t": 1796356660,
+"author": "",
+"lists": [],
+"snippet": "Hi!! My name is Madi, and I'm looking for a short term (1-2 months) sublet in Manhattan or Brooklyn beginning in January."
+},
+{
+"id": "t3_1yc8yxy",
+"title": "LIC Queens - 1699 - Room Available",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc8yxy/lic_queens_1699_room_available/",
+"t": 1796356660,
+"author": "",
+"lists": [],
+"snippet": "Room available in luxury building in LIC. Fully furnished room available on December 15th. Bed, couch, TV, free Wi-Fi and free cable. Apartment\u2026"
+},
+{
+"id": "t3_1ycc45t",
+"title": "[Listing - Lease Takeover Dec 15 or Jan 1] Bushwick, Near Morgan L | $1285, 3b/1b",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycc45t/listing_lease_takeover_dec_15_or_jan_1_bushwick/",
+"t": 1796356660,
+"author": "",
+"lists": [],
+"snippet": "Hi! I got a chance to move into a dream apartment, so unfortunately looking for a lease takeover (or, fortunately for you!)"
+},
+{
+"id": "t3_1yc86cd",
+"title": "ISO 3 roommates to Apply to cozy 4 BR in prime Bedstuy with me ASAP (Jan 1st, $4800 total)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc86cd/iso_3_roommates_to_apply_to_cozy_4_br_in_prime/",
+"t": 1796356660,
+"author": "",
+"lists": [],
+"snippet": "DM FOR VIDEO ISO 3 other people in their 20's or early 30's to apply to a beautiful 4BR 2BA in Bedstuy. Total rent is $4800/month."
+},
+{
+"id": "t3_1yc839x",
+"title": "Seeking Studio/1BR Apartment or Lease Takeover in Brooklyn \u2013 January 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yc839x/seeking_studio1br_apartment_or_lease_takeover_in/",
+"t": 1796356660,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm relocating to NYC from Austin, TX for a new job and am looking for a studio or one-bedroom apartment in Brooklyn, ideally with a move-in ..."
+},
+{
+"id": "t3_1yc714f",
+"title": "HOA issue, possible rent to own?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yc714f/hoa_issue_possible_rent_to_own/",
+"t": 1796356657,
+"author": "",
+"lists": [],
+"snippet": "So I've been in the process of buying a condo for 2 months now & I had a close date and it was all good, the seller is pretty desperate to sell ..."
+},
+{
+"id": "t3_1yc60px",
+"title": "Inspection tomorrow!",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yc60px/inspection_tomorrow/",
+"t": 1796356657,
+"author": "",
+"lists": [],
+"snippet": "So excited! Finally found a house in upper MA, $520k. It seemed fine during the first walkthrough, so I think this might be it!"
+},
+{
+"id": "t3_1yca9fe",
+"title": "I told ChatGPT to write a 1000 word book about me. Give it a read. i actually like it lol",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yca9fe/i_told_chatgpt_to_write_a_1000_word_book_about_me/",
+"t": 1796356655,
+"author": "",
+"lists": [],
+"snippet": "Chapter One: The Girl Who Wanted More She always knew there was something bigger waiting for her. She couldn't always explain what it was."
+},
+{
+"id": "t3_1ycauj6",
+"title": "BLVD 425 Utilities Cost 2026?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycauj6/blvd_425_utilities_cost_2026/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "Hi All, we are highly considering BLVD Collection in Newport/Downtown Jersey area specifically 425. We know it's older than 401, so we were just\u2026"
+},
+{
+"id": "t3_1ycdj1j",
+"title": "Jersey Film Society: Calling all Movie Lovers!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycdj1j/jersey_film_society_calling_all_movie_lovers/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm 26F and looking to start a film club for movie lovers in Jersey! I am an AMC A-Lister and wanted to start a group for people who want to ..."
+},
+{
+"id": "t3_1ycajbp",
+"title": "Zara incident",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycajbp/zara_incident/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "I was shopping at the Newport Centre Zara location today at approximately 7:00 PM and was trying on two pairs of boots, deciding which pair I ..."
+},
+{
+"id": "t3_1yca40o",
+"title": "Mobile Mechanic - Jersey City Based",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yca40o/mobile_mechanic_jersey_city_based/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "He does everything from oil changes, brakes and battery replacements to diagnostics, pre-purchase inspections and more complex repairs. He comes ..."
+},
+{
+"id": "t3_1ycafq8",
+"title": "Daily grind express",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycafq8/daily_grind_express/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "I got a BEC there today and it was super mid. And they charged me $10!!!! The menu said $7, so they returned $3 to me after I pointed that out\u2026\u2026"
+},
+{
+"id": "t3_1yc70ke",
+"title": "Offering assistance",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc70ke/offering_assistance/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "Hey yall, I'm in need of some quick cash for the holidays on top of my job so I was wondering if anyone was moving or know someone who else."
+},
+{
+"id": "t3_1yc9vq4",
+"title": "New footage of the Poop bandit vandalizing Chef Tan restaurant on September 2nd 2026.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc9vq4/new_footage_of_the_poop_bandit_vandalizing_chef/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "24 votes, 12 comments. Jersey city is where they keep raising the tax, take away the public trash cans, and has a poopy bandit run around to ..."
+},
+{
+"id": "t3_1yc91wb",
+"title": "After telling everybody it's safe, finally got my stuff stolen.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc91wb/after_telling_everybody_its_safe_finally_got_my/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "Was transporting a heavy item. Couldn't get it in my vehicle so went to pickup my friend, two hours later, they stole the extension cords, drill, ..."
+},
+{
+"id": "t3_1yc3wkj",
+"title": "Xmas Tree Credit Card Fraud",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc3wkj/xmas_tree_credit_card_fraud/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "I used my card to buy a tree online from a local place (withholding name for now) and was hit with fraudulent online purchases days later at ..."
+},
+{
+"id": "t3_1yc7oub",
+"title": "Moving Sale",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc7oub/moving_sale/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "Moving apartments and looking to offload items. DM me for pricing info. Must pick up by Sunday AM."
+},
+{
+"id": "t3_1yc8vnn",
+"title": "Apartment recs for families",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc8vnn/apartment_recs_for_families/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "Looking for 2b/2b spacious (1200+ sqft) apartments close to Path station and waterfront. What complexes are recommended for families with young ..."
+},
+{
+"id": "t3_1yc2tta",
+"title": "Monogramming",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc2tta/monogramming/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know of place near hoboken or city does that clothing monogramming - initials, etc. 1 upvote \u00b7 2 comments."
+},
+{
+"id": "t3_1yc3hzq",
+"title": "Laundromats",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc3hzq/laundromats/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "I need to find a laundromat downtown for self-service, preferably close to the Grove St PATH. It looks like there are a few in the area."
+},
+{
+"id": "t3_1yc6b00",
+"title": "How Jersey City Is Slowly Becoming America's Next Skyscraper City",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc6b00/how_jersey_city_is_slowly_becoming_americas_next/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "NOTE: The video banner title is total click bait. However, it is a pretty decent overview video of Jersey City's ever rising skyline with some JC\u2026"
+},
+{
+"id": "t3_1yc47k3",
+"title": "Found extremely friendly cat near Monticello",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc47k3/found_extremely_friendly_cat_near_monticello/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "DM with a pic if you've lost yours and we'll reunite you. Upvote 5. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave."
+},
+{
+"id": "t3_1yc62rn",
+"title": "5 months old foster puppy looking for a new home",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yc62rn/5_months_old_foster_puppy_looking_for_a_new_home/",
+"t": 1796356653,
+"author": "",
+"lists": [],
+"snippet": "Hi, this is Toto, a Schnauzer breed puppy who is 5 months old that we are fostering. We meant to foster it for about 5 weeks before he gets ..."
+},
+{
+"id": "t3_1yc82ve",
+"title": "Hoboken Stumpy is Buddy the Elf",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yc82ve/hoboken_stumpy_is_buddy_the_elf/",
+"t": 1796356650,
+"author": "",
+"lists": [],
+"snippet": "https://www.instagram.com/hobokenstumpy."
+},
+{
+"id": "t3_1yc88ji",
+"title": "Park + Garden Honest Takes",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yc88ji/park_garden_honest_takes/",
+"t": 1796356650,
+"author": "",
+"lists": [],
+"snippet": "Hi there, Our family is considering some units at the Park + Garden in Hoboken, and I've seen some mixed reviews about hot water issues/utilities ..."
+},
+{
+"id": "t3_1yc832u",
+"title": "Missing packages",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yc832u/missing_packages/",
+"t": 1796356650,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know where this is? Two of my packages were delivered to the wrong address."
+},
+{
+"id": "t3_1yc733u",
+"title": "Looking for my Spotify Audio Twin! - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yc733u/looking_for_my_spotify_audio_twin/",
+"t": 1796356650,
+"author": "",
+"lists": [],
+"snippet": "If your twin is 24 and from Santiago, Chile, let me know!!!!!! Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave."
+},
+{
+"id": "t3_1yc63cp",
+"title": "5 months old foster puppy looking for a new home",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yc63cp/5_months_old_foster_puppy_looking_for_a_new_home/",
+"t": 1796356650,
+"author": "",
+"lists": [],
+"snippet": "Hi, this is Toto, a Schnauzer breed puppy who is 5 months old that we are fostering. We meant to foster it for about 5 weeks before he gets ..."
+},
+{
+"id": "t3_1yc4vm8",
+"title": "Pariwaar Delights Closed",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yc4vm8/pariwaar_delights_closed/",
+"t": 1796356650,
+"author": "",
+"lists": [],
+"snippet": "Saw the topic about the deli, thought it was about this restaurant lol surprised the health dept got them and not just their lack of business-- ..."
+},
+{
+"id": "t3_1yc2thf",
+"title": "Monogramming",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yc2thf/monogramming/",
+"t": 1796356650,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know of place near hoboken or city does that clothing monogramming - initials, etc."
+},
+{
+"id": "t3_1ycd9q7",
+"title": "Taking the train to Newark Airport this weekend? The AirTrain will be shut down Saturday night",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycd9q7/taking_the_train_to_newark_airport_this_weekend/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "There's also a separate construction project affecting the connection between the airport and the NJ Transit and Amtrak train station. Through ..."
+},
+{
+"id": "t3_1ycd8zj",
+"title": "I need ideas of where to take my 4 year old for a Christmas-y day/night this weekend",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycd8zj/i_need_ideas_of_where_to_take_my_4_year_old_for_a/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "Great Adventure. Holiday In The Park. Tons of shows, some kiddie rides, stories with Mrs. Claus. She can even visit Santa."
+},
+{
+"id": "t3_1ycd7bs",
+"title": "How to find out if there's an underground oil storage tank on residential property",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycd7bs/how_to_find_out_if_theres_an_underground_oil/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "I'm interested in purchasing a suburban home built in the 1960s and am trying to determine whether there is an underground oil storage tank on ..."
+},
+{
+"id": "t3_1ycdl9r",
+"title": "Jersey Film Society: Calling all movie lovers!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycdl9r/jersey_film_society_calling_all_movie_lovers/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm 26F and looking to start a film club for movie lovers in Jersey! I am an AMC A-Lister and wanted to start a group for people who want to ..."
+},
+{
+"id": "t3_1ycdd5d",
+"title": "They're gonna fly flags at half staff in Peapack-Gladstone to honor people killed by ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycdd5d/theyre_gonna_fly_flags_at_half_staff_in/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "National Angel Family Day honors U.S. citizens who died at the hands of undocumented immigrants, according to a proclamation by President Donald\u2026"
+},
+{
+"id": "t3_1yccf40",
+"title": "Abandoned Kmart Demolished",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yccf40/abandoned_kmart_demolished/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "I stopped at ShopRite over at the Wayne Hills Mall and saw the old Kmart building get torn down. I wonder what will take its place."
+},
+{
+"id": "t3_1ycag92",
+"title": "Mobile Mechanic",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycag92/mobile_mechanic/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "He does everything from oil changes, brakes and battery replacements to diagnostics, pre-purchase inspections and more complex repairs. He comes ..."
+},
+{
+"id": "t3_1ycamhz",
+"title": "Bridgewater Jewish community center launches $7M campus development project",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycamhz/bridgewater_jewish_community_center_launches_7m/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "38 votes, 46 comments. The land purchase represents the latest expansion for an organization whose Bridgewater campus dates to 1999."
+},
+{
+"id": "t3_1yc9lav",
+"title": "The Paterson to NYC express bus cost increase",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc9lav/the_paterson_to_nyc_express_bus_cost_increase/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "Those buses use to be faster and cheaper than NJTransit. It doesn't look to be the case anymore."
+},
+{
+"id": "t3_1yc8o7g",
+"title": "Elena Zhagorova missing 25 days prior to Brielle NJ Jane Doe's discovery",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc8o7g/potential_match_submitted_elena_zhagorova_missing/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "Ma'am this is a wendys."
+},
+{
+"id": "t3_1ycbo06",
+"title": "Moving from Chicago to attend Rutgers\u2014please help!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycbo06/moving_from_chicago_to_attend_rutgersplease_help/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "So the goal is to live relatively close to the hospital, keep rent to under $2300, and have a dog. Where is a safe area and I guess Uber friendly?"
+},
+{
+"id": "t3_1yc3njl",
+"title": "Workers Dead of Silicosis, Given Human Trafficking Visas",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc3njl/enormous_hindu_temple_was_built_by_deadly_labor/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "Workers recruited from some of India's poorest villages came to build the largest Hindu temple in the Western Hemisphere. Were they religious\u2026"
+},
+{
+"id": "t3_1yca9an",
+"title": "Any cozy festive restaurants / coffee shops in northern or central NJ ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yca9an/any_cozy_festive_restaurants_coffee_shops_in/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "Looking for recommendations! Are there any cute restaurants, caf\u00e9s, or coffee shops in Northern or Central NJ that are Christmas/holiday themed or ..."
+},
+{
+"id": "t3_1ycbkae",
+"title": "Who can do repair on a silver tennis bracelet?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycbkae/who_can_do_repair_on_a_silver_tennis_bracelet/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "I'm in CNJ and I need someone who can repair a silver tennis bracelet that snapped. Anyone have a recommendation? Preferable somewhere in\u2026"
+},
+{
+"id": "t3_1yc895x",
+"title": "Driver backing into parking space kills 87-year-old man returning his shopping cart in ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc895x/driver_backing_into_parking_space_kills_87yearold/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "47 votes, 30 comments. The 87-year-old died four days after being hit."
+},
+{
+"id": "t3_1yc82k3",
+"title": "Update on cats",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc82k3/update_on_cats/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "Ever since being evicted and staying at hotel, my boy kitten's eye has been swollen with discharge (will put pic in comments)."
+},
+{
+"id": "t3_1yc8rke",
+"title": "I currently have my art on display and I'm proud to share it with you (Cedar Grove)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc8rke/i_currently_have_my_art_on_display_and_im_proud/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "Hello! For the past year I've been working very hard between work shifts on my paintings and other creations and I'm proud to say now that I have ..."
+},
+{
+"id": "t3_1yc7c0p",
+"title": "OnlyFans creators per 100k residents by US state; NJ lowest.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc7c0p/onlyfans_creators_per_100k_residents_by_us_state/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "81 votes, 27 comments. Interesting that NJ has the lowest, despite being the most densely populated state. I wonder why that is. Any thoughts?"
+},
+{
+"id": "t3_1yc7k9b",
+"title": "Anyone know any used car brokers?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc7k9b/anyone_know_any_used_car_brokers/",
+"t": 1796356648,
+"author": "",
+"lists": [],
+"snippet": "I'm in the hunt for a used car. Dealers around here don't seem to be buying what I'm looking for. I'd like to find someone who has access to the\u2026"
+},
+{
+"id": "https://www.flohoops.com/live/284565",
+"title": "Cypress vs Citrus College - FloHoops",
+"sub": "",
+"where": "flohoops.com",
+"url": "https://www.flohoops.com/live/284565",
+"t": 1796350315,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Elon Live. James Madison vs ElonDec 3 \u00b7 4:00 PM PSTMen's Basketball \u00b7 Covenant vs ETBU Live. Covenant vs ETBUDec 3 \u00b7 4:00 PM PSTMen's ..."
+},
+{
+"id": "https://www.maxpreps.com/tx/basketball/game/martin-arlington-vs-westfield-houston/12-4-2026/?c=02166cbc-9fb5-422b-8515-713f2ba13c36",
+"title": "Westfield vs Martin | Basketball | 12/04/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/tx/basketball/game/martin-arlington-vs-westfield-houston/12-4-2026/?c=02166cbc-9fb5-422b-8515-713f2ba13c36",
+"t": 1796349701,
+"author": "",
+"lists": [],
+"snippet": "The Westfield varsity basketball team has a neutral tournament game vs. Martin (Arlington, TX) today @ 9:30a."
+},
+{
+"id": "https://www.ncaa.com/game/6649754",
+"title": "James Madison vs Elon Basketball Game Summary - December 3, 2026 - NCAA.com",
+"sub": "",
+"where": "ncaa.com",
+"url": "https://www.ncaa.com/game/6649754",
+"t": 1796348452,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Elon Basketball Game Summary - December 3, 2026 | NCAA.com \u00b7 DI Men's Basketball \u00b7 NCAA Footer Navigation Menu."
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-recaps-and-photos-for-thursday-dec-3.html",
+"title": "Ice Hockey: Results, recaps and photos for Thursday, Dec. 3 - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-recaps-and-photos-for-thursday-dec-3.html",
+"t": 1796346957,
+"author": "",
+"lists": [],
+"snippet": "Morristown vs. West Morris Regional at Mennen Sports Arena, 8:15pm. NJIIHL. Gov. Livingston/New Providence vs. Hunterdon Central at Flemington ..."
+},
+{
+"id": "https://www.espn.com/mens-college-basketball/game?gameId=401921143",
+"title": "James Madison vs. Elon (Dec 3, 2026) Live Score - ESPN",
+"sub": "",
+"where": "espn.com",
+"url": "https://www.espn.com/mens-college-basketball/game?gameId=401921143",
+"t": 1796343267,
+"author": "",
+"lists": [],
+"snippet": "Live coverage of the James Madison Dukes vs. Elon Phoenix NCAAM game on ESPN, including live score, highlights and updated stats."
+},
+{
+"id": "https://www.nfhsnetwork.com/events/columbus-christian-school-columbus-in/gam185de73c1e",
+"title": "Columbus vs Christian - Girls Middle School Basketball 12/03/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/columbus-christian-school-columbus-in/gam185de73c1e",
+"t": 1796340903,
+"author": "",
+"lists": [],
+"snippet": "Christian Academy of Madison vs. Columbus Christian School. FINAL. Dec 3, 2026 | 2:30 PM PST Columbus, IN. Explore More. Crusaders Basketball ..."
+},
+{
+"id": "https://www.primevideo.com/detail/0ID8L63ZXMH6A7G2IS03ABALP8?tr=mp&jic=8%7CEgNhbGw%3D&ref_=atv_hm_spo_c_10rJPH_2_11",
+"title": "James Madison vs. Elon - Prime Video",
+"sub": "",
+"where": "primevideo.com",
+"url": "https://www.primevideo.com/detail/0ID8L63ZXMH6A7G2IS03ABALP8?tr=mp&jic=8%7CEgNhbGw%3D&ref_=atv_hm_spo_c_10rJPH_2_11",
+"t": 1796339456,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Elon ... NCAA Men's Basketball: Watch the James Madison Dukes vs. the Elon Pheonix live from Elon. 7+."
+},
+{
+"id": "https://www.flohoops.com/live/286329",
+"title": "Middlebury vs Emerson - FloHoops",
+"sub": "",
+"where": "flohoops.com",
+"url": "https://www.flohoops.com/live/286329",
+"t": 1796338846,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Elon Upcoming. James Madison vs ElonDec 3 \u00b7 4:00 PM PSTMen's Basketball \u00b7 TAMIU vs Texas Woman's Upcoming. TAMIU vs Texas Woman'sDec ..."
+},
+{
+"id": "https://www.on3.com/college/football/scoreboard/3789/plays/",
+"title": "College Football Plays - James Madison vs Old Dominion - On3",
+"sub": "",
+"where": "on3.com",
+"url": "https://www.on3.com/college/football/scoreboard/3789/plays/",
+"t": 1796337231,
+"author": "",
+"lists": [],
+"snippet": "Box score, team stats and play-by-play for James Madison vs Old Dominion."
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/6f23a1528e/basketball/video/on-demand",
+"title": "Basketball On Demand Games - Borah High School - Boise, ID - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/6f23a1528e/basketball/video/on-demand",
+"t": 1796335723,
+"author": "",
+"lists": [],
+"snippet": "2026 IDHSAA 6A Girls Basketball Championship - Game #5. Madison vs. Borah. Feb 20, 2026 | 11:00 AM PST. Meridian, ID \u00b7 Varsity Girls Basketball. Borah ..."
+},
 {
 "id": "t3_1yby5ir",
 "title": "Renter Advice",
@@ -6097,6 +6827,17 @@
 "snippet": "Anybody know any apartments in north to central nj."
 },
 {
+"id": "https://ballexclusives.com/james-madison-at-elon-phoenix-thursday-preview/",
+"title": "James Madison vs. Elon Phoenix preview, Thursday - Ball Exclusives",
+"sub": "",
+"where": "ballexclusives.com",
+"url": "https://ballexclusives.com/james-madison-at-elon-phoenix-thursday-preview/",
+"t": 1796333628,
+"author": "",
+"lists": [],
+"snippet": "The James Madison Dukes and the Elon Phoenix meet on Thursday, Dec. 3, at 7:00 p.m. ET. The Dukes are 6-2 and have won 6 straight."
+},
+{
 "id": "t3_1yc25ux",
 "title": "[Lease Takeover] 4BR / 2BA Furnished Apartment in FiDi",
 "sub": "NYCapartments",
@@ -6174,6 +6915,17 @@
 "snippet": "Yesterday we went into contract which the seller negotiated a 19 day close that we agreed to. The inspection decision deadline is this Tuesday so ..."
 },
 {
+"id": "https://www.maxpreps.com/nj/basketball/game/morristown-vs-north-hunterdon-annandale/jv/12-7-2026/?c=cba46bf4-9032-4b6a-a2db-03c2e02959f3",
+"title": "Morristown vs North Hunterdon | Basketball | 12/07/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/morristown-vs-north-hunterdon-annandale/jv/12-7-2026/?c=cba46bf4-9032-4b6a-a2db-03c2e02959f3",
+"t": 1796329292,
+"author": "",
+"lists": [],
+"snippet": "The Morristown JV basketball team has an away non-conference game @ North Hunterdon (Annandale, NJ) on Monday, December 7 @ 5:15p."
+},
+{
 "id": "https://sports.betmgm.com/en/blog/ncaab/james-madison-elon-prediction-odds-picks-dec-3-college-basketball-jaa/",
 "title": "James Madison vs Elon Prediction, Odds & Best Bets Today - NCAAB, Dec. 3 - BetMGM",
 "sub": "",
@@ -6249,6 +7001,17 @@
 "author": "",
 "lists": [],
 "snippet": "I have a Lincoln Corsair 2023 and rear breaks are at 3 per ny car dealer inspection. They quoted me 950$ for the replacement of 2 rear breaks."
+},
+{
+"id": "https://www.flowrestling.org/people/0DyPyeXt53B0JxGZ9-mason-frye-370ee4f5ae9d/videos",
+"title": "Mason Frye - FloWrestling",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/people/0DyPyeXt53B0JxGZ9-mason-frye-370ee4f5ae9d/videos",
+"t": 1796327134,
+"author": "",
+"lists": [],
+"snippet": "215 lbs Semifinal - Chase White, Madison vs Mason Frye, Cvca. 4:24. Jan 16, 2026. 215 lbs Semifinal - Chase White, Madison vs Mason Frye, Cvca. 215 ..."
 },
 {
 "id": "t3_1yc23am",
@@ -6436,6 +7199,28 @@
 "author": "",
 "lists": [],
 "snippet": "Games of the day (12/3): All times CT - Princeton vs Vermont (5pm) - James Madison vs Elon (6pm) - Missouri St vs Arkansas St (7pm) - Washington ..."
+},
+{
+"id": "https://www.tickpick.com/buy-lovb-madison-vs-lovb-salt-lake-tickets-veterans-memorial-coliseum-at-alliant-energy-center-2-18-27-7pm/8360305/?c=SPORTS&cc=VOLLEYBALL",
+"title": "Veterans Memorial Coliseum At Alliant Energy Center, Feb 18 | TickPick",
+"sub": "",
+"where": "tickpick.com",
+"url": "https://www.tickpick.com/buy-lovb-madison-vs-lovb-salt-lake-tickets-veterans-memorial-coliseum-at-alliant-energy-center-2-18-27-7pm/8360305/?c=SPORTS&cc=VOLLEYBALL",
+"t": 1796324076,
+"author": "",
+"lists": [],
+"snippet": "Buy LOVB Madison vs. LOVB Salt Lake tickets at. Get the Best Prices Guaranteed. Never pay service fees. Find last-minute tickets today on TickPick ..."
+},
+{
+"id": "t3_1ybvnu7",
+"title": "Post-Grad in Hoboken",
+"sub": "NEU",
+"where": "r/NEU",
+"url": "https://www.reddit.com/r/NEU/comments/1ybvnu7/postgrad_in_hoboken/",
+"t": 1796323892,
+"author": "",
+"lists": [],
+"snippet": "Anyone moving to Hoboken in Fall 2027 and need a roommate? Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave."
 },
 {
 "id": "https://www.sports-reference.com/cbb/boxscores/2026-12-02-18-penn-state_w.html",
@@ -8372,17 +9157,6 @@
 "author": "",
 "lists": [],
 "snippet": "Does the water reach street level on broad Street?"
-},
-{
-"id": "t3_1yb2sk7",
-"title": "HUD application for NJ (south amboy , Somerset , etc)",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yb2sk7/hud_application_for_nj_south_amboy_somerset_etc/",
-"t": 1796243316,
-"author": "",
-"lists": [],
-"snippet": "I cannot find a HUD application anywhere, can someone send me a link or do I have to go to the office. Where is the HUD office located in ..."
 },
 {
 "id": "t3_1yb1hae",
@@ -10996,11 +11770,11 @@
 "title": "How often do you drive into NYC?",
 "sub": "newjersey",
 "where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya9903/how_often_do_you_drive_into_nyc/",
+"url": "https://www.reddit.com/r/newjersey/comments/1ya9903/how_often_do_you_drive_into_nyc/video/",
 "t": 1796157912,
 "author": "",
 "lists": [],
-"snippet": "16 votes, 116 comments. I'm a newish driver and I'm confident to handle NJ roads and even Jersey City and Newark but when it comes to NYC I'm ..."
+"snippet": "41 votes, 207 comments. I'm a newish driver and I'm confident to handle NJ roads and even Jersey City and Newark but when it comes to NYC I'm ..."
 },
 {
 "id": "t3_1yaatrc",
@@ -11392,11 +12166,11 @@
 "title": "Toured 485 Marin and the leasing agent clearly did not want to be there",
 "sub": "jerseycity",
 "where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ya4yow/toured_485_marin_and_the_leasing_agent_clearly/",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ya4yow/toured_485_marin_and_the_leasing_agent_clearly/video/",
 "t": 1796144490,
 "author": "",
 "lists": [],
-"snippet": "Genuinely kind of fuming, so bear with me. Went to tour 485 Marin the other day. I booked the appointment ahead of time, showed up on time, ..."
+"snippet": "69 votes, 41 comments. Genuinely kind of fuming, so bear with me. Went to tour 485 Marin the other day. I booked the appointment ahead of time\u2026"
 },
 {
 "id": "t3_1ya5a5c",
@@ -11837,723 +12611,8 @@
 "author": "",
 "lists": [],
 "snippet": "A while back I bought tickets for the Minecraft Experience this Sunday at ADM. Didn't think about it at the time, but there's a football game the\u2026"
-},
-{
-"id": "t3_1ya1yk2",
-"title": "The 37th Governor of the great state of New Jersey, and Hudson County legend Edward I ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya1yk2/the_37th_governor_of_the_great_state_of_new/",
-"t": 1796140878,
-"author": "",
-"lists": [],
-"snippet": "His parents really missed the opportunity to name him Edward Edward Edwards."
-},
-{
-"id": "t3_1ya3x56",
-"title": "Good Mexican food around Somerville, Raritan, Bridgewater, Bound Brook?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya3x56/good_mexican_food_around_somerville_raritan/",
-"t": 1796140878,
-"author": "",
-"lists": [],
-"snippet": "I have a few hours to kill before meeting someone near Somerville and I've been craving Mexican food, specifically fish tacos. Any good\u2026"
-},
-{
-"id": "t3_1y9aalo",
-"title": "PSA - beware of ticks at Rutgers Gardens",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9aalo/psa_beware_of_ticks_at_rutgers_gardens/",
-"t": 1796140878,
-"author": "",
-"lists": [],
-"snippet": "62 votes, 27 comments. Went there for the first time yesterday. Not sure if this is common knowledge, but this place is completely overrun by ..."
-},
-{
-"id": "t3_1ya24fn",
-"title": "Random iphone photos from the holy land pt.15",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya24fn/random_iphone_photos_from_the_holy_land_pt15/",
-"t": 1796140878,
-"author": "",
-"lists": [],
-"snippet": "62 votes, 10 comments. These are some great pics! Can you tell me what's in the last pic tho? Some kinda bug? The Mothman in the wrong Point ..."
-},
-{
-"id": "t3_1y9a6hp",
-"title": "Early June or early September- which time of year has better weather ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9a6hp/early_june_or_early_september_which_time_of_year/",
-"t": 1796140878,
-"author": "",
-"lists": [],
-"snippet": "Deciding when I want my wedding to be, want to make sure odds of a nice evening will be the highest. Will be on jersey shore."
-},
-{
-"id": "t3_1ya4wmd",
-"title": "New Jersey map from today",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya4wmd/new_jersey_map_from_today/",
-"t": 1796140878,
-"author": "",
-"lists": [],
-"snippet": "EDIT: For anyone wondering how towns got picked: it's ranked by population first (source:geonames.org), then filtered by label collision (so highways, ..."
-},
-{
-"id": "t3_1y9kzmq",
-"title": "Middlesex rt1 e-bike usage",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9kzmq/middlesex_rt1_ebike_usage/",
-"t": 1796140878,
-"author": "",
-"lists": [],
-"snippet": "Was just curious, you think it's possible to commute on an e-bike on rt1? I've been looking at street legal dirt ebikes on Amazon that says they ..."
-},
-{
-"id": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gam6f20060a74?maxpreps=maxpreps&utm_campaign=team-schedule-list&utm_medium=referral&utm_source=maxpreps&utm_content=post&ftag=MPG-06-10aaa3b%2CMPG-06-10aaa3b%2CMPG-06-10aaa3b%2CMPG-06-10aaa3b",
-"title": "Madison vs Wash-Liberty - Girls Varsity Basketball 12/12/2025 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gam6f20060a74?maxpreps=maxpreps&utm_campaign=team-schedule-list&utm_medium=referral&utm_source=maxpreps&utm_content=post&ftag=MPG-06-10aaa3b%2CMPG-06-10aaa3b%2CMPG-06-10aaa3b%2CMPG-06-10aaa3b",
-"t": 1796140842,
-"author": "",
-"lists": [],
-"snippet": "Watch the Madison vs Wash-Liberty - Girls Varsity Basketball 12/12/2025 live and on demand online on the NFHS Network."
-},
-{
-"id": "https://www.mymoinfo.com/tuesday-sports-preview-12-1-26/",
-"title": "Tuesday Sports Preview - 12/1/26 - My Mo Info",
-"sub": "",
-"where": "mymoinfo.com",
-"url": "https://www.mymoinfo.com/tuesday-sports-preview-12-1-26/",
-"t": 1796140325,
-"author": "",
-"lists": [],
-"snippet": "ROCKWOOD SUMMIT VS FARMINGTON WINDSOR VS JACKSON. -WOOODLAND INVITATIONAL- PERRYVILLE VS GREENVILLE. NON TOURNAMENT GAMES\u2026 ELLINGTON AT ALTON"
-},
-{
-"id": "t3_1ya5n58",
-"title": "ISO: Studio or 1BR lease or lease takeover asap but flexible to january 1st!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ya5n58/iso_studio_or_1br_lease_or_lease_takeover_asap/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm looking for a year lease or to take over a lease of a studio or 1BR. Manhattan only (not opposed to a central neighborhood, HK, Chelsea\u2026"
-},
-{
-"id": "t3_1ya3a3n",
-"title": "Electricity Suppliers?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ya3a3n/electricity_suppliers/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "So it looks like I'm getting this apartment to myself as the roommate who held the electricity account with ConEd has moved out. Still waiting to\u2026"
-},
-{
-"id": "t3_1ya50x4",
-"title": "Why would you ever firegut a rent-stabilized home?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ya50x4/why_would_you_ever_firegut_a_rentstabilized_home/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "i dont think its done on purpose is it? she had a fire then never cleaned up."
-},
-{
-"id": "t3_1ya48tu",
-"title": "Your NYC building got sold. What happens to your lease, deposit, and rent",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ya48tu/your_nyc_building_got_sold_what_happens_to_your/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "Your lease survives the sale. The new owner buys the building with the existing leases in place. They can't make you sign a new one or treat you as ..."
-},
-{
-"id": "t3_1y9jjjz",
-"title": "Looking for someone to enjoy a new place to call home!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9jjjz/looking_for_someone_to_enjoy_a_new_place_to_call/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "I'm sharing details about an apartment that is currently available for rent. I'd love to connect with someone who is genuinely interested and looking ..."
-},
-{
-"id": "t3_1y9scbe",
-"title": "[Sublet] Private Room + Private Bathroom in Fresh Meadows, Queens",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9scbe/sublet_private_room_private_bathroom_in_fresh/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for someone to sublet a private room in Fresh Meadows, Queens. Rent: $1600/month Private bedroom and private bathroom, ..."
-},
-{
-"id": "t3_1y9ku1u",
-"title": "Williamsburg furnished 1BR near Bedford L | Dec. 1 move-in | 1\u20132 months | $4500 for December",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9ku1u/williamsburg_furnished_1br_near_bedford_l_dec_1/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "Entire furnished 1BR/1BA near Bedford Ave & N. 6th St., one block from the Bedford L. Available Dec. 1, 2026, for up to two guests, ..."
-},
-{
-"id": "t3_1y9ln4k",
-"title": "Breaking a lease in NYC: Pay a 3-month termination fee or vacate and let management re-rent?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9ln4k/breaking_a_lease_in_nyc_pay_a_3month_termination/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "I'm relocating internationally in early January and need to break my lease at a large, professionally managed apartment building in LIC. Some\u2026"
-},
-{
-"id": "t3_1y9n84c",
-"title": "DUMBO| BROOKLYN HEIGHTS $3600| JANUARY SUBLET",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9n84c/dumbo_brooklyn_heights_3600_january_sublet/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "Looking for someone to sublet my 2BR beautiful rooms well furnished and simple and matured classic taste 2 bath lake view apartment for the month ..."
-},
-{
-"id": "t3_1y9krxv",
-"title": "AVAILABLE IMMEDIATELY- Lease Takeover - Rent Stabilized 1BD 1BA in Bushwick | Dec 1",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9krxv/available_immediately_lease_takeover_rent/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "Urgently looking for someone to take over my lease (with option to renew August 1st) on my rent-stabilized 1 bed/1 bath in Bushwick, ..."
-},
-{
-"id": "t3_1y9dh06",
-"title": "Ridgewood | 3 Bed / 1 Bath | $2,995 | Available Now or Dec 15, 2026",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9dh06/ridgewood_3_bed_1_bath_2995_available_now_or_dec/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "Rent: $2,995/month + a one time $500 addendum fee. Apartment Features - 3 bedrooms (or 2 bedrooms + a home office), 1 bathroom, a kitchen and a ..."
-},
-{
-"id": "t3_1y9qa3q",
-"title": "Thoughts on Related Management",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9qa3q/thoughts_on_related_management/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "I'm looking at an apartment in The Westminster (180 W 20th) which is managed by Related and was wondering if anyone has lived there or has any\u2026"
-},
-{
-"id": "t3_1y9dcsa",
-"title": "ISO of room 1/1-1/4 or 1/5",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9dcsa/iso_of_room_1114_or_15/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "Hi I'm Wolfe I'm searching for a room that's within 30 minutes of union square, my budget is around 1300-4. Preferably a sublease for this time ..."
-},
-{
-"id": "t3_1y9gpnx",
-"title": "IMMEDIATE MOVE IN: Bushwick - Loft-style bedroom w/ private bathroom in 2 bed, 2 bath",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9gpnx/immediate_move_in_bushwick_loftstyle_bedroom_w/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "Looking for someone to take over a room in my 2-bed/2-bath apartment in Bushwick (Grove/Myrtle), available through May 31, 2027 (end of lease)\u2026"
-},
-{
-"id": "t3_1y9kz99",
-"title": "HUGE furnished room in 2B1B in East Village | $3,000/mo all-in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9kz99/huge_furnished_room_in_2b1b_in_east_village/",
-"t": 1796139793,
-"author": "",
-"lists": [],
-"snippet": "Subletting my room in the East Village from January 1 through March 31 (dates flexible). $3000/month with EVERYTHING included all utilities, wifi\u2026"
-},
-{
-"id": "t3_1ya3g5h",
-"title": "PSA: Your dog does not belong in the coffeeshop, the grocery store, the post office, the library, etc.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ya3g5h/psa_your_dog_does_not_belong_in_the_coffeeshop/",
-"t": 1796139787,
-"author": "",
-"lists": [],
-"snippet": "74 votes, 32 comments. As a dog owner, I agree with this PSA. I love my dog but she has no business being inside any of these places, especially\u2026"
-},
-{
-"id": "t3_1ya2jju",
-"title": "Big film shoot at Washington and Grand\u2026",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ya2jju/big_film_shoot_at_washington_and_grand/",
-"t": 1796139787,
-"author": "",
-"lists": [],
-"snippet": "Looks like they were using the row of houses between the old St Peter and Paul Church and the corner playground. Hogging up the bus stop for kids."
-},
-{
-"id": "https://www.si.com/high-school/stats/california/softball/games/7093664-madison-vs-christian",
-"title": "Madison vs Christian Softball - Feb 24, 2027 - High School On SI - Sports Illustrated",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/california/softball/games/7093664-madison-vs-christian",
-"t": 1796139669,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs Christian California game on Feb 24, 2027."
-},
-{
-"id": "https://www.myradiolink.com/2026/12/01/local-sports-schedule-tuesday-december-1-2026/",
-"title": "Local Sports Schedule: Tuesday, December 1, 2026 | MyRadioLink.com",
-"sub": "",
-"where": "myradiolink.com",
-"url": "https://www.myradiolink.com/2026/12/01/local-sports-schedule-tuesday-december-1-2026/",
-"t": 1796138309,
-"author": "",
-"lists": [],
-"snippet": "... Westfield vs Effingham, Martinsville battles North Clay, St. Anthony faces Salem, Shelbyville plays St. Elmo/Brownstown, South Central goes to ..."
-},
-{
-"id": "t3_1y9pn82",
-"title": "Has anyone noticed that the construction at the I-295/I-76 interchange has made more ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9pn82/has_anyone_noticed_that_the_construction_at_the/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "there was a major failure in the earthen mounds that they built for the raised roadways. they had to be repaired and tested many times before ..."
-},
-{
-"id": "t3_1ya39wh",
-"title": "Johnny Gaudreau's Family is Not Happy With Murderer Pleading Guilty",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya39wh/johnny_gaudreaus_family_is_not_happy_with/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "The family of NHL star Johnny Gaudreau releases a statement after the driver's guilty plea following the fatal crash."
-},
-{
-"id": "t3_1y8kgdl",
-"title": "NJ students: programming competition at Bergen County",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y8kgdl/nj_students_programming_competition_at_bergen/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm a student at Bergen County Academies in Hackensack, and I'm running DHPMCC, a programming competition for students across New Jersey, on\u2026"
-},
-{
-"id": "t3_1y8ua94",
-"title": "Sports betting taxes",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y8ua94/sports_betting_taxes/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "Over the past two years I've probably spent a few hundred dollars on FanDuel. I've lost most of the time but recently I've won $1900 that came ..."
-},
-{
-"id": "t3_1y8i9r8",
-"title": "Shot in the dark request for Vineland, NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y8i9r8/shot_in_the_dark_request_for_vineland_nj/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "Hey! Hoping this post is allowed \u2014 I'm looking for someone in and around the Vineland, NJ area to take a few 60s videos outside of the OneData ..."
-},
-{
-"id": "t3_1y8uepd",
-"title": "where are the lesbians / sapphics in central nj going out!!!!!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y8uepd/where_are_the_lesbians_sapphics_in_central_nj/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "Georgie's in Asbury Park usually has a large percentage of women. Much more than most gay bars in my experience. It's an old school style gay dive bar ..."
-},
-{
-"id": "t3_1y8frub",
-"title": "Any Jersey millennial tech workers around?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y8frub/any_jersey_millennial_tech_workers_around/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "113 votes, 121 comments. Hey all, I'm a 33 yo millennial living in Somerville who works in tech. I am looking for other millennials in tech who ..."
-},
-{
-"id": "t3_1y9psbk",
-"title": "American Kestrel at The Great Swamp. Morris County, NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9psbk/american_kestrel_at_the_great_swamp_morris_county/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "274 votes, 10 comments. Nice shot. How far away were you. What kind of camera and lens did you use?"
-},
-{
-"id": "t3_1y9rgvb",
-"title": "jobs",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9rgvb/jobs/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "njsullyalex \u00b7 in 3h. Rutgers raised my rent nearly $3,000 a year for my on campus apartment and did not raise my PhD stipend at ALL since I started in ..."
-},
-{
-"id": "t3_1y9cy11",
-"title": "Action Park 1984 advertisement",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9cy11/action_park_1984_advertisement/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "252 votes, 62 comments. I got to go in 1981 during a joint Playboy Club / Action Park promotion. If you weren't around back then: Playboy briefly\u2026"
-},
-{
-"id": "t3_1y8u2h3",
-"title": "Up and starting program in NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y8u2h3/up_and_starting_program_in_nj/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "https://www.facebook.com/share/1FhjQB6KTV/ Hey jersey, ever heard of adaptive sports? If not, it's the grassroots to becoming a paralympian."
-},
-{
-"id": "t3_1y9c356",
-"title": "I could use a transmission shop recommendation for down the shore",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9c356/i_could_use_a_transmission_shop_recommendation/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "Little known fact: The overwhelming majority of auto shops are honest and decent. The rare scoundrel is outweighed by the sheer number of mechanics ..."
-},
-{
-"id": "t3_1y8gqqz",
-"title": "What are the Steps to Becoming a Vendor @ Bell Works in Holmdel, NJ ???",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y8gqqz/what_are_the_steps_to_becoming_a_vendor_bell/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "Good beautiful morning New Jersey (specifically Central NJ). I am throwing up the bat-signal on Reddit because I (25M) need advice."
-},
-{
-"id": "t3_1y9er9g",
-"title": "Looking to take advantage of Orange theory Black Friday sale",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9er9g/looking_to_take_advantage_of_orange_theory_black/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "If anyone is based in Central NJ (near Princeton/ New Brunswick) & is a new member looking to join or is an inactive member (more than 60 days)\u2026"
-},
-{
-"id": "t3_1y9spob",
-"title": "Asbury Park's Musical Legacy \u2014 And the Story of Southside Johnny",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9spob/asbury_parks_musical_legacy_and_the_story_of/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "Great to hear about this book! As you mention, Bruce is obviously a big part but its history certainly extends much longer."
-},
-{
-"id": "t3_1y99ply",
-"title": "N.J. has 21 county vocational systems. Why do taxpayers pay for them 21 different ways?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y99ply/nj_has_21_county_vocational_systems_why_do/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "An educator calls for full transparency on admissions, funding and access across all of the state's county vocational systems before deciding ..."
-},
-{
-"id": "t3_1y8mqha",
-"title": "Point Pleasant Beach Boardwalk after the Nor'easter",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y8mqha/point_pleasant_beach_boardwalk_after_the_noreaster/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "Is that how high the tide was or is that from wind?"
-},
-{
-"id": "t3_1y8nnfn",
-"title": "NJ family desperate for help: My severely autistic adult brother is dangerously violent, my ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y8nnfn/nj_family_desperate_for_help_my_severely_autistic/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "150 votes, 76 comments. I used to work in this field at a residential community provider that was a DDD vendor. You need to call 911 when he has\u2026"
-},
-{
-"id": "t3_1y9anhn",
-"title": "Looking for recommendations for parks with paved pathways to take my dog to. We live in ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9anhn/looking_for_recommendations_for_parks_with_paved/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "Does it have to be paved, or hard packed dirt? The Delaware-Raritan Canal trail runs from Johnson Park to Trenton. If you want paved, the Henry Hudson ..."
-},
-{
-"id": "t3_1y9hhiu",
-"title": "Typical Cyber truck driver",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9hhiu/typical_cyber_truck_driver/",
-"t": 1796137974,
-"author": "",
-"lists": [],
-"snippet": "I feel like if you have one if these things, you shouldn't be allowed to use a handicap space."
-},
-{
-"id": "t3_1ya3rmz",
-"title": "Would you give up a house due to missing HOA documents?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya3rmz/would_you_give_up_a_house_due_to_missing_hoa/",
-"t": 1796137082,
-"author": "",
-"lists": [],
-"snippet": "I'm buying a condo in Los Angeles. Now ten days into contingency, completed inspections and appraisal. However, the HOA claimed that they don't ..."
-},
-{
-"id": "t3_1ya406t",
-"title": "Separation of stair tread from fascia",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya406t/separation_of_stair_tread_from_fascia/",
-"t": 1796137082,
-"author": "",
-"lists": [],
-"snippet": "Is this normal? It probably is but the stair made a pour crack when it separated. Most other stairs on this staircase look similar, ..."
-},
-{
-"id": "t3_1ya3qef",
-"title": "We did it!",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya3qef/we_did_it/",
-"t": 1796137082,
-"author": "",
-"lists": [],
-"snippet": "Tomorrow everything is official! What do we do first? Lived in apartments my whole life, and my bf is from a big city."
-},
-{
-"id": "https://www.maxpreps.com/ks/basketball/game/madison-vs-southern-coffey-county-leroy/2-12-2027/?c=a320c527-1e68-4ef4-aa52-2faa0892d24d",
-"title": "Madison vs Southern Coffey County | Basketball | 02/12/2027 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ks/basketball/game/madison-vs-southern-coffey-county-leroy/2-12-2027/?c=a320c527-1e68-4ef4-aa52-2faa0892d24d",
-"t": 1796134528,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has an away non-conference game @ Southern Coffey County (Leroy, KS) on Friday, February 12."
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/field-hockey-all-group-1-teams-2026.html",
-"title": "Field Hockey: All-Group 1 Teams, 2026 - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/field-hockey-all-group-1-teams-2026.html",
-"t": 1796133198,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 01, 2026, 5:49 a.m.. Field Hockey: NJSIAA Group 1 State Final - Madison vs. West Deptford, November Mia Morrell (10) of West ..."
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/edison-huntington-beach-vs-summit-fontana/12-5-2026/?c=f68cba03-12bd-42bb-afbc-f25e2422ad20",
-"title": "Summit vs Edison | Basketball | 12/05/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/edison-huntington-beach-vs-summit-fontana/12-5-2026/?c=f68cba03-12bd-42bb-afbc-f25e2422ad20",
-"t": 1796132854,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Summit (Fontana, CA) vs Edison (Huntington Beach, CA) Non-Conference Basketball Game on Sat, ..."
-},
-{
-"id": "t3_1ya2cm2",
-"title": "We did it! Budapest 228k 3%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya2cm2/we_did_it_budapest_228k_3/",
-"t": 1796132447,
-"author": "",
-"lists": [],
-"snippet": "77 votes, 11 comments. Looks so nice! Loving the floors!! What's the floor situation in the kitchen?"
-},
-{
-"id": "t3_1ya2e1k",
-"title": "\"Got the keys!\" Oslo, \u20ac417k, 5,2%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya2e1k/got_the_keys_oslo_417k_52/",
-"t": 1796132447,
-"author": "",
-"lists": [],
-"snippet": "50sqm for lil' ol' me. Better late than never, I guess."
-},
-{
-"id": "https://www.reddit.com/r/FirstTimeHomeBuyer/new/?after=dDNfMXk5YWt6dQ%3D%3D&sort=new&t=DAY",
-"title": "r/FirstTimeHomeBuyer",
-"sub": "",
-"where": "reddit.com",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/new/?after=dDNfMXk5YWt6dQ%3D%3D&sort=new&t=DAY",
-"t": 1796132447,
-"author": "",
-"lists": [],
-"snippet": "r/FirstTimeHomeBuyer: Buying your first home can be exciting, confusing, and everything in between - and you don't have to go through it alone."
-},
-{
-"id": "https://get.nfhsnetwork.com/events/madison-area-memorial-high-school-madison-me/gamd6ebe6e7f5",
-"title": "Madison vs Dirigo - Boys Junior Varsity Basketball 12/14/2026 | Live & On Demand",
-"sub": "",
-"where": "get.nfhsnetwork.com",
-"url": "https://get.nfhsnetwork.com/events/madison-area-memorial-high-school-madison-me/gamd6ebe6e7f5",
-"t": 1796129664,
-"author": "",
-"lists": [],
-"snippet": "Watch the Madison vs Dirigo - Boys Junior Varsity Basketball 12/14/2026 live and on demand online on the NFHS Network."
-},
-{
-"id": "https://www.si.com/high-school/stats/massachusetts/boys-volleyball/games/7094232-westfield-vs-west-springfield",
-"title": "Westfield vs West Springfield Boys Volleyball - Apr 5, 2027 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/massachusetts/boys-volleyball/games/7094232-westfield-vs-west-springfield",
-"t": 1796128847,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Westfield vs West Springfield Massachusetts game on Apr 5, 2027."
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/summit-fontana-vs-vista-murrieta/12-3-2026/?c=7e35a5fa-2b34-4997-bc0e-82d03afdde0a",
-"title": "Summit vs Vista Murrieta | Basketball | 12/03/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/summit-fontana-vs-vista-murrieta/12-3-2026/?c=7e35a5fa-2b34-4997-bc0e-82d03afdde0a",
-"t": 1796126661,
-"author": "",
-"lists": [],
-"snippet": "The Summit varsity basketball team has a neutral tournament game vs. Vista Murrieta (Murrieta, CA) on Thursday, December 3 @ 6p."
-},
-{
-"id": "https://www.maxpreps.com/ma/basketball/girls/game/holyoke-purple-knights-vs-westfield/12-7-2026/?c=c188db11-3b03-4192-bdba-cd10df1ec768",
-"title": "Westfield vs Holyoke | Basketball | 12/07/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ma/basketball/girls/game/holyoke-purple-knights-vs-westfield/12-7-2026/?c=c188db11-3b03-4192-bdba-cd10df1ec768",
-"t": 1796124927,
-"author": "",
-"lists": [],
-"snippet": "The Westfield varsity basketball team has an away non-conference game @ Holyoke (MA) on Monday, December 7 @ 4p."
-},
-{
-"id": "t3_1y9vx8h",
-"title": "Making friends in a new city",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y9vx8h/making_friends_in_a_new_city/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "I recently visited NYC and so many people spoke to me, men and women. I felt something there. My lease ends in December and I think I've decided on ..."
-},
-{
-"id": "t3_1y8rnyw",
-"title": "Moving in January. Bars for (mid) 30s crowd?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8rnyw/moving_in_january_bars_for_mid_30s_crowd/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "I like in general all kinds of bars (fancy bars, dive bars, jazz clubs, pubs, etc) except nightclubs. Do you have any suggestions? Edit: Thanks ..."
-},
-{
-"id": "t3_1y928r4",
-"title": "Any rat pet lovers?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y928r4/any_rat_pet_lovers/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "Giving away some rat babies! Near Crown Heights! NO SNAKE OWNERS! Would love to meet and see if I could rehome some lovable pets!"
-},
-{
-"id": "t3_1y8juqk",
-"title": "Is nyc the worst dating market for introverted homebodies?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8juqk/is_nyc_the_worst_dating_market_for_introverted/",
-"t": 1796124316,
-"author": "",
-"lists": [],
-"snippet": "Native new yorker from deep outer boroughs. Decided to try dating apps, but I feel homebodies just don't exist here. Is it just that there are\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 166
 }
