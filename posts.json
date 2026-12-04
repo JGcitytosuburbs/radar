@@ -1,8 +1,21 @@
 {
-"checked": 1796405047,
+"checked": 1796406467,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yct290",
+"title": "ISO 2 bd UWS/ Lincoln square apartment",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yct290/iso_2_bd_uws_lincoln_square_apartment/",
+"t": 1796406432,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Looking for a 2 bed with washer dryer included. Price is flexible but looking to stay below $4.6k. Let me know if you have any leads!"
+},
 {
 "id": "t3_1ycazny",
 "title": "Moving to the city fresh out of college",
@@ -1930,7 +1943,7 @@
 },
 {
 "key": "family",
-"count": 14
+"count": 13
 },
 {
 "key": "towns",
@@ -1950,53 +1963,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y6g0i5",
-"t": 1795873747,
-"topics": []
-},
-{
-"id": "t3_1y7bnta",
-"t": 1795873747,
-"topics": []
-},
-{
-"id": "t3_1y75dgs",
-"t": 1795873747,
-"topics": []
-},
-{
-"id": "t3_1y6qlna",
-"t": 1795873747,
-"topics": []
-},
-{
-"id": "t3_1y6yo7x",
-"t": 1795873747,
-"topics": []
-},
-{
-"id": "t3_1y6oxcy",
-"t": 1795873747,
-"topics": []
-},
-{
-"id": "t3_1y7ag0v",
-"t": 1795873747,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1y6j3jk",
-"t": 1795873747,
-"topics": []
-},
-{
-"id": "t3_1y72b1z",
-"t": 1795873747,
-"topics": []
-},
 {
 "id": "t3_1y74pi0",
 "t": 1795873747,
@@ -6130,9 +6096,175 @@
 "id": "t3_1ycri6t",
 "t": 1796405004,
 "topics": []
+},
+{
+"id": "t3_1ycsdpy",
+"t": 1796406422,
+"topics": []
+},
+{
+"id": "t3_1ycsa5x",
+"t": 1796406422,
+"topics": []
+},
+{
+"id": "t3_1ycrbfh",
+"t": 1796406422,
+"topics": []
+},
+{
+"id": "t3_1ycqwyb",
+"t": 1796406422,
+"topics": []
+},
+{
+"id": "t3_1ycu1nx",
+"t": 1796406422,
+"topics": []
+},
+{
+"id": "t3_1yctwre",
+"t": 1796406430,
+"topics": []
+},
+{
+"id": "t3_1yct290",
+"t": 1796406432,
+"topics": []
+},
+{
+"id": "t3_1yctzp2",
+"t": 1796406432,
+"topics": []
+},
+{
+"id": "t3_1yctmqz",
+"t": 1796406432,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yctzp2",
+"title": "housing lottery",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yctzp2/housing_lottery/",
+"t": 1796406432,
+"author": "",
+"lists": [],
+"snippet": "Some friends suggested I apply to the housing lottery, which offers lower rent apartments to those with lower income. They all have a minimum\u2026"
+},
+{
+"id": "t3_1yctmqz",
+"title": "Rent Stabilized Room Lease Takeover - East Williamsburg - $1550/month",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yctmqz/rent_stabilized_room_lease_takeover_east/",
+"t": 1796406432,
+"author": "",
+"lists": [],
+"snippet": "Hello all! I moved out of my old apartment and am looking for someone to take over my half of the lease. My roommate (28M) will be staying, but I\u2026"
+},
+{
+"id": "t3_1yctnvu",
+"title": "ELI5 Buyer's Agent Fees",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yctnvu/eli5_buyers_agent_fees/",
+"t": 1796406430,
+"author": "",
+"lists": [],
+"snippet": "Could someone ELI5 buyers agent fee? Say the house list price is $500k and it closes at $500k. It seems like there are a few options to pay the\u2026"
+},
+{
+"id": "t3_1yctr9u",
+"title": "Does this look okay?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yctr9u/does_this_look_okay/",
+"t": 1796406430,
+"author": "",
+"lists": [],
+"snippet": "It will depend on your credit score but my guess is you can get the same FHA rate for much less costs. The points are high in section A."
+},
+{
+"id": "t3_1ycu25o",
+"title": "Having the worst home buying experience",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycu25o/having_the_worst_home_buying_experience/",
+"t": 1796406430,
+"author": "",
+"lists": [],
+"snippet": "The appraiser apparently showed up to the property confused and seemed lost according to the sellers agent and seller. Navy Federal told us they got ..."
+},
+{
+"id": "t3_1yctwre",
+"title": "We did it ,upstate New York 198k 4.45%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yctwre/we_did_it_upstate_new_york_198k_445/",
+"t": 1796406430,
+"author": "",
+"lists": [],
+"snippet": "49 votes, 16 comments. Congrats! I would looove to see your view from the back."
+},
+{
+"id": "t3_1ycsdpy",
+"title": "need identity",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycsdpy/need_identity/",
+"t": 1796406422,
+"author": "",
+"lists": [],
+"snippet": "any idea of srtist, ive had this intaglio for 30 yrs, its unsigned, pretty it was bought in nj."
+},
+{
+"id": "t3_1ycsa5x",
+"title": "Do you call it \u201csledding\u201d or \u201csleigh-riding\u201d and what part of NJ did you grow up in?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycsa5x/do_you_call_it_sledding_or_sleighriding_and_what/",
+"t": 1796406422,
+"author": "",
+"lists": [],
+"snippet": "50 votes, 83 comments. Curious to see where this ends up. I grew up in Hamilton (Mercer) and always called utilizing some kind of plastic or ..."
+},
+{
+"id": "t3_1ycrbfh",
+"title": "Microcement renovations in NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycrbfh/microcement_renovations_in_nj/",
+"t": 1796406422,
+"author": "",
+"lists": [],
+"snippet": "So the socials algorithms have decided to bombard me with microcement videos, covering existing tiles, floors, ceilings, even inside bathtubs ..."
+},
+{
+"id": "t3_1ycqwyb",
+"title": "The election is one day. Accountability is four years. (Part 2)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycqwyb/the_election_is_one_day_accountability_is_four/",
+"t": 1796406422,
+"author": "",
+"lists": [],
+"snippet": "In Part One, I explained why I'm not endorsing either candidate in Trenton's December 8 runoff. I have questions about Corey's plans and about ..."
+},
+{
+"id": "t3_1ycu1nx",
+"title": "Happiness is treating myself to breakfast at the local New Jersey diner...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycu1nx/happiness_is_treating_myself_to_breakfast_at_the/",
+"t": 1796406422,
+"author": "",
+"lists": [],
+"snippet": "Which one?"
+},
 {
 "id": "t3_1ycsmju",
 "title": "Phone plans and bank accounts",
@@ -12611,129 +12743,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hi everyone - we're purchasing a home with an all-cash offer. Our previous home was purchased via mortgage, so we're trying to understand what we\u2026"
-},
-{
-"id": "t3_1yac8i8",
-"title": "Lease Assignment | Flexible Move-in - r/NYCapartments - Jackson Park LIC \u2013 Rent-Stabilized 1BR",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yac8i8/jackson_park_lic_rentstabilized_1br_4080month/",
-"t": 1796157924,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for someone interested in taking over my lease at Jackson Park in Long Island City (LIC). This is a great opportunity to\u2026"
-},
-{
-"id": "t3_1yaa4sx",
-"title": "Is it possible to rent/sublet as two people for the price of one?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yaa4sx/is_it_possible_to_rentsublet_as_two_people_for/",
-"t": 1796157924,
-"author": "",
-"lists": [],
-"snippet": "Dumb question but before I take on rent alone, I have a friend who wanted me to help them look for places with a short lease that we could split ..."
-},
-{
-"id": "t3_1yaatcp",
-"title": "Lease Takeover: Bright 1BR in the East Village | Ave A & E 11th St | No Fee",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yaatcp/lease_takeover_bright_1br_in_the_east_village_ave/",
-"t": 1796157924,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for someone to take over my lease on a bright 1-bed/1-bath apartment in an amazing East Village location, right on Avenue A and East ..."
-},
-{
-"id": "t3_1yacvsz",
-"title": "how does this pre-approval look?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yacvsz/how_does_this_preapproval_look/",
-"t": 1796157921,
-"author": "",
-"lists": [],
-"snippet": "It's a high rate for FHA, but I'm assuming it's because it's a DPA program and small loan amount. Many lenders don't even do loans <$100,000 so it ..."
-},
-{
-"id": "t3_1ya9idy",
-"title": "Delaware County, PA (Philly suburbs). 618k 5.875% ! ready to move in!!",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya9idy/delaware_county_pa_philly_suburbs_618k_5875_ready/",
-"t": 1796157921,
-"author": "",
-"lists": [],
-"snippet": "Congratulations! Gotta love the Delco taxes tho, they pushed me right back to Chester county where I belong!"
-},
-{
-"id": "t3_1yabby4",
-"title": "Duplex as first house",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yabby4/duplex_as_first_house/",
-"t": 1796157921,
-"author": "",
-"lists": [],
-"snippet": "I am 26 and want to buy a duplex as my first house. I have 70k in savings and I know someone who would rent out the other unit (I would live in ..."
-},
-{
-"id": "t3_1yaau69",
-"title": "Wanting to put in an offer on a house but my FHA pre approval with 100% funding is at 8.1 ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaau69/wanting_to_put_in_an_offer_on_a_house_but_my_fha/",
-"t": 1796157921,
-"author": "",
-"lists": [],
-"snippet": "You have 40 FICO credit scores and a few VantageScore scores as well. Mortgage lenders use FICO 2,4,5 while most credit monitoring services show FICO ..."
-},
-{
-"id": "t3_1ya881n",
-"title": "6 months closing period but we made it! 1.425M, NJ, 5.875%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya881n/6_months_closing_period_but_we_made_it_1425m_nj/",
-"t": 1796157921,
-"author": "",
-"lists": [],
-"snippet": "Probably a new build financed through the builders lender. They'll smoke any retail/bank rates."
-},
-{
-"id": "t3_1ya7cwk",
-"title": "Why is a sky2 news helicopter flying above westside right now?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ya7cwk/why_is_a_sky2_news_helicopter_flying_above/",
-"t": 1796157917,
-"author": "",
-"lists": [],
-"snippet": "Loud as heck."
-},
-{
-"id": "t3_1ya7coz",
-"title": "Jersey City Weekly Roundup | Holiday Markets, JC Fridays, Live Music, Art & More",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ya7coz/jersey_city_weekly_roundup_nov_30dec_6_2026/",
-"t": 1796157917,
-"author": "",
-"lists": [],
-"snippet": "Hey JC! Hope everyone had a good Thanksgiving. Here's what's happening around Jersey City this week as we head into December."
-},
-{
-"id": "t3_1ya76nu",
-"title": "Public Meetings, Unequal Access: What We Found Across All 21 NJ Counties",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ya76nu/public_meetings_unequal_access_what_we_found/",
-"t": 1796157917,
-"author": "",
-"lists": [],
-"snippet": "Am sure some of you policy wonks and political junkies will find it interesting."
 }
 ],
 "checked_week": 800,
-"checked_today": 176
+"checked_today": 185
 }
