@@ -1,5 +1,5 @@
 {
-"checked": 1796420890,
+"checked": 1796421792,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1976,11 +1976,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y82h43",
-"t": 1795917509,
-"topics": []
-},
 {
 "id": "t3_1y7ch6n",
 "t": 1795904021,
@@ -6158,9 +6153,25 @@
 "topics": [
 "family"
 ]
+},
+{
+"id": "t3_1ycyq82",
+"t": 1796421748,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ycyq82",
+"title": "What are the NYE moves in Hob/NYC?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ycyq82/what_are_the_nye_moves_in_hobnyc/",
+"t": 1796421748,
+"author": "",
+"lists": [],
+"snippet": "What NYE packages are there in the area is there a list somewhere of all of them?"
+},
 {
 "id": "t3_1ycybjy",
 "title": "Buying old home. Inspection reveals small cracks in cinderblock foundation.",
@@ -12749,19 +12760,8 @@
 "author": "",
 "lists": [],
 "snippet": "This is the monthly self-promotion thread. If you want to promote you brokerage, website, tech startup, or whatever else, it goes here."
-},
-{
-"id": "t3_1yagpsd",
-"title": "Question about using Advion",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yagpsd/question_about_using_advion/",
-"t": 1796175697,
-"author": "",
-"lists": [],
-"snippet": "I just saw I believe a German roach on my kitchen wall and tried to vacuum it (it was retreating into a cabinet crevice I could barely reach) but am ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 165
+"checked_today": 156
 }
