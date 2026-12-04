@@ -1,5 +1,5 @@
 {
-"checked": 1796397967,
+"checked": 1796400883,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1891,11 +1891,11 @@
 "topics": [
 {
 "key": "afford",
-"count": 21
+"count": 22
 },
 {
 "key": "schools",
-"count": 21
+"count": 22
 },
 {
 "key": "commute",
@@ -1924,36 +1924,6 @@
 ],
 "seen": [
 {
-"id": "t3_1y7ab5t",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y6skpi",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y6ze6n",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y7cpmk",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y7bxex",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y76ahh",
-"t": 1795871050,
-"topics": []
-},
-{
 "id": "t3_1y73hhu",
 "t": 1795871050,
 "topics": []
@@ -1971,11 +1941,6 @@
 {
 "id": "https://www.maxpreps.com/oh/basketball/game/east-knox-howard-vs-ridgewood-west-lafayette/jv/12-4-2026/?c=e0f2a234-686e-4dd5-a541-202cb71bf066",
 "t": 1795857694,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamce24d717a5?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa5f",
-"t": 1795795942,
 "topics": []
 },
 {
@@ -6101,9 +6066,136 @@
 "id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-norridge-il/gama5c5c71522?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
 "t": 1796369761,
 "topics": []
+},
+{
+"id": "t3_1ycpo6c",
+"t": 1796400836,
+"topics": []
+},
+{
+"id": "t3_1yco6j8",
+"t": 1796400836,
+"topics": []
+},
+{
+"id": "t3_1ycpp3i",
+"t": 1796400836,
+"topics": []
+},
+{
+"id": "t3_1ycq1fh",
+"t": 1796400836,
+"topics": []
+},
+{
+"id": "t3_1ycoycd",
+"t": 1796400836,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1ycql2d",
+"t": 1796400847,
+"topics": [
+"afford"
+]
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamb61e238d73?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa8d",
+"t": 1796371465,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ycql2d",
+"title": "Sublease/short term",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycql2d/subleaseshort_term/",
+"t": 1796400847,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm Maryam and I'm looking for a sublease/short term room in either queens or Brooklyn close to trains and a gym. My budget is 1100 max."
+},
+{
+"id": "t3_1ycmx4m",
+"title": "Help with loan estimate",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycmx4m/help_with_loan_estimate/",
+"t": 1796400844,
+"author": "",
+"lists": [],
+"snippet": "My realtor's lender approved us for 7.124% for 30y fixed with 0.75 points, locked in rate. Also got appraisal waiver from automatic underwriting\u2026"
+},
+{
+"id": "t3_1ycqohe",
+"title": "Me, myself, & I did it! Philly, $400k, 6.8%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycqohe/me_myself_i_did_it_philly_400k_68/",
+"t": 1796400844,
+"author": "",
+"lists": [],
+"snippet": "0 down, 0 PMI, $20k seller credit (need new roof, water heater, sump pump.... & maybe stair rails). But love the neighborhood & love the ..."
+},
+{
+"id": "t3_1ycpo6c",
+"title": "Princeton area restaurants with easier parking and vegetarian options",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycpo6c/princeton_area_restaurants_with_easier_parking/",
+"t": 1796400836,
+"author": "",
+"lists": [],
+"snippet": "Title says it. I want to meet my brother (early Alzheimers ) and SIL for a quiet lunch before Christmas. One vegetarian, and easier parking\u2026"
+},
+{
+"id": "t3_1yco6j8",
+"title": "A teacher at Rutgers is also a warden at Delaney Hall",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yco6j8/a_teacher_at_rutgers_is_also_a_warden_at_delaney/",
+"t": 1796400836,
+"author": "",
+"lists": [],
+"snippet": "https://www.newjerseyhills.com/hunterdon_review/opinion/columns/the-teacher-the-prison-and-the-billion-dollar-contract/article_d65b7d88-be0a-48d8- ..."
+},
+{
+"id": "t3_1ycpp3i",
+"title": "Rainbow straight up in sky. Dunellen",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycpp3i/rainbow_straight_up_in_sky_dunellen/",
+"t": 1796400836,
+"author": "",
+"lists": [],
+"snippet": "Comments Section \u00b7 Rainbow (Clifton) \u00b7 Queer Haircuts in North Jersey \u00b7 Double rainbow after the summer storm we just had \u00b7 Enjoy the rainbow and ..."
+},
+{
+"id": "t3_1ycq1fh",
+"title": "Looking for my Spotify twin!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycq1fh/looking_for_my_spotify_twin/",
+"t": 1796400836,
+"author": "",
+"lists": [],
+"snippet": "It would probably help if you disclosed the same info they were given about you!"
+},
+{
+"id": "t3_1ycoycd",
+"title": "'There are moments in life when words simply are not enough.' Hundreds pack vigil of slain ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycoycd/there_are_moments_in_life_when_words_simply_are/",
+"t": 1796400836,
+"author": "",
+"lists": [],
+"snippet": "The candlelight vigil was held at the Barnegat High School Football Field."
+},
 {
 "id": "https://kewaneevoice.com/kewanee-voice-sports-report-for-dec-3/",
 "title": "Kewanee Voice sports report for Dec. 3",
@@ -6114,6 +6206,17 @@
 "author": "",
 "lists": [],
 "snippet": "Schedules. Boys Basketball. Thursday, Dec. 3. Ridgewood vs. Mercer County 6 p.m.. Friday, Dec. 4. Kewanee vs. Princeton 5 ..."
+},
+{
+"id": "https://www.si.com/high-school/stats/indiana/girls-basketball/games/7163893-westfield-vs-bloomington-north",
+"title": "Westfield vs Bloomington North Girls Basketball - Dec 5, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/indiana/girls-basketball/games/7163893-westfield-vs-bloomington-north",
+"t": 1796393158,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Westfield vs Bloomington North Indiana game on Dec 5, 2026."
 },
 {
 "id": "t3_1ycmsq2",
@@ -6708,6 +6811,17 @@
 "author": "",
 "lists": [],
 "snippet": "Summit vs Machokha football predictions and statistics for this match of Lesotho Premier League on 06 Dec 2026."
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamb61e238d73?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa8d",
+"title": "Montclair vs Nogales - Girls Varsity Basketball 01/02/2027 | Live & On Demand - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamb61e238d73?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa8d",
+"t": 1796371465,
+"author": "",
+"lists": [],
+"snippet": "Watch the Montclair vs Nogales - Girls Varsity Basketball 01/02/2027 live and on demand online on the NFHS Network."
 },
 {
 "id": "https://www.nfhsnetwork.com/schools/thunder-ridge-high-school-idaho-falls-id/basketball/video/live-and-upcoming",
@@ -12593,118 +12707,8 @@
 "author": "",
 "lists": [],
 "snippet": "I'm looking for some local experience/knowledge on the Fort Lee bridge traffic management strategies. On the weekends, I've been taken through ..."
-},
-{
-"id": "t3_1yaahce",
-"title": "r/newjersey - Rutgers Student Suffers Broken Nose, Concussion As 5 Attackers Beat, Shout ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yaahce/rutgers_student_suffers_broken_nose_concussion_as/",
-"t": 1796157912,
-"author": "",
-"lists": [],
-"snippet": "Ah darn, the attackers must have forgotten that the star of David isn't a Zionist symbol but a Jewish one, whoopsie."
-},
-{
-"id": "t3_1y9djt0",
-"title": "moving from nyc (muslim, pls no hate <3) - Springfield",
-"sub": "Springfield",
-"where": "r/Springfield",
-"url": "https://www.reddit.com/r/Springfield/comments/1y9djt0/moving_from_nyc_muslim_pls_no_hate_3/",
-"t": 1796154278,
-"author": "",
-"lists": [],
-"snippet": "hello everyone. im muslim, in my early 20's moving from nyc to springfield MA early next year. i would appreciate if if people can give me advice ..."
-},
-{
-"id": "https://www.youtube.com/watch?v=NvGXtSGyFW8",
-"title": "North Summit vs Testing Girls' JuniorVarsity Basketball - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=NvGXtSGyFW8",
-"t": 1796153917,
-"author": "",
-"lists": [],
-"snippet": "... t available. Hudl Focus Livestream. North Summit vs Testing Girls' JuniorVarsity Basketball. @nshs3195 No likes 1 view Streamed 1h ago. more."
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/nj-ice-hockey-three-stars-and-daily-stat-leaders-from-nov-30.html",
-"title": "N.J. ice hockey three stars and daily stat leaders from Nov. 30",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/nj-ice-hockey-three-stars-and-daily-stat-leaders-from-nov-30.html",
-"t": 1796153300,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 01, 2026, 2:24 p.m.. High School Boys Ice Hockey: Hoboken vs. A.L. Johnson on January 11, 2026 Hoboken goalie Christian Ferullo ..."
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/union-county-conference-boys-soccer-all-stars-2026.html",
-"title": "Boys Soccer: Union County Conference All-Division Teams, 2026 - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/union-county-conference-boys-soccer-all-stars-2026.html",
-"t": 1796152797,
-"author": "",
-"lists": [],
-"snippet": "01, 2026, 2:08 p.m.. 54. 1/54. Boys Soccer: Summit vs Elizabeth Union County Championship, October 31, 2026Ed Murray. Set as Google Preferred Source ..."
-},
-{
-"id": "https://basketballquant.com/game/401911982",
-"title": "James Madison vs. Louisiana Prediction & Preview (Jan 9, 2027) | Basketball Quant",
-"sub": "",
-"where": "basketballquant.com",
-"url": "https://basketballquant.com/game/401911982",
-"t": 1796152044,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Louisiana prediction. Projected score: James Madison 73, Louisiana 67. James Madison by 6, 71% to win. Projected total 140.5."
-},
-{
-"id": "t3_1ya61ll",
-"title": "r/jerseycity on Reddit: Crossing guard at Spruce & JFK in the Heights just lost his mom. Let's ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ya61ll/crossing_guard_at_spruce_jfk_in_the_heights_just/",
-"t": 1796150922,
-"author": "",
-"lists": [],
-"snippet": "GoFundMe: https://www.gofundme.com/f/neddie-mattie-funeral-and-burial-fund If you live in the Heights, there's a good chance you know Fabian."
-},
-{
-"id": "t3_1ya743y",
-"title": "Best way to donate CDs and DVDs",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ya743y/best_way_to_donate_cds_and_dvds/",
-"t": 1796150922,
-"author": "",
-"lists": [],
-"snippet": "Pick up preferred. 100s of CDs mostly folk, rock from 70s-80s, and independent artists. Few dozen DVDs, a lot of box sets (West Wing, SNL, ..."
-},
-{
-"id": "t3_1ya6hc8",
-"title": "PSEG knocked on my door at 7:15 AM",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya6hc8/pseg_knocked_on_my_door_at_715_am/",
-"t": 1796150918,
-"author": "",
-"lists": [],
-"snippet": "Workers knocked for a good 3 full mins at 7:15 in the morning, waking me and my pregnant wife up. When I left 40 mins later for work one of the\u2026"
-},
-{
-"id": "t3_1ya9xr5",
-"title": "Food recommendations in Plainsboro, NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya9xr5/food_recommendations_in_plainsboro_nj/",
-"t": 1796150918,
-"author": "",
-"lists": [],
-"snippet": "I moved to Plainsboro, NJ recently. I'm from Philly so I am only sort of familiar with this area. I'm used to good food. Any good Italian\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 186
+"checked_today": 192
 }
