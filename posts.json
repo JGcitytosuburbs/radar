@@ -1,5 +1,5 @@
 {
-"checked": 1796391234,
+"checked": 1796392135,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1882,7 +1882,7 @@
 },
 {
 "key": "schools",
-"count": 20
+"count": 21
 },
 {
 "key": "commute",
@@ -1910,16 +1910,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y6g29x",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y6zchi",
-"t": 1795871050,
-"topics": []
-},
 {
 "id": "t3_1y6li7r",
 "t": 1795871050,
@@ -6088,6 +6078,18 @@
 "id": "t3_1ycfxze",
 "t": 1796390322,
 "topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-oratory-prep-summit/12-10-2026/?c=3c3d83cd-d17f-4158-8392-3e2884a43676",
+"t": 1796378916,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/ridgewood-high-school-ridgewood-nj/football/video/on-demand?gender=boys&level=varsity",
+"t": 1796378180,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -6343,6 +6345,39 @@
 "author": "",
 "lists": [],
 "snippet": "I work in business development for Rally Point Title Agency, a certified women-owned title agency in Matawan, NJ (Monmouth County), ..."
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-oratory-prep-summit/12-10-2026/?c=3c3d83cd-d17f-4158-8392-3e2884a43676",
+"title": "Chatham vs Oratory Prep | Basketball | 12/10/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-oratory-prep-summit/12-10-2026/?c=3c3d83cd-d17f-4158-8392-3e2884a43676",
+"t": 1796378916,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Chatham (NJ) vs Oratory Prep (Summit, NJ) Non-Conference Basketball Game on Thu, 12/10/2026."
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/james-madison-high-school-vienna-va/wrestling/video/live-and-upcoming",
+"title": "Wrestling Live and Upcoming Games - Madison High School - Vienna, VA",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/james-madison-high-school-vienna-va/wrestling/video/live-and-upcoming",
+"t": 1796378438,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Cen.-Woodstock. Dec 5, 2026 | 6:00 AM PST. Woodstock, VA \u00b7 Junior Varsity Boys Wrestling. Junior Varsity Boys Wrestling Madison High ..."
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/ridgewood-high-school-ridgewood-nj/football/video/on-demand?gender=boys&level=varsity",
+"title": "Ridgewood High School Boys Varsity Football On Demand Games - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/ridgewood-high-school-ridgewood-nj/football/video/on-demand?gender=boys&level=varsity",
+"t": 1796378180,
+"author": "",
+"lists": [],
+"snippet": "Ridgewood vs. Eastside. Sep 18, 2026 | 3:30 PM PDT. Paterson, NJ \u00b7 Varsity ... Montclair vs. Ridgewood. Sep 5, 2025 | 3:30 PM PDT. Ridgewood, NJ."
 },
 {
 "id": "https://www.nfhsnetwork.com/schools/957b89dda7/lacrosse/video/live-and-upcoming",
@@ -12657,41 +12692,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hi everyone! I'm looking for a qualified replacement tenant for a rent-stabilized studio apartment in Flushing, Queens."
-},
-{
-"id": "t3_1ya89kk",
-"title": "Apartment Lease Takeover \u2013 Highland Park, Brooklyn",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ya89kk/apartment_lease_takeover_highland_park_brooklyn/",
-"t": 1796149017,
-"author": "",
-"lists": [],
-"snippet": "Building amenities include: 8th-floor apartment with elevator. Fully equipped gym. Co-working space. Laundry room. Rooftop with BBQ grills and a ..."
-},
-{
-"id": "t3_1ya87yt",
-"title": "Lease takeover in Crown Heights avail Dec 8! $1488 (Female)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ya87yt/lease_takeover_in_crown_heights_avail_dec_8_1488/",
-"t": 1796149017,
-"author": "",
-"lists": [],
-"snippet": "Come join our Franklin ave apartment! We are searching for someone to join our four bedroom, two bathroom apartment in Crown Heights, Brooklyn\u2026"
-},
-{
-"id": "t3_1ya7zyw",
-"title": "Old Pictures of fountains at Deptford Mall",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya7zyw/old_pictures_of_fountains_at_deptford_mall/",
-"t": 1796148103,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have different photos of the old tri-fountain setup that the Deptford Mall had up until its renovation in the 90s?"
 }
 ],
 "checked_week": 800,
-"checked_today": 179
+"checked_today": 181
 }
