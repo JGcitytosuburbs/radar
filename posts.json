@@ -1,8 +1,21 @@
 {
-"checked": 1796426310,
+"checked": 1796427209,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ycz3d2",
+"title": "Moving to NYC, Mid-late January",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ycz3d2/moving_to_nyc_midlate_january/",
+"t": 1796427169,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "Will landlords/leasing offices accept a letter with my stated salary as proof of income, or do I need to be actively receiving income from my job ..."
+},
 {
 "id": "t3_1ycudfv",
 "title": "Looking for a room/apt. - $1100/month",
@@ -1961,7 +1974,7 @@
 },
 {
 "key": "afford",
-"count": 21
+"count": 20
 },
 {
 "key": "commute",
@@ -1989,23 +2002,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y88lf4",
-"t": 1795950296,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y7reyz",
-"t": 1795950298,
-"topics": []
-},
-{
-"id": "t3_1y87axw",
-"t": 1795950298,
-"topics": []
-},
 {
 "id": "t3_1y7uqb8",
 "t": 1795950298,
@@ -6171,9 +6167,57 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/forwards-to-watch-for-every-nj-girls-ice-hockey-team-in-2026-27.html",
 "t": 1796424702,
 "topics": []
+},
+{
+"id": "t3_1yd0ye1",
+"t": 1796427163,
+"topics": []
+},
+{
+"id": "t3_1yd20tg",
+"t": 1796427163,
+"topics": []
+},
+{
+"id": "t3_1ycz3d2",
+"t": 1796427169,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yaku5r",
+"title": "At what point do you feel like you are putting way too much money down for a 30 year mortgage?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaku5r/at_what_point_do_you_feel_like_you_are_putting/video/",
+"t": 1796427171,
+"author": "",
+"lists": [],
+"snippet": "27 votes, 57 comments. I am working on buying a 375k townhome in 2027, and currently have 60k to put down. By mid 2027 I would be putting 75k ..."
+},
+{
+"id": "t3_1yd0ye1",
+"title": "Reusable Bag Donation",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yd0ye1/reusable_bag_donation/",
+"t": 1796427163,
+"author": "",
+"lists": [],
+"snippet": "Are there any food banks or churches or anything that takes donations of reusable bags during hours that aren't aligned with my 9-5 type job?"
+},
+{
+"id": "t3_1yd20tg",
+"title": "Filing car crash online with limited info",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yd20tg/filing_car_crash_online_with_limited_info/",
+"t": 1796427163,
+"author": "",
+"lists": [],
+"snippet": "My car that was parked on private property was hit by a driver. I bought a new car so i had this car sitting in a parking lot without insurance ..."
+},
 {
 "id": "t3_1yd0o2u",
 "title": "WiFi speed and network",
@@ -12740,41 +12784,8 @@
 "author": "",
 "lists": [],
 "snippet": "mo \u00b7 1BR, 723 sq ft \u00b7 Astoria \u00b7 Available Jan 1, 2027 \u00b7 New lease Hi all! My partner and I have lived in #6F at The Marx (34-32 35th St, by\u2026"
-},
-{
-"id": "t3_1yaki1e",
-"title": "Lease Takeover | Astoria (Broadway & 31st Street) | 2 Bed, 2 Bath",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yaki1e/lease_takeover_astoria_broadway_31st_street_2_bed/",
-"t": 1796181322,
-"author": "",
-"lists": [],
-"snippet": "We're moving and looking for someone to take over our lease at Astoria Central on 31st Street, steps from the N/W. \u2022 Available February 4th. The\u2026"
-},
-{
-"id": "t3_1yakyww",
-"title": "Furnished One Bedroom for Rent in Crown Heights",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yakyww/furnished_one_bedroom_for_rent_in_crown_heights/",
-"t": 1796181322,
-"author": "",
-"lists": [],
-"snippet": "I have a furnished bedroom in my two bedroom apartment available. There's a queen-size bed, working desk, large closet, and a ceiling fan on a\u2026"
-},
-{
-"id": "t3_1yak9oe",
-"title": "We did it! MI 265k 6.3%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yak9oe/we_did_it_mi_265k_63/",
-"t": 1796181320,
-"author": "",
-"lists": [],
-"snippet": "183 votes, 18 comments. After 3 long months! We got the keys Our closing timeline didn't go exactly as planned. Dates shifted, we waited on final\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 172
 }
