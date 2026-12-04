@@ -1,5 +1,5 @@
 {
-"checked": 1796419985,
+"checked": 1796420890,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1951,11 +1951,11 @@
 "count": 21
 },
 {
-"key": "commute",
+"key": "family",
 "count": 16
 },
 {
-"key": "family",
+"key": "commute",
 "count": 15
 },
 {
@@ -1976,23 +1976,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7r8l4",
-"t": 1795913481,
-"topics": []
-},
-{
-"id": "t3_1y7cfxf",
-"t": 1795841676,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1y833an",
-"t": 1795920424,
-"topics": []
-},
 {
 "id": "t3_1y82h43",
 "t": 1795917509,
@@ -6158,9 +6141,92 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yc98bt",
+"t": 1796420843,
+"topics": []
+},
+{
+"id": "t3_1ycu589",
+"t": 1796420843,
+"topics": []
+},
+{
+"id": "t3_1ycss96",
+"t": 1796420843,
+"topics": [
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ycybjy",
+"title": "Buying old home. Inspection reveals small cracks in cinderblock foundation.",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycybjy/buying_old_home_inspection_reveals_small_cracks/",
+"t": 1796420852,
+"author": "",
+"lists": [],
+"snippet": "Hello! I'm in the process of buying a home. Last night, we completed the inspection. The main concern is small horizontal cracks in the foundation ..."
+},
+{
+"id": "t3_1ycymfh",
+"title": "Mobile homes or old homes",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycymfh/mobile_homes_or_old_homes/",
+"t": 1796420852,
+"author": "",
+"lists": [],
+"snippet": "Which one is better to buy? Old homes come with property."
+},
+{
+"id": "t3_1yd03kd",
+"title": "How much did you ask for in repairs?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yd03kd/how_much_did_you_ask_for_in_repairs/",
+"t": 1796420852,
+"author": "",
+"lists": [],
+"snippet": "Our relator has assured us that the repairs we are asking for ~$8000-$10000 are within the normal range. There are crawlspace issues, chimney\u2026"
+},
+{
+"id": "t3_1yc98bt",
+"title": "Today' sunset is",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yc98bt/today_sunset_is/",
+"t": 1796420843,
+"author": "",
+"lists": [],
+"snippet": "r/newjersey - A striking sunset paints the sky with vibrant orange and red hues."
+},
+{
+"id": "t3_1ycu589",
+"title": "Where should I go in South Bergen County?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycu589/where_should_i_go_in_south_bergen_county/",
+"t": 1796420843,
+"author": "",
+"lists": [],
+"snippet": "I'm bored and I want to find out where I could drive/take public transit to within Southern Bergen County that will be worth my time? Any\u2026"
+},
+{
+"id": "t3_1ycss96",
+"title": "Christmas for kids",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycss96/christmas_for_kids/",
+"t": 1796420843,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know of any organizations in south jersey that help with getting your kids Christmas gifts? I got some help a couple years ago and I\u2026"
+},
 {
 "id": "t3_1y9pqy3",
 "title": "I sent a letter to the owners of my dream house",
@@ -12535,11 +12601,11 @@
 "title": "At what point do you feel like you are putting way too much money down for a 30 year mortgage?",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaku5r/at_what_point_do_you_feel_like_you_are_putting/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaku5r/at_what_point_do_you_feel_like_you_are_putting/video/",
 "t": 1796181320,
 "author": "",
 "lists": [],
-"snippet": "I am working on buying a 375k townhome in 2027, and currently have 60k to put down. By mid 2027 I would be putting 75k down."
+"snippet": "27 votes, 57 comments. I am working on buying a 375k townhome in 2027, and currently have 60k to put down. By mid 2027 I would be putting 75k ..."
 },
 {
 "id": "t3_1yakkyt",
@@ -12694,74 +12760,8 @@
 "author": "",
 "lists": [],
 "snippet": "I just saw I believe a German roach on my kitchen wall and tried to vacuum it (it was retreating into a cabinet crevice I could barely reach) but am ..."
-},
-{
-"id": "t3_1yahqyx",
-"title": "[Lease Takeover] Huge 3BR/2BA in East Village by Tompkins Square Park, $7,000/mo ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yahqyx/lease_takeover_huge_3br2ba_in_east_village_by/",
-"t": 1796175697,
-"author": "",
-"lists": [],
-"snippet": "3x2 lease takeover in the East Village, available 12/12. Must take the whole place. Pretty massive for $7k rent, near Tompkins Square Park, with\u2026"
-},
-{
-"id": "t3_1yajlfm",
-"title": "To the first time homeowners in California, how's your house holding up with all the rain? I ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yajlfm/to_the_first_time_homeowners_in_california_hows/",
-"t": 1796175695,
-"author": "",
-"lists": [],
-"snippet": "We got home from a road trip on Sunday evening and used our last hour of sunlight to prep for the storm. My work ended up closing due to the weather ..."
-},
-{
-"id": "t3_1yajjyj",
-"title": "Closing anxiety",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yajjyj/closing_anxiety/",
-"t": 1796175695,
-"author": "",
-"lists": [],
-"snippet": "Good day all. Right now I'm in the conditional approval part of my loan process and waiting on an abstract to be made on my property I'm about to\u2026"
-},
-{
-"id": "t3_1yaisp4",
-"title": "I did it! Netherlands, 442k, 3.7%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaisp4/i_did_it_netherlands_442k_37/",
-"t": 1796175695,
-"author": "",
-"lists": [],
-"snippet": "67 votes, 10 comments. How ? 3.7 percent it's not even mortgage percentage right now in here."
-},
-{
-"id": "t3_1yaiy74",
-"title": "We did it! Alberta, 535k, 4.29%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaiy74/we_did_it_alberta_535k_429/",
-"t": 1796175695,
-"author": "",
-"lists": [],
-"snippet": "Peach mango Canada Dry! I haven't seen it in stores for a few months, but I saved this can specifically for the new house."
-},
-{
-"id": "t3_1yajr4n",
-"title": "Single person working in tech earning 60k. Save up on buying a house or just rent.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yajr4n/single_person_working_in_tech_earning_60k_save_up/",
-"t": 1796175695,
-"author": "",
-"lists": [],
-"snippet": "I work a contract w2 job which means it's not stable. The job pays nice but that's because the job has no benefits. If were to get a fte job here ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 162
+"checked_today": 165
 }
