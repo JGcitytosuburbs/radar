@@ -1,5 +1,5 @@
 {
-"checked": 1796407375,
+"checked": 1796408273,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1963,21 +1963,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y76bv0",
-"t": 1795873747,
-"topics": []
-},
-{
-"id": "t3_1y6gpgw",
-"t": 1795873747,
-"topics": []
-},
-{
-"id": "t3_1y78ijp",
-"t": 1795873747,
-"topics": []
-},
 {
 "id": "t3_1y6j5lu",
 "t": 1795873747,
@@ -6141,9 +6126,57 @@
 "id": "t3_1ycs15d",
 "t": 1796407328,
 "topics": []
+},
+{
+"id": "t3_1ycqqwe",
+"t": 1796408231,
+"topics": []
+},
+{
+"id": "t3_1ycphaf",
+"t": 1796408231,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-4.html",
+"t": 1796407747,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ycqqwe",
+"title": "The Well-Stocked Icebox \u2014 Jersey City grocery bargains, December 4, 2026",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycqqwe/the_wellstocked_icebox_jersey_city_grocery/",
+"t": 1796408231,
+"author": "",
+"lists": [],
+"snippet": "By Herbert \"Herb\" Butterworth, The Frugal Gourmand We do our best, but please double-check in the store circulars before heading down -- this is ..."
+},
+{
+"id": "t3_1ycphaf",
+"title": "Blood Drive @ Jersey City Free Public Library",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycphaf/blood_drive_jersey_city_free_public_library/",
+"t": 1796408231,
+"author": "",
+"lists": [],
+"snippet": "Jersey City Free Public Library welcomes patrons and residents of Jersey City to Five Corner's blood drive! Sign up with New Jersey Blood Services ..."
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-4.html",
+"title": "Ice Hockey: Results and recaps for Friday, Dec. 4 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-4.html",
+"t": 1796407747,
+"author": "",
+"lists": [],
+"snippet": "No. 11 Westfield vs. Scotch Plains-Fanwood, 8; No. 18 Ridgewood at ... Madison vs. Morris Knolls/Hills at Mennen Sports Arena, 5:45pm. Newton ..."
+},
 {
 "id": "t3_1ycr2nh",
 "title": "Soul food",
@@ -12710,41 +12743,8 @@
 "author": "",
 "lists": [],
 "snippet": "on rabbit hill road, on clarksville road near north post road, at intersection of north post and village road west is there a place like that in\u2026"
-},
-{
-"id": "t3_1yaep8p",
-"title": "CO-op waive",
-"sub": "rit",
-"where": "r/rit",
-"url": "https://www.reddit.com/r/rit/comments/1yaep8p/coop_waive/",
-"t": 1796162521,
-"author": "",
-"lists": [],
-"snippet": "How long did you wait to hear back from your co-op board? 6. 31 ..."
-},
-{
-"id": "t3_1yabja9",
-"title": "How did you know you were ready to buy a home? I'm so scared...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yabja9/how_did_you_know_you_were_ready_to_buy_a_home_im/",
-"t": 1796160636,
-"author": "",
-"lists": [],
-"snippet": "when you bought a house, did you feel 'ready'? If so, what did 'ready' feel like? was there something that pushed you to buying a home? or is it like ..."
-},
-{
-"id": "t3_1yad4jg",
-"title": "First time homeowner. How is this estimate?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yad4jg/first_time_homeowner_how_is_this_estimate/",
-"t": 1796160636,
-"author": "",
-"lists": [],
-"snippet": "That rate seems high for your credit score. I know rates are going up and all but, sheesh. I feel like that's still high."
 }
 ],
 "checked_week": 800,
-"checked_today": 187
+"checked_today": 164
 }
