@@ -1,5 +1,5 @@
 {
-"checked": 1796413672,
+"checked": 1796414572,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1976,11 +1976,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7rsjp",
-"t": 1795912302,
-"topics": []
-},
 {
 "id": "t3_1y7p8us",
 "t": 1795912302,
@@ -6156,9 +6151,25 @@
 "id": "t3_1ycw7kg",
 "t": 1796413624,
 "topics": []
+},
+{
+"id": "t3_1ycvo2k",
+"t": 1796414528,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ycvo2k",
+"title": "Any good gluten free bread Options in Hoboken?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ycvo2k/any_good_gluten_free_bread_options_in_hoboken/",
+"t": 1796414528,
+"author": "",
+"lists": [],
+"snippet": "Hey y'all, I would normally go to modern bread and bagel in Manhattan for my gluten free bread, but I'm not going to have time to get over there\u2026"
+},
 {
 "id": "t3_1ycvppy",
 "title": "I did it! Madison Heights, VA $179k 6.75%",
@@ -12747,19 +12758,8 @@
 "author": "",
 "lists": [],
 "snippet": "I'm looking to close on an apartment in the Queens area (Murray Hill/flushing) for around 2200, however per Zillow it seems this has been on the\u2026"
-},
-{
-"id": "t3_1yaf7dw",
-"title": "We purchased a home! Delco, Pa $230k, 6.875%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaf7dw/we_purchased_a_home_delco_pa_230k_6875/",
-"t": 1796166406,
-"author": "",
-"lists": [],
-"snippet": "114 votes, 24 comments. Oh, man. Sad to see this place got sold. They made the best garlic bread there."
 }
 ],
 "checked_week": 800,
-"checked_today": 159
+"checked_today": 154
 }
