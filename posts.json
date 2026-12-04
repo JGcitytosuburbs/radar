@@ -1,5 +1,5 @@
 {
-"checked": 1796418185,
+"checked": 1796419085,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1943,12 +1943,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
-"count": 22
+"key": "schools",
+"count": 23
 },
 {
-"key": "schools",
-"count": 22
+"key": "afford",
+"count": 21
 },
 {
 "key": "commute",
@@ -1976,23 +1976,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7bsfr",
-"t": 1795912302,
-"topics": []
-},
-{
-"id": "t3_1y7weil",
-"t": 1795912302,
-"topics": []
-},
-{
-"id": "t3_1y7oi0n",
-"t": 1795888817,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1y7r8l4",
 "t": 1795913481,
@@ -6158,9 +6141,48 @@
 "id": "t3_1ycw107",
 "t": 1796417245,
 "topics": []
+},
+{
+"id": "t3_1ycuwm4",
+"t": 1796419044,
+"topics": []
+},
+{
+"id": "t3_1ycx903",
+"t": 1796419044,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/71dfe3fd9f/basketball/video/on-demand",
+"t": 1796375031,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ycuwm4",
+"title": "Free Car Wash",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycuwm4/free_car_wash/",
+"t": 1796419044,
+"author": "",
+"lists": [],
+"snippet": "Free $23 car wash. Next to McDonald's 1505 JFK by the Bayonne border."
+},
+{
+"id": "t3_1ycx903",
+"title": "I'm glad he's talking about cutting red tape, but he needs to take action rather than just talking about it",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycx903/im_glad_hes_talking_about_cutting_red_tape_but_he/",
+"t": 1796419044,
+"author": "",
+"lists": [],
+"snippet": "It's good to see but it feels very specific and random. The proposal cuts red tape to open cafes. Why not cut red tape across the board for all\u2026"
+},
 {
 "id": "t3_1yctvlt",
 "title": "Problems with weekly subleasing?",
@@ -7161,6 +7183,17 @@
 "author": "",
 "lists": [],
 "snippet": "Summit vs. Denver North. Mar 9, 2027 | 3:00 PM PST. Denver, CO \u00b7 Varsity Boys Lacrosse. Palmer Ridge High School logo North High School - Denver logo."
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/71dfe3fd9f/basketball/video/on-demand",
+"title": "Edgewood High School - Ashtabula Basketball On Demand Games",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/71dfe3fd9f/basketball/video/on-demand",
+"t": 1796375031,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Edgewood. Jan 14, 2026 | 3:45 PM PST. Madison, OH \u00b7 Varsity ... Maplewood vs. Edgewood. Dec 3, 2025 | 3:45 PM PST. ASHTABULA, OH."
 },
 {
 "id": "https://www.on3.com/college/basketball/scoreboard/2036033/plays/",
@@ -12727,41 +12760,8 @@
 "author": "",
 "lists": [],
 "snippet": "It's that time of month again for any developers/tech-oriented people to come out to Petshop tomorrow at 7pm. We'll be at the long tables towards ..."
-},
-{
-"id": "t3_1yachz5",
-"title": "Need help",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yachz5/need_help/",
-"t": 1796175690,
-"author": "",
-"lists": [],
-"snippet": "25m.Anyone know of a construction site thats hiring entry level? Or anything entry level to make decent money I know i probably won't be able to ..."
-},
-{
-"id": "t3_1yagnni",
-"title": "Found: Woman's Ring",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yagnni/found_womans_ring/",
-"t": 1796175688,
-"author": "",
-"lists": [],
-"snippet": "I found a woman's ring today outside Archives Vintage. If you think it might be yours, please message me with a description or photo of the ring."
-},
-{
-"id": "t3_1ya8hx5",
-"title": "Buc-ee's....like a Wawa on Steroids",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya8hx5/buceeslike_a_wawa_on_steroids/",
-"t": 1796175686,
-"author": "",
-"lists": [],
-"snippet": "Even though I have been driving for many decades, I had never been to a Buc-ee's. They are a common gas station/convenience store in the South, ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 159
+"checked_today": 162
 }
