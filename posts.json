@@ -1,5 +1,5 @@
 {
-"checked": 1796416381,
+"checked": 1796417280,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1956,7 +1956,7 @@
 },
 {
 "key": "family",
-"count": 14
+"count": 15
 },
 {
 "key": "towns",
@@ -1976,36 +1976,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7agkt",
-"t": 1795912302,
-"topics": []
-},
-{
-"id": "t3_1y7mefu",
-"t": 1795912302,
-"topics": []
-},
-{
-"id": "t3_1y7apxv",
-"t": 1795912302,
-"topics": []
-},
-{
-"id": "t3_1y7tq9p",
-"t": 1795912302,
-"topics": []
-},
-{
-"id": "t3_1y7yi8s",
-"t": 1795912302,
-"topics": []
-},
-{
-"id": "t3_1y7x7ro",
-"t": 1795912302,
-"topics": []
-},
 {
 "id": "t3_1y7bsfr",
 "t": 1795912302,
@@ -6156,9 +6126,107 @@
 "id": "t3_1yctzx4",
 "t": 1796415434,
 "topics": []
+},
+{
+"id": "t3_1ycy52t",
+"t": 1796417234,
+"topics": []
+},
+{
+"id": "t3_1ycxx1w",
+"t": 1796417234,
+"topics": []
+},
+{
+"id": "t3_1ycx6kh",
+"t": 1796417234,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ycsxbq",
+"t": 1796417234,
+"topics": []
+},
+{
+"id": "t3_1yctvlt",
+"t": 1796417245,
+"topics": []
+},
+{
+"id": "t3_1ycw107",
+"t": 1796417245,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yctvlt",
+"title": "Problems with weekly subleasing?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yctvlt/problems_with_weekly_subleasing/",
+"t": 1796417245,
+"author": "",
+"lists": [],
+"snippet": "Since October I've been using a mom-and-pop weekly subleasing outfit [Business A] to find rooms \u2013 the previous company I used [Business B, ..."
+},
+{
+"id": "t3_1ycw107",
+"title": "Subletting FiDi (Manhattan) Flex room $1600/month",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycw107/subletting_fidi_manhattan_flex_room_1600month/",
+"t": 1796417245,
+"author": "",
+"lists": [],
+"snippet": "Subletting a clean, cozy, fully furnished flex room in a modern apartment in Financial District (Lower Manhattan). Available December 5 - February ..."
+},
+{
+"id": "t3_1ycy52t",
+"title": "Short Hills Mall Santa photo set\u2026.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycy52t/short_hills_mall_santa_photo_set/",
+"t": 1796417234,
+"author": "",
+"lists": [],
+"snippet": "What the hell\u2026 happened????! Where's the colors?? Where's the big structure that looks like a sleigh? Where's the cartoon characters? Where's the\u2026"
+},
+{
+"id": "t3_1ycxx1w",
+"title": "Tomorrow in Clifton: Meet new people while playing pool",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycxx1w/tomorrow_in_clifton_meet_new_people_while_playing/",
+"t": 1796417234,
+"author": "",
+"lists": [],
+"snippet": "Hello everyone! I'm starting up a casual social pool playing group in North Eastern NJ (Bergen, Passaic, Hudson, Essex county areas)."
+},
+{
+"id": "t3_1ycx6kh",
+"title": "Obgyn or Midwife Rec",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycx6kh/obgyn_or_midwife_rec/",
+"t": 1796417234,
+"author": "",
+"lists": [],
+"snippet": "Hi ! I'm new to the state but live in Sussex county. I'm pregnant with my first baby and want to know of recommendations for a OBGYN or midwife."
+},
+{
+"id": "t3_1ycsxbq",
+"title": "System outage for NJ MVC / DMV licenses",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycsxbq/system_outage_for_nj_mvc_dmv_licenses/",
+"t": 1796417234,
+"author": "",
+"lists": [],
+"snippet": "All other services seem to be unaffected but if you're looking to renew or get a new license... today's not the day. Employees said \"could be ..."
+},
 {
 "id": "t3_1ycqjkh",
 "title": "The Morgan Provost Square review",
@@ -6290,6 +6358,17 @@
 "author": "",
 "lists": [],
 "snippet": "You got puto bumbong and maja blanco?"
+},
+{
+"id": "https://www.watchwomenssportsirl.com/events/wisconsin-badgers-at-minnesota-golden-gophers-minneapolis-2026-12-05-2000",
+"title": "Wisconsin Badgers at Minnesota Golden Gophers - Watch Women's Sports IRL",
+"sub": "",
+"where": "watchwomenssportsirl.com",
+"url": "https://www.watchwomenssportsirl.com/events/wisconsin-badgers-at-minnesota-golden-gophers-minneapolis-2026-12-05-2000",
+"t": 1796410937,
+"author": "",
+"lists": [],
+"snippet": "NCAA Division I Women's Ice Hockey."
 },
 {
 "id": "t3_1ycv21z",
@@ -6675,6 +6754,17 @@
 "author": "",
 "lists": [],
 "snippet": "The candlelight vigil was held at the Barnegat High School Football Field."
+},
+{
+"id": "https://fan.hudl.com/usa/ca/fontana/organization/1967/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjEyNzY0NTNjNjMxM2FmNmEzZTkxZjg%3D&ot=TEAM&oi=395834",
+"title": "SHS - Highlight - Watch - Summit vs Colony , Ontario, CA \u2022 Game Recap \u2022 Dec 2, 2026 - Hudl - Fan",
+"sub": "",
+"where": "fan.hudl.com",
+"url": "https://fan.hudl.com/usa/ca/fontana/organization/1967/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjEyNzY0NTNjNjMxM2FmNmEzZTkxZjg%3D&ot=TEAM&oi=395834",
+"t": 1796395574,
+"author": "",
+"lists": [],
+"snippet": "Watch - Summit vs Colony , Ontario, CA \u2022 Game Recap \u2022 Dec 2, 2026 on - Wed, Dec 2, 2026 @ 6:50 PM. Located in Fontana, CA."
 },
 {
 "id": "https://www.si.com/high-school/stats/indiana/basketball/games/7163555-christian-academy-of-madison-vs-cannelton",
@@ -12670,96 +12760,8 @@
 "author": "",
 "lists": [],
 "snippet": "Even though I have been driving for many decades, I had never been to a Buc-ee's. They are a common gas station/convenience store in the South, ..."
-},
-{
-"id": "t3_1yajzed",
-"title": "Senator Andy Kim's statement on voting for Schumer.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yajzed/senator_andy_kims_statement_on_voting_for_schumer/",
-"t": 1796175686,
-"author": "",
-"lists": [],
-"snippet": "Hope Andy (& Cory) got something out of it for NJ.. how about starting with how NJ pays the most in federal taxes and receives the least amount ..."
-},
-{
-"id": "t3_1y9vukr",
-"title": "Damn that's an interesting graphic",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1y9vukr/damn_thats_an_interesting_graphic/",
-"t": 1796175686,
-"author": "",
-"lists": [],
-"snippet": "Who got lazy and forgot to color in the middle states? Let me send them my 8 year old and her crayons."
-},
-{
-"id": "t3_1yagoq4",
-"title": "Name change in NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yagoq4/name_change_in_nj/",
-"t": 1796175686,
-"author": "",
-"lists": [],
-"snippet": "I didn't file a petition. I used my marriage license and went to social security, my banks, mvc, etc."
-},
-{
-"id": "t3_1yagqr7",
-"title": "Clarence Clemons, Lauryn Hill, Joe Pesci, Michael B. Jordan are among NJ Hall of Fame nominees",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yagqr7/clarence_clemons_lauryn_hill_joe_pesci_michael_b/",
-"t": 1796175686,
-"author": "",
-"lists": [],
-"snippet": "Other nominees include Michael B. Jordan, Melba Moore, Paul Anka."
-},
-{
-"id": "t3_1yabfa7",
-"title": "Governor Sherrill joined gun safety advocates to defend the state's assault weapons ban ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yabfa7/governor_sherrill_joined_gun_safety_advocates_to/",
-"t": 1796175686,
-"author": "",
-"lists": [],
-"snippet": "There is no agreed upon legal definition of an \"assault weapon\". And no military uses these civilian AR-15 rifles. Therefore, it's not a \"weapon of ..."
-},
-{
-"id": "t3_1yaaizo",
-"title": "Left signal, right signal, step on the brake \u2014 N.J. could resume safety inspection after 15 ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yaaizo/yessss_left_signal_right_signal_step_on_the_brake/",
-"t": 1796175686,
-"author": "",
-"lists": [],
-"snippet": "239 votes, 147 comments. A bill that would reinstate safety inspection of items such as tires, lights and horns to state Motor Vehicle inspection\u2026"
-},
-{
-"id": "https://www.tiktok.com/discover/madison-vs-milby",
-"title": "Madison Vs Milby | TikTok",
-"sub": "",
-"where": "tiktok.com",
-"url": "https://www.tiktok.com/discover/madison-vs-milby",
-"t": 1796175676,
-"author": "",
-"lists": [],
-"snippet": "12.7M posts. Discover videos related to Madison Vs Milby on TikTok. See more videos about Madison Vs Mccall, Madison V, Madison and Mila, ..."
-},
-{
-"id": "https://www.nfhsnetwork.com/events/summit-high-school-frisco-co/gam84419c0559?maxpreps=maxpreps&utm_campaign=school-home&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa1g",
-"title": "Summit vs Bear Creek - Boys Freshman Basketball 12/05/2026 | Live & On Demand - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/summit-high-school-frisco-co/gam84419c0559?maxpreps=maxpreps&utm_campaign=school-home&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa1g",
-"t": 1796175131,
-"author": "",
-"lists": [],
-"snippet": "Watch the Summit vs Bear Creek - Boys Freshman Basketball 12/05/2026 live and on demand online on the NFHS Network."
 }
 ],
 "checked_week": 800,
-"checked_today": 157
+"checked_today": 159
 }
