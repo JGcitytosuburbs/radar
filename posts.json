@@ -1,5 +1,5 @@
 {
-"checked": 1796410045,
+"checked": 1796410961,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1943,7 +1943,7 @@
 },
 {
 "key": "family",
-"count": 13
+"count": 14
 },
 {
 "key": "towns",
@@ -1963,11 +1963,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y790fb",
-"t": 1795873747,
-"topics": []
-},
 {
 "id": "t3_1y6tbmf",
 "t": 1795873747,
@@ -6141,9 +6136,27 @@
 "id": "t3_1yctkpw",
 "t": 1796410010,
 "topics": []
+},
+{
+"id": "t3_1ycv21z",
+"t": 1796410916,
+"topics": [
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ycv21z",
+"title": "Anyone go to SUNY for college? Apparently they have tuition capped at Rutgers in state costs",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycv21z/anyone_go_to_suny_for_college_apparently_they/",
+"t": 1796410916,
+"author": "",
+"lists": [],
+"snippet": "Is this accurate? I'm willing to pay in state tuition for my kids college, but this would open up a lot of options. Would be cheaper even, ..."
+},
 {
 "id": "t3_1yctkpw",
 "title": "Looking to switch neighborhoods if anyone needs to break their lease in the next few months etc",
@@ -12732,17 +12745,6 @@
 "author": "",
 "lists": [],
 "snippet": "weird question but I need to get my favorite pair of heels fixed (the metal on the actual heel is just out cuz I've worn them so much so gotta ..."
-},
-{
-"id": "t3_1yaahj2",
-"title": "General Contractor Rec?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yaahj2/general_contractor_rec/",
-"t": 1796162684,
-"author": "",
-"lists": [],
-"snippet": "I'm buying an apartment in Hoboken and need a lot of little things fixed, including electrical, plumbing, drywall repairs."
 }
 ],
 "checked_week": 800,
