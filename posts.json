@@ -1,5 +1,5 @@
 {
-"checked": 1796406467,
+"checked": 1796407375,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1963,16 +1963,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y74pi0",
-"t": 1795873747,
-"topics": []
-},
-{
-"id": "t3_1y6uksz",
-"t": 1795873747,
-"topics": []
-},
 {
 "id": "t3_1y76bv0",
 "t": 1795873747,
@@ -6141,9 +6131,41 @@
 "id": "t3_1yctmqz",
 "t": 1796406432,
 "topics": []
+},
+{
+"id": "t3_1ycr2nh",
+"t": 1796407328,
+"topics": []
+},
+{
+"id": "t3_1ycs15d",
+"t": 1796407328,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ycr2nh",
+"title": "Soul food",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ycr2nh/soul_food/",
+"t": 1796407328,
+"author": "",
+"lists": [],
+"snippet": "Probably shouldn't be asking in here but hopefully somebody knows ball, I understand there's no more in Hoboken but I'm open to heights/weehawken\u2026"
+},
+{
+"id": "t3_1ycs15d",
+"title": "Tech volunteering for elderly?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ycs15d/tech_volunteering_for_elderly/",
+"t": 1796407328,
+"author": "",
+"lists": [],
+"snippet": "im wondering if there are any volunteering programs specifically to help older generations with tech issues or questions."
+},
 {
 "id": "t3_1yctzp2",
 "title": "housing lottery",
@@ -12721,30 +12743,8 @@
 "author": "",
 "lists": [],
 "snippet": "That rate seems high for your credit score. I know rates are going up and all but, sheesh. I feel like that's still high."
-},
-{
-"id": "t3_1yadc5e",
-"title": "What are they filming by Saint Peters Prep?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yadc5e/what_are_they_filming_by_saint_peters_prep/",
-"t": 1796160632,
-"author": "",
-"lists": [],
-"snippet": "Be the first to comment. Nobody's responded to this post yet. Add your thoughts and get the conversation going."
-},
-{
-"id": "t3_1yab0wh",
-"title": "All Cash Closing: what do we need?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yab0wh/all_cash_closing_what_do_we_need/",
-"t": 1796157926,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone - we're purchasing a home with an all-cash offer. Our previous home was purchased via mortgage, so we're trying to understand what we\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 185
+"checked_today": 187
 }
