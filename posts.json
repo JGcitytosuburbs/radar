@@ -1,8 +1,21 @@
 {
-"checked": 1796396445,
+"checked": 1796397967,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/madison-vs-summit/freshman/12-10-2026/?c=fcf0a9cd-5c86-4cd8-92de-d75a5ed87cdf",
+"title": "Madison vs Summit | Basketball | 12/10/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/madison-vs-summit/freshman/12-10-2026/?c=fcf0a9cd-5c86-4cd8-92de-d75a5ed87cdf",
+"t": 1796387772,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "The Madison freshman basketball team has an away non-conference game @ Summit (NJ) on Thursday, December 10 @ 4p."
+},
 {
 "id": "t3_1yccwbd",
 "title": "ISO: spacious studio or 1 bed in Brooklyn, max $2,500",
@@ -1886,7 +1899,7 @@
 },
 {
 "key": "commute",
-"count": 18
+"count": 17
 },
 {
 "key": "family",
@@ -1910,28 +1923,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y78n9b",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y6yhyc",
-"t": 1795871050,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1y7ceip",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y7a3us",
-"t": 1795871050,
-"topics": []
-},
 {
 "id": "t3_1y7ab5t",
 "t": 1795871050,
@@ -1985,11 +1976,6 @@
 {
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamce24d717a5?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa5f",
 "t": 1795795942,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/ice-hockey/game/chatham-vs-randolph/12-3-2026/?c=ba36e499-d559-4546-b1d0-c5dd5e7d3a17",
-"t": 1795793061,
 "topics": []
 },
 {
@@ -6090,9 +6076,45 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "https://kewaneevoice.com/kewanee-voice-sports-report-for-dec-3/",
+"t": 1796393786,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/don-lugo-chino-vs-montclair/jv/12-5-2026/?c=42363da5-8567-4143-a7b9-7ff615f30243",
+"t": 1796388519,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-torrance/jv/12-5-2026/?c=c08e9efd-356b-4979-9b7e-bcddd78f63ba",
+"t": 1796388502,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/madison-vs-summit/freshman/12-10-2026/?c=fcf0a9cd-5c86-4cd8-92de-d75a5ed87cdf",
+"t": 1796387772,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-norridge-il/gama5c5c71522?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
+"t": 1796369761,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "https://kewaneevoice.com/kewanee-voice-sports-report-for-dec-3/",
+"title": "Kewanee Voice sports report for Dec. 3",
+"sub": "",
+"where": "kewaneevoice.com",
+"url": "https://kewaneevoice.com/kewanee-voice-sports-report-for-dec-3/",
+"t": 1796393786,
+"author": "",
+"lists": [],
+"snippet": "Schedules. Boys Basketball. Thursday, Dec. 3. Ridgewood vs. Mercer County 6 p.m.. Friday, Dec. 4. Kewanee vs. Princeton 5 ..."
+},
 {
 "id": "t3_1ycmsq2",
 "title": "Legal Basement Apartments?",
@@ -6380,6 +6402,28 @@
 "snippet": "I work in business development for Rally Point Title Agency, a certified women-owned title agency in Matawan, NJ (Monmouth County), ..."
 },
 {
+"id": "https://www.maxpreps.com/ca/basketball/game/don-lugo-chino-vs-montclair/jv/12-5-2026/?c=42363da5-8567-4143-a7b9-7ff615f30243",
+"title": "Montclair vs Don Lugo | Basketball | 12/05/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/don-lugo-chino-vs-montclair/jv/12-5-2026/?c=42363da5-8567-4143-a7b9-7ff615f30243",
+"t": 1796388519,
+"author": "",
+"lists": [],
+"snippet": "The Montclair JV basketball team has an away tournament game @ Don Lugo (Chino, CA) on Saturday, December 5 @ 12p."
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-torrance/jv/12-5-2026/?c=c08e9efd-356b-4979-9b7e-bcddd78f63ba",
+"title": "Montclair vs Torrance | Soccer | 12/05/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-torrance/jv/12-5-2026/?c=c08e9efd-356b-4979-9b7e-bcddd78f63ba",
+"t": 1796388502,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Montclair (CA) vs Torrance (CA) Tournament Soccer Match on Sat, 12/05/2026."
+},
+{
 "id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-oratory-prep-summit/12-10-2026/?c=3c3d83cd-d17f-4158-8392-3e2884a43676",
 "title": "Chatham vs Oratory Prep | Basketball | 12/10/2026 - MaxPreps",
 "sub": "",
@@ -6664,6 +6708,28 @@
 "author": "",
 "lists": [],
 "snippet": "Summit vs Machokha football predictions and statistics for this match of Lesotho Premier League on 06 Dec 2026."
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/thunder-ridge-high-school-idaho-falls-id/basketball/video/live-and-upcoming",
+"title": "Basketball Live and Upcoming Games - Thunder Ridge High School - Idaho Falls, ID",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/thunder-ridge-high-school-idaho-falls-id/basketball/video/live-and-upcoming",
+"t": 1796369859,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Thunder Ridge. Dec 10, 2026 | 5:00 PM PST. Idaho Falls, ID \u00b7 Varsity Girls Basketball. Thunder Ridge High School logo Madison High School ..."
+},
+{
+"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-norridge-il/gama5c5c71522?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
+"title": "Ridgewood vs CICS Northtown - Girls Junior Varsity Basketball 02/11/2027 - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/ridgewood-high-school-norridge-il/gama5c5c71522?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
+"t": 1796369761,
+"author": "",
+"lists": [],
+"snippet": "Watch the Ridgewood vs CICS Northtown - Girls Junior Varsity Basketball 02/11/2027 live and on demand online on the NFHS Network."
 },
 {
 "id": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gam6edbe3cd98?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
@@ -12637,63 +12703,8 @@
 "author": "",
 "lists": [],
 "snippet": "I moved to Plainsboro, NJ recently. I'm from Philly so I am only sort of familiar with this area. I'm used to good food. Any good Italian\u2026"
-},
-{
-"id": "https://www.maxpreps.com/il/basketball/girls/game/glenwood-chatham-vs-morton/jv/12-1-2026/?c=4fb820d8-1af8-4057-93f4-ed4ca1eef3e2",
-"title": "Morton vs Glenwood | Basketball | 12/01/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/il/basketball/girls/game/glenwood-chatham-vs-morton/jv/12-1-2026/?c=4fb820d8-1af8-4057-93f4-ed4ca1eef3e2",
-"t": 1796150613,
-"author": "",
-"lists": [],
-"snippet": "The Morton JV basketball team has an away non-conference game @ Glenwood (Chatham, IL) today @ 5:25p. Scorekeeper. Glenwood (Chatham)."
-},
-{
-"id": "t3_1ya8dz9",
-"title": "Chimney Question",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya8dz9/chimney_question/",
-"t": 1796150233,
-"author": "",
-"lists": [],
-"snippet": "Good morning all, So we bought the house a few months ago. One thing that popped up in our inspection is that the chimney flashing needed to be\u2026"
-},
-{
-"id": "t3_1ya7y6t",
-"title": "First night visiting the houee",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ya7y6t/first_night_visiting_the_houee/",
-"t": 1796150233,
-"author": "",
-"lists": [],
-"snippet": "When we got back that night we found a mysterious puddle of water in the basement. Only seemed to be the ground that was wet (nothing on the walls or ..."
-},
-{
-"id": "t3_1ya5mgn",
-"title": "Keys found near Maxwell Place Park - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ya5mgn/keys_found_near_maxwell_place_park/",
-"t": 1796150227,
-"author": "",
-"lists": [],
-"snippet": "My friend works there. I'll reach out to them. Tatar_Kulchik. \u2022. in 15h. Might belong to Brad Carter. Endless dog barking on 6th and Washington."
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/field-hockey-third-team-all-state-2026.html",
-"title": "Field Hockey: Third Team All-State, 2026 - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/field-hockey-third-team-all-state-2026.html",
-"t": 1796149701,
-"author": "",
-"lists": [],
-"snippet": "Field Hockey: NJSIAA Group 1 State Final - Madison vs. West Deptford, November Celia Stuart (1) of Madison takes a shot during the NJSIAA Group 1 ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 182
+"checked_today": 186
 }
