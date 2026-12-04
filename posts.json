@@ -1,5 +1,5 @@
 {
-"checked": 1796400883,
+"checked": 1796401787,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1923,26 +1923,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y73hhu",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y73ga1",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y6zy5y",
-"t": 1795829544,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/game/east-knox-howard-vs-ridgewood-west-lafayette/jv/12-4-2026/?c=e0f2a234-686e-4dd5-a541-202cb71bf066",
-"t": 1795857694,
-"topics": []
-},
 {
 "id": "t3_1y6g2ev",
 "t": 1795873747,
@@ -6105,9 +6085,73 @@
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamb61e238d73?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa8d",
 "t": 1796371465,
 "topics": []
+},
+{
+"id": "t3_1ycqs52",
+"t": 1796401743,
+"topics": []
+},
+{
+"id": "t3_1ycpnar",
+"t": 1796401743,
+"topics": []
+},
+{
+"id": "t3_1ycr5e2",
+"t": 1796401743,
+"topics": []
+},
+{
+"id": "t3_1ycqpan",
+"t": 1796401743,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ycqs52",
+"title": "Best places to play Magic the Gathering?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycqs52/best_places_to_play_magic_the_gathering/",
+"t": 1796401743,
+"author": "",
+"lists": [],
+"snippet": "Moved here recently and have been trying to find a community to play Magic in any spots that have a healthy community to play some casual ..."
+},
+{
+"id": "t3_1ycpnar",
+"title": "Golf 12/5?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycpnar/golf_125/",
+"t": 1796401743,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone, this may come off as a bit pushy, but I am dying to get out on a private club in NJ. I'm an avid golfer that just moved here, and I\u2026"
+},
+{
+"id": "t3_1ycr5e2",
+"title": "Pokemon in JC",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycr5e2/pokemon_in_jc/",
+"t": 1796401743,
+"author": "",
+"lists": [],
+"snippet": "Anyone have any luck catching em all today? I'm reluctantly looking for my son but trying to avoid the wild goose chase."
+},
+{
+"id": "t3_1ycqpan",
+"title": "Volvo Mechanic?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ycqpan/volvo_mechanic/",
+"t": 1796401743,
+"author": "",
+"lists": [],
+"snippet": "Commenting to follow. Haven't been able to find a new trusted shop since Raw Bear in Clifton closed a few years ago. Honest mechanics."
+},
 {
 "id": "t3_1ycql2d",
 "title": "Sublease/short term",
@@ -12663,52 +12707,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hey everyone! I'm moving to Hoboken in the new year and was really hoping to join a hobby writing club. I write long-form fiction mainly, ..."
-},
-{
-"id": "t3_1ya7r4d",
-"title": "I. C. E. In Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ya7r4d/i_c_e_in_hoboken/",
-"t": 1796157914,
-"author": "",
-"lists": [],
-"snippet": "HB is crawling with Red Hats. There were out and expressing Trump supporters at the friggin' Turkey Trot for God's sake."
-},
-{
-"id": "t3_1ya8cuh",
-"title": "Recommendations for Landscaping Companies - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ya8cuh/recommendations_for_landscaping_companies/",
-"t": 1796157914,
-"author": "",
-"lists": [],
-"snippet": "Hi All - anyone use a good and reasonably priced company for landscaping? My building is looking to cut down some small trees and lay down some ..."
-},
-{
-"id": "t3_1ya9903",
-"title": "How often do you drive into NYC?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ya9903/how_often_do_you_drive_into_nyc/video/",
-"t": 1796157912,
-"author": "",
-"lists": [],
-"snippet": "41 votes, 207 comments. I'm a newish driver and I'm confident to handle NJ roads and even Jersey City and Newark but when it comes to NYC I'm ..."
-},
-{
-"id": "t3_1yaatrc",
-"title": "Fort Lee GWB traffic rerouting logic",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yaatrc/fort_lee_gwb_traffic_rerouting_logic/",
-"t": 1796157912,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for some local experience/knowledge on the Fort Lee bridge traffic management strategies. On the weekends, I've been taken through ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 192
+"checked_today": 196
 }
