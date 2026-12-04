@@ -1,8 +1,21 @@
 {
-"checked": 1796423598,
+"checked": 1796424504,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ycudfv",
+"title": "Looking for a room/apt. - $1100/month",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycudfv/looking_for_a_roomapt_1100month/",
+"t": 1796424466,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "My ceiling is $1100/month, including utilities and wifi. Preferred neighbourhoods: -Lenox Hill -Upper West Side -Murray Hill -Central Harlem -any\u2026"
+},
 {
 "id": "t3_1yct290",
 "title": "ISO 2 bd UWS/ Lincoln square apartment",
@@ -1951,12 +1964,12 @@
 "count": 21
 },
 {
-"key": "family",
+"key": "commute",
 "count": 16
 },
 {
-"key": "commute",
-"count": 15
+"key": "family",
+"count": 16
 },
 {
 "key": "towns",
@@ -1976,31 +1989,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y84yxs",
-"t": 1795950290,
-"topics": []
-},
-{
-"id": "t3_1y833hj",
-"t": 1795950290,
-"topics": []
-},
-{
-"id": "t3_1y7svi8",
-"t": 1795950290,
-"topics": []
-},
-{
-"id": "t3_1y7t1km",
-"t": 1795950290,
-"topics": []
-},
-{
-"id": "t3_1y7vyap",
-"t": 1795950290,
-"topics": []
-},
 {
 "id": "t3_1y7si62",
 "t": 1795950290,
@@ -6156,9 +6144,80 @@
 "id": "https://www.maxpreps.com/ca/basketball/girls/game/el-rancho-pico-rivera-vs-montclair/12-4-2026/?c=0bb8d7bc-5f99-47ca-a039-2fb9959c1d5c",
 "t": 1796417289,
 "topics": []
+},
+{
+"id": "t3_1yd0vto",
+"t": 1796424455,
+"topics": []
+},
+{
+"id": "t3_1yd0m03",
+"t": 1796424466,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ycw4ym",
+"t": 1796424466,
+"topics": []
+},
+{
+"id": "t3_1ycudfv",
+"t": 1796424466,
+"topics": []
+},
+{
+"id": "t3_1ycwdlq",
+"t": 1796424466,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yd0m03",
+"title": "19F looking for a room in the West Village \u2013 January 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yd0m03/19f_looking_for_a_room_in_the_west_village/",
+"t": 1796424466,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm 19 and will be studying acting in Midtown starting in January. I previously lived in student housing and realised it's really not for me, ..."
+},
+{
+"id": "t3_1ycw4ym",
+"title": "Room Available in a 2BR/1BA $1925 | Turtle Bay, Manhattan | Feb 1, 2027 | Females Only",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycw4ym/room_available_in_a_2br1ba_1925_turtle_bay/",
+"t": 1796424466,
+"author": "",
+"lists": [],
+"snippet": "Looking for a female roommate to take over the second bedroom in my 2 bed, 1 bath apartment starting February 1, 2027!"
+},
+{
+"id": "t3_1ycwdlq",
+"title": "Vordonia Towers Lease Take Over",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycwdlq/vordonia_towers_lease_take_over/",
+"t": 1796424466,
+"author": "",
+"lists": [],
+"snippet": "1 bed with terrace and river views at Vordonia Towers Vordonia Towers Lease Takeover till Nov 2027 $3222 per month **Massive North Facing 1 ..."
+},
+{
+"id": "t3_1yd0vto",
+"title": "What is your favorite New Jersey based sports team?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yd0vto/what_is_your_favorite_new_jersey_based_sports_team/",
+"t": 1796424455,
+"author": "",
+"lists": [],
+"snippet": "18 votes, 40 comments. Giants, Jets, Devils, Red Bulls, or another team? College and amateur teams are allowed as well."
+},
 {
 "id": "t3_1ycz11o",
 "title": "HUGE JCPD Response on York at Van Vorst Park...",
@@ -12714,52 +12773,8 @@
 "author": "",
 "lists": [],
 "snippet": "Summit vs. Oak Hills | Girls Varsity Basketball \u2014 Thursday, December 3 \u00b7 5\u201311:45 p.m. at Oak Grove High School Class of 94 in San Jose."
-},
-{
-"id": "t3_1yaej04",
-"title": "Tottenham Hotspur Watch Party - 12/3 3PM - Grapevine Tavern",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yaej04/tottenham_hotspur_watch_party_123_3pm_grapevine/",
-"t": 1796177496,
-"author": "",
-"lists": [],
-"snippet": "Going to Grapevine Tavern to watch Spurs take on Fulham. Wanting to start a Spurs supporters club here in JC to watch the games. COYS."
-},
-{
-"id": "t3_1yal15j",
-"title": "HRH reopening Christ Hospital is not to be trusted",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yal15j/hrh_reopening_christ_hospital_is_not_to_be_trusted/",
-"t": 1796177496,
-"author": "",
-"lists": [],
-"snippet": "You may be seeing the news that HRH is planning to reopen emergency services at Christ Hospital on Palisade Ave. Do not be fooled."
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-penn-st-spread-dec-02-2026/",
-"title": "James Madison vs Penn St.: Spread - Prediction Markets - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-penn-st-spread-dec-02-2026/",
-"t": 1796176269,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Penn St.: Spread. James Madison wins by over 1.5 points0\u00a2. James Madison wins by over 12.5 points0\u00a2. James Madison wins by over 15.5 ..."
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/girls/game/madison-san-diego-vs-pacific-ridge-carlsbad/12-2-2026/?c=9766d0a0-fc59-4db2-ae92-66ef7d178ba1",
-"title": "Madison vs Pacific Ridge | Basketball | 12/02/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/girls/game/madison-san-diego-vs-pacific-ridge-carlsbad/12-2-2026/?c=9766d0a0-fc59-4db2-ae92-66ef7d178ba1",
-"t": 1796176253,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Madison (San Diego, CA) vs Pacific Ridge (Carlsbad, CA) Non-Conference Basketball Game on Wed ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 160
+"checked_today": 165
 }
