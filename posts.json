@@ -1,5 +1,5 @@
 {
-"checked": 1796401787,
+"checked": 1796402687,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1923,11 +1923,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y6g2ev",
-"t": 1795873747,
-"topics": []
-},
 {
 "id": "t3_1y71sgd",
 "t": 1795873747,
@@ -6105,9 +6100,36 @@
 "id": "t3_1ycqpan",
 "t": 1796401743,
 "topics": []
+},
+{
+"id": "t3_1ycnu6q",
+"t": 1796402652,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ycnu6q",
+"title": "DM if you're interested, Serious tenant's only",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycnu6q/dm_if_youre_interested_serious_tenants_only/",
+"t": 1796402652,
+"author": "",
+"lists": [],
+"snippet": "I'm so confused. Want this v posted in a sub the other day about how they loved this apt? This doesn't even look like NYC and I don't think she ..."
+},
+{
+"id": "t3_1ycrsv3",
+"title": "Would you buy this house?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycrsv3/would_you_buy_this_house/",
+"t": 1796402649,
+"author": "",
+"lists": [],
+"snippet": "These are the mold results. Our inspector recommended adding it to inspection but I have ZERO reference if this is a dealbreaker or not that bad?"
+},
 {
 "id": "t3_1ycqs52",
 "title": "Best places to play Magic the Gathering?",
@@ -12685,30 +12707,8 @@
 "author": "",
 "lists": [],
 "snippet": "Doing what we can to help her line up another gig. We are first time parents with some, but not tons, of family help. Krystal has really been a\u2026"
-},
-{
-"id": "t3_1ya8stc",
-"title": "Arts and music festival 2027?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ya8stc/arts_and_music_festival_2027/",
-"t": 1796157914,
-"author": "",
-"lists": [],
-"snippet": "As a First Ward resident who receives email updates from Councilman Presinzano, I think we can pretty much put two and two together and figure ..."
-},
-{
-"id": "t3_1ya7y01",
-"title": "Writing Clubs?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ya7y01/writing_clubs/",
-"t": 1796157914,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm moving to Hoboken in the new year and was really hoping to join a hobby writing club. I write long-form fiction mainly, ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 196
+"checked_today": 197
 }
