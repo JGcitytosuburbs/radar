@@ -1,5 +1,5 @@
 {
-"checked": 1796392135,
+"checked": 1796393039,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1878,7 +1878,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 22
+"count": 21
 },
 {
 "key": "schools",
@@ -1886,7 +1886,7 @@
 },
 {
 "key": "commute",
-"count": 17
+"count": 18
 },
 {
 "key": "family",
@@ -1910,23 +1910,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y6li7r",
-"t": 1795871050,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y6m0hk",
-"t": 1795871050,
-"topics": []
-},
-{
-"id": "t3_1y6x8ap",
-"t": 1795871050,
-"topics": []
-},
 {
 "id": "t3_1y78n9b",
 "t": 1795871050,
@@ -6090,9 +6073,59 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ycnehy",
+"t": 1796392990,
+"topics": []
+},
+{
+"id": "t3_1ycmsq2",
+"t": 1796393001,
+"topics": []
+},
+{
+"id": "t3_1ycjrlz",
+"t": 1796393001,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ycmsq2",
+"title": "Legal Basement Apartments?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycmsq2/legal_basement_apartments/",
+"t": 1796393001,
+"author": "",
+"lists": [],
+"snippet": "I'm a fishkeeper and would love the ability to build massive tanks at home, but without a highrise with concrete slab floors, basically my only ..."
+},
+{
+"id": "t3_1ycjrlz",
+"title": "Massive 1 bedroom in midtown/Chelsea near Penn Station available for lease takeover immediately",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ycjrlz/massive_1_bedroom_in_midtownchelsea_near_penn/",
+"t": 1796393001,
+"author": "",
+"lists": [],
+"snippet": "Rent: $4200/mo Security deposit: $4200 Available now to Oct 31, 2027 with the option to renew with the landlord Heat and hot water included, ..."
+},
+{
+"id": "t3_1ycnehy",
+"title": "Brushes Paint The Sky - Randolph, NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycnehy/brushes_paint_the_sky_randolph_nj/",
+"t": 1796392990,
+"author": "",
+"lists": [],
+"snippet": "Have a beautiful day, folks!"
+},
 {
 "id": "t3_1ya4yow",
 "title": "Toured 485 Marin and the leasing agent clearly did not want to be there",
@@ -12659,41 +12692,8 @@
 "author": "",
 "lists": [],
 "snippet": "Field Hockey: NJSIAA Group 1 State Final - Madison vs. West Deptford, November Celia Stuart (1) of Madison takes a shot during the NJSIAA Group 1 ..."
-},
-{
-"id": "t3_1ya900n",
-"title": "Anyone know a broker who deals with 1bd/studio apts in Brooklyn rent stabilized",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ya900n/anyone_know_a_broker_who_deals_with_1bdstudio/",
-"t": 1796149017,
-"author": "",
-"lists": [],
-"snippet": "Dwktn bk, Carrol gardens, prospect heights, bed-stuy ,williamsburg, flatbush, crown heights, greene point, surrounding areas or manhattan?"
-},
-{
-"id": "t3_1ya97io",
-"title": "Need advice - crazy landlord",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ya97io/need_advice_crazy_landlord/",
-"t": 1796149017,
-"author": "",
-"lists": [],
-"snippet": "Hi all, My roommate and I live in a rent stabilized unit, and our lease was due to restart today, December 1st. Our landlord is incredibly ..."
-},
-{
-"id": "t3_1ya9iyk",
-"title": "$1975 Rent-Stabilized Studio in Flushing, Queens | 27th Floor | Garage Parking Available",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ya9iyk/1975_rentstabilized_studio_in_flushing_queens/",
-"t": 1796149017,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for a qualified replacement tenant for a rent-stabilized studio apartment in Flushing, Queens."
 }
 ],
 "checked_week": 800,
-"checked_today": 181
+"checked_today": 182
 }
