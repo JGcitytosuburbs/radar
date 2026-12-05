@@ -1,5 +1,5 @@
 {
-"checked": 1796467492,
+"checked": 1796468395,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2013,14 +2013,14 @@
 },
 {
 "key": "schools",
-"count": 20
-},
-{
-"key": "family",
-"count": 16
+"count": 21
 },
 {
 "key": "commute",
+"count": 16
+},
+{
+"key": "family",
 "count": 16
 },
 {
@@ -2041,38 +2041,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7m2dc",
-"t": 1795968572,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1y830dr",
-"t": 1795968572,
-"topics": []
-},
-{
-"id": "t3_1y83t7p",
-"t": 1795968572,
-"topics": []
-},
-{
-"id": "t3_1y85fcp",
-"t": 1795998221,
-"topics": []
-},
-{
-"id": "t3_1y8mkam",
-"t": 1795998221,
-"topics": []
-},
-{
-"id": "t3_1y8qu98",
-"t": 1795998221,
-"topics": []
-},
 {
 "id": "t3_1y8n8fw",
 "t": 1795998221,
@@ -6226,9 +6194,108 @@
 "topics": [
 "selling"
 ]
+},
+{
+"id": "t3_1ydbwqo",
+"t": 1796468350,
+"topics": []
+},
+{
+"id": "t3_1yd57n8",
+"t": 1796468350,
+"topics": [
+"schools",
+"family"
+]
+},
+{
+"id": "t3_1yd57yq",
+"t": 1796468350,
+"topics": []
+},
+{
+"id": "t3_1yd7huu",
+"t": 1796468350,
+"topics": []
+},
+{
+"id": "t3_1yd7krd",
+"t": 1796468350,
+"topics": []
+},
+{
+"id": "t3_1yd3xeh",
+"t": 1796468350,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydbwqo",
+"title": "NJ FLI website down?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydbwqo/nj_fli_website_down/",
+"t": 1796468350,
+"author": "",
+"lists": [],
+"snippet": "Just trying to check the status of my claim. Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave. Be the first to comment."
+},
+{
+"id": "t3_1yd57n8",
+"title": "r/newjersey on Reddit: Staff at Lenape High School are doing a horrible job handling fights ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yd57n8/staff_at_lenape_high_school_are_doing_a_horrible/",
+"t": 1796468350,
+"author": "",
+"lists": [],
+"snippet": "Teachers and staff are asked to do too much. If the kids want to do this, then they will. WTF is a teacher supposed to do?"
+},
+{
+"id": "t3_1yd57yq",
+"title": "Animal rescue recommendations",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yd57yq/animal_rescue_recommendations/",
+"t": 1796468350,
+"author": "",
+"lists": [],
+"snippet": "I'm in Sussex, willing to go into Warren or morris county, looking to adopt a companion for my cat. Which rescue would you recommend? \u200d"
+},
+{
+"id": "t3_1yd7huu",
+"title": "Has anyone else had a bad experience working or getting a service done at (Bella Organici ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yd7huu/has_anyone_else_had_a_bad_experience_working_or/",
+"t": 1796468350,
+"author": "",
+"lists": [],
+"snippet": "This was one of my first jobs working at this \u201cstudio \u201c as an esthetician and the owner was lowkey kinda nuts. She would literally never pay her\u2026"
+},
+{
+"id": "t3_1yd7krd",
+"title": "Bathroom remodel company in central Jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yd7krd/bathroom_remodel_company_in_central_jersey/",
+"t": 1796468350,
+"author": "",
+"lists": [],
+"snippet": "Hi all, We are looking for a company to remodel our 2 bathrooms. I'm not looking for independent contractors, and prefer to work with a company ..."
+},
+{
+"id": "t3_1yd3xeh",
+"title": "Dear Randolph, please fix your damn roads!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yd3xeh/dear_randolph_please_fix_your_damn_roads/",
+"t": 1796468350,
+"author": "",
+"lists": [],
+"snippet": "Rt. 10 has constantly had construction on it (something about fixing underground pipes I don't recall) but for some reason they only repave that ..."
+},
 {
 "id": "t3_1yd9j8p",
 "title": "Selling PS5 Digital Edition 825GB NEW",
@@ -12762,74 +12829,8 @@
 "author": "",
 "lists": [],
 "snippet": "Published: Dec. 02, 2026, 5:04 a.m.. Girls Basketball: Summit vs. Johnson, January 27, 2026 Kate Shin (45) of Summit pulls down a long pass against ..."
-},
-{
-"id": "t3_1yapwck",
-"title": "New place, new keys! Oceanside, CA, 730K, 5.63%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yapwck/new_place_new_keys_oceanside_ca_730k_563/",
-"t": 1796205743,
-"author": "",
-"lists": [],
-"snippet": "300 votes, 22 comments. I've been stalking this subreddit for a while and I'm so happy I can finally post my own. What a wonderful start to ..."
-},
-{
-"id": "t3_1yap0vo",
-"title": "Can someone be eligible for first time home buyer status if they married someone who owns a home?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yap0vo/can_someone_be_eligible_for_first_time_home_buyer/",
-"t": 1796205743,
-"author": "",
-"lists": [],
-"snippet": "Me and my fiance are trying to work out if getting married is gonna mess up his status as a first time home buyer for grants and other benefits."
-},
-{
-"id": "t3_1yalk6a",
-"title": "Worried about buying a home on a private road with no HOA",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yalk6a/worried_about_buying_a_home_on_a_private_road/",
-"t": 1796205743,
-"author": "",
-"lists": [],
-"snippet": "Hi! We are first time home buyers! We are looking at buying a single family home, which is located on a private road. There is no HOA, ..."
-},
-{
-"id": "t3_1yaonld",
-"title": "Got The Keys! 450k 4.39% BC Canada",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaonld/got_the_keys_450k_439_bc_canada/",
-"t": 1796205743,
-"author": "",
-"lists": [],
-"snippet": "148 votes, 25 comments. We hunted hard for our perfect first home, took 8 months, lost our 3.9% but at least we didn't settle for something we ..."
-},
-{
-"id": "t3_1yaqo77",
-"title": "Any realtors in the Philly area?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaqo77/any_realtors_in_the_philly_area/",
-"t": 1796205743,
-"author": "",
-"lists": [],
-"snippet": "I'm looking in the Philly area to purchase my first home. The home needs to be three bedrooms, minimum of two baths, very modern and contemporary\u2026"
-},
-{
-"id": "t3_1yaq6at",
-"title": "I did it! San Francisco, CA, $785k, 6.625%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaq6at/i_did_it_san_francisco_ca_785k_6625/",
-"t": 1796205743,
-"author": "",
-"lists": [],
-"snippet": "882 votes, 135 comments. Congrats! Don't listen to the haters, SF is awesome! Well done, you!"
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 141
 }
