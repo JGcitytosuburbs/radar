@@ -1,5 +1,5 @@
 {
-"checked": 1796457560,
+"checked": 1796457887,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2037,15 +2037,10 @@
 },
 {
 "key": "selling",
-"count": 2
+"count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1y8fatl",
-"t": 1795968572,
-"topics": []
-},
 {
 "id": "t3_1y7m2dc",
 "t": 1795968572,
@@ -6224,9 +6219,27 @@
 "id": "https://www.maxpreps.com/news/s0iwu4M0x0SPHtuqlavBCg/soccer-recap-montclair-escapes-with-a-win--how-to-watch.htm",
 "t": 1796448629,
 "topics": []
+},
+{
+"id": "t3_1yd9j8p",
+"t": 1796457843,
+"topics": [
+"selling"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yd9j8p",
+"title": "Selling PS5 Digital Edition 825GB NEW",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yd9j8p/selling_ps5_digital_edition_825gb_new/",
+"t": 1796457843,
+"author": "",
+"lists": [],
+"snippet": "Selling a Brand New PS5. Asking $899. I can deliver anywhere in Jersey City. We would need to meet at a public place like a bank or a lol or ..."
+},
 {
 "id": "https://chsaanow.com/sports/girls-basketball/games/2026/12/05/summit-vs-evergreen",
 "title": "Summit vs. Evergreen: Colorado High School Girls Basketball, Dec. 5, 2026 - CHSAA",
@@ -12815,17 +12828,6 @@
 "author": "",
 "lists": [],
 "snippet": "882 votes, 135 comments. Congrats! Don't listen to the haters, SF is awesome! Well done, you!"
-},
-{
-"id": "t3_1yaolfk",
-"title": "Dream House Overpriced?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yaolfk/dream_house_overpriced/",
-"t": 1796205743,
-"author": "",
-"lists": [],
-"snippet": "Dream house has been sitting on the market for 9 months in VHCOL area. Price has been reduced twice, but still clearly overpriced based on comps ..."
 }
 ],
 "checked_week": 800,
