@@ -1,5 +1,5 @@
 {
-"checked": 1796429918,
+"checked": 1796430816,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1970,11 +1970,11 @@
 "topics": [
 {
 "key": "schools",
-"count": 22
+"count": 21
 },
 {
 "key": "afford",
-"count": 20
+"count": 19
 },
 {
 "key": "family",
@@ -1982,7 +1982,7 @@
 },
 {
 "key": "commute",
-"count": 15
+"count": 14
 },
 {
 "key": "towns",
@@ -2002,47 +2002,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7mdww",
-"t": 1795950298,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y7lwa8",
-"t": 1795950298,
-"topics": []
-},
-{
-"id": "t3_1y7sxem",
-"t": 1795950298,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1y7kx78",
-"t": 1795950298,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1y7s2p2",
-"t": 1795950298,
-"topics": []
-},
-{
-"id": "t3_1y7uhci",
-"t": 1795950298,
-"topics": []
-},
-{
-"id": "t3_1y7wgg4",
-"t": 1795950298,
-"topics": []
-},
 {
 "id": "t3_1y7wafw",
 "t": 1795950298,
@@ -6180,9 +6139,121 @@
 "id": "t3_1yd2sax",
 "t": 1796428970,
 "topics": []
+},
+{
+"id": "t3_1ycrgg7",
+"t": 1796430771,
+"topics": []
+},
+{
+"id": "t3_1yd2n1j",
+"t": 1796430771,
+"topics": []
+},
+{
+"id": "t3_1yd2m84",
+"t": 1796430771,
+"topics": []
+},
+{
+"id": "t3_1yczxrq",
+"t": 1796430775,
+"topics": []
+},
+{
+"id": "t3_1yd318c",
+"t": 1796430775,
+"topics": []
+},
+{
+"id": "t3_1yd2k28",
+"t": 1796430775,
+"topics": []
+},
+{
+"id": "t3_1yd0vx6",
+"t": 1796430775,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yczxrq",
+"title": "This is on thing creates a huge problem",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yczxrq/this_is_on_thing_creates_a_huge_problem/",
+"t": 1796430775,
+"author": "",
+"lists": [],
+"snippet": "Why not tow cars parked illegally? That's what every civilized city does and it works."
+},
+{
+"id": "t3_1yd318c",
+"title": "Old time Jersey City residents",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yd318c/old_time_jersey_city_residents/",
+"t": 1796430775,
+"author": "",
+"lists": [],
+"snippet": "Maybe no one here is old enough to be informed about this. I was born in Belleville, but lived in Jersey City for the first couple of years of my\u2026"
+},
+{
+"id": "t3_1yd2k28",
+"title": "Fox at the Exchange Place",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yd2k28/fox_at_the_exchange_place/",
+"t": 1796430775,
+"author": "",
+"lists": [],
+"snippet": "In the second pic, looks like the fox picked up dinner. Could you tell if that's a rat / squirrel / pigeon / etc?"
+},
+{
+"id": "t3_1yd0vx6",
+"title": "Where do the early 20's hang out..?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yd0vx6/where_do_the_early_20s_hang_out/",
+"t": 1796430775,
+"author": "",
+"lists": [],
+"snippet": "Long story short, just moved from Brooklyn into Jersey City a few months ago. I have found it so much more difficult out here to meet people my ..."
+},
+{
+"id": "t3_1ycrgg7",
+"title": "Is there anyone from Central/ South Jersey area wants to watch movies together?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ycrgg7/is_there_anyone_from_central_south_jersey_area/",
+"t": 1796430771,
+"author": "",
+"lists": [],
+"snippet": "I'm not sure if this is the right sub to post but my buddy Lisa became a father this past year I'm very but he was my movie pal for eight years."
+},
+{
+"id": "t3_1yd2n1j",
+"title": "Free NJ Weekend Events from 12/4/26 to 12/6/26",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yd2n1j/free_nj_weekend_events_from_12426_to_12626/",
+"t": 1796430771,
+"author": "",
+"lists": [],
+"snippet": "gardenstateglobetrotter.com. These are Free New Jersey Events happening on December 4th, 5th and 6th in 2026. There are tree lightings, parades, ..."
+},
+{
+"id": "t3_1yd2m84",
+"title": "Trains, Mansion Tours and a Winter Wonderland at Kuser Farm Park",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yd2m84/trains_mansion_tours_and_a_winter_wonderland_at/",
+"t": 1796430771,
+"author": "",
+"lists": [],
+"snippet": "Kuser Farm Park is a place that offers free mansion tours throughout the year. In December you can even see trains and attend a Winter Wonderland\u2026"
+},
 {
 "id": "t3_1yd0vr9",
 "title": "Where do the early 20's hang out..? - Hoboken",
@@ -12705,85 +12776,8 @@
 "author": "",
 "lists": [],
 "snippet": "Almost everyone who has bought a home recently (according to the Facebook page) says they've been off market sales or through word of mouth. The\u2026"
-},
-{
-"id": "t3_1yamwuw",
-"title": "243 Henry st",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yamwuw/243_henry_st/",
-"t": 1796183143,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm hoping to hear about people's experience living in 243 Henry street building in LES. I'm thinking of moving here and would love to hear ..."
-},
-{
-"id": "t3_1yan136",
-"title": "Midtown West Furnished Studio, Starting Dec 11",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yan136/midtown_west_furnished_studio_starting_dec_11/",
-"t": 1796183143,
-"author": "",
-"lists": [],
-"snippet": "Subletting my furnished studio for one to two month while I'm traveling. Starting Dec 11. $4300/month, utilities + Wi-Fi included (electricity\u2026"
-},
-{
-"id": "t3_1yan95u",
-"title": "Subletting Private Room on Henry St, Downtown Manhattan | Dec 9 \u2013 Feb 15 | $450/week ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yan95u/subletting_private_room_on_henry_st_downtown/",
-"t": 1796183143,
-"author": "",
-"lists": [],
-"snippet": "I'm subletting my room on Henry Street in the Lower East Side from December 9 to Feb 15 while I'm away. The Details: Dates: Dec 9 \u2013 Feb 1\u2026"
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/girls/game/bloomington-north-vs-westfield/jv/12-5-2026/?c=c4354000-6f52-48eb-a1c2-0dd17115af53",
-"title": "Westfield vs Bloomington North | Basketball | 12/05/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/in/basketball/girls/game/bloomington-north-vs-westfield/jv/12-5-2026/?c=c4354000-6f52-48eb-a1c2-0dd17115af53",
-"t": 1796182624,
-"author": "",
-"lists": [],
-"snippet": "The Westfield JV basketball team has an away non-conference game @ Bloomington North (Bloomington, IN) on Saturday, December 5 @ 12p."
-},
-{
-"id": "t3_1yakoew",
-"title": "Recommendations for home inspection?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yakoew/recommendations_for_home_inspection/",
-"t": 1796182227,
-"author": "",
-"lists": [],
-"snippet": "Dan Lin Terry at HomeSafe Inspections."
-},
-{
-"id": "t3_1yag45l",
-"title": "Beautiful sunset over the Waterfront today",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yag45l/beautiful_sunset_over_the_waterfront_today/",
-"t": 1796182227,
-"author": "",
-"lists": [],
-"snippet": "Beautiful sunset over the Waterfront today. emoji:karma: Photo emoji:karma: r/jerseycity - Skyscrapers are silhouetted against a vibrant sunset ..."
-},
-{
-"id": "t3_1yahzxh",
-"title": "Any info on this?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yahzxh/any_info_on_this/",
-"t": 1796182227,
-"author": "",
-"lists": [],
-"snippet": "So this happened outside my building and I caught what happened lol. Dude was blocking my neighbors driveway with his car, think he jumped out to\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 175
+"checked_today": 182
 }
