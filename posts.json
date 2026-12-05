@@ -1,5 +1,5 @@
 {
-"checked": 1796437137,
+"checked": 1796438041,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2015,11 +2015,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7snkm",
-"t": 1795950298,
-"topics": []
-},
 {
 "id": "t3_1y82tmq",
 "t": 1795917914,
@@ -6192,9 +6187,36 @@
 "id": "https://www.nfhsnetwork.com/events/morristown-senior-high-school-morristown-ny/gamb66ffc30f4",
 "t": 1796431366,
 "topics": []
+},
+{
+"id": "t3_1yd4n0f",
+"t": 1796438001,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yd4n0f",
+"title": "We did it! Northern NJ $780k 5.85% ARM",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yd4n0f/we_did_it_northern_nj_780k_585_arm/",
+"t": 1796438001,
+"author": "",
+"lists": [],
+"snippet": "ASICS yessss and lovely high ceiling!"
+},
+{
+"id": "t3_1yd5mul",
+"title": "Why closing costs vary widely?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yd5mul/why_closing_costs_vary_widely/",
+"t": 1796438001,
+"author": "",
+"lists": [],
+"snippet": "I'm comparing my Loan Estimate to a friend's for a nearby house. I noticed a lot of the fees have different names and pretty different prices, ..."
+},
 {
 "id": "t3_1yd3pnw",
 "title": "Best place to find roommates?",
@@ -12772,30 +12794,8 @@
 "author": "",
 "lists": [],
 "snippet": "His name is Cheeto, he was hand raised so he's really friendly. Please dm me let me know if you see him or find him. He was lost this morning ..."
-},
-{
-"id": "t3_1yal1zv",
-"title": "In fact, this was NJ today. And NYC in the distance.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yal1zv/in_fact_this_was_nj_today_and_nyc_in_the_distance/",
-"t": 1796187670,
-"author": "",
-"lists": [],
-"snippet": "That area is so much fun to hike. So many trails to take, the peaks are open so you get 360 degree views too. And it's usually pretty quiet too!"
-},
-{
-"id": "t3_1yao855",
-"title": "Timothy Chalamet says the Nets should go back to Jersey on Jimmy Kimmel",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yao855/timothy_chalamet_says_the_nets_should_go_back_to/",
-"t": 1796187670,
-"author": "",
-"lists": [],
-"snippet": "106 votes, 28 comments. Crazy to think it's already been 14 years since New Jersey lost their NBA team."
 }
 ],
 "checked_week": 800,
-"checked_today": 188
+"checked_today": 189
 }
