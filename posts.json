@@ -1,5 +1,5 @@
 {
-"checked": 1796433527,
+"checked": 1796434427,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2002,11 +2002,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7wafw",
-"t": 1795950298,
-"topics": []
-},
 {
 "id": "t3_1y7xflc",
 "t": 1795950298,
@@ -6174,9 +6169,25 @@
 "id": "t3_1yd0vx6",
 "t": 1796430775,
 "topics": []
+},
+{
+"id": "t3_1yd10ps",
+"t": 1796434391,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yd10ps",
+"title": "3 bedrooms available for voucher holders in Brooklyn!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yd10ps/3_bedrooms_available_for_voucher_holders_in/",
+"t": 1796434391,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! For those having a hard time finding an apartment with a housing voucher, this is for you! There are brand-new 3-bedroom apartments ..."
+},
 {
 "id": "t3_1yd2hs0",
 "title": "Offer accepted now the rest",
@@ -12765,19 +12776,8 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, in-game and post-game details from the Hand (Madison, CT) vs Law (Milford, CT) Playoff Football Game on Sun, 12/06/2026."
-},
-{
-"id": "t3_1yahs4l",
-"title": "Endodontist",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yahs4l/endodontist/",
-"t": 1796184950,
-"author": "",
-"lists": [],
-"snippet": "I know there's a dozen dentist posts, but Im looking for an Endodontist, just for a specific opinion. I have a dentist in the city and trying to\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 181
+"checked_today": 182
 }
