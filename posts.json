@@ -1,5 +1,5 @@
 {
-"checked": 1796514203,
+"checked": 1796515108,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2108,7 +2108,7 @@
 },
 {
 "key": "coop",
-"count": 4
+"count": 5
 },
 {
 "key": "taxes",
@@ -2120,11 +2120,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y8v0m1",
-"t": 1796122513,
-"topics": []
-},
 {
 "id": "t3_1y9fw0r",
 "t": 1796122513,
@@ -6308,9 +6303,27 @@
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam014c2f4664",
 "t": 1796493713,
 "topics": []
+},
+{
+"id": "t3_1ydr8th",
+"t": 1796515070,
+"topics": [
+"coop"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ydr8th",
+"title": "Hamilton Heights Condo Lease Takeover",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ydr8th/hamilton_heights_condo_lease_takeover/",
+"t": 1796515070,
+"author": "",
+"lists": [],
+"snippet": "mo beautiful 680sft 1 bedroom apartment on quiet tree lined street Hamilton Heights a few blocks from the 145 ABCD and 1 train stations. This\u2026"
+},
 {
 "id": "t3_1ydt8db",
 "title": "Relocating from London!",
@@ -6763,6 +6776,17 @@
 "snippet": "Montclair vs Torrance - Boys Freshman Soccer 12/05/2026 | Watch Live & On Demand. Torrance High School vs. Montclair High School. Dec 5, 2026 | 2:55 ..."
 },
 {
+"id": "https://www.kcisradio.com/blog/classifieds/madison-vs-brooke-point-live-%F0%9D%99%A8%F0%9D%99%A9%F0%9D%99%A7%F0%9D%99%9A%F0%9D%99%96%F0%9D%99%A2-updates-high-school-football-game-saturday-dec-05-2026/",
+"title": "Madison vs. Brooke Point Live stream Updates High School Football Game Saturday, Dec 05, 2026",
+"sub": "",
+"where": "kcisradio.com",
+"url": "https://www.kcisradio.com/blog/classifieds/madison-vs-brooke-point-live-%F0%9D%99%A8%F0%9D%99%A9%F0%9D%99%A7%F0%9D%99%9A%F0%9D%99%96%F0%9D%99%A2-updates-high-school-football-game-saturday-dec-05-2026/",
+"t": 1796501520,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Brooke Point Live Updates High School Football Game Saturday, Dec 05, 2026 CLICK HERE TO WATCH LIV..."
+},
+{
 "id": "https://www.rmoutlook.com/classifieds/events/community-events/2191424",
 "title": "James Madison vs rooke Point Live Updates, Score Championship Game Saturday, Dec 2026",
 "sub": "",
@@ -6937,6 +6961,17 @@
 "author": "",
 "lists": [],
 "snippet": "It is gone now, I got some drone videos of them dismantling it. Short: https://youtube.com/shorts/ANIYDwaaEso?is=KbtPkq2E2QazlaFq Longer\u2026"
+},
+{
+"id": "https://www.princegeorgecitizen.com/classifieds/real-estate/open-houses/2191047",
+"title": "Madison vs Brooke Point Live Score and Football Championship Updates | Saturday, Dec 05, 2026",
+"sub": "",
+"where": "princegeorgecitizen.com",
+"url": "https://www.princegeorgecitizen.com/classifieds/real-estate/open-houses/2191047",
+"t": 1796497834,
+"author": "",
+"lists": [],
+"snippet": "Madison vs Brooke Point Live Score and Football Championship Updates | Saturday, Dec 05, 2026. Sunday, December 6, 2026 12:07 AM - Monday, December ..."
 },
 {
 "id": "https://www.si.com/high-school/stats/utah/girls-basketball/games/7022741-north-summit-vs-union",
@@ -7531,6 +7566,17 @@
 "author": "",
 "lists": [],
 "snippet": "Madison vs University City Boy... Dec 11, 2024. 0.1k Views. 3:07. Madison vs St. Augustine Boys ... Nov 30, 2024. 0.1k Views. 3:28. Madison Boys ..."
+},
+{
+"id": "https://www.youtube.com/playlist?list=PLT002lV7h6kg",
+"title": "Westfield vs North Crowley New Mexico High School Football Highlights - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/playlist?list=PLT002lV7h6kg",
+"t": 1796485096,
+"author": "",
+"lists": [],
+"snippet": "\u270f\ufe0f Westfield vs North Crowley New Mexico High School Football Highlights. beautiful heavy rain55. Playlist\u2022No videos\u2022No views."
 },
 {
 "id": "t3_1yd7tvx",
@@ -12866,50 +12912,6 @@
 "author": "",
 "lists": [],
 "snippet": "I'm relocating for work and looking for someone to take over my lease in Homecrest, Brooklyn. Rent is $2100/month with a flexible move-in ..."
-},
-{
-"id": "t3_1ybg2b7",
-"title": "27M Looking for Roommates \u2013 Brooklyn, Jan 1st",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybg2b7/27m_looking_for_roommates_brooklyn_jan_1st/",
-"t": 1796268300,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! My name is Matthew and I'M 27M, working in sales in-office Monday\u2013Friday, looking for 1\u20132 roommates to apartment hunt with for a\u2026"
-},
-{
-"id": "t3_1ybexao",
-"title": "[Immediate LeaseTakeover] 1br | Roosevelt Island | Thru 9/7/27 | $3200/mo + 1 mo Free",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybexao/immediate_leasetakeover_1br_roosevelt_island_thru/",
-"t": 1796268300,
-"author": "",
-"lists": [],
-"snippet": "Be in the center of NYC at Roosevelt Landings. Find your home in this newly renovated and spacious residence on Roosevelt Island, Manhattan."
-},
-{
-"id": "t3_1ybgbb2",
-"title": "Inspector flagged foundation movement. Engineer says no repairs needed. Thoughts?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ybgbb2/inspector_flagged_foundation_movement_engineer/",
-"t": 1796268298,
-"author": "",
-"lists": [],
-"snippet": "Attached is the home inspection report and some images of a wall in the living room. I'm not sure if the dry wall seams are from poor ..."
-},
-{
-"id": "t3_1ybfevb",
-"title": "Looking for a Male Roommate in Jersey City (Grove St \u2013 Newport PATH) | 2 Bed / 2 Bath",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybfevb/looking_for_a_male_roommate_in_jersey_city_grove/",
-"t": 1796268294,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for a male roommate to either take over an existing sublease or sign a new lease together for a 2-bedroom, 2-bathroom\u2026"
 }
 ],
 "checked_week": 800,
