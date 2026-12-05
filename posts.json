@@ -1,5 +1,5 @@
 {
-"checked": 1796493166,
+"checked": 1796494069,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2065,7 +2065,7 @@
 },
 {
 "key": "schools",
-"count": 20
+"count": 21
 },
 {
 "key": "commute",
@@ -2093,16 +2093,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9huh6",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y8tlev",
-"t": 1796084718,
-"topics": []
-},
 {
 "id": "t3_1y9hv6t",
 "t": 1796084718,
@@ -6275,9 +6265,32 @@
 "id": "t3_1ydluqg",
 "t": 1796493124,
 "topics": []
+},
+{
+"id": "t3_1ydmmvr",
+"t": 1796494033,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-ridgewood-nj/gamb1b41320b1",
+"t": 1796459854,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ydmmvr",
+"title": "Is anyone else annoyed with the unreasonable apartment touring times you find online?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ydmmvr/is_anyone_else_annoyed_with_the_unreasonable/",
+"t": 1796494033,
+"author": "",
+"lists": [],
+"snippet": "they expect you to make 40x or 80x rent but they almost never actually want you to visit you after work. It's always during work hours. Do these\u2026"
+},
 {
 "id": "t3_1ydlovk",
 "title": "More of a vent if anything, but how did you feel after buying a house?",
@@ -6906,6 +6919,17 @@
 "snippet": "Madison vs Chicago \u00b7 Today \u00b7 5:05 PM PST. Green Bay vs Dubuque \u00b7 Today \u00b7 5:05 PM PST. Cedar Rapids vs Des Moines \u00b7 Today \u00b7 5:05 PM PST. Waterloo vs ..."
 },
 {
+"id": "https://www.maxpreps.com/mo/basketball/game/lees-summit-vs-webster-groves/12-5-2026/?c=e4ff1683-71ff-4897-9794-6f40b5770c1e",
+"title": "Lee's Summit vs Webster Groves | Basketball | 12/05/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/mo/basketball/game/lees-summit-vs-webster-groves/12-5-2026/?c=e4ff1683-71ff-4897-9794-6f40b5770c1e",
+"t": 1796478449,
+"author": "",
+"lists": [],
+"snippet": "The Lee's Summit varsity basketball team has an away non-conference game @ Webster Groves (MO) today. Scorekeeper. Webster Groves. No Scorekeeper."
+},
+{
 "id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gambf99077b0c",
 "title": "Maplewood vs St. John & Paul - Boys Varsity Basketball 02/02/2027 | Live & On Demand",
 "sub": "",
@@ -7091,6 +7115,17 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the Ridgewood vs Elmwood Park - Boys Freshman Basketball 12/18/2026 live and on demand online on the NFHS Network."
+},
+{
+"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-ridgewood-nj/gamb1b41320b1",
+"title": "Ridgewood vs Away - Boys Varsity Wrestling 01/08/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/ridgewood-high-school-ridgewood-nj/gamb1b41320b1",
+"t": 1796459854,
+"author": "",
+"lists": [],
+"snippet": "Ridgewood vs Away - Boys Varsity Wrestling 01/08/2027 | Watch Live & On Demand. Away vs. Ridgewood High School. Jan 8, 2027 | 2:00 PM PST Ridgewood ..."
 },
 {
 "id": "https://www.maxpreps.com/pa/basketball/game/maplewood-guys-mills-vs-northwestern-albion/jv/12-11-2026/?c=4052bb99-6936-47dd-a4a7-62db58b72501",
@@ -12844,39 +12879,6 @@
 "author": "",
 "lists": [],
 "snippet": "20M and after ~2 years of looking found a great place in my price range. Comes with a small yard and a 2 car garage :)."
-},
-{
-"id": "t3_1yb5sno",
-"title": "50+ New Jersey weekend events for December 4\u20136, 2026. Add more to the comments",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb5sno/50_new_jersey_weekend_events_for_december_46_2026/",
-"t": 1796238667,
-"author": "",
-"lists": [],
-"snippet": "Ho ho ho! It's the holiday season in NJ. Here is New Jersey Isn't Boring's Guide to New Jersey Events December 4-6, 2026."
-},
-{
-"id": "t3_1yb6iqv",
-"title": "New Jersey deli heads to court over being fined for 'Jewish cheesesteak'",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb6iqv/new_jersey_deli_heads_to_court_over_being_fined/",
-"t": 1796238667,
-"author": "",
-"lists": [],
-"snippet": "State regulators are not accusing the deli of claiming its food is kosher, but are requiring a disclaimer because it uses Jewish-themed ..."
-},
-{
-"id": "t3_1yb5b4m",
-"title": "Sublet: 2BR, 1BA; Carroll Gardens",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yb5b4m/sublet_2br_1ba_carroll_gardens/",
-"t": 1796237446,
-"author": "",
-"lists": [],
-"snippet": "Subletting my 2-bedroom, 1 bathroom apartment in Carroll Gardens, Brooklyn. 1 year lease (ongoing if needed). It's furnished (can pick and choose\u2026"
 }
 ],
 "checked_week": 800,
