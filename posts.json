@@ -1,8 +1,22 @@
 {
-"checked": 1796494069,
+"checked": 1796498371,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ydmqgu",
+"title": "Moving to Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ydmqgu/moving_to_hoboken/",
+"t": 1796498327,
+"author": "",
+"lists": [
+"nj",
+"rent"
+],
+"snippet": "Hi everybody, I am a student here in NYC and I'm currently looking for an apartment. I've been out to Hoboken to view some apartments and have ..."
+},
 {
 "id": "t3_1ydi748",
 "title": "Looking for a studio or 1BR in LIC or Manhattan, budget $3,800",
@@ -2068,11 +2082,11 @@
 "count": 21
 },
 {
-"key": "commute",
-"count": 16
+"key": "family",
+"count": 15
 },
 {
-"key": "family",
+"key": "commute",
 "count": 15
 },
 {
@@ -2093,83 +2107,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9hv6t",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y9bhfj",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y9dzgj",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y9jtgt",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y8xohr",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y8uw6u",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y8t6kn",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y9o0nc",
-"t": 1796090558,
-"topics": []
-},
-{
-"id": "t3_1y9ar9h",
-"t": 1796090558,
-"topics": []
-},
-{
-"id": "t3_1y9l9n8",
-"t": 1796090558,
-"topics": []
-},
-{
-"id": "t3_1y9gk39",
-"t": 1796090558,
-"topics": []
-},
-{
-"id": "t3_1y9p3uu",
-"t": 1796090558,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1y9gghz",
-"t": 1796097253,
-"topics": []
-},
-{
-"id": "t3_1y9euk6",
-"t": 1796097253,
-"topics": []
-},
-{
-"id": "t3_1y9re1n",
-"t": 1796097253,
-"topics": []
-},
 {
 "id": "t3_1y9qeep",
 "t": 1796106763,
@@ -6277,9 +6214,238 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ydm78g",
+"t": 1796498325,
+"topics": []
+},
+{
+"id": "t3_1ydmri7",
+"t": 1796498327,
+"topics": []
+},
+{
+"id": "t3_1ydmqgu",
+"t": 1796498327,
+"topics": []
+},
+{
+"id": "t3_1ydm2ea",
+"t": 1796498327,
+"topics": []
+},
+{
+"id": "t3_1ydnxs6",
+"t": 1796498327,
+"topics": []
+},
+{
+"id": "t3_1ydj8iu",
+"t": 1796498329,
+"topics": []
+},
+{
+"id": "t3_1ydmrqw",
+"t": 1796498329,
+"topics": []
+},
+{
+"id": "t3_1ydkzxf",
+"t": 1796498329,
+"topics": []
+},
+{
+"id": "t3_1ydn75e",
+"t": 1796498329,
+"topics": []
+},
+{
+"id": "t3_1ydn8v9",
+"t": 1796498329,
+"topics": []
+},
+{
+"id": "t3_1ydmdnf",
+"t": 1796498329,
+"topics": []
+},
+{
+"id": "t3_1ydnvpa",
+"t": 1796498335,
+"topics": []
+},
+{
+"id": "t3_1ydnv0g",
+"t": 1796498335,
+"topics": []
+},
+{
+"id": "t3_1ydklp3",
+"t": 1796498335,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-saturday-and-sunday-dec-5-6.html",
+"t": 1796496402,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydnvpa",
+"title": "Why are the apartments listed on Roomi so much less than Zillow?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ydnvpa/why_are_the_apartments_listed_on_roomi_so_much/",
+"t": 1796498335,
+"author": "",
+"lists": [],
+"snippet": "Decent looking Manhattan studio and 1BR apts on Roomi going for $1000-$1500 that are a third or more less than comparable Zillow listings."
+},
+{
+"id": "t3_1ydnv0g",
+"title": "What to leave and what to take from roach infested apartment",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ydnv0g/what_to_leave_and_what_to_take_from_roach/",
+"t": 1796498335,
+"author": "",
+"lists": [],
+"snippet": "We recently started seeing roaches and got pest control. They were a lot that had died and it's been a few days and I haven't really seen any."
+},
+{
+"id": "t3_1ydklp3",
+"title": "Furnished luxury one bedroom for sublet in Columbus Circle from mid Dec.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ydklp3/furnished_luxury_one_bedroom_for_sublet_in/",
+"t": 1796498335,
+"author": "",
+"lists": [],
+"snippet": "Fully furnished luxury one-bedroom apartment available for sublet in the Columbus Circle, until mid-July (with some flexibility on dates)."
+},
+{
+"id": "t3_1ydj8iu",
+"title": "West Indian / Carribean Grocer",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydj8iu/west_indian_carribean_grocer/",
+"t": 1796498329,
+"author": "",
+"lists": [],
+"snippet": "Only store Google is showing is the one by Danforth. Trying to save a trip to Brooklyn just for Cassareep and Wari Wari peppers."
+},
+{
+"id": "t3_1ydmrqw",
+"title": "Knitting/Fiber Arts Group in Hoboken or JC?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydmrqw/knittingfiber_arts_group_in_hoboken_or_jc/",
+"t": 1796498329,
+"author": "",
+"lists": [],
+"snippet": "There is the jersey stitch society. Theres a discord. I also asked the same thing a few months ago. They meet on Sundays and Wednesdays."
+},
+{
+"id": "t3_1ydkzxf",
+"title": "Transit police at Liberty State Park station",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydkzxf/transit_police_at_liberty_state_park_station/",
+"t": 1796498329,
+"author": "",
+"lists": [],
+"snippet": "OMG, is this the day somebody finally checks my ticket after buying them for the past twenty years??"
+},
+{
+"id": "t3_1ydn75e",
+"title": "ICE in the Heights this morning",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydn75e/ice_in_the_heights_this_morning/",
+"t": 1796498329,
+"author": "",
+"lists": [],
+"snippet": "94 votes, 56 comments. Next time you see ICE in NJ, please call the DIRE number at 888-347-3767 asap. I recommend saving it in your contacts."
+},
+{
+"id": "t3_1ydn8v9",
+"title": "ICE in Greenville (12/5/26)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydn8v9/ice_in_greenville_12526/",
+"t": 1796498329,
+"author": "",
+"lists": [],
+"snippet": "Next time you see ICE in NJ, please call the DIRE number at 888-347-3767 asap. I recommend saving it in your contacts. If it's safe, please also ..."
+},
+{
+"id": "t3_1ydmdnf",
+"title": "A few cases of books are at 272 Griffith until 4.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydmdnf/a_few_cases_of_books_are_at_272_griffith_until_4/",
+"t": 1796498329,
+"author": "",
+"lists": [],
+"snippet": "Saturday 12/5 until 4. Http://JerseyCityFreeBooks.com."
+},
+{
+"id": "t3_1ydmri7",
+"title": "Knitting/Fiber Arts Group in Hoboken or JC?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ydmri7/knittingfiber_arts_group_in_hoboken_or_jc/",
+"t": 1796498327,
+"author": "",
+"lists": [],
+"snippet": "Hey! I'm a 37F living in Hoboken and was wondering if anyone knows of any local knitting groups that meet regularly. If not, would anyone be\u2026"
+},
+{
+"id": "t3_1ydm2ea",
+"title": "Coffee / Tea Items For Sale! - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ydm2ea/coffee_tea_items_for_sale/",
+"t": 1796498327,
+"author": "",
+"lists": [],
+"snippet": "Barely used (I mean this when I say it..not even 2 months old), OXO Gooseneck Kettle and Maestri scale fir sale. I recently bought these items ..."
+},
+{
+"id": "t3_1ydnxs6",
+"title": "Happy meal Pok\u00e9mon card",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ydnxs6/happy_meal_pok%C3%A9mon_card/",
+"t": 1796498327,
+"author": "",
+"lists": [],
+"snippet": "Not that I care or understand anything about Pok\u00e9mon cards, but I purchased a happy meal for my daughter today from the Washington st McDonald ..."
+},
+{
+"id": "t3_1ydm78g",
+"title": "An abandoned Jersey Shore island mansion",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydm78g/an_abandoned_jersey_shore_island_mansion/",
+"t": 1796498325,
+"author": "",
+"lists": [],
+"snippet": "It is gone now, I got some drone videos of them dismantling it. Short: https://youtube.com/shorts/ANIYDwaaEso?is=KbtPkq2E2QazlaFq Longer\u2026"
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-saturday-and-sunday-dec-5-6.html",
+"title": "Ice Hockey: Results and recaps for Saturday and Sunday, Dec. 5-6 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-saturday-and-sunday-dec-5-6.html",
+"t": 1796496402,
+"author": "",
+"lists": [],
+"snippet": "18 Ridgewood vs. Ramapo, 8:45. SUNDAY BOYS STATEWIDE SCOREBOARD. Sunday ... Westfield vs. Chatham/Millburn/Livingston at SportsCare Arena, 6pm."
+},
 {
 "id": "t3_1ydmmvr",
 "title": "Is anyone else annoyed with the unreasonable apartment touring times you find online?",
@@ -6400,6 +6566,17 @@
 "author": "",
 "lists": [],
 "snippet": "How To Watch Westfield vs North Crowley LIVE Game Information The Westfield vs North Crowley. LIVE matchup is scheduled for Saturday, 5 December ..."
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlt40331650ea",
+"title": "Team Highlights: Varsity Boys Basketball Madison High School vs. Otay Ranch ... - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlt40331650ea",
+"t": 1796489688,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Otay Ranch. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 4, 2026 | 7:00 PM PST | Chula Vista, CA. Explore More. Mustangs Basketball Otay ..."
 },
 {
 "id": "t3_1ydkezc",
@@ -12714,173 +12891,8 @@
 "author": "",
 "lists": [],
 "snippet": "Pool, gym, rec room, concierge, to start. Newer buildings are including fancier amenities to entice renters and justify the high rent prices."
-},
-{
-"id": "t3_1yb7wxt",
-"title": "Baines Family Dentistry - Post Corporate Buyout",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yb7wxt/baines_family_dentistry_post_corporate_buyout/",
-"t": 1796243322,
-"author": "",
-"lists": [],
-"snippet": "Hi I am looking for a dentist in the Heights.. I have terrible dental anxiety and while I have not had major issues lately, it's not out of the ..."
-},
-{
-"id": "t3_1yb3ygh",
-"title": "Seems like we have a serial pooper in town",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yb3ygh/seems_like_we_have_a_serial_pooper_in_town/",
-"t": 1796243322,
-"author": "",
-"lists": [],
-"snippet": "143 votes, 52 comments. This happened last night at Blooming Nails, Summit Ave, JSQ. Also Asian owned."
-},
-{
-"id": "t3_1yb02js",
-"title": "Is Bloomfield flooding really bad, specifically around broad Street near lion gate park?",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yb02js/is_bloomfield_flooding_really_bad_specifically/",
-"t": 1796243316,
-"author": "",
-"lists": [],
-"snippet": "Does the water reach street level on broad Street?"
-},
-{
-"id": "t3_1yb1hae",
-"title": "Holiday Happenings in Hoboken - Schedule",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yb1hae/holiday_happenings_in_hoboken_schedule/",
-"t": 1796242408,
-"author": "",
-"lists": [],
-"snippet": "From the City's Facebook Account: Menorah Lighting | Sunday, Dec. 6 at 5 PM Celebrate at City Hall, 94 Washington St., with Chabad of Hoboken ..."
-},
-{
-"id": "t3_1yb3ya5",
-"title": "Is my Spotify twin here?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yb3ya5/is_my_spotify_twin_here/",
-"t": 1796242408,
-"author": "",
-"lists": [],
-"snippet": "Hoboken, USA Age: 28 Star sign: Cancer Usually listens: Afternoon Joined Spotify April 2015 -- I'm from Salford, England!"
-},
-{
-"id": "t3_1yb7dc9",
-"title": "Our $306K offer was rejected for a higher offer, but the house ultimately sold for $300K. Has ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yb7dc9/our_306k_offer_was_rejected_for_a_higher_offer/",
-"t": 1796241510,
-"author": "",
-"lists": [],
-"snippet": "32 votes, 44 comments. Has anyone experienced something like this when trying to buy a house? My husband and I put an offer on a fixer-upper in ..."
-},
-{
-"id": "t3_1yb6zqb",
-"title": "ISO Custom Artwork - Looking for an Artist in New Jersey that takes requests for paintings",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb6zqb/iso_custom_artwork_looking_for_an_artist_in_new/",
-"t": 1796241501,
-"author": "",
-"lists": [],
-"snippet": "I have no preference to art type/style. Nothing huge, nothing over a few hundred either. I am looking for someone to paint a home as a gift!"
-},
-{
-"id": "t3_1yb6ca2",
-"title": "The Newark Museum of Art's building turns 100 years old",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb6ca2/the_newark_museum_of_arts_building_turns_100/",
-"t": 1796241501,
-"author": "",
-"lists": [],
-"snippet": "Most visitors pass by these 100-year-old plaques without a second thought but they tell a fascinating story."
-},
-{
-"id": "t3_1yao0oo",
-"title": "A New Jersey church has erased more than $1.5 million in medical debt for 149 families ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yao0oo/a_new_jersey_church_has_erased_more_than_15/",
-"t": 1796241501,
-"author": "",
-"lists": [],
-"snippet": "kudos to the folks at that church for their efforts. also FU to the US healthcare system that enables the preposterous idea of medical debt."
-},
-{
-"id": "https://www.nfhsnetwork.com/events/christ-presbyterian-academy-nashville-tn/gamf643e0f2a1",
-"title": "CPA vs Lawson - Girls Junior Varsity Basketball 12/03/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/christ-presbyterian-academy-nashville-tn/gamf643e0f2a1",
-"t": 1796241210,
-"author": "",
-"lists": [],
-"snippet": "Summit vs. CPA. Dec 1, 2026 | 4:00 PM PST. Nashville, TN \u00b7 Junior Varsity Boys Basketball. Summit High School logo Christ Presbyterian Academy logo."
-},
-{
-"id": "t3_1yb7oe7",
-"title": "Cozy West village studio!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yb7oe7/cozy_west_village_studio/",
-"t": 1796240613,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! Looking to sublet my studio apartment in the heart of the West Village starting December 22nd until end of Feb (for 3600$ a month)."
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-venice-los-angeles/jv/12-5-2026/?c=c87d3d57-e36f-4010-b80a-b855400f92bc",
-"title": "Montclair vs Venice | Soccer | 12/05/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-venice-los-angeles/jv/12-5-2026/?c=c87d3d57-e36f-4010-b80a-b855400f92bc",
-"t": 1796240099,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Montclair (CA) vs Venice (Los Angeles, CA) Tournament Soccer Match on Sat, 12/05/2026."
-},
-{
-"id": "t3_1yb625y",
-"title": "In need of roommate for January",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yb625y/in_need_of_roommate_for_january/",
-"t": 1796239706,
-"author": "",
-"lists": [],
-"snippet": "Hello I need a roommate to move in to a spare room in my apartment for January. Zip code is 10466. All utilities and rent is $1000 a month."
-},
-{
-"id": "t3_1yb65ck",
-"title": "Sacramento area or similarly stable markets, how's morale?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yb65ck/sacramento_area_or_similarly_stable_markets_hows/",
-"t": 1796238676,
-"author": "",
-"lists": [],
-"snippet": "Trying to purchase in the Sacramento area, more specifically Roseville or Rocklin to be near jobs and Family. Sacramento is just better known."
-},
-{
-"id": "t3_1yb5ip6",
-"title": "We did it! Ohio 250k 6.99%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yb5ip6/we_did_it_ohio_250k_699/",
-"t": 1796238676,
-"author": "",
-"lists": [],
-"snippet": "20M and after ~2 years of looking found a great place in my price range. Comes with a small yard and a 2 car garage :)."
 }
 ],
 "checked_week": 800,
-"checked_today": 131
+"checked_today": 140
 }
