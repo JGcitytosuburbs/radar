@@ -1,5 +1,5 @@
 {
-"checked": 1796452145,
+"checked": 1796453050,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2041,11 +2041,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7ol0r",
-"t": 1795968572,
-"topics": []
-},
 {
 "id": "t3_1y84zo4",
 "t": 1795968572,
@@ -6224,9 +6219,25 @@
 "id": "t3_1yd83g3",
 "t": 1796452102,
 "topics": []
+},
+{
+"id": "t3_1yd8o6q",
+"t": 1796453008,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yd8o6q",
+"title": "spending Christmas alone in NYC",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yd8o6q/spending_christmas_alone_in_nyc/",
+"t": 1796453008,
+"author": "",
+"lists": [],
+"snippet": "I work in banking, and in my free time I enjoy fitness/wellness, cafe hopping, listening to music, and baking! Also would love any suggestions on ..."
+},
 {
 "id": "t3_1yd90hi",
 "title": "hamilton park christmas celebration",
@@ -12815,19 +12826,8 @@
 "author": "",
 "lists": [],
 "snippet": "Akron-Westfield vs Kingsley-Pierson \u2013 December 7, 2026 \u00b7 Matchup \u00b7 Pts Scored Per Game \u00b7 Pts Against Per Game \u00b7 Stats \u00b7 Basketball \u00b7 Basketball \u00b7 Rosters."
-},
-{
-"id": "https://www.actionnetwork.com/ncaab-game/james-madison-dukes-elon-phoenix/299596",
-"title": "James Madison vs Elon Odds, Picks & Predictions - December 3, 2026 | The Action Network",
-"sub": "",
-"where": "actionnetwork.com",
-"url": "https://www.actionnetwork.com/ncaab-game/james-madison-dukes-elon-phoenix/299596",
-"t": 1796203318,
-"author": "",
-"lists": [],
-"snippet": "See betting odds, player props, and live scores for the James Madison Dukes vs Elon Phoenix College Basketball game on December 3, 2026."
 }
 ],
 "checked_week": 800,
-"checked_today": 153
+"checked_today": 154
 }
