@@ -1,5 +1,5 @@
 {
-"checked": 1796490505,
+"checked": 1796493166,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2069,7 +2069,7 @@
 },
 {
 "key": "commute",
-"count": 15
+"count": 16
 },
 {
 "key": "family",
@@ -2080,12 +2080,12 @@
 "count": 11
 },
 {
-"key": "taxes",
+"key": "coop",
 "count": 4
 },
 {
-"key": "coop",
-"count": 4
+"key": "taxes",
+"count": 3
 },
 {
 "key": "selling",
@@ -2093,38 +2093,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9grfp",
-"t": 1796082530,
-"topics": []
-},
-{
-"id": "t3_1y9ctg7",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y98m83",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y8v5iy",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y9htvc",
-"t": 1796084718,
-"topics": []
-},
-{
-"id": "t3_1y9h2yj",
-"t": 1796084718,
-"topics": [
-"taxes"
-]
-},
 {
 "id": "t3_1y9huh6",
 "t": 1796084718,
@@ -6275,9 +6243,151 @@
 "id": "t3_1ydkafg",
 "t": 1796489507,
 "topics": []
+},
+{
+"id": "t3_1ydm2g1",
+"t": 1796493120,
+"topics": []
+},
+{
+"id": "t3_1ydlsyy",
+"t": 1796493120,
+"topics": []
+},
+{
+"id": "t3_1ydlp5a",
+"t": 1796493120,
+"topics": []
+},
+{
+"id": "t3_1ydfuov",
+"t": 1796493120,
+"topics": []
+},
+{
+"id": "t3_1ydld6q",
+"t": 1796493124,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ydluqg",
+"t": 1796493124,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydlovk",
+"title": "More of a vent if anything, but how did you feel after buying a house?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydlovk/more_of_a_vent_if_anything_but_how_did_you_feel/",
+"t": 1796493129,
+"author": "",
+"lists": [],
+"snippet": "I bought a house, sale is final. move in date is in 2 months. I'm very happy with my purchase. But I wasn't expecting how I felt after."
+},
+{
+"id": "t3_1ydllf7",
+"title": "Conditionally Approved . Letters being requested",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydllf7/conditionally_approved_letters_being_requested/",
+"t": 1796493129,
+"author": "",
+"lists": [],
+"snippet": "So I am Conditionally approved, which i was happy about after inital underwriting stage which was nail biting. My lender mentioned in the ..."
+},
+{
+"id": "t3_1ydms7m",
+"title": "Do I have to be there for the home inspection for the insurance?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydms7m/do_i_have_to_be_there_for_the_home_inspection_for/",
+"t": 1796493129,
+"author": "",
+"lists": [],
+"snippet": "I have an incredibly difficult work schedule, but our home insurer told me they can only do the inspection on Tuesday in the morning."
+},
+{
+"id": "t3_1ydld6q",
+"title": "PATH train headway bunching at Exchange Place - WHY??",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydld6q/path_train_headway_bunching_at_exchange_place_why/",
+"t": 1796493124,
+"author": "",
+"lists": [],
+"snippet": "When HOB-WTC and NWK-WTC are each running to WTC every 20 minutes, the logical thing to do would be to have 10-minute headways at EXPL. And yet\u2026"
+},
+{
+"id": "t3_1ydluqg",
+"title": "Macys newport mall scavenger hunt",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydluqg/macys_newport_mall_scavenger_hunt/",
+"t": 1796493124,
+"author": "",
+"lists": [],
+"snippet": "Got 10$ gift card at macys newport mall scavenger hunt today. Even though it says newport doesnt do it."
+},
+{
+"id": "t3_1ydm2g1",
+"title": "Sharing the roads with these drivers | Collingswood, NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydm2g1/sharing_the_roads_with_these_drivers_collingswood/",
+"t": 1796493120,
+"author": "",
+"lists": [],
+"snippet": "my favorite is the unc in the red minivan /SUV (!!) in the Puma Hoodie at 0:52 who exits his vehicle, walks up to the sign he ran over, ..."
+},
+{
+"id": "t3_1ydlsyy",
+"title": "How is fare evasion in Jersey City compared to Newark?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydlsyy/how_is_fare_evasion_in_jersey_city_compared_to/",
+"t": 1796493120,
+"author": "",
+"lists": [],
+"snippet": "I'm brand new to Jersey City but I have seen the enormous amounts of fare evasion happening in newark busses and path. How is it in Jersey City?"
+},
+{
+"id": "t3_1ydlp5a",
+"title": "good ent for adult tonsil removal in central",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydlp5a/good_ent_for_adult_tonsil_removal_in_central/",
+"t": 1796493120,
+"author": "",
+"lists": [],
+"snippet": "looking for recommendations for an ENT who's done adult tonsil removal. open to middlesex/monmouth/ocean counties."
+},
+{
+"id": "t3_1ydfuov",
+"title": "Happy birthday to actor, race-car driver, musician, and Bergen County legend Frankie Muniz ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydfuov/happy_birthday_to_actor_racecar_driver_musician/",
+"t": 1796493120,
+"author": "",
+"lists": [],
+"snippet": "Born in Wood-Ridge; best known for Malcolm in the Middle, Agent Cody Banks, Deuces Wild, and Big Fat Liar; raced in the Atlantic Championship formula ..."
+},
+{
+"id": "https://sanangelolive.com/sites/default/files/events/2026-12/almtjwap.pdf",
+"title": "How To Watch Westfield vs North Crowley LIVE is a High School Football matchup scheduled for",
+"sub": "",
+"where": "sanangelolive.com",
+"url": "https://sanangelolive.com/sites/default/files/events/2026-12/almtjwap.pdf",
+"t": 1796490220,
+"author": "",
+"lists": [],
+"snippet": "How To Watch Westfield vs North Crowley LIVE Game Information The Westfield vs North Crowley. LIVE matchup is scheduled for Saturday, 5 December ..."
+},
 {
 "id": "t3_1ydkezc",
 "title": "Cart before the horse",
@@ -6640,6 +6750,17 @@
 "author": "",
 "lists": [],
 "snippet": "Today is the day!! Join us at First Presbyterian Church of Hackensack (64 Passaic St) for our COCOA & CAROLS! This will feature the Brass Quintet\u2026"
+},
+{
+"id": "https://pstools.nuance.com/video/gth/video-north-crowley-westfield-233237205.html",
+"title": "%~~*[[[SPORT TV>]* Westfield vs North Crowley LIVE \uff2f\uff2e \uff34\uff56 \uff23\uff48\uff41\uff4e\uff4e\uff45\uff4c",
+"sub": "",
+"where": "pstools.nuance.com",
+"url": "https://pstools.nuance.com/video/gth/video-north-crowley-westfield-233237205.html",
+"t": 1796486298,
+"author": "",
+"lists": [],
+"snippet": "Westfield vs North Crowley will host Westfield vs North Crowley at UEFA Nations League 2026/2026 mAtch Durban's Kings Park Stadium with the Westfield ..."
 },
 {
 "id": "https://www.maxpreps.com/ca/san-diego/madison-warhawks/basketball/media/videos/?videoid=cf2978d3-d7f7-4e25-9135-8ea2c4180861",
@@ -12756,129 +12877,8 @@
 "author": "",
 "lists": [],
 "snippet": "Subletting my 2-bedroom, 1 bathroom apartment in Carroll Gardens, Brooklyn. 1 year lease (ongoing if needed). It's furnished (can pick and choose\u2026"
-},
-{
-"id": "t3_1yb5u77",
-"title": "LF Roommate in 3 Bed/1.5 bath apartment in Roosavelt Island",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yb5u77/lf_roommate_in_3_bed15_bath_apartment_in/",
-"t": 1796237446,
-"author": "",
-"lists": [],
-"snippet": "Hi my name is Ryan. Me (26M) and my other roommate Shun (23M) are looking for a third roommate ASAP to sign a lease with starting January 1st, ..."
-},
-{
-"id": "t3_1yb54zx",
-"title": "21M LFA - February First Move-In, Budget: 1500 - 2100",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yb54zx/21m_lfa_february_first_movein_budget_1500_2100/",
-"t": 1796237446,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone. I'm a 21M who works in tech around the Wall Street area. I currently live in the UES and I am looking to move to the LES, Chinatown\u2026"
-},
-{
-"id": "t3_1yb5xqi",
-"title": "Looking for Short Term Sub Lease in Brooklyn",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yb5xqi/looking_for_short_term_sub_lease_in_brooklyn/",
-"t": 1796237446,
-"author": "",
-"lists": [],
-"snippet": "Hi there, looking for a short term sub lease or lease takeover, Ideally from Feb - May. But open to when it ends. Married. Employed. Great credit\u2026"
-},
-{
-"id": "t3_1yb26t2",
-"title": "Is my broker hustling me?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yb26t2/is_my_broker_hustling_me/",
-"t": 1796237446,
-"author": "",
-"lists": [],
-"snippet": "I'm relatively new to the NYC apartment search and would really appreciate some advice from anyone familiar with the FARE Act. I responded to a\u2026"
-},
-{
-"id": "t3_1yb5p43",
-"title": "Thoughts on pulling from retirement to purchase first home.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yb5p43/thoughts_on_pulling_from_retirement_to_purchase/",
-"t": 1796236015,
-"author": "",
-"lists": [],
-"snippet": "Turning 30 soon in Jersey with a stable state job but still have student loans and a car payment. I have a retirement fund I would like to pull ..."
-},
-{
-"id": "t3_1yb1r8b",
-"title": "How are we supposed the local DSA \u2122\ufe0f seriously when they often make boneheaded ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yb1r8b/how_are_we_supposed_the_local_dsa_seriously_when/",
-"t": 1796236011,
-"author": "",
-"lists": [],
-"snippet": "bro is talking about taking the land away , geez. They are not even hiding their Marxist wet dreams of seizing land lol."
-},
-{
-"id": "t3_1yb24oj",
-"title": "Does anyone live in the downtown part of Ward F?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yb24oj/does_anyone_live_in_the_downtown_part_of_ward_f/",
-"t": 1796236011,
-"author": "",
-"lists": [],
-"snippet": "Eleana Little is SUPER-RESPONSIVE to her Harsimus Cove constituents."
-},
-{
-"id": "t3_1yb50q1",
-"title": "Pediatricians in Central Jersey?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb50q1/pediatricians_in_central_jersey/",
-"t": 1796236007,
-"author": "",
-"lists": [],
-"snippet": "Anyone know of any good pediatricians in central NJ ? I am pro fully vaccinating my kid but would like delayed vaccination. (Not to give multiple\u2026"
-},
-{
-"id": "t3_1yb57gz",
-"title": "Racist rant at Old Bridge council meeting",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb57gz/racist_rant_at_old_bridge_council_meeting/",
-"t": 1796236007,
-"author": "",
-"lists": [],
-"snippet": "This was one man's response to Muslim residents requesting a Crescent lighting in Old Bridge this upcoming February."
-},
-{
-"id": "t3_1yb588t",
-"title": "EV Car Registration is $341 per year?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb588t/ev_car_registration_is_341_per_year/",
-"t": 1796236007,
-"author": "",
-"lists": [],
-"snippet": "i dont think thats \"common knowledge\" at all, most people are not well versed in the economics of vehicle registration and gas taxes."
-},
-{
-"id": "t3_1yb3liv",
-"title": "Need some encouragement / good recs - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yb3liv/need_some_encouragement_good_recs/",
-"t": 1796234884,
-"author": "",
-"lists": [],
-"snippet": "I was thinking about joining a gym but all the threads on this page for affordable gyms are scaring me away lol. It's also really hard to make friends ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 131
 }
