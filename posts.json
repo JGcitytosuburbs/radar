@@ -1,5 +1,5 @@
 {
-"checked": 1796447225,
+"checked": 1796449437,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2041,16 +2041,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7rmct",
-"t": 1795968572,
-"topics": []
-},
-{
-"id": "t3_1y841lk",
-"t": 1795968572,
-"topics": []
-},
 {
 "id": "t3_1y87pvi",
 "t": 1795968572,
@@ -6224,9 +6214,30 @@
 "topics": [
 "selling"
 ]
+},
+{
+"id": "t3_1yd7qr5",
+"t": 1796449395,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/seniors-hat-trick-leads-no-9-boys-ice-hockey-team-to-victory.html",
+"t": 1796447169,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yd7qr5",
+"title": "Is this area walkable, convenient and nice?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yd7qr5/is_this_area_walkable_convenient_and_nice/",
+"t": 1796449395,
+"author": "",
+"lists": [],
+"snippet": "Hello everyone, Im new to this community and will be staying in jersey city for my visit. I wanted to ask if this area is not secluded, walkable, ..."
+},
 {
 "id": "t3_1ycogs3",
 "title": "Anyone selling coquito in the neighborhood?",
@@ -6380,6 +6391,72 @@
 "author": "",
 "lists": [],
 "snippet": "Anyone know of services that offer regular milk delivery in Hoboken (min once a week, bonus if it uses glass bottles for circular delivery\u2026"
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/seniors-hat-trick-leads-no-9-boys-ice-hockey-team-to-victory.html",
+"title": "Senior's hat trick leads No. 9 boys ice hockey team to victory - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/seniors-hat-trick-leads-no-9-boys-ice-hockey-team-to-victory.html",
+"t": 1796447169,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 04, 2026, 11:28 p.m.. Boys Hockey: NJSIAA Public Final- Ridgewood vs Bridgewater-Raritan, March 9, Stanley Xenakis (18) of ..."
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlt79d8d4edbc",
+"title": "Team Highlights: Varsity Boys Basketball Madison High School - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlt79d8d4edbc",
+"t": 1796445238,
+"author": "",
+"lists": [],
+"snippet": "Adrian Madison vs. Adrian. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 4, 2026 | 4:00 PM PST | Adrian, MI. Explore More. Maples Basketball Adrian ..."
+},
+{
+"id": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16508273",
+"title": "Replay: Away - 2026 Madison vs Chicago | Dec 4 @ 7 PM - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16508273",
+"t": 1796442509,
+"author": "",
+"lists": [],
+"snippet": "Watch the Away - 2026 Madison vs Chicago replay on FloHockey, where every live and on-demand game is at your fingertips."
+},
+{
+"id": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16508260",
+"title": "Replay: Away - 2026 Kalamazoo vs Bloomington | Dec 4 @ 7 PM - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16508260",
+"t": 1796442508,
+"author": "",
+"lists": [],
+"snippet": "Replay: Home - 2026 Madison vs Chicago | Dec 4 @ 7 PM. 2:55:34. Replay: Home - 2026 Madison vs Chicago | Dec 4 @ 7 PM. Dec 4, 2026 \u00b7 Replay: Away ..."
+},
+{
+"id": "https://www.si.com/high-school/stats/massachusetts/softball/games/6973169-westfield-vs-hampshire-regional",
+"title": "Westfield vs Hampshire Regional Softball - May 7, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/massachusetts/softball/games/6973169-westfield-vs-hampshire-regional",
+"t": 1796441658,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Westfield vs Hampshire Regional Massachusetts game on May 7, 2027."
+},
+{
+"id": "https://www.on3.com/college/basketball/scoreboard/1000623/",
+"title": "James Madison vs App State - College Basketball - On3",
+"sub": "",
+"where": "on3.com",
+"url": "https://www.on3.com/college/basketball/scoreboard/1000623/",
+"t": 1796440646,
+"author": "",
+"lists": [],
+"snippet": "Box score, team stats and play-by-play for James Madison vs App State."
 },
 {
 "id": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16507892",
@@ -12749,85 +12826,8 @@
 "author": "",
 "lists": [],
 "snippet": "The South Summit JV basketball team has an away non-conference game @ Park City (UT) on Tuesday, December 8 @ 5:15p."
-},
-{
-"id": "https://www.maxpreps.com/ut/basketball/game/park-city-vs-south-summit-kamas/freshman/12-8-2026/?c=4b31c6cb-285f-4e91-b706-814199dddc10",
-"title": "South Summit vs Park City | Basketball | 12/08/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ut/basketball/game/park-city-vs-south-summit-kamas/freshman/12-8-2026/?c=4b31c6cb-285f-4e91-b706-814199dddc10",
-"t": 1796201375,
-"author": "",
-"lists": [],
-"snippet": "The South Summit freshman basketball team has an away non-conference game @ Park City (UT) on Tuesday, December 8 @ 5:15p."
-},
-{
-"id": "https://www.maxpreps.com/ut/basketball/game/park-city-vs-south-summit-kamas/12-8-2026/?c=a84a8428-cb87-45ed-acd4-9106f653a653",
-"title": "South Summit vs Park City | Basketball | 12/08/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ut/basketball/game/park-city-vs-south-summit-kamas/12-8-2026/?c=a84a8428-cb87-45ed-acd4-9106f653a653",
-"t": 1796201374,
-"author": "",
-"lists": [],
-"snippet": "The South Summit varsity basketball team has an away non-conference game @ Park City (UT) on Tuesday, December 8 @ 7p."
-},
-{
-"id": "t3_1yaqz8a",
-"title": "Looking for sublet budget 1700",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yaqz8a/looking_for_sublet_budget_1700/",
-"t": 1796201228,
-"author": "",
-"lists": [],
-"snippet": "Hi I'm at 25F paralegal and grad student! Looking for a room with a budget of 1700. I'm open to any neighborhood as long as there's a decent ..."
-},
-{
-"id": "t3_1yaqq7l",
-"title": "Hells Kitchen 2 BR lease takeover OR room for rent!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yaqq7l/hells_kitchen_2_br_lease_takeover_or_room_for_rent/",
-"t": 1796201228,
-"author": "",
-"lists": [],
-"snippet": "Looking to do a lease takeover for the full 2 bedroom as early as Jan 31, or one room sublet as soon as jan1. Lease is through August 1. Doorman\u2026"
-},
-{
-"id": "t3_1yaqveh",
-"title": "ISO | 1 bedroom in the Astoria area. Cats allowed. Budget 2000",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yaqveh/iso_1_bedroom_in_the_astoria_area_cats_allowed/",
-"t": 1796201228,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone, my name is Robyn. I currently live in Connecticut but my family is moving out of the family house and I'm looking for a room to rent ..."
-},
-{
-"id": "t3_1yaq1ul",
-"title": "Two apartments available in Woodside/Sunnyside",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yaq1ul/two_apartments_available_in_woodsidesunnyside/",
-"t": 1796201228,
-"author": "",
-"lists": [],
-"snippet": "Hello, I am a property manager for a small NYC landlord with a few units and periodically we have vacancies. I last posted here back in September ..."
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/girls/game/madison-vs-new-washington/jv/12-8-2026/?c=913166f2-cbad-4576-ad35-94783d17f66f",
-"title": "Madison vs New Washington | Basketball | 12/08/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/in/basketball/girls/game/madison-vs-new-washington/jv/12-8-2026/?c=913166f2-cbad-4576-ad35-94783d17f66f",
-"t": 1796198556,
-"author": "",
-"lists": [],
-"snippet": "The Madison JV basketball team has an away non-conference game @ New Washington (IN) on Tuesday, December 8 @ 6p."
 }
 ],
 "checked_week": 800,
-"checked_today": 150
+"checked_today": 151
 }
