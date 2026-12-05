@@ -1,5 +1,5 @@
 {
-"checked": 1796480127,
+"checked": 1796481030,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2054,16 +2054,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y8m5lx",
-"t": 1795998221,
-"topics": []
-},
-{
-"id": "t3_1y82dfr",
-"t": 1795998221,
-"topics": []
-},
 {
 "id": "t3_1y8qagy",
 "t": 1795998221,
@@ -6240,9 +6230,41 @@
 "id": "t3_1ydgkej",
 "t": 1796474662,
 "topics": []
+},
+{
+"id": "t3_1ydh7zm",
+"t": 1796480981,
+"topics": []
+},
+{
+"id": "t3_1ydimff",
+"t": 1796480981,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydh7zm",
+"title": "Bathroom remodel cost in Central Jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydh7zm/bathroom_remodel_cost_in_central_jersey/",
+"t": 1796480981,
+"author": "",
+"lists": [],
+"snippet": "12 votes, 33 comments. Hi, we're in the process of remodeling our hallway bathroom. It's a full gut renovation of approximately 60 sq. ft."
+},
+{
+"id": "t3_1ydimff",
+"title": "Honestly, fuck our education reputation",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydimff/honestly_fuck_our_education_reputation/",
+"t": 1796480981,
+"author": "",
+"lists": [],
+"snippet": "I'm genuinely disgusted every time I see NJ championed as some king of higher ed. It's a paper tiger. We have one of the most economically and\u2026"
+},
 {
 "id": "t3_1ydgkej",
 "title": "Columbia Bank - what are your opinions / experiences?",
@@ -11693,11 +11715,11 @@
 "title": "Looking for a gentle dentist",
 "sub": "newjersey",
 "where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybcrbk/looking_for_a_gentle_dentist/",
+"url": "https://www.reddit.com/r/newjersey/comments/1ybcrbk/looking_for_a_gentle_dentist/video/",
 "t": 1796252136,
 "author": "",
 "lists": [],
-"snippet": "My GF is looking for a dentist who is gentle/has gentle hygienists in the North Jersey/Passaic County area. She finds going to some dentists to ..."
+"snippet": "24 votes, 42 comments. My GF is looking for a dentist who is gentle/has gentle hygienists in the North Jersey/Passaic County area."
 },
 {
 "id": "https://www.nfhsnetwork.com/events/c-g-woodson-high-school-fairfax-va/gambbabbe5d9a",
@@ -12820,28 +12842,6 @@
 "author": "",
 "lists": [],
 "snippet": "I'm not sure if I am more stoked or if my kids will be when I tell them about this."
-},
-{
-"id": "t3_1yawloi",
-"title": "Tragic morning in Ocean County: Barnegat Township police officer fatally shot",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yawloi/tragic_morning_in_ocean_county_barnegat_township/",
-"t": 1796216573,
-"author": "",
-"lists": [],
-"snippet": "Link: https://6abc.com/post/officer-shot-killed-barnegat-township-ocean-county-suspect-custody-police/20109809/ Waking up to devastating news out ..."
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/madison-vs-montville/freshman/12-8-2026/?c=74d31ae0-c4b2-44f4-90f0-1535ab691099",
-"title": "Montville vs Madison | Basketball | 12/08/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/madison-vs-montville/freshman/12-8-2026/?c=74d31ae0-c4b2-44f4-90f0-1535ab691099",
-"t": 1796216569,
-"author": "",
-"lists": [],
-"snippet": "The Montville freshman basketball team has an away conference game @ Madison (NJ) on Tuesday, December 8 @ 4p."
 }
 ],
 "checked_week": 800,
