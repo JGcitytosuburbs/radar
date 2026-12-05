@@ -1,5 +1,5 @@
 {
-"checked": 1796453050,
+"checked": 1796453951,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2041,11 +2041,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y84zo4",
-"t": 1795968572,
-"topics": []
-},
 {
 "id": "t3_1y7z431",
 "t": 1795968572,
@@ -6224,6 +6219,11 @@
 "id": "t3_1yd8o6q",
 "t": 1796453008,
 "topics": []
+},
+{
+"id": "t3_1yd6a5q",
+"t": 1796437625,
+"topics": []
 }
 ],
 "held": [
@@ -6545,6 +6545,17 @@
 "author": "",
 "lists": [],
 "snippet": "Published: Dec. 04, 2026, 9:29 p.m.. Boys Ice Hockey: Madison vs. West Morris, January 14, 2025 Ryan McSherry (16) of Madison, who had a big game ..."
+},
+{
+"id": "t3_1yd6a5q",
+"title": "Do you recognize this hallway? Missing package! - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yd6a5q/do_you_recognize_this_hallway_missing_package/",
+"t": 1796437625,
+"author": "",
+"lists": [],
+"snippet": "My package was delivered to the wrong address, I live on Bloomfield by cafe Tati and checked my two neighbors hallways and couldn't find it. Does\u2026"
 },
 {
 "id": "t3_1yd3pnw",
@@ -12815,19 +12826,8 @@
 "author": "",
 "lists": [],
 "snippet": "The Madison JV basketball team has an away tournament game @ Christian (El Cajon, CA) on Tuesday, December 8 @ 5:30p."
-},
-{
-"id": "https://prephoops.com/game/ia/akron-westfield-vs-kingsley-pierson-december-7-2026/",
-"title": "Akron-Westfield vs Kingsley-Pierson - December 7, 2026 - Prep Hoops",
-"sub": "",
-"where": "prephoops.com",
-"url": "https://prephoops.com/game/ia/akron-westfield-vs-kingsley-pierson-december-7-2026/",
-"t": 1796205022,
-"author": "",
-"lists": [],
-"snippet": "Akron-Westfield vs Kingsley-Pierson \u2013 December 7, 2026 \u00b7 Matchup \u00b7 Pts Scored Per Game \u00b7 Pts Against Per Game \u00b7 Stats \u00b7 Basketball \u00b7 Basketball \u00b7 Rosters."
 }
 ],
 "checked_week": 800,
-"checked_today": 154
+"checked_today": 155
 }
