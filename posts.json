@@ -1,8 +1,21 @@
 {
-"checked": 1796470195,
+"checked": 1796471096,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yd7zhk",
+"title": "Looking to move back to my home state!",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yd7zhk/looking_to_move_back_to_my_home_state/",
+"t": 1796471090,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Also heard from family most apartments in NJ don't allow dogs? I have a 55lb pup and we are a package deal. Is this pretty standard for renting? Any ..."
+},
 {
 "id": "t3_1yd6kha",
 "title": "What neighborhood should I move to next?",
@@ -2041,11 +2054,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y8lwge",
-"t": 1795998221,
-"topics": []
-},
 {
 "id": "t3_1y8e1f9",
 "t": 1795998221,
@@ -6226,6 +6234,11 @@
 {
 "id": "https://www.maxpreps.com/pa/basketball/game/maplewood-guys-mills-vs-northwestern-albion/jv/12-11-2026/?c=4052bb99-6936-47dd-a4a7-62db58b72501",
 "t": 1796459695,
+"topics": []
+},
+{
+"id": "t3_1yd7zhk",
+"t": 1796471090,
 "topics": []
 }
 ],
@@ -12832,5 +12845,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 143
+"checked_today": 144
 }
