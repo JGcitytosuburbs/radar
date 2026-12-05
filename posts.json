@@ -1,5 +1,5 @@
 {
-"checked": 1796428118,
+"checked": 1796429014,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1977,12 +1977,12 @@
 "count": 20
 },
 {
-"key": "commute",
+"key": "family",
 "count": 16
 },
 {
-"key": "family",
-"count": 16
+"key": "commute",
+"count": 15
 },
 {
 "key": "towns",
@@ -2002,18 +2002,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y86hl5",
-"t": 1795950298,
-"topics": []
-},
-{
-"id": "t3_1y7utdm",
-"t": 1795950298,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1y7mdww",
 "t": 1795950298,
@@ -6182,9 +6170,41 @@
 "id": "t3_1yd0294",
 "t": 1796428082,
 "topics": []
+},
+{
+"id": "t3_1yd0vr9",
+"t": 1796428970,
+"topics": []
+},
+{
+"id": "t3_1yd2sax",
+"t": 1796428970,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yd0vr9",
+"title": "Where do the early 20's hang out..? - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yd0vr9/where_do_the_early_20s_hang_out/",
+"t": 1796428970,
+"author": "",
+"lists": [],
+"snippet": "Unless your primary interests include stroller moms, using claude to vibecode happy hour aggregators, drunk football jabronis, and generic athleisure ..."
+},
+{
+"id": "t3_1yd2sax",
+"title": "Hudson Property Management?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yd2sax/hudson_property_management/",
+"t": 1796428970,
+"author": "",
+"lists": [],
+"snippet": "Anyone ever work with them for building management? Any thoughts? They quoted us around $11k a year for building and finances management (for a 1\u2026"
+},
 {
 "id": "t3_1yd0294",
 "title": "Spacious Alcove Studio in Financial District, NYC",
@@ -12762,30 +12782,8 @@
 "author": "",
 "lists": [],
 "snippet": "So this happened outside my building and I caught what happened lol. Dude was blocking my neighbors driveway with his car, think he jumped out to\u2026"
-},
-{
-"id": "t3_1yahcpi",
-"title": "Safe disposal options for a swollen power bank?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yahcpi/safe_disposal_options_for_a_swollen_power_bank/",
-"t": 1796182227,
-"author": "",
-"lists": [],
-"snippet": "I also tried Staples and Home Depot, but they don't accept swollen ones. Does anyone know where I can safely dispose of it? Thank you so much!"
-},
-{
-"id": "t3_1yajbdd",
-"title": "I just want a comfy neet life but instead I'm practically homeless in this shitty city",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yajbdd/i_just_want_a_comfy_neet_life_but_instead_im/",
-"t": 1796182227,
-"author": "",
-"lists": [],
-"snippet": "Damn man you need access to some resources. Mental Health & Psychiatric Crisis Jersey City Medical Center \u2013 Psychiatric Emergency Screening ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 173
+"checked_today": 175
 }
