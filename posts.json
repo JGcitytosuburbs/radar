@@ -1,5 +1,5 @@
 {
-"checked": 1796473809,
+"checked": 1796474708,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2054,11 +2054,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y8e1f9",
-"t": 1795998221,
-"topics": []
-},
 {
 "id": "t3_1y8m5lx",
 "t": 1795998221,
@@ -6240,9 +6235,25 @@
 "id": "t3_1yd7zhk",
 "t": 1796471090,
 "topics": []
+},
+{
+"id": "t3_1ydgkej",
+"t": 1796474662,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydgkej",
+"title": "Columbia Bank - what are your opinions / experiences?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydgkej/columbia_bank_what_are_your_opinions_experiences/",
+"t": 1796474662,
+"author": "",
+"lists": [],
+"snippet": "Good morning Redditors! I've recently been getting some offers from Columbia Bank. They are based in Bergen County but seem to have branches in\u2026"
+},
 {
 "id": "t3_1ydbwqo",
 "title": "NJ FLI website down?",
@@ -12831,17 +12842,6 @@
 "author": "",
 "lists": [],
 "snippet": "The Montville freshman basketball team has an away conference game @ Madison (NJ) on Tuesday, December 8 @ 4p."
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/girls/game/carmel-vs-westfield/jv/12-8-2026/?c=718aa62f-2c70-4aee-bbc3-023672cd7400",
-"title": "Westfield vs Carmel | Basketball | 12/08/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/in/basketball/girls/game/carmel-vs-westfield/jv/12-8-2026/?c=718aa62f-2c70-4aee-bbc3-023672cd7400",
-"t": 1796216552,
-"author": "",
-"lists": [],
-"snippet": "The Westfield JV basketball team has an away non-conference game @ Carmel (IN) on Tuesday, December 8 @ 6p. Scorekeeper. Carmel."
 }
 ],
 "checked_week": 800,
