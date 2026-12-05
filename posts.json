@@ -1,5 +1,5 @@
 {
-"checked": 1796488336,
+"checked": 1796489551,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2061,18 +2061,18 @@
 "topics": [
 {
 "key": "afford",
-"count": 23
+"count": 22
 },
 {
 "key": "schools",
 "count": 20
 },
 {
-"key": "family",
-"count": 16
+"key": "commute",
+"count": 15
 },
 {
-"key": "commute",
+"key": "family",
 "count": 15
 },
 {
@@ -2093,30 +2093,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y8di9a",
-"t": 1796056254,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y9ejlu",
-"t": 1796075352,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1y9d5of",
-"t": 1796075352,
-"topics": []
-},
-{
-"id": "t3_1y9juob",
-"t": 1796082530,
-"topics": []
-},
 {
 "id": "t3_1y9grfp",
 "t": 1796082530,
@@ -6279,9 +6255,128 @@
 "id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-ridgewood-nj/gam77e2ddada3?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa1h",
 "t": 1796456911,
 "topics": []
+},
+{
+"id": "t3_1yd90d8",
+"t": 1796489507,
+"topics": []
+},
+{
+"id": "t3_1ydj63c",
+"t": 1796489507,
+"topics": []
+},
+{
+"id": "t3_1ydh437",
+"t": 1796489507,
+"topics": []
+},
+{
+"id": "t3_1ydkafg",
+"t": 1796489507,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydkezc",
+"title": "Cart before the horse",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydkezc/cart_before_the_horse/",
+"t": 1796489513,
+"author": "",
+"lists": [],
+"snippet": "Hi all~ We are considering dipping our toes into home buying; just moved to a new area where I landed the job, and spouse is (hopefully) also on ..."
+},
+{
+"id": "t3_1ydlngj",
+"title": "I did it!. Kildare, Ireland. \u20ac485k, 3.35%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydlngj/i_did_it_kildare_ireland_485k_335/",
+"t": 1796489513,
+"author": "",
+"lists": [],
+"snippet": "5 years of work since graduating, and some pretty intense house sharing, hopefully it'll be worth it now ."
+},
+{
+"id": "t3_1ydkflz",
+"title": "Interest in US",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydkflz/interest_in_us/",
+"t": 1796489513,
+"author": "",
+"lists": [],
+"snippet": "If 7% you just pay interest, if possible. But no downpayment. Bank wins, you lose. Shit housing market. Shit economy. Poor families. Hugs to all of ..."
+},
+{
+"id": "t3_1ydkgq5",
+"title": "Older Home Buyers",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydkgq5/older_home_buyers/",
+"t": 1796489513,
+"author": "",
+"lists": [],
+"snippet": "Any older first-time home buyers? Am I crazy for buying my first home at 50v."
+},
+{
+"id": "t3_1ycvojf",
+"title": "Hello to my audio twin from New Brunswick Canada",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ycvojf/hello_to_my_audio_twin_from_new_brunswick_canada/",
+"t": 1796489507,
+"author": "",
+"lists": [],
+"snippet": "My wrapped includes Tiesto, Fred again, good charlotte, and Green Day."
+},
+{
+"id": "t3_1yd90d8",
+"title": "sad",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yd90d8/sad/",
+"t": 1796489507,
+"author": "",
+"lists": [],
+"snippet": "really enjoying the food in Vegas.. everything I've eaten here is much better than anything in Hoboken I am sad, I realize I live in a suburb\u2026"
+},
+{
+"id": "t3_1ydj63c",
+"title": "Bakery for cake: not chain, supermarket or order ahead?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ydj63c/bakery_for_cake_not_chain_supermarket_or_order/",
+"t": 1796489507,
+"author": "",
+"lists": [],
+"snippet": "Hi there, I need to buy a birthday cake today and I'm just wondering if anyone knows a place to go that isn't a chain or a supermarket or a cake\u2026"
+},
+{
+"id": "t3_1ydh437",
+"title": "Bronx Zoo",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ydh437/bronx_zoo/",
+"t": 1796489507,
+"author": "",
+"lists": [],
+"snippet": "Planning to drive from JC (Van vorst park) to Bronx zoo today around 11am with our 1yr old. If another family would like a ride, you're welcome to ..."
+},
+{
+"id": "t3_1ydkafg",
+"title": "Coffee / Tea Items For Sale! - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ydkafg/coffee_tea_items_for_sale/",
+"t": 1796489507,
+"author": "",
+"lists": [],
+"snippet": "Barely used (I mean this when I say it..not dven 2 months old), OXO Gooseneck Kettle and Maestri scale fir sale. I recently bought these items ..."
+},
 {
 "id": "t3_1yd4q0e",
 "title": "5PM 1927 84th St Unit 3rd floor Brooklyn, NY 11214 Bensonhurst Neighborhood 3 Beds 1.5 ...",
@@ -12782,107 +12877,8 @@
 "author": "",
 "lists": [],
 "snippet": "As per the title, hot water runs out after one shower back to back. Landlord says we should wait between showers but my understanding is that NYC ..."
-},
-{
-"id": "t3_1yb32l3",
-"title": "We did it! Whittier, Ca $785 @ 6.9%!",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yb32l3/we_did_it_whittier_ca_785_69/",
-"t": 1796233033,
-"author": "",
-"lists": [],
-"snippet": "221 votes, 28 comments. It was such a fast process I totally forgot to do this! We're already making renovations second day after getting the keys ..."
-},
-{
-"id": "t3_1yb2xtt",
-"title": "Trying to figure out if buying makes sense right now",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yb2xtt/trying_to_figure_out_if_buying_makes_sense_right/",
-"t": 1796233033,
-"author": "",
-"lists": [],
-"snippet": "Just moved into a 6 month lease apartment that can't be extended. For our next place, my partner and I are trying to decide on whether to buy or rent, ..."
-},
-{
-"id": "t3_1yb36db",
-"title": "I found this BMW key in Jersey City, next to the City Diner restaurant",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yb36db/i_found_this_bmw_key_in_jersey_city_next_to_the/",
-"t": 1796232126,
-"author": "",
-"lists": [],
-"snippet": "That's nice of you. There may be a serial number on it somewhere. A BMW dealership may be able to locate the owner based on that, too."
-},
-{
-"id": "t3_1yb36cq",
-"title": "New Jersey man kills 2 children and a police officer, then dies in gunfight, authorities say",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb36cq/new_jersey_man_kills_2_children_and_a_police/",
-"t": 1796232121,
-"author": "",
-"lists": [],
-"snippet": "STAFFORD TOWNSHIP, N.J. - A New Jersey man killed two children and a police officer before being shot dead by other law enforcement officials in ..."
-},
-{
-"id": "t3_1yb3i5q",
-"title": "Have you had trouble with the New Brunswick Parking Authority? Here's some important ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb3i5q/have_you_had_trouble_with_the_new_brunswick/",
-"t": 1796232121,
-"author": "",
-"lists": [],
-"snippet": "https://www.instagram.com/p/DgbmKzgFQxr/?gwpx=bW5iazByaTNqcjJi."
-},
-{
-"id": "t3_1yb0tj2",
-"title": "Gunman Struggles with Montclair State University Police in University Hall: Prosecutor",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb0tj2/gunman_struggles_with_montclair_state_university/",
-"t": 1796232121,
-"author": "",
-"lists": [],
-"snippet": "Pretty scary to see. Credit to the police for being able to stop him. What are your thoughts?"
-},
-{
-"id": "t3_1yb20hv",
-"title": "ICE's Delaney Hall Hit With Second Hunger Strike",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb20hv/ices_delaney_hall_hit_with_second_hunger_strike/",
-"t": 1796232121,
-"author": "",
-"lists": [],
-"snippet": "Less than 24 hours after a bombshell lawsuit, dozens of detainees are protesting the center's dangerous conditions."
-},
-{
-"id": "t3_1yb18vv",
-"title": "Enormous Hindu temple was built by deadly forced labor, workers claim. Why did the feds ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb18vv/enormous_hindu_temple_was_built_by_deadly_forced/",
-"t": 1796232121,
-"author": "",
-"lists": [],
-"snippet": "Another one coming up in Fair Lawn. BAPS is like a cult that has a class hierarchy based on the amount of donations."
-},
-{
-"id": "t3_1yb18yp",
-"title": "New Jersey debates legalizing boycotts",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb18yp/new_jersey_debates_legalizing_boycotts/",
-"t": 1796232121,
-"author": "",
-"lists": [],
-"snippet": "The Garden State was one of the first to ban boycotting Israel, opening the way for antiboycott laws on other issues. Now it might be one of the\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 134
+"checked_today": 137
 }
