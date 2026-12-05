@@ -1,8 +1,21 @@
 {
-"checked": 1796435332,
+"checked": 1796436232,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yd24iy",
+"title": "High school as an international student",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yd24iy/high_school_as_an_international_student/",
+"t": 1796436192,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "I would most likely live in the northern part of Brooklyn, and I would like to attend a school that is not overly academically ambitious but still ..."
+},
 {
 "id": "t3_1ycz3d2",
 "title": "Moving to NYC, Mid-late January",
@@ -1970,11 +1983,11 @@
 "topics": [
 {
 "key": "schools",
-"count": 21
+"count": 22
 },
 {
 "key": "afford",
-"count": 19
+"count": 20
 },
 {
 "key": "family",
@@ -1986,7 +1999,7 @@
 },
 {
 "key": "towns",
-"count": 7
+"count": 8
 },
 {
 "key": "coop",
@@ -2002,26 +2015,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y7xflc",
-"t": 1795950298,
-"topics": []
-},
-{
-"id": "t3_1y7soub",
-"t": 1795950298,
-"topics": []
-},
-{
-"id": "t3_1y7xw9l",
-"t": 1795950298,
-"topics": []
-},
-{
-"id": "t3_1y7llf6",
-"t": 1795950298,
-"topics": []
-},
 {
 "id": "t3_1y88h99",
 "t": 1795950298,
@@ -6174,9 +6167,67 @@
 "id": "t3_1yd10ps",
 "t": 1796434391,
 "topics": []
+},
+{
+"id": "t3_1yd3wwo",
+"t": 1796436190,
+"topics": []
+},
+{
+"id": "t3_1yd3pnw",
+"t": 1796436192,
+"topics": []
+},
+{
+"id": "t3_1yd24iy",
+"t": 1796436192,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yd5ez6",
+"t": 1796436192,
+"topics": [
+"towns",
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yd3pnw",
+"title": "Best place to find roommates?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yd3pnw/best_place_to_find_roommates/",
+"t": 1796436192,
+"author": "",
+"lists": [],
+"snippet": "I'm planning on moving to New York in 2027 and nobody know needs a roommate at the moment. What's the best place I can find a good roommate?"
+},
+{
+"id": "t3_1yd5ez6",
+"title": "Moving mid-Feb for a Lower Manhattan job \u2014 $3k/month all-in for 2, where should we live?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yd5ez6/moving_midfeb_for_a_lower_manhattan_job_3kmonth/",
+"t": 1796436192,
+"author": "",
+"lists": [],
+"snippet": "24, moving mid-February with my girlfriend (also 24). Salary $90k, office in Lower Manhattan. Budget $3000/month all-in including utilities, no\u2026"
+},
+{
+"id": "t3_1yd3wwo",
+"title": "What is this?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yd3wwo/what_is_this/",
+"t": 1796436190,
+"author": "",
+"lists": [],
+"snippet": "At the corner of Morris and Washington. It has puzzled me for quite some time."
+},
 {
 "id": "t3_1yd10ps",
 "title": "3 bedrooms available for voucher holders in Brooklyn!",
@@ -12743,41 +12794,8 @@
 "author": "",
 "lists": [],
 "snippet": "Did anyone end up touring or moving fwd with some of the units they had on StreetEasy & their website?"
-},
-{
-"id": "t3_1yao04r",
-"title": "Scammer Alert Named Cole D'Amato - fake name, KSM Residential Fake website",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yao04r/scammer_alert_named_cole_damato_fake_name_ksm/",
-"t": 1796186782,
-"author": "",
-"lists": [],
-"snippet": "hi everyone! I recently nearly fell for a pretty high level scam but through some research discovered the ruse. There are two fake people on ..."
-},
-{
-"id": "t3_1yaombb",
-"title": "East Harlem safety",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yaombb/east_harlem_safety/",
-"t": 1796186782,
-"author": "",
-"lists": [],
-"snippet": "Hello! I am moving from California and looking at apartments primarily in Harlem. I was wondering specifically what is East Harlem like?"
-},
-{
-"id": "https://www.maxpreps.com/ct/football/game/hand-madison-vs-law-milford/12-6-2026/?c=325752f4-63f8-4c9c-baa4-7d06c843b841",
-"title": "Hand vs Law | Football | 12/06/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ct/football/game/hand-madison-vs-law-milford/12-6-2026/?c=325752f4-63f8-4c9c-baa4-7d06c843b841",
-"t": 1796186468,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Hand (Madison, CT) vs Law (Milford, CT) Playoff Football Game on Sun, 12/06/2026."
 }
 ],
 "checked_week": 800,
-"checked_today": 182
+"checked_today": 186
 }
