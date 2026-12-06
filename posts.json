@@ -1,5 +1,5 @@
 {
-"checked": 1796564725,
+"checked": 1796565625,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2158,7 +2158,7 @@
 },
 {
 "key": "schools",
-"count": 20
+"count": 21
 },
 {
 "key": "commute",
@@ -2186,11 +2186,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ya3g5h",
-"t": 1796139787,
-"topics": []
-},
 {
 "id": "t3_1ya2jju",
 "t": 1796139787,
@@ -6377,6 +6372,13 @@
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
 "t": 1796541205,
 "topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamca0bb49aee",
+"t": 1796552716,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -6414,6 +6416,17 @@
 "snippet": "She needs some work but I love her. I'm getting a new roof as part of closing concessions. It took me years to get here but I finally have my ..."
 },
 {
+"id": "https://www.nfhsnetwork.com/highlights/hltb337fdddff",
+"title": "Team Highlights: Varsity Girls Basketball Madison High School vs. C G Woodson ... - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hltb337fdddff",
+"t": 1796558084,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. C.G. Woodson. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 5, 2026 | 11:45 AM PST | Fairfax, VA. Explore More. Cavaliers Basketball C G ..."
+},
+{
 "id": "https://www.nj.com/highschoolsports/2026/12/returning-super-essex-conference-boys-basketball-steals-leaders-for-2026-27-season.html",
 "title": "Returning Super Essex Conference boys basketball steals leaders for 2026-27 season",
 "sub": "",
@@ -6445,6 +6458,17 @@
 "author": "",
 "lists": [],
 "snippet": "The Ridgewood freshman basketball team has an away conference game @ Sandy Valley (Magnolia, OH) on Saturday, December 12 @ 11:15a."
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamca0bb49aee",
+"title": "Montclair vs Linden - Girls Varsity Basketball 02/03/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamca0bb49aee",
+"t": 1796552716,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs Linden - Girls Varsity Basketball 02/03/2027 | Watch Live & On Demand. Linden High School vs. Montclair High School. Feb 3, 2027 | 4:00 ..."
 },
 {
 "id": "https://betbetter.world/james-madison-dukes-vs-longwood-lancers-prediction-picks-dont-miss-these-odds-3561",
@@ -12957,30 +12981,8 @@
 "author": "",
 "lists": [],
 "snippet": "11 votes, 31 comments. U.S. News ranked 14 NJ cities in its 2026-2027 Best Places to Live. See all 14, plus why Clifton took No. 1 despite a low\u2026"
-},
-{
-"id": "t3_1yblfib",
-"title": "Best Sourdough croissant, Sticky Toffee Pudding and Babka in NYC, Jersey city and Hoboken?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yblfib/best_sourdough_croissant_sticky_toffee_pudding/",
-"t": 1796317496,
-"author": "",
-"lists": [],
-"snippet": "Guys, I want to eat nice desserts, could you let me know where to find good quality desserts especially - Sticky Toffee and Babka and Croissants ..."
-},
-{
-"id": "t3_1ybv4aw",
-"title": "Parking Spot",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ybv4aw/parking_spot/",
-"t": 1796317494,
-"author": "",
-"lists": [],
-"snippet": "Hi I live uptown and am looking for a parking spot to rent. I don't use my car too frequently so I'm opened to a spot with potential limitations."
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 134
 }
