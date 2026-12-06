@@ -1,5 +1,5 @@
 {
-"checked": 1796538545,
+"checked": 1796539451,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2134,11 +2134,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://kewaneevoice.com/kewanee-voice-sports-report-for-nov-30/?print=print",
-"t": 1796116177,
-"topics": []
-},
 {
 "id": "t3_1ya21q3",
 "t": 1796135671,
@@ -6319,9 +6314,25 @@
 "id": "t3_1ydyn6g",
 "t": 1796534894,
 "topics": []
+},
+{
+"id": "t3_1ye2bjx",
+"t": 1796539410,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ye2bjx",
+"title": "Accident Involving Scooter and Bike",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ye2bjx/accident_involving_scooter_and_bike/",
+"t": 1796539410,
+"author": "",
+"lists": [],
+"snippet": "At around 10:40pm, a crash involving a scooter and bicycle occurred on Grand Street near Merseles after one of the riders (possibly the cyclist)\u2026"
+},
 {
 "id": "t3_1ydy4e9",
 "title": "UPS package",
@@ -12910,17 +12921,6 @@
 "author": "",
 "lists": [],
 "snippet": "The St. Peter's Prep varsity basketball team has an away non-conference game @ Montclair (NJ) on Wednesday, December 9 @ 6p."
-},
-{
-"id": "t3_1yblvpc",
-"title": "Looking for my twin here",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yblvpc/looking_for_my_twin_here/",
-"t": 1796292740,
-"author": "",
-"lists": [],
-"snippet": "I'm from Suceava, Romania. I got Don Toliver, J.Cole, and that guy listened to Yukon for 23 times. Also DOC? (Damn)"
 }
 ],
 "checked_week": 800,
