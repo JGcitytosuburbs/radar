@@ -1,5 +1,5 @@
 {
-"checked": 1796587354,
+"checked": 1796588261,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2206,7 +2206,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 24
+"count": 25
 },
 {
 "key": "schools",
@@ -2222,7 +2222,7 @@
 },
 {
 "key": "towns",
-"count": 9
+"count": 8
 },
 {
 "key": "coop",
@@ -2238,38 +2238,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9oc23",
-"t": 1796142692,
-"topics": []
-},
-{
-"id": "t3_1y9s24c",
-"t": 1796142692,
-"topics": []
-},
-{
-"id": "t3_1y9knob",
-"t": 1796143583,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1y9mc2n",
-"t": 1796143583,
-"topics": []
-},
-{
-"id": "t3_1ya5ghw",
-"t": 1796143583,
-"topics": []
-},
-{
-"id": "t3_1y9e0q5",
-"t": 1796143585,
-"topics": []
-},
 {
 "id": "t3_1y9hvu6",
 "t": 1796143585,
@@ -6425,9 +6393,107 @@
 "id": "t3_1yei9tg",
 "t": 1796587310,
 "topics": []
+},
+{
+"id": "t3_1yeg6ch",
+"t": 1796588217,
+"topics": []
+},
+{
+"id": "t3_1yeimqe",
+"t": 1796588217,
+"topics": []
+},
+{
+"id": "t3_1yei90e",
+"t": 1796588217,
+"topics": []
+},
+{
+"id": "t3_1yegfw4",
+"t": 1796588223,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yehy8v",
+"t": 1796588223,
+"topics": []
+},
+{
+"id": "https://www.reddit.com/r/NYCapartments/best/?after=dDNfMXllZ2Zkdw%3D%3D&sort=best&t=DAY",
+"t": 1796588223,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yegfw4",
+"title": "Looking for a sublease budget of 1600",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yegfw4/looking_for_a_sublease_budget_of_1600/",
+"t": 1796588223,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm at 25F paralegal and grad student! Looking for a room with a budget of 1600. I'm open to any neighborhood as long as there's a decent ..."
+},
+{
+"id": "t3_1yehy8v",
+"title": "ISO Brooklyn Heights / Cobble Hill <$4000",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yehy8v/iso_brooklyn_heights_cobble_hill_4000/",
+"t": 1796588223,
+"author": "",
+"lists": [],
+"snippet": "Moving to live near family to help with childcare, and cement my position as favorite aunt! Great references and income, willing to pay broker ..."
+},
+{
+"id": "https://www.reddit.com/r/NYCapartments/best/?after=dDNfMXllZ2Zkdw%3D%3D&sort=best&t=DAY",
+"title": "r/NYCapartments",
+"sub": "",
+"where": "reddit.com",
+"url": "https://www.reddit.com/r/NYCapartments/best/?after=dDNfMXllZ2Zkdw%3D%3D&sort=best&t=DAY",
+"t": 1796588223,
+"author": "",
+"lists": [],
+"snippet": "r/NYCapartments: All things NYC (and surrounding areas) Housing and Real Estate Related!"
+},
+{
+"id": "t3_1yeg6ch",
+"title": "Need a referral for 351 Marin",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yeg6ch/need_a_referral_for_351_marin/",
+"t": 1796588217,
+"author": "",
+"lists": [],
+"snippet": "If you live in any of the Northern Chapter Company apartments: 18 Park, 225 Grand, 235 Grand, 351 Marin, 485 Marin, Grove Pointe, Journal Squared\u2026"
+},
+{
+"id": "t3_1yeimqe",
+"title": "Classic Holiday Film Trivia at Bergen Hall!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yeimqe/classic_holiday_film_trivia_at_bergen_hall/",
+"t": 1796588217,
+"author": "",
+"lists": [],
+"snippet": "This month our trivia theme is Classic Holiday Films! Questions will span decades of classic festive film history. Home Alone, A Christmas Story\u2026"
+},
+{
+"id": "t3_1yei90e",
+"title": "veterinary office",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yei90e/veterinary_office/",
+"t": 1796588217,
+"author": "",
+"lists": [],
+"snippet": "Hello everyone! I'm looking for recommendations for a vet for my cat. I'm willing to travel anywhere in Jersey City or the surrounding areas to ..."
+},
 {
 "id": "t3_1yeihz9",
 "title": "Who's mail room is this",
@@ -12961,74 +13027,8 @@
 "author": "",
 "lists": [],
 "snippet": "I have student loans and a car payment and good credit but I, alone, can't qualify for $250k that I'm asking for. At this point I'm going to keep ..."
-},
-{
-"id": "https://www.on3.com/college/basketball/scoreboard/1937866/",
-"title": "College Basketball - James Madison vs Louisiana - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/basketball/scoreboard/1937866/",
-"t": 1796326408,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs Louisiana."
-},
-{
-"id": "t3_1y9mv0h",
-"title": "Looking to sell distressed hoarder home, as is. Siblings debating best way to go about it.",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1y9mv0h/looking_to_sell_distressed_hoarder_home_as_is/video/",
-"t": 1796326186,
-"author": "",
-"lists": [],
-"snippet": "68 votes, 120 comments. My brother and I need to sell our late family member's home, and we need to do so fairly quickly due to significant ..."
-},
-{
-"id": "t3_1yc0vho",
-"title": "Prime Greenpoint 1bdrm, with a private yard sublet",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yc0vho/prime_greenpoint_1bdrm_with_a_private_yard_sublet/",
-"t": 1796326184,
-"author": "",
-"lists": [],
-"snippet": "Hi! My one-bedroom apartment in prime Greenpoint is available to sublet again starting January 15 through at least July, with some flexibility on ..."
-},
-{
-"id": "t3_1yc1jkc",
-"title": "Lease is up at the end of January. Should I wait for my landlord to reach out?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yc1jkc/lease_is_up_at_the_end_of_january_should_i_wait/",
-"t": 1796326184,
-"author": "",
-"lists": [],
-"snippet": "I'm a timid jerk, and I've never met my landlord and I've heard he's a real piece of work. Should reach out to him and get the ball rolling or ..."
-},
-{
-"id": "t3_1yc17vf",
-"title": "11.5k apartment wasn't properly cleaned and has roaches at move-in. How would you handle this?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yc17vf/115k_apartment_wasnt_properly_cleaned_and_has/video/",
-"t": 1796326184,
-"author": "",
-"lists": [],
-"snippet": "69 votes, 67 comments. My lease started December 1. It's now December 3, and the promised professional deep cleaning still hasn't been completed."
-},
-{
-"id": "t3_1yc0xug",
-"title": "Live music in JC?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yc0xug/live_music_in_jc/",
-"t": 1796326177,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm looking for bars in Downtown JC that have live music. Which places do you recommend, and what days of the week do they usually have it?\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 127
+"checked_today": 133
 }
