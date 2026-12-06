@@ -1,8 +1,21 @@
 {
-"checked": 1796567426,
+"checked": 1796568331,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yduzvx",
+"title": "Looking for a furnished room to rent during the week",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yduzvx/looking_for_a_furnished_room_to_rent_during_the/",
+"t": 1796568281,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hey everyone, I'm a 46-year-old male from Rhode Island who recently accepted an engineering position with Amtrak based out of Penn Station in NYC\u2026"
+},
 {
 "id": "t3_1ye0eyh",
 "title": "where to live 28yo social",
@@ -2162,7 +2175,7 @@
 },
 {
 "key": "commute",
-"count": 18
+"count": 19
 },
 {
 "key": "family",
@@ -2186,16 +2199,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ya48tu",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1y9jjjz",
-"t": 1796139793,
-"topics": []
-},
 {
 "id": "t3_1y9scbe",
 "t": 1796139793,
@@ -6377,9 +6380,32 @@
 "id": "t3_1ye8qza",
 "t": 1796567390,
 "topics": []
+},
+{
+"id": "t3_1yduzvx",
+"t": 1796568281,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ydqax9",
+"t": 1796568281,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydqax9",
+"title": "Room for rent - Weehawken Township - W/D & off street parking",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ydqax9/room_for_rent_weehawken_township_wd_off_street/",
+"t": 1796568281,
+"author": "",
+"lists": [],
+"snippet": "Hello! Im going to be renting out a room in Weehawken Township 07086 starting December. Its a 3rd floor, 3 bedroom 1 bathroom large apartment ..."
+},
 {
 "id": "t3_1ye8qza",
 "title": "Room wanted, 1200, femmes/thems preferred",
@@ -12968,19 +12994,8 @@
 "author": "",
 "lists": [],
 "snippet": "Beautiful, light-filled one-bedroom, one-bathroom apartment in the heart of Clinton Hill, Brooklyn off Vanderbilt Ave and Fulton st. With abundant ..."
-},
-{
-"id": "t3_1ybug4e",
-"title": "1 Bed / 1 Bath, Rent Stabilized Apt in Clinton Hill (Modern Build)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybug4e/1_bed_1_bath_rent_stabilized_apt_in_clinton_hill/",
-"t": 1796317502,
-"author": "",
-"lists": [],
-"snippet": "Disclaimer: if you are interested please message via the Leasebreak link) Bright & Spacious 1BR in Clinton Hill | Pet-Friendly, In-Unit Laundry &\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 139
 }
