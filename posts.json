@@ -1,5 +1,5 @@
 {
-"checked": 1796516006,
+"checked": 1796516909,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2095,12 +2095,12 @@
 "count": 22
 },
 {
-"key": "commute",
+"key": "family",
 "count": 16
 },
 {
-"key": "family",
-"count": 15
+"key": "commute",
+"count": 16
 },
 {
 "key": "towns",
@@ -2120,31 +2120,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9vx8h",
-"t": 1796124316,
-"topics": []
-},
-{
-"id": "t3_1y8rnyw",
-"t": 1796124316,
-"topics": []
-},
-{
-"id": "t3_1y928r4",
-"t": 1796124316,
-"topics": []
-},
-{
-"id": "t3_1y8y0pz",
-"t": 1796124316,
-"topics": []
-},
-{
-"id": "t3_1y8juqk",
-"t": 1796124316,
-"topics": []
-},
 {
 "id": "t3_1y8leyj",
 "t": 1796124316,
@@ -6310,9 +6285,91 @@
 "id": "t3_1ydtdzv",
 "t": 1796515962,
 "topics": []
+},
+{
+"id": "t3_1ydu622",
+"t": 1796516867,
+"topics": []
+},
+{
+"id": "t3_1ydtb61",
+"t": 1796516867,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ydvam5",
+"t": 1796516867,
+"topics": []
+},
+{
+"id": "t3_1yduuzz",
+"t": 1796516867,
+"topics": []
+},
+{
+"id": "t3_1ydsiiy",
+"t": 1796516867,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydu622",
+"title": "Look up (top right)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydu622/look_up_top_right/",
+"t": 1796516867,
+"author": "",
+"lists": [],
+"snippet": "JCFD rescued all the men onboard that scaffolding. Good work by all. Novel-Reaction2939. \u2022. in 23h. Profile Badge for the Achievement Top 1% ..."
+},
+{
+"id": "t3_1ydtb61",
+"title": "Cangianos",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydtb61/cangianos/",
+"t": 1796516867,
+"author": "",
+"lists": [],
+"snippet": "Yup, and I sit here cheeks aflexin giving birth to a baby Texan. jerseyguy02. OP \u2022. in 23h. You serious? I didn't eat much of it."
+},
+{
+"id": "t3_1ydvam5",
+"title": "Two NJ college students built an app to help friends actually make plans",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydvam5/two_nj_college_students_built_an_app_to_help/",
+"t": 1796516867,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! My friend and I are two college students from North Jersey who just launched an app called Move. We got tired of plans dying in the\u2026"
+},
+{
+"id": "t3_1yduuzz",
+"title": "Consumption Lounge at Xena?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yduuzz/consumption_lounge_at_xena/",
+"t": 1796516867,
+"author": "",
+"lists": [],
+"snippet": "Anyone have any experience with their consumption lounge? Not sure if it's a good place to go solo or if I should find some folks to go with."
+},
+{
+"id": "t3_1ydsiiy",
+"title": "If you see ice",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydsiiy/if_you_see_ice/",
+"t": 1796516867,
+"author": "",
+"lists": [],
+"snippet": "Thank you. Be prepared for ppl with chronic CTE levels of empathy to tell you they voted for this."
+},
 {
 "id": "t3_1ydsw77",
 "title": "Moonlight Spa",
@@ -6345,6 +6402,17 @@
 "author": "",
 "lists": [],
 "snippet": "mo beautiful 680sft 1 bedroom apartment on quiet tree lined street Hamilton Heights a few blocks from the 145 ABCD and 1 train stations. This\u2026"
+},
+{
+"id": "https://www.dallasnews.com/high-school-sports/football/boxscore/2026/172683/spring-westfield-vs-north-crowley/",
+"title": "Spring Westfield 14, North Crowley 34 - Football Box Score | Dallas News",
+"sub": "",
+"where": "dallasnews.com",
+"url": "https://www.dallasnews.com/high-school-sports/football/boxscore/2026/172683/spring-westfield-vs-north-crowley/",
+"t": 1796513184,
+"author": "",
+"lists": [],
+"snippet": "Stats, Spring Westfield, North Crowley. 1st Downs, 10, 22. Total Yards, 147, 496. Passing, 58, 146. Completion Attempts, 5-21, 10-16."
 },
 {
 "id": "t3_1ydt8db",
@@ -6543,6 +6611,17 @@
 "author": "",
 "lists": [],
 "snippet": "24 votes, 42 comments. My GF is looking for a dentist who is gentle/has gentle hygienists in the North Jersey/Passaic County area."
+},
+{
+"id": "https://www.si.com/high-school/stats/virginia/football/games/7181524-madison-vs-south-county",
+"title": "Madison vs South County Football - Dec 12, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/virginia/football/games/7181524-madison-vs-south-county",
+"t": 1796509492,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs South County Virginia game on Dec 12, 2026."
 },
 {
 "id": "t3_1ydo4qj",
@@ -12835,85 +12914,8 @@
 "author": "",
 "lists": [],
 "snippet": "Can anyone share their experiences with the Bergen Lafayette Montessori School, Pee Wee Prep and/or World of Wonder? All the reviews for BLMS ..."
-},
-{
-"id": "https://www.nfhsnetwork.com/events/madison-high-school-san-diego-ca/gamf74fcc23eb",
-"title": "Madison vs Canyon Hills - Girls Varsity Soccer 12/02/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/madison-high-school-san-diego-ca/gamf74fcc23eb",
-"t": 1796275534,
-"author": "",
-"lists": [],
-"snippet": "Watch the Madison vs Canyon Hills - Girls Varsity Soccer 12/02/2026 live and on demand online on the NFHS Network."
-},
-{
-"id": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac",
-"title": "Men's college basketball picks today: Thursday's best bets highlight Grambling State vs ... - Dimers",
-"sub": "",
-"where": "dimers.com",
-"url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac",
-"t": 1796274677,
-"author": "",
-"lists": [],
-"snippet": "Our model has uncovered value on James Madison vs. Elon Under 146.5 points at +104. A 54.8% probability produces a 5.8% edge, making this a strong ..."
-},
-{
-"id": "t3_1ybjh9e",
-"title": "24F, $175k salary, moving to NYC. Where should I live??",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybjh9e/24f_175k_salary_moving_to_nyc_where_should_i_live/",
-"t": 1796273749,
-"author": "",
-"lists": [],
-"snippet": "I've only been to NYC once (super unfamiliar with it) && most importantly, I will be working hybrid near Madison Square Garden. I'm starting to ..."
-},
-{
-"id": "t3_1ybinow",
-"title": "1 Bed 1 Bath Apartment - Sublet, West Village, $5,250/mo",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybinow/1_bed_1_bath_apartment_sublet_west_village_5250mo/",
-"t": 1796273749,
-"author": "",
-"lists": [],
-"snippet": "Hi all! I'm subletting my sweet 1 bedroom in West Village, on Bleecker St and Cornelia, for Dec/Jan/Feb (dates are flexible)."
-},
-{
-"id": "t3_1ybhzu0",
-"title": "1085 Willoughby Avenue Brooklyn apts",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybhzu0/1085_willoughby_avenue_brooklyn_apts/",
-"t": 1796273749,
-"author": "",
-"lists": [],
-"snippet": "Yeah.. sick lofts. BUT, after 1 year of living there, wished I could have broken the lease. I should have known as I looked up the building on ..."
-},
-{
-"id": "t3_1yakew2",
-"title": "Thurs 12/3 - Town Hall on ICE, Rights, Resources (In person & on Zoom)",
-"sub": "Maplewood",
-"where": "r/Maplewood",
-"url": "https://www.reddit.com/r/Maplewood/comments/1yakew2/thurs_123_town_hall_on_ice_rights_resources_in/",
-"t": 1796268304,
-"author": "",
-"lists": [],
-"snippet": "https://www.instagram.com/p/DgJA2vllLUp/ Virtual Zoom link on acct Instagram Additional info https://www.instagram.com/soma_action."
-},
-{
-"id": "t3_1ybf7x8",
-"title": "Tempted to buy a flip but not sure of risk",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ybf7x8/tempted_to_buy_a_flip_but_not_sure_of_risk/",
-"t": 1796268302,
-"author": "",
-"lists": [],
-"snippet": "Title says most of it. I want to buy a house that was flipped. I personally know the agent who is listing the house and she said they did a great ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 142
 }
