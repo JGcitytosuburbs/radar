@@ -1,5 +1,5 @@
 {
-"checked": 1796544865,
+"checked": 1796545765,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2123,11 +2123,11 @@
 },
 {
 "key": "commute",
-"count": 17
+"count": 18
 },
 {
 "key": "family",
-"count": 15
+"count": 16
 },
 {
 "key": "towns",
@@ -2147,21 +2147,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9rgvb",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y9cy11",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y8u2h3",
-"t": 1796137974,
-"topics": []
-},
 {
 "id": "t3_1y9c356",
 "t": 1796137974,
@@ -6328,9 +6313,61 @@
 "id": "t3_1ye3qss",
 "t": 1796543924,
 "topics": []
+},
+{
+"id": "t3_1ye1cxn",
+"t": 1796545721,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ye2cmz",
+"t": 1796545721,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ye06r3",
+"t": 1796545721,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ye1cxn",
+"title": "hoboken fox",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ye1cxn/hoboken_fox/",
+"t": 1796545721,
+"author": "",
+"lists": [],
+"snippet": "This video cannot be played. ... A fox walks along a sidewalk at night. saw the baby today so cute omg."
+},
+{
+"id": "t3_1ye2cmz",
+"title": "path",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ye2cmz/path/",
+"t": 1796545721,
+"author": "",
+"lists": [],
+"snippet": "What was going on with the path train tonight? I tried to take two trains and they both were packed. Port authority was also a mess."
+},
+{
+"id": "t3_1ye06r3",
+"title": "Giving Trees Nearby",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ye06r3/giving_trees_nearby/",
+"t": 1796545721,
+"author": "",
+"lists": [],
+"snippet": "Anyone know of any Giving Trees in town? Also called Angel Trees per my wife? Thank you!"
+},
 {
 "id": "t3_1ye3qss",
 "title": "Large Room Available December 7Th Move in Ready!",
@@ -12897,41 +12934,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hi, so the previous tenant stopped by for mail and warned me that there were leaks from upstairs when they ran their AC in the summer and he ..."
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/game/madison-vs-orange-pepper-pike/jv/12-9-2026/?c=9ad972e7-7c88-4c7a-978c-8868c25adbb4",
-"title": "Madison vs Orange | Basketball | 12/09/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/oh/basketball/game/madison-vs-orange-pepper-pike/jv/12-9-2026/?c=9ad972e7-7c88-4c7a-978c-8868c25adbb4",
-"t": 1796305651,
-"author": "",
-"lists": [],
-"snippet": "The Madison JV basketball team has an away non-conference game @ Orange (Pepper Pike, OH) on Wednesday, December 9 @ 5:30p."
-},
-{
-"id": "https://www.bleachernation.com/picks/2026/12/03/james-madison-vs-elon-prediction-picks-and-betting-odds-thursday-december-3-2026/",
-"title": "James Madison vs. Elon Prediction: Picks and Betting Odds \u2013 Thursday, December 3, 2026",
-"sub": "",
-"where": "bleachernation.com",
-"url": "https://www.bleachernation.com/picks/2026/12/03/james-madison-vs-elon-prediction-picks-and-betting-odds-thursday-december-3-2026/",
-"t": 1796304998,
-"author": "",
-"lists": [],
-"snippet": "The contest airs at 7 p.m. ET on FloCollege. The matchup has an over/under of 148.5 points. James Madison vs. Elon Odds. James Madison ..."
-},
-{
-"id": "t3_1ybl041",
-"title": "Found someone's ID and belonging near Exchange Place \u2013 trying to return them",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybl041/found_someones_id_and_belonging_near_exchange/",
-"t": 1796304481,
-"author": "",
-"lists": [],
-"snippet": "16 votes, 14 comments. Hi everyone, I found a girl's ID named \u201cKah W\u201d last name L. on the street in Exchange Place today."
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 138
 }
