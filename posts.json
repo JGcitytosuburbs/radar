@@ -1,8 +1,47 @@
 {
-"checked": 1796556599,
+"checked": 1796557498,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ye0eyh",
+"title": "where to live 28yo social",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ye0eyh/where_to_live_28yo_social/",
+"t": 1796557458,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "30yo F Wna live in a social place where I'm living with people around my age. Feel comfortable being social. I'm in PE, want to be around ..."
+},
+{
+"id": "t3_1ye3bb6",
+"title": "amenitized buildings for 28yo f",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ye3bb6/amenitized_buildings_for_28yo_f/",
+"t": 1796557458,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "Hi what manhattan buildings are good (WITHIN THE ISLAND NOT BROOKYLN OR LIC) with amenities but on the affordable side?"
+},
+{
+"id": "t3_1ye5h0s",
+"title": "Moving soon!",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ye5h0s/moving_soon/",
+"t": 1796557458,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "Tips for looking into moving to NYC? I am freshly post grad and looking for all the tips and tricks :) Not too picky about location, ..."
+},
 {
 "id": "t3_1ye0234",
 "title": "Looking for 4 bedroom apartment starting January",
@@ -107,7 +146,7 @@
 "lists": [
 "nj"
 ],
-"snippet": "Also heard from family most apartments in NJ don't allow dogs? I have a 55lb pup and we are a package deal. Is this pretty standard for renting? Any ..."
+"snippet": "Hello! I'm looking to move back to NJ. My family and I moved out west over 20 years ago and I have wanted to move back east for a several years ..."
 },
 {
 "id": "t3_1yd6kha",
@@ -2115,7 +2154,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 24
+"count": 25
 },
 {
 "key": "schools",
@@ -2131,7 +2170,7 @@
 },
 {
 "key": "towns",
-"count": 9
+"count": 10
 },
 {
 "key": "coop",
@@ -2147,26 +2186,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y8gqqz",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y9er9g",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y9spob",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y99ply",
-"t": 1796137974,
-"topics": []
-},
 {
 "id": "t3_1y8mqha",
 "t": 1796137974,
@@ -6332,9 +6351,44 @@
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamb70ab52750?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPG-06-10aaa3b%2CMPG-06-10aaa3b",
 "t": 1796526383,
 "topics": []
+},
+{
+"id": "t3_1ye0eyh",
+"t": 1796557458,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1ye3bb6",
+"t": 1796557458,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ye2tiq",
+"t": 1796557458,
+"topics": []
+},
+{
+"id": "t3_1ye5h0s",
+"t": 1796557458,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ye2tiq",
+"title": "The Atelier NYC",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ye2tiq/the_atelier_nyc/",
+"t": 1796557458,
+"author": "",
+"lists": [],
+"snippet": "Hey friends 28yo f Lil bit into tennis, not amazing, but want a place with a court Want something modern with floor-to-ceiling height windows ..."
+},
 {
 "id": "t3_1ye5ck1",
 "title": "Looking for a studio in February 2027",
@@ -12923,19 +12977,8 @@
 "author": "",
 "lists": [],
 "snippet": "Published: Dec. 03, 2026, 10:34 a.m.. Boys Ice Hockey: Montclair vs. Montclair Kimberley, January 8, 2025 Kyle Parma (11) of Montclair takes a shot ..."
-},
-{
-"id": "https://www.mymoinfo.com/thursday-sports-preview-12-3-26/",
-"title": "Thursday Sports Preview - 12/3/26 - My Mo Info",
-"sub": "",
-"where": "mymoinfo.com",
-"url": "https://www.mymoinfo.com/thursday-sports-preview-12-3-26/",
-"t": 1796311570,
-"author": "",
-"lists": [],
-"snippet": "==BOYS BASKETBALL== -DUKE HERBERT TOURNAMENT- CENTRAL VS CRYSTAL CITY SAXONY LUTHERAN VS ST. VINCENT. -FARMINGTON INVITATIONAL- ROCKWOOD SUMMIT VS ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 130
+"checked_today": 133
 }
