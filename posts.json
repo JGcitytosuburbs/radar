@@ -1,5 +1,5 @@
 {
-"checked": 1796590966,
+"checked": 1796591869,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2210,7 +2210,7 @@
 },
 {
 "key": "schools",
-"count": 20
+"count": 23
 },
 {
 "key": "commute",
@@ -2238,36 +2238,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9mzlj",
-"t": 1796143585,
-"topics": []
-},
-{
-"id": "t3_1y9pe4r",
-"t": 1796143585,
-"topics": []
-},
-{
-"id": "t3_1y9p4bo",
-"t": 1796143585,
-"topics": []
-},
-{
-"id": "t3_1y9amsw",
-"t": 1796143585,
-"topics": []
-},
-{
-"id": "t3_1y9q3rn",
-"t": 1796143585,
-"topics": []
-},
-{
-"id": "t3_1y9g3f4",
-"t": 1796143585,
-"topics": []
-},
 {
 "id": "t3_1y9phn0",
 "t": 1796143585,
@@ -6427,9 +6397,89 @@
 "topics": [
 "taxes"
 ]
+},
+{
+"id": "t3_1yehtbn",
+"t": 1796591827,
+"topics": []
+},
+{
+"id": "t3_1yeexpd",
+"t": 1796591827,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yegd12",
+"t": 1796591827,
+"topics": []
+},
+{
+"id": "t3_1yefypr",
+"t": 1796591827,
+"topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/girls-wrestling/games/6948892-montclair-vs-tba",
+"t": 1796585679,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gambea24537c4",
+"t": 1796544984,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yehtbn",
+"title": "Fixed it",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yehtbn/fixed_it/",
+"t": 1796591827,
+"author": "",
+"lists": [],
+"snippet": "Calling this part of Brooklyn as gentrified but not mentioning that in JC is wild tbh."
+},
+{
+"id": "t3_1yeexpd",
+"title": "anyone hiring around newport?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yeexpd/anyone_hiring_around_newport/",
+"t": 1796591827,
+"author": "",
+"lists": [],
+"snippet": "hii, i just moved to jc. i'm a 25F on a career break (attending grad school next year) and i live in newport. i've worked in corporate tech (EV\u2026"
+},
+{
+"id": "t3_1yegd12",
+"title": "Another week of strange personnel headlines in City Hall. Does the city council have interest ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yegd12/another_week_of_strange_personnel_headlines_in/",
+"t": 1796591827,
+"author": "",
+"lists": [],
+"snippet": "Purely in regard to staffing churn and media leaks, the Solomon admin reminds me of the first Trump admin in 2017 and 2018. They both brought in a ..."
+},
+{
+"id": "t3_1yefypr",
+"title": "r/jerseycity on Reddit: Urge Governor Sherrell to reject New Jersey Senate Bill S4497 which ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yefypr/urge_governor_sherrell_to_reject_new_jersey/",
+"t": 1796591827,
+"author": "",
+"lists": [],
+"snippet": "There should absolutely be these basic safety checks as well as a check for modified emissions/exhaust systems."
+},
 {
 "id": "t3_1yeikpm",
 "title": "Buying near a light industrial zone?",
@@ -6572,6 +6622,17 @@
 "author": "",
 "lists": [],
 "snippet": "Our cat has no medical history; however, we moved here from South Jersey and can't seem to find any good recommendations on Google or Yelp for a ..."
+},
+{
+"id": "https://www.si.com/high-school/stats/girls-wrestling/games/6948892-montclair-vs-tba",
+"title": "Montclair vs TBA Girls Wrestling - Jan 2, 2027 - High School On SI - Sports Illustrated",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/girls-wrestling/games/6948892-montclair-vs-tba",
+"t": 1796585679,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Montclair vs TBA California game on Jan 2, 2027."
 },
 {
 "id": "t3_1yegfdw",
@@ -6959,6 +7020,17 @@
 "snippet": "We had a well water sample taken as part of our VA loan recently. It came back positive for total coliform but nothing else."
 },
 {
+"id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-va/game8cff196ea",
+"title": "Chatham vs Liberty - Boys Varsity Football 09/17/2027 | Live & On Demand - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-va/game8cff196ea",
+"t": 1796568920,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs Liberty - Boys Varsity Football 09/17/2027 | Watch Live & On Demand. Liberty High School vs. Chatham High School. Sep 17, 2027 | 4:00 PM ..."
+},
+{
 "id": "t3_1ydqax9",
 "title": "Room for rent - Weehawken Township - W/D & off street parking",
 "sub": "MovingtoNewJersey",
@@ -7276,6 +7348,17 @@
 "author": "",
 "lists": [],
 "snippet": "Anyone know of any Giving Trees in town? Also called Angel Trees per my wife? Thank you!"
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gambea24537c4",
+"title": "Montclair vs MKA - Girls Junior Varsity Basketball 02/16/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gambea24537c4",
+"t": 1796544984,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs MKA - Girls Junior Varsity Basketball 02/16/2027 | Watch Live & On Demand. Away vs. Montclair High School. Feb 16, 2027 | 2:30 PM PST ..."
 },
 {
 "id": "https://www.flohockey.tv/leagues/10826758-greater-ontario-hockey-league-gohl/videos?playing=16355718&nav_id=480",
@@ -12952,85 +13035,8 @@
 "author": "",
 "lists": [],
 "snippet": "Yesterday we went into contract which the seller negotiated a 19 day close that we agreed to. The inspection decision deadline is this Tuesday so ..."
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/morristown-vs-north-hunterdon-annandale/jv/12-7-2026/?c=cba46bf4-9032-4b6a-a2db-03c2e02959f3",
-"title": "Morristown vs North Hunterdon | Basketball | 12/07/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/morristown-vs-north-hunterdon-annandale/jv/12-7-2026/?c=cba46bf4-9032-4b6a-a2db-03c2e02959f3",
-"t": 1796329292,
-"author": "",
-"lists": [],
-"snippet": "The Morristown JV basketball team has an away non-conference game @ North Hunterdon (Annandale, NJ) on Monday, December 7 @ 5:15p."
-},
-{
-"id": "https://sports.betmgm.com/en/blog/ncaab/james-madison-elon-prediction-odds-picks-dec-3-college-basketball-jaa/",
-"title": "James Madison vs Elon Prediction, Odds & Best Bets Today - NCAAB, Dec. 3 - BetMGM",
-"sub": "",
-"where": "sports.betmgm.com",
-"url": "https://sports.betmgm.com/en/blog/ncaab/james-madison-elon-prediction-odds-picks-dec-3-college-basketball-jaa/",
-"t": 1796328074,
-"author": "",
-"lists": [],
-"snippet": "James Madison is the betting favorite in this game, with the spread sitting at -2.5 (-115). The James Madison vs. Elon Over/Under is 148.5 total ..."
-},
-{
-"id": "t3_1yc1g7l",
-"title": "Edison Museum Curator Gives Talk on Inventor's Contribution to Railroad Industry",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc1g7l/edison_museum_curator_gives_talk_on_inventors/",
-"t": 1796327977,
-"author": "",
-"lists": [],
-"snippet": "David Vago gave a presentation at the October meeting of the Tri-State Railway Historical Society called \u201cThomas Edison and the Railroads\u201d where ..."
-},
-{
-"id": "t3_1yc0vqv",
-"title": "Adoption Success",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc0vqv/adoption_success/",
-"t": 1796327977,
-"author": "",
-"lists": [],
-"snippet": "I posted about my foster kittens being at at a Pet Smart adoption event last weekend and I'm happy to report that it was a complete success."
-},
-{
-"id": "t3_1yc1bsp",
-"title": "Three neighbors of a sprawling data center in Vineland have sued Microsoft and the site's ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc1bsp/three_neighbors_of_a_sprawling_data_center_in/",
-"t": 1796327977,
-"author": "",
-"lists": [],
-"snippet": "86 votes, 10 comments. Three homeowners say generators at the DataOne data center in Vineland pollute the air and are as noisy as jet engines."
-},
-{
-"id": "t3_1yc2clv",
-"title": "A PDQ building reused by Dave's Hot Chicken - Winslow Township, New Jersey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc2clv/a_pdq_building_reused_by_daves_hot_chicken/",
-"t": 1796327977,
-"author": "",
-"lists": [],
-"snippet": "PDQ was good. Dave's is good. Who gives a shit?"
-},
-{
-"id": "t3_1yc2up0",
-"title": "Does anyone else have packages stuck at the USPS Trenton Distribution Center?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc2up0/does_anyone_else_have_packages_stuck_at_the_usps/",
-"t": 1796327977,
-"author": "",
-"lists": [],
-"snippet": "It's actually located in Hamilton. I have had a package stuck there for over a week now. The post office that is attached does not have any\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 142
 }
