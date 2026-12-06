@@ -1,8 +1,21 @@
 {
-"checked": 1796598184,
+"checked": 1796599090,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yeizeh",
+"title": "Looking for reviews of Cliff Lofts from the residents or former residents",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yeizeh/looking_for_reviews_of_cliff_lofts_from_the/",
+"t": 1796599045,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "My partner and I are looking for an apartment in the area and we quite liked Cliff Lofts. What gives me a pause is that the leasing manager has ..."
+},
 {
 "id": "t3_1yeisi9",
 "title": "How much should I be spending on rent?",
@@ -2219,19 +2232,19 @@
 "topics": [
 {
 "key": "afford",
-"count": 25
+"count": 24
 },
 {
 "key": "schools",
-"count": 23
+"count": 22
 },
 {
 "key": "commute",
-"count": 18
+"count": 19
 },
 {
 "key": "family",
-"count": 17
+"count": 18
 },
 {
 "key": "towns",
@@ -2251,40 +2264,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9dlfc",
-"t": 1796145408,
-"topics": []
-},
-{
-"id": "t3_1y9hoqu",
-"t": 1796145408,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y9uqan",
-"t": 1796146292,
-"topics": []
-},
-{
-"id": "t3_1ya6yk8",
-"t": 1796146292,
-"topics": []
-},
-{
-"id": "t3_1ya703k",
-"t": 1796146292,
-"topics": []
-},
-{
-"id": "t3_1ya38z2",
-"t": 1796147237,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1ya7zyw",
 "t": 1796148103,
@@ -6448,9 +6427,98 @@
 "id": "t3_1ydws9v",
 "t": 1796519942,
 "topics": []
+},
+{
+"id": "t3_1yeizeh",
+"t": 1796599045,
+"topics": []
+},
+{
+"id": "t3_1yellxg",
+"t": 1796599045,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yemaj5",
+"t": 1796599052,
+"topics": []
+},
+{
+"id": "t3_1yemph3",
+"t": 1796599052,
+"topics": []
+},
+{
+"id": "t3_1yejh7g",
+"t": 1796599052,
+"topics": []
+},
+{
+"id": "t3_1yejymb",
+"t": 1796599052,
+"topics": [
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yemaj5",
+"title": "Looking for Lease Takeover",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yemaj5/looking_for_lease_takeover/",
+"t": 1796599052,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking for a lease takeover in The Max (606 w 57th). Either a studio or with roommates is fine, but looking for a quiet and clean place ..."
+},
+{
+"id": "t3_1yemph3",
+"title": "[ROOM AVAILABLE] Roosevelt Island 3BR/1.5BA \u2013 $1600/mo + utils \u2013 Priv. Room, Move-in ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yemph3/room_available_roosevelt_island_3br15ba_1600mo/",
+"t": 1796599052,
+"author": "",
+"lists": [],
+"snippet": "Hey Reddit! My name is Ryan, and my roommate Shun and I are looking for a third roommate for our 3-bed, 1.5-bath apartment on Roosevelt Island."
+},
+{
+"id": "t3_1yejh7g",
+"title": "3 Bed, 3 Bath in the Financial District",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yejh7g/3_bed_3_bath_in_the_financial_district/",
+"t": 1796599052,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, Here is a lease takeover in FiDi. It is $9595 gross and $7539 net effective (1.5 months free on the remaining 7 months)\u2026"
+},
+{
+"id": "t3_1yejymb",
+"title": "Lease takeover: Spacious 2BR/1BA in Harlem, steps from Central Park | beginning Dec 31st",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yejymb/lease_takeover_spacious_2br1ba_in_harlem_steps/",
+"t": 1796599052,
+"author": "",
+"lists": [],
+"snippet": "We are looking for someone to take over our spacious 2 BR apartment on the corner of Central Park. We are moving out due to life changes (baby on ..."
+},
+{
+"id": "t3_1yellxg",
+"title": "The fact there's no pedestrian bridge between Jersey City and lower Manhattan has to be ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yellxg/the_fact_theres_no_pedestrian_bridge_between/",
+"t": 1796599045,
+"author": "",
+"lists": [],
+"snippet": "I would support something like the Greenwich Foot Tunnel in London - would take pressure off the PATH. The problem is no one would pay for it and it'd ..."
+},
 {
 "id": "t3_1yekuwa",
 "title": "Bought my own place 110k dollars Norway, Arendal",
@@ -6538,6 +6606,17 @@
 "author": "",
 "lists": [],
 "snippet": "Hi all Im looking to buy in chch upto 510k. Requirements : 2-3 bedroom bit of outdoor space single story no townhouses."
+},
+{
+"id": "https://www.foxsports.com/college-football/fenway-bowl-james-madison-dukes-vs-pittsburgh-panthers-dec-26-2026-game-boxscore-44515",
+"title": "James Madison vs. Pittsburgh - Live Score - December 26, 2026 | FOX Sports",
+"sub": "",
+"where": "foxsports.com",
+"url": "https://www.foxsports.com/college-football/fenway-bowl-james-madison-dukes-vs-pittsburgh-panthers-dec-26-2026-game-boxscore-44515",
+"t": 1796593168,
+"author": "",
+"lists": [],
+"snippet": "Live score and updates for James Madison vs. Pittsburgh on December 26, 2026."
 },
 {
 "id": "t3_1ydzq75",
@@ -12984,74 +13063,8 @@
 "author": "",
 "lists": [],
 "snippet": "Christian Academy of Madison vs. Columbus Christian School. FINAL. Dec 3, 2026 | 2:30 PM PST Columbus, IN. Explore More. Crusaders Basketball ..."
-},
-{
-"id": "https://www.primevideo.com/detail/0ID8L63ZXMH6A7G2IS03ABALP8?tr=mp&jic=8%7CEgNhbGw%3D&ref_=atv_hm_spo_c_10rJPH_2_11",
-"title": "James Madison vs. Elon - Prime Video",
-"sub": "",
-"where": "primevideo.com",
-"url": "https://www.primevideo.com/detail/0ID8L63ZXMH6A7G2IS03ABALP8?tr=mp&jic=8%7CEgNhbGw%3D&ref_=atv_hm_spo_c_10rJPH_2_11",
-"t": 1796339456,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Elon ... NCAA Men's Basketball: Watch the James Madison Dukes vs. the Elon Pheonix live from Elon. 7+."
-},
-{
-"id": "https://www.flohoops.com/live/286329",
-"title": "Middlebury vs Emerson - FloHoops",
-"sub": "",
-"where": "flohoops.com",
-"url": "https://www.flohoops.com/live/286329",
-"t": 1796338846,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Elon Upcoming. James Madison vs ElonDec 3 \u00b7 4:00 PM PSTMen's Basketball \u00b7 TAMIU vs Texas Woman's Upcoming. TAMIU vs Texas Woman'sDec ..."
-},
-{
-"id": "https://www.on3.com/college/football/scoreboard/3789/plays/",
-"title": "College Football Plays - James Madison vs Old Dominion - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/football/scoreboard/3789/plays/",
-"t": 1796337231,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs Old Dominion."
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/6f23a1528e/basketball/video/on-demand",
-"title": "Basketball On Demand Games - Borah High School - Boise, ID - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/6f23a1528e/basketball/video/on-demand",
-"t": 1796335723,
-"author": "",
-"lists": [],
-"snippet": "2026 IDHSAA 6A Girls Basketball Championship - Game #5. Madison vs. Borah. Feb 20, 2026 | 11:00 AM PST. Meridian, ID \u00b7 Varsity Girls Basketball. Borah ..."
-},
-{
-"id": "t3_1yby5ir",
-"title": "Renter Advice",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yby5ir/renter_advice/",
-"t": 1796334635,
-"author": "",
-"lists": [],
-"snippet": "I am renting a single family home with a detached garage. The home is small (1000 sq ft) so we use the garage as storage. We are in coastal\u2026"
-},
-{
-"id": "t3_1yc1u52",
-"title": "In a major dry spell and need advice getting out\u2026",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yc1u52/in_a_major_dry_spell_and_need_advice_getting_out/",
-"t": 1796334635,
-"author": "",
-"lists": [],
-"snippet": "I'm a leasing agent selling apartments. While it's a sales job, I take a very consultant-like approach - I don't consider myself a salesman but\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 134
+"checked_today": 130
 }
