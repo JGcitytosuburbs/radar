@@ -1,5 +1,5 @@
 {
-"checked": 1796594571,
+"checked": 1796595480,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2231,7 +2231,7 @@
 },
 {
 "key": "family",
-"count": 16
+"count": 17
 },
 {
 "key": "towns",
@@ -2251,26 +2251,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9mymx",
-"t": 1796143585,
-"topics": []
-},
-{
-"id": "t3_1ya55n4",
-"t": 1796144490,
-"topics": []
-},
-{
-"id": "t3_1ya4yow",
-"t": 1796144490,
-"topics": []
-},
-{
-"id": "t3_1ya5a5c",
-"t": 1796144490,
-"topics": []
-},
 {
 "id": "t3_1y9ja3d",
 "t": 1796145408,
@@ -6446,9 +6426,75 @@
 "id": "t3_1yeisi9",
 "t": 1796592223,
 "topics": []
+},
+{
+"id": "t3_1yej5c8",
+"t": 1796595436,
+"topics": []
+},
+{
+"id": "t3_1yebw2s",
+"t": 1796595436,
+"topics": []
+},
+{
+"id": "t3_1yeini5",
+"t": 1796595436,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yehbb8",
+"t": 1796595443,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yehbb8",
+"title": "Bedroom Available in East Harlem (Lease Transfer; Lease ends 07/31/2027)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yehbb8/bedroom_available_in_east_harlem_lease_transfer/",
+"t": 1796595443,
+"author": "",
+"lists": [],
+"snippet": "Property Details Bedroom available in a renovated, rent-stabilized 2-bedroom, 1-bathroom apartment at 2205 3rd Ave 6A in East Harlem. Rent is\u2026"
+},
+{
+"id": "t3_1yej5c8",
+"title": "Punching on Newark Ave",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yej5c8/punching_on_newark_ave/",
+"t": 1796595436,
+"author": "",
+"lists": [],
+"snippet": "Just watched a pedestrian get punched on Newark Ave right in front of Dagda. Man walked off but clearly was mentally unwell. I called the police\u2026"
+},
+{
+"id": "t3_1yebw2s",
+"title": "Anyone know why the sculpture near city hall was removed?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yebw2s/anyone_know_why_the_sculpture_near_city_hall_was/",
+"t": 1796595436,
+"author": "",
+"lists": [],
+"snippet": "The Alliance brought in Jakki Godfrey of Boro 6 Art Conservation, a Winterthur/University of Delaware-trained conservator who spent 14 years as an ..."
+},
+{
+"id": "t3_1yeini5",
+"title": "This is why we can't have nice things",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yeini5/this_is_why_we_cant_have_nice_things/",
+"t": 1796595436,
+"author": "",
+"lists": [],
+"snippet": "Thanks to this group my Christmas decorations are trashed. This kid ripped it off and threw it down the street. There's another one missing."
+},
 {
 "id": "t3_1yeje3p",
 "title": "How low is too low for an offer?",
@@ -7218,6 +7264,17 @@
 "author": "",
 "lists": [],
 "snippet": "Hey thriends especially New Jersey and PA! My son is in a band and last night driving home from The Stone pony, their U-Haul back door came open ..."
+},
+{
+"id": "https://www.maxpreps.com/mi/basketball/game/madison-adrian-vs-marshall/12-12-2026/?c=317d85c5-c4f2-4ac2-9ab8-31db3ec7b429",
+"title": "Madison vs Marshall | Basketball | 12/12/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/mi/basketball/game/madison-adrian-vs-marshall/12-12-2026/?c=317d85c5-c4f2-4ac2-9ab8-31db3ec7b429",
+"t": 1796564604,
+"author": "",
+"lists": [],
+"snippet": "The Madison varsity basketball team has a neutral non-conference game vs. Marshall (MI) on Saturday, December 12 @ 5:25p."
 },
 {
 "id": "https://www.nfhsnetwork.com/events/westfield-high-school-chantilly-va/gamcdcd0df5c4?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
@@ -12993,63 +13050,8 @@
 "author": "",
 "lists": [],
 "snippet": "Just bought my first home and I'm working through the smaller upgrades first before anything big. So far I've done: Toto heated toilet seat with\u2026"
-},
-{
-"id": "t3_1ybynw3",
-"title": "18 park apt in JC",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybynw3/18_park_apt_in_jc/",
-"t": 1796334626,
-"author": "",
-"lists": [],
-"snippet": "Has anyone lived in 18 park apt or currently living? I would like to know about this apartment. How is sound proof, roaches or mice?"
-},
-{
-"id": "t3_1yc4pse",
-"title": "Jersey City brokers want a month's rent to do absolutely nothing",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yc4pse/jersey_city_brokers_want_a_months_rent_to_do/video/",
-"t": 1796334626,
-"author": "",
-"lists": [],
-"snippet": "261 votes, 73 comments. I've been apartment hunting in Jersey City and I have to vent about the brokers here. Almost every listing I'm interested ..."
-},
-{
-"id": "t3_1ybzylf",
-"title": "Couch Disassemble and Reassemble",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybzylf/couch_disassemble_and_reassemble/",
-"t": 1796334626,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have recommendations for a couch doctor that can get to Jersey city today? My crate and barrel sofa won't fit n the service elevator ..."
-},
-{
-"id": "t3_1yc4vy6",
-"title": "Rehoming a Lovely Cat (from Parsippany, NJ)",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yc4vy6/rehoming_a_lovely_cat_from_parsippany_nj/",
-"t": 1796334626,
-"author": "",
-"lists": [],
-"snippet": "Echo needs a new home! He is currently located in Parsippany, NJ. Please DM me if you are interested in adopting this very good boy! :)"
-},
-{
-"id": "t3_1yc2qts",
-"title": "My girlfriend treated me to a nice bacon cheeseburger at Amys in Long Branch-they dont ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc2qts/my_girlfriend_treated_me_to_a_nice_bacon/",
-"t": 1796334622,
-"author": "",
-"lists": [],
-"snippet": "12 votes, 12 comments. I THINK it is Caputo's. I mean that is the only one there. (I grew up in Tinton Falls)"
 }
 ],
 "checked_week": 800,
-"checked_today": 129
+"checked_today": 133
 }
