@@ -1,5 +1,5 @@
 {
-"checked": 1796515108,
+"checked": 1796516006,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2120,16 +2120,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9fw0r",
-"t": 1796122513,
-"topics": []
-},
-{
-"id": "t3_1y8iwky",
-"t": 1796122513,
-"topics": []
-},
 {
 "id": "t3_1y9vx8h",
 "t": 1796124316,
@@ -6310,9 +6300,41 @@
 "topics": [
 "coop"
 ]
+},
+{
+"id": "t3_1ydsw77",
+"t": 1796515962,
+"topics": []
+},
+{
+"id": "t3_1ydtdzv",
+"t": 1796515962,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydsw77",
+"title": "Moonlight Spa",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ydsw77/moonlight_spa/",
+"t": 1796515962,
+"author": "",
+"lists": [],
+"snippet": "Alley Spa is a \u201csister spa\u201d to Moonlight. Downtown on 5th near Washington. flyingfluffles. \u2022. 18m ago. Massage wonder is also theirs."
+},
+{
+"id": "t3_1ydtdzv",
+"title": "Looking for my Spotify Wrapped twin in Hoboken, NJ!",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ydtdzv/looking_for_my_spotify_wrapped_twin_in_hoboken_nj/",
+"t": 1796515962,
+"author": "",
+"lists": [],
+"snippet": "Hey Hoboken! I'm 26 and from Toulouse, France. According to my 2026 Spotify Wrapped, my musical twin lives somewhere around Hoboken. I thought it\u2026"
+},
 {
 "id": "t3_1ydr8th",
 "title": "Hamilton Heights Condo Lease Takeover",
@@ -12890,28 +12912,6 @@
 "author": "",
 "lists": [],
 "snippet": "Title says most of it. I want to buy a house that was flipped. I personally know the agent who is listing the house and she said they did a great ..."
-},
-{
-"id": "t3_1ybh87p",
-"title": "Need contractor referrals for fixing up a new apartment in Western Queens",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybh87p/need_contractor_referrals_for_fixing_up_a_new/",
-"t": 1796268300,
-"author": "",
-"lists": [],
-"snippet": "Hi, all! I have an apartment that I need to get painted, old carpet removed, and new carpet installed. Any referrals? I need estimates ASAP. Feel\u2026"
-},
-{
-"id": "t3_1ybf5zf",
-"title": "Lease Takeover: Spacious Studio in New Building \u2013 Homecrest, Brooklyn ($2100/mo | In-Unit W/D)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybf5zf/lease_takeover_spacious_studio_in_new_building/",
-"t": 1796268300,
-"author": "",
-"lists": [],
-"snippet": "I'm relocating for work and looking for someone to take over my lease in Homecrest, Brooklyn. Rent is $2100/month with a flexible move-in ..."
 }
 ],
 "checked_week": 800,
