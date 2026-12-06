@@ -1,5 +1,5 @@
 {
-"checked": 1796579952,
+"checked": 1796580852,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2209,7 +2209,7 @@
 },
 {
 "key": "towns",
-"count": 10
+"count": 9
 },
 {
 "key": "coop",
@@ -2225,13 +2225,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9knk3",
-"t": 1796140878,
-"topics": [
-"towns"
-]
-},
 {
 "id": "t3_1y9fncr",
 "t": 1796140878,
@@ -6418,9 +6411,25 @@
 "id": "t3_1yed6qr",
 "t": 1796579916,
 "topics": []
+},
+{
+"id": "t3_1yefwrf",
+"t": 1796580806,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yefwrf",
+"title": "Found on IG: u/hoboken.ai.slop \u2014 bullying a local family",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yefwrf/found_on_ig_uhobokenaislop_bullying_a_local_family/",
+"t": 1796580806,
+"author": "",
+"lists": [],
+"snippet": "www.instagram.com/hoboken.ai.slop/ Why is there a Hoboken account like this targeting residents and local businesses? I'm not OP. But why is this\u2026"
+},
 {
 "id": "t3_1yeccj5",
 "title": "1 Bed / 1 Bath Apartment in Marble Hill - $2,070.68/mo (Rent stabilized, ~5 min to subway ...",
@@ -6519,6 +6528,17 @@
 "author": "",
 "lists": [],
 "snippet": "Yep, you've been slammed a.k.a. a service/utility being moved to a different provider of some sort without your consent or permission."
+},
+{
+"id": "https://wiseguyteam.com/cbb/james-madison-vs-north-carolina-a-and-t-prediction",
+"title": "James Madison vs North Carolina A&T Prediction (Dec 9) | Wise Guy Team",
+"sub": "",
+"where": "wiseguyteam.com",
+"url": "https://wiseguyteam.com/cbb/james-madison-vs-north-carolina-a-and-t-prediction",
+"t": 1796576633,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs North Carolina A&T prediction for Dec 9: the opening line is not posted yet. This page updates when books post a number."
 },
 {
 "id": "t3_1yecbpg",
@@ -6937,6 +6957,17 @@
 "author": "",
 "lists": [],
 "snippet": "I'm moving from Tennessee to the city and trying to find an apartment, either a sublet or an actual lease in my name, but am running into stress\u2026"
+},
+{
+"id": "https://x.com/VHSL_/status/2129353138788327619/video/1",
+"title": "Class 6 Football State Semi Final score Madison vs Brooke Point: / X",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/VHSL_/status/2129353138788327619/video/1",
+"t": 1796547641,
+"author": "",
+"lists": [],
+"snippet": "Class 6 Football State Semi Final score Madison vs Brooke Point: 11:12 PM \u00b7 Dec 5, 2026\u00b7. 3,706. Views. 2. 1. 5."
 },
 {
 "id": "t3_1ye1cxn",
@@ -12987,41 +13018,8 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, in-game and post-game details from the Morristown-Beard (Morristown, NJ) vs Chatham (NJ) Non-Conference Ice Hockey Game on Wed, ..."
-},
-{
-"id": "t3_1yc09j8",
-"title": "Lease Takeover",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yc09j8/lease_takeover/",
-"t": 1796321192,
-"author": "",
-"lists": [],
-"snippet": "Great location with easy access to Manhattan, public transportation, restaurants, grocery stores, and the waterfront. Amenities: 24/7 front desk, gym, ..."
-},
-{
-"id": "t3_1ybyhqg",
-"title": "Studio 1 Bath in East Village - $3200/mo Leake Takeover ASAP",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybyhqg/studio_1_bath_in_east_village_3200mo_leake/",
-"t": 1796321192,
-"author": "",
-"lists": [],
-"snippet": "Lease takeover for our studio apartment in the East Village! We're moving and hoping to hand off the place now, early December."
-},
-{
-"id": "t3_1ybzh50",
-"title": "Would a \"smart home\" package make you more or less interested in a house? Looking for ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ybzh50/would_a_smart_home_package_make_you_more_or_less/",
-"t": 1796321190,
-"author": "",
-"lists": [],
-"snippet": "I'm an MBA candidate who thinks about marketing first, -A home-network hobbyist, -And probably a first-time home seller in the near future."
 }
 ],
 "checked_week": 800,
-"checked_today": 132
+"checked_today": 131
 }
