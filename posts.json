@@ -1,5 +1,5 @@
 {
-"checked": 1796517936,
+"checked": 1796520393,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2120,11 +2120,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y90sd9",
-"t": 1796124316,
-"topics": []
-},
 {
 "id": "t3_1y8hzhz",
 "t": 1796124316,
@@ -6312,9 +6307,36 @@
 "id": "t3_1ydvams",
 "t": 1796517890,
 "topics": []
+},
+{
+"id": "t3_1ydvjqb",
+"t": 1796520356,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydvjqb",
+"title": "My Building just added an overnight shift an it's causing problems!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ydvjqb/my_building_just_added_an_overnight_shift_an_its/",
+"t": 1796520356,
+"author": "",
+"lists": [],
+"snippet": "I'm a doorman in a non union building. We recently added an overnight shift from 11pm - 7am. The guy that they hired is not reliable and often ..."
+},
+{
+"id": "t3_1yduwk1",
+"title": "Welcome basket ideas.",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yduwk1/welcome_basket_ideas/",
+"t": 1796520354,
+"author": "",
+"lists": [],
+"snippet": "My house is currently under contract snd I want to make s welcome basket for the owners. Its a couple with a 6 month old."
+},
 {
 "id": "t3_1ydw192",
 "title": "What did I find at the High Mountain Park Reserve?",
@@ -12892,30 +12914,8 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Elon predictions and picks for December 3, 2026. Read our college basketball matchup analysis, spread pick, and total prediction."
-},
-{
-"id": "t3_1ybhf2p",
-"title": "r/jerseycity on Reddit: Too many free Leow's holiday concert tickets were wasted on parents ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybhf2p/too_many_free_leows_holiday_concert_tickets_were/",
-"t": 1796275575,
-"author": "",
-"lists": [],
-"snippet": "If your kids can't be courteous in a performance venue, don't bring them. Those tickets were coveted and plenty of people deserved them more than ..."
-},
-{
-"id": "t3_1ybenru",
-"title": "Unemployment lawyer",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybenru/unemployment_lawyer/",
-"t": 1796275575,
-"author": "",
-"lists": [],
-"snippet": "Any recs for an unemployment lawyer familiar in the hospitality industry?"
 }
 ],
 "checked_week": 800,
-"checked_today": 136
+"checked_today": 137
 }
