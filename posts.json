@@ -1,8 +1,34 @@
 {
-"checked": 1796575547,
+"checked": 1796579952,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yed3lp",
+"title": "How's this area of Chelsea for a 24F moving to NYC?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yed3lp/hows_this_area_of_chelsea_for_a_24f_moving_to_nyc/",
+"t": 1796579912,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "I'd be working near Madison Square Park and potentially living alone. It seems like there are a lot of younger professionals in this area, ..."
+},
+{
+"id": "t3_1yecl21",
+"title": "Annual reminder to check building violation records before signing a lease",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yecl21/annual_reminder_to_check_building_violation/",
+"t": 1796579912,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "Before paying an application fee or signing anything, look up the building address on the NYC HPD portal or openigloo to check open heat ..."
+},
 {
 "id": "t3_1yduzvx",
 "title": "Looking for a furnished room to rent during the week",
@@ -2171,7 +2197,7 @@
 },
 {
 "key": "schools",
-"count": 21
+"count": 20
 },
 {
 "key": "commute",
@@ -2199,48 +2225,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9i7ih",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1y9jrln",
-"t": 1796140878,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1y9a04p",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1y9loc1",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1y9jxbv",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1ya5f4u",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1y9hr7c",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1y9m36x",
-"t": 1796140878,
-"topics": []
-},
 {
 "id": "t3_1y9knk3",
 "t": 1796140878,
@@ -6394,9 +6378,148 @@
 "id": "t3_1yecbpg",
 "t": 1796574610,
 "topics": []
+},
+{
+"id": "t3_1yedp6j",
+"t": 1796579905,
+"topics": []
+},
+{
+"id": "t3_1yedlxl",
+"t": 1796579905,
+"topics": []
+},
+{
+"id": "t3_1ydt2zk",
+"t": 1796579905,
+"topics": []
+},
+{
+"id": "t3_1yed3lp",
+"t": 1796579912,
+"topics": []
+},
+{
+"id": "t3_1yecl21",
+"t": 1796579912,
+"topics": []
+},
+{
+"id": "t3_1yeccj5",
+"t": 1796579916,
+"topics": []
+},
+{
+"id": "t3_1yedg4l",
+"t": 1796579916,
+"topics": []
+},
+{
+"id": "t3_1yed6qr",
+"t": 1796579916,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yeccj5",
+"title": "1 Bed / 1 Bath Apartment in Marble Hill - $2,070.68/mo (Rent stabilized, ~5 min to subway ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yeccj5/1_bed_1_bath_apartment_in_marble_hill_207068mo/",
+"t": 1796579916,
+"author": "",
+"lists": [],
+"snippet": "Spacious and sunny rent stabilized apartment with easy transit access to the MTA 1 train and Metro-North Hudson line (~5 min walk) on Adrian\u2026"
+},
+{
+"id": "t3_1yedg4l",
+"title": "ISO Sublet",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yedg4l/iso_sublet/",
+"t": 1796579916,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for a 1-2 bd NON SHARED apartment (preferably an amenity building) to sublet in Manhattan (UES or UWS but open to other areas as ..."
+},
+{
+"id": "t3_1yed6qr",
+"title": "Winter sublease in Sunset Park, Brooklyn: Dec 23 \u2013 Jan 31 | $800 for Jan / $950 for entire duration",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yed6qr/winter_sublease_in_sunset_park_brooklyn_dec_23/",
+"t": 1796579916,
+"author": "",
+"lists": [],
+"snippet": "I'm a grad student at NYU and am looking for someone to take a sublease of my room from December 23rd to January 31st. Price: $800 (for month of ..."
+},
+{
+"id": "t3_1yefepa",
+"title": "Misrepresented listings",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yefepa/misrepresented_listings/",
+"t": 1796579914,
+"author": "",
+"lists": [],
+"snippet": "Realtor says the 10k price difference is for the extra bedroom (and 3 full baths, whereas the other house only has 2 full baths and a half bath)."
+},
+{
+"id": "t3_1yeej3b",
+"title": "Thoughts on Rent-To-Own?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yeej3b/thoughts_on_renttoown/",
+"t": 1796579914,
+"author": "",
+"lists": [],
+"snippet": "I'd check that the purchase price is locked in writing, who pays for repairs and taxes while you're renting, and whether the seller has a mortgage on ..."
+},
+{
+"id": "t3_1yedvgr",
+"title": "Finding a realtor willing to help first time buyers?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yedvgr/finding_a_realtor_willing_to_help_first_time/",
+"t": 1796579914,
+"author": "",
+"lists": [],
+"snippet": "I've always been told that your buyer's agent would help you find homes, offer advice on what different neighborhoods are like, etcetera. When I ask ..."
+},
+{
+"id": "t3_1yedp6j",
+"title": "Anyone know what's going on that caused state troopers to currently slow traffic on Garden ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yedp6j/anyone_know_whats_going_on_that_caused_state/",
+"t": 1796579905,
+"author": "",
+"lists": [],
+"snippet": "My family and I are currently driving on GSP south and saw several cops with their lights on speeding on GSP north. A few minutes later there ..."
+},
+{
+"id": "t3_1yedlxl",
+"title": "What's it like living in Glenwood Apartments in Old Bridge",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yedlxl/whats_it_like_living_in_glenwood_apartments_in/",
+"t": 1796579905,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm apartment hunting, and I was wondering if anyone here had experience living in Glenwood Apartments? I had a viewing here and the display\u2026"
+},
+{
+"id": "t3_1ydt2zk",
+"title": "Letter from Atlantic City Electric saying I switched to Cleanchoice Energy",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydt2zk/letter_from_atlantic_city_electric_saying_i/",
+"t": 1796579905,
+"author": "",
+"lists": [],
+"snippet": "Yep, you've been slammed a.k.a. a service/utility being moved to a different provider of some sort without your consent or permission."
+},
 {
 "id": "t3_1yecbpg",
 "title": "Subleasing room in Greenpoint",
@@ -6946,6 +7069,17 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the Montclair vs Webb - Boys Junior Varsity Basketball 12/17/2026 live and on demand online on the NFHS Network."
+},
+{
+"id": "https://www.flohockey.tv/leagues/10826758-greater-ontario-hockey-league-gohl/videos?playing=16396539&nav_id=480",
+"title": "Replay: Home - 2026 Chatham vs St. Marys | Nov 13 @ 7 PM - FloHockey - Hockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/leagues/10826758-greater-ontario-hockey-league-gohl/videos?playing=16396539&nav_id=480",
+"t": 1796540337,
+"author": "",
+"lists": [],
+"snippet": "Watch the Home - 2026 Chatham vs St. Marys replay on FloHockey, where every live and on-demand game is at your fingertips."
 },
 {
 "id": "t3_1ye0wlu",
@@ -12886,118 +13020,8 @@
 "author": "",
 "lists": [],
 "snippet": "I'm an MBA candidate who thinks about marketing first, -A home-network hobbyist, -And probably a first-time home seller in the near future."
-},
-{
-"id": "t3_1yby9bp",
-"title": "Jersey City Ranks 2nd in Mid Size Cities and 6th Nationwide in Apartment Construction. 1st ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yby9bp/jersey_city_ranks_2nd_in_mid_size_cities_and_6th/",
-"t": 1796321185,
-"author": "",
-"lists": [],
-"snippet": "16 votes, 16 comments. \"Jersey City will deliver approximately 14000 apartments between 2026 and 2030. That figure represents over 29% of the ..."
-},
-{
-"id": "t3_1y9h2yj",
-"title": "My property taxes is 40% more than my friend's in upper west",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1y9h2yj/my_property_taxes_is_40_more_than_my_friends_in/video/",
-"t": 1796321185,
-"author": "",
-"lists": [],
-"snippet": "32 votes, 88 comments. I just compared with my friend who has a property in similar price range in upper west and I'm shocked to find out my ..."
-},
-{
-"id": "t3_1ybhzkj",
-"title": "Trips by train? Looking for a little getaway somewhere cute, about a half a days worth of travel time?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybhzkj/trips_by_train_looking_for_a_little_getaway/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "It's cold but if you're up for it take the Amtrak to Montreal. It's literally half a days worth of travel and the train ride is super scenic and\u2026"
-},
-{
-"id": "t3_1ybkdii",
-"title": "Top 18 NJ arts events of the week: Darlene Love, 'Pipes of Christmas,' Kate McKinnon, more",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybkdii/top_18_nj_arts_events_of_the_week_darlene_love/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "Also 'The Gifts of the Magi,' The Smithereens, 'The Nutcracker,' Carolyn Dorfman Dance ..."
-},
-{
-"id": "t3_1yblmpe",
-"title": "The Kingsland explosion: Lyndhurst, 1917.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yblmpe/the_kingsland_explosion_lyndhurst_1917/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "TLDR: During WW1 a munitions factory was likely sabotaged by the Germans in Lyndhurst, NJ, that caused a massive explosion, some say windows all ..."
-},
-{
-"id": "t3_1ybjec4",
-"title": "Mechanic recommendations - Transmission issues on GMC",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybjec4/mechanic_recommendations_transmission_issues_on/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "I am looking for a mechanic recommendations near Princeton NJ. I have a 2019 GMC Acadia which might need a transmission rebuild. Any suggestions??"
-},
-{
-"id": "t3_1ybg3on",
-"title": "Are the drones back tonight?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybg3on/are_the_drones_back_tonight/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "Feel like that wasnt a plane in morris county around 6pm. Upvote 1. Downvote 1 Go to comments. Share. Comments Section."
-},
-{
-"id": "t3_1ybtorc",
-"title": "Comedy show in Montclair this Saturday!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybtorc/comedy_show_in_montclair_this_saturday/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "We have a diverse lineup of some of the top comics in Jersey and NYC whose credits include Dry Bar, Netflix, and perform regularly at the Comedy ..."
-},
-{
-"id": "t3_1ybvvs1",
-"title": "Do we really have a hole in our beloved state?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybvvs1/do_we_really_have_a_hole_in_our_beloved_state/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "There is a broken line you can draw starting roughly there and it runs all the way down the coast. It's why Savannah is where it is."
-},
-{
-"id": "t3_1ybfrwz",
-"title": "Consumer Warning - Jersey Premier Pools & Spa",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybfrwz/consumer_warning_jersey_premier_pools_spa/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "Jersey Premier Pools & Spas (Jersey Premier Construction Services LLC), located at 3015 S. White Horse Pike, Hammonton, NJ. The business shares its ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 134
+"checked_today": 132
 }
