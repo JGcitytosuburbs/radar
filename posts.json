@@ -1,5 +1,5 @@
 {
-"checked": 1796522196,
+"checked": 1796523102,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2092,19 +2092,19 @@
 },
 {
 "key": "schools",
-"count": 22
-},
-{
-"key": "family",
-"count": 16
+"count": 21
 },
 {
 "key": "commute",
 "count": 16
 },
 {
+"key": "family",
+"count": 15
+},
+{
 "key": "towns",
-"count": 11
+"count": 9
 },
 {
 "key": "coop",
@@ -2120,54 +2120,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y8hzhz",
-"t": 1796124316,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1y8p77d",
-"t": 1796124316,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1y8jsur",
-"t": 1796124316,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1y8fgs0",
-"t": 1796124316,
-"topics": []
-},
-{
-"id": "t3_1y8ti3k",
-"t": 1796124316,
-"topics": []
-},
-{
-"id": "t3_1y8kzay",
-"t": 1796124316,
-"topics": []
-},
-{
-"id": "t3_1y8ofmq",
-"t": 1796124316,
-"topics": []
-},
-{
-"id": "t3_1y8rojt",
-"t": 1796124316,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1y8ubhn",
 "t": 1796124316,
@@ -6312,9 +6264,137 @@
 "id": "t3_1ydvjqb",
 "t": 1796520356,
 "topics": []
+},
+{
+"id": "t3_1ydwykb",
+"t": 1796523057,
+"topics": []
+},
+{
+"id": "t3_1ydxg7e",
+"t": 1796523057,
+"topics": []
+},
+{
+"id": "t3_1ydxgcm",
+"t": 1796523057,
+"topics": []
+},
+{
+"id": "t3_1ydxebh",
+"t": 1796523057,
+"topics": []
+},
+{
+"id": "t3_1ydxwxh",
+"t": 1796523057,
+"topics": []
+},
+{
+"id": "t3_1ydtd11",
+"t": 1796523061,
+"topics": []
+},
+{
+"id": "t3_1ydvjnd",
+"t": 1796523061,
+"topics": []
+},
+{
+"id": "t3_1ydvtuw",
+"t": 1796523061,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydtd11",
+"title": "who brings a cat to the dog park",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydtd11/who_brings_a_cat_to_the_dog_park/",
+"t": 1796523061,
+"author": "",
+"lists": [],
+"snippet": "There used to be a few people I would see over the years walk their cat around on a leash, and I think it is great to get them outside."
+},
+{
+"id": "t3_1ydvjnd",
+"title": "Anyone know what time the Asian Lives Protest is tomorrow outside city hall? #StopAsianHate",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydvjnd/anyone_know_what_time_the_asian_lives_protest_is/",
+"t": 1796523061,
+"author": "",
+"lists": [],
+"snippet": "The woman who's post were nuked should be there tomorrow. u/infinite-work-5661."
+},
+{
+"id": "t3_1ydvtuw",
+"title": "Why do new apartment buildings in JC seem so cheaply built compared to LIC?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydvtuw/why_do_new_apartment_buildings_in_jc_seem_so/",
+"t": 1796523061,
+"author": "",
+"lists": [],
+"snippet": "So many new buildings in JC have PTAC units, fewer and smaller windows and several floors of ugly above-ground parking. I get that developers want ..."
+},
+{
+"id": "t3_1ydwykb",
+"title": "Booming sound near Hamilton Square NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydwykb/booming_sound_near_hamilton_square_nj/",
+"t": 1796523057,
+"author": "",
+"lists": [],
+"snippet": "Does anyone else hear a booming sound every few minutes for the last half hour or so near Hamilton Square NJ? At first I thought it was thunder ..."
+},
+{
+"id": "t3_1ydxg7e",
+"title": "Three 1-year-old male cats looking for loving homes \u2013 Union, NJ (FREE!)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydxg7e/three_1yearold_male_cats_looking_for_loving_homes/",
+"t": 1796523057,
+"author": "",
+"lists": [],
+"snippet": "I hope this is allowed, mods! I am helping my sister-in-law find loving homes for these three boys. They are all siblings, one year old, ..."
+},
+{
+"id": "t3_1ydxgcm",
+"title": "South Jersey Holiday Crafts Fair",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydxgcm/south_jersey_holiday_crafts_fair/",
+"t": 1796523057,
+"author": "",
+"lists": [],
+"snippet": "Collingswood Area Queer Connection presents our Queer Arts Initiative's Holiday Crafts Fair at White Horse Pub in Oaklyn (110 White Horse Pike\u2026"
+},
+{
+"id": "t3_1ydxebh",
+"title": "What's with the 18-wheelers on the Parkway north of the Union tolls?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydxebh/whats_with_the_18wheelers_on_the_parkway_north_of/",
+"t": 1796523057,
+"author": "",
+"lists": [],
+"snippet": "Not for the first time, this morning I witnessed an 18-wheeler traveling northbound on the GSP; this time even traveling through an EZPass lane ..."
+},
+{
+"id": "t3_1ydxwxh",
+"title": "Where in NJ again..? Asking for a friend",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ydxwxh/where_in_nj_again_asking_for_a_friend/",
+"t": 1796523057,
+"author": "",
+"lists": [],
+"snippet": "North Brunswick Shoppes plaza where Crumbl is. Across rt 1 from Trader Joe's and Ulta. The entrance to this plaza from rt 1 had the biggest ..."
+},
 {
 "id": "t3_1ydvjqb",
 "title": "My Building just added an overnight shift an it's causing problems!",
@@ -6512,6 +6592,17 @@
 "author": "",
 "lists": [],
 "snippet": "Hi all! 28F I'm looking for a volleyball team or something for beginners! Preferably in Monmouth county, but middlesex and ocean are okay too."
+},
+{
+"id": "https://www.si.com/high-school/stats/california/baseball/games/6924385-madison-vs-classical-academy",
+"title": "Madison vs Classical Academy JV Baseball - Apr 12, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/california/baseball/games/6924385-madison-vs-classical-academy",
+"t": 1796512640,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Classical Academy California game on Apr 12, 2027."
 },
 {
 "id": "t3_1yb4ind",
@@ -12815,107 +12906,8 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. Elon prediction. Projected score: James Madison 76, Elon 73. James Madison by 2.5, 59% to win. Projected total 149."
-},
-{
-"id": "t3_1ybjxia",
-"title": "[Ca, usa] My friend has a livestock easement of 6ft x 220ft on his property for a late ...",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ybjxia/ca_usa_my_friend_has_a_livestock_easement_of_6ft/",
-"t": 1796288232,
-"author": "",
-"lists": [],
-"snippet": "The trail for the easement hasn't been there for 40-45 years. New people now own the back land locted lot. But does the easement still stand up, if it ..."
-},
-{
-"id": "t3_1ybn5g2",
-"title": "Looking for a direct auto transport carrier from California to New Jersey (NO BROKERS)",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybn5g2/looking_for_a_direct_auto_transport_carrier_from/",
-"t": 1796287317,
-"author": "",
-"lists": [],
-"snippet": "Hi! Looking for recommendations for a reliable auto transport company to ship a car from California to Jersey City, NJ. I'm specifically looking ..."
-},
-{
-"id": "t3_1ybeenb",
-"title": "Gift Help",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybeenb/gift_help/",
-"t": 1796287317,
-"author": "",
-"lists": [],
-"snippet": "Anyone local to downtown have a resin printer and willing to print a model of rocky from project hail mary for me? I want to paint it for my wife ..."
-},
-{
-"id": "t3_1ybjh9y",
-"title": "Lowe's Theathre",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybjh9y/lowes_theathre/",
-"t": 1796287317,
-"author": "",
-"lists": [],
-"snippet": "Hi! Does anyone know why there were so many police officers and police cars today by the Lowe's Theatre, around 3-4:00pm? The only thing I could\u2026"
-},
-{
-"id": "https://sports.iheart.com/content/2026-12-03-james-madison-vs-elon-time-tv-stream-dec-3/",
-"title": "James Madison vs. Elon Time, TV & Stream \u2013 Dec. 3 | iHeart Sports",
-"sub": "",
-"where": "sports.iheart.com",
-"url": "https://sports.iheart.com/content/2026-12-03-james-madison-vs-elon-time-tv-stream-dec-3/",
-"t": 1796284919,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Elon Time, TV & Stream \u2013 Dec. 3. Dec 2, 2026. Saint Mary's v Gonzaga. Photo: Ethan Miller / Getty Images Sport / Getty Images. The ..."
-},
-{
-"id": "https://pickdawgz.com/college-basketball-picks/james-madison-vs-elon-prediction-12-3-2026-todays-college-basketball-picks/",
-"title": "James Madison vs Elon Prediction 12/3/2026 Today's College Basketball Picks - PickDawgz",
-"sub": "",
-"where": "pickdawgz.com",
-"url": "https://pickdawgz.com/college-basketball-picks/james-madison-vs-elon-prediction-12-3-2026-todays-college-basketball-picks/",
-"t": 1796283651,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Elon Prediction. I'll lean toward James Madison. The Dukes are looking better these days and playing pretty well overall. JMU is ..."
-},
-{
-"id": "https://ats.io/matchup/college-basketball/james-madison-dukes-vs-elon-phoenix-prediction-03-12-2026/",
-"title": "James Madison vs Elon College Basketball Prediction - ATS.io",
-"sub": "",
-"where": "ats.io",
-"url": "https://ats.io/matchup/college-basketball/james-madison-dukes-vs-elon-phoenix-prediction-03-12-2026/",
-"t": 1796281731,
-"author": "",
-"lists": [],
-"snippet": "Get the James Madison vs Elon prediction with ATS Quantitative Model projections, win probabilities, and market prices for December 3, 2026, ..."
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamf2c9a2b518",
-"title": "Montclair vs Chino - Girls Varsity Wrestling 12/03/2026 | Live & On Demand - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamf2c9a2b518",
-"t": 1796278533,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs Chino - Girls Varsity Wrestling 12/03/2026 | Watch Live & On Demand. Chino High School vs. Montclair High School. Dec 3, 2026 | 4:00 PM ..."
-},
-{
-"id": "https://picksandparlays.net/free-picks/ncaab/james-madison-vs-elon-predictions-and-picks-for-thursday-december-3-2026",
-"title": "James Madison vs Elon Predictions and Picks for Thursday December 3 2026",
-"sub": "",
-"where": "picksandparlays.net",
-"url": "https://picksandparlays.net/free-picks/ncaab/james-madison-vs-elon-predictions-and-picks-for-thursday-december-3-2026",
-"t": 1796277070,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Elon predictions and picks for December 3, 2026. Read our college basketball matchup analysis, spread pick, and total prediction."
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 139
 }
