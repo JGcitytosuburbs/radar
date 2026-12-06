@@ -1,8 +1,21 @@
 {
-"checked": 1796580852,
+"checked": 1796581944,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yegai0",
+"title": "Searching for BK apartment $2600",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yegai0/searching_for_bk_apartment_2600/",
+"t": 1796581907,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi all! Left the city a year and am now looking for a Brooklyn apartment with flexible timing. I'd like to get a lease takeover or start a new ..."
+},
 {
 "id": "t3_1yed3lp",
 "title": "How's this area of Chelsea for a 24F moving to NYC?",
@@ -2201,7 +2214,7 @@
 },
 {
 "key": "commute",
-"count": 19
+"count": 18
 },
 {
 "key": "family",
@@ -2225,53 +2238,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9fncr",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1ya1yk2",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1ya3x56",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1y9aalo",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1ya24fn",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1y9a6hp",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1ya4wmd",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1y9kzmq",
-"t": 1796140878,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1y9ma2a",
-"t": 1796141783,
-"topics": []
-},
 {
 "id": "t3_1ya4k3d",
 "t": 1796141783,
@@ -6416,9 +6382,142 @@
 "id": "t3_1yefwrf",
 "t": 1796580806,
 "topics": []
+},
+{
+"id": "t3_1yefoh1",
+"t": 1796581896,
+"topics": []
+},
+{
+"id": "t3_1yefxlg",
+"t": 1796581896,
+"topics": []
+},
+{
+"id": "t3_1yed0yk",
+"t": 1796581901,
+"topics": []
+},
+{
+"id": "t3_1ydztjo",
+"t": 1796581901,
+"topics": []
+},
+{
+"id": "t3_1yeer4q",
+"t": 1796581901,
+"topics": []
+},
+{
+"id": "t3_1yeg38q",
+"t": 1796581907,
+"topics": []
+},
+{
+"id": "t3_1yeg4vs",
+"t": 1796581907,
+"topics": []
+},
+{
+"id": "t3_1yef5pv",
+"t": 1796581907,
+"topics": []
+},
+{
+"id": "t3_1yegai0",
+"t": 1796581907,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yeg38q",
+"title": "BBC Reports At Least 30% of StreetEasy Listings use AI Images",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yeg38q/bbc_reports_at_least_30_of_streeteasy_listings/",
+"t": 1796581907,
+"author": "",
+"lists": [],
+"snippet": "BBC Verify found nearly a third of rental listings in Manhattan posted on StreetEasy featured images with signs of AI editing or generation. Open."
+},
+{
+"id": "t3_1yeg4vs",
+"title": "Anyone know how to fix a window that won't close all the way?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yeg4vs/anyone_know_how_to_fix_a_window_that_wont_close/",
+"t": 1796581907,
+"author": "",
+"lists": [],
+"snippet": "I live in an old RS pre war building with the crappiest windows known to man- we constantly have to fight to get them open or closed."
+},
+{
+"id": "t3_1yef5pv",
+"title": "23m looking for an roommate or two to go apartment hunting with in the villages and soho",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yef5pv/23m_looking_for_an_roommate_or_two_to_go/",
+"t": 1796581907,
+"author": "",
+"lists": [],
+"snippet": "Hey im an 23 year old working on the growth side of an startup looking for some people to apartment hunt with preferably in the villages and soho ..."
+},
+{
+"id": "t3_1yed0yk",
+"title": "Coffee / Tea Items For Sale!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yed0yk/coffee_tea_items_for_sale/",
+"t": 1796581901,
+"author": "",
+"lists": [],
+"snippet": "Barely used (I mean this when I say it..not even 2 months old), OXO Gooseneck Kettle and Maestri scale fir sale. I recently bought these items ..."
+},
+{
+"id": "t3_1ydztjo",
+"title": "Recommendations for a photographer ? Want to get my 4 month old clicked.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydztjo/recommendations_for_a_photographer_want_to_get_my/",
+"t": 1796581901,
+"author": "",
+"lists": [],
+"snippet": "Exactly as the title says. I live near grove if that helps . Upvote 3. Downvote 1 Go to comments. Share. Comments Section."
+},
+{
+"id": "t3_1yeer4q",
+"title": "How Jersey City Is Slowly Becoming America's Next Skyscraper City",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yeer4q/how_jersey_city_is_slowly_becoming_americas_next/",
+"t": 1796581901,
+"author": "",
+"lists": [],
+"snippet": "https://www.reddit.com/r/jerseycity/comments/1yc6b00/how_jersey_city_is_slowly_becoming_americas_next/"
+},
+{
+"id": "t3_1yefoh1",
+"title": "Any good spots to dance on a Sunday in our beautiful battered rectangle of a State?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yefoh1/any_good_spots_to_dance_on_a_sunday_in_our/",
+"t": 1796581896,
+"author": "",
+"lists": [],
+"snippet": "I'm looking to shake a leg today. Where are people dancing?"
+},
+{
+"id": "t3_1yefxlg",
+"title": "Urge Governor Sherrell to reject New Jersey Senate Bill S4497 which proposes to eliminate ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yefxlg/urge_governor_sherrell_to_reject_new_jersey/",
+"t": 1796581896,
+"author": "",
+"lists": [],
+"snippet": "Why? Granted inspection will return to being a bigger pain n the ass like it used to be, but this will also get a ton of unsafe cars fixed or off ..."
+},
 {
 "id": "t3_1yefwrf",
 "title": "Found on IG: u/hoboken.ai.slop \u2014 bullying a local family",
@@ -12930,96 +13029,8 @@
 "author": "",
 "lists": [],
 "snippet": "Does anyone have a standard poodle breeder recommendation? Recommendations. Thank you! Upvote 0. Downvote 1 Go to comments"
-},
-{
-"id": "t3_1ybzdqt",
-"title": "Wawa, QuickChek, other gas retailers accused of using AI to inflate gasoline prices",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybzdqt/wawa_quickchek_other_gas_retailers_accused_of/",
-"t": 1796326172,
-"author": "",
-"lists": [],
-"snippet": "Lawsuit seeks compensation for drivers who bought gasoline at participating gas stations since November 2022."
-},
-{
-"id": "https://www.actionnetwork.com/ncaab/thursday-dec-3-college-basketball-combo-picks",
-"title": "College Basketball Combo Picks for Thursday, Dec. 3 - Action Network",
-"sub": "",
-"where": "actionnetwork.com",
-"url": "https://www.actionnetwork.com/ncaab/thursday-dec-3-college-basketball-combo-picks",
-"t": 1796326116,
-"author": "",
-"lists": [],
-"snippet": "Thursday, Dec. 3 College Basketball Combo Picks Start With James Madison vs Elon \u00b7 South Dakota vs North Florida Prediction: Expect a Fast One \u00b7 Wright ..."
-},
-{
-"id": "https://x.com/BBustersHoops/status/2128481654272618808",
-"title": "Bracket Busters on X: \"Games of the day (12/3): All times CT - Princeton vs Vermont (5pm)",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/BBustersHoops/status/2128481654272618808",
-"t": 1796324111,
-"author": "",
-"lists": [],
-"snippet": "Games of the day (12/3): All times CT - Princeton vs Vermont (5pm) - James Madison vs Elon (6pm) - Missouri St vs Arkansas St (7pm) - Washington ..."
-},
-{
-"id": "https://www.tickpick.com/buy-lovb-madison-vs-lovb-salt-lake-tickets-veterans-memorial-coliseum-at-alliant-energy-center-2-18-27-7pm/8360305/?c=SPORTS&cc=VOLLEYBALL",
-"title": "Veterans Memorial Coliseum At Alliant Energy Center, Feb 18 | TickPick",
-"sub": "",
-"where": "tickpick.com",
-"url": "https://www.tickpick.com/buy-lovb-madison-vs-lovb-salt-lake-tickets-veterans-memorial-coliseum-at-alliant-energy-center-2-18-27-7pm/8360305/?c=SPORTS&cc=VOLLEYBALL",
-"t": 1796324076,
-"author": "",
-"lists": [],
-"snippet": "Buy LOVB Madison vs. LOVB Salt Lake tickets at. Get the Best Prices Guaranteed. Never pay service fees. Find last-minute tickets today on TickPick ..."
-},
-{
-"id": "t3_1ybvnu7",
-"title": "Post-Grad in Hoboken",
-"sub": "NEU",
-"where": "r/NEU",
-"url": "https://www.reddit.com/r/NEU/comments/1ybvnu7/postgrad_in_hoboken/",
-"t": 1796323892,
-"author": "",
-"lists": [],
-"snippet": "Anyone moving to Hoboken in Fall 2027 and need a roommate? Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave."
-},
-{
-"id": "https://www.sports-reference.com/cbb/boxscores/2026-12-02-18-penn-state_w.html",
-"title": "James Madison vs. Penn State Box Score (Women), December 2, 2026 - Sports Reference",
-"sub": "",
-"where": "sports-reference.com",
-"url": "https://www.sports-reference.com/cbb/boxscores/2026-12-02-18-penn-state_w.html",
-"t": 1796322981,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Penn State Box Score (Women), December 2, 2026."
-},
-{
-"id": "https://www.dallasnews.com/high-school-sports/girls-basketball/game/2026/168964/mansfield-summit-vs-tbd/",
-"title": "Mansfield Summit 0, TBD 0 - Girls' Basketball Game Summary - Dallas Morning News",
-"sub": "",
-"where": "dallasnews.com",
-"url": "https://www.dallasnews.com/high-school-sports/girls-basketball/game/2026/168964/mansfield-summit-vs-tbd/",
-"t": 1796322220,
-"author": "",
-"lists": [],
-"snippet": "1, 2, 3, 4, T. SUM, \u2014, \u2014, \u2014, \u2014, \u2014. TB, \u2014, \u2014, \u2014, \u2014, \u2014. TBD. TBD. Mansfield Summit: Scoring. Currently no stats available. TBD: Scoring."
-},
-{
-"id": "https://www.maxpreps.com/nj/ice-hockey/game/chatham-vs-morristown-beard/12-9-2026/?c=80ca9f00-ac58-4ed8-bf72-a9932ad03afd",
-"title": "Morristown-Beard vs Chatham | Ice Hockey | 12/09/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/ice-hockey/game/chatham-vs-morristown-beard/12-9-2026/?c=80ca9f00-ac58-4ed8-bf72-a9932ad03afd",
-"t": 1796321382,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Morristown-Beard (Morristown, NJ) vs Chatham (NJ) Non-Conference Ice Hockey Game on Wed, ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 131
+"checked_today": 139
 }
