@@ -1,8 +1,21 @@
 {
-"checked": 1796591869,
+"checked": 1796592262,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yeisi9",
+"title": "How much should I be spending on rent?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yeisi9/how_much_should_i_be_spending_on_rent/",
+"t": 1796592223,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "24, first time moving to nyc for a job in fidi. I am making $145k pre tax and im looking to spend $3300 on a studio apartment in fidi, ..."
+},
 {
 "id": "t3_1yegai0",
 "title": "Searching for BK apartment $2600",
@@ -2238,21 +2251,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9phn0",
-"t": 1796143585,
-"topics": []
-},
-{
-"id": "t3_1ya2jkt",
-"t": 1796143585,
-"topics": []
-},
-{
-"id": "t3_1y9aiux",
-"t": 1796143585,
-"topics": []
-},
 {
 "id": "t3_1y9mymx",
 "t": 1796143585,
@@ -6433,9 +6431,46 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ye96e7",
+"t": 1796592216,
+"topics": []
+},
+{
+"id": "t3_1yekepq",
+"t": 1796592216,
+"topics": []
+},
+{
+"id": "t3_1yeisi9",
+"t": 1796592223,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ye96e7",
+"title": "Looking for friends in NJ Union county",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ye96e7/looking_for_friends_in_nj_union_county/",
+"t": 1796592216,
+"author": "",
+"lists": [],
+"snippet": "I'm 25 looking forward to expanding my social circle,Anyone here in their 20s looking for a new friend,I'll be happy to respond back to you guys ..."
+},
+{
+"id": "t3_1yekepq",
+"title": "Mikie strongly considering a 2028 potus run. Thoughts?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yekepq/mikie_strongly_considering_a_2028_potus_run/",
+"t": 1796592216,
+"author": "",
+"lists": [],
+"snippet": "She's doing fine as a Governor, with my parameters being \"I don't think about her administration most days and whenever I check up on what ..."
+},
 {
 "id": "t3_1yehtbn",
 "title": "Fixed it",
@@ -13013,30 +13048,8 @@
 "author": "",
 "lists": [],
 "snippet": "I bought a house in Florida about 2 months ago. Before closing, the home inspector recommended by my realtor told us the roof was in good ..."
-},
-{
-"id": "t3_1yc4819",
-"title": "I did it! Upstate NY, $165k, 7.0%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yc4819/i_did_it_upstate_ny_165k_70/",
-"t": 1796329801,
-"author": "",
-"lists": [],
-"snippet": "I did it! Upstate NY, $165k, 7.0%. GOT THE KEYS!"
-},
-{
-"id": "t3_1yc2x9e",
-"title": "Seller is slow to respond",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yc2x9e/seller_is_slow_to_respond/",
-"t": 1796329801,
-"author": "",
-"lists": [],
-"snippet": "Yesterday we went into contract which the seller negotiated a 19 day close that we agreed to. The inspection decision deadline is this Tuesday so ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 145
 }
