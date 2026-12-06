@@ -1,5 +1,5 @@
 {
-"checked": 1796597281,
+"checked": 1796598184,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2251,11 +2251,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9ja3d",
-"t": 1796145408,
-"topics": []
-},
 {
 "id": "t3_1y9dlfc",
 "t": 1796145408,
@@ -6448,6 +6443,11 @@
 "id": "t3_1yehbb8",
 "t": 1796595443,
 "topics": []
+},
+{
+"id": "t3_1ydws9v",
+"t": 1796519942,
+"topics": []
 }
 ],
 "held": [
@@ -7209,6 +7209,17 @@
 "author": "",
 "lists": [],
 "snippet": "We had a well water sample taken as part of our VA loan recently. It came back positive for total coliform but nothing else."
+},
+{
+"id": "t3_1ydx5hs",
+"title": "CT-to-MD moving services",
+"sub": "newhaven",
+"where": "r/newhaven",
+"url": "https://www.reddit.com/r/newhaven/comments/1ydx5hs/cttomd_moving_services/",
+"t": 1796571002,
+"author": "",
+"lists": [],
+"snippet": "I am looking for recommendations for a move from NH, CT to Bethesda, MD. Currently, I am leaning toward the UBox/Pods route but I was wondering ..."
 },
 {
 "id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-va/game8cff196ea",
@@ -8089,6 +8100,17 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Lee's Summit vs North Kansas City Missouri game on Dec 4, 2026."
+},
+{
+"id": "t3_1ydws9v",
+"title": "Hoboken",
+"sub": "nycrail",
+"where": "r/nycrail",
+"url": "https://www.reddit.com/r/nycrail/comments/1ydws9v/hoboken/",
+"t": 1796519942,
+"author": "",
+"lists": [],
+"snippet": "First time going to Hoboken since June. Brought my D7500 + 35mm Lens. Really loving the photos!"
 },
 {
 "id": "t3_1ydw192",
@@ -13028,30 +13050,8 @@
 "author": "",
 "lists": [],
 "snippet": "I'm a leasing agent selling apartments. While it's a sales job, I take a very consultant-like approach - I don't consider myself a salesman but\u2026"
-},
-{
-"id": "t3_1yc2lpe",
-"title": "Semi-rural HOA which was not disclosed and is functionally inactive",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yc2lpe/semirural_hoa_which_was_not_disclosed_and_is/",
-"t": 1796334635,
-"author": "",
-"lists": [],
-"snippet": "Moved into a home on a few acres in Virginia, a few months have passed and the neighbor came by to let us know there is an HOA for maintenance of ..."
-},
-{
-"id": "t3_1yc4ral",
-"title": "Elevator Building | 5 Blocks to Columbia Medical Center | Jan 1",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yc4ral/2150_studio_in_washington_heights_elevator/",
-"t": 1796334633,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm Darwin with Bohemia Realty Group. I'm showing a $2150/month studio at 3901 Broadway, right by West 163rd Street in Washington\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 134
 }
