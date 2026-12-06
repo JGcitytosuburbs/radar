@@ -1,5 +1,5 @@
 {
-"checked": 1796586453,
+"checked": 1796587354,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2238,16 +2238,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ya60l9",
-"t": 1796141785,
-"topics": []
-},
-{
-"id": "t3_1ya6ouz",
-"t": 1796142692,
-"topics": []
-},
 {
 "id": "t3_1y9oc23",
 "t": 1796142692,
@@ -6425,9 +6415,41 @@
 "id": "t3_1yegfdw",
 "t": 1796584612,
 "topics": []
+},
+{
+"id": "t3_1yeihz9",
+"t": 1796587310,
+"topics": []
+},
+{
+"id": "t3_1yei9tg",
+"t": 1796587310,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yeihz9",
+"title": "Who's mail room is this",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yeihz9/whos_mail_room_is_this/",
+"t": 1796587310,
+"author": "",
+"lists": [],
+"snippet": "Who's mail room is this my package was delivered to the wrong address and I can't find it. Supposed to be delivered to 101 Clinton."
+},
+{
+"id": "t3_1yei9tg",
+"title": "veterinary office",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yei9tg/veterinary_office/",
+"t": 1796587310,
+"author": "",
+"lists": [],
+"snippet": "Our cat has no medical history; however, we moved here from South Jersey and can't seem to find any good recommendations on Google or Yelp for a ..."
+},
 {
 "id": "t3_1yegfdw",
 "title": "Moving to NYC - Current property manager will only do official verification requests",
@@ -13005,30 +13027,8 @@
 "author": "",
 "lists": [],
 "snippet": "Hi! I'm looking for bars in Downtown JC that have live music. Which places do you recommend, and what days of the week do they usually have it?\u2026"
-},
-{
-"id": "t3_1ybz5ks",
-"title": "Any neetbros near JSQ?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybz5ks/any_neetbros_near_jsq/",
-"t": 1796326177,
-"author": "",
-"lists": [],
-"snippet": "According to the internet this refers to young people, and they can be neet for many reasons including caring for family members."
-},
-{
-"id": "t3_1ybzfvf",
-"title": "nj transit bus map?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybzfvf/nj_transit_bus_map/",
-"t": 1796326177,
-"author": "",
-"lists": [],
-"snippet": "where do I find a bus map? not the schedule, not the real time map, and not maps for individual lines. I want just a map that shows all the lines ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 125
+"checked_today": 127
 }
