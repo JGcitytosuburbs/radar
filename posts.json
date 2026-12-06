@@ -1,5 +1,5 @@
 {
-"checked": 1796558405,
+"checked": 1796559306,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2158,7 +2158,7 @@
 },
 {
 "key": "schools",
-"count": 19
+"count": 20
 },
 {
 "key": "commute",
@@ -2186,26 +2186,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y8mqha",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y8nnfn",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y9anhn",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y9hhiu",
-"t": 1796137974,
-"topics": []
-},
 {
 "id": "t3_1ya3g5h",
 "t": 1796139787,
@@ -6375,6 +6355,28 @@
 "id": "t3_1ye5h0s",
 "t": 1796557458,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/returning-super-essex-conference-boys-basketball-steals-leaders-for-2026-27-season.html",
+"t": 1796557868,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/game/ridgewood-west-lafayette-vs-sandy-valley-magnolia/freshman/12-12-2026/?c=fab9661b-dbba-4dd1-bfc2-be13a4b56cee",
+"t": 1796554822,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam00100e6b6a",
+"t": 1796544655,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
+"t": 1796541205,
+"topics": []
 }
 ],
 "held": [
@@ -6390,6 +6392,17 @@
 "snippet": "She needs some work but I love her. I'm getting a new roof as part of closing concessions. It took me years to get here but I finally have my ..."
 },
 {
+"id": "https://www.nj.com/highschoolsports/2026/12/returning-super-essex-conference-boys-basketball-steals-leaders-for-2026-27-season.html",
+"title": "Returning Super Essex Conference boys basketball steals leaders for 2026-27 season",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/returning-super-essex-conference-boys-basketball-steals-leaders-for-2026-27-season.html",
+"t": 1796557868,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 06, 2026, 6:48 a.m.. Boys Basketball: NJSIAA N1G4 Semifinal - Montclair vs. East Orange, March 3, Elijah Caldwell (3) of East ..."
+},
+{
 "id": "t3_1ye2tiq",
 "title": "The Atelier NYC",
 "sub": "movingtoNYC",
@@ -6399,6 +6412,39 @@
 "author": "",
 "lists": [],
 "snippet": "Hey friends 28yo f Lil bit into tennis, not amazing, but want a place with a court Want something modern with floor-to-ceiling height windows ..."
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/game/ridgewood-west-lafayette-vs-sandy-valley-magnolia/freshman/12-12-2026/?c=fab9661b-dbba-4dd1-bfc2-be13a4b56cee",
+"title": "Ridgewood vs Sandy Valley | Basketball | 12/12/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/oh/basketball/game/ridgewood-west-lafayette-vs-sandy-valley-magnolia/freshman/12-12-2026/?c=fab9661b-dbba-4dd1-bfc2-be13a4b56cee",
+"t": 1796554822,
+"author": "",
+"lists": [],
+"snippet": "The Ridgewood freshman basketball team has an away conference game @ Sandy Valley (Magnolia, OH) on Saturday, December 12 @ 11:15a."
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlta904c7dd9c",
+"title": "Team Highlights: Varsity Girls Basketball Madison High School vs. James W Robinson High School",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlta904c7dd9c",
+"t": 1796549293,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Robinson. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 5, 2026 | 10:00 AM PST | Fairfax, VA. Explore More. Warhawks Basketball Madison ..."
+},
+{
+"id": "https://knup.com/sports/cbb/predictions/james-madison-vs-longwood-prediction-betting-tips-12-6-2026/",
+"title": "James Madison vs Longwood Prediction on 12/6/2026 - CBB Betting Tips & Pick | Knup",
+"sub": "",
+"where": "knup.com",
+"url": "https://knup.com/sports/cbb/predictions/james-madison-vs-longwood-prediction-betting-tips-12-6-2026/",
+"t": 1796548918,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Longwood prediction, free tips & betting odds for CBB on 12/6/2026. Knup has all your CBB predictions."
 },
 {
 "id": "t3_1ye5ck1",
@@ -6443,6 +6489,17 @@
 "author": "",
 "lists": [],
 "snippet": "Anyone know of any Giving Trees in town? Also called Angel Trees per my wife? Thank you!"
+},
+{
+"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam00100e6b6a",
+"title": "Maplewood vs Lakeview - Boys Varsity Basketball 02/09/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam00100e6b6a",
+"t": 1796544655,
+"author": "",
+"lists": [],
+"snippet": "Maplewood vs Lakeview - Boys Varsity Basketball 02/09/2027 | Watch Live & On Demand. Lakeview vs. Maplewood High School. Feb 9, 2027 | 3:45 PM PST ..."
 },
 {
 "id": "t3_1ye3qss",
@@ -6509,6 +6566,17 @@
 "author": "",
 "lists": [],
 "snippet": "See who our recommended best bet is for Longwood vs. James Madison. Read our Longwood vs. James Madison prediction and find out which side the ..."
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
+"title": "Montclair vs Webb - Boys Junior Varsity Basketball 12/17/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
+"t": 1796541205,
+"author": "",
+"lists": [],
+"snippet": "Watch the Montclair vs Webb - Boys Junior Varsity Basketball 12/17/2026 live and on demand online on the NFHS Network."
 },
 {
 "id": "t3_1ye0wlu",
@@ -12911,74 +12979,8 @@
 "author": "",
 "lists": [],
 "snippet": "I know the Hoboken Hospital has classes, but anywhere else? Upvote 1. Downvote 1 Go to comments. Share. Comments Section."
-},
-{
-"id": "t3_1ybumre",
-"title": "BOOM vs Hob Dental Arts",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ybumre/boom_vs_hob_dental_arts/",
-"t": 1796317494,
-"author": "",
-"lists": [],
-"snippet": "As the title implies, I'm looking for dental recommendations. For insurance purposes, I'm between BOOM smiles and Hoboken Dental Arts. Has anyone\u2026"
-},
-{
-"id": "https://athlonsports.com/college-basketball/james-madison-dukes-at-elon-phoenix-ncaab-prediction-picks-odds-dec3-2026",
-"title": "James Madison vs. Elon Preview: Dukes Look to Extend Six-Game Winning Streak on the Road",
-"sub": "",
-"where": "athlonsports.com",
-"url": "https://athlonsports.com/college-basketball/james-madison-dukes-at-elon-phoenix-ncaab-prediction-picks-odds-dec3-2026",
-"t": 1796317430,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Elon Preview: Dukes Look to Extend Six-Game Winning Streak on the Road. A comprehensive preview, including betting odds and ..."
-},
-{
-"id": "https://www.tonyspicks.com/2026/12/03/james-madison-vs-elon-prediction-picks-12-3-26/",
-"title": "James Madison vs Elon Prediction and College Basketball Picks \u2013 Thu, Dec 3",
-"sub": "",
-"where": "tonyspicks.com",
-"url": "https://www.tonyspicks.com/2026/12/03/james-madison-vs-elon-prediction-picks-12-3-26/",
-"t": 1796317238,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Elon prediction and college basketball picks for Dec 3: Tony Tellez takes the under 148.5, backing a stingy James Madison defense ..."
-},
-{
-"id": "https://www.on3.com/college/basketball/scoreboard/1463368/",
-"title": "James Madison vs Coastal Carolina - College Basketball - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/basketball/scoreboard/1463368/",
-"t": 1796317068,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs Coastal Carolina."
-},
-{
-"id": "https://chsaanow.com/sports/ice-hockey/games/2027/01/22/summit-at-mullen",
-"title": "Summit vs. Mullen: Colorado High School Ice Hockey, Jan. 22, 2027 | CHSAANow.com",
-"sub": "",
-"where": "chsaanow.com",
-"url": "https://chsaanow.com/sports/ice-hockey/games/2027/01/22/summit-at-mullen",
-"t": 1796314221,
-"author": "",
-"lists": [],
-"snippet": "Summit vs. Mullen, Colorado high school ice hockey, Jan. 22, 2027. Game information. Friday, Jan. 22, 2027; 8:30 PM MT. 4A. Non-League. Scoreboard ..."
-},
-{
-"id": "https://www.si.com/high-school/stats/texas/basketball/games/7141471-madison-vs-houston-math-science-tech",
-"title": "Madison vs Houston Math Science & Tech Boys Basketball - Dec 4, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/texas/basketball/games/7141471-madison-vs-houston-math-science-tech",
-"t": 1796313804,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs Houston Math Science & Tech Texas game on Dec 4, 2026."
 }
 ],
 "checked_week": 800,
-"checked_today": 132
+"checked_today": 136
 }
