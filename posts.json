@@ -1,5 +1,5 @@
 {
-"checked": 1796543055,
+"checked": 1796543959,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2147,11 +2147,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9psbk",
-"t": 1796137974,
-"topics": []
-},
 {
 "id": "t3_1y9rgvb",
 "t": 1796137974,
@@ -6328,9 +6323,69 @@
 "id": "t3_1ye0f8n",
 "t": 1796540315,
 "topics": []
+},
+{
+"id": "t3_1ye3qss",
+"t": 1796543924,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ye3qss",
+"title": "Large Room Available December 7Th Move in Ready!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ye3qss/large_room_available_december_7th_move_in_ready/",
+"t": 1796543924,
+"author": "",
+"lists": [],
+"snippet": "Large apartment in an elevator building! Ample common area, fully equipped kitchen, two full bathrooms, hardwood floors, recessed lighting. Internet ..."
+},
+{
+"id": "t3_1ydz2y8",
+"title": "We close on Tuesday and still no CTC",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydz2y8/we_close_on_tuesday_and_still_no_ctc/",
+"t": 1796543922,
+"author": "",
+"lists": [],
+"snippet": "We've been told since Wednesday by our bank theyre waiting on one more thing to give us the CTC. Our loan processor did say we will be able to close ..."
+},
+{
+"id": "t3_1ydz55i",
+"title": "GA 200k 6.125%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydz55i/ga_200k_6125/",
+"t": 1796543922,
+"author": "",
+"lists": [],
+"snippet": "It was a long painful process."
+},
+{
+"id": "t3_1ye0ht4",
+"title": "Got the keys!!! Midwest USA, $165k, 6.62%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ye0ht4/got_the_keys_midwest_usa_165k_662/",
+"t": 1796543922,
+"author": "",
+"lists": [],
+"snippet": "There are plenty of towns in the Midwest with a Starbucks every few blocks with houses this price. Cedar Rapids, Iowa is the place to start for ..."
+},
+{
+"id": "t3_1ydyxdq",
+"title": "Indiana, 225K, 6.875",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydyxdq/indiana_225k_6875/",
+"t": 1796543922,
+"author": "",
+"lists": [],
+"snippet": "114 votes, 13 comments. Not big on pizza (lactose intolerant) so we got subway Today is our first night over at the house It feels weird But I've\u2026"
+},
 {
 "id": "t3_1ye0wlu",
 "title": "[South Bronx / Mott Haven] Room in 2BR/2BA apartment",
@@ -12875,61 +12930,6 @@
 "author": "",
 "lists": [],
 "snippet": "16 votes, 14 comments. Hi everyone, I found a girl's ID named \u201cKah W\u201d last name L. on the street in Exchange Place today."
-},
-{
-"id": "t3_1ybkcgu",
-"title": "Overnight UHaul parking?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybkcgu/overnight_uhaul_parking/",
-"t": 1796304481,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for a place to park a UHaul from Saturday to Monday. Willing to pay <$100. Does such a place exist in JC?"
-},
-{
-"id": "t3_1ybn9n4",
-"title": "Bobby with no legs",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybn9n4/bobby_with_no_legs/",
-"t": 1796304481,
-"author": "",
-"lists": [],
-"snippet": "One of the Spanish guys who'd hang out all weekend at the Tulsa gas station on Henderson Street was in the Tunnel Bar for a six pack of beer and ..."
-},
-{
-"id": "t3_1ybhhgr",
-"title": "Dog Grooming Woof Self Service",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybhhgr/dog_grooming_woof_self_service/",
-"t": 1796304481,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have experience using this? I've used the one at the Petco in Clifton and it works out pretty well and is a bit cheaper ($20 vs $30) ..."
-},
-{
-"id": "t3_1ybhwtu",
-"title": "Pickup truck parking",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybhwtu/pickup_truck_parking/",
-"t": 1796304481,
-"author": "",
-"lists": [],
-"snippet": "Are there any lots or garages that allow/-commodore a stock pickup truck?"
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-torrance/freshman/12-5-2026/?c=59e6c01a-ebb4-4177-852e-1e6ea6b8aad6",
-"title": "Torrance vs Montclair | Soccer | 12/05/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-torrance/freshman/12-5-2026/?c=59e6c01a-ebb4-4177-852e-1e6ea6b8aad6",
-"t": 1796302089,
-"author": "",
-"lists": [],
-"snippet": "The Torrance freshman soccer team has an away non-conference match @ Montclair (CA) on Saturday, December 5 @ 2:55p."
 }
 ],
 "checked_week": 800,
