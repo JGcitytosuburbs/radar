@@ -1,8 +1,21 @@
 {
-"checked": 1796539451,
+"checked": 1796540352,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ye0234",
+"title": "Looking for 4 bedroom apartment starting January",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ye0234/looking_for_4_bedroom_apartment_starting_january/",
+"t": 1796540315,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hey all! Me and my friends are searching for a four bed apartment to rent starting January. Ideal neighborhoods are: williamsburg, ..."
+},
 {
 "id": "t3_1ye0oj4",
 "title": "r/jerseycity on Reddit: Looking for apartment recs near PATH \u2013 commuting to WTC, budget ...",
@@ -2106,7 +2119,7 @@
 },
 {
 "key": "schools",
-"count": 20
+"count": 19
 },
 {
 "key": "commute",
@@ -2125,59 +2138,15 @@
 "count": 5
 },
 {
-"key": "taxes",
+"key": "selling",
 "count": 3
 },
 {
-"key": "selling",
-"count": 3
+"key": "taxes",
+"count": 2
 }
 ],
 "seen": [
-{
-"id": "t3_1ya21q3",
-"t": 1796135671,
-"topics": []
-},
-{
-"id": "t3_1y9pn82",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1ya39wh",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y8kgdl",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y8ua94",
-"t": 1796137974,
-"topics": [
-"taxes"
-]
-},
-{
-"id": "t3_1y8i9r8",
-"t": 1796137974,
-"topics": []
-},
-{
-"id": "t3_1y8uepd",
-"t": 1796137974,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1y8frub",
-"t": 1796137974,
-"topics": []
-},
 {
 "id": "t3_1y9psbk",
 "t": 1796137974,
@@ -6319,9 +6288,126 @@
 "id": "t3_1ye2bjx",
 "t": 1796539410,
 "topics": []
+},
+{
+"id": "t3_1ye0wlu",
+"t": 1796540315,
+"topics": []
+},
+{
+"id": "t3_1ye0i5d",
+"t": 1796540315,
+"topics": []
+},
+{
+"id": "t3_1ye1yjq",
+"t": 1796540315,
+"topics": []
+},
+{
+"id": "t3_1ye0234",
+"t": 1796540315,
+"topics": []
+},
+{
+"id": "t3_1ydxh3f",
+"t": 1796540315,
+"topics": []
+},
+{
+"id": "t3_1ye1v91",
+"t": 1796540315,
+"topics": []
+},
+{
+"id": "t3_1ydytrd",
+"t": 1796540315,
+"topics": []
+},
+{
+"id": "t3_1ye0f8n",
+"t": 1796540315,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ye0wlu",
+"title": "[South Bronx / Mott Haven] Room in 2BR/2BA apartment",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ye0wlu/south_bronx_mott_haven_room_in_2br2ba_apartment/",
+"t": 1796540315,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking for a responsible, clean, and considerate roommate to share my 2-bedroom, 2-bathroom apartment in the South Bronx."
+},
+{
+"id": "t3_1ye0i5d",
+"title": "urgent housing need studio, 1 bedroom, sublet",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ye0i5d/urgent_housing_need_studio_1_bedroom_sublet/",
+"t": 1796540315,
+"author": "",
+"lists": [],
+"snippet": "hey my current lease is up december 14th. Ive been looking for housing for over a month, been ghosted by brokers and subletters unfortunately! My\u2026"
+},
+{
+"id": "t3_1ye1yjq",
+"title": "Looking for a Roommate/Room",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ye1yjq/looking_for_a_roommateroom/",
+"t": 1796540315,
+"author": "",
+"lists": [],
+"snippet": "A little about me, I'm a recent fine art graduate and currently live in Brooklyn. I just turned 27 (F) and work as a photographer for a luxury jewelry ..."
+},
+{
+"id": "t3_1ydxh3f",
+"title": "How to deal with the heat!!??",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ydxh3f/how_to_deal_with_the_heat/",
+"t": 1796540315,
+"author": "",
+"lists": [],
+"snippet": "19 votes, 64 comments. I can't take it! It's so bad. I'm dying. I can only crack my windows because I have a cat and I'm on a high floor."
+},
+{
+"id": "t3_1ye1v91",
+"title": "Anyone live in StuyTown? How is it",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ye1v91/anyone_live_in_stuytown_how_is_it/",
+"t": 1796540315,
+"author": "",
+"lists": [],
+"snippet": "The area looks nice but I'm curious about the safety and accessibility. Upvote 1. Downvote 2 Go to comments. Share. Comments Section."
+},
+{
+"id": "t3_1ydytrd",
+"title": "Packages keep getting stolen. Landlord does not seem to care (and other grievances)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ydytrd/packages_keep_getting_stolen_landlord_does_not/",
+"t": 1796540315,
+"author": "",
+"lists": [],
+"snippet": "I'm mostly just looking for advice. I had someone CUT into one of my packages in the lobby last week and remove the contents. Luckily it was just\u2026"
+},
+{
+"id": "t3_1ye0f8n",
+"title": "So, what's the best way to pay the rent?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ye0f8n/so_whats_the_best_way_to_pay_the_rent/",
+"t": 1796540315,
+"author": "",
+"lists": [],
+"snippet": "I'm debating whether to do checks, money orders, tenant portal, or Flex. My landlord (?) is really pushing Flex."
+},
 {
 "id": "t3_1ye2bjx",
 "title": "Accident Involving Scooter and Bike",
@@ -12844,85 +12930,8 @@
 "author": "",
 "lists": [],
 "snippet": "The Torrance freshman soccer team has an away non-conference match @ Montclair (CA) on Saturday, December 5 @ 2:55p."
-},
-{
-"id": "t3_1ybrnc7",
-"title": "Got the keys! Upstate NY, $165k, 6.5%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ybrnc7/got_the_keys_upstate_ny_165k_65/",
-"t": 1796301766,
-"author": "",
-"lists": [],
-"snippet": "96 votes, 17 comments. After months of tirelessly searching, we found our first home on FB Marketplace (no lie)."
-},
-{
-"id": "t3_1ybq2l7",
-"title": "Should we have bought more house?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ybq2l7/should_we_have_bought_more_house/",
-"t": 1796301766,
-"author": "",
-"lists": [],
-"snippet": "My wife and I make about 315k and we bought a house for 500k with nothing down, last year. Our mortgage is about 14 percent of our gross income."
-},
-{
-"id": "https://www.dimers.com/cbb/news/james-madison-vs-elon-prediction-12-03-2026-ac",
-"title": "James Madison vs. Elon prediction favors Dukes on Dec. 3, 2026 - Dimers",
-"sub": "",
-"where": "dimers.com",
-"url": "https://www.dimers.com/cbb/news/james-madison-vs-elon-prediction-12-03-2026-ac",
-"t": 1796300443,
-"author": "",
-"lists": [],
-"snippet": "The Dukes have a 60.2% win probability, and the best value is on the under at 146.5. James Madison vs. Elon Prediction. James Madison Dukes vs."
-},
-{
-"id": "https://www.fubo.tv/news/ncaam/james-madison-at-elon-where-to-watch-stream-info-tv-channel-and-live-updates-december-03-2026/",
-"title": "James Madison at Elon - Where to Watch, Stream Info, TV Channel, and Live Updates ...",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/news/ncaam/james-madison-at-elon-where-to-watch-stream-info-tv-channel-and-live-updates-december-03-2026/",
-"t": 1796299997,
-"author": "",
-"lists": [],
-"snippet": "How to Watch James Madison vs Elon.. Date. December 03, 2026. \ud83d\udd70\ufe0f. Time. 07:00 PM ..."
-},
-{
-"id": "https://www.versussportssimulator.com/college-basketball/game-preview/2026-12-03/James%20Madison-vs-Elon",
-"title": "James Madison vs Elon Prediction, Dec. 3, 2026 | Versus Sports Simulator",
-"sub": "",
-"where": "versussportssimulator.com",
-"url": "https://www.versussportssimulator.com/college-basketball/game-preview/2026-12-03/James%20Madison-vs-Elon",
-"t": 1796298155,
-"author": "",
-"lists": [],
-"snippet": "Versus projects James Madison to beat Elon 76-72, with a 62% chance to win. Free D1 college basketball game preview for Thursday, Dec. 3, 2026."
-},
-{
-"id": "t3_1ybpxug",
-"title": "Lost an earring while out in JC tonight :(",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybpxug/lost_an_earring_while_out_in_jc_tonight/",
-"t": 1796297246,
-"author": "",
-"lists": [],
-"snippet": "They're gold leverback clasp earrings with an amethyst in the setting, and they were made for her by a friend as a gift, so I don't think I will ever ..."
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-st-peters-prep-jersey-city/12-9-2026/?c=613885b6-5121-4970-8d43-38e016534158",
-"title": "St. Peter's Prep vs Montclair | Basketball | 12/09/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-st-peters-prep-jersey-city/12-9-2026/?c=613885b6-5121-4970-8d43-38e016534158",
-"t": 1796297215,
-"author": "",
-"lists": [],
-"snippet": "The St. Peter's Prep varsity basketball team has an away non-conference game @ Montclair (NJ) on Wednesday, December 9 @ 6p."
 }
 ],
 "checked_week": 800,
-"checked_today": 128
+"checked_today": 136
 }
