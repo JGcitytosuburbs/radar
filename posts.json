@@ -1,5 +1,5 @@
 {
-"checked": 1796583748,
+"checked": 1796584648,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2218,7 +2218,7 @@
 },
 {
 "key": "family",
-"count": 17
+"count": 16
 },
 {
 "key": "towns",
@@ -2238,13 +2238,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ya4k3d",
-"t": 1796141783,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1ya60l9",
 "t": 1796141785,
@@ -6427,9 +6420,25 @@
 "id": "t3_1yegai0",
 "t": 1796581907,
 "topics": []
+},
+{
+"id": "t3_1yegfdw",
+"t": 1796584612,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yegfdw",
+"title": "Moving to NYC - Current property manager will only do official verification requests",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yegfdw/moving_to_nyc_current_property_manager_will_only/",
+"t": 1796584612,
+"author": "",
+"lists": [],
+"snippet": "I've taken a job in NYC and I'm moving from out of state. I toured a place I liked, but the agent wants a landlord reference."
+},
 {
 "id": "t3_1yeg38q",
 "title": "BBC Reports At Least 30% of StreetEasy Listings use AI Images",
@@ -6992,6 +7001,17 @@
 "snippet": "The Ridgewood freshman basketball team has an away conference game @ Sandy Valley (Magnolia, OH) on Saturday, December 12 @ 11:15a."
 },
 {
+"id": "https://www.flohockey.tv/teams/7940397-green-bay-gamblers/videos?playing=16537840",
+"title": "Replay: Home - 2026 Green Bay vs Madison | Dec 5 @ 7 PM - FloHockey - Hockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/teams/7940397-green-bay-gamblers/videos?playing=16537840",
+"t": 1796554007,
+"author": "",
+"lists": [],
+"snippet": "Replay: Home - 2026 Madison vs Green Bay | Nov 14 @ 6 PM. 3:25:00. Replay: Home - 2026 Madison vs Green Bay | Nov 14 @ 6 PM. Pro \u00b7 Nov 14 \u00b7 Replay ..."
+},
+{
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamca0bb49aee",
 "title": "Montclair vs Linden - Girls Varsity Basketball 02/03/2027 | Live & On Demand",
 "sub": "",
@@ -7034,6 +7054,17 @@
 "author": "",
 "lists": [],
 "snippet": "Madison vs. Robinson. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 5, 2026 | 10:00 AM PST | Fairfax, VA. Explore More. Warhawks Basketball Madison ..."
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlt7bb0dcfa35",
+"title": "Team Highlights: Varsity Girls Basketball Madison High School vs. C G Woodson ... - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlt7bb0dcfa35",
+"t": 1796549293,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. C.G. Woodson. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 5, 2026 | 11:45 AM PST | Fairfax, VA. Explore More. Warhawks Basketball ..."
 },
 {
 "id": "https://knup.com/sports/cbb/predictions/james-madison-vs-longwood-prediction-betting-tips-12-6-2026/",
@@ -12996,41 +13027,8 @@
 "author": "",
 "lists": [],
 "snippet": "where do I find a bus map? not the schedule, not the real time map, and not maps for individual lines. I want just a map that shows all the lines ..."
-},
-{
-"id": "t3_1ybxxek",
-"title": "Delight Deli (SW Hoboken)",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ybxxek/delight_deli_sw_hoboken/",
-"t": 1796326174,
-"author": "",
-"lists": [],
-"snippet": "Delight deli is gone - they suddenly closed a few weeks ago and since then every day the storefront gets emptier and emptier with all trash and\u2026"
-},
-{
-"id": "t3_1ybwfl5",
-"title": "Park + Garden Garage Reviews",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ybwfl5/park_garden_garage_reviews/",
-"t": 1796326174,
-"author": "",
-"lists": [],
-"snippet": "I'm looking to leave Laz because the price increase is up to $488. I'm considering Park + Garden but am a little nervous about the automated ..."
-},
-{
-"id": "t3_1yby76f",
-"title": "Does anyone have a standard poodle breeder recommendation?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yby76f/does_anyone_have_a_standard_poodle_breeder/",
-"t": 1796326174,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have a standard poodle breeder recommendation? Recommendations. Thank you! Upvote 0. Downvote 1 Go to comments"
 }
 ],
 "checked_week": 800,
-"checked_today": 138
+"checked_today": 139
 }
