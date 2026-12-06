@@ -1,5 +1,5 @@
 {
-"checked": 1796573741,
+"checked": 1796574649,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2167,7 +2167,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 25
+"count": 24
 },
 {
 "key": "schools",
@@ -2179,7 +2179,7 @@
 },
 {
 "key": "family",
-"count": 15
+"count": 17
 },
 {
 "key": "towns",
@@ -2199,68 +2199,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9ln4k",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1y9n84c",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1y9krxv",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1y9dh06",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1y9qa3q",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1y9mtpa",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1y9dcsa",
-"t": 1796139793,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1y9gpnx",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1y9kz99",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1ya58jo",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1y9gl6z",
-"t": 1796140878,
-"topics": []
-},
-{
-"id": "t3_1y9sb88",
-"t": 1796140878,
-"topics": []
-},
 {
 "id": "t3_1y9i7ih",
 "t": 1796140878,
@@ -6392,9 +6330,205 @@
 "id": "https://www.maxpreps.com/news/Cxw-zlVYPU2o9tvGRZ8GUw/soccer-recap-montclair-climbs-above-500-with-win-over-huntington-beach--how-to-watch.htm",
 "t": 1796563719,
 "topics": []
+},
+{
+"id": "t3_1ye98xb",
+"t": 1796574599,
+"topics": []
+},
+{
+"id": "t3_1ye9aeh",
+"t": 1796574599,
+"topics": []
+},
+{
+"id": "t3_1yeb6wo",
+"t": 1796574599,
+"topics": []
+},
+{
+"id": "t3_1yed58q",
+"t": 1796574599,
+"topics": []
+},
+{
+"id": "t3_1yebm0y",
+"t": 1796574599,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yeazcw",
+"t": 1796574603,
+"topics": []
+},
+{
+"id": "t3_1ye0r6p",
+"t": 1796574603,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yea521",
+"t": 1796574603,
+"topics": []
+},
+{
+"id": "t3_1yebir8",
+"t": 1796574603,
+"topics": []
+},
+{
+"id": "t3_1yebl9l",
+"t": 1796574603,
+"topics": []
+},
+{
+"id": "t3_1ye9zkz",
+"t": 1796574603,
+"topics": []
+},
+{
+"id": "t3_1yecbpg",
+"t": 1796574610,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yecbpg",
+"title": "Subleasing room in Greenpoint",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yecbpg/subleasing_room_in_greenpoint/",
+"t": 1796574610,
+"author": "",
+"lists": [],
+"snippet": "Sublease Available | December 10 \u2013 January 7 I'm subleasing my fully furnished room in Greenpoint near McGolrick park for $1700 (utilities\u2026"
+},
+{
+"id": "t3_1yeazcw",
+"title": "Perquin closed??",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yeazcw/perquin_closed/",
+"t": 1796574603,
+"author": "",
+"lists": [],
+"snippet": "What happened to the Perquin restaurant near Washington Street? Been closed for a month and their website doesn't have any way to order. Are they\u2026"
+},
+{
+"id": "t3_1ye0r6p",
+"title": "r/jerseycity on Reddit: Meet PATH's New Map (official PANYNJ blog about the new design of ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ye0r6p/meet_paths_new_map_official_panynj_blog_about_the/",
+"t": 1796574603,
+"author": "",
+"lists": [],
+"snippet": "I memorized it when I was a kid."
+},
+{
+"id": "t3_1yea521",
+"title": "How can I sublease or find a stay in Jersey City, excluding Airbnb and Hotels?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yea521/how_can_i_sublease_or_find_a_stay_in_jersey_city/",
+"t": 1796574603,
+"author": "",
+"lists": [],
+"snippet": "For a stay that length, I would look at Furnished Finder and the sublets section on Craigslist first, and post in the apartments megathread pinned in ..."
+},
+{
+"id": "t3_1yebir8",
+"title": "Fatass request - best calzone in JC",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yebir8/fatass_request_best_calzone_in_jc/",
+"t": 1796574603,
+"author": "",
+"lists": [],
+"snippet": "You missed it yesterday \u2014 Madame meats at the farmers markets, not sure where else she will be this season. The cheeseburger calzone is always a ..."
+},
+{
+"id": "t3_1yebl9l",
+"title": "Gym recommendations in Jersey City?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yebl9l/gym_recommendations_in_jersey_city/",
+"t": 1796574603,
+"author": "",
+"lists": [],
+"snippet": "Hey guys! Looking to join a gym in JC and wanted to see if anyone has recommendations. I'm open to places around Newport, Grove St, or Journal\u2026"
+},
+{
+"id": "t3_1ye9zkz",
+"title": "Package theft in the heights",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ye9zkz/package_theft_in_the_heights/",
+"t": 1796574603,
+"author": "",
+"lists": [],
+"snippet": "Hope you like frozen dog food! Package was left around 9:15pm and stolen at 12:45AM from Thorne St in the Heights. Anyone else experience a theft\u2026"
+},
+{
+"id": "t3_1ye98xb",
+"title": "Happy birthday to Internet dude and Morris County legend Craig Newmark. Born in Morristown",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ye98xb/happy_birthday_to_internet_dude_and_morris_county/",
+"t": 1796574599,
+"author": "",
+"lists": [],
+"snippet": "Thanks! I appreciate it, turning 74..."
+},
+{
+"id": "t3_1ye9aeh",
+"title": "Writer & Middlesex County legend Joyce Kilmer was born in New Brunswick on this date in ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ye9aeh/writer_middlesex_county_legend_joyce_kilmer_was/",
+"t": 1796574599,
+"author": "",
+"lists": [],
+"snippet": "Writer & Middlesex County legend Joyce Kilmer was born in New Brunswick on this date in 1886. WWI vet; best known for a short poem titled \"Trees\" ..."
+},
+{
+"id": "t3_1yeb6wo",
+"title": "More Data center Disasters",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yeb6wo/more_data_center_disasters/",
+"t": 1796574599,
+"author": "",
+"lists": [],
+"snippet": "wccftech.com. New Jersey residents are suing Microsoft, Nebius, and DataOne after an AI datacenter running 62 gas generators all day caused home ..."
+},
+{
+"id": "t3_1yed58q",
+"title": "Sunday morning Three Little Pigs...Taylor egg and cheese wirh sausage and bacon on an egg bagel",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yed58q/sunday_morning_three_little_pigstaylor_egg_and/",
+"t": 1796574599,
+"author": "",
+"lists": [],
+"snippet": "35 votes, 17 comments. Played it safe by not putting ham in the description. Still, its pork roll."
+},
+{
+"id": "t3_1yebm0y",
+"title": "Jesse Eisenberg calls community theater his 'haven' as a kid in New Jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yebm0y/jesse_eisenberg_calls_community_theater_his_haven/",
+"t": 1796574599,
+"author": "",
+"lists": [],
+"snippet": "Jesse Eisenberg's new film, \"The Debut,\" draws inspiration from his earliest days as an actor in New Jersey."
+},
 {
 "id": "t3_1ye7om5",
 "title": "Apparently, my Spotify Doppelg\u00e4nger lives in Hoboken, NJ",
@@ -12862,140 +12996,8 @@
 "author": "",
 "lists": [],
 "snippet": "Jersey Premier Pools & Spas (Jersey Premier Construction Services LLC), located at 3015 S. White Horse Pike, Hammonton, NJ. The business shares its ..."
-},
-{
-"id": "t3_1ybospw",
-"title": "Strange bright red spot appeared in the middle of the New Jersey Pine Barrens",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybospw/strange_bright_red_spot_appeared_in_the_middle_of/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "46 votes, 24 comments. Hello, I came across something pretty unusual while looking for historical areas to mental detect in New Jersey."
-},
-{
-"id": "t3_1ybh4jc",
-"title": "Does anyone remember the New Jersey-specific Coors Light logo from the late '90s / early 2000s?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybh4jc/does_anyone_remember_the_new_jerseyspecific_coors/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "I believe it was on the cans themselves, but it may have been on the cardboard cases or promotional signage in liquor stores? The closest thing I've ..."
-},
-{
-"id": "t3_1ybp6nf",
-"title": "New Jersey New Tenant Eviction proposal",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybp6nf/new_jersey_new_tenant_eviction_proposal/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "I watch a YouTube channel that's a judge in Michigan, each Friday he does a landlord docket. Lots of people get setup with payment plans, ..."
-},
-{
-"id": "t3_1ybyysb",
-"title": "Concessions at Smodcastle Cinemas Tonight!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybyysb/concessions_at_smodcastle_cinemas_tonight/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "TONIGHT, my movie, CONCESSIONS will be playing at Kevin Smith's Smodcastle Cinemas at 7:30 PM. It's about the last day at a closing movie theater ..."
-},
-{
-"id": "t3_1ybgtkt",
-"title": "You have to pay to be an organ donor?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybgtkt/you_have_to_pay_to_be_an_organ_donor/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "63 votes, 29 comments. Not sure if this is the right sub for this, but whatever Got my vehicle registration renewal in the mail recently and ..."
-},
-{
-"id": "t3_1ybw0f9",
-"title": "cleanest/most frequented clothing drop-off sites?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybw0f9/cleanestmost_frequented_clothing_dropoff_sites/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "Churches that have thrift shops. Those big bins you see outside of firehouses et cetera are third party companies that sell clothes by the bulk to rag ..."
-},
-{
-"id": "t3_1ybrfey",
-"title": "New Jersey Driver license",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybrfey/new_jersey_driver_license/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone, I am Canadian, moved to the US, specifically to new Jersey in sept. I hold a G licence from Ontario."
-},
-{
-"id": "t3_1ybtnk1",
-"title": "Russian diesel tankers blocked from entering New Jersey port",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybtnk1/russian_diesel_tankers_blocked_from_entering_new/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "311 votes, 18 comments. New Jersey turns away two Russian diesel tankers as the governor blasts Trump's deal with Putin to ship the fuel \"corrupt ..."
-},
-{
-"id": "t3_1ybizc9",
-"title": "Anyone interested in creating an all woman friend group? (20s-30s)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybizc9/anyone_interested_in_creating_an_all_woman_friend/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "54 votes, 26 comments. Edit 2: Hi everyone! I made a discord group cause Reddit is being weird and won't let me make a gc. So DM me for the link!\u2026"
-},
-{
-"id": "t3_1ybi8go",
-"title": "Did anyone see a green fireball meteor in the sky in Northern NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ybi8go/did_anyone_see_a_green_fireball_meteor_in_the_sky/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "The other week I saw 3 shooting stars in one night. Turns out there was a meteor shower."
-},
-{
-"id": "t3_1yb5qcq",
-"title": "Who else loves this place?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yb5qcq/who_else_loves_this_place/",
-"t": 1796321181,
-"author": "",
-"lists": [],
-"snippet": "12 votes, 10 comments. Down the road is one more bar and grill, smaller, quieter, same vibe. I think it's the same family."
-},
-{
-"id": "t3_1ybgyu2",
-"title": "NY moving to NJ: how do I get my car transferred?",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ybgyu2/ny_moving_to_nj_how_do_i_get_my_car_transferred/",
-"t": 1796317531,
-"author": "",
-"lists": [],
-"snippet": "NY moving to NJ: how do I get my car transferred? I thought this ... Moving to New Jersey - areas to live for a 5-day commute to Midtown ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 149
 }
