@@ -1,5 +1,5 @@
 {
-"checked": 1796566527,
+"checked": 1796567426,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2166,7 +2166,7 @@
 },
 {
 "key": "family",
-"count": 16
+"count": 15
 },
 {
 "key": "towns",
@@ -2186,33 +2186,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ya2jju",
-"t": 1796139787,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1y9qy89",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1ya5n58",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1ya3a3n",
-"t": 1796139793,
-"topics": []
-},
-{
-"id": "t3_1ya50x4",
-"t": 1796139793,
-"topics": []
-},
 {
 "id": "t3_1ya48tu",
 "t": 1796139793,
@@ -6379,9 +6352,89 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ye9gvt",
+"t": 1796567380,
+"topics": []
+},
+{
+"id": "t3_1ye7ff0",
+"t": 1796567380,
+"topics": []
+},
+{
+"id": "t3_1ye2ei8",
+"t": 1796567380,
+"topics": []
+},
+{
+"id": "t3_1ye9dhs",
+"t": 1796567380,
+"topics": []
+},
+{
+"id": "t3_1ye8qza",
+"t": 1796567390,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ye8qza",
+"title": "Room wanted, 1200, femmes/thems preferred",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ye8qza/room_wanted_1200_femmesthems_preferred/",
+"t": 1796567390,
+"author": "",
+"lists": [],
+"snippet": "Hii! Teacher, 30, looking for a room with femmes / thems for 1200 monthly. Move in date Dec 14. Crown heights but flexible for neighborhood."
+},
+{
+"id": "t3_1ye9gvt",
+"title": "Can anyone recommend a male massage therapist ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ye9gvt/can_anyone_recommend_a_male_massage_therapist/",
+"t": 1796567380,
+"author": "",
+"lists": [],
+"snippet": "Seeking a male massage therapist for a male client in Central NJ. Any recommendation is appreciated."
+},
+{
+"id": "t3_1ye7ff0",
+"title": "Cigar lounge",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ye7ff0/cigar_lounge/",
+"t": 1796567380,
+"author": "",
+"lists": [],
+"snippet": "Has anyone been to the cigar lounge emberlux in South Hackensack. I wa thinking of bringing hubby there as a surprise as it looks like it's ..."
+},
+{
+"id": "t3_1ye2ei8",
+"title": "Has anyone passed by a lottery machine where someone put in credits but never redeemed it?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ye2ei8/has_anyone_passed_by_a_lottery_machine_where/",
+"t": 1796567380,
+"author": "",
+"lists": [],
+"snippet": "This happened to me last night at the gas station and I was fortunate enough to get a free lottery ticket out of it. Unfortunately I didn't win\u2026"
+},
+{
+"id": "t3_1ye9dhs",
+"title": "Lost belongings-Friday 12/4",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ye9dhs/lost_belongingsfriday_124/",
+"t": 1796567380,
+"author": "",
+"lists": [],
+"snippet": "Hey thriends especially New Jersey and PA! My son is in a band and last night driving home from The Stone pony, their U-Haul back door came open ..."
+},
 {
 "id": "t3_1ye19t9",
 "title": "We did it! New Mexico, $350, 3.2%",
@@ -12926,63 +12979,8 @@
 "author": "",
 "lists": [],
 "snippet": "Disclaimer: if you are interested please message via the Leasebreak link) Bright & Spacious 1BR in Clinton Hill | Pet-Friendly, In-Unit Laundry &\u2026"
-},
-{
-"id": "t3_1ybw4rm",
-"title": "ISO 2 bed downtown manhattan",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybw4rm/iso_2_bed_downtown_manhattan/",
-"t": 1796317502,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm looking for a 2 bed close to subway lines in downtown Manhattan. I work in NJ but am moving to, so trying to make commute as seamless as\u2026"
-},
-{
-"id": "t3_1ybxgzx",
-"title": "Comparing home warranty companies Nevada realtors recommend at closing",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ybxgzx/comparing_home_warranty_companies_nevada_realtors/",
-"t": 1796317500,
-"author": "",
-"lists": [],
-"snippet": "First-time buyer here closing on a townhouse in Henderson. Our agent handed us a flyer listing three different home warranty companies Nevada\u2026"
-},
-{
-"id": "t3_1ybw4nj",
-"title": "No Permits",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ybw4nj/no_permits/",
-"t": 1796317500,
-"author": "",
-"lists": [],
-"snippet": "I'm under contract for a property that was flipped by a company and received extensive cosmetic and electrical updates, ie. Renovated kitchen\u2026"
-},
-{
-"id": "t3_1ybucpt",
-"title": "(In Sweden) Buying a house with a low asking price but around 500k SEK worth of ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ybucpt/in_sweden_buying_a_house_with_a_low_asking_price/",
-"t": 1796317500,
-"author": "",
-"lists": [],
-"snippet": "So, which option makes the most financial sense in the long run? We're a family with two young children, so we would need to hire professionals ..."
-},
-{
-"id": "t3_1ybtlzo",
-"title": "The 14 Best Places to Live in New Jersey, Ranked by U.S. News",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ybtlzo/the_14_best_places_to_live_in_new_jersey_ranked/",
-"t": 1796317496,
-"author": "",
-"lists": [],
-"snippet": "11 votes, 31 comments. U.S. News ranked 14 NJ cities in its 2026-2027 Best Places to Live. See all 14, plus why Clifton took No. 1 despite a low\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 134
+"checked_today": 137
 }
