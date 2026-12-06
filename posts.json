@@ -1,8 +1,22 @@
 {
-"checked": 1796534033,
+"checked": 1796534938,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ye0oj4",
+"title": "r/jerseycity on Reddit: Looking for apartment recs near PATH \u2013 commuting to WTC, budget ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ye0oj4/looking_for_apartment_recs_near_path_commuting_to/",
+"t": 1796534894,
+"author": "",
+"lists": [
+"nj",
+"rent"
+],
+"snippet": "Hey all, I'm looking to move to Jersey City around [move-in month] and would love some recommendations from people who actually live here."
+},
 {
 "id": "t3_1ydjscs",
 "title": "Looking for an Apartment!",
@@ -2088,15 +2102,15 @@
 "topics": [
 {
 "key": "afford",
-"count": 23
+"count": 24
 },
 {
 "key": "schools",
-"count": 21
+"count": 20
 },
 {
 "key": "commute",
-"count": 16
+"count": 17
 },
 {
 "key": "family",
@@ -2120,48 +2134,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/field-hockey-all-group-1-teams-2026.html",
-"t": 1796133198,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/12-7-2026/?c=38b76ae6-b7eb-467a-bd57-a6fa03bdf134",
-"t": 1796124181,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/girls/game/cardinal-middlefield-vs-maplewood-cortland/jv/12-7-2026/?c=ce3a4a27-4d78-4b51-b71b-1250acd628cf",
-"t": 1796124181,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/oh/cortland/maplewood-rockets/basketball/girls/media/videos/?videoid=a96ff30b-3169-4ece-a001-4d3ec4a332ab",
-"t": 1796124179,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/northwest-jersey-athletic-conference-field-hockey-season-in-review-for-2026.html",
-"t": 1796122088,
-"topics": [
-"schools"
-]
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/charter-oak-covina-vs-montclair/jv/12-3-2026/?c=8f274c9e-efe3-4439-9931-aead26c7803c",
-"t": 1796120676,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/girls/game/charter-oak-covina-vs-montclair/12-3-2026/?c=322a0cbb-c8e6-4a77-abc6-06e5886a3017",
-"t": 1796120676,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/depaul-catholic-wayne-vs-montclair/freshman/12-7-2026/?c=f709d0d4-d687-46d6-b9bf-3e2ad413f064",
-"t": 1796116714,
-"topics": []
-},
 {
 "id": "https://kewaneevoice.com/kewanee-voice-sports-report-for-nov-30/?print=print",
 "t": 1796116177,
@@ -6304,9 +6276,129 @@
 "id": "t3_1ydy2bk",
 "t": 1796531279,
 "topics": []
+},
+{
+"id": "t3_1ye171y",
+"t": 1796534890,
+"topics": []
+},
+{
+"id": "t3_1ydy4e9",
+"t": 1796534894,
+"topics": []
+},
+{
+"id": "t3_1ye0oj4",
+"t": 1796534894,
+"topics": [
+"commute",
+"afford"
+]
+},
+{
+"id": "t3_1ydyvvn",
+"t": 1796534894,
+"topics": []
+},
+{
+"id": "t3_1ydw6u1",
+"t": 1796534894,
+"topics": []
+},
+{
+"id": "t3_1ydyorv",
+"t": 1796534894,
+"topics": []
+},
+{
+"id": "t3_1ye07c8",
+"t": 1796534894,
+"topics": []
+},
+{
+"id": "t3_1ydyn6g",
+"t": 1796534894,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydy4e9",
+"title": "UPS package",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydy4e9/ups_package/",
+"t": 1796534894,
+"author": "",
+"lists": [],
+"snippet": "any chance anyone might've received a UPS package today that they did not order?? They delivered to the wrong address."
+},
+{
+"id": "t3_1ydyvvn",
+"title": "The \u201cgunshots\u201d at the Hudson",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydyvvn/the_gunshots_at_the_hudson/",
+"t": 1796534894,
+"author": "",
+"lists": [],
+"snippet": "Only in America people confuse fireworks for gunshots lol."
+},
+{
+"id": "t3_1ydw6u1",
+"title": "What do you think of proposals like this?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydw6u1/what_do_you_think_of_proposals_like_this/",
+"t": 1796534894,
+"author": "",
+"lists": [],
+"snippet": "29 votes, 78 comments. I personally find it a bit tacky. But maybe I am beyond the proposal age?"
+},
+{
+"id": "t3_1ydyorv",
+"title": "Fireworks randomly tonight. Why and by who?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydyorv/fireworks_randomly_tonight_why_and_by_who/",
+"t": 1796534894,
+"author": "",
+"lists": [],
+"snippet": "I'm at journal square so didn't hear anything tonight but there are many nights I fear we're under siege. It's crazy."
+},
+{
+"id": "t3_1ye07c8",
+"title": "Hey Westside JC - Have you visited us yet? CKO Kickboxing in Bayonne!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ye07c8/hey_westside_jc_have_you_visited_us_yet_cko/",
+"t": 1796534894,
+"author": "",
+"lists": [],
+"snippet": "Hey Westside JC! I'm Nicole, the owner of CKO Bayonne (your next door neighbor at 51st and Broadway) - . If you've been looking for something\u2026"
+},
+{
+"id": "t3_1ydyn6g",
+"title": "Fireworks? (I hope)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ydyn6g/fireworks_i_hope/",
+"t": 1796534894,
+"author": "",
+"lists": [],
+"snippet": "In the Powerhouse Arts District & hearing explosions. Anyone know what's going on?"
+},
+{
+"id": "t3_1ye171y",
+"title": "Heathens",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ye171y/heathens/",
+"t": 1796534890,
+"author": "",
+"lists": [],
+"snippet": "Bunch of savages in this town."
+},
 {
 "id": "t3_1ybl4jv",
 "title": "How is everyone on here getting 5-6% interest rates? I'm getting quoted 7%+ everywhere (Ohio)",
@@ -12829,85 +12921,8 @@
 "author": "",
 "lists": [],
 "snippet": "Someone from around here shares the same tastes that intrigues me a bit lol. Upvote 1. Downvote 0 Go to comments"
-},
-{
-"id": "t3_1ybhp2i",
-"title": "Dry cleaning rec?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ybhp2i/dry_cleaning_rec/",
-"t": 1796292740,
-"author": "",
-"lists": [],
-"snippet": "Any local dry cleaner u recommend? Pick up and delivery included."
-},
-{
-"id": "t3_1ybh2dl",
-"title": "Dog murdered",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ybh2dl/dog_murdered/",
-"t": 1796292740,
-"author": "",
-"lists": [],
-"snippet": "Not sure how to feel angry/sad/bunch of other emotions. Resounding feeling is that the dog that killed mine should at the very least sent to behavior ..."
-},
-{
-"id": "https://www.maxpreps.com/co/basketball/game/buena-vista-vs-summit-frisco/jv/12-9-2026/?c=085ce367-eff3-414a-9dd1-3a4e8d9a559a",
-"title": "Summit vs Buena Vista | Basketball | 12/09/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/co/basketball/game/buena-vista-vs-summit-frisco/jv/12-9-2026/?c=085ce367-eff3-414a-9dd1-3a4e8d9a559a",
-"t": 1796292647,
-"author": "",
-"lists": [],
-"snippet": "The Summit JV basketball team has an away non-conference game @ Buena Vista (CO) on Wednesday, December 9 @ 5:30p."
-},
-{
-"id": "https://bangthebook.com/james-madison-dukes-vs-elon-phoenix-prediction-2026-12-03/",
-"title": "James Madison Dukes vs Elon Phoenix Prediction & Odds \u2013 December 3, 2026",
-"sub": "",
-"where": "bangthebook.com",
-"url": "https://bangthebook.com/james-madison-dukes-vs-elon-phoenix-prediction-2026-12-03/",
-"t": 1796292432,
-"author": "",
-"lists": [],
-"snippet": "James Madison visits Elon with a scoring and rebounding edge. See how the Dukes' recent results compare with the Phoenix's home form."
-},
-{
-"id": "https://basketball.realgm.com/wiretap/288396/Where-to-Watch-James-Madison-vs-Elon-TV-Channel-Live-Stream-Start-Time-December-3-2026",
-"title": "Where to Watch James Madison vs. Elon: TV Channel, Live Stream & Start Time (December 3, 2026)",
-"sub": "",
-"where": "basketball.realgm.com",
-"url": "https://basketball.realgm.com/wiretap/288396/Where-to-Watch-James-Madison-vs-Elon-TV-Channel-Live-Stream-Start-Time-December-3-2026",
-"t": 1796292269,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Elon Matchup Preview. The James Madison Dukes (6-2) visit the Elon Phoenix (3-5) at Schar Center, Elon, NC on December 3 ..."
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/13e42b1e-bf71-415b-a473-4de9eb0038a9/",
-"title": "St. John's vs Arizona: First Half College Basketball Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/13e42b1e-bf71-415b-a473-4de9eb0038a9/",
-"t": 1796292106,
-"author": "",
-"lists": [],
-"snippet": "Total points in the December 3 Men's College Basketball James Madison vs Elon game \u00b7 Kansas State vs IU Indy: First Half \u00b7 Washington vs Southern Utah ..."
-},
-{
-"id": "t3_1ybjlvr",
-"title": "What else can I do to strengthen my offer in a highest and best?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ybjlvr/what_else_can_i_do_to_strengthen_my_offer_in_a/",
-"t": 1796290933,
-"author": "",
-"lists": [],
-"snippet": "There is a house that was listed last weekend for $750K and I immediately put an offer on Monday. On Tuesday, the listing agent said they ..."
 }
 ],
 "checked_week": 800,
-"checked_today": 124
+"checked_today": 132
 }
