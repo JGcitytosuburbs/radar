@@ -96,6 +96,8 @@ def lists_for(title, group):
     t = title.lower()
     if re.search(NEVER, t) or re.search(NOISE, t):
         return []
+    if s and s not in OK_SUBS:
+        return []      # Reddit posts only count from local and real estate groups (keeps out unrelated and adult groups)
     if re.search(FAR_NJ, t + " " + x) and not re.search(r"\b" + MY_TOWNS + r"\b", t):
         return []      # a part of New Jersey Josh doesn't cover
     hits = [name for name, pats in RULES.items() if any(re.search(p, t) for p in pats)]
@@ -121,6 +123,10 @@ NOISE = (r"\b(varsity|jv|wrestling|basketball|soccer|football|lacrosse|hockey|ba
 FAR_NJ = r"\b(atlantic highlands|plainsboro|lawrenceville|williamstown|new brunswick|princeton|toms river|cherry hill|south amboy|south jersey|jersey shore|asbury park|red bank|freehold|edison|trenton|camden|vineland|ocean county|monmouth|middlesex|mercer county|burlington|gloucester|cape may|atlantic city|lakewood|piscataway|east brunswick|old bridge|woodbridge|sayreville|marlboro|manalapan|hamilton township|ewing|somerset county|bridgewater)\b"
 MY_TOWNS = r"(hoboken|jersey city|weehawken|edgewater|west new york|montclair|upper montclair|glen ridge|bloomfield|maplewood|south orange|millburn|short hills|summit|chatham|madison|morristown|morris township|morris plains|westfield|cranford|ridgewood|west orange|denville|boonton|livingston|caldwell|new providence|berkeley heights|mountain lakes|florham park|verona|nutley|basking ridge|bernardsville|teaneck|lyndhurst|essex county|morris county|union county|bergen county|hudson county)"
 
+OK_SUBS = {"movingtonewjersey", "newjersey", "njparents", "hoboken", "jerseycity", "maplewood", "montclair", "morristown", "southorange",
+           "westfieldnj", "summitnj", "montclairnj", "bergencounty", "essexcounty", "movingtonyc", "nycapartments", "nyc", "asknyc", "newyorkcity",
+           "brooklyn", "queens", "astoria", "manhattan", "uws", "ues", "firsttimehomebuyer", "realestate", "real_estate", "realestateadvice",
+           "homebuying", "realtors", "askrealestate", "personalfinance", "fire", "parenting", "longisland", "westchester"}
 
 def keep_lists(title, sub, snippet=""):
     """Which of Josh's lists a post belongs in, or [] to skip it.
@@ -130,6 +136,8 @@ def keep_lists(title, sub, snippet=""):
     s = (sub or "").lower()
     if re.search(NEVER, t) or re.search(NOISE, t):
         return []
+    if s and s not in OK_SUBS:
+        return []      # Reddit posts only count from local and real estate groups (keeps out unrelated and adult groups)
     if re.search(FAR_NJ, t + " " + x) and not re.search(r"\b" + MY_TOWNS + r"\b", t):
         return []      # a part of New Jersey Josh doesn't cover
     # Agents and landlords advertising themselves, not people looking for help
@@ -192,7 +200,7 @@ def why_best(title, snippet, lists):
     if "sell" in lists:
         return "Selling a home"
     rent_only = re.search(r"\b(room|roommates?|studio|1 ?br|2 ?br|apartment for|iso|sublet|furnished|lease|renting|for rent)\b", t) and not re.search(r"\b(buy|buying|purchas\w*)\b", t)
-    if rent_only:
+    if rent_only or ("rent" in lists and not re.search(r"\b(buy|buying|bought|purchas\w*|realtor|agent|co-?op|condo|down ?payment|mortgage)\b", tx)):
         return ""
     if re.search(r"\b(buy|buying|bought|purchas\w*|first[- ]time (home ?)?buyers?|house[- ]hunt\w*|home ?buying|down ?payment|pre-?approv\w*|closing costs?|make an offer|offer on|board package)\b", t) or re.search(r"\b(co-?op|condo)\b.*\b(buy|buying|purchas\w*|vs|or)\b", t):
         return "Buying"
