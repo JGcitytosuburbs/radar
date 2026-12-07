@@ -1,5 +1,5 @@
 {
-"checked": 1796666233,
+"checked": 1796667138,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1306,11 +1306,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yal37t",
-"t": 1796187670,
-"topics": []
-},
 {
 "id": "t3_1yammpy",
 "t": 1796187670,
@@ -5513,6 +5508,11 @@
 "id": "https://hiseyesports.org/event/westfield-vs-oak-knoll-2/",
 "t": 1796605618,
 "topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/columbia-maplewood-vs-stuart-country-day-princeton/12-29-2026/?c=b695c735-0c2e-44f8-8e19-6085273ac387",
+"t": 1796628056,
+"topics": []
 }
 ],
 "held": [
@@ -5586,6 +5586,18 @@
 "author": "",
 "lists": [],
 "snippet": "We asked our realtor to put in our offer that the seller pays all of the closing costs. Wanting to keep as much cash in our pockets as possible.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/dave-campbells-texas-sports/gamb852190d24?maxpreps=maxpreps&utm_campaign=school-home&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
+"title": "Summer Creek vs Westfield - Boys Varsity Basketball 12/08/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/dave-campbells-texas-sports/gamb852190d24?maxpreps=maxpreps&utm_campaign=school-home&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
+"t": 1796664823,
+"author": "",
+"lists": [],
+"snippet": "Westfield vs Summer Creek. Tue, Dec 8, 2026 \u00b7 7:00 PM CST. Houston, TX. Unlock this matchup, plus every game from your favorite teams all season ...",
 "why": ""
 },
 {
@@ -6582,6 +6594,18 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the Madison vs Monmouth Aca. - Boys Junior Varsity Basketball 01/30/2027 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/columbia-maplewood-vs-stuart-country-day-princeton/12-29-2026/?c=b695c735-0c2e-44f8-8e19-6085273ac387",
+"title": "Columbia vs Stuart Country Day | Basketball | 12/29/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/girls/game/columbia-maplewood-vs-stuart-country-day-princeton/12-29-2026/?c=b695c735-0c2e-44f8-8e19-6085273ac387",
+"t": 1796628056,
+"author": "",
+"lists": [],
+"snippet": "The Columbia varsity basketball team has an away non-conference game @ Stuart Country Day (Princeton, NJ) on Tuesday, December 29 @ 5p.",
 "why": ""
 },
 {
@@ -12691,32 +12715,8 @@
 "lists": [],
 "snippet": "Watch the Maplewood vs Cardinal - Girls Varsity Basketball 01/28/2027 live and on demand online on the NFHS Network.",
 "why": ""
-},
-{
-"id": "t3_1ycnu6q",
-"title": "DM if you're interested, Serious tenant's only",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ycnu6q/dm_if_youre_interested_serious_tenants_only/",
-"t": 1796402652,
-"author": "",
-"lists": [],
-"snippet": "I'm so confused. Want this v posted in a sub the other day about how they loved this apt? This doesn't even look like NYC and I don't think she ...",
-"why": ""
-},
-{
-"id": "t3_1ycrsv3",
-"title": "Would you buy this house?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycrsv3/would_you_buy_this_house/",
-"t": 1796402649,
-"author": "",
-"lists": [],
-"snippet": "These are the mold results. Our inspector recommended adding it to inspection but I have ZERO reference if this is a dealbreaker or not that bad?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 142
 }
