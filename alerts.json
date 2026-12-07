@@ -154,6 +154,11 @@
    "list": "nj",
    "name": "Reddit: families leaving the city",
    "url": "https://www.google.com/alerts/feeds/03361734590919155594/8164937121239954100"
+  },
+  {
+   "list": "agent",
+   "name": "Reddit: asking for an agent in NJ",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/4367482484619992333"
   }
  ]
 }
