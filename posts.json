@@ -1,5 +1,5 @@
 {
-"checked": 1796609012,
+"checked": 1796609916,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2271,7 +2271,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 23
+"count": 24
 },
 {
 "key": "schools",
@@ -2294,40 +2294,15 @@
 "count": 5
 },
 {
-"key": "taxes",
-"count": 3
+"key": "selling",
+"count": 4
 },
 {
-"key": "selling",
+"key": "taxes",
 "count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1yaahce",
-"t": 1796157912,
-"topics": []
-},
-{
-"id": "t3_1ya8stc",
-"t": 1796157914,
-"topics": []
-},
-{
-"id": "t3_1ya7y01",
-"t": 1796157914,
-"topics": []
-},
-{
-"id": "t3_1ya7r4d",
-"t": 1796157914,
-"topics": []
-},
-{
-"id": "t3_1ya8cuh",
-"t": 1796157914,
-"topics": []
-},
 {
 "id": "t3_1ya7cwk",
 "t": 1796157917,
@@ -6497,9 +6472,93 @@
 "id": "t3_1yepoof",
 "t": 1796608977,
 "topics": []
+},
+{
+"id": "t3_1yeqr3f",
+"t": 1796609870,
+"topics": []
+},
+{
+"id": "t3_1yephm5",
+"t": 1796609870,
+"topics": [
+"selling"
+]
+},
+{
+"id": "t3_1yeqlx1",
+"t": 1796609870,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yepnzy",
+"t": 1796609870,
+"topics": []
+},
+{
+"id": "t3_1yeq3xp",
+"t": 1796609870,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yeqr3f",
+"title": "New Jersey has been in a severe ICE surge for months and nobody seems to realize",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yeqr3f/new_jersey_has_been_in_a_severe_ice_surge_for/",
+"t": 1796609870,
+"author": "",
+"lists": [],
+"snippet": "Detainees are on another hunger strike in Delaney Hall (which DHS agreed to purchase), hidden transfer flights with immigrants in shackles happen out ..."
+},
+{
+"id": "t3_1yephm5",
+"title": "Artists based out of nj",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yephm5/artists_based_out_of_nj/",
+"t": 1796609870,
+"author": "",
+"lists": [],
+"snippet": "Anyone have a favorite place to buy art? Any artists selling out of NJ that want to share their shops? I'd love to curate a gallery wall and need\u2026"
+},
+{
+"id": "t3_1yeqlx1",
+"title": "North Jersey \u2013 2nd Birthday Party Venue Recommendations",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yeqlx1/north_jersey_2nd_birthday_party_venue/",
+"t": 1796609870,
+"author": "",
+"lists": [],
+"snippet": "Looking for affordable indoor birthday party venues in or near Bergen County for my son's second birthday. Ideally, a restaurant or private event\u2026"
+},
+{
+"id": "t3_1yepnzy",
+"title": "Fortress of Solitude - Newark, NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yepnzy/fortress_of_solitude_newark_nj/",
+"t": 1796609870,
+"author": "",
+"lists": [],
+"snippet": "By Rutgers - NWK campus."
+},
+{
+"id": "t3_1yeq3xp",
+"title": "Home inspections",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yeq3xp/home_inspections/",
+"t": 1796609870,
+"author": "",
+"lists": [],
+"snippet": "Anybody have any experience with 1st Inspection Services in Cherry Hill NJ for home inspections?"
+},
 {
 "id": "t3_1yep144",
 "title": "26 East 13th Construction",
@@ -13044,63 +13103,8 @@
 "author": "",
 "lists": [],
 "snippet": "Does anyone know of place near hoboken or city does that clothing monogramming - initials, etc."
-},
-{
-"id": "t3_1ycd9q7",
-"title": "Taking the train to Newark Airport this weekend? The AirTrain will be shut down Saturday night",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycd9q7/taking_the_train_to_newark_airport_this_weekend/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "There's also a separate construction project affecting the connection between the airport and the NJ Transit and Amtrak train station. Through ..."
-},
-{
-"id": "t3_1ycd8zj",
-"title": "I need ideas of where to take my 4 year old for a Christmas-y day/night this weekend",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycd8zj/i_need_ideas_of_where_to_take_my_4_year_old_for_a/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "Great Adventure. Holiday In The Park. Tons of shows, some kiddie rides, stories with Mrs. Claus. She can even visit Santa."
-},
-{
-"id": "t3_1ycd7bs",
-"title": "How to find out if there's an underground oil storage tank on residential property",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycd7bs/how_to_find_out_if_theres_an_underground_oil/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "I'm interested in purchasing a suburban home built in the 1960s and am trying to determine whether there is an underground oil storage tank on ..."
-},
-{
-"id": "t3_1ycdl9r",
-"title": "Jersey Film Society: Calling all movie lovers!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycdl9r/jersey_film_society_calling_all_movie_lovers/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "Hi I'm 26F and looking to start a film club for movie lovers in Jersey! I am an AMC A-Lister and wanted to start a group for people who want to ..."
-},
-{
-"id": "t3_1ycdd5d",
-"title": "They're gonna fly flags at half staff in Peapack-Gladstone to honor people killed by ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycdd5d/theyre_gonna_fly_flags_at_half_staff_in/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "National Angel Family Day honors U.S. citizens who died at the hands of undocumented immigrants, according to a proclamation by President Donald\u2026"
 }
 ],
 "checked_week": 800,
-"checked_today": 130
+"checked_today": 127
 }
