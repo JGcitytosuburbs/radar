@@ -153,6 +153,7 @@ textarea{min-height:90px;resize:vertical}
 .lp .lt{font-weight:700;color:var(--ink);text-decoration:none;display:block;min-width:0;overflow-wrap:anywhere}
 .lp .lt:hover{text-decoration:underline}
 .lp .lm{font-size:13px;color:var(--stone);margin-top:2px}
+.lp .why{display:inline-block;margin:5px 0 2px;font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;background:var(--np-bg);color:var(--np-fg)}
 .lp .ls{font-size:14px;color:var(--ink-soft);margin-top:4px;overflow-wrap:anywhere}
 .lp .la{display:flex;gap:6px;flex:0 0 auto}
 .lp .la a,.lp .la button{font:600 13px var(--sans);border-radius:8px;padding:7px 11px;cursor:pointer;text-decoration:none;border:1px solid var(--strong)}
@@ -241,12 +242,13 @@ details.adjust>.panel{border:0;padding:12px 0 0;background:transparent}
 <main class="wrap" style="padding-bottom:60px">
   <section class="hero">
     <h1>Lead <em>Tracker.</em></h1>
-    <p class="lede">People online asking for help buying, selling or moving, found for you all day. Tap <b>Answer it</b> on any post for a reply that's ready to copy.</p>
+    <p class="lede">People online asking for help buying, selling or moving, found for you all day. <b>Best leads</b> are the ones most worth your time. Tap <b>Answer it</b> for a reply that's ready to copy.</p>
   </section>
 
   <section class="block leads" id="find">
     <div class="tabs" role="tablist">
-      <button role="tab" data-area="nj" aria-selected="true">Moving to New Jersey</button>
+      <button role="tab" data-area="best" aria-selected="true">Best leads ⭐</button>
+      <button role="tab" data-area="nj" aria-selected="false">Moving to New Jersey</button>
       <button role="tab" data-area="nyc" aria-selected="false">Buying in New York City</button>
       <button role="tab" data-area="agent" aria-selected="false">Asking for an agent 🔥</button>
       <button role="tab" data-area="sell" aria-selected="false">Selling</button>
@@ -493,6 +495,7 @@ const SPOTS = {
   ],
   sell: [
   ],
+  best: [],
   moves: []
 };
 
@@ -684,13 +687,13 @@ async function drawLive(area,force){
   if(!d||!Array.isArray(d.posts)||!d.checked||!d.groups_ok){box.hidden=true;return}
   $("liveTitle").innerHTML=area==="moves"?"Companies <em>moving in.</em>":"New posts <em>right now.</em>";
   if(area==="moves"){drawMoves(d);return}
-  const posts=d.posts.filter(p=>(p.lists||[]).includes(area)&&p.t>Date.now()/1000-7*86400).slice(0,20);
+  const posts=d.posts.filter(p=>(p.lists||[]).includes(area)&&p.t>Date.now()/1000-(area==="best"?14:7)*86400).slice(0,20);
   const checked=d.checked?`Checked ${ago(d.checked).replace(" ago","")==="just now"?"just now":ago(d.checked)}.`:"";
-  $("liveSub").textContent=`From this week, newest first. ${checked}`;
+  $("liveSub").textContent=area==="best"?`People in your area buying, selling, asking for an agent or choosing a town. Last 2 weeks, newest first. ${checked}`:`From this week, newest first. ${checked}`;
   if(liveArea!==area)return;
   box.hidden=false;parkHelper();
-  $("liveList").innerHTML=posts.length?posts.map((p,i)=>`<div class="lp"><div><a class="lt" href="${esc(p.url)}"${p.url==="#example"?"":' target="_blank" rel="noopener"'}>${esc(p.title)}</a>${p.snippet?`<div class="ls">${esc(p.snippet)}…</div>`:""}<div class="lm">${esc(p.where||("r/"+p.sub))} · ${ago(p.t)}</div>${p.sub?flag(p.sub,liveArea):""}</div>
-    <div class="la"><a href="${esc(p.url)}"${p.url==="#example"?"":' target="_blank" rel="noopener"'}>Open ↗</a><button type="button" data-answer="${i}">Answer it</button></div></div>`).join(""):`<p class="empty">Checked ${(d.checked_week||0).toLocaleString()} local posts this week. No ${{nj:"one moving to NJ",nyc:"NYC buyers",agent:"one asking for an agent",sell:"sellers",rent:"one looking for a rental"}[area]||"matches"} yet. They'll show up here within about 15 minutes of posting.</p>`;
+  $("liveList").innerHTML=posts.length?posts.map((p,i)=>`<div class="lp"><div><a class="lt" href="${esc(p.url)}"${p.url==="#example"?"":' target="_blank" rel="noopener"'}>${esc(p.title)}</a>${p.why?`<span class="why">${esc(p.why)}</span>`:""}${p.snippet?`<div class="ls">${esc(p.snippet)}…</div>`:""}<div class="lm">${esc(p.where||("r/"+p.sub))} · ${ago(p.t)}</div>${p.sub?flag(p.sub,liveArea):""}</div>
+    <div class="la"><a href="${esc(p.url)}"${p.url==="#example"?"":' target="_blank" rel="noopener"'}>Open ↗</a><button type="button" data-answer="${i}">Answer it</button></div></div>`).join(""):`<p class="empty">Checked ${(d.checked_week||0).toLocaleString()} local posts this week. No ${{best:"best leads in the last 2 weeks",nj:"one moving to NJ",nyc:"NYC buyers",agent:"one asking for an agent",sell:"sellers",rent:"one looking for a rental"}[area]||"matches"} yet. They'll show up here within about 15 minutes of posting.</p>`;
   livePosts=posts;
 }
 /* Companies moving in: offices opening near Josh. Their people need homes. */
@@ -737,7 +740,7 @@ $("liveList").addEventListener("click",e=>{const ex=e.target.closest('a[href="#e
   const b=e.target.closest("[data-answer]");if(!b)return;
   const row=b.closest(".lp"),open=row.querySelector(".ans");
   parkHelper();if(open)return;          // second tap closes it
-  smartFill(livePosts[+b.dataset.answer]||{},liveArea);
+  const lp=livePosts[+b.dataset.answer]||{};smartFill(lp,liveArea==="best"?(["agent","sell","nyc","nj","rent"].find(l=>(lp.lists||[]).includes(l))||"nj"):liveArea);
   const slot=document.createElement("div");slot.className="ans";row.appendChild(slot);slot.appendChild($("helpslot"));
   b.textContent="Close";b.setAttribute("aria-expanded","true");
   fitDraft();row.scrollIntoView({behavior:"smooth",block:"start"});});
@@ -850,13 +853,13 @@ document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",
 drawSweep();
 $("swGroupAdd").addEventListener("click",addGroup);
 $("swGroupIn").addEventListener("keydown",e=>{if(e.key==="Enter")addGroup()});
-drawSpots(SPOTS[store.get("radar-area","nj")]&&store.get("radar-area","nj")!=="moves"?store.get("radar-area","nj"):"nj");
+drawSpots("best");   // always open on Best leads; if it is empty, the next lines switch to a tab with posts
 /* Show how many new posts each tab has, and open on a tab that has some */
 if(!/nolive/.test(location.search))loadLive().then(d=>{
   if(!d||!Array.isArray(d.posts)||!d.groups_ok)return;
-  const wk=Date.now()/1000-7*86400, n=a=>a==="moves"?(d.moves||[]).length:d.posts.filter(p=>(p.lists||[]).includes(a)&&p.t>wk).length;
+  const wk=a=>Date.now()/1000-(a==="best"?14:7)*86400, n=a=>a==="moves"?(d.moves||[]).length:d.posts.filter(p=>(p.lists||[]).includes(a)&&p.t>wk(a)).length;
   document.querySelectorAll(".tabs button").forEach(b=>{const c=n(b.dataset.area);let t=b.querySelector(".tc");if(!t){t=document.createElement("span");t.className="tc";b.append(t)}t.textContent=c;t.hidden=!c;t.setAttribute("aria-label",c+" new posts")});
-  if(!n(liveArea||"nj")){const best=["agent","sell","nj","nyc","rent"].find(n);if(best)drawSpots(best)}
+  if(!n(liveArea||"nj")){const best=["best","agent","sell","nj","nyc","rent"].find(n);if(best)drawSpots(best)}
 });
 if($("flist"))drawFeeds();
 if($("alerts"))$("alerts").innerHTML=ALERTS.map(a=>`<a href="https://www.google.com/alerts?q=${encodeURIComponent('"'+a+'"')}" target="_blank" rel="noopener">${esc(a)} ↗</a>`).join("");

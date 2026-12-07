@@ -94,8 +94,10 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 
 def lists_for(title, group):
     t = title.lower()
-    if re.search(NEVER, t):
+    if re.search(NEVER, t) or re.search(NOISE, t):
         return []
+    if re.search(FAR_NJ, t + " " + x) and not re.search(r"\b" + MY_TOWNS + r"\b", t):
+        return []      # a part of New Jersey Josh doesn't cover
     hits = [name for name, pats in RULES.items() if any(re.search(p, t) for p in pats)]
     if group in WHOLE_GROUP and WHOLE_GROUP[group] not in hits:
         hits.insert(0, WHOLE_GROUP[group])
@@ -111,6 +113,14 @@ def lists_for(title, group):
 
 ELSEWHERE = r"\b(california|norcal|socal|bay area|los angeles|san diego|texas|austin|dallas|houston|florida|miami|tampa|orlando|chicago|illinois|seattle|bellevue|washington state|washington,? dc|d\.c\.|\bdc\b|colorado|denver|arizona|phoenix|ohio|georgia|atlanta|carolina|charlotte|raleigh|kansas|missouri|michigan|minnesota|wisconsin|indiana|tennessee|nashville|virginia|maryland|massachusetts|boston|pennsylvania|philly|philadelphia|pittsburgh|oregon|portland|utah|nevada|las vegas|canada|ontario|uk|london|australia)\b"
 
+# ===== EDIT HERE: more things that are never leads =====
+NOISE = (r"\b(varsity|jv|wrestling|basketball|soccer|football|lacrosse|hockey|baseball|softball|volleyball|sports?|maxpreps|tournament|playoffs?)\b"   # school games ("Montclair vs Summit")
+         r"|\bwhere (to|can i|do you|should i) (buy|get|find)\b(?! a (house|home|condo|co-?op|apartment))|\b(comics?|peppers?|christmas trees?|food recommendations?|town seal|bagels?|pizza|thrift)\b"
+         r"|\b(room listing|private room|room for rent|furnished room|roomates?|roomies?|move[- ]out sale|moving sale|referral|hud|section 8|vouchers?|buy here pay here)\b|\bfor rent!?\s*$|\b(italian|sushi|brunch|takeout)\b")
+# Parts of New Jersey outside Josh's area (dropped unless the title also names one of his towns)
+FAR_NJ = r"\b(atlantic highlands|plainsboro|lawrenceville|williamstown|new brunswick|princeton|toms river|cherry hill|south amboy|south jersey|jersey shore|asbury park|red bank|freehold|edison|trenton|camden|vineland|ocean county|monmouth|middlesex|mercer county|burlington|gloucester|cape may|atlantic city|lakewood|piscataway|east brunswick|old bridge|woodbridge|sayreville|marlboro|manalapan|hamilton township|ewing|somerset county|bridgewater)\b"
+MY_TOWNS = r"(hoboken|jersey city|weehawken|edgewater|west new york|montclair|upper montclair|glen ridge|bloomfield|maplewood|south orange|millburn|short hills|summit|chatham|madison|morristown|morris township|morris plains|westfield|cranford|ridgewood|west orange|denville|boonton|livingston|caldwell|new providence|berkeley heights|mountain lakes|florham park|verona|nutley|basking ridge|bernardsville|teaneck|lyndhurst|essex county|morris county|union county|bergen county|hudson county)"
+
 
 def keep_lists(title, sub, snippet=""):
     """Which of Josh's lists a post belongs in, or [] to skip it.
@@ -118,8 +128,10 @@ def keep_lists(title, sub, snippet=""):
     t = title.lower()
     x = (snippet or "").lower()
     s = (sub or "").lower()
-    if re.search(NEVER, t):
+    if re.search(NEVER, t) or re.search(NOISE, t):
         return []
+    if re.search(FAR_NJ, t + " " + x) and not re.search(r"\b" + MY_TOWNS + r"\b", t):
+        return []      # a part of New Jersey Josh doesn't cover
     # Agents and landlords advertising themselves, not people looking for help
     if re.search(r"\b(i'?m|i am|we are|we're) an? (licensed |local |nj |new jersey |nyc )?(leasing agent|realtor|real estate agent|real estate broker|broker|agent|landlord|property manager)\b|\bleasing agent\b", t + " " + x):
         return []
@@ -153,10 +165,47 @@ def keep_lists(title, sub, snippet=""):
     nj_words = buy_words[:-3] + r"|towns?|schools?|school district|commut\w*|relocat\w*|neighborhoods?|where (to|should we) live|family|kids)\b"
     home_words = nj_words[:-3] + r"|live|living|move|moving|relocat\w*|apartment|apt|area|budget|afford\w*|lease|rent|renting)\b"
     social = r"\b(dating|date|nightlife|bars?|clubs?|make friends|meet people|friends|singles|gym|restaurants?)\b"
-    if whole and whole not in out and not re.search(social, t + " " + x[:80]):
+    if whole == "movingtonyc" and whole not in out and not re.search(social, t + " " + x[:80]):
+        if re.search(buy_words + r"|\b(kids|children|family|raise)\b", t):
+            out.insert(0, "nyc")
+        elif re.search(r"\b(apartment|apt|lease|rent|renting|studio|1 ?br|2 ?br|broker fee|budget)\b", t) and "rent" not in out:
+            out.append("rent")
+    elif whole and whole not in out and not re.search(social, t + " " + x[:80]):
         if re.search(home_words, t + " " + x):
             out.insert(0, whole)
+    if s == "movingtonyc" and "nyc" in out and not re.search(buy_words + r"|\b(kids|children|family|raise)\b", t):
+        out.remove("nyc")      # young renters asking about neighborhoods aren't NYC buyers
+        if re.search(r"\b(apartment|apt|lease|rent|renting|studio)\b", t + " " + x) and "rent" not in out:
+            out.append("rent")
     return out
+
+
+def why_best(title, snippet, lists):
+    """Why a post is one of Josh's best leads, in a few words, or "" if it isn't."""
+    t = title.lower()
+    tx = t + " " + (snippet or "").lower()
+    local = any(l in lists for l in ("nj", "nyc", "agent", "sell"))
+    if not local:
+        return ""
+    if "agent" in lists:
+        return "Asking for an agent"
+    if "sell" in lists:
+        return "Selling a home"
+    rent_only = re.search(r"\b(room|roommates?|studio|1 ?br|2 ?br|apartment for|iso|sublet|furnished|lease|renting|for rent)\b", t) and not re.search(r"\b(buy|buying|purchas\w*)\b", t)
+    if rent_only:
+        return ""
+    if re.search(r"\b(buy|buying|bought|purchas\w*|first[- ]time (home ?)?buyers?|house[- ]hunt\w*|home ?buying|down ?payment|pre-?approv\w*|closing costs?|make an offer|offer on|board package)\b", t) or re.search(r"\b(co-?op|condo)\b.*\b(buy|buying|purchas\w*|vs|or)\b", t):
+        return "Buying"
+    if re.search(r"\b(left|leaving|leave|moving out of|moving from|get out of|outgrow\w*)\b.{0,40}\b(nyc|the city|manhattan|brooklyn|queens|new york)\b|\bfor the suburbs\b|\b(city|nyc) to (the )?(suburbs|nj|new jersey)\b", tx):
+        return "Leaving the city"
+    if re.search(r"\b(kids|children|family|families|raise a child|baby|toddler)\b", t) or ("nj" in lists and re.search(r"\b(schools?|school district)\b", t)):
+        return "Family choosing a town"
+    mine = re.search(r"\b" + MY_TOWNS + r"\b", t)
+    if "nj" in lists and re.search(r"\b(moving|move|relocat\w*|considering|thinking about)\b", t) and (mine or re.search(r"\b(nj|new jersey)\b", t)):
+        return "Moving to New Jersey"
+    if mine and re.search(r"\b(living in|live in|experiences?|thoughts on|like living|vs\.?|versus|or|moving to|considering)\b", t):
+        return "Asking about " + mine.group(1).title()
+    return ""
 
 
 # ===== EDIT HERE: topics for "What people are asking this week" (counted from all local posts, not just leads) =====
@@ -298,6 +347,11 @@ def main(out="posts.json"):
         time.sleep(3)  # be gentle
     cutoff = time.time() - KEEP_DAYS * 86400
     recent = sorted((p for p in by_id.values() if p["t"] >= cutoff), key=lambda p: -p["t"])
+    for p in recent:   # Best leads: the posts most worth Josh's time
+        p["lists"] = [l for l in p["lists"] if l != "best"]
+        p["why"] = why_best(p["title"], p.get("snippet", ""), p["lists"]) if p["lists"] else ""
+        if p["why"]:
+            p["lists"].insert(0, "best")
     posts = [p for p in recent if p["lists"] and p["id"] not in HIDE and p["title"].strip().lower() not in HIDE_TITLES][:300]
     held = [p for p in recent if not p["lists"]][:600]
     # topics: remember what local posts were about for 7 days, then count
