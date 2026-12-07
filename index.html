@@ -206,6 +206,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 @media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
 h1,h2,h3{text-wrap:balance}
 /* Simple layout: leads on top, everything else folded */
+/* Calmer lead list */
+.tabs{background:transparent;border:0;padding:0;gap:6px;flex-wrap:wrap;display:flex}
+.tabs button{border:1px solid var(--line);background:var(--card);padding:7px 13px;font-size:13.5px}
+.tabs button[aria-selected="true"]{border-color:var(--strong)}
+@media(max-width:720px){.tabs{padding:0;border-radius:0;gap:6px}.tabs button{flex:0 0 auto;padding:7px 12px}}
+.live .fh{font-size:28px}
+.relink{background:none;border:0;padding:4px 0;font:600 13px var(--sans);color:var(--brass-dark);cursor:pointer;text-decoration:underline}
+.lp .ls{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lp .lt{font-size:16.5px}
+
 .hero{padding:22px 0 0}
 .hero h1{font-size:clamp(34px,5.4vw,46px);margin:0 0 6px}
 section.leads{padding-top:16px}
@@ -242,21 +252,21 @@ details.adjust>.panel{border:0;padding:12px 0 0;background:transparent}
 <main class="wrap" style="padding-bottom:60px">
   <section class="hero">
     <h1>Lead <em>Tracker.</em></h1>
-    <p class="lede">People online asking for help buying, selling or moving, found for you all day. <b>Best leads</b> are the ones most worth your time. Tap <b>Answer it</b> for a reply that's ready to copy.</p>
+    <p class="lede">People near you asking for help buying, selling or moving. Tap <b>Answer it</b> on any post for a reply that's ready to copy.</p>
   </section>
 
   <section class="block leads" id="find">
     <div class="tabs" role="tablist">
       <button role="tab" data-area="best" aria-selected="true">Best leads ⭐</button>
-      <button role="tab" data-area="nj" aria-selected="false">Moving to New Jersey</button>
-      <button role="tab" data-area="nyc" aria-selected="false">Buying in New York City</button>
-      <button role="tab" data-area="agent" aria-selected="false">Asking for an agent 🔥</button>
+      <button role="tab" data-area="nj" aria-selected="false">NJ moves</button>
+      <button role="tab" data-area="nyc" aria-selected="false">NYC buyers</button>
+      <button role="tab" data-area="agent" aria-selected="false">Agent 🔥</button>
       <button role="tab" data-area="sell" aria-selected="false">Selling</button>
       <button role="tab" data-area="rent" aria-selected="false">Renting</button>
     </div>
     <div class="panel live" id="live" hidden>
-      <div class="livehead"><h3 class="fh" id="liveTitle">New posts <em>right now.</em></h3><button class="btn ghost" id="liveRefresh" type="button">Refresh</button></div>
-      <p class="sub" style="margin:0 0 6px" id="liveSub">From this week, newest first.</p>
+      <div class="livehead"><h3 class="fh" id="liveTitle">Best leads</h3><button class="relink" id="liveRefresh" type="button">Refresh</button></div>
+      <p class="sub" style="margin:0 0 4px" id="liveSub"></p>
       <div id="liveList"></div>
     </div>
     <details class="fold slim" id="spotsFold"><summary><span class="ft">More places to look for this tab</span></summary><div class="fbody"><div id="spots"></div></div></details>
@@ -685,14 +695,14 @@ async function drawLive(area,force){
   liveArea=area;
   const d=await loadLive(force);
   if(!d||!Array.isArray(d.posts)||!d.checked||!d.groups_ok){box.hidden=true;return}
-  $("liveTitle").innerHTML=area==="moves"?"Companies <em>moving in.</em>":"New posts <em>right now.</em>";
+  $("liveTitle").textContent={best:"Best leads",nj:"Moving to New Jersey",nyc:"Buying in New York City",agent:"Asking for an agent",sell:"Selling",rent:"Renting",moves:"Companies moving in"}[area]||"New posts";
   if(area==="moves"){drawMoves(d);return}
   const posts=d.posts.filter(p=>(p.lists||[]).includes(area)&&p.t>Date.now()/1000-(area==="best"?14:7)*86400).slice(0,20);
   const checked=d.checked?`Checked ${ago(d.checked).replace(" ago","")==="just now"?"just now":ago(d.checked)}.`:"";
-  $("liveSub").textContent=area==="best"?`People in your area buying, selling, asking for an agent or choosing a town. Last 2 weeks, newest first. ${checked}`:`From this week, newest first. ${checked}`;
+  $("liveSub").textContent=area==="best"?`People in your area buying, selling, asking for an agent or choosing a town. ${checked}`:`This week, newest first. ${checked}`;
   if(liveArea!==area)return;
   box.hidden=false;parkHelper();
-  $("liveList").innerHTML=posts.length?posts.map((p,i)=>`<div class="lp"><div><a class="lt" href="${esc(p.url)}"${p.url==="#example"?"":' target="_blank" rel="noopener"'}>${esc(p.title)}</a>${p.why?`<span class="why">${esc(p.why)}</span>`:""}${p.snippet?`<div class="ls">${esc(p.snippet)}…</div>`:""}<div class="lm">${esc(p.where||("r/"+p.sub))} · ${ago(p.t)}</div>${p.sub?flag(p.sub,liveArea):""}</div>
+  $("liveList").innerHTML=posts.length?posts.map((p,i)=>`<div class="lp"><div><a class="lt" href="${esc(p.url)}"${p.url==="#example"?"":' target="_blank" rel="noopener"'}>${esc(p.title)}</a>${p.why?`<span class="why">${esc(p.why)}</span>`:""}${p.snippet?`<div class="ls">${esc(p.snippet)}…</div>`:""}<div class="lm">${esc(p.where||("r/"+p.sub))} · ${ago(p.t)}</div></div>
     <div class="la"><a href="${esc(p.url)}"${p.url==="#example"?"":' target="_blank" rel="noopener"'}>Open ↗</a><button type="button" data-answer="${i}">Answer it</button></div></div>`).join(""):`<p class="empty">Checked ${(d.checked_week||0).toLocaleString()} local posts this week. No ${{best:"best leads in the last 2 weeks",nj:"one moving to NJ",nyc:"NYC buyers",agent:"one asking for an agent",sell:"sellers",rent:"one looking for a rental"}[area]||"matches"} yet. They'll show up here within about 15 minutes of posting.</p>`;
   livePosts=posts;
 }
