@@ -1,5 +1,5 @@
 {
-"checked": 1796664429,
+"checked": 1796665329,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1301,7 +1301,7 @@
 },
 {
 "key": "family",
-"count": 18
+"count": 19
 },
 {
 "key": "coop",
@@ -1321,31 +1321,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yahs4l",
-"t": 1796184950,
-"topics": []
-},
-{
-"id": "t3_1yam1m1",
-"t": 1796184950,
-"topics": []
-},
-{
-"id": "t3_1yaglrr",
-"t": 1796184950,
-"topics": []
-},
-{
-"id": "t3_1yaotul",
-"t": 1796186782,
-"topics": []
-},
-{
-"id": "t3_1yao04r",
-"t": 1796186782,
-"topics": []
-},
 {
 "id": "t3_1yaombb",
 "t": 1796186782,
@@ -5526,9 +5501,108 @@
 "id": "t3_1yf7j9g",
 "t": 1796664380,
 "topics": []
+},
+{
+"id": "t3_1yf6szo",
+"t": 1796665289,
+"topics": []
+},
+{
+"id": "t3_1yf6u6q",
+"t": 1796665289,
+"topics": []
+},
+{
+"id": "t3_1yf7luc",
+"t": 1796665289,
+"topics": []
+},
+{
+"id": "t3_1yf6u4r",
+"t": 1796665289,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yf6rij",
+"t": 1796665289,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yf6szo",
+"title": "Top floor, bright and stylish Williamsburg/Greenpoint 2bd apt (Dec 24-Jan 31)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yf6szo/top_floor_bright_and_stylish/",
+"t": 1796665289,
+"author": "",
+"lists": [],
+"snippet": "Our apartment on the border of Greenpoint and Williamsburg, one block from McCarren Park and two blocks from the G train, is available from ...",
+"why": ""
+},
+{
+"id": "t3_1yf6u6q",
+"title": "housing lawyer needed - bed bugs",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yf6u6q/housing_lawyer_needed_bed_bugs/",
+"t": 1796665289,
+"author": "",
+"lists": [],
+"snippet": "hi all! friend of mine has discovered a bedbug infestation in her apartment. they had to move out (couch crashing) and have been trying to reach\u2026",
+"why": ""
+},
+{
+"id": "t3_1yf7luc",
+"title": "After two years at SOLA Woodside, I wouldn't recommend renting here",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yf7luc/after_two_years_at_sola_woodside_i_wouldnt/",
+"t": 1796665289,
+"author": "",
+"lists": [],
+"snippet": "I've lived at SOLA Woodside since 2024, a little over two years now. The front desk staff and the super have been genuinely friendly, and they\u2026",
+"why": ""
+},
+{
+"id": "t3_1yf6u4r",
+"title": "Brooklyn Heights, DUMBO, Downtown Brooklyn or Williamsburg with a toddler: what would ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yf6u4r/brooklyn_heights_dumbo_downtown_brooklyn_or/",
+"t": 1796665289,
+"author": "",
+"lists": [],
+"snippet": "We're moving from Mexico City to NYC in early January and looking for a two-bedroom in Brooklyn, ideally up to $6500/month. My husband will work\u2026",
+"why": ""
+},
+{
+"id": "t3_1yf6rij",
+"title": "Sublease Available | December 10 \u2013 January 7 $1500",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yf6rij/sublease_available_december_10_january_7_1500/",
+"t": 1796665289,
+"author": "",
+"lists": [],
+"snippet": "I'm subleasing my fully furnished room in Greenpoint near McGolrick park for $1500. The apartment has central AC and heat, and laundry in the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yf8j8q",
+"title": "Closing Costs",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yf8j8q/closing_costs/",
+"t": 1796665287,
+"author": "",
+"lists": [],
+"snippet": "We asked our realtor to put in our offer that the seller pays all of the closing costs. Wanting to keep as much cash in our pockets as possible.",
+"why": ""
+},
 {
 "id": "t3_1yf7j9g",
 "title": "Fulop's Christmas Party",
@@ -9182,11 +9256,11 @@
 "title": "Did you dress up for closing?",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydt560/did_you_dress_up_for_closing/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydt560/did_you_dress_up_for_closing/video/",
 "t": 1796511876,
 "author": "",
 "lists": [],
-"snippet": "I ended up going under contract that day. Of course you sign paperwork a she asked if I wanted to take a few pictures in their office -___- . I was ...",
+"snippet": "51 votes, 128 comments. Did you guys dress up for closing? When my process started originally I was going to look at the model home, ...",
 "why": ""
 },
 {
@@ -12656,80 +12730,8 @@
 "lists": [],
 "snippet": "Commenting to follow. Haven't been able to find a new trusted shop since Raw Bear in Clifton closed a few years ago. Honest mechanics.",
 "why": ""
-},
-{
-"id": "t3_1ycql2d",
-"title": "Sublease/short term",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ycql2d/subleaseshort_term/",
-"t": 1796400847,
-"author": "",
-"lists": [],
-"snippet": "Hi I'm Maryam and I'm looking for a sublease/short term room in either queens or Brooklyn close to trains and a gym. My budget is 1100 max.",
-"why": ""
-},
-{
-"id": "t3_1ycmx4m",
-"title": "Help with loan estimate",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycmx4m/help_with_loan_estimate/",
-"t": 1796400844,
-"author": "",
-"lists": [],
-"snippet": "My realtor's lender approved us for 7.124% for 30y fixed with 0.75 points, locked in rate. Also got appraisal waiver from automatic underwriting\u2026",
-"why": ""
-},
-{
-"id": "t3_1ycqohe",
-"title": "Me, myself, & I did it! Philly, $400k, 6.8%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycqohe/me_myself_i_did_it_philly_400k_68/",
-"t": 1796400844,
-"author": "",
-"lists": [],
-"snippet": "0 down, 0 PMI, $20k seller credit (need new roof, water heater, sump pump.... & maybe stair rails). But love the neighborhood & love the ...",
-"why": ""
-},
-{
-"id": "t3_1ycpo6c",
-"title": "Princeton area restaurants with easier parking and vegetarian options",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycpo6c/princeton_area_restaurants_with_easier_parking/",
-"t": 1796400836,
-"author": "",
-"lists": [],
-"snippet": "Title says it. I want to meet my brother (early Alzheimers ) and SIL for a quiet lunch before Christmas. One vegetarian, and easier parking\u2026",
-"why": ""
-},
-{
-"id": "t3_1yco6j8",
-"title": "A teacher at Rutgers is also a warden at Delaney Hall",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yco6j8/a_teacher_at_rutgers_is_also_a_warden_at_delaney/",
-"t": 1796400836,
-"author": "",
-"lists": [],
-"snippet": "https://www.newjerseyhills.com/hunterdon_review/opinion/columns/the-teacher-the-prison-and-the-billion-dollar-contract/article_d65b7d88-be0a-48d8- ...",
-"why": ""
-},
-{
-"id": "t3_1ycpp3i",
-"title": "Rainbow straight up in sky. Dunellen",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycpp3i/rainbow_straight_up_in_sky_dunellen/",
-"t": 1796400836,
-"author": "",
-"lists": [],
-"snippet": "Comments Section \u00b7 Rainbow (Clifton) \u00b7 Queer Haircuts in North Jersey \u00b7 Double rainbow after the summer storm we just had \u00b7 Enjoy the rainbow and ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 143
+"checked_today": 148
 }
