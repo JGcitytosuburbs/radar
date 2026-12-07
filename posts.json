@@ -1,8 +1,23 @@
 {
-"checked": 1796662618,
+"checked": 1796663527,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yf5gcn",
+"title": "DHS agrees to buy controversial New Jersey immigrant detention center Delaney Hall",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yf5gcn/dhs_agrees_to_buy_controversial_new_jersey/",
+"t": 1796663477,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "The potential purchase may signal an ongoing strategy to limit the ability of state authorities to investigate detention facilities.",
+"why": "Buying"
+},
 {
 "id": "t3_1yescmx",
 "title": "Moving to NYC from Chicago and need to find a place in the next month. Does anyone have ...",
@@ -1278,11 +1293,11 @@
 },
 {
 "key": "afford",
-"count": 22
+"count": 21
 },
 {
 "key": "commute",
-"count": 21
+"count": 20
 },
 {
 "key": "family",
@@ -1306,47 +1321,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yahcpi",
-"t": 1796182227,
-"topics": []
-},
-{
-"id": "t3_1yajbdd",
-"t": 1796182227,
-"topics": []
-},
-{
-"id": "t3_1yagdwv",
-"t": 1796182227,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yadaj5",
-"t": 1796182227,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yamwuw",
-"t": 1796183143,
-"topics": []
-},
-{
-"id": "t3_1yan136",
-"t": 1796183143,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yan95u",
-"t": 1796183143,
-"topics": []
-},
 {
 "id": "t3_1yagp3n",
 "t": 1796183174,
@@ -5515,9 +5489,94 @@
 "id": "t3_1yf6hvs",
 "t": 1796662576,
 "topics": []
+},
+{
+"id": "t3_1yf7upe",
+"t": 1796663477,
+"topics": []
+},
+{
+"id": "t3_1yf57dy",
+"t": 1796663477,
+"topics": []
+},
+{
+"id": "t3_1yf5gcn",
+"t": 1796663477,
+"topics": []
+},
+{
+"id": "t3_1yejjmr",
+"t": 1796663477,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yf7vj3",
+"t": 1796663477,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-monday-dec-7.html",
+"t": 1796660781,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/d1-media-pro/gamd50e4075c4",
+"t": 1796627978,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yf7upe",
+"title": "Transportation to NYC",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yf7upe/transportation_to_nyc/",
+"t": 1796663477,
+"author": "",
+"lists": [],
+"snippet": "I was wondering what the most economical option is to travel from New Jersey to NYC. I'll be heading there for a day trip and want to see the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yf57dy",
+"title": "Private Party Rooms",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yf57dy/private_party_rooms/",
+"t": 1796663477,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have any recommendations for a steakhouse who offers private party rooms? It's for a small 40th birthday for about 24 people.",
+"why": ""
+},
+{
+"id": "t3_1yejjmr",
+"title": "NJ Strengthens School Financial Oversight but Removes a BOE Reporting Requirement",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yejjmr/nj_strengthens_school_financial_oversight_but/",
+"t": 1796663477,
+"author": "",
+"lists": [],
+"snippet": "On 11/30/2026, the NJ Senate Education Committee amended both the Senate (S4716) and Assembly (A5207) versions of legislation we've been ...",
+"why": ""
+},
+{
+"id": "t3_1yf7vj3",
+"title": "r/newjersey on Reddit: Happy 23rd birthday to the Starland Ballroom, opened on this date in ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yf7vj3/happy_23rd_birthday_to_the_starland_ballroom/",
+"t": 1796663477,
+"author": "",
+"lists": [],
+"snippet": "Wonderful venue, have seen many great shows there. Still can't believe the only food available is the pizza.",
+"why": ""
+},
 {
 "id": "t3_1yf6hvs",
 "title": "Any advice for buying in central southern NJ?",
@@ -5708,6 +5767,18 @@
 "author": "",
 "lists": [],
 "snippet": "A love letter to the meadowlands #music #newjersey #nj #meadowlands #americandream. Amusing. Play. A song about the meadowlands out now. Upvote",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-monday-dec-7.html",
+"title": "Ice Hockey: Results and recaps for Monday, Dec. 7 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-monday-dec-7.html",
+"t": 1796660781,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 07, 2026, 11:15 a.m.. Boys Hockey: NJSIAA Public Final- Ridgewood vs Bridgewater-Raritan, March 9, Stanley Xenakis (18) of ...",
 "why": ""
 },
 {
@@ -6347,6 +6418,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/tx/basketball/game/madison-san-antonio-vs-steele-cibolo/jv/12-8-2026/?c=da24bf98-9dc2-44c9-9f7f-e13e79d267a1",
+"title": "Madison vs Steele | Basketball | 12/08/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/tx/basketball/game/madison-san-antonio-vs-steele-cibolo/jv/12-8-2026/?c=da24bf98-9dc2-44c9-9f7f-e13e79d267a1",
+"t": 1796645454,
+"author": "",
+"lists": [],
+"snippet": "The Madison JV basketball team has an away non-conference game @ Steele (Cibolo, TX) on Tuesday, December 8 @ 5:30p.",
+"why": ""
+},
+{
 "id": "https://www.fubo.tv/welcome/matches/6e58f0ce-eef3-4da6-b653-1f257df68a35",
 "title": "Watch Liberty vs James Madison - Fubo",
 "sub": "",
@@ -6404,6 +6487,18 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the Madison vs Monmouth Aca. - Boys Junior Varsity Basketball 01/30/2027 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/d1-media-pro/gamd50e4075c4",
+"title": "Montclair vs Bloomfield - Boys Varsity Basketball 01/19/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/d1-media-pro/gamd50e4075c4",
+"t": 1796627978,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs Bloomfield - Boys Varsity Basketball 01/19/2027 | Watch Live & On Demand. Bloomfield at Montclair HS. Jan 19, 2027 | 4:00 PM PST ...",
 "why": ""
 },
 {
@@ -12633,92 +12728,8 @@
 "lists": [],
 "snippet": "It would probably help if you disclosed the same info they were given about you!",
 "why": ""
-},
-{
-"id": "t3_1ycoycd",
-"title": "'There are moments in life when words simply are not enough.' Hundreds pack vigil of slain ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycoycd/there_are_moments_in_life_when_words_simply_are/",
-"t": 1796400836,
-"author": "",
-"lists": [],
-"snippet": "The candlelight vigil was held at the Barnegat High School Football Field.",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/ca/fontana/organization/1967/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjEyNzY0NTNjNjMxM2FmNmEzZTkxZjg%3D&ot=TEAM&oi=395834",
-"title": "SHS - Highlight - Watch - Summit vs Colony , Ontario, CA \u2022 Game Recap \u2022 Dec 2, 2026 - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/ca/fontana/organization/1967/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjEyNzY0NTNjNjMxM2FmNmEzZTkxZjg%3D&ot=TEAM&oi=395834",
-"t": 1796395574,
-"author": "",
-"lists": [],
-"snippet": "Watch - Summit vs Colony , Ontario, CA \u2022 Game Recap \u2022 Dec 2, 2026 on - Wed, Dec 2, 2026 @ 6:50 PM. Located in Fontana, CA.",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/ca/fontana/organization/1967/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjEyNzM4YjNjNjMxM2FmNmEzZTYzMDY%3D&ot=TEAM&oi=395833",
-"title": "SHS - Highlight - Watch - Summit vs Linfield Christian \u2022 Game Recap \u2022 Dec 1, 2026 - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/ca/fontana/organization/1967/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjEyNzM4YjNjNjMxM2FmNmEzZTYzMDY%3D&ot=TEAM&oi=395833",
-"t": 1796395473,
-"author": "",
-"lists": [],
-"snippet": "Watch - Summit vs Linfield Christian \u2022 Game Recap \u2022 Dec 1, 2026 on - Tue, Dec 1, 2026 @ 5:59 PM. Located in Fontana, CA.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/indiana/basketball/games/7163555-christian-academy-of-madison-vs-cannelton",
-"title": "Christian Academy of Madison vs Cannelton Boys Basketball - Dec 5, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/indiana/basketball/games/7163555-christian-academy-of-madison-vs-cannelton",
-"t": 1796395251,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Christian Academy of Madison vs Cannelton Indiana game on Dec 5, 2026.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/morristown-high-school-morristown-nj/gam9e4f8e5623",
-"title": "Morristown vs West Orange - Boys Varsity Wrestling 01/15/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/morristown-high-school-morristown-nj/gam9e4f8e5623",
-"t": 1796394446,
-"author": "",
-"lists": [],
-"snippet": "Watch the Morristown vs West Orange - Boys Varsity Wrestling 01/15/2027 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://kewaneevoice.com/kewanee-voice-sports-report-for-dec-3/",
-"title": "Kewanee Voice sports report for Dec. 3",
-"sub": "",
-"where": "kewaneevoice.com",
-"url": "https://kewaneevoice.com/kewanee-voice-sports-report-for-dec-3/",
-"t": 1796393786,
-"author": "",
-"lists": [],
-"snippet": "Schedules. Boys Basketball. Thursday, Dec. 3. Ridgewood vs. Mercer County 6 p.m.. Friday, Dec. 4. Kewanee vs. Princeton 5 ...",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/indiana/girls-basketball/games/7163893-westfield-vs-bloomington-north",
-"title": "Westfield vs Bloomington North Girls Basketball - Dec 5, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/indiana/girls-basketball/games/7163893-westfield-vs-bloomington-north",
-"t": 1796393158,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Westfield vs Bloomington North Indiana game on Dec 5, 2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 142
 }
