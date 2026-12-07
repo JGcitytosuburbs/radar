@@ -1,5 +1,5 @@
 {
-"checked": 1796665608,
+"checked": 1796666233,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1306,11 +1306,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yaombb",
-"t": 1796186782,
-"topics": []
-},
 {
 "id": "t3_1yal37t",
 "t": 1796187670,
@@ -5513,6 +5508,11 @@
 "id": "t3_1yf6rij",
 "t": 1796665289,
 "topics": []
+},
+{
+"id": "https://hiseyesports.org/event/westfield-vs-oak-knoll-2/",
+"t": 1796605618,
+"topics": []
 }
 ],
 "held": [
@@ -5982,6 +5982,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi neighbors! I moved to Jersey City about a year and a half ago and recently realized this would be a wonderful place to share my work and ...",
+"why": ""
+},
+{
+"id": "https://prephoops.com/game/ne/madison-vs-elkhorn-valley-december-8-2026/",
+"title": "Madison vs Elkhorn Valley - December 8, 2026 - Prep Hoops",
+"sub": "",
+"where": "prephoops.com",
+"url": "https://prephoops.com/game/ne/madison-vs-elkhorn-valley-december-8-2026/",
+"t": 1796652712,
+"author": "",
+"lists": [],
+"snippet": "Madison vs Elkhorn Valley \u2013 December 8, 2026 \u00b7 Matchup \u00b7 Pts Scored Per Game \u00b7 Pts Against Per Game \u00b7 Rosters \u00b7 Recent Games \u00b7 Upcoming Games \u00b7 Report Scores ...",
 "why": ""
 },
 {
@@ -6609,6 +6621,18 @@
 "why": ""
 },
 {
+"id": "https://www.watchwomenssportsirl.com/events/texas-am-university-vs-wisconsin-college-station-2027-04-10-0500",
+"title": "Where to Watch University of Wisconsin-Madison vs Texas A&M",
+"sub": "",
+"where": "watchwomenssportsirl.com",
+"url": "https://www.watchwomenssportsirl.com/events/texas-am-university-vs-wisconsin-college-station-2027-04-10-0500",
+"t": 1796618736,
+"author": "",
+"lists": [],
+"snippet": "Approximate \u2014 we have the campus for this venue, not the exact building. Tickets. Add either team's season to your calendar.",
+"why": ""
+},
+{
 "id": "t3_1yerb71",
 "title": "How to get packages in a sublet?",
 "sub": "NYCapartments",
@@ -6762,6 +6786,30 @@
 "author": "",
 "lists": [],
 "snippet": "Tips for navigating co-op board applications. Clear search. Search Reddit ... Buying a co-op with ESA dog. Hi! Looking to buy into a cat only ...",
+"why": ""
+},
+{
+"id": "https://hiseyesports.org/event/westfield-vs-oak-knoll-2/",
+"title": "Westfield vs Oak Knoll - Hi's Eye Sports",
+"sub": "",
+"where": "hiseyesports.org",
+"url": "https://hiseyesports.org/event/westfield-vs-oak-knoll-2/",
+"t": 1796605618,
+"author": "",
+"lists": [],
+"snippet": "Westfield vs Oak Knoll. Details. Date, Time, League, Season. December 14 ... Hoboken vs Westfield \u00b7 December 8, 2026 \u00b7 6:30 pm. Boys Ice Hockey. N/A ...",
+"why": ""
+},
+{
+"id": "https://www.on3.com/college/football/scoreboard/2011332/",
+"title": "College Football - James Madison vs Pittsburgh - On3",
+"sub": "",
+"where": "on3.com",
+"url": "https://www.on3.com/college/football/scoreboard/2011332/",
+"t": 1796604332,
+"author": "",
+"lists": [],
+"snippet": "Preview, kickoff time and TV info for James Madison vs Pittsburgh.",
 "why": ""
 },
 {
@@ -12667,56 +12715,8 @@
 "lists": [],
 "snippet": "These are the mold results. Our inspector recommended adding it to inspection but I have ZERO reference if this is a dealbreaker or not that bad?",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/efa7964563/basketball/video/live-and-upcoming",
-"title": "Jonesville High School Basketball Live and Upcoming Games",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/efa7964563/basketball/video/live-and-upcoming",
-"t": 1796401753,
-"author": "",
-"lists": [],
-"snippet": "Adrian Madison vs. Jonesville. Dec 8, 2026 | 2:30 PM PST. Jonesville, MI \u00b7 Varsity Boys Basketball. Jonesville High School logo Hanover-Horton High ...",
-"why": ""
-},
-{
-"id": "t3_1ycqs52",
-"title": "Best places to play Magic the Gathering?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ycqs52/best_places_to_play_magic_the_gathering/",
-"t": 1796401743,
-"author": "",
-"lists": [],
-"snippet": "Moved here recently and have been trying to find a community to play Magic in any spots that have a healthy community to play some casual ...",
-"why": ""
-},
-{
-"id": "t3_1ycpnar",
-"title": "Golf 12/5?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ycpnar/golf_125/",
-"t": 1796401743,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone, this may come off as a bit pushy, but I am dying to get out on a private club in NJ. I'm an avid golfer that just moved here, and I\u2026",
-"why": ""
-},
-{
-"id": "t3_1ycr5e2",
-"title": "Pokemon in JC",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ycr5e2/pokemon_in_jc/",
-"t": 1796401743,
-"author": "",
-"lists": [],
-"snippet": "Anyone have any luck catching em all today? I'm reluctantly looking for my son but trying to avoid the wild goose chase.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 149
 }
