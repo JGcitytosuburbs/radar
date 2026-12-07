@@ -1,5 +1,5 @@
 {
-"checked": 1796668037,
+"checked": 1796668937,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1274,7 +1274,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 27
+"count": 26
 },
 {
 "key": "afford",
@@ -1306,18 +1306,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yaoema",
-"t": 1796187670,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yalyu6",
-"t": 1796187670,
-"topics": []
-},
 {
 "id": "t3_1yan6tm",
 "t": 1796189483,
@@ -5513,9 +5501,43 @@
 "id": "t3_1yf2t77",
 "t": 1796667986,
 "topics": []
+},
+{
+"id": "t3_1yf8bqs",
+"t": 1796668892,
+"topics": []
+},
+{
+"id": "t3_1yf9ghy",
+"t": 1796668892,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yf8bqs",
+"title": "Residency in New York",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yf8bqs/residency_in_new_york/",
+"t": 1796668892,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for artist residency's in New York. Any suggestions? Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
+"why": ""
+},
+{
+"id": "t3_1yf9ghy",
+"title": "How to travel from JFK airport to Morningside Heights. I am an international student and ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yf9ghy/how_to_travel_from_jfk_airport_to_morningside/",
+"t": 1796668892,
+"author": "",
+"lists": [],
+"snippet": "I have heard New York subway is not safe so suggest me the best option if travelling solo.",
+"why": ""
+},
 {
 "id": "t3_1yf4c5e",
 "title": "mon morning cops?",
@@ -12691,32 +12713,8 @@
 "lists": [],
 "snippet": "any idea of srtist, ive had this intaglio for 30 yrs, its unsigned, pretty it was bought in nj.",
 "why": ""
-},
-{
-"id": "t3_1ycsa5x",
-"title": "Do you call it \u201csledding\u201d or \u201csleigh-riding\u201d and what part of NJ did you grow up in?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycsa5x/do_you_call_it_sledding_or_sleighriding_and_what/",
-"t": 1796406422,
-"author": "",
-"lists": [],
-"snippet": "50 votes, 83 comments. Curious to see where this ends up. I grew up in Hamilton (Mercer) and always called utilizing some kind of plastic or ...",
-"why": ""
-},
-{
-"id": "t3_1ycrbfh",
-"title": "Microcement renovations in NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycrbfh/microcement_renovations_in_nj/",
-"t": 1796406422,
-"author": "",
-"lists": [],
-"snippet": "So the socials algorithms have decided to bombard me with microcement videos, covering existing tiles, floors, ceilings, even inside bathtubs ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 139
 }
