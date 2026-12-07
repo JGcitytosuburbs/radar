@@ -1,8 +1,21 @@
 {
-"checked": 1796609916,
+"checked": 1796610822,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yeqe07",
+"title": "Looking for a Trusted Real Estate Agent in Queens, NYC",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yeqe07/looking_for_a_trusted_real_estate_agent_in_queens/",
+"t": 1796610782,
+"author": "",
+"lists": [
+"agent"
+],
+"snippet": "Really not sure where to look anymore - Google reviews are unreliable and honestly, there's soooo many agents but who to trust?! Who's good?! I'm ..."
+},
 {
 "id": "t3_1yepyyk",
 "title": "Moving to nyc with nothing lined up",
@@ -2303,11 +2316,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ya7cwk",
-"t": 1796157917,
-"topics": []
-},
 {
 "id": "t3_1ya7coz",
 "t": 1796157917,
@@ -6500,6 +6508,11 @@
 {
 "id": "t3_1yeq3xp",
 "t": 1796609870,
+"topics": []
+},
+{
+"id": "t3_1yeqe07",
+"t": 1796610782,
 "topics": []
 }
 ],
@@ -13106,5 +13119,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 127
+"checked_today": 128
 }
