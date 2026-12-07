@@ -1,5 +1,5 @@
 {
-"checked": 1796663527,
+"checked": 1796664429,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1321,11 +1321,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yagp3n",
-"t": 1796183174,
-"topics": []
-},
 {
 "id": "t3_1yahs4l",
 "t": 1796184950,
@@ -5526,9 +5521,26 @@
 "id": "https://www.nfhsnetwork.com/events/d1-media-pro/gamd50e4075c4",
 "t": 1796627978,
 "topics": []
+},
+{
+"id": "t3_1yf7j9g",
+"t": 1796664380,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yf7j9g",
+"title": "Fulop's Christmas Party",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yf7j9g/fulops_christmas_party/",
+"t": 1796664380,
+"author": "",
+"lists": [],
+"snippet": "had a Tupac impersonator. Extremely cringe flex on his Instagram: https://www.instagram.com/share/BALuE1_XBy Amazing what a shill for big ...",
+"why": ""
+},
 {
 "id": "t3_1yf7upe",
 "title": "Transportation to NYC",
@@ -12716,20 +12728,8 @@
 "lists": [],
 "snippet": "Comments Section \u00b7 Rainbow (Clifton) \u00b7 Queer Haircuts in North Jersey \u00b7 Double rainbow after the summer storm we just had \u00b7 Enjoy the rainbow and ...",
 "why": ""
-},
-{
-"id": "t3_1ycq1fh",
-"title": "Looking for my Spotify twin!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycq1fh/looking_for_my_spotify_twin/",
-"t": 1796400836,
-"author": "",
-"lists": [],
-"snippet": "It would probably help if you disclosed the same info they were given about you!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 143
 }
