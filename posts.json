@@ -1,8 +1,21 @@
 {
-"checked": 1796608116,
+"checked": 1796609012,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yepyyk",
+"title": "Moving to nyc with nothing lined up",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yepyyk/moving_to_nyc_with_nothing_lined_up/",
+"t": 1796608973,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "I was recently let go from my job and have been unemployed for about four months now. last two years have been a bit of a roller coaster ..."
+},
 {
 "id": "t3_1yejjaz",
 "title": "Is this area suitable?",
@@ -2290,26 +2303,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ya61ll",
-"t": 1796150922,
-"topics": []
-},
-{
-"id": "t3_1ya743y",
-"t": 1796150922,
-"topics": []
-},
-{
-"id": "t3_1ya9903",
-"t": 1796157912,
-"topics": []
-},
-{
-"id": "t3_1yaatrc",
-"t": 1796157912,
-"topics": []
-},
 {
 "id": "t3_1yaahce",
 "t": 1796157912,
@@ -6484,9 +6477,62 @@
 "id": "t3_1yeo11g",
 "t": 1796603565,
 "topics": []
+},
+{
+"id": "t3_1yeml90",
+"t": 1796608971,
+"topics": []
+},
+{
+"id": "t3_1yepyyk",
+"t": 1796608973,
+"topics": []
+},
+{
+"id": "t3_1yep144",
+"t": 1796608977,
+"topics": []
+},
+{
+"id": "t3_1yepoof",
+"t": 1796608977,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yep144",
+"title": "26 East 13th Construction",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yep144/26_east_13th_construction/",
+"t": 1796608977,
+"author": "",
+"lists": [],
+"snippet": "Apparently the entire building is under construction and they are planning on fully gutting and renovating the 2nd and 3rd floors for additional units ..."
+},
+{
+"id": "t3_1yepoof",
+"title": "How many applications does a landlord typically look at for a rental?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yepoof/how_many_applications_does_a_landlord_typically/",
+"t": 1796608977,
+"author": "",
+"lists": [],
+"snippet": "I recently applied for an apartment that I expect had a lot of interest. I'm pretty happy that I got past the initial screen of the listing agent ..."
+},
+{
+"id": "t3_1yeml90",
+"title": "On a clear enough day, you can spot NYC from New Jersey",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yeml90/on_a_clear_enough_day_you_can_spot_nyc_from_new/",
+"t": 1796608971,
+"author": "",
+"lists": [],
+"snippet": "It's hard to miss even Ina deep fog, so not quite sure what you're on about."
+},
 {
 "id": "t3_1yeo11g",
 "title": "Room for rent $950 starting January 1st, lease sign January 15th sunset park",
@@ -13053,41 +13099,8 @@
 "author": "",
 "lists": [],
 "snippet": "National Angel Family Day honors U.S. citizens who died at the hands of undocumented immigrants, according to a proclamation by President Donald\u2026"
-},
-{
-"id": "t3_1yccf40",
-"title": "Abandoned Kmart Demolished",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yccf40/abandoned_kmart_demolished/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "I stopped at ShopRite over at the Wayne Hills Mall and saw the old Kmart building get torn down. I wonder what will take its place."
-},
-{
-"id": "t3_1ycag92",
-"title": "Mobile Mechanic",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycag92/mobile_mechanic/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "He does everything from oil changes, brakes and battery replacements to diagnostics, pre-purchase inspections and more complex repairs. He comes ..."
-},
-{
-"id": "t3_1ycamhz",
-"title": "Bridgewater Jewish community center launches $7M campus development project",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycamhz/bridgewater_jewish_community_center_launches_7m/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "38 votes, 46 comments. The land purchase represents the latest expansion for an organization whose Bridgewater campus dates to 1999."
 }
 ],
 "checked_week": 800,
-"checked_today": 126
+"checked_today": 130
 }
