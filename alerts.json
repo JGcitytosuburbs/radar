@@ -1,154 +1,159 @@
 {
-  "feeds": [
-    {
-      "list": "nj",
-      "name": "Moving to NJ",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/16800794010120971274"
-    },
-    {
-      "list": "nyc",
-      "name": "Buying in NYC",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/8571747191542372974"
-    },
-    {
-      "list": "agent",
-      "name": "Asking for an agent",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/10430148552393895686"
-    },
-    {
-      "list": "sell",
-      "name": "Selling",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/9709499140110041146"
-    },
-    {
-      "list": "agent",
-      "name": "Facebook: asking for a realtor",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/4429762367281031092"
-    },
-    {
-      "list": "nj",
-      "name": "LinkedIn: relocating to NJ",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/11801276621840573610"
-    },
-    {
-      "list": "nj",
-      "name": "Moving to Josh's towns",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/16669041155099367189"
-    },
-    {
-      "list": "nj",
-      "name": "Every new r/MovingtoNewJersey post",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/16669041155099366741"
-    },
-    {
-      "list": "nj",
-      "name": "Every new r/newjersey post",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/8440940286874892995"
-    },
-    {
-      "list": "nj",
-      "name": "Every new r/Hoboken post",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/10568633616896195906"
-    },
-    {
-      "list": "nj",
-      "name": "Every new r/jerseycity post",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/17554461688122502713"
-    },
-    {
-      "list": "nyc",
-      "name": "Every new r/movingtonyc post",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/3836653632170851997"
-    },
-    {
-      "list": "nyc",
-      "name": "Every new r/FirstTimeHomeBuyer post",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/3836653632170851832"
-    },
-    {
-      "list": "nyc",
-      "name": "Every new r/NYCapartments post",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/11477004417068638444"
-    },
-    {
-      "list": "nj",
-      "name": "Every new r/RealEstate post",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/12231068333927043287"
-    },
-    {
-      "list": "nj",
-      "name": "Every new r/Maplewood post",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/6244242857744428450"
-    },
-    {
-      "list": "nj",
-      "name": "City-Data NJ forum",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/8298058232684848362"
-    },
-    {
-      "list": "nyc",
-      "name": "City-Data NYC forum",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/13704585410874709452"
-    },
-    {
-      "list": "nj",
-      "name": "Quora: moving to NJ",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/9863219512002939815"
-    },
-    {
-      "list": "agent",
-      "name": "Reddit: realtor (broad)",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/7860342566128055227"
-    },
-    {
-      "list": "nj",
-      "name": "City-Data: Josh's NJ towns (Essex, Union, Morris)",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/16865933687346274914"
-    },
-    {
-      "list": "nj",
-      "name": "City-Data: Josh's NJ towns (Hudson, Bergen, more)",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/1799464357288555883"
-    },
-    {
-      "list": "nj",
-      "name": "City-Data: relocating from the city",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/4577206491990936388"
-    },
-    {
-      "list": "nj",
-      "name": "Town comparisons (Montclair vs\u2026)",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/15200600593750792903"
-    },
-    {
-      "list": "nj",
-      "name": "Reddit: leaving the city for NJ",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/14267911266656737373"
-    },
-    {
-      "list": "nj",
-      "name": "Reddit: Midtown Direct",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/5465795492803290266"
-    },
-    {
-      "list": "nyc",
-      "name": "City-Data: buying a co-op or condo in NYC",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/5465795492803289489"
-    },
-    {
-      "list": "nj",
-      "name": "Reddit: r/MovingtoNewJersey (every post Google finds)",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/4290865883240110234"
-    },
-    {
-      "list": "nj",
-      "name": "Reddit: r/NJParents",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/4290865883240109760"
-    },
-    {
-      "list": "nj",
-      "name": "Reddit: r/Hoboken buyers",
-      "url": "https://www.google.com/alerts/feeds/03361734590919155594/13486947269582788335"
-    }
-  ]
+ "feeds": [
+  {
+   "list": "nj",
+   "name": "Moving to NJ",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/16800794010120971274"
+  },
+  {
+   "list": "nyc",
+   "name": "Buying in NYC",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/8571747191542372974"
+  },
+  {
+   "list": "agent",
+   "name": "Asking for an agent",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/10430148552393895686"
+  },
+  {
+   "list": "sell",
+   "name": "Selling",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/9709499140110041146"
+  },
+  {
+   "list": "agent",
+   "name": "Facebook: asking for a realtor",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/4429762367281031092"
+  },
+  {
+   "list": "nj",
+   "name": "LinkedIn: relocating to NJ",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/11801276621840573610"
+  },
+  {
+   "list": "nj",
+   "name": "Moving to Josh's towns",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/16669041155099367189"
+  },
+  {
+   "list": "nj",
+   "name": "Every new r/MovingtoNewJersey post",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/16669041155099366741"
+  },
+  {
+   "list": "nj",
+   "name": "Every new r/newjersey post",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/8440940286874892995"
+  },
+  {
+   "list": "nj",
+   "name": "Every new r/Hoboken post",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/10568633616896195906"
+  },
+  {
+   "list": "nj",
+   "name": "Every new r/jerseycity post",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/17554461688122502713"
+  },
+  {
+   "list": "nyc",
+   "name": "Every new r/movingtonyc post",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/3836653632170851997"
+  },
+  {
+   "list": "nyc",
+   "name": "Every new r/FirstTimeHomeBuyer post",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/3836653632170851832"
+  },
+  {
+   "list": "nyc",
+   "name": "Every new r/NYCapartments post",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/11477004417068638444"
+  },
+  {
+   "list": "nj",
+   "name": "Every new r/RealEstate post",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/12231068333927043287"
+  },
+  {
+   "list": "nj",
+   "name": "Every new r/Maplewood post",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/6244242857744428450"
+  },
+  {
+   "list": "nj",
+   "name": "City-Data NJ forum",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/8298058232684848362"
+  },
+  {
+   "list": "nyc",
+   "name": "City-Data NYC forum",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/13704585410874709452"
+  },
+  {
+   "list": "nj",
+   "name": "Quora: moving to NJ",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/9863219512002939815"
+  },
+  {
+   "list": "agent",
+   "name": "Reddit: realtor (broad)",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/7860342566128055227"
+  },
+  {
+   "list": "nj",
+   "name": "City-Data: Josh's NJ towns (Essex, Union, Morris)",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/16865933687346274914"
+  },
+  {
+   "list": "nj",
+   "name": "City-Data: Josh's NJ towns (Hudson, Bergen, more)",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/1799464357288555883"
+  },
+  {
+   "list": "nj",
+   "name": "City-Data: relocating from the city",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/4577206491990936388"
+  },
+  {
+   "list": "nj",
+   "name": "Town comparisons (Montclair vs\u2026)",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/15200600593750792903"
+  },
+  {
+   "list": "nj",
+   "name": "Reddit: leaving the city for NJ",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/14267911266656737373"
+  },
+  {
+   "list": "nj",
+   "name": "Reddit: Midtown Direct",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/5465795492803290266"
+  },
+  {
+   "list": "nyc",
+   "name": "City-Data: buying a co-op or condo in NYC",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/5465795492803289489"
+  },
+  {
+   "list": "nj",
+   "name": "Reddit: r/MovingtoNewJersey (every post Google finds)",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/4290865883240110234"
+  },
+  {
+   "list": "nj",
+   "name": "Reddit: r/NJParents",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/4290865883240109760"
+  },
+  {
+   "list": "nj",
+   "name": "Reddit: r/Hoboken buyers",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/13486947269582788335"
+  },
+  {
+   "list": "nj",
+   "name": "Reddit: families leaving the city",
+   "url": "https://www.google.com/alerts/feeds/03361734590919155594/8164937121239954100"
+  }
+ ]
 }
