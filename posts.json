@@ -1,6 +1,6 @@
 {
-"checked": 1796661063,
-"groups_ok": 30,
+"checked": 1796662618,
+"groups_ok": 32,
 "errors": [],
 "posts": [
 {
@@ -1306,21 +1306,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yakoew",
-"t": 1796182227,
-"topics": []
-},
-{
-"id": "t3_1yag45l",
-"t": 1796182227,
-"topics": []
-},
-{
-"id": "t3_1yahzxh",
-"t": 1796182227,
-"topics": []
-},
 {
 "id": "t3_1yahcpi",
 "t": 1796182227,
@@ -5515,9 +5500,60 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yf4xix",
+"t": 1796662573,
+"topics": []
+},
+{
+"id": "t3_1yf5v4e",
+"t": 1796662573,
+"topics": []
+},
+{
+"id": "t3_1yf6hvs",
+"t": 1796662576,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yf6hvs",
+"title": "Any advice for buying in central southern NJ?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yf6hvs/any_advice_for_buying_in_central_southern_nj/",
+"t": 1796662576,
+"author": "",
+"lists": [],
+"snippet": "I'm looking on buying something small with my girlfriend. We are both teachers in Monmouth county and we need to have residency in NJ for our ...",
+"why": ""
+},
+{
+"id": "t3_1yf4xix",
+"title": "How expensive are vets in Brooklyn?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yf4xix/how_expensive_are_vets_in_brooklyn/",
+"t": 1796662573,
+"author": "",
+"lists": [],
+"snippet": "Curious on how much vets are in the general area or if folks have recommendations. Where I am now there's a huge variance (typical places charge ...",
+"why": ""
+},
+{
+"id": "t3_1yf5v4e",
+"title": "PSA for girls in NYC",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yf5v4e/psa_for_girls_in_nyc/",
+"t": 1796662573,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, I am C's best friend. On Nov 22, C as JXXY's fiancee, ended her life, completely broken by the calculated abuse of JXXY, ...",
+"why": ""
+},
 {
 "id": "t3_1yf6ado",
 "title": "Jersey City Highschool P*dophile Teacher turned influencer",
@@ -12681,44 +12717,8 @@
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Westfield vs Bloomington North Indiana game on Dec 5, 2026.",
 "why": ""
-},
-{
-"id": "t3_1ycmsq2",
-"title": "Legal Basement Apartments?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ycmsq2/legal_basement_apartments/",
-"t": 1796393001,
-"author": "",
-"lists": [],
-"snippet": "I'm a fishkeeper and would love the ability to build massive tanks at home, but without a highrise with concrete slab floors, basically my only ...",
-"why": ""
-},
-{
-"id": "t3_1ycjrlz",
-"title": "Massive 1 bedroom in midtown/Chelsea near Penn Station available for lease takeover immediately",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ycjrlz/massive_1_bedroom_in_midtownchelsea_near_penn/",
-"t": 1796393001,
-"author": "",
-"lists": [],
-"snippet": "Rent: $4200/mo Security deposit: $4200 Available now to Oct 31, 2027 with the option to renew with the landlord Heat and hot water included, ...",
-"why": ""
-},
-{
-"id": "t3_1ycnehy",
-"title": "Brushes Paint The Sky - Randolph, NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycnehy/brushes_paint_the_sky_randolph_nj/",
-"t": 1796392990,
-"author": "",
-"lists": [],
-"snippet": "Have a beautiful day, folks!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 132
+"checked_today": 135
 }
