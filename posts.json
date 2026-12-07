@@ -1,8 +1,22 @@
 {
-"checked": 1796677724,
+"checked": 1796681382,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yfbz8n",
+"title": "Struggling to find a decent apartment in New Jersey. Any advice on where to look?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yfbz8n/struggling_to_find_a_decent_apartment_in_new/",
+"t": 1796681325,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Between overpriced apartments, poorly maintained properties, questionable landlords, misleading listings, and people who seem to be trying to take ...",
+"why": ""
+},
 {
 "id": "t3_1yf9itd",
 "title": "Looking for a 2 BR in Queens",
@@ -1300,7 +1314,7 @@
 },
 {
 "key": "family",
-"count": 19
+"count": 18
 },
 {
 "key": "towns",
@@ -1320,33 +1334,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yans12",
-"t": 1796211153,
-"topics": []
-},
-{
-"id": "t3_1ya59db",
-"t": 1796216573,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yawloi",
-"t": 1796216573,
-"topics": []
-},
-{
-"id": "t3_1yaxkle",
-"t": 1796222911,
-"topics": []
-},
-{
-"id": "t3_1yazbz6",
-"t": 1796222911,
-"topics": []
-},
 {
 "id": "t3_1yayr77",
 "t": 1796222911,
@@ -5521,9 +5508,142 @@
 "id": "t3_1yesnmh",
 "t": 1796677686,
 "topics": []
+},
+{
+"id": "t3_1yfbz8n",
+"t": 1796681325,
+"topics": []
+},
+{
+"id": "t3_1yf9r7p",
+"t": 1796681325,
+"topics": []
+},
+{
+"id": "t3_1yf8fnc",
+"t": 1796681332,
+"topics": []
+},
+{
+"id": "t3_1yf4bd6",
+"t": 1796681332,
+"topics": []
+},
+{
+"id": "t3_1yfcxyb",
+"t": 1796681339,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yfcxyb",
+"title": "MEDIUM SIZE BEDROOM",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yfcxyb/medium_size_bedroom/",
+"t": 1796681339,
+"author": "",
+"lists": [],
+"snippet": "MEDIUM SIZE BEDROOM - BK Move-in date: January 1 2027 Deposit: 2200.00 Rent: 1100 a month Wi-Fi and electricity separate Medium bedroom available ...",
+"why": ""
+},
+{
+"id": "t3_1yfeuw8",
+"title": "Final Walkthrough Issues",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfeuw8/final_walkthrough_issues/",
+"t": 1796681337,
+"author": "",
+"lists": [],
+"snippet": "So I found the same electrical issue that was present before going under contract.(Lights Pulsing/Flicking) never heard anything else about it\u2026",
+"why": ""
+},
+{
+"id": "t3_1yfed81",
+"title": "Looking for honest feedback on an offer",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfed81/looking_for_honest_feedback_on_an_offer/",
+"t": 1796681337,
+"author": "",
+"lists": [],
+"snippet": "We have fallen in love with a house that's been on the market for 4 months and has not gone under contract in that time. It's currently listed at\u2026",
+"why": ""
+},
+{
+"id": "t3_1yfb3ol",
+"title": "I did it! Warszawa, Poland, 125 000 EUR, 0,0%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfb3ol/i_did_it_warszawa_poland_125_000_eur_00/",
+"t": 1796681337,
+"author": "",
+"lists": [],
+"snippet": "156 votes, 14 comments. 40 m\u00b2, not far from the city center, 1 bedroom, without loan.",
+"why": ""
+},
+{
+"id": "t3_1yfdzw4",
+"title": "What does an offer letter look like",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfdzw4/what_does_an_offer_letter_look_like/",
+"t": 1796681337,
+"author": "",
+"lists": [],
+"snippet": "For those of you that went without a buyers agent what did your offer letters look like?",
+"why": ""
+},
+{
+"id": "t3_1yf8fnc",
+"title": "\"Precious Memory\" found, possibly from a mover's error",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yf8fnc/precious_memory_found_possibly_from_a_movers_error/",
+"t": 1796681332,
+"author": "",
+"lists": [],
+"snippet": "A couple of boxes were left on a sidewalk, damaged by rain, started falling apart. Packed with cooking equipment (only checked one box) was this\u2026",
+"why": ""
+},
+{
+"id": "t3_1yf4bd6",
+"title": "Free Car Wash JC/ Bayonne",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yf4bd6/free_car_wash_jc_bayonne/",
+"t": 1796681332,
+"author": "",
+"lists": [],
+"snippet": "Free Car wash $23 value with this link. Express Auto Spa is located on Bayonne border next to McDonalds. 1505 JFK. They will email you a bar code\u2026",
+"why": ""
+},
+{
+"id": "t3_1yfa6hm",
+"title": "Any Dindigul Thalapakatti Chicken biryani recs??",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfa6hm/any_dindigul_thalapakatti_chicken_biryani_recs/",
+"t": 1796681332,
+"author": "",
+"lists": [],
+"snippet": "As title, I recently moved here from bay area. There I used to have the thalapakatti biryani from Dindigul Thalapakatti restaurant ehich used to ...",
+"why": ""
+},
+{
+"id": "t3_1yf9r7p",
+"title": "Room Available in Jersey City \u2013 $1350/month (Everything Included Except Electricity)",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yf9r7p/room_available_in_jersey_city_1350month/",
+"t": 1796681325,
+"author": "",
+"lists": [],
+"snippet": "Fully furnished private bedroom with two wardrobes. Wooden desk with a wheeled chair. Wooden four-drawer dresser. Two table lamps. Private bathroom ...",
+"why": ""
+},
 {
 "id": "t3_1yefh9t",
 "title": "Craft Sale at The Wheelhouse Today",
@@ -10881,11 +11001,11 @@
 "title": "Struggling to pull the trigger",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yd9jo2/struggling_to_pull_the_trigger/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yd9jo2/struggling_to_pull_the_trigger/video/",
 "t": 1796488299,
 "author": "",
 "lists": [],
-"snippet": "Single income so that feels riskier, but we'd still have $40-45k in emergency funds after closing. Totally doable, but my current rental 2 miles away ...",
+"snippet": "18 votes, 59 comments. We found a great home right around the median price of our area and close to the kiddo's school after searching all year\u2026",
 "why": ""
 },
 {
@@ -12615,116 +12735,8 @@
 "lists": [],
 "snippet": "What the hell\u2026 happened????! Where's the colors?? Where's the big structure that looks like a sleigh? Where's the cartoon characters? Where's the\u2026",
 "why": ""
-},
-{
-"id": "t3_1ycxx1w",
-"title": "Tomorrow in Clifton: Meet new people while playing pool",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycxx1w/tomorrow_in_clifton_meet_new_people_while_playing/",
-"t": 1796417234,
-"author": "",
-"lists": [],
-"snippet": "Hello everyone! I'm starting up a casual social pool playing group in North Eastern NJ (Bergen, Passaic, Hudson, Essex county areas).",
-"why": ""
-},
-{
-"id": "t3_1ycx6kh",
-"title": "Obgyn or Midwife Rec",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycx6kh/obgyn_or_midwife_rec/",
-"t": 1796417234,
-"author": "",
-"lists": [],
-"snippet": "Hi ! I'm new to the state but live in Sussex county. I'm pregnant with my first baby and want to know of recommendations for a OBGYN or midwife.",
-"why": ""
-},
-{
-"id": "t3_1ycsxbq",
-"title": "System outage for NJ MVC / DMV licenses",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycsxbq/system_outage_for_nj_mvc_dmv_licenses/",
-"t": 1796417234,
-"author": "",
-"lists": [],
-"snippet": "All other services seem to be unaffected but if you're looking to renew or get a new license... today's not the day. Employees said \"could be ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/tx/basketball/game/central-catholic-san-antonio-vs-madison-san-antonio/12-18-2026/?c=fb98bb78-9315-4b22-8199-3c4a6084c4d5",
-"title": "Madison vs Central Catholic | Basketball | 12/18/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tx/basketball/game/central-catholic-san-antonio-vs-madison-san-antonio/12-18-2026/?c=fb98bb78-9315-4b22-8199-3c4a6084c4d5",
-"t": 1796415475,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has an away non-conference game @ Central Catholic (San Antonio, TX) on Friday, December 18 @ 7p.",
-"why": ""
-},
-{
-"id": "t3_1ycqjkh",
-"title": "The Morgan Provost Square review",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ycqjkh/the_morgan_provost_square_review/",
-"t": 1796415434,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm thinking about moving into a 2b 2b in the The Morgan Provost Square building. I've seen some issues related to the elevator but\u2026",
-"why": ""
-},
-{
-"id": "t3_1ycvgm5",
-"title": "Found cat",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ycvgm5/found_cat/",
-"t": 1796415434,
-"author": "",
-"lists": [],
-"snippet": "A Purrfect JC found a tabby cat with a black collar but no contact information in communipaw neighborhood. Near suydam ave and communipaw. Please\u2026",
-"why": ""
-},
-{
-"id": "t3_1ycwan6",
-"title": "What's happening in York st by van vorst park?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ycwan6/whats_happening_in_york_st_by_van_vorst_park/",
-"t": 1796415434,
-"author": "",
-"lists": [],
-"snippet": "I saw detectives putting up police tape before everyone else showed up. It's most likely a crime scene.",
-"why": ""
-},
-{
-"id": "t3_1yctzx4",
-"title": "Seeking patient experiences at CCRM Fertility of NJ (York St location)",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yctzx4/seeking_patient_experiences_at_ccrm_fertility_of/",
-"t": 1796415434,
-"author": "",
-"lists": [],
-"snippet": "Has anyone been a patient at CCRM Fertility of New Jersey? If so, how was your experience and are there any providers that you would recommend?",
-"why": ""
-},
-{
-"id": "t3_1ycvo2k",
-"title": "Any good gluten free bread Options in Hoboken?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ycvo2k/any_good_gluten_free_bread_options_in_hoboken/",
-"t": 1796414528,
-"author": "",
-"lists": [],
-"snippet": "Hey y'all, I would normally go to modern bread and bagel in Manhattan for my gluten free bread, but I'm not going to have time to get over there\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 145
+"checked_today": 143
 }
