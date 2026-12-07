@@ -1,5 +1,5 @@
 {
-"checked": 1796649561,
+"checked": 1796650465,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1306,11 +1306,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1y9ligo",
-"t": 1796162693,
-"topics": []
-},
 {
 "id": "t3_1yafktr",
 "t": 1796166398,
@@ -5501,9 +5496,26 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yezabv",
+"t": 1796650422,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yezabv",
+"title": "Let's make funny videos together",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yezabv/lets_make_funny_videos_together/",
+"t": 1796650422,
+"author": "",
+"lists": [],
+"snippet": "My goal is to create a group to make some you tube and instagram reels. I'm funny and creative if you are too hit me up Jersey city.",
+"why": ""
+},
 {
 "id": "t3_1yesw5a",
 "title": "Veteran's widow (my step mother) facing stalled VA short sale with United Wholesale ...",
@@ -12690,18 +12702,6 @@
 "author": "",
 "lists": [],
 "snippet": "Hi I'll be moving in the summer I know the busiest time of the year. I also know legally they have 21 days to bring my stuff over.",
-"why": ""
-},
-{
-"id": "t3_1ycfi09",
-"title": "Small Moves,westchester count.",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ycfi09/small_moveswestchester_count/",
-"t": 1796372627,
-"author": "",
-"lists": [],
-"snippet": "Not every move in NYC needs a moving truck Running a moving company in New York has made me realize how much demand there is for smaller moves.",
 "why": ""
 }
 ],
