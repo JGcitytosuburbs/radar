@@ -1,5 +1,5 @@
 {
-"checked": 1796602696,
+"checked": 1796603603,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -2266,7 +2266,7 @@
 },
 {
 "key": "commute",
-"count": 19
+"count": 20
 },
 {
 "key": "family",
@@ -2290,36 +2290,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ya98m7",
-"t": 1796149017,
-"topics": []
-},
-{
-"id": "t3_1ya89kk",
-"t": 1796149017,
-"topics": []
-},
-{
-"id": "t3_1ya87yt",
-"t": 1796149017,
-"topics": []
-},
-{
-"id": "t3_1ya5mgn",
-"t": 1796150227,
-"topics": []
-},
-{
-"id": "t3_1ya6hc8",
-"t": 1796150918,
-"topics": []
-},
-{
-"id": "t3_1ya9xr5",
-"t": 1796150918,
-"topics": []
-},
 {
 "id": "t3_1ya61ll",
 "t": 1796150922,
@@ -6482,9 +6452,118 @@
 "id": "t3_1yemh6u",
 "t": 1796600889,
 "topics": []
+},
+{
+"id": "t3_1yener4",
+"t": 1796603554,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yeo3ge",
+"t": 1796603554,
+"topics": []
+},
+{
+"id": "t3_1yem5ej",
+"t": 1796603554,
+"topics": []
+},
+{
+"id": "t3_1yentk4",
+"t": 1796603559,
+"topics": []
+},
+{
+"id": "t3_1yenxvd",
+"t": 1796603559,
+"topics": []
+},
+{
+"id": "t3_1yeo11g",
+"t": 1796603565,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yeo11g",
+"title": "Room for rent $950 starting January 1st, lease sign January 15th sunset park",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yeo11g/room_for_rent_950_starting_january_1st_lease_sign/",
+"t": 1796603565,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for someone to take over my sublet in January ideally starting the 1st. The lease officially starts the 15th but you would be ..."
+},
+{
+"id": "t3_1yentk4",
+"title": "We're Endless Storage, a ship-to-storage service, and wanted to introduce ourselves",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yentk4/were_endless_storage_a_shiptostorage_service_and/",
+"t": 1796603559,
+"author": "",
+"lists": [],
+"snippet": "We help people store their things by shipping boxes to us, instead of renting a regular storage unit. That tends to be useful in Jersey City if you've ..."
+},
+{
+"id": "t3_1yenxvd",
+"title": "Anyone know where to get struffoli?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yenxvd/anyone_know_where_to_get_struffoli/",
+"t": 1796603559,
+"author": "",
+"lists": [],
+"snippet": "Always had them homemade growing up but can't make them myself."
+},
+{
+"id": "t3_1yener4",
+"title": "Shoutout to the kind couple on last night's 11:14 PM NJ Transit train to Trenton",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yener4/shoutout_to_the_kind_couple_on_last_nights_1114/",
+"t": 1796603554,
+"author": "",
+"lists": [],
+"snippet": "187 votes, 11 comments. Last night, my parents and I boarded the 11:14 PM train from NYC Penn Station to Trenton. It was packed, and my parents ..."
+},
+{
+"id": "t3_1yeo3ge",
+"title": "looking for retro game stores / secondhand games stores in central new jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yeo3ge/looking_for_retro_game_stores_secondhand_games/",
+"t": 1796603554,
+"author": "",
+"lists": [],
+"snippet": "i'm looking for stores around central nj - i know about retro classics in somerville which is a fantastic store, but they have more of a focus on\u2026"
+},
+{
+"id": "t3_1yem5ej",
+"title": "28 f into self improvement and workout classes looking for girls to do fun girly hang outs and ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yem5ej/28_f_into_self_improvement_and_workout_classes/",
+"t": 1796603554,
+"author": "",
+"lists": [],
+"snippet": "I'm also super easy to talk to love music conspiracy theories culture of all kinds I speak several languages so love to learn about everything."
+},
+{
+"id": "https://bigsouthsports.com/boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2F3yUPQbYWGYiPYxqFvID5M%2B2x3vZ93bcrVDpj5%2FTryFEpuTcJUg3I2OurD1RGbvvEddWeXNmIrVy%2BM99ULD%2BKbJ%2BZTSWjsf%2FGoh1EBs750C%2BrXi4%3D&path=mbball",
+"title": "James Madison vs Longwood - Men's Basketball - 12/6/2026 - Box Score",
+"sub": "",
+"where": "bigsouthsports.com",
+"url": "https://bigsouthsports.com/boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2F3yUPQbYWGYiPYxqFvID5M%2B2x3vZ93bcrVDpj5%2FTryFEpuTcJUg3I2OurD1RGbvvEddWeXNmIrVy%2BM99ULD%2BKbJ%2BZTSWjsf%2FGoh1EBs750C%2BrXi4%3D&path=mbball",
+"t": 1796601047,
+"author": "",
+"lists": [],
+"snippet": "The official Men's Basketball box score of James Madison vs Longwood on 12/6/2026."
+},
 {
 "id": "t3_1yemh6u",
 "title": "Daycare recommendations around Ridgewood/Glen Rock/Wyckoff?",
@@ -6792,6 +6871,17 @@
 "author": "",
 "lists": [],
 "snippet": "Under contract, signed PnS after a short extension to our inspection window. Listing has a nice, wide 2 car driveway that parks 6-8 cars easily ..."
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/44726bc7-7728-41ef-a937-28726c05c827/",
+"title": "New Mexico vs Saint Mary's: Second Half College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/44726bc7-7728-41ef-a937-28726c05c827/",
+"t": 1796592336,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Longwood: Second Half \u00b7 Total points in the December 8 Men's College Basketball Maine vs DePaul game \u00b7 Oklahoma vs Alabama State ..."
 },
 {
 "id": "t3_1ye96e7",
@@ -12996,96 +13086,8 @@
 "author": "",
 "lists": [],
 "snippet": "38 votes, 46 comments. The land purchase represents the latest expansion for an organization whose Bridgewater campus dates to 1999."
-},
-{
-"id": "t3_1yc9lav",
-"title": "The Paterson to NYC express bus cost increase",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc9lav/the_paterson_to_nyc_express_bus_cost_increase/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "Those buses use to be faster and cheaper than NJTransit. It doesn't look to be the case anymore."
-},
-{
-"id": "t3_1yc8o7g",
-"title": "Elena Zhagorova missing 25 days prior to Brielle NJ Jane Doe's discovery",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc8o7g/potential_match_submitted_elena_zhagorova_missing/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "Ma'am this is a wendys."
-},
-{
-"id": "t3_1ycbo06",
-"title": "Moving from Chicago to attend Rutgers\u2014please help!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycbo06/moving_from_chicago_to_attend_rutgersplease_help/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "So the goal is to live relatively close to the hospital, keep rent to under $2300, and have a dog. Where is a safe area and I guess Uber friendly?"
-},
-{
-"id": "t3_1yc3njl",
-"title": "Workers Dead of Silicosis, Given Human Trafficking Visas",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc3njl/enormous_hindu_temple_was_built_by_deadly_labor/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "Workers recruited from some of India's poorest villages came to build the largest Hindu temple in the Western Hemisphere. Were they religious\u2026"
-},
-{
-"id": "t3_1yca9an",
-"title": "Any cozy festive restaurants / coffee shops in northern or central NJ ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yca9an/any_cozy_festive_restaurants_coffee_shops_in/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "Looking for recommendations! Are there any cute restaurants, caf\u00e9s, or coffee shops in Northern or Central NJ that are Christmas/holiday themed or ..."
-},
-{
-"id": "t3_1ycbkae",
-"title": "Who can do repair on a silver tennis bracelet?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ycbkae/who_can_do_repair_on_a_silver_tennis_bracelet/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "I'm in CNJ and I need someone who can repair a silver tennis bracelet that snapped. Anyone have a recommendation? Preferable somewhere in\u2026"
-},
-{
-"id": "t3_1yc895x",
-"title": "Driver backing into parking space kills 87-year-old man returning his shopping cart in ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc895x/driver_backing_into_parking_space_kills_87yearold/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "47 votes, 30 comments. The 87-year-old died four days after being hit."
-},
-{
-"id": "t3_1yc82k3",
-"title": "Update on cats",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yc82k3/update_on_cats/",
-"t": 1796356648,
-"author": "",
-"lists": [],
-"snippet": "Ever since being evicted and staying at hotel, my boy kitten's eye has been swollen with discharge (will put pic in comments)."
 }
 ],
 "checked_week": 800,
-"checked_today": 129
+"checked_today": 130
 }
