@@ -1,8 +1,21 @@
 {
-"checked": 1796611954,
+"checked": 1796612628,
 "groups_ok": 30,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yer51o",
+"title": "Is it worth getting on the waitlist for Co-Op City at 24 years old?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yer51o/is_it_worth_getting_on_the_waitlist_for_coop_city/",
+"t": 1796612590,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "I was raised in Co-Op City as a kid, but now I live somewhere where's it's too expensive. Is it worth getting on the waitlist for a 1 bedroom\u2026"
+},
 {
 "id": "t3_1yeqe07",
 "title": "Looking for a Trusted Real Estate Agent in Queens, NYC",
@@ -2296,7 +2309,7 @@
 },
 {
 "key": "family",
-"count": 17
+"count": 18
 },
 {
 "key": "towns",
@@ -2304,7 +2317,7 @@
 },
 {
 "key": "coop",
-"count": 5
+"count": 6
 },
 {
 "key": "selling",
@@ -2316,16 +2329,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ya7coz",
-"t": 1796157917,
-"topics": []
-},
-{
-"id": "t3_1ya76nu",
-"t": 1796157917,
-"topics": []
-},
 {
 "id": "t3_1ya88w2",
 "t": 1796157917,
@@ -6514,9 +6517,33 @@
 "id": "t3_1yeqe07",
 "t": 1796610782,
 "topics": []
+},
+{
+"id": "t3_1yerb71",
+"t": 1796612590,
+"topics": []
+},
+{
+"id": "t3_1yer51o",
+"t": 1796612590,
+"topics": [
+"coop",
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yerb71",
+"title": "How to get packages in a sublet?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yerb71/how_to_get_packages_in_a_sublet/",
+"t": 1796612590,
+"author": "",
+"lists": [],
+"snippet": "Besides Amazon pickup, how can I get packages from other carriers delivered? I've looked into PO boxes, but I want to be able to get stuff from USPS, ..."
+},
 {
 "id": "t3_1yeqr3f",
 "title": "New Jersey has been in a severe ICE surge for months and nobody seems to realize",
@@ -13105,19 +13132,8 @@
 "author": "",
 "lists": [],
 "snippet": "Saw the topic about the deli, thought it was about this restaurant lol surprised the health dept got them and not just their lack of business-- ..."
-},
-{
-"id": "t3_1yc2thf",
-"title": "Monogramming",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yc2thf/monogramming/",
-"t": 1796356650,
-"author": "",
-"lists": [],
-"snippet": "Does anyone know of place near hoboken or city does that clothing monogramming - initials, etc."
 }
 ],
 "checked_week": 800,
-"checked_today": 128
+"checked_today": 130
 }
