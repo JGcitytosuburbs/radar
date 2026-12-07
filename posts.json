@@ -1,5 +1,5 @@
 {
-"checked": 1796650465,
+"checked": 1796651367,
 "groups_ok": 30,
 "errors": [],
 "posts": [
@@ -1274,11 +1274,11 @@
 "topics": [
 {
 "key": "afford",
-"count": 21
+"count": 22
 },
 {
 "key": "schools",
-"count": 21
+"count": 22
 },
 {
 "key": "commute",
@@ -1290,7 +1290,7 @@
 },
 {
 "key": "towns",
-"count": 8
+"count": 7
 },
 {
 "key": "coop",
@@ -1306,85 +1306,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yafktr",
-"t": 1796166398,
-"topics": []
-},
-{
-"id": "t3_1yafuf1",
-"t": 1796166398,
-"topics": []
-},
-{
-"id": "t3_1yafhf5",
-"t": 1796166398,
-"topics": []
-},
-{
-"id": "t3_1yag3t7",
-"t": 1796166408,
-"topics": []
-},
-{
-"id": "t3_1y9djt0",
-"t": 1796154278,
-"topics": []
-},
-{
-"id": "t3_1y9dk3s",
-"t": 1796059165,
-"topics": []
-},
-{
-"id": "t3_1ya866p",
-"t": 1796175684,
-"topics": []
-},
-{
-"id": "t3_1ya8hx5",
-"t": 1796175686,
-"topics": []
-},
-{
-"id": "t3_1yajzed",
-"t": 1796175686,
-"topics": [
-"taxes"
-]
-},
-{
-"id": "t3_1y9vukr",
-"t": 1796175686,
-"topics": []
-},
-{
-"id": "t3_1yagoq4",
-"t": 1796175686,
-"topics": []
-},
-{
-"id": "t3_1yagqr7",
-"t": 1796175686,
-"topics": []
-},
-{
-"id": "t3_1yafucx",
-"t": 1796175686,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1yabfa7",
-"t": 1796175686,
-"topics": []
-},
-{
-"id": "t3_1yaaizo",
-"t": 1796175686,
-"topics": []
-},
 {
 "id": "t3_1yagnni",
 "t": 1796175688,
@@ -5501,9 +5422,269 @@
 "id": "t3_1yezabv",
 "t": 1796650422,
 "topics": []
+},
+{
+"id": "t3_1yerueq",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yeucv3",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yetmrr",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yer4bj",
+"t": 1796651320,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yerzl5",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yev8l4",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yetiv8",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yetapr",
+"t": 1796651320,
+"topics": [
+"taxes",
+"afford"
+]
+},
+{
+"id": "t3_1yeua4h",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yerr5o",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yewt3l",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yetld0",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yet9a2",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yemu9t",
+"t": 1796651320,
+"topics": []
+},
+{
+"id": "t3_1yf0ns7",
+"t": 1796651361,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yf0ns7",
+"title": "Home inspections",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yf0ns7/home_inspections/",
+"t": 1796651361,
+"author": "",
+"lists": [],
+"snippet": "Anybody have any experience with 1st Inspection Services in Cherry Hill NJ for home inspections?",
+"why": ""
+},
+{
+"id": "t3_1yerueq",
+"title": "Unlacquered brass in-person",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yerueq/unlacquered_brass_inperson/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "Any recommendations on where I can buy unlacquered brass hardware (towel hooks, interior door hinges/knobs, etc.) in-person in north or central\u2026",
+"why": ""
+},
+{
+"id": "t3_1yeucv3",
+"title": "Turn your artwork into a table-ready placemat- Popup art workshop",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yeucv3/turn_your_artwork_into_a_tableready_placemat/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "Animal rescues need support more than ever, and all ticket sales will go straight to the animals. Help us make this new initiative a success by ...",
+"why": ""
+},
+{
+"id": "t3_1yetmrr",
+"title": "Popup art workshop- Play with prints, make your own accent pillow, tote or grocery bag",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yetmrr/popup_art_workshop_play_with_prints_make_your_own/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "We are opening sign ups for this workshops in collab with Keep Creating Art Wellness Center at Lackawanna! No art genes needed.",
+"why": ""
+},
+{
+"id": "t3_1yer4bj",
+"title": "Did you know Rutgers has a program helping local high school students explore careers in ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yer4bj/did_you_know_rutgers_has_a_program_helping_local/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "Please interact As part of a community health awareness project, I wanted to highlight a program at Rutgers Robert Wood Johnson Medical School ...",
+"why": ""
+},
+{
+"id": "t3_1yerzl5",
+"title": "New Jersey has some of the best bakery fresh bread in America....my shelf elf Oogatz confirms",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yerzl5/new_jersey_has_some_of_the_best_bakery_fresh/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "60 votes, 10 comments. I got into it with someone who claims we don't have bakeries. I'm sorry you only go to supermarkets and don't venture out ...",
+"why": ""
+},
+{
+"id": "t3_1yev8l4",
+"title": "Moving to a new town, what would be the best choices?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yev8l4/moving_to_a_new_town_what_would_be_the_best/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "I do want a place (not a fancy, big apartment) that the rent is at a reasonable prices($1.6k per month) and has access to grocery stores not being way ...",
+"why": ""
+},
+{
+"id": "t3_1yetiv8",
+"title": "Found Dog in North Bergen, at NB police station",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yetiv8/found_dog_in_north_bergen_at_nb_police_station/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "Cross posting for visibility. If she's your girl, I hope you're reunited soon!",
+"why": ""
+},
+{
+"id": "t3_1yetapr",
+"title": "Is this true and are portions of our property tax funding this? Shouldn't this be pro-bono and ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yetapr/is_this_true_and_are_portions_of_our_property_tax/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "This isn't new, it's been policy since 2018. No it doesn't come from property taxes, yes it comes from the state budget. The services are pro bono ...",
+"why": ""
+},
+{
+"id": "t3_1yeua4h",
+"title": "Young nj guy and I don't know if I should say shore to sound local",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yeua4h/young_nj_guy_and_i_dont_know_if_i_should_say/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "I love NJ but my family has always been split on shore and beach so I don't know. My father was an NY transplant and my mom lived in Bergen ...",
+"why": ""
+},
+{
+"id": "t3_1yerr5o",
+"title": "randolph driving test",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yerr5o/randolph_driving_test/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "how does the test look? i took my first test maybe a year or two ago in rahway but i failed. i was at college so i couldnt practice driving but ...",
+"why": ""
+},
+{
+"id": "t3_1yewt3l",
+"title": "German Wheel",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yewt3l/german_wheel/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "I'm an adult interested in finding German wheel classes or a coach in NJ. I've taken a workshop out of state once and really loved it.",
+"why": ""
+},
+{
+"id": "t3_1yetld0",
+"title": "Where to find korean honey sweet potatoes in north Jersey?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yetld0/where_to_find_korean_honey_sweet_potatoes_in/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "Every Asian grocery store I've been to sells only the CHESTNUT variety, but I'm looking for the sweeter variety which is the HONEY kind.",
+"why": ""
+},
+{
+"id": "t3_1yet9a2",
+"title": "NJ matchboxes?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yet9a2/nj_matchboxes/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "Hi, I've seen a bunch of people collecting branded matchbooks from bars and restaurants in New York, and I've just started doing it myself.",
+"why": ""
+},
+{
+"id": "t3_1yemu9t",
+"title": "Urgent Lease Takeover Harrison, NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yemu9t/urgent_lease_takeover_harrison_nj/",
+"t": 1796651320,
+"author": "",
+"lists": [],
+"snippet": "Available before Jan 10. Walking distance from Path station . Please DM for details!",
+"why": ""
+},
 {
 "id": "t3_1yezabv",
 "title": "Let's make funny videos together",
@@ -12523,188 +12704,8 @@
 "lists": [],
 "snippet": "Box score, team stats and play-by-play for James Madison vs Arkansas.",
 "why": ""
-},
-{
-"id": "https://www.on3.com/college/basketball/scoreboard/2036033/chat/",
-"title": "James Madison vs Arkansas - College Basketball Game Chat - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/basketball/scoreboard/2036033/chat/",
-"t": 1796374290,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs Arkansas.",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/teams/10422761-sarnia-legionnaires/videos?playing=16501926&nav_id=480",
-"title": "Replay: Home - 2026 Sarnia vs Ayr | Dec 3 @ 6 PM - FloHockey - Hockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/teams/10422761-sarnia-legionnaires/videos?playing=16501926&nav_id=480",
-"t": 1796372671,
-"author": "",
-"lists": [],
-"snippet": "Replay: Home - 2026 Chatham vs Sarnia | Oct 15 @ 6 PM. 2:54:22. Replay: Home - 2026 Chatham vs Sarnia | Oct 15 @ 6 PM. Pro \u00b7 Oct 15 \u00b7 Replay: Home ...",
-"why": ""
-},
-{
-"id": "t3_1ycdqmh",
-"title": "Unfurnished Private Bedroom in East Harlem | $1,700/month",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ycdqmh/unfurnished_private_bedroom_in_east_harlem/",
-"t": 1796372631,
-"author": "",
-"lists": [],
-"snippet": "Utilities Included Available January 1 or Mid-December A spacious, beautiful bedroom with plenty of storage in a 3-bedroom, 2-bathroom duplex in ...",
-"why": ""
-},
-{
-"id": "t3_1ycdx8c",
-"title": "South Slope Brooklyn Entire 1br | Big Private Backyard",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ycdx8c/south_slope_brooklyn_entire_1br_janmarch_or/",
-"t": 1796372631,
-"author": "",
-"lists": [],
-"snippet": "A great opportunity for a short term to long term rental in South Slope/Greenwood Brooklyn. 19th st. between 4th and 5th ave.",
-"why": ""
-},
-{
-"id": "t3_1ycebce",
-"title": "[Listing] $4864/mo net effective ($5675 gross) 2BR/2BA in East Harlem (205 E 110th St)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ycebce/listing_4864mo_net_effective_5675_gross_2br2ba_in/",
-"t": 1796372631,
-"author": "",
-"lists": [],
-"snippet": "2 bed / 2 bath at 205 E 110th St, Unit #1403 (between 3rd & 2nd Ave), East Harlem, NY 10029. Exclusive listing. Rent & Concession: $5675/month ...",
-"why": ""
-},
-{
-"id": "t3_1ycfq1i",
-"title": "Murray Hill 1BR Sublet \u2013 Available 12/15 or 1/1 through 6/30/27",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ycfq1i/murray_hill_1br_sublet_available_1215_or_11/",
-"t": 1796372631,
-"author": "",
-"lists": [],
-"snippet": "Hi! We're looking for someone to sublet our pre-war 1 bed apartment in Murray Hill. We're sad to leave this apartment but need a little more ...",
-"why": ""
-},
-{
-"id": "t3_1ycbym9",
-"title": "Furnished Private Room in Lower East Side, Manhattan | Dec 9 \u2013 Feb 15",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ycbym9/furnished_private_room_in_lower_east_side/",
-"t": 1796372631,
-"author": "",
-"lists": [],
-"snippet": "Flexible dates and prorated rent available. About the apartment: Fully furnished private bedroom with a bed, desk and storage. Access to a shared ...",
-"why": ""
-},
-{
-"id": "t3_1yceugb",
-"title": "Roomies moving out of NYC. Looking to fill 2 rooms in Amazing Astoria Apt on 30th Ave ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yceugb/roomies_moving_out_of_nyc_looking_to_fill_2_rooms/",
-"t": 1796372631,
-"author": "",
-"lists": [],
-"snippet": "Roomies moving out of NYC so looking to fill 2 bedrooms in Astoria apartment. Huge Room ($1175) / Cozy Room ($975) Seeking New Roomies for Jan 1st ...",
-"why": ""
-},
-{
-"id": "t3_1ycitxg",
-"title": "Assets vs income",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycitxg/assets_vs_income/",
-"t": 1796372629,
-"author": "",
-"lists": [],
-"snippet": "Accumulated almost 1m in net worth: 300k taxable, 50k ish in cash, remainder across retirement accs. Something like 900k invested, 50k cash, paid off ...",
-"why": ""
-},
-{
-"id": "t3_1ycilb7",
-"title": "Letter to the seller? Overkill or helpful?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycilb7/letter_to_the_seller_overkill_or_helpful/",
-"t": 1796372629,
-"author": "",
-"lists": [],
-"snippet": "We're first-home buyers and have fallen in love with an apartment. Our initial offer was rejected, but we'd still love to negotiate and make it work.",
-"why": ""
-},
-{
-"id": "t3_1yc7i7j",
-"title": "DTI",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yc7i7j/dti/",
-"t": 1796372629,
-"author": "",
-"lists": [],
-"snippet": "What's your debt to income ratio?",
-"why": ""
-},
-{
-"id": "t3_1yccpih",
-"title": "Pros and cons of buying a rehabbed house vs buying a home that's been \"well maintained\"",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yccpih/pros_and_cons_of_buying_a_rehabbed_house_vs/",
-"t": 1796372629,
-"author": "",
-"lists": [],
-"snippet": "I've found that a lot of rehabbed homes are done poorly or skip important features. I've found that some lived in homes may hide big problems. What's ...",
-"why": ""
-},
-{
-"id": "t3_1yccxgy",
-"title": "got the keys! colorado, 422k, 7%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yccxgy/got_the_keys_colorado_422k_7/",
-"t": 1796372629,
-"author": "",
-"lists": [],
-"snippet": "567 votes, 78 comments. got the keys. one thousand of them. shitty rate but could be worse!",
-"why": ""
-},
-{
-"id": "t3_1ycdsjv",
-"title": "I did it!! Philadelphia, PA. 365k, 7.1%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ycdsjv/i_did_it_philadelphia_pa_365k_71/",
-"t": 1796372629,
-"author": "",
-"lists": [],
-"snippet": "141 votes, 13 comments. We finally made it to the finish line!!!! Wow this process has been such a rollercoaster, but sooooo worth it!",
-"why": ""
-},
-{
-"id": "t3_1ycgl2r",
-"title": "Any recommendations on handling the 21 days",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ycgl2r/any_recommendations_on_handling_the_21_days/",
-"t": 1796372627,
-"author": "",
-"lists": [],
-"snippet": "Hi I'll be moving in the summer I know the busiest time of the year. I also know legally they have 21 days to bring my stuff over.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 118
+"checked_today": 133
 }
