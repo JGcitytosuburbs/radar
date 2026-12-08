@@ -1,5 +1,5 @@
 {
-"checked": 1796711843,
+"checked": 1796712751,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1403,11 +1403,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ybbizx",
-"t": 1796250330,
-"topics": []
-},
 {
 "id": "t3_1yb9miq",
 "t": 1796250367,
@@ -5600,9 +5595,26 @@
 "id": "t3_1yfnj0y",
 "t": 1796710900,
 "topics": []
+},
+{
+"id": "t3_1yfphsv",
+"t": 1796712703,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yfphsv",
+"title": "We're getting a new Chuck E. Cheese",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfphsv/were_getting_a_new_chuck_e_cheese/",
+"t": 1796712703,
+"author": "",
+"lists": [],
+"snippet": "Where the Pizza Hut on 440 used to be. And oddly enough, the city has to reapprove it annually, because apparently some of the newer Chuck E.",
+"why": ""
+},
 {
 "id": "t3_1yfo7fw",
 "title": "Furnished Room",
@@ -12790,20 +12802,8 @@
 "lists": [],
 "snippet": "Replay: Away - 2026 Madison vs Muskegon | Nov 28 @ 5 PM. 3:19:05. Replay: Away - 2026 Madison vs Muskegon | Nov 28 @ 5 PM. Pro \u00b7 Nov 28 \u00b7 Replay: Home ...",
 "why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/cb5991d7-d0d1-48c1-9cd5-72a382948d12",
-"title": "Watch James Madison vs Longwood - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/cb5991d7-d0d1-48c1-9cd5-72a382948d12",
-"t": 1796458355,
-"author": "",
-"lists": [],
-"snippet": "Watch the James Madison vs Longwood game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 190
+"checked_today": 191
 }
