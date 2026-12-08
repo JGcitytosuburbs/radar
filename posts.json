@@ -1,5 +1,5 @@
 {
-"checked": 1796751569,
+"checked": 1796752467,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -5632,6 +5632,30 @@
 }
 ],
 "held": [
+{
+"id": "t3_1yg1iey",
+"title": "How do I go about buying a foreclosed home? How is the process different? Who is actually ...",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg1iey/how_do_i_go_about_buying_a_foreclosed_home_how_is/",
+"t": 1796752424,
+"author": "",
+"lists": [],
+"snippet": "I'm suddenly in a really bad situation where it might actually make more sense to buy a small place to live than to rent another apartment.",
+"why": ""
+},
+{
+"id": "t3_1yg1ko6",
+"title": "am I overthinking this apartment purchase?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg1ko6/am_i_overthinking_this_apartment_purchase/",
+"t": 1796752424,
+"author": "",
+"lists": [],
+"snippet": "So, I have an opportunity to buy a 43m\u00b2 1.5-room apartment in a location I've wanted to live in for years, arguably one of the best in the city\u2026",
+"why": ""
+},
 {
 "id": "t3_1yg1171",
 "title": "Overlook 311 Complaints?",
@@ -12807,32 +12831,8 @@
 "lists": [],
 "snippet": "The Summit varsity basketball team has an away non-conference game @ Central (Independence, OR) today @ 6p. Scorekeeper.",
 "why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/c298946d-d6f6-4d45-ad93-21d6413b165e?irmp=1205322&irad=367782&ftv_campaign=feeds&sharedid=USAToday-Match-NCAAM-Davidson_at_Massachusetts-DS&subid2=NBA",
-"title": "Watch James Madison vs NC State - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/c298946d-d6f6-4d45-ad93-21d6413b165e?irmp=1205322&irad=367782&ftv_campaign=feeds&sharedid=USAToday-Match-NCAAM-Davidson_at_Massachusetts-DS&subid2=NBA",
-"t": 1796490322,
-"author": "",
-"lists": [],
-"snippet": "Watch the James Madison vs NC State game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks.",
-"why": ""
-},
-{
-"id": "https://sanangelolive.com/sites/default/files/events/2026-12/almtjwap.pdf",
-"title": "How To Watch Westfield vs North Crowley LIVE is a High School Football matchup scheduled for",
-"sub": "",
-"where": "sanangelolive.com",
-"url": "https://sanangelolive.com/sites/default/files/events/2026-12/almtjwap.pdf",
-"t": 1796490220,
-"author": "",
-"lists": [],
-"snippet": "How To Watch Westfield vs North Crowley LIVE Game Information The Westfield vs North Crowley. LIVE matchup is scheduled for Saturday, 5 December ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 166
+"checked_today": 161
 }
