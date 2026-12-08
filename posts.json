@@ -1,5 +1,5 @@
 {
-"checked": 1796735311,
+"checked": 1796736216,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1418,26 +1418,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ybczoy",
-"t": 1796256358,
-"topics": []
-},
-{
-"id": "t3_1ybd8v7",
-"t": 1796256358,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/il/basketball/girls/game/ridgewood-norridge-vs-riverside-brookfield/jv/12-8-2026/?c=0cb534fd-d940-41db-af9f-074248652580",
-"t": 1796248101,
-"topics": []
-},
-{
-"id": "t3_1ybarv5",
-"t": 1796258035,
-"topics": []
-},
 {
 "id": "t3_1ybbjxu",
 "t": 1796258035,
@@ -5617,9 +5597,77 @@
 "id": "t3_1yfm09t",
 "t": 1796731699,
 "topics": []
+},
+{
+"id": "t3_1yfo5ke",
+"t": 1796736164,
+"topics": []
+},
+{
+"id": "t3_1yfsm3i",
+"t": 1796736164,
+"topics": []
+},
+{
+"id": "t3_1yf9f8x",
+"t": 1796736164,
+"topics": []
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/0c3e2d06-9473-4c95-918c-7d2883ee3de6/",
+"t": 1796703053,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yfo5ke",
+"title": "The Shakespeare Theatre of New Jersey presents Merry, Merry Mischief, the final ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yfo5ke/the_shakespeare_theatre_of_new_jersey_presents/",
+"t": 1796736164,
+"author": "",
+"lists": [],
+"snippet": "(MADISON, NJ) -- The Shakespeare Theatre of New Jersey (STNJ) presents Merry, Merry Mischief, the final installment in the Theatre's popular ...",
+"why": ""
+},
+{
+"id": "t3_1yfsm3i",
+"title": "Inheritance scam",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yfsm3i/inheritance_scam/",
+"t": 1796736164,
+"author": "",
+"lists": [],
+"snippet": "Has anyone else gotten one of these letters? I received it yesterday in Jersey City. It was addressed to a location that I've not been at for over ...",
+"why": ""
+},
+{
+"id": "t3_1yf9f8x",
+"title": "New Jersey Fall\u2014 35mm",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yf9f8x/new_jersey_fall_35mm/",
+"t": 1796736164,
+"author": "",
+"lists": [],
+"snippet": "Awesome pictures.",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/westfield-is-nj-girls-soccer-team-of-the-year-for-2026.html",
+"title": "Westfield is N.J. Girls Soccer Team of the Year for 2026",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/westfield-is-nj-girls-soccer-team-of-the-year-for-2026.html",
+"t": 1796732977,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 08, 2026, 5:52 a.m.. Girls Soccer: NJSIAA Group 4 Final - Westfield vs. Eastern, November 21, Westfield receives their trophy after ...",
+"why": ""
+},
 {
 "id": "t3_1yfsltp",
 "title": "Looking for Accommodation / Roommate in or Around Berkeley Heights, NJ \u2013 January 2027",
@@ -5702,6 +5750,18 @@
 "author": "",
 "lists": [],
 "snippet": "Just moved to NYC from seattle for a tech job at a bank. Budget is 1.9-2K, would like my own room but im cool with sharing a bathroom.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/arkansas/girls-basketball/games/7202243-yellvillesummit-vs-elkins",
+"title": "Yellville-Summit vs Elkins Girls Basketball - Dec 9, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/arkansas/girls-basketball/games/7202243-yellvillesummit-vs-elkins",
+"t": 1796726076,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Yellville-Summit vs Elkins Arkansas game on Dec 9, 2026.",
 "why": ""
 },
 {
@@ -6209,6 +6269,18 @@
 "why": ""
 },
 {
+"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/0c3e2d06-9473-4c95-918c-7d2883ee3de6/",
+"title": "Baylor vs Queens University: Second Half College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/0c3e2d06-9473-4c95-918c-7d2883ee3de6/",
+"t": 1796703053,
+"author": "",
+"lists": [],
+"snippet": "Total points in the December 9 Men's College Basketball James Madison vs North Carolina A&T game \u00b7 Pittsburgh vs West Virginia: First Half.",
+"why": ""
+},
+{
 "id": "https://www.nj.com/highschoolsports/2026/12/senior-nets-ot-game-winner-as-johnson-tri-op-improves-to-3-0.html",
 "title": "Senior nets OT game-winner as Johnson tri-op boys ice hockey improves to 3-0 - NJ.com",
 "sub": "",
@@ -6290,6 +6362,18 @@
 "author": "",
 "lists": [],
 "snippet": "Box score, team stats and play-by-play for James Madison vs Delaware.",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-north-carolina-at-totals-dec-09-2026/",
+"title": "James Madison vs North Carolina A&T Totals College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-north-carolina-at-totals-dec-09-2026/",
+"t": 1796699510,
+"author": "",
+"lists": [],
+"snippet": "What will be the Total points in the December 9 Men's College Basketball James Madison vs North Carolina A&T game? Get paid $1 per contract when ...",
 "why": ""
 },
 {
@@ -12735,92 +12819,8 @@
 "lists": [],
 "snippet": "Madison vs University City Boy... Dec 11, 2024. 0.1k Views. 3:07. Madison vs St. Augustine Boys ... Nov 30, 2024. 0.1k Views. 3:28. Madison Boys ...",
 "why": ""
-},
-{
-"id": "https://www.youtube.com/playlist?list=PLT002lV7h6kg",
-"title": "Westfield vs North Crowley New Mexico High School Football Highlights - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/playlist?list=PLT002lV7h6kg",
-"t": 1796485096,
-"author": "",
-"lists": [],
-"snippet": "\u270f\ufe0f Westfield vs North Crowley New Mexico High School Football Highlights. beautiful heavy rain55. Playlist\u2022No videos\u2022No views.",
-"why": ""
-},
-{
-"id": "t3_1yd7tvx",
-"title": "Does anyone own rental property in Memphis",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yd7tvx/does_anyone_own_rental_property_in_memphis/",
-"t": 1796484965,
-"author": "",
-"lists": [],
-"snippet": "I have an uncle that is in real estate and he has been trying to get me to buy some cheap property in Memphis, Tennessee. I can get a 1100 square\u2026",
-"why": ""
-},
-{
-"id": "t3_1ydc2xn",
-"title": "Does it make a difference if I clear the rooms?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ydc2xn/does_it_make_a_difference_if_i_clear_the_rooms/",
-"t": 1796484965,
-"author": "",
-"lists": [],
-"snippet": "I want to put my condo on the market soon but I want to clear the rooms. I want the pictures to look like an empty space. Is this abnormal?",
-"why": ""
-},
-{
-"id": "t3_1ydh3cj",
-"title": "Bronx Zoo",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ydh3cj/bronx_zoo/",
-"t": 1796484957,
-"author": "",
-"lists": [],
-"snippet": "Planning to drive from JC (Van vorst park) to Bronx zoo today around 11am with our 1yr old. If another family would like a ride, you're welcome ...",
-"why": ""
-},
-{
-"id": "t3_1ydj7vb",
-"title": "Bakery for birthday cake: not chain, supermarket or order ahead?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ydj7vb/bakery_for_birthday_cake_not_chain_supermarket_or/",
-"t": 1796484957,
-"author": "",
-"lists": [],
-"snippet": "Just an old-fashioned bakery with quality ingredients that has cakes that you can walk in and buy and maybe they put a message on it. Willing to drive ...",
-"why": ""
-},
-{
-"id": "t3_1ydjqof",
-"title": "If you got hit and ran last night around Piscataway",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ydjqof/if_you_got_hit_and_ran_last_night_around/",
-"t": 1796484952,
-"author": "",
-"lists": [],
-"snippet": "It might have been this guy. Car running all night with someone passed out sleeping. Along with some fresh damage and a flat tire.",
-"why": ""
-},
-{
-"id": "t3_1ydjjsu",
-"title": "Seeing a lot of jersey plates\u2026 where is this intersection?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ydjjsu/seeing_a_lot_of_jersey_plates_where_is_this/",
-"t": 1796484952,
-"author": "",
-"lists": [],
-"snippet": "27 votes, 24 comments. Collings Avenue and West Browning Road in Collingswood, New Jersey It says so in the description my favorite is the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 177
+"checked_today": 181
 }
