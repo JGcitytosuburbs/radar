@@ -1,5 +1,5 @@
 {
-"checked": 1796728095,
+"checked": 1796728999,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1346,12 +1346,12 @@
 "count": 27
 },
 {
-"key": "commute",
+"key": "afford",
 "count": 21
 },
 {
-"key": "afford",
-"count": 20
+"key": "commute",
+"count": 21
 },
 {
 "key": "family",
@@ -1375,21 +1375,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ybdp1u",
-"t": 1796256347,
-"topics": []
-},
-{
-"id": "t3_1ybdr1x",
-"t": 1796256347,
-"topics": []
-},
-{
-"id": "t3_1ybcy5z",
-"t": 1796256347,
-"topics": []
-},
 {
 "id": "t3_1yb8yb3",
 "t": 1796256349,
@@ -5572,9 +5557,62 @@
 "id": "t3_1yfp3o8",
 "t": 1796719930,
 "topics": []
+},
+{
+"id": "t3_1yfoi6b",
+"t": 1796728960,
+"topics": []
+},
+{
+"id": "t3_1yfq0nu",
+"t": 1796728960,
+"topics": []
+},
+{
+"id": "t3_1yfoh3n",
+"t": 1796728960,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yfoi6b",
+"title": "Looking for roommates for this 3br Bushwick apartment, Price range is 1310-1350 per room",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yfoi6b/looking_for_roommates_for_this_3br_bushwick/",
+"t": 1796728960,
+"author": "",
+"lists": [],
+"snippet": "Three spacious rooms available for immediate move-in in a beautiful 3.5-bedroom, 1.5-bathroom apartment on Broadway, near Myrtle\u2013Broadway. Enjoy ...",
+"why": ""
+},
+{
+"id": "t3_1yfq0nu",
+"title": "[LONG ISLAND CITY] 63rd-Floor 2BR Lease Takeover \u2013 NO FEE \u2013 Jan 20 Move-in",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yfq0nu/long_island_city_63rdfloor_2br_lease_takeover_no/",
+"t": 1796728960,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! We're moving and looking for someone to take over our lease at Lumen LIC (23-15 44th Road, Long Island City).",
+"why": ""
+},
+{
+"id": "t3_1yfoh3n",
+"title": "24M looking for potential roommates/lease takeover/semi-long term sublets",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yfoh3n/24m_looking_for_potential_roommateslease/",
+"t": 1796728960,
+"author": "",
+"lists": [],
+"snippet": "Just moved to NYC from seattle for a tech job at a bank. Budget is 1.9-2K, would like my own room but im cool with sharing a bathroom.",
+"why": ""
+},
 {
 "id": "t3_1yfp3o8",
 "title": "Wanting to move to NYC at 28",
@@ -12738,44 +12776,8 @@
 "lists": [],
 "snippet": "12 votes, 33 comments. Hi, we're in the process of remodeling our hallway bathroom. It's a full gut renovation of approximately 60 sq. ft.",
 "why": ""
-},
-{
-"id": "t3_1ydimff",
-"title": "Honestly, fuck our education reputation",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ydimff/honestly_fuck_our_education_reputation/",
-"t": 1796480981,
-"author": "",
-"lists": [],
-"snippet": "I'm genuinely disgusted every time I see NJ championed as some king of higher ed. It's a paper tiger. We have one of the most economically and\u2026",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/articles/16029610-how-to-watch-2026-team-usa-vs-youngstown-phantoms-hockey?nav_id=76",
-"title": "How to Watch: 2026 Team USA vs Youngstown Phantoms | Hockey - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/articles/16029610-how-to-watch-2026-team-usa-vs-youngstown-phantoms-hockey?nav_id=76",
-"t": 1796478469,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Chicago \u00b7 Today \u00b7 5:05 PM PST. Green Bay vs Dubuque \u00b7 Today \u00b7 5:05 PM PST. Cedar Rapids vs Des Moines \u00b7 Today \u00b7 5:05 PM PST. Waterloo vs ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/mo/basketball/game/lees-summit-vs-webster-groves/12-5-2026/?c=e4ff1683-71ff-4897-9794-6f40b5770c1e",
-"title": "Lee's Summit vs Webster Groves | Basketball | 12/05/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/mo/basketball/game/lees-summit-vs-webster-groves/12-5-2026/?c=e4ff1683-71ff-4897-9794-6f40b5770c1e",
-"t": 1796478449,
-"author": "",
-"lists": [],
-"snippet": "The Lee's Summit varsity basketball team has an away non-conference game @ Webster Groves (MO) today. Scorekeeper. Webster Groves. No Scorekeeper.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 189
+"checked_today": 192
 }
