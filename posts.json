@@ -1,5 +1,5 @@
 {
-"checked": 1796747957,
+"checked": 1796748852,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1406,7 +1406,7 @@
 },
 {
 "key": "coop",
-"count": 5
+"count": 6
 },
 {
 "key": "selling",
@@ -1418,11 +1418,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ybinow",
-"t": 1796273749,
-"topics": []
-},
 {
 "id": "t3_1ybhzu0",
 "t": 1796273749,
@@ -5615,6 +5610,13 @@
 "id": "t3_1yfztw6",
 "t": 1796747006,
 "topics": []
+},
+{
+"id": "t3_1yfv2pf",
+"t": 1796732278,
+"topics": [
+"coop"
+]
 }
 ],
 "held": [
@@ -5880,6 +5882,18 @@
 "author": "",
 "lists": [],
 "snippet": "Published: Dec. 08, 2026, 5:52 a.m.. Girls Soccer: NJSIAA Group 4 Final - Westfield vs. Eastern, November 21, Westfield receives their trophy after ...",
+"why": ""
+},
+{
+"id": "t3_1yfv2pf",
+"title": "Buying a Co-op in NYC: The Board Process, Step by Step",
+"sub": "NYCRealEstateHub",
+"where": "r/NYCRealEstateHub",
+"url": "https://www.reddit.com/r/NYCRealEstateHub/comments/1yfv2pf/buying_a_coop_in_nyc_the_board_process_step_by/",
+"t": 1796732278,
+"author": "",
+"lists": [],
+"snippet": "Buying a co-op means getting approved by ... Did you get your escrow deposit back? r/AskNYC_Coops. \u2022 5mo ago. Anyone rejected by a NYC co-op board?",
 "why": ""
 },
 {
@@ -12805,20 +12819,8 @@
 "lists": [],
 "snippet": "Looking for 1 roommate to resign a lease with me for 3/1/2027 (earlier move in date is possible). Room is $1425/month, wifi and utilities not\u2026",
 "why": ""
-},
-{
-"id": "t3_1yd9lvc",
-"title": "Furnished Room in 2BR/1BA, Williamsburg, 5 Min to L/G, Jan Move-In",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yd9lvc/furnished_room_in_2br1ba_williamsburg_5_min_to_lg/",
-"t": 1796488301,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm a Columbia grad working in NYC, and I'm moving for work, so I'm looking for someone to take over my room in a lovely 2BR/1BA apartment in\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 160
+"checked_today": 161
 }
