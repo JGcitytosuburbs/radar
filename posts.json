@@ -1,5 +1,5 @@
 {
-"checked": 1796729896,
+"checked": 1796730797,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1375,16 +1375,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yb8yb3",
-"t": 1796256349,
-"topics": []
-},
-{
-"id": "t3_1yb9wfu",
-"t": 1796256349,
-"topics": []
-},
 {
 "id": "t3_1ybc2l8",
 "t": 1796256351,
@@ -5574,9 +5564,43 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yfb6qz",
+"t": 1796730762,
+"topics": []
+},
+{
+"id": "t3_1yf3qz6",
+"t": 1796730762,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yfb6qz",
+"title": "Trustworthy, rational, responsive gutter cleaning service that is NOT Ned Stevens or the like.",
+"sub": "Maplewood",
+"where": "r/Maplewood",
+"url": "https://www.reddit.com/r/Maplewood/comments/1yfb6qz/trustworthy_rational_responsive_gutter_cleaning/",
+"t": 1796730762,
+"author": "",
+"lists": [],
+"snippet": "My beloved gutter service had their lead team manager deported by ICE after he failed to renew his green card. Literally snatched up and sent away ...",
+"why": ""
+},
+{
+"id": "t3_1yf3qz6",
+"title": "Friday Dec 11th @ South Orange Elks: Flight Feathers, Taronges, Suns + Moons.",
+"sub": "Maplewood",
+"where": "r/Maplewood",
+"url": "https://www.reddit.com/r/Maplewood/comments/1yf3qz6/friday_dec_11th_south_orange_elks_flight_feathers/",
+"t": 1796730762,
+"author": "",
+"lists": [],
+"snippet": "Three local north jersey bands playing original music! Flight Feathers: https://flightfeathers.bandcamp.com/album/ghosts-in-the-shadows Taronges\u2026",
+"why": ""
+},
 {
 "id": "t3_1yfoi6b",
 "title": "Looking for roommates for this 3br Bushwick apartment, Price range is 1310-1350 per room",
@@ -12752,32 +12776,8 @@
 "lists": [],
 "snippet": "Catch college basketball's top regional rivalries and conference matchups. James Madison vs William & Mary. On Demand. Aired Sun Nov 29, 4:00pm ...",
 "why": ""
-},
-{
-"id": "https://www.fubo.tv/news/womens-college-basketball/james-madison-vs-bucknell-where-to-watch-stream-info-tv-channel-and-live-updates-december-05-2026/",
-"title": "James Madison vs Bucknell - Where to Watch, Stream Info, TV Channel, and Live Updates ...",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/news/womens-college-basketball/james-madison-vs-bucknell-where-to-watch-stream-info-tv-channel-and-live-updates-december-05-2026/",
-"t": 1796482159,
-"author": "",
-"lists": [],
-"snippet": "How to Watch James Madison vs Bucknell.. Date. December 05, 2026. \ud83d\udd70\ufe0f. Time. 02:00 PM ...",
-"why": ""
-},
-{
-"id": "t3_1ydh7zm",
-"title": "Bathroom remodel cost in Central Jersey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ydh7zm/bathroom_remodel_cost_in_central_jersey/",
-"t": 1796480981,
-"author": "",
-"lists": [],
-"snippet": "12 votes, 33 comments. Hi, we're in the process of remodeling our hallway bathroom. It's a full gut renovation of approximately 60 sq. ft.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 192
+"checked_today": 194
 }
