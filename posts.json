@@ -1,5 +1,5 @@
 {
-"checked": 1796748852,
+"checked": 1796749758,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1386,7 +1386,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 27
+"count": 25
 },
 {
 "key": "afford",
@@ -1398,7 +1398,7 @@
 },
 {
 "key": "family",
-"count": 17
+"count": 16
 },
 {
 "key": "towns",
@@ -1418,42 +1418,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ybhzu0",
-"t": 1796273749,
-"topics": []
-},
-{
-"id": "t3_1ybhf2p",
-"t": 1796275575,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1ybenru",
-"t": 1796275575,
-"topics": []
-},
-{
-"id": "t3_1ybiiqs",
-"t": 1796275575,
-"topics": []
-},
-{
-"id": "t3_1ybglt6",
-"t": 1796275575,
-"topics": [
-"schools"
-]
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamf2c9a2b518",
-"t": 1796278533,
-"topics": [
-"schools"
-]
-},
 {
 "id": "https://www.nj.com/galleries/WVVOFOS7IBFSPIZTSTGWV22TOE/",
 "t": 1796267397,
@@ -5617,9 +5581,123 @@
 "topics": [
 "coop"
 ]
+},
+{
+"id": "t3_1yfy7hw",
+"t": 1796749707,
+"topics": []
+},
+{
+"id": "t3_1yfy6km",
+"t": 1796749710,
+"topics": []
+},
+{
+"id": "t3_1yfxreq",
+"t": 1796749710,
+"topics": []
+},
+{
+"id": "t3_1yfq0jn",
+"t": 1796749710,
+"topics": []
+},
+{
+"id": "t3_1yg0cd2",
+"t": 1796749710,
+"topics": []
+},
+{
+"id": "t3_1yfz5wk",
+"t": 1796749710,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yg0arp",
+"title": "Appraisal then Homeowners insurance?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg0arp/appraisal_then_homeowners_insurance/",
+"t": 1796749714,
+"author": "",
+"lists": [],
+"snippet": "Does it really matter which order to have an appraisal 1st, then sign up for homeowners insurance? I don't think it will fluctuate much. Any\u2026",
+"why": ""
+},
+{
+"id": "t3_1yfy6km",
+"title": "City to Add Dog Waste Stations, Make Other Improvements to Trash Collection",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfy6km/city_to_add_dog_waste_stations_make_other/",
+"t": 1796749710,
+"author": "",
+"lists": [],
+"snippet": "Overall, I still think this \"pilot\" is, uh, misguided at best. Trash cans collect trash. News at 11... If they are collecting \"household trash\" ...",
+"why": ""
+},
+{
+"id": "t3_1yfxreq",
+"title": "Proposed Jersey City Law Could Raise Rents HOA Fees For Residents of Non-Doorman Buildings",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfxreq/proposed_jersey_city_law_could_raise_rents_hoa/",
+"t": 1796749710,
+"author": "",
+"lists": [],
+"snippet": "24 votes, 13 comments. Pretty bold from the \u201cdefund the police\u201d councilman to force residential buildings to hire 24/7 security at the tenants ...",
+"why": ""
+},
+{
+"id": "t3_1yfq0jn",
+"title": "I entered a photography competition and would love your support!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfq0jn/i_entered_a_photography_competition_and_would/",
+"t": 1796749710,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm a photographer and content creator based around NYC. Photography has become a huge part of my life, and I recently decided to ...",
+"why": ""
+},
+{
+"id": "t3_1yg0cd2",
+"title": "Street Cleaning Time?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yg0cd2/street_cleaning_time/",
+"t": 1796749710,
+"author": "",
+"lists": [],
+"snippet": "Just moved to Jersey City and plan to park on the street and move the car during street cleaning as I WFH. Does street cleaning come at the exact\u2026",
+"why": ""
+},
+{
+"id": "t3_1yfz5wk",
+"title": "What reason West Hamilton closed in Hamilton Park",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfz5wk/what_reason_west_hamilton_closed_in_hamilton_park/",
+"t": 1796749710,
+"author": "",
+"lists": [],
+"snippet": "Why is this phrased like a google search.",
+"why": ""
+},
+{
+"id": "t3_1yfy7hw",
+"title": "who do we call / email to fix the Hoboken Terminal clocks?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yfy7hw/who_do_we_call_email_to_fix_the_hoboken_terminal/",
+"t": 1796749707,
+"author": "",
+"lists": [],
+"snippet": "The clock on the Lackawanna sign tower now literally runs fast for some reason, like the minute hand is at second hand speed.",
+"why": ""
+},
 {
 "id": "t3_1yg0ntg",
 "title": "How do I get my landlord to fumigate the building and also fix the cold in winter?",
@@ -12735,92 +12813,8 @@
 "lists": [],
 "snippet": "Hi there, I need to buy a birthday cake today and I'm just wondering if anyone knows a place to go that isn't a chain or a supermarket or a cake\u2026",
 "why": ""
-},
-{
-"id": "t3_1ydh437",
-"title": "Bronx Zoo",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ydh437/bronx_zoo/",
-"t": 1796489507,
-"author": "",
-"lists": [],
-"snippet": "Planning to drive from JC (Van vorst park) to Bronx zoo today around 11am with our 1yr old. If another family would like a ride, you're welcome to ...",
-"why": ""
-},
-{
-"id": "t3_1ydkafg",
-"title": "Coffee / Tea Items For Sale! - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ydkafg/coffee_tea_items_for_sale/",
-"t": 1796489507,
-"author": "",
-"lists": [],
-"snippet": "Barely used (I mean this when I say it..not dven 2 months old), OXO Gooseneck Kettle and Maestri scale fir sale. I recently bought these items ...",
-"why": ""
-},
-{
-"id": "t3_1yd4q0e",
-"title": "5PM 1927 84th St Unit 3rd floor Brooklyn, NY 11214 Bensonhurst Neighborhood 3 Beds 1.5 ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yd4q0e/3200_per_month_open_sat_330pm_5pm_1927_84th_st/",
-"t": 1796488301,
-"author": "",
-"lists": [],
-"snippet": "About This Home Newly renovated third-floor 3-bedroom, 12-bathroom apartment located in Bensonhurst, Brooklyn. The apartment features a renovated\u2026",
-"why": ""
-},
-{
-"id": "t3_1yda5m0",
-"title": "Sublease Large Bedroom in 2Bed 1Bath Luxury Apartment - $1800 (Court Square, Long Island City)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yda5m0/sublease_large_bedroom_in_2bed_1bath_luxury/",
-"t": 1796488301,
-"author": "",
-"lists": [],
-"snippet": "1 Br Available in brand new 2 Br Apartment, 700 sq feet, Unfurnished, Rent stabilized Door man, Elevator, Fitness Center, Laundry room, Roof Deck\u2026",
-"why": ""
-},
-{
-"id": "t3_1yd4744",
-"title": "$750,000 207 Bay 35th St Unit 2A Brooklyn, NY 11214 Gravesend Neighborhood ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yd4744/750000_207_bay_35th_st_unit_2a_brooklyn_ny_11214/",
-"t": 1796488301,
-"author": "",
-"lists": [],
-"snippet": "block, the building is designed for both comfort and long-term quality. Units 2A is a spacious two-bedroom, two-bathroom homes featuring\u2026",
-"why": ""
-},
-{
-"id": "t3_1ydjk9s",
-"title": "Subletting Furnished 1 bedroom in Williamsburg, Jan-March",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ydjk9s/subletting_furnished_1_bedroom_in_williamsburg/",
-"t": 1796488301,
-"author": "",
-"lists": [],
-"snippet": "I'm going to be traveling for three months this winter and am looking to sublet my apartment while I'm away. It's a fully furnished one-bedroom ...",
-"why": ""
-},
-{
-"id": "t3_1yd5lkz",
-"title": "Sunny 1 bed available in 2 br 1 bath rent stabilized apartment in Crown Heights/Prospect Heights",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yd5lkz/sunny_1_bed_available_in_2_br_1_bath_rent/",
-"t": 1796488301,
-"author": "",
-"lists": [],
-"snippet": "Looking for 1 roommate to resign a lease with me for 3/1/2027 (earlier move in date is possible). Room is $1425/month, wifi and utilities not\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 161
+"checked_today": 164
 }
