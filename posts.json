@@ -1,8 +1,51 @@
 {
-"checked": 1796730797,
+"checked": 1796731709,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yfn92i",
+"title": "What are things to prepare before planning to move ?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yfn92i/what_are_things_to_prepare_before_planning_to_move/",
+"t": 1796731699,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "I live in the South and after losing parents everyone keeps saying moving to New Jersey since you have many extended relatives but umm it's a ...",
+"why": ""
+},
+{
+"id": "t3_1yfot16",
+"title": "Question about the NJ DMV",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yfot16/question_about_the_nj_dmv/",
+"t": 1796731699,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "I'm planning to move from California to Jersey and was wondering if I could keep my California driver's license as a souvenir rather than having ...",
+"why": ""
+},
+{
+"id": "t3_1yfm09t",
+"title": "South Brunswick vs. Hopewell, NJ \u2013 Is Hopewell a good place to raise a family?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yfm09t/south_brunswick_vs_hopewell_nj_is_hopewell_a_good/",
+"t": 1796731699,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "We currently live in South Brunswick, NJ, and are considering moving to Hopewell. We're a couple in our early 30s (I'm a physician and my husband\u2026",
+"why": "Family choosing a town"
+},
 {
 "id": "t3_1yfolfb",
 "title": "ISO Williamsburg apt, <$4k, within 10 min walk of Bedford L",
@@ -1375,31 +1418,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ybc2l8",
-"t": 1796256351,
-"topics": []
-},
-{
-"id": "t3_1yb82cf",
-"t": 1796256351,
-"topics": []
-},
-{
-"id": "t3_1ybd86w",
-"t": 1796256358,
-"topics": []
-},
-{
-"id": "t3_1ybd4kg",
-"t": 1796256358,
-"topics": []
-},
-{
-"id": "t3_1ybd5sv",
-"t": 1796256358,
-"topics": []
-},
 {
 "id": "t3_1ybczoy",
 "t": 1796256358,
@@ -5574,9 +5592,58 @@
 "id": "t3_1yf3qz6",
 "t": 1796730762,
 "topics": []
+},
+{
+"id": "t3_1yfn92i",
+"t": 1796731699,
+"topics": []
+},
+{
+"id": "t3_1yfsltp",
+"t": 1796731699,
+"topics": []
+},
+{
+"id": "t3_1yfot16",
+"t": 1796731699,
+"topics": []
+},
+{
+"id": "t3_1yflw74",
+"t": 1796731699,
+"topics": []
+},
+{
+"id": "t3_1yfm09t",
+"t": 1796731699,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yfsltp",
+"title": "Looking for Accommodation / Roommate in or Around Berkeley Heights, NJ \u2013 January 2027",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yfsltp/looking_for_accommodation_roommate_in_or_around/",
+"t": 1796731699,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm 24, male, originally from Romania, and moving to New Jersey on January 1st for a year-long internship in Berkeley Heights.",
+"why": ""
+},
+{
+"id": "t3_1yflw74",
+"title": "Fort Lee social life",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yflw74/fort_lee_social_life/",
+"t": 1796731699,
+"author": "",
+"lists": [],
+"snippet": "Going into the city every time I want to see friends is a pain. I actually am really liking Fort Lee so far but any suggestions for making ...",
+"why": ""
+},
 {
 "id": "t3_1yfb6qz",
 "title": "Trustworthy, rational, responsive gutter cleaning service that is NOT Ned Stevens or the like.",
@@ -12752,32 +12819,8 @@
 "lists": [],
 "snippet": "27 votes, 24 comments. Collings Avenue and West Browning Road in Collingswood, New Jersey It says so in the description my favorite is the ...",
 "why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/texas/girls-basketball/games/7030744-westfield-vs-cypress-park",
-"title": "Westfield vs Cypress Park Girls Basketball - Nov 20, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/texas/girls-basketball/games/7030744-westfield-vs-cypress-park",
-"t": 1796483215,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Westfield vs Cypress Park Texas game on Nov 20, 2026.",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/EP066460552483",
-"title": "Watch William & Mary at Richmond - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/EP066460552483",
-"t": 1796482779,
-"author": "",
-"lists": [],
-"snippet": "Catch college basketball's top regional rivalries and conference matchups. James Madison vs William & Mary. On Demand. Aired Sun Nov 29, 4:00pm ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 194
+"checked_today": 199
 }
