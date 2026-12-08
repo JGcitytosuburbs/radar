@@ -1,8 +1,22 @@
 {
-"checked": 1796753376,
+"checked": 1796754278,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yg2nwg",
+"title": "Looking for Apartment w/ 20lb dog and fiance!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yg2nwg/looking_for_apartment_w_20lb_dog_and_fiance/",
+"t": 1796754237,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hello Reddit! Happy holidays! I currently live in LIC, but looking for a more affordable option in renting and our current apartment has some\u2026",
+"why": ""
+},
 {
 "id": "t3_1yg1nb9",
 "title": "Rose Associates Property Management?",
@@ -1418,7 +1432,7 @@
 },
 {
 "key": "afford",
-"count": 23
+"count": 24
 },
 {
 "key": "commute",
@@ -1446,36 +1460,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ybpxug",
-"t": 1796297246,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-st-peters-prep-jersey-city/12-9-2026/?c=613885b6-5121-4970-8d43-38e016534158",
-"t": 1796297215,
-"topics": []
-},
-{
-"id": "t3_1ybl041",
-"t": 1796304481,
-"topics": []
-},
-{
-"id": "t3_1ybkcgu",
-"t": 1796304481,
-"topics": []
-},
-{
-"id": "t3_1ybn9n4",
-"t": 1796304481,
-"topics": []
-},
-{
-"id": "t3_1ybhhgr",
-"t": 1796304481,
-"topics": []
-},
 {
 "id": "t3_1ybhwtu",
 "t": 1796304481,
@@ -5645,9 +5629,101 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yg36vl",
+"t": 1796754225,
+"topics": []
+},
+{
+"id": "t3_1yg2oaa",
+"t": 1796754225,
+"topics": []
+},
+{
+"id": "t3_1yg3cko",
+"t": 1796754225,
+"topics": []
+},
+{
+"id": "t3_1yg23oc",
+"t": 1796754225,
+"topics": []
+},
+{
+"id": "t3_1yg2nwg",
+"t": 1796754237,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yg3cth",
+"t": 1796754237,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yg3cth",
+"title": "Lease Takeover / Lease Break - Massive 1BR/1BA in Nomad, $5800/month Available Jan 1",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yg3cth/lease_takeover_lease_break_massive_1br1ba_in/",
+"t": 1796754237,
+"author": "",
+"lists": [],
+"snippet": "Photos in comments! We're looking for a lease break on our apartment starting January 1, 2027. Some highlights on the space/building: - 1 bedroom ...",
+"why": ""
+},
+{
+"id": "t3_1yg36vl",
+"title": "Lodi driving test",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg36vl/lodi_driving_test/",
+"t": 1796754225,
+"author": "",
+"lists": [],
+"snippet": "Just drive the speed limit, do full three second stops and use your blinker for everything including parking and you should be fine. Edit: Oh and keep ...",
+"why": ""
+},
+{
+"id": "t3_1yg2oaa",
+"title": "Help me. DM me",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg2oaa/help_me_dm_me/",
+"t": 1796754225,
+"author": "",
+"lists": [],
+"snippet": "I need to find someone relatively near Keansburg to get fentanyl from bc I want to kill myself. As soon as possible thanks.",
+"why": ""
+},
+{
+"id": "t3_1yg3cko",
+"title": "NJ dark/moody wedding venue?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg3cko/nj_darkmoody_wedding_venue/",
+"t": 1796754225,
+"author": "",
+"lists": [],
+"snippet": "I'm getting married in October 2028 and I am STRUGGLING to find venues that fit my vibe. I'm looking for dark, moody lighting, kind of\u2026",
+"why": ""
+},
+{
+"id": "t3_1yg23oc",
+"title": "Woman running down the Parkway North this morning",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg23oc/woman_running_down_the_parkway_north_this_morning/",
+"t": 1796754225,
+"author": "",
+"lists": [],
+"snippet": "It happened in heavy traffic around 8:30 near exit 145 this morning. All of a sudden, a woman was jogging in the opposite direction in between ...",
+"why": ""
+},
 {
 "id": "t3_1yfnz7m",
 "title": "Housing inventory finally back to pre-pandemic levels",
@@ -6114,6 +6190,18 @@
 "author": "",
 "lists": [],
 "snippet": "32 votes, 23 comments. Is anyone else in NJ battling this mystery virus? Started with soreness, aches, fatigue, and chills in the body the first ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ma/basketball/game/chicopee-vs-westfield/freshman/12-14-2026/?c=f90aabf5-1a29-4d9f-b823-8eaeeb464051",
+"title": "Westfield vs Chicopee | Basketball | 12/14/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ma/basketball/game/chicopee-vs-westfield/freshman/12-14-2026/?c=f90aabf5-1a29-4d9f-b823-8eaeeb464051",
+"t": 1796737411,
+"author": "",
+"lists": [],
+"snippet": "The Westfield freshman basketball team has an away non-conference game @ Chicopee (MA) on Monday, December 14 @ 4p.",
 "why": ""
 },
 {
@@ -12775,80 +12863,8 @@
 "lists": [],
 "snippet": "they expect you to make 40x or 80x rent but they almost never actually want you to visit you after work. It's always during work hours. Do these\u2026",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam014c2f4664",
-"title": "Montclair vs Linden - Girls Junior Varsity Basketball 02/03/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam014c2f4664",
-"t": 1796493713,
-"author": "",
-"lists": [],
-"snippet": "Watch the Montclair vs Linden - Girls Junior Varsity Basketball 02/03/2027 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "t3_1ydlovk",
-"title": "More of a vent if anything, but how did you feel after buying a house?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydlovk/more_of_a_vent_if_anything_but_how_did_you_feel/",
-"t": 1796493129,
-"author": "",
-"lists": [],
-"snippet": "I bought a house, sale is final. move in date is in 2 months. I'm very happy with my purchase. But I wasn't expecting how I felt after.",
-"why": ""
-},
-{
-"id": "t3_1ydllf7",
-"title": "Conditionally Approved . Letters being requested",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydllf7/conditionally_approved_letters_being_requested/",
-"t": 1796493129,
-"author": "",
-"lists": [],
-"snippet": "So I am Conditionally approved, which i was happy about after inital underwriting stage which was nail biting. My lender mentioned in the ...",
-"why": ""
-},
-{
-"id": "t3_1ydms7m",
-"title": "Do I have to be there for the home inspection for the insurance?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydms7m/do_i_have_to_be_there_for_the_home_inspection_for/",
-"t": 1796493129,
-"author": "",
-"lists": [],
-"snippet": "I have an incredibly difficult work schedule, but our home insurer told me they can only do the inspection on Tuesday in the morning.",
-"why": ""
-},
-{
-"id": "t3_1ydld6q",
-"title": "PATH train headway bunching at Exchange Place - WHY??",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ydld6q/path_train_headway_bunching_at_exchange_place_why/",
-"t": 1796493124,
-"author": "",
-"lists": [],
-"snippet": "When HOB-WTC and NWK-WTC are each running to WTC every 20 minutes, the logical thing to do would be to have 10-minute headways at EXPL. And yet\u2026",
-"why": ""
-},
-{
-"id": "t3_1ydluqg",
-"title": "Macys newport mall scavenger hunt",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ydluqg/macys_newport_mall_scavenger_hunt/",
-"t": 1796493124,
-"author": "",
-"lists": [],
-"snippet": "Got 10$ gift card at macys newport mall scavenger hunt today. Even though it says newport doesnt do it.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 164
+"checked_today": 170
 }
