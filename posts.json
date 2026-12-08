@@ -1,5 +1,5 @@
 {
-"checked": 1796746142,
+"checked": 1796747046,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1402,7 +1402,7 @@
 },
 {
 "key": "towns",
-"count": 7
+"count": 6
 },
 {
 "key": "coop",
@@ -1418,28 +1418,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ybg2b7",
-"t": 1796268300,
-"topics": []
-},
-{
-"id": "t3_1ybexao",
-"t": 1796268300,
-"topics": []
-},
-{
-"id": "t3_1yakew2",
-"t": 1796268304,
-"topics": []
-},
-{
-"id": "t3_1ybjh9e",
-"t": 1796273749,
-"topics": [
-"towns"
-]
-},
 {
 "id": "t3_1ybinow",
 "t": 1796273749,
@@ -5617,9 +5595,89 @@
 "id": "t3_1yfyolj",
 "t": 1796743396,
 "topics": []
+},
+{
+"id": "t3_1yfzbt3",
+"t": 1796746996,
+"topics": []
+},
+{
+"id": "t3_1yfw2st",
+"t": 1796747002,
+"topics": []
+},
+{
+"id": "t3_1yg0ntg",
+"t": 1796747006,
+"topics": []
+},
+{
+"id": "t3_1yfztw6",
+"t": 1796747006,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yg0ntg",
+"title": "How do I get my landlord to fumigate the building and also fix the cold in winter?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yg0ntg/how_do_i_get_my_landlord_to_fumigate_the_building/",
+"t": 1796747006,
+"author": "",
+"lists": [],
+"snippet": "Been living here my entire life. For at least the last ten years, if not longer, it's been freezing in winter. Last year I had to wear a coat to ...",
+"why": ""
+},
+{
+"id": "t3_1yfztw6",
+"title": "1bd entire apt with king bed - Kew Gardens Hills, Queens",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yfztw6/1bd_entire_apt_with_king_bed_kew_gardens_hills/",
+"t": 1796747006,
+"author": "",
+"lists": [],
+"snippet": "Hello friends, renting my apt (board approved) for January, February, with possible March and April stay. I'm flexible, I'm the owner and I'll be\u2026",
+"why": ""
+},
+{
+"id": "t3_1ydbap0",
+"title": "Wtf is this normal\u2026.caught prior owner looking through my mail today!?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydbap0/wtf_is_this_normalcaught_prior_owner_looking/video/",
+"t": 1796747004,
+"author": "",
+"lists": [],
+"snippet": "244 votes, 82 comments. I bought my new home in June. I checked my camera today and saw the prior owner looking through my mail box. He said he\u2026",
+"why": ""
+},
+{
+"id": "t3_1yfw2st",
+"title": "USRN in Germany considering a move to NYC",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yfw2st/usrn_in_germany_considering_a_move_to_nyc/",
+"t": 1796747002,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm a Filipino RN currently working in Germany. I've worked in the Cath Lab and Cardiac ICU, and I passed the NCLEX through New York. I'm\u2026",
+"why": ""
+},
+{
+"id": "t3_1yfzbt3",
+"title": "Needs ideas for festive activities and locations",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yfzbt3/needs_ideas_for_festive_activities_and_locations/",
+"t": 1796746996,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for some ideas for festive downtowns to stroll or inexpensive holiday activities throughout the state.",
+"why": ""
+},
 {
 "id": "t3_1yfzrr5",
 "title": "Toll Brothers says buyer demand slowed sharply as mortgage rates rose. Anyone else ...",
@@ -5921,6 +5979,18 @@
 "why": ""
 },
 {
+"id": "https://ticketsdata.com/tickets/james-madison-vs-pittsburgh-dec-26-2026-7116851",
+"title": "Fenway Bowl - James Madison vs Pittsburgh Tickets: Dec 26, 2026 - TicketsData",
+"sub": "",
+"where": "ticketsdata.com",
+"url": "https://ticketsdata.com/tickets/james-madison-vs-pittsburgh-dec-26-2026-7116851",
+"t": 1796720173,
+"author": "",
+"lists": [],
+"snippet": "Fenway Bowl - James Madison vs Pittsburgh tickets, Dec 26, 2026 at Fenway Park: from $46 before fees. Daily price history since Oct 30, 2026.",
+"why": ""
+},
+{
 "id": "t3_1yfp3o8",
 "title": "Wanting to move to NYC at 28",
 "sub": "movingtoNYC",
@@ -6062,6 +6132,18 @@
 "author": "",
 "lists": [],
 "snippet": "ICYMI: Fenway Park and Yankee Stadium will host college football bowl games on Dec. 26 Fenway Bowl: James Madison vs Pitt - 2 p.m. ET ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hltc754f424d3",
+"title": "Varsity Girls Basketball Chatham High School vs. Halifax County High School Game Recap",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hltc754f424d3",
+"t": 1796714765,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs. Halifax County. GAME RECAP. Varsity Girls Basketball. Dec 7, 2026 | 4:00 PM PST | South Boston, VA. Explore More. Comets Basketball ...",
 "why": ""
 },
 {
@@ -6542,6 +6624,18 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the Westfield vs Stone Bridge - Boys Junior Varsity Basketball 12/16/2026 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/james-madison-vs-pittsburgh-spreads-dec-26-2026/",
+"title": "December 26, 2026: James Madison vs Pittsburgh Spreads Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/james-madison-vs-pittsburgh-spreads-dec-26-2026/",
+"t": 1796699389,
+"author": "",
+"lists": [],
+"snippet": "What will be the Point difference in the December 26 College Football James Madison vs Pittsburgh game? Get paid $1 per contract when your ...",
 "why": ""
 },
 {
@@ -12723,104 +12817,8 @@
 "lists": [],
 "snippet": "Hi! I'm a Columbia grad working in NYC, and I'm moving for work, so I'm looking for someone to take over my room in a lovely 2BR/1BA apartment in\u2026",
 "why": ""
-},
-{
-"id": "t3_1yd8siv",
-"title": "People asked for rentals in House Hunches, so I added them",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yd8siv/people_asked_for_rentals_in_house_hunches_so_i/",
-"t": 1796488301,
-"author": "",
-"lists": [],
-"snippet": "A few months ago I posted a daily game where you guess the asking price of a real NYC listing. The most common request in the comments was a ...",
-"why": ""
-},
-{
-"id": "t3_1yddnnb",
-"title": "[Listing] West Village full furnished studio near Cristopher 1 | $3200 | Dec. 22 move-in | 2.5 months",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yddnnb/listing_west_village_full_furnished_studio_near/",
-"t": 1796488301,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm subletting my studio apartment in the heart of the West Village. It's on Cristopher and Hudson so steps away from the city's ...",
-"why": ""
-},
-{
-"id": "t3_1yd800f",
-"title": "Great Neck apartment recommendations and neighborhood safety",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yd800f/great_neck_apartment_recommendations_and/",
-"t": 1796488301,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm considering moving to Great Neck and have been looking at a few apartment buildings near the LIRR station: 5\u201320 Clent Rd 11\u20131\u2026",
-"why": ""
-},
-{
-"id": "t3_1yd3yin",
-"title": "Looking for referral for DT Brooklyn apartments (city point, etc)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yd3yin/looking_for_referral_for_dt_brooklyn_apartments/",
-"t": 1796488301,
-"author": "",
-"lists": [],
-"snippet": "Moving in January to another apartment would love a referral to any of the luxury apartments in the area that would help me decide where to move\u2026",
-"why": ""
-},
-{
-"id": "t3_1ydgh7g",
-"title": "First one for the Family-Business, 480.000, Austria, 3m-Euribor + 1,75",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydgh7g/first_one_for_the_familybusiness_480000_austria/",
-"t": 1796488299,
-"author": "",
-"lists": [],
-"snippet": "Lower Austria? 4 apartments with 300m2 can't be Salzburg/Vienna/Graz and so on... Must be some smaller village. Edit. 1 apartment with 90m2 cost ...",
-"why": ""
-},
-{
-"id": "t3_1yd9wir",
-"title": "Refi question",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yd9wir/refi_question/",
-"t": 1796488299,
-"author": "",
-"lists": [],
-"snippet": "Our main goal is lower monthly payment and we save about $400 refinancing and with the cost rolled into the loan ($12,000), looks like that will be ...",
-"why": ""
-},
-{
-"id": "t3_1yd6owb",
-"title": "Value Acceptance + Property Data only appraisal?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yd6owb/value_acceptance_property_data_only_appraisal/",
-"t": 1796488299,
-"author": "",
-"lists": [],
-"snippet": "Im negotiating this type of appraisal with a lender to try to try to avoid loosing the deal by a traditional appraiser.",
-"why": ""
-},
-{
-"id": "t3_1yd6lrj",
-"title": "Need Advice: First-time home buyer in Edmonton, AB, Canada",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yd6lrj/need_advice_firsttime_home_buyer_in_edmonton_ab/",
-"t": 1796488299,
-"author": "",
-"lists": [],
-"snippet": "What we like: furnaces, A/C and hot water tank replaced in 2025, copper wiring and plumbing, a backwater valve (our agent saw it at the visit), mature ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 172
+"checked_today": 174
 }
