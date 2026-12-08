@@ -1,5 +1,5 @@
 {
-"checked": 1796697138,
+"checked": 1796699984,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1332,12 +1332,12 @@
 "count": 26
 },
 {
-"key": "afford",
+"key": "commute",
 "count": 21
 },
 {
-"key": "commute",
-"count": 21
+"key": "afford",
+"count": 20
 },
 {
 "key": "family",
@@ -1361,23 +1361,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yb5b4m",
-"t": 1796237446,
-"topics": []
-},
-{
-"id": "t3_1yb5u77",
-"t": 1796237446,
-"topics": []
-},
-{
-"id": "t3_1yb54zx",
-"t": 1796237446,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yb5xqi",
 "t": 1796237446,
@@ -5560,9 +5543,60 @@
 "id": "t3_1yfivdp",
 "t": 1796697096,
 "topics": []
+},
+{
+"id": "t3_1yfja2c",
+"t": 1796699937,
+"topics": []
+},
+{
+"id": "t3_1yfm4pu",
+"t": 1796699939,
+"topics": []
+},
+{
+"id": "t3_1yflcyn",
+"t": 1796699939,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yfm4pu",
+"title": "Moving to NYC- Suggestions?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yfm4pu/moving_to_nyc_suggestions/",
+"t": 1796699939,
+"author": "",
+"lists": [],
+"snippet": "23 Male- Should I move to LES/EV or Williamsburg? I am working remote so co-work spaces are necessary for me. Is the public transit safe and ...",
+"why": ""
+},
+{
+"id": "t3_1yflcyn",
+"title": "Boston > Ridgewood",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yflcyn/boston_ridgewood/",
+"t": 1796699939,
+"author": "",
+"lists": [],
+"snippet": "I'd love to hear what it's actually like living there. Safety, parking, subway access, grocery stores, restaurants, etc. Also open to other nearby ...",
+"why": ""
+},
+{
+"id": "t3_1yfja2c",
+"title": "anyone else been approached by a psychic reader while walking ?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfja2c/anyone_else_been_approached_by_a_psychic_reader/",
+"t": 1796699937,
+"author": "",
+"lists": [],
+"snippet": "today i was approached by a lady claiming she had psychic senses then told me to sit with her in the cold windy weather outside today , gave me a\u2026",
+"why": ""
+},
 {
 "id": "t3_1yfin3n",
 "title": "Is this number of violations a red flag?",
@@ -12726,44 +12760,8 @@
 "lists": [],
 "snippet": "Replay: Home - 2026 Chatham vs St. Thomas | Nov 22 @ 7 PM. 2:53:18. Replay: Home - 2026 Chatham vs St. Thomas | Nov 22 @ 7 PM. Pro \u00b7 Nov 23 \u00b7 Replay ...",
 "why": ""
-},
-{
-"id": "https://www.flohockey.tv/signup?redirect=%2Flive%2F70127&feature=Live",
-"title": "Stream Chatham vs London - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/signup?redirect=%2Flive%2F70127&feature=Live",
-"t": 1796442985,
-"author": "",
-"lists": [],
-"snippet": "Stream Chatham vs London. Watch AHL, ECHL, and more. Live or on-demand. Sign Up ...",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16508273",
-"title": "Replay: Away - 2026 Madison vs Chicago | Dec 4 @ 7 PM - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16508273",
-"t": 1796442509,
-"author": "",
-"lists": [],
-"snippet": "Watch the Away - 2026 Madison vs Chicago replay on FloHockey, where every live and on-demand game is at your fingertips.",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16508260",
-"title": "Replay: Away - 2026 Kalamazoo vs Bloomington | Dec 4 @ 7 PM - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16508260",
-"t": 1796442508,
-"author": "",
-"lists": [],
-"snippet": "Replay: Home - 2026 Madison vs Chicago | Dec 4 @ 7 PM. 2:55:34. Replay: Home - 2026 Madison vs Chicago | Dec 4 @ 7 PM. Dec 4, 2026 \u00b7 Replay: Away ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 165
+"checked_today": 163
 }
