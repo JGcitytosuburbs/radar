@@ -1,8 +1,22 @@
 {
-"checked": 1796709135,
+"checked": 1796710037,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yfnqn5",
+"title": "Heated mat Pilates",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfnqn5/heated_mat_pilates/",
+"t": 1796709991,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "New resident and need to find a new heated Pilates studio. Any recommendations?",
+"why": ""
+},
 {
 "id": "t3_1yfhvzl",
 "title": "Hoboken Rental Broker",
@@ -1349,7 +1363,7 @@
 },
 {
 "key": "coop",
-"count": 6
+"count": 5
 },
 {
 "key": "selling",
@@ -1361,23 +1375,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yb8io2",
-"t": 1796245114,
-"topics": [
-"coop"
-]
-},
-{
-"id": "t3_1yb7t03",
-"t": 1796245114,
-"topics": []
-},
-{
-"id": "t3_1yb637h",
-"t": 1796246588,
-"topics": []
-},
 {
 "id": "t3_1ybaql8",
 "t": 1796248520,
@@ -5560,9 +5557,48 @@
 "id": "t3_1yfmnq0",
 "t": 1796705484,
 "topics": []
+},
+{
+"id": "t3_1yfnqn5",
+"t": 1796709991,
+"topics": []
+},
+{
+"id": "t3_1yfnhvt",
+"t": 1796709991,
+"topics": []
+},
+{
+"id": "t3_1yfkj78",
+"t": 1796709991,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yfnhvt",
+"title": "News 12 NJ. what the hell is wrong with people today?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfnhvt/news_12_nj_what_the_hell_is_wrong_with_people/",
+"t": 1796709991,
+"author": "",
+"lists": [],
+"snippet": "U late my boy u late.",
+"why": ""
+},
+{
+"id": "t3_1yfkj78",
+"title": "Longshot abut Worth a Try",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfkj78/longshot_abut_worth_a_try/",
+"t": 1796709991,
+"author": "",
+"lists": [],
+"snippet": "Does anyone recognize the carpet or the door in this picture? I had a package misdelivered to an address on Pavonia Ave and hoping to find it\u2026",
+"why": ""
+},
 {
 "id": "t3_1yfmnq0",
 "title": "Moving to NYC in January, any advice?",
@@ -12738,32 +12774,8 @@
 "lists": [],
 "snippet": "Watch the Ridgewood vs Ramapo - Girls Varsity Basketball 01/16/2027 live and on demand online on the NFHS Network.",
 "why": ""
-},
-{
-"id": "https://chsaanow.com/sports/girls-basketball/games/2026/12/05/summit-vs-evergreen",
-"title": "Summit vs. Evergreen: Colorado High School Girls Basketball, Dec. 5, 2026 - CHSAA",
-"sub": "",
-"where": "chsaanow.com",
-"url": "https://chsaanow.com/sports/girls-basketball/games/2026/12/05/summit-vs-evergreen",
-"t": 1796454280,
-"author": "",
-"lists": [],
-"snippet": "Summit vs. Evergreen, Colorado high school girls basketball, Dec. 5, 2026, 1:00 PM. 5A/4A tournament game: records, rankings, ...",
-"why": ""
-},
-{
-"id": "t3_1yd8o6q",
-"title": "spending Christmas alone in NYC",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yd8o6q/spending_christmas_alone_in_nyc/",
-"t": 1796453008,
-"author": "",
-"lists": [],
-"snippet": "I work in banking, and in my free time I enjoy fitness/wellness, cafe hopping, listening to music, and baking! Also would love any suggestions on ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 182
+"checked_today": 185
 }
