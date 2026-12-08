@@ -1,8 +1,22 @@
 {
-"checked": 1796749758,
+"checked": 1796750662,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yg11n2",
+"title": "looking for studio/1 bdr",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yg11n2/looking_for_studio1_bdr/",
+"t": 1796750620,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "figured I'd throw this into the void! looking to find a studio or 1 bedroom anywhere north of prospect park basically. max budget is $2.5k but ...",
+"why": ""
+},
 {
 "id": "t3_1yfn92i",
 "title": "What are things to prepare before planning to move ?",
@@ -1390,7 +1404,7 @@
 },
 {
 "key": "afford",
-"count": 21
+"count": 22
 },
 {
 "key": "commute",
@@ -1401,11 +1415,11 @@
 "count": 16
 },
 {
-"key": "towns",
-"count": 6
+"key": "coop",
+"count": 7
 },
 {
-"key": "coop",
+"key": "towns",
 "count": 6
 },
 {
@@ -1418,46 +1432,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nj.com/galleries/WVVOFOS7IBFSPIZTSTGWV22TOE/",
-"t": 1796267397,
-"topics": []
-},
-{
-"id": "t3_1ybn5g2",
-"t": 1796287317,
-"topics": []
-},
-{
-"id": "t3_1ybeenb",
-"t": 1796287317,
-"topics": []
-},
-{
-"id": "t3_1ybjh9y",
-"t": 1796287317,
-"topics": []
-},
-{
-"id": "t3_1ybmv2i",
-"t": 1796289125,
-"topics": []
-},
-{
-"id": "t3_1yblvpc",
-"t": 1796292740,
-"topics": []
-},
-{
-"id": "t3_1ybhuzy",
-"t": 1796292740,
-"topics": []
-},
-{
-"id": "t3_1ybpnjg",
-"t": 1796292740,
-"topics": []
-},
 {
 "id": "t3_1ybp3hl",
 "t": 1796292740,
@@ -5611,9 +5585,137 @@
 "id": "t3_1yfz5wk",
 "t": 1796749710,
 "topics": []
+},
+{
+"id": "t3_1yg1ug9",
+"t": 1796750609,
+"topics": []
+},
+{
+"id": "t3_1yg1iyb",
+"t": 1796750609,
+"topics": []
+},
+{
+"id": "t3_1yg1coh",
+"t": 1796750609,
+"topics": []
+},
+{
+"id": "t3_1yg1ifk",
+"t": 1796750609,
+"topics": []
+},
+{
+"id": "t3_1yg21y9",
+"t": 1796750609,
+"topics": []
+},
+{
+"id": "t3_1yg11n2",
+"t": 1796750620,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yg1171",
+"t": 1796750620,
+"topics": []
+},
+{
+"id": "t3_1yg0xo3",
+"t": 1796750620,
+"topics": [
+"coop"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yg1171",
+"title": "Overlook 311 Complaints?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yg1171/overlook_311_complaints/",
+"t": 1796750620,
+"author": "",
+"lists": [],
+"snippet": "I viewed my dream apartment yesterday. Massive rooms, east and west facing windows, unobstructed treeline views, top floor, directly next to my\u2026",
+"why": ""
+},
+{
+"id": "t3_1yg0xo3",
+"title": "Outpost/June Homes move-out charges \u2013 anyone else experience this?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yg0xo3/outpostjune_homes_moveout_charges_anyone_else/",
+"t": 1796750620,
+"author": "",
+"lists": [],
+"snippet": "Back in January 2025, I'd moved into an Outpost Club co-op in Ridgewood as my first apartment \u2013 the listed price of $999/mo seemed hard to beat, ...",
+"why": ""
+},
+{
+"id": "t3_1yg1ug9",
+"title": "New Jersey's 101 best restaurants, ranked for 2026",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg1ug9/new_jerseys_101_best_restaurants_ranked_for_2026/",
+"t": 1796750609,
+"author": "",
+"lists": [],
+"snippet": "Your ultimate New Jersey dining guide is back and better than ever!",
+"why": ""
+},
+{
+"id": "t3_1yg1iyb",
+"title": "Environmental group and indigenous tribe join lawsuit to stop construction on Lenape ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg1iyb/environmental_group_and_indigenous_tribe_join/",
+"t": 1796750609,
+"author": "",
+"lists": [],
+"snippet": "Superior Court Judge Aldo Russo granted a motion last week to allow both WeCare NJ, the nonprofit leading the opposition to the development, ...",
+"why": ""
+},
+{
+"id": "t3_1yg1coh",
+"title": "The Man With a Thousand Speeding Tickets",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg1coh/the_man_with_a_thousand_speeding_tickets/",
+"t": 1796750609,
+"author": "",
+"lists": [],
+"snippet": "Eli Mbazbaz's 1158 speeding tickets are the logical outcome of New York's reluctance to confront and police reckless drivers.",
+"why": ""
+},
+{
+"id": "t3_1yg1ifk",
+"title": "NJ lawmakers' bid to fix law targeting data brokers needs its own fix, critics say \u2022 New Jersey Monitor",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg1ifk/nj_lawmakers_bid_to_fix_law_targeting_data/",
+"t": 1796750609,
+"author": "",
+"lists": [],
+"snippet": "careful, our lawmakers are trying to sneak in something stinky while we're all celebrating not sure why political campaigns have any right to my\u2026",
+"why": ""
+},
+{
+"id": "t3_1yg21y9",
+"title": "First Choice Pregnancy Centers/Crisis Pregnancy Centers: Be Aware",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg21y9/first_choice_pregnancy_centerscrisis_pregnancy/",
+"t": 1796750609,
+"author": "",
+"lists": [],
+"snippet": "Not looking to start a debate, rather to raise awareness about an issue stemming from a Supreme Court Case based out of NJ that was decided ...",
+"why": ""
+},
 {
 "id": "t3_1yg0arp",
 "title": "Appraisal then Homeowners insurance?",
@@ -5804,6 +5906,18 @@
 "author": "",
 "lists": [],
 "snippet": "My question is, is any of this a concern or is it part of new construction homes and backfill it? Edit: Both times were after a heavy rain.",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/news/womens-college-basketball/liberty-vs-james-madison-where-to-watch-stream-info-tv-channel-and-live-updates-december-08-2026/",
+"title": "Liberty vs James Madison - Where to Watch, Stream Info, TV Channel, and Live Updates ...",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/news/womens-college-basketball/liberty-vs-james-madison-where-to-watch-stream-info-tv-channel-and-live-updates-december-08-2026/",
+"t": 1796743787,
+"author": "",
+"lists": [],
+"snippet": "Where is the James Madison vs Liberty game being played?",
 "why": ""
 },
 {
@@ -12717,104 +12831,8 @@
 "lists": [],
 "snippet": "How To Watch Westfield vs North Crowley LIVE Game Information The Westfield vs North Crowley. LIVE matchup is scheduled for Saturday, 5 December ...",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt40331650ea",
-"title": "Team Highlights: Varsity Boys Basketball Madison High School vs. Otay Ranch ... - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlt40331650ea",
-"t": 1796489688,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. Otay Ranch. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 4, 2026 | 7:00 PM PST | Chula Vista, CA. Explore More. Mustangs Basketball Otay ...",
-"why": ""
-},
-{
-"id": "t3_1ydkezc",
-"title": "Cart before the horse",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydkezc/cart_before_the_horse/",
-"t": 1796489513,
-"author": "",
-"lists": [],
-"snippet": "Hi all~ We are considering dipping our toes into home buying; just moved to a new area where I landed the job, and spouse is (hopefully) also on ...",
-"why": ""
-},
-{
-"id": "t3_1ydlngj",
-"title": "I did it!. Kildare, Ireland. \u20ac485k, 3.35%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydlngj/i_did_it_kildare_ireland_485k_335/",
-"t": 1796489513,
-"author": "",
-"lists": [],
-"snippet": "5 years of work since graduating, and some pretty intense house sharing, hopefully it'll be worth it now .",
-"why": ""
-},
-{
-"id": "t3_1ydkflz",
-"title": "Interest in US",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydkflz/interest_in_us/",
-"t": 1796489513,
-"author": "",
-"lists": [],
-"snippet": "If 7% you just pay interest, if possible. But no downpayment. Bank wins, you lose. Shit housing market. Shit economy. Poor families. Hugs to all of ...",
-"why": ""
-},
-{
-"id": "t3_1ydkgq5",
-"title": "Older Home Buyers",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydkgq5/older_home_buyers/",
-"t": 1796489513,
-"author": "",
-"lists": [],
-"snippet": "Any older first-time home buyers? Am I crazy for buying my first home at 50v.",
-"why": ""
-},
-{
-"id": "t3_1ycvojf",
-"title": "Hello to my audio twin from New Brunswick Canada",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ycvojf/hello_to_my_audio_twin_from_new_brunswick_canada/",
-"t": 1796489507,
-"author": "",
-"lists": [],
-"snippet": "My wrapped includes Tiesto, Fred again, good charlotte, and Green Day.",
-"why": ""
-},
-{
-"id": "t3_1yd90d8",
-"title": "sad",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yd90d8/sad/",
-"t": 1796489507,
-"author": "",
-"lists": [],
-"snippet": "really enjoying the food in Vegas.. everything I've eaten here is much better than anything in Hoboken I am sad, I realize I live in a suburb\u2026",
-"why": ""
-},
-{
-"id": "t3_1ydj63c",
-"title": "Bakery for cake: not chain, supermarket or order ahead?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ydj63c/bakery_for_cake_not_chain_supermarket_or_order/",
-"t": 1796489507,
-"author": "",
-"lists": [],
-"snippet": "Hi there, I need to buy a birthday cake today and I'm just wondering if anyone knows a place to go that isn't a chain or a supermarket or a cake\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 164
+"checked_today": 167
 }
