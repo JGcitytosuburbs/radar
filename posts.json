@@ -1,8 +1,22 @@
 {
-"checked": 1796760591,
+"checked": 1796761491,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yg6ulz",
+"title": "Upper west side/ upper Manhattan",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yg6ulz/upper_west_side_upper_manhattan/",
+"t": 1796761451,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi! Does anyone have any recommendations of agencies to help me find an apartment on the Upper West Side/Upper Manhattan?",
+"why": ""
+},
 {
 "id": "t3_1yg2nwg",
 "title": "Looking for Apartment w/ 20lb dog and fiance!",
@@ -1440,11 +1454,11 @@
 },
 {
 "key": "family",
-"count": 16
+"count": 15
 },
 {
 "key": "coop",
-"count": 7
+"count": 6
 },
 {
 "key": "towns",
@@ -1452,7 +1466,7 @@
 },
 {
 "key": "selling",
-"count": 4
+"count": 3
 },
 {
 "key": "taxes",
@@ -1460,37 +1474,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ybwgfh",
-"t": 1796317502,
-"topics": []
-},
-{
-"id": "t3_1ybxk3m",
-"t": 1796317502,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1ybws0s",
-"t": 1796317502,
-"topics": []
-},
-{
-"id": "t3_1ybv2gn",
-"t": 1796317502,
-"topics": [
-"selling"
-]
-},
-{
-"id": "t3_1ybv3aw",
-"t": 1796317502,
-"topics": [
-"coop"
-]
-},
 {
 "id": "t3_1ybw7gy",
 "t": 1796317502,
@@ -5659,9 +5642,118 @@
 "id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gama0248f3f1f",
 "t": 1796711111,
 "topics": []
+},
+{
+"id": "t3_1yg5zi3",
+"t": 1796761441,
+"topics": []
+},
+{
+"id": "t3_1yg66mc",
+"t": 1796761441,
+"topics": []
+},
+{
+"id": "t3_1yg6ybj",
+"t": 1796761451,
+"topics": []
+},
+{
+"id": "t3_1yg6mnk",
+"t": 1796761451,
+"topics": []
+},
+{
+"id": "t3_1yg6ulz",
+"t": 1796761451,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yg6ybj",
+"title": "Apartment for sublet 20th St & 1st Ave Stuytown Jan - June!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yg6ybj/apartment_for_sublet_20th_st_1st_ave_stuytown_jan/",
+"t": 1796761451,
+"author": "",
+"lists": [],
+"snippet": "STUYTOWN 20th St & 1st Ave 3 BED / 1 BATH \u2014 JANUARY\u2013JUNE 2027 Looking for individuals or a group of three to sublet our apartment in StuyTown ...",
+"why": ""
+},
+{
+"id": "t3_1yg6mnk",
+"title": "$1350 Cozy Furnished Room Available Now in Bedstuy 3bd 1.5ba",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yg6mnk/1350_cozy_furnished_room_available_now_in_bedstuy/",
+"t": 1796761451,
+"author": "",
+"lists": [],
+"snippet": "Bedstuy Sublet in 3bd/1.5bath apt Roommate and i are looking for someone to sublet in bushwick/bedstuy on ASAP as our 3rd roommate has to move\u2026",
+"why": ""
+},
+{
+"id": "t3_1yg5cvz",
+"title": "I did it for her 178k 4.51% BC Canada, 24F",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg5cvz/i_did_it_for_her_178k_451_bc_canada_24f/",
+"t": 1796761449,
+"author": "",
+"lists": [],
+"snippet": "367 votes, 43 comments. finally a post with realistic pricing not ruining ones future forever - congrats op nice kitteh.",
+"why": ""
+},
+{
+"id": "t3_1yg63gl",
+"title": "Why haven't realtors been replaced with a contract template",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg63gl/why_havent_realtors_been_replaced_with_a_contract/",
+"t": 1796761449,
+"author": "",
+"lists": [],
+"snippet": "The only thing holding me back is OTHER REALTORS gatekeeping access to home tours and disclosures/not allowing me to see a house without a realtor.",
+"why": ""
+},
+{
+"id": "t3_1yg5zi3",
+"title": "Moving to Keyport",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg5zi3/moving_to_keyport/",
+"t": 1796761441,
+"author": "",
+"lists": [],
+"snippet": "Should I be concerned about the former aero marine site/cancer cluster?",
+"why": ""
+},
+{
+"id": "t3_1yg66mc",
+"title": "r/newjersey on Reddit: The Ford assembly plant in Edgewater officially open on this date in ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yg66mc/the_ford_assembly_plant_in_edgewater_officially/",
+"t": 1796761441,
+"author": "",
+"lists": [],
+"snippet": "Then Mahwah closed after dumping paint sludge in nearby abandoned mines, now a Superfund site.",
+"why": ""
+},
+{
+"id": "https://www.chathamstartribune.com/sports/article_6721d1db-6c6c-4e4a-b5fa-0442f768b55f.html",
+"title": "Chatham girls hoops opens season | Sports | chathamstartribune.com",
+"sub": "",
+"where": "chathamstartribune.com",
+"url": "https://www.chathamstartribune.com/sports/article_6721d1db-6c6c-4e4a-b5fa-0442f768b55f.html",
+"t": 1796760672,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs. Halifax County. Halifax (2-0) started the game strong, outscoring Chatham 18-4 in the opening quarter. Bryanna Barksdale led the Comets ...",
+"why": ""
+},
 {
 "id": "t3_1yg5b60",
 "title": "SUBLET Bushwick, 1 Bed / 1 Bath - Entire Apartment, Furnished, Jan 1-May 8, $2925 ...",
@@ -12777,92 +12869,8 @@
 "lists": [],
 "snippet": "The official Women's Basketball box score of James Madison vs Bucknell on 12/5/2026.",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamcc01ee2fc3",
-"title": "Montclair vs Torrance - Boys Freshman Soccer 12/05/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamcc01ee2fc3",
-"t": 1796504822,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs Torrance - Boys Freshman Soccer 12/05/2026 | Watch Live & On Demand. Torrance High School vs. Montclair High School. Dec 5, 2026 | 2:55 ...",
-"why": ""
-},
-{
-"id": "https://www.kcisradio.com/blog/classifieds/madison-vs-brooke-point-live-%F0%9D%99%A8%F0%9D%99%A9%F0%9D%99%A7%F0%9D%99%9A%F0%9D%99%96%F0%9D%99%A2-updates-high-school-football-game-saturday-dec-05-2026/",
-"title": "Madison vs. Brooke Point Live stream Updates High School Football Game Saturday, Dec 05, 2026",
-"sub": "",
-"where": "kcisradio.com",
-"url": "https://www.kcisradio.com/blog/classifieds/madison-vs-brooke-point-live-%F0%9D%99%A8%F0%9D%99%A9%F0%9D%99%A7%F0%9D%99%9A%F0%9D%99%96%F0%9D%99%A2-updates-high-school-football-game-saturday-dec-05-2026/",
-"t": 1796501520,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. Brooke Point Live Updates High School Football Game Saturday, Dec 05, 2026 CLICK HERE TO WATCH LIV...",
-"why": ""
-},
-{
-"id": "https://www.rmoutlook.com/classifieds/events/community-events/2191424",
-"title": "James Madison vs rooke Point Live Updates, Score Championship Game Saturday, Dec 2026",
-"sub": "",
-"where": "rmoutlook.com",
-"url": "https://www.rmoutlook.com/classifieds/events/community-events/2191424",
-"t": 1796501418,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs rooke Point Live Updates, Score Championship Game Saturday, Dec 2026. Sunday, December 6, 2026 2:06 AM - Monday, December 7, 2026 ...",
-"why": ""
-},
-{
-"id": "https://www.snnewswatch.com/classifieds/events/community-events/2191295",
-"title": "Westfield vs North Crowley Live Score and Football Championship Updates | Saturday, Dec 2026",
-"sub": "",
-"where": "snnewswatch.com",
-"url": "https://www.snnewswatch.com/classifieds/events/community-events/2191295",
-"t": 1796500247,
-"author": "",
-"lists": [],
-"snippet": "Westfield vs North Crowley Live Score and Football Championship Updates | Saturday, Dec 2026. Sunday, December 6, 2026 9:00 AM - Monday, December 7 ...",
-"why": ""
-},
-{
-"id": "https://www.notllocal.com/classifieds/events/community-events/2191197",
-"title": "8. Madison vs Brooke Point Live Score and Football Championship Updates | Saturday, Dec 2026",
-"sub": "",
-"where": "notllocal.com",
-"url": "https://www.notllocal.com/classifieds/events/community-events/2191197",
-"t": 1796499170,
-"author": "",
-"lists": [],
-"snippet": "8. Madison vs Brooke Point Live Score and Football Championship Updates | Saturday, Dec 2026. Sunday, December 6, 2026 9:00 AM ...",
-"why": ""
-},
-{
-"id": "t3_1ydnvpa",
-"title": "Why are the apartments listed on Roomi so much less than Zillow?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ydnvpa/why_are_the_apartments_listed_on_roomi_so_much/",
-"t": 1796498335,
-"author": "",
-"lists": [],
-"snippet": "Decent looking Manhattan studio and 1BR apts on Roomi going for $1000-$1500 that are a third or more less than comparable Zillow listings.",
-"why": ""
-},
-{
-"id": "t3_1ydnv0g",
-"title": "What to leave and what to take from roach infested apartment",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ydnv0g/what_to_leave_and_what_to_take_from_roach/",
-"t": 1796498335,
-"author": "",
-"lists": [],
-"snippet": "We recently started seeing roaches and got pest control. They were a lot that had died and it's been a few days and I haven't really seen any.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 177
+"checked_today": 182
 }
