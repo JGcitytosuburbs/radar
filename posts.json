@@ -1,8 +1,23 @@
 {
-"checked": 1796857766,
+"checked": 1796858669,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yh35u8",
+"title": "Moving to Jersey City - Apartments under 3k. New development or best bank for buck. Good ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh35u8/moving_to_jersey_city_apartments_under_3k_new/",
+"t": 1796858623,
+"author": "",
+"lists": [
+"nj",
+"rent"
+],
+"snippet": "Hey - I'm moving to Jersey city. Will be working in Newport. I am currently looking for 1 bed or studio with alcove. Budget is under 3k. I've\u2026",
+"why": ""
+},
 {
 "id": "t3_1ygpvq3",
 "title": "3 bed Apartment buildings with elevator?",
@@ -1388,14 +1403,14 @@
 },
 {
 "key": "afford",
-"count": 27
-},
-{
-"key": "commute",
-"count": 20
+"count": 28
 },
 {
 "key": "family",
+"count": 19
+},
+{
+"key": "commute",
 "count": 19
 },
 {
@@ -1416,23 +1431,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycjrlz",
-"t": 1796393001,
-"topics": [
-"commute"
-]
-},
-{
-"id": "https://kewaneevoice.com/kewanee-voice-sports-report-for-dec-3/",
-"t": 1796393786,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/don-lugo-chino-vs-montclair/jv/12-5-2026/?c=42363da5-8567-4143-a7b9-7ff615f30243",
-"t": 1796388519,
-"topics": []
-},
 {
 "id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-torrance/jv/12-5-2026/?c=c08e9efd-356b-4979-9b7e-bcddd78f63ba",
 "t": 1796388502,
@@ -5633,9 +5631,74 @@
 "id": "t3_1yh1f7l",
 "t": 1796856826,
 "topics": []
+},
+{
+"id": "t3_1yh35u8",
+"t": 1796858623,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yh14x9",
+"t": 1796858623,
+"topics": []
+},
+{
+"id": "t3_1yh1vki",
+"t": 1796858625,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yh25ku",
+"title": "Co op purchase",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh25ku/co_op_purchase/",
+"t": 1796858628,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! My partner and I are looking at purchasing a co op. We are about to go into contract and just received the financials.",
+"why": ""
+},
+{
+"id": "t3_1ygym8p",
+"title": "Moving end of Feb",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygym8p/moving_end_of_feb/",
+"t": 1796858625,
+"author": "",
+"lists": [],
+"snippet": "I 28f am a remote worker with medium sized dog looking to secure a place for around March. My lease in San Diego is up at the end of February so\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh1vki",
+"title": "Male friends group from Brooklyn (NYC)",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yh1vki/male_friends_group_from_brooklyn_nyc/",
+"t": 1796858625,
+"author": "",
+"lists": [],
+"snippet": "I'm Hispanic 26M who live in Brooklyn. Looking to create a group chat for male friends. Chatting, plan stuff once in while to meet.",
+"why": ""
+},
+{
+"id": "t3_1yh14x9",
+"title": "Buying Fujifilm Cameras",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh14x9/buying_fujifilm_cameras/",
+"t": 1796858623,
+"author": "",
+"lists": [],
+"snippet": "Message me if you have any for sale. Upvote 1. Downvote 1 Go to comments. Share. Comments Section. WandaPsychss.",
+"why": ""
+},
 {
 "id": "t3_1yh11nv",
 "title": "$1700 Brooklyn Room +1/2 for rent",
@@ -5670,6 +5733,18 @@
 "author": "",
 "lists": [],
 "snippet": "3-minute walk from subway. 5 minutes from ferry + tram. Very peaceful neighborhood. South-facing city views Full kitchen: dishwasher + Microwave ...",
+"why": ""
+},
+{
+"id": "https://www.cbssports.com/watch/college-football/video/fenway-bowl-predictions-james-madison-vs-pitt",
+"title": "Fenway Bowl Picks: James Madison vs. Pitt - CBS Sports",
+"sub": "",
+"where": "cbssports.com",
+"url": "https://www.cbssports.com/watch/college-football/video/fenway-bowl-predictions-james-madison-vs-pitt",
+"t": 1796855484,
+"author": "",
+"lists": [],
+"snippet": "Fenway Bowl Picks: James Madison vs. Pitt. Danny Kanell & Leger Douzable join Tommy Tran to pick Pitt vs JMU on CBS Sports HQ.",
 "why": ""
 },
 {
@@ -12775,68 +12850,8 @@
 "lists": [],
 "snippet": "I recently applied for an apartment that I expect had a lot of interest. I'm pretty happy that I got past the initial screen of the listing agent ...",
 "why": ""
-},
-{
-"id": "t3_1yepyyk",
-"title": "Moving to nyc with nothing lined up",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yepyyk/moving_to_nyc_with_nothing_lined_up/",
-"t": 1796608973,
-"author": "",
-"lists": [],
-"snippet": "I was recently let go from my job and have been unemployed for about four months now. last two years have been a bit of a roller coaster ...",
-"why": ""
-},
-{
-"id": "t3_1yeml90",
-"title": "On a clear enough day, you can spot NYC from New Jersey",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yeml90/on_a_clear_enough_day_you_can_spot_nyc_from_new/",
-"t": 1796608971,
-"author": "",
-"lists": [],
-"snippet": "It's hard to miss even Ina deep fog, so not quite sure what you're on about.",
-"why": ""
-},
-{
-"id": "https://www.actionnetwork.com/ncaaf-game/james-madison-pittsburgh-score-odds-december-26-2026/310351",
-"title": "James Madison vs Pittsburgh Odds & Live Scores - December 26, 2026 - Action Network",
-"sub": "",
-"where": "actionnetwork.com",
-"url": "https://www.actionnetwork.com/ncaaf-game/james-madison-pittsburgh-score-odds-december-26-2026/310351",
-"t": 1796608582,
-"author": "",
-"lists": [],
-"snippet": "See betting odds, player props, and live scores for the James Madison Dukes vs Pittsburgh Panthers College Football game on December 26, 2026.",
-"why": ""
-},
-{
-"id": "t3_1yeh5yj",
-"title": "Buying a co-op with ESA dog",
-"sub": "AskNYC_Coops",
-"where": "r/AskNYC_Coops",
-"url": "https://www.reddit.com/r/AskNYC_Coops/comments/1yeh5yj/buying_a_coop_with_esa_dog/",
-"t": 1796606165,
-"author": "",
-"lists": [],
-"snippet": "Tips for navigating co-op board applications. Clear search. Search Reddit ... Buying a co-op with ESA dog. Hi! Looking to buy into a cat only ...",
-"why": ""
-},
-{
-"id": "https://hiseyesports.org/event/westfield-vs-oak-knoll-2/",
-"title": "Westfield vs Oak Knoll - Hi's Eye Sports",
-"sub": "",
-"where": "hiseyesports.org",
-"url": "https://hiseyesports.org/event/westfield-vs-oak-knoll-2/",
-"t": 1796605618,
-"author": "",
-"lists": [],
-"snippet": "Westfield vs Oak Knoll. Details. Date, Time, League, Season. December 14 ... Hoboken vs Westfield \u00b7 December 8, 2026 \u00b7 6:30 pm. Boys Ice Hockey. N/A ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 150
 }
