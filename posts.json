@@ -1,5 +1,5 @@
 {
-"checked": 1796833385,
+"checked": 1796834289,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1374,7 +1374,7 @@
 },
 {
 "key": "afford",
-"count": 24
+"count": 26
 },
 {
 "key": "commute",
@@ -1402,36 +1402,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yc63cp",
-"t": 1796356650,
-"topics": []
-},
-{
-"id": "t3_1yc4vm8",
-"t": 1796356650,
-"topics": []
-},
-{
-"id": "t3_1yc2thf",
-"t": 1796356650,
-"topics": []
-},
-{
-"id": "t3_1ycauj6",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1ycdj1j",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1ycajbp",
-"t": 1796356653,
-"topics": []
-},
 {
 "id": "t3_1yca40o",
 "t": 1796356653,
@@ -5601,9 +5571,115 @@
 "id": "https://www.maxpreps.com/nj/ice-hockey/girls/game/madison-vs-summit/12-15-2026/?c=e3bdf138-d1bc-43db-ab67-c37b3cab61dd",
 "t": 1796819709,
 "topics": []
+},
+{
+"id": "t3_1ygp81k",
+"t": 1796834248,
+"topics": []
+},
+{
+"id": "t3_1ygtyn5",
+"t": 1796834248,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ygrsuk",
+"t": 1796834248,
+"topics": []
+},
+{
+"id": "t3_1ygqlst",
+"t": 1796834248,
+"topics": []
+},
+{
+"id": "t3_1ygtxll",
+"t": 1796834248,
+"topics": []
+},
+{
+"id": "t3_1ygu3vi",
+"t": 1796834248,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ygp81k",
+"title": "Castle III in Harlem",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygp81k/castle_iii_in_harlem/",
+"t": 1796834248,
+"author": "",
+"lists": [],
+"snippet": "Is anybody in this subreddit living in this building? I wanna see some pictures of the units to get an idea of what it's like inside but I can't ...",
+"why": ""
+},
+{
+"id": "t3_1ygtyn5",
+"title": "Looking for Affordable Female Accommodation in NYC (Dec 24 \u2013 Jan 2) \u2013 Is $30\u2013$40/night ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygtyn5/looking_for_affordable_female_accommodation_in/",
+"t": 1796834248,
+"author": "",
+"lists": [],
+"snippet": "I'm open to a private room in a shared apartment, a female-only shared room, or a short-term sublet. My budget is around $30\u2013$40 per night in total. I ...",
+"why": ""
+},
+{
+"id": "t3_1ygrsuk",
+"title": "in my mid-20s currently living in NYC and looking for a new place to call home. I'm studying ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygrsuk/in_my_mid20s_currently_living_in_nyc_and_looking/",
+"t": 1796834248,
+"author": "",
+"lists": [],
+"snippet": "in my mid-20s currently living in NYC and looking for a new place to call home. I'm studying marketing, pursuing creative projects, and have a ...",
+"why": ""
+},
+{
+"id": "t3_1ygqlst",
+"title": "26 M for roommates in Manhattan next year",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygqlst/26_m_for_roommates_in_manhattan_next_year/",
+"t": 1796834248,
+"author": "",
+"lists": [],
+"snippet": "Looking for bros into working out, sports, live music / bars, and are comfortable with nudity at home. Ideally want to move by summer '27.",
+"why": ""
+},
+{
+"id": "t3_1ygtxll",
+"title": "Journalist inquiry - sudden rent increases in Crown Heights area",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygtxll/journalist_inquiry_sudden_rent_increases_in_crown/",
+"t": 1796834248,
+"author": "",
+"lists": [],
+"snippet": "Hi, I'm a reporter working on a story for a local news outlet about landlords pricing tenants out with rent increases in Crown Heights.",
+"why": ""
+},
+{
+"id": "t3_1ygu3vi",
+"title": "Luxury high rise vs brownstone unit but in the basement",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygu3vi/luxury_high_rise_vs_brownstone_unit_but_in_the/",
+"t": 1796834248,
+"author": "",
+"lists": [],
+"snippet": "Hi all, I'm moving into Brooklyn in a month or so with my boyfriend and right now we're touring 2 beds with a budget of 5.2k max.",
+"why": ""
+},
 {
 "id": "t3_1ygsfqt",
 "title": "Things to do before closing",
@@ -6094,6 +6170,18 @@
 "author": "",
 "lists": [],
 "snippet": "Does anyone know what just happened between 7th and 6th on Coles? We heard screams of terror and then cops and an ambulance. It might involve the\u2026",
+"why": ""
+},
+{
+"id": "https://oddscrowd.com/games/james-madison-vs-north-carolina-a-t-ncaab-december-9-2026/5513011/stats-insights",
+"title": "James Madison vs North Carolina A&T Stats & Insights - Dec 9 - OddsCrowd",
+"sub": "",
+"where": "oddscrowd.com",
+"url": "https://oddscrowd.com/games/james-madison-vs-north-carolina-a-t-ncaab-december-9-2026/5513011/stats-insights",
+"t": 1796797757,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs North Carolina A&T Stats & Insights - Dec 9. Skip to main content. UP NEXT. All sports. NCAAB. 8:00 AM, Dec 09. UMass ...",
 "why": ""
 },
 {
@@ -12719,92 +12807,8 @@
 "lists": [],
 "snippet": "wccftech.com. New Jersey residents are suing Microsoft, Nebius, and DataOne after an AI datacenter running 62 gas generators all day caused home ...",
 "why": ""
-},
-{
-"id": "t3_1yed58q",
-"title": "Sunday morning Three Little Pigs...Taylor egg and cheese wirh sausage and bacon on an egg bagel",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yed58q/sunday_morning_three_little_pigstaylor_egg_and/",
-"t": 1796574599,
-"author": "",
-"lists": [],
-"snippet": "35 votes, 17 comments. Played it safe by not putting ham in the description. Still, its pork roll.",
-"why": ""
-},
-{
-"id": "t3_1yebm0y",
-"title": "Jesse Eisenberg calls community theater his 'haven' as a kid in New Jersey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yebm0y/jesse_eisenberg_calls_community_theater_his_haven/",
-"t": 1796574599,
-"author": "",
-"lists": [],
-"snippet": "Jesse Eisenberg's new film, \"The Debut,\" draws inspiration from his earliest days as an actor in New Jersey.",
-"why": ""
-},
-{
-"id": "t3_1ye7om5",
-"title": "Apparently, my Spotify Doppelg\u00e4nger lives in Hoboken, NJ",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ye7om5/apparently_my_spotify_doppelg%C3%A4nger_lives_in/",
-"t": 1796573697,
-"author": "",
-"lists": [],
-"snippet": "Spotify Wrapped says my \"Other Me\" lives near Hoboken, NJ, is 39 years old, a Virgo, usually listens to music in the afternoon, ...",
-"why": ""
-},
-{
-"id": "t3_1yea2ci",
-"title": "Question about va home loan process after accepted offer",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yea2ci/question_about_va_home_loan_process_after/",
-"t": 1796571905,
-"author": "",
-"lists": [],
-"snippet": "Just got offer accepted. From my understanding, next steps after attorney review is inspection period, then va appraisal.",
-"why": ""
-},
-{
-"id": "t3_1yea9e7",
-"title": "Total coliform found in well water",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yea9e7/total_coliform_found_in_well_water/",
-"t": 1796571905,
-"author": "",
-"lists": [],
-"snippet": "We had a well water sample taken as part of our VA loan recently. It came back positive for total coliform but nothing else.",
-"why": ""
-},
-{
-"id": "t3_1ydx5hs",
-"title": "CT-to-MD moving services",
-"sub": "newhaven",
-"where": "r/newhaven",
-"url": "https://www.reddit.com/r/newhaven/comments/1ydx5hs/cttomd_moving_services/",
-"t": 1796571002,
-"author": "",
-"lists": [],
-"snippet": "I am looking for recommendations for a move from NH, CT to Bethesda, MD. Currently, I am leaning toward the UBox/Pods route but I was wondering ...",
-"why": ""
-},
-{
-"id": "t3_1yebow4",
-"title": "Casting Call! - Pick your realtor who shows you the bedroom first",
-"sub": "PornstarVSPornstar",
-"where": "r/PornstarVSPornstar",
-"url": "https://www.reddit.com/r/PornstarVSPornstar/comments/1yebow4/casting_call_pick_your_realtor_who_shows_you_the/",
-"t": 1796570673,
-"author": "",
-"lists": [],
-"snippet": "37 votes, 16 comments. Brooklyn Chase.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 137
 }
