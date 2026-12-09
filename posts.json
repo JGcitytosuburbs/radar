@@ -1,5 +1,5 @@
 {
-"checked": 1796803501,
+"checked": 1796804406,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1411,7 +1411,7 @@
 },
 {
 "key": "family",
-"count": 15
+"count": 16
 },
 {
 "key": "towns",
@@ -1431,11 +1431,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ybvnu7",
-"t": 1796323892,
-"topics": []
-},
 {
 "id": "t3_1ycd9q7",
 "t": 1796356648,
@@ -5624,9 +5619,28 @@
 "id": "t3_1yggkhl",
 "t": 1796800748,
 "topics": []
+},
+{
+"id": "t3_1yggq88",
+"t": 1796804360,
+"topics": [
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yggq88",
+"title": "Chess Coach for K-5th Grade in the Heights",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yggq88/chess_coach_for_k5th_grade_in_the_heights/",
+"t": 1796804360,
+"author": "",
+"lists": [],
+"snippet": "Hi, anybody know of any chess coaches who would come up to the Heights for an hour lesson, once a week for a small group of kids?",
+"why": ""
+},
 {
 "id": "t3_1yge9dt",
 "title": "Apartment buildings where life quality is good?",
@@ -12814,20 +12828,8 @@
 "lists": [],
 "snippet": "It was a long painful process.",
 "why": ""
-},
-{
-"id": "t3_1ye0ht4",
-"title": "Got the keys!!! Midwest USA, $165k, 6.62%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ye0ht4/got_the_keys_midwest_usa_165k_662/",
-"t": 1796543922,
-"author": "",
-"lists": [],
-"snippet": "There are plenty of towns in the Midwest with a Starbucks every few blocks with houses this price. Cedar Rapids, Iowa is the place to start for ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 139
+"checked_today": 140
 }
