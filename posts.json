@@ -1,9 +1,7 @@
 {
-"checked": 1796839740,
-"groups_ok": 31,
-"errors": [
-"alert nyc: <urlopen error _ssl.c:994: The handshake operation timed out>"
-],
+"checked": 1796840612,
+"groups_ok": 32,
+"errors": [],
 "posts": [
 {
 "id": "t3_1ygpvq3",
@@ -1418,21 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-recaps-and-photos-for-thursday-dec-3.html",
-"t": 1796346957,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/morristown-vs-north-hunterdon-annandale/jv/12-7-2026/?c=cba46bf4-9032-4b6a-a2db-03c2e02959f3",
-"t": 1796329292,
-"topics": []
-},
-{
-"id": "t3_1yc4pza",
-"t": 1796356691,
-"topics": []
-},
 {
 "id": "t3_1ycfgn8",
 "t": 1796372621,
@@ -5627,9 +5610,84 @@
 "id": "t3_1ygusrd",
 "t": 1796839657,
 "topics": []
+},
+{
+"id": "t3_1ygspf7",
+"t": 1796840561,
+"topics": []
+},
+{
+"id": "t3_1ygvjtr",
+"t": 1796840561,
+"topics": []
+},
+{
+"id": "t3_1ygut8t",
+"t": 1796840570,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygut8t",
+"title": "1 Bed / 1 Bath, Rent Stabilized Apt in Clinton Hill (Modern Build)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygut8t/1_bed_1_bath_rent_stabilized_apt_in_clinton_hill/",
+"t": 1796840570,
+"author": "",
+"lists": [],
+"snippet": "Edit 12/10 This has been rented Edit Monthly rent is $3687 Bright & Spacious 1BR in Clinton Hill | Pet-Friendly, In-Unit Laundry & Great Amenities ...",
+"why": ""
+},
+{
+"id": "t3_1ygvaf4",
+"title": "Would we be making a huge mistake?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvaf4/would_we_be_making_a_huge_mistake/",
+"t": 1796840568,
+"author": "",
+"lists": [],
+"snippet": "So my fianc\u00e9 and I are in the process of buying a house. We placed an offer at asking price with the exception that the seller pays closing costs\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygvz1o",
+"title": "How do we feel about LVP flooring?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvz1o/how_do_we_feel_about_lvp_flooring/",
+"t": 1796840568,
+"author": "",
+"lists": [],
+"snippet": "Durable and good value. Better than carpet or sheet vinyl, not as nice as hardwood or tile.",
+"why": ""
+},
+{
+"id": "t3_1ygspf7",
+"title": "Local food favorites that ship",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ygspf7/local_food_favorites_that_ship/",
+"t": 1796840561,
+"author": "",
+"lists": [],
+"snippet": "I want to send my family located in the tristate area some (food) treats from Hoboken as a thank you. Any recs for places that would directly ...",
+"why": ""
+},
+{
+"id": "t3_1ygvjtr",
+"title": "Area between Willow 1st and 2nd - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ygvjtr/area_between_willow_1st_and_2nd/",
+"t": 1796840561,
+"author": "",
+"lists": [],
+"snippet": "I live about a block from there. It's a great location and I like it here, but Willow is one of the busier streets in Hoboken. Even so, it's not loud ...",
+"why": ""
+},
 {
 "id": "t3_1ygvntf",
 "title": "What NJ thing do outsiders always get wrong?",
@@ -12769,68 +12827,8 @@
 "lists": [],
 "snippet": "Hello everyone! I'm looking for recommendations for a vet for my cat. I'm willing to travel anywhere in Jersey City or the surrounding areas to ...",
 "why": ""
-},
-{
-"id": "t3_1yeihz9",
-"title": "Who's mail room is this",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yeihz9/whos_mail_room_is_this/",
-"t": 1796587310,
-"author": "",
-"lists": [],
-"snippet": "Who's mail room is this my package was delivered to the wrong address and I can't find it. Supposed to be delivered to 101 Clinton.",
-"why": ""
-},
-{
-"id": "t3_1yei9tg",
-"title": "veterinary office",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yei9tg/veterinary_office/",
-"t": 1796587310,
-"author": "",
-"lists": [],
-"snippet": "Our cat has no medical history; however, we moved here from South Jersey and can't seem to find any good recommendations on Google or Yelp for a ...",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/girls-wrestling/games/6948892-montclair-vs-tba",
-"title": "Montclair vs TBA Girls Wrestling - Jan 2, 2027 - High School On SI - Sports Illustrated",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/girls-wrestling/games/6948892-montclair-vs-tba",
-"t": 1796585679,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Montclair vs TBA California game on Jan 2, 2027.",
-"why": ""
-},
-{
-"id": "t3_1yegfdw",
-"title": "Moving to NYC - Current property manager will only do official verification requests",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yegfdw/moving_to_nyc_current_property_manager_will_only/",
-"t": 1796584612,
-"author": "",
-"lists": [],
-"snippet": "I've taken a job in NYC and I'm moving from out of state. I toured a place I liked, but the agent wants a landlord reference.",
-"why": ""
-},
-{
-"id": "t3_1yeg38q",
-"title": "BBC Reports At Least 30% of StreetEasy Listings use AI Images",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yeg38q/bbc_reports_at_least_30_of_streeteasy_listings/",
-"t": 1796581907,
-"author": "",
-"lists": [],
-"snippet": "BBC Verify found nearly a third of rental listings in Manhattan posted on StreetEasy featured images with signs of AI editing or generation. Open.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 143
+"checked_today": 146
 }
