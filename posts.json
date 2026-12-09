@@ -1,5 +1,5 @@
 {
-"checked": 1796845126,
+"checked": 1796846029,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1416,16 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycdqmh",
-"t": 1796372631,
-"topics": []
-},
-{
-"id": "t3_1ycdx8c",
-"t": 1796372631,
-"topics": []
-},
 {
 "id": "t3_1ycebce",
 "t": 1796372631,
@@ -5625,9 +5615,43 @@
 "id": "t3_1ygwie0",
 "t": 1796845083,
 "topics": []
+},
+{
+"id": "t3_1ygxq3k",
+"t": 1796845989,
+"topics": []
+},
+{
+"id": "t3_1ygwop4",
+"t": 1796845989,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygxq3k",
+"title": "Looking for a 1\u20131.5 bedroom in Brooklyn!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygxq3k/looking_for_a_115_bedroom_in_brooklyn/",
+"t": 1796845989,
+"author": "",
+"lists": [],
+"snippet": "Clinton Hill. Fort Greene. Crown Heights. Boreum Hill. Ideally looking for: Hardwood floors. Dishwasher. Laundry in-unit ...",
+"why": ""
+},
+{
+"id": "t3_1ygwop4",
+"title": "$3995 1BR East Village (EV) - Lease Takeover",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygwop4/3995_1br_east_village_ev_lease_takeover/",
+"t": 1796845989,
+"author": "",
+"lists": [],
+"snippet": "month NO FEE. Great 1BR in EV, exceptional lighting, direct bedroom views of the Empire State Building (bed can fit a queen bed, large desk\u2026",
+"why": ""
+},
 {
 "id": "t3_1ygep1w",
 "title": "Astoria",
@@ -6166,6 +6190,18 @@
 "author": "",
 "lists": [],
 "snippet": "Ariana Leonardis put what she had learned in class into action.",
+"why": ""
+},
+{
+"id": "https://sports.betmgm.com/en/blog/ncaab/james-madison-north-carolina-at-prediction-odds-picks-dec-9-college-basketball-jaa/",
+"title": "James Madison vs North Carolina A&T Prediction, Odds & Best Bets Today - NCAAB, Dec. 9",
+"sub": "",
+"where": "sports.betmgm.com",
+"url": "https://sports.betmgm.com/en/blog/ncaab/james-madison-north-carolina-at-prediction-odds-picks-dec-9-college-basketball-jaa/",
+"t": 1796835916,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs North Carolina A&T Prediction, Odds & Best Bets Today \u2013 NCAAB, Dec. 9. BetMGM Betting Dec 09, 2026, 9:46 AM. min read.",
 "why": ""
 },
 {
@@ -12791,44 +12827,8 @@
 "lists": [],
 "snippet": "I'm 25 looking forward to expanding my social circle,Anyone here in their 20s looking for a new friend,I'll be happy to respond back to you guys ...",
 "why": ""
-},
-{
-"id": "t3_1yekepq",
-"title": "Mikie strongly considering a 2028 potus run. Thoughts?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yekepq/mikie_strongly_considering_a_2028_potus_run/",
-"t": 1796592216,
-"author": "",
-"lists": [],
-"snippet": "She's doing fine as a Governor, with my parameters being \"I don't think about her administration most days and whenever I check up on what ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nc/basketball/game/madison-marshall-vs-tc-roberson-asheville/12-12-2026/?c=3a3e9b7b-a21f-4ea2-828c-b39f620b990f",
-"title": "Madison vs T.C. Roberson | Basketball | 12/12/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nc/basketball/game/madison-marshall-vs-tc-roberson-asheville/12-12-2026/?c=3a3e9b7b-a21f-4ea2-828c-b39f620b990f",
-"t": 1796592080,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has an away non-conference game @ T.C. Roberson (Asheville, NC) on Saturday, December 12 @ 12:30p.",
-"why": ""
-},
-{
-"id": "https://prepgirlshoops.com/game/ia/akron-westfield-vs-kingsley-pierson-december-7-2026/",
-"title": "Akron-Westfield vs Kingsley-Pierson - December 7, 2026 | Prep Girls Hoops",
-"sub": "",
-"where": "prepgirlshoops.com",
-"url": "https://prepgirlshoops.com/game/ia/akron-westfield-vs-kingsley-pierson-december-7-2026/",
-"t": 1796591914,
-"author": "",
-"lists": [],
-"snippet": "... Westfield vs Kingsley-Pierson \u2013 December 7, 2026. Akron-Westfield. 0-2. Upcoming. Dec 7. Kingsley-Pierson. 1-0. Kingsley-Pierson. Akron ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 137
 }
