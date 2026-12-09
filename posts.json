@@ -1,5 +1,5 @@
 {
-"checked": 1796814251,
+"checked": 1796816232,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1293,34 +1293,6 @@
 ],
 "snippet": "Best way to approach the process of buying a co-op, condo, or house in the five boroughs? How long did you go to open houses before landing on ...",
 "why": "Buying"
-},
-{
-"id": "t3_1y4sgqy",
-"title": "How hard is it to get an apartment with a bad credit score?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y4sgqy/how_hard_is_it_to_get_an_apartment_with_a_bad/",
-"t": 1795606276,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "I've had great credit for 20+ years. However, to move to NYC, that'll involve selling my home at a loss (the market is just... bad-bad.)",
-"why": ""
-},
-{
-"id": "t3_1y4bhzv",
-"title": "Best way to research an NYC landlord or management company before signing a lease?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y4bhzv/best_way_to_research_an_nyc_landlord_or/",
-"t": 1795606276,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "How are you guys checking a landlord's track record on repairs, heat, and security deposit returns before handing over an application fee?",
-"why": ""
 }
 ],
 "moves": [
@@ -1431,11 +1403,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycdd5d",
-"t": 1796356648,
-"topics": []
-},
 {
 "id": "t3_1yccf40",
 "t": 1796356648,
@@ -5626,9 +5593,26 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1ygi362",
+"t": 1796816183,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygi362",
+"title": "Is this acceptable living condition",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygi362/is_this_acceptable_living_condition/",
+"t": 1796816183,
+"author": "",
+"lists": [],
+"snippet": "Sharing pictures of the hallway outside my apartment where major renovation work has been ongoing for weeks. The construction has brought ...",
+"why": ""
+},
 {
 "id": "t3_1ygk03b",
 "title": "Hacks for weird shower head placement?",
@@ -12816,20 +12800,8 @@
 "lists": [],
 "snippet": "James Madison vs Longwood prediction, free tips & betting odds for CBB on 12/6/2026. Knup has all your CBB predictions.",
 "why": ""
-},
-{
-"id": "t3_1ye5ck1",
-"title": "Looking for a studio in February 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ye5ck1/looking_for_a_studio_in_february_2027/",
-"t": 1796548436,
-"author": "",
-"lists": [],
-"snippet": "I'm moving from Tennessee to the city and trying to find an apartment, either a sublet or an actual lease in my name, but am running into stress\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 139
 }
