@@ -1,5 +1,5 @@
 {
-"checked": 1796847842,
+"checked": 1796848745,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1391,12 +1391,12 @@
 "count": 27
 },
 {
-"key": "family",
+"key": "commute",
 "count": 19
 },
 {
-"key": "commute",
-"count": 18
+"key": "family",
+"count": 19
 },
 {
 "key": "towns",
@@ -1416,21 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.dailyrecord.com/picture-gallery/sports/high-school/hockey/2026/12/03/morristown-vs-west-morris-regional-union-ice-hockey-season-opener-photos/93053868007/",
-"t": 1796354561,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-morristown/1-6-2027/?c=549d9a41-fe29-4052-a107-1441ca101d05",
-"t": 1796354033,
-"topics": []
-},
-{
-"id": "t3_1yclenn",
-"t": 1796390281,
-"topics": []
-},
 {
 "id": "t3_1ycn5rb",
 "t": 1796390281,
@@ -5627,9 +5612,86 @@
 "id": "t3_1ygwm6t",
 "t": 1796847792,
 "topics": []
+},
+{
+"id": "t3_1ygz7u3",
+"t": 1796848705,
+"topics": []
+},
+{
+"id": "t3_1ygxzkd",
+"t": 1796848705,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ygzo4t",
+"t": 1796848705,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yebxg7",
+"title": "Will we lose our deposit?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yebxg7/will_we_lose_our_deposit/video/",
+"t": 1796848707,
+"author": "",
+"lists": [],
+"snippet": "12 votes, 55 comments. Under contract, signed PnS after a short extension to our inspection window. Listing has a nice, wide 2 car driveway that\u2026",
+"why": ""
+},
+{
+"id": "t3_1yecbb2",
+"title": "How do you figure out how noisy a place is before buying/renting?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yecbb2/how_do_you_figure_out_how_noisy_a_place_is_before/video/",
+"t": 1796848707,
+"author": "",
+"lists": [],
+"snippet": "22 votes, 56 comments. I'm wondering how people looking to buy or rent actually think about noise when picking a place. Like is it something you\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygz7u3",
+"title": "Subleasing a furnished studio in LIC for 3125",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygz7u3/subleasing_a_furnished_studio_in_lic_for_3125/",
+"t": 1796848705,
+"author": "",
+"lists": [],
+"snippet": "Monthly rent: $3125 + wifi and utilities Move in date: Jan 1, 2027 Length of lease: 12 months Location: LIC, intersection of Queens Plaza N and ...",
+"why": ""
+},
+{
+"id": "t3_1ygxzkd",
+"title": "Lease Takeover: Furnished 1BR, Hell's Kitchen / Midtown West (W 57th & 11th Ave)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygxzkd/lease_takeover_furnished_1br_hells_kitchen/",
+"t": 1796848705,
+"author": "",
+"lists": [],
+"snippet": "I'm relocating abroad and looking for someone to take over my lease at VIA 57 WEST. - Location: 625 West 57th Street (between 11th and 12th ...",
+"why": ""
+},
+{
+"id": "t3_1ygzo4t",
+"title": "Looking for reliable broker NYC",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygzo4t/looking_for_reliable_broker_nyc/",
+"t": 1796848705,
+"author": "",
+"lists": [],
+"snippet": "At this point I'm ready to pay the broker's fee. Are there any brokers in here that are no-nonsense and ready to make some money?",
+"why": ""
+},
 {
 "id": "t3_1ygyg5t",
 "title": "Trenton high school basketball team wins season-opener 91-2",
@@ -5880,6 +5942,30 @@
 "author": "",
 "lists": [],
 "snippet": "Proud of our state!",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/teams/7971073-providence-bruins/schedule",
+"title": "Providence Bruins - Schedule - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/teams/7971073-providence-bruins/schedule",
+"t": 1796842126,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs LaSalle \u00b7 Schedule \u00b7 Schedule \u00b7 Home \u00b7 AHL \u00b7 ECHL \u00b7 OHL \u00b7 QMJHL \u00b7 USHL \u00b7 SPHL \u00b7 SHL \u00b7 College \u00b7 CJHL \u00b7 Junior \u00b7 Youth \u00b7 NewsSchedule ...",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/video/16556439-luca-santala-goal-15-2026-sarnia-sting-vs-kitchener-rangers-dec-8",
+"title": "Luca Santala Goal (15) | 2026 Sarnia Sting vs Kitchener Rangers | Dec 8 - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/video/16556439-luca-santala-goal-15-2026-sarnia-sting-vs-kitchener-rangers-dec-8",
+"t": 1796842113,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs LaSalle. Schedule \u00b7 Schedule \u00b7 Home \u00b7 AHL \u00b7 ECHL \u00b7 OHL \u00b7 QMJHL \u00b7 USHL \u00b7 SPHL \u00b7 SHL \u00b7 College \u00b7 CJHL \u00b7 Junior \u00b7 Youth \u00b7 NewsScheduleRankings ...",
 "why": ""
 },
 {
@@ -12744,90 +12830,6 @@
 "author": "",
 "lists": [],
 "snippet": "Property Details Bedroom available in a renovated, rent-stabilized 2-bedroom, 1-bathroom apartment at 2205 3rd Ave 6A in East Harlem. Rent is\u2026",
-"why": ""
-},
-{
-"id": "t3_1yej5c8",
-"title": "Punching on Newark Ave",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yej5c8/punching_on_newark_ave/",
-"t": 1796595436,
-"author": "",
-"lists": [],
-"snippet": "Just watched a pedestrian get punched on Newark Ave right in front of Dagda. Man walked off but clearly was mentally unwell. I called the police\u2026",
-"why": ""
-},
-{
-"id": "t3_1yebw2s",
-"title": "Anyone know why the sculpture near city hall was removed?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yebw2s/anyone_know_why_the_sculpture_near_city_hall_was/",
-"t": 1796595436,
-"author": "",
-"lists": [],
-"snippet": "The Alliance brought in Jakki Godfrey of Boro 6 Art Conservation, a Winterthur/University of Delaware-trained conservator who spent 14 years as an ...",
-"why": ""
-},
-{
-"id": "t3_1yeini5",
-"title": "This is why we can't have nice things",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yeini5/this_is_why_we_cant_have_nice_things/",
-"t": 1796595436,
-"author": "",
-"lists": [],
-"snippet": "Thanks to this group my Christmas decorations are trashed. This kid ripped it off and threw it down the street. There's another one missing.",
-"why": ""
-},
-{
-"id": "t3_1yeje3p",
-"title": "How low is too low for an offer?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yeje3p/how_low_is_too_low_for_an_offer/video/",
-"t": 1796593636,
-"author": "",
-"lists": [],
-"snippet": "Hello! We live in the outer skirts of the bay area of CA and are looking at buying our first home. We found one we like- its in a very rural area ...",
-"why": ""
-},
-{
-"id": "t3_1yejxns",
-"title": "Pre Approved 510K looking in Christchurch",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yejxns/pre_approved_510k_looking_in_christchurch/",
-"t": 1796593636,
-"author": "",
-"lists": [],
-"snippet": "Hi all Im looking to buy in chch upto 510k. Requirements : 2-3 bedroom bit of outdoor space single story no townhouses.",
-"why": ""
-},
-{
-"id": "https://www.foxsports.com/college-football/fenway-bowl-james-madison-dukes-vs-pittsburgh-panthers-dec-26-2026-game-boxscore-44515",
-"title": "James Madison vs. Pittsburgh - Live Score - December 26, 2026 | FOX Sports",
-"sub": "",
-"where": "foxsports.com",
-"url": "https://www.foxsports.com/college-football/fenway-bowl-james-madison-dukes-vs-pittsburgh-panthers-dec-26-2026-game-boxscore-44515",
-"t": 1796593168,
-"author": "",
-"lists": [],
-"snippet": "Live score and updates for James Madison vs. Pittsburgh on December 26, 2026.",
-"why": ""
-},
-{
-"id": "t3_1ydzq75",
-"title": "Should I rent to own my house to my Brother?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ydzq75/should_i_rent_to_own_my_house_to_my_brother/",
-"t": 1796592737,
-"author": "",
-"lists": [],
-"snippet": "3.25% interest rate. Owe $280k on mortgage. current monthly payment is $2100 including insurance and tax. New home in market for: budget $850k.",
 "why": ""
 }
 ],
