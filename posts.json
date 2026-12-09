@@ -1,5 +1,5 @@
 {
-"checked": 1796850548,
+"checked": 1796851446,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1384,7 +1384,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 29
+"count": 30
 },
 {
 "key": "afford",
@@ -1400,7 +1400,7 @@
 },
 {
 "key": "towns",
-"count": 6
+"count": 7
 },
 {
 "key": "coop",
@@ -1416,76 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycn5rb",
-"t": 1796390281,
-"topics": []
-},
-{
-"id": "t3_1ycmibe",
-"t": 1796390281,
-"topics": []
-},
-{
-"id": "t3_1ycfx7a",
-"t": 1796390281,
-"topics": []
-},
-{
-"id": "t3_1yclqpa",
-"t": 1796390284,
-"topics": []
-},
-{
-"id": "t3_1ycacsq",
-"t": 1796390284,
-"topics": []
-},
-{
-"id": "t3_1yce07l",
-"t": 1796390284,
-"topics": []
-},
-{
-"id": "t3_1ybuuqx",
-"t": 1796390284,
-"topics": []
-},
-{
-"id": "t3_1yccvpt",
-"t": 1796390284,
-"topics": []
-},
-{
-"id": "t3_1ycf1ec",
-"t": 1796390284,
-"topics": []
-},
-{
-"id": "t3_1ycd6xe",
-"t": 1796390284,
-"topics": []
-},
-{
-"id": "t3_1ybv5a2",
-"t": 1796390284,
-"topics": []
-},
-{
-"id": "t3_1ycbgba",
-"t": 1796390284,
-"topics": []
-},
-{
-"id": "t3_1ycl7gl",
-"t": 1796390286,
-"topics": []
-},
-{
-"id": "t3_1yc8l37",
-"t": 1796390286,
-"topics": []
-},
 {
 "id": "t3_1yci86x",
 "t": 1796390288,
@@ -5629,9 +5559,275 @@
 "id": "t3_1ygzo4t",
 "t": 1796848705,
 "topics": []
+},
+{
+"id": "t3_1yh0ikw",
+"t": 1796851395,
+"topics": []
+},
+{
+"id": "t3_1ygzs13",
+"t": 1796851395,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yh0fth",
+"t": 1796851395,
+"topics": []
+},
+{
+"id": "t3_1yguw18",
+"t": 1796851400,
+"topics": []
+},
+{
+"id": "t3_1ygzppz",
+"t": 1796851400,
+"topics": []
+},
+{
+"id": "t3_1ygungs",
+"t": 1796851400,
+"topics": []
+},
+{
+"id": "t3_1ygy9ql",
+"t": 1796851402,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1yh0kxp",
+"t": 1796851406,
+"topics": []
+},
+{
+"id": "t3_1ygzw97",
+"t": 1796851406,
+"topics": []
+},
+{
+"id": "t3_1ygzy6w",
+"t": 1796851406,
+"topics": []
+},
+{
+"id": "t3_1yh0rca",
+"t": 1796851406,
+"topics": []
+},
+{
+"id": "t3_1yh07ug",
+"t": 1796851406,
+"topics": []
+},
+{
+"id": "t3_1yh0snb",
+"t": 1796851406,
+"topics": []
+},
+{
+"id": "t3_1yh0ur9",
+"t": 1796851406,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yh0kxp",
+"title": "ISO Short/Longterm Sublet or roommate for 26 yo she/they in Brooklyn ASAP",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh0kxp/iso_shortlongterm_sublet_or_roommate_for_26_yo/",
+"t": 1796851406,
+"author": "",
+"lists": [],
+"snippet": "Hello everyone! I am making this post on behalf of my friend. They are currently in Brooklyn trying to obtain long term housing; however, ...",
+"why": ""
+},
+{
+"id": "t3_1ygzw97",
+"title": "$1450 room available all utilities included. Male only.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygzw97/1450_room_available_all_utilities_included_male/",
+"t": 1796851406,
+"author": "",
+"lists": [],
+"snippet": "Hey guys! Seeking a male roommate to move into a large room with 1 closet, good light from 2 windows, bed and ac unit included.",
+"why": ""
+},
+{
+"id": "t3_1ygzy6w",
+"title": "What's it like living in this part of Park Slope / Windsor Terrace?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygzy6w/whats_it_like_living_in_this_part_of_park_slope/",
+"t": 1796851406,
+"author": "",
+"lists": [],
+"snippet": "Considering moving here from DTBK. Thanks!",
+"why": ""
+},
+{
+"id": "t3_1yh0rca",
+"title": "NYC Apartment Scams",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh0rca/nyc_apartment_scams/",
+"t": 1796851406,
+"author": "",
+"lists": [],
+"snippet": "I've been looking on apartment.com and Zillow while bored at work while apartment hunting and I see this very obvious scam listings where the ...",
+"why": ""
+},
+{
+"id": "t3_1yh07ug",
+"title": "Moving to NYC around March 1 \u2013 Looking for a Roommate / Room in a Dog-Friendly Apartment!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh07ug/moving_to_nyc_around_march_1_looking_for_a/",
+"t": 1796851406,
+"author": "",
+"lists": [],
+"snippet": "I'm particularly interested in Brooklyn, including areas like Park Slope, South Slope, Bushwick, and Bed-Stuy, but open to other NYC neighborhoods for ...",
+"why": ""
+},
+{
+"id": "t3_1yh0snb",
+"title": "Ridgewood 2BR 1BATH (Available for rent, $3,300 /month)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh0snb/ridgewood_2br_1bath_available_for_rent_3300_month/",
+"t": 1796851406,
+"author": "",
+"lists": [],
+"snippet": "Available immediately: Spacious 2-bedroom, 1-bathroom apartment on the first floor of a two-family home on Himrod Street, near Metropolitan ...",
+"why": ""
+},
+{
+"id": "t3_1yh0ur9",
+"title": "Lease Break starting Jan 1 - LES",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh0ur9/lease_break_starting_jan_1_les/",
+"t": 1796851406,
+"author": "",
+"lists": [],
+"snippet": "Studio apartment in the Lower East Side up for grabs starting Jan 1. Quiet apartment, lots of natural light, close to all the best bars &\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygvmt2",
+"title": "Got the keys! SK, 259k 4.7%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvmt2/got_the_keys_sk_259k_47/",
+"t": 1796851404,
+"author": "",
+"lists": [],
+"snippet": "86 votes, 11 comments. 1100 square feet detached bi level split 2 bed 2 bath :)",
+"why": ""
+},
+{
+"id": "t3_1ygzlog",
+"title": "First-time homebuyer looking for advice on a 1927 house.",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygzlog/firsttime_homebuyer_looking_for_advice_on_a_1927/",
+"t": 1796851404,
+"author": "",
+"lists": [],
+"snippet": "Since my initial renovation budget is limited, even thought that seller was nice to accept to give credits and reduce house price after the ...",
+"why": ""
+},
+{
+"id": "t3_1ygy9ql",
+"title": "Living alone vs roommates for my situation?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygy9ql/living_alone_vs_roommates_for_my_situation/",
+"t": 1796851402,
+"author": "",
+"lists": [],
+"snippet": "Is $3,375 max doable for a 1 bed 1 bath? And if so, which neighborhoods? I'm a remote worker in my late 20s so my apartment comfort is super important ...",
+"why": ""
+},
+{
+"id": "t3_1yguw18",
+"title": "Doggie Day Care",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yguw18/doggie_day_care/",
+"t": 1796851400,
+"author": "",
+"lists": [],
+"snippet": "Looking for a day care for my dog. He's a little 8lb yorkie and doesn't love other dogs (wants to just sniff around on his own and will growl if ...",
+"why": ""
+},
+{
+"id": "t3_1ygzppz",
+"title": "2 doorway scammers Downtown in 2 days",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygzppz/2_doorway_scammers_downtown_in_2_days/",
+"t": 1796851400,
+"author": "",
+"lists": [],
+"snippet": "Just wanted to alert any redditors, I live near Grove St. Yesterday and today I was approached at the door by people impersonating both PSEG and\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygungs",
+"title": "Study buddy! Regular weekly meet up? 20s F",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygungs/study_buddy_regular_weekly_meet_up_20s_f/",
+"t": 1796851400,
+"author": "",
+"lists": [],
+"snippet": "Lets lock in together!!! Looking to find someone to hold study sessions and do parallel work. Its nice to be able to have company so studying ...",
+"why": ""
+},
+{
+"id": "t3_1yh0ikw",
+"title": "Car insurance cost raise 4.5 years after incident.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yh0ikw/car_insurance_cost_raise_45_years_after_incident/",
+"t": 1796851395,
+"author": "",
+"lists": [],
+"snippet": "I'm unsure if this is the correct sub for this type of question, but figured I could start here. On June 1st 2022 I was in Asbury Park drivinQg ...",
+"why": ""
+},
+{
+"id": "t3_1ygzs13",
+"title": "New Jersey high school band filmed by MTV reunites 25 years later in Mom's living room ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygzs13/new_jersey_high_school_band_filmed_by_mtv/",
+"t": 1796851395,
+"author": "",
+"lists": [],
+"snippet": "(GALLOWAY, NJ) -- One Pedaled Bike, the New Jersey high school band that was filmed by MTV's Made and played all over New Jersey and at New York ...",
+"why": ""
+},
+{
+"id": "t3_1yh0fth",
+"title": "Question About The Crow's Nest - Hackensack (Recipe)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yh0fth/question_about_the_crows_nest_hackensack_recipe/",
+"t": 1796851395,
+"author": "",
+"lists": [],
+"snippet": "It's one of his most cherished childhood places. He really loved their Roast Beef Sandwich and Au Jus sauce. Is there anyone here that has worked ...",
+"why": ""
+},
 {
 "id": "t3_1yebxg7",
 "title": "Will we lose our deposit?",
@@ -12639,200 +12835,8 @@
 "lists": [],
 "snippet": "We're moving soon, and we are looking for daycare recommendations for a 1-year-old. We're looking broadly around Glen Rock, Ridgewood, Wyckoff, ...",
 "why": ""
-},
-{
-"id": "t3_1yemcog",
-"title": "Platform that is like Yelp for house hunting",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yemcog/platform_that_is_like_yelp_for_house_hunting/",
-"t": 1796600856,
-"author": "",
-"lists": [],
-"snippet": "Hello, I went to go see a house that we found on Zillow, but the pictures and on the site and what we saw in person are two totally different ...",
-"why": ""
-},
-{
-"id": "t3_1yendbl",
-"title": "How do we get out?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yendbl/how_do_we_get_out/video/",
-"t": 1796600856,
-"author": "",
-"lists": [],
-"snippet": "22 votes, 31 comments. Without getting into too much detail, we purchased our first home a few years ago using an FHA loan, near the peak of the\u2026",
-"why": ""
-},
-{
-"id": "t3_1yemzuc",
-"title": "Got the Keys! Southwest PA $138k, 7.25% rate",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yemzuc/got_the_keys_southwest_pa_138k_725_rate/",
-"t": 1796600856,
-"author": "",
-"lists": [],
-"snippet": "88 votes, 14 comments. Finally after the worst process known to man and the shaking the feeling of being played at every step forward. It is over!",
-"why": ""
-},
-{
-"id": "t3_1yen9ah",
-"title": "How is it like owning a dog and cat in nyc?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yen9ah/how_is_it_like_owning_a_dog_and_cat_in_nyc/",
-"t": 1796599950,
-"author": "",
-"lists": [],
-"snippet": "For context, I have a small dog and cat and don't plan on having roommates (other than my partner). If I end up moving, I will be here less than\u2026",
-"why": ""
-},
-{
-"id": "t3_1yemn7g",
-"title": "Went to Super Car Wash in Somerville, would recommend",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yemn7g/went_to_super_car_wash_in_somerville_would/video/",
-"t": 1796599944,
-"author": "",
-"lists": [],
-"snippet": "30 votes, 27 comments. When I paid $45 I wan't expecting a huge amount of detail work. I figured the wheels and the mats would be reasonably ...",
-"why": ""
-},
-{
-"id": "t3_1yem994",
-"title": "The fact there's no pedestrian bridge between Jersey City and lower Manhattan has to be ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yem994/the_fact_theres_no_pedestrian_bridge_between/",
-"t": 1796599944,
-"author": "",
-"lists": [],
-"snippet": "73 votes, 19 comments. Just scoot along the wall through the Lincoln Tunnel like Buddy the Elf and the rest of us.",
-"why": ""
-},
-{
-"id": "t3_1yemwnr",
-"title": "Minecraft Experience Warning",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yemwnr/minecraft_experience_warning/",
-"t": 1796599944,
-"author": "",
-"lists": [],
-"snippet": "A word of warning, dads. I took my two boys (8 and 6) to the Minecraft Experience in East Rutherford, NJ at American Dream.",
-"why": ""
-},
-{
-"id": "t3_1yemaj5",
-"title": "Looking for Lease Takeover",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yemaj5/looking_for_lease_takeover/",
-"t": 1796599052,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm looking for a lease takeover in The Max (606 w 57th). Either a studio or with roommates is fine, but looking for a quiet and clean place ...",
-"why": ""
-},
-{
-"id": "t3_1yemph3",
-"title": "[ROOM AVAILABLE] Roosevelt Island 3BR/1.5BA \u2013 $1600/mo + utils \u2013 Priv. Room, Move-in ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yemph3/room_available_roosevelt_island_3br15ba_1600mo/",
-"t": 1796599052,
-"author": "",
-"lists": [],
-"snippet": "Hey Reddit! My name is Ryan, and my roommate Shun and I are looking for a third roommate for our 3-bed, 1.5-bath apartment on Roosevelt Island.",
-"why": ""
-},
-{
-"id": "t3_1yejh7g",
-"title": "3 Bed, 3 Bath in the Financial District",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yejh7g/3_bed_3_bath_in_the_financial_district/",
-"t": 1796599052,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone, Here is a lease takeover in FiDi. It is $9595 gross and $7539 net effective (1.5 months free on the remaining 7 months)\u2026",
-"why": ""
-},
-{
-"id": "t3_1yejymb",
-"title": "Lease takeover: Spacious 2BR/1BA in Harlem, steps from Central Park | beginning Dec 31st",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yejymb/lease_takeover_spacious_2br1ba_in_harlem_steps/",
-"t": 1796599052,
-"author": "",
-"lists": [],
-"snippet": "We are looking for someone to take over our spacious 2 BR apartment on the corner of Central Park. We are moving out due to life changes (baby on ...",
-"why": ""
-},
-{
-"id": "t3_1yellxg",
-"title": "The fact there's no pedestrian bridge between Jersey City and lower Manhattan has to be ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yellxg/the_fact_theres_no_pedestrian_bridge_between/",
-"t": 1796599045,
-"author": "",
-"lists": [],
-"snippet": "I would support something like the Greenwich Foot Tunnel in London - would take pressure off the PATH. The problem is no one would pay for it and it'd ...",
-"why": ""
-},
-{
-"id": "t3_1yekuwa",
-"title": "Bought my own place 110k dollars Norway, Arendal",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yekuwa/bought_my_own_place_110k_dollars_norway_arendal/",
-"t": 1796597243,
-"author": "",
-"lists": [],
-"snippet": "300 votes, 42 comments. Im no longer renting as I got a government loan to purchase my first apartment its about 60m2 costs me about 1000 dollars ...",
-"why": ""
-},
-{
-"id": "t3_1yel9a5",
-"title": "When is the best time to schedule home inspection for a house you are purchasing?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yel9a5/when_is_the_best_time_to_schedule_home_inspection/",
-"t": 1796597243,
-"author": "",
-"lists": [],
-"snippet": "Ha! I had to get an inspection about 3 days after an historic blizzard. I didn't even know I had a patio in the back yard. Ended up being a faulty ...",
-"why": ""
-},
-{
-"id": "https://x.com/StephenIgoe/status/2129697923047071813",
-"title": "Stephen Igoe on X: \"There are four P4 vs G6 Bowl Matchups. ECU vs South Carolina ...",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/StephenIgoe/status/2129697923047071813",
-"t": 1796596343,
-"author": "",
-"lists": [],
-"snippet": "ECU vs South Carolina (Birmingham) Oregon State vs Stanford (Poinsettia) James Madison vs Pittsburgh (Fenway) Army vs Virginia Tech (Military) ...",
-"why": ""
-},
-{
-"id": "t3_1yehbb8",
-"title": "Bedroom Available in East Harlem (Lease Transfer; Lease ends 07/31/2027)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yehbb8/bedroom_available_in_east_harlem_lease_transfer/",
-"t": 1796595443,
-"author": "",
-"lists": [],
-"snippet": "Property Details Bedroom available in a renovated, rent-stabilized 2-bedroom, 1-bathroom apartment at 2205 3rd Ave 6A in East Harlem. Rent is\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 156
 }
