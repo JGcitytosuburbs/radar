@@ -1,5 +1,5 @@
 {
-"checked": 1796799895,
+"checked": 1796800796,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1446,16 +1446,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yc4ral",
-"t": 1796334633,
-"topics": []
-},
-{
-"id": "t3_1yc4qhl",
-"t": 1796334633,
-"topics": []
-},
 {
 "id": "t3_1ybvnu7",
 "t": 1796323892,
@@ -5639,9 +5629,43 @@
 "id": "t3_1ygbelg",
 "t": 1796794425,
 "topics": []
+},
+{
+"id": "t3_1yge9dt",
+"t": 1796800748,
+"topics": []
+},
+{
+"id": "t3_1yggkhl",
+"t": 1796800748,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yge9dt",
+"title": "Apartment buildings where life quality is good?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yge9dt/apartment_buildings_where_life_quality_is_good/",
+"t": 1796800748,
+"author": "",
+"lists": [],
+"snippet": "Feels like most posts are about complaints. What building do u /did u live in that was genuinely enjoyable or at least decent?",
+"why": ""
+},
+{
+"id": "t3_1yggkhl",
+"title": "Accident on Coles street",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yggkhl/accident_on_coles_street/",
+"t": 1796800748,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know what just happened between 7th and 6th on Coles? We heard screams of terror and then cops and an ambulance. It might involve the\u2026",
+"why": ""
+},
 {
 "id": "t3_1ydxh3f",
 "title": "How to deal with the heat!!??",
@@ -12817,32 +12841,8 @@
 "lists": [],
 "snippet": "There are plenty of towns in the Midwest with a Starbucks every few blocks with houses this price. Cedar Rapids, Iowa is the place to start for ...",
 "why": ""
-},
-{
-"id": "t3_1ydyxdq",
-"title": "Indiana, 225K, 6.875",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ydyxdq/indiana_225k_6875/",
-"t": 1796543922,
-"author": "",
-"lists": [],
-"snippet": "114 votes, 13 comments. Not big on pizza (lactose intolerant) so we got subway Today is our first night over at the house It feels weird But I've\u2026",
-"why": ""
-},
-{
-"id": "https://betql.co/ncaab/game-predictions/james-madison-vs-longwood-12-06-2026",
-"title": "James Madison Vs Longwood Prediction 12/06/2026 | BetQL",
-"sub": "",
-"where": "betql.co",
-"url": "https://betql.co/ncaab/game-predictions/james-madison-vs-longwood-12-06-2026",
-"t": 1796542558,
-"author": "",
-"lists": [],
-"snippet": "See who our recommended best bet is for Longwood vs. James Madison. Read our Longwood vs. James Madison prediction and find out which side the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 138
+"checked_today": 140
 }
