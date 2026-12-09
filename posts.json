@@ -1,5 +1,5 @@
 {
-"checked": 1796844218,
+"checked": 1796845126,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1388,15 +1388,15 @@
 },
 {
 "key": "afford",
-"count": 26
-},
-{
-"key": "commute",
-"count": 19
+"count": 27
 },
 {
 "key": "family",
 "count": 19
+},
+{
+"key": "commute",
+"count": 18
 },
 {
 "key": "towns",
@@ -1416,23 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yc8v9x",
-"t": 1796372625,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ycgl2r",
-"t": 1796372627,
-"topics": []
-},
-{
-"id": "t3_1ycfi09",
-"t": 1796372627,
-"topics": []
-},
 {
 "id": "t3_1ycdqmh",
 "t": 1796372631,
@@ -5625,9 +5608,62 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ygesfq",
+"t": 1796845077,
+"topics": []
+},
+{
+"id": "t3_1ygep1w",
+"t": 1796845083,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ygwie0",
+"t": 1796845083,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygep1w",
+"title": "Astoria",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygep1w/astoria/",
+"t": 1796845083,
+"author": "",
+"lists": [],
+"snippet": "I heard that Astoria is majority LGBTQ? Is that true? I'm a straight guy that wanted to move there for its 'affordable' rents (compared to ...",
+"why": ""
+},
+{
+"id": "t3_1ygwie0",
+"title": "Entertaining a move to NYC in my early 30s",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygwie0/entertaining_a_move_to_nyc_in_my_early_30s/",
+"t": 1796845083,
+"author": "",
+"lists": [],
+"snippet": "I'm originally from Toronto and currently live in Atlanta, working in corporate finance/accounting. I'm considering an internal transfer to my\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygesfq",
+"title": "Stage and theater events this week in New Jersey from December 8-14, 2026",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygesfq/stage_and_theater_events_this_week_in_new_jersey/",
+"t": 1796845077,
+"author": "",
+"lists": [],
+"snippet": "Here is a look at upcoming events taking place from December 8-14, 2026 along with our featured listings. New Jersey Stage offers previews of ...",
+"why": ""
+},
 {
 "id": "t3_1ygwlio",
 "title": "Buying home in 4-5 years. Where to invest / put savings?",
@@ -5758,6 +5794,18 @@
 "author": "",
 "lists": [],
 "snippet": "Good morning, everyone! My family and I are in a bit of a unique situation. My wife has a physical disability, and has been advised by her ...",
+"why": ""
+},
+{
+"id": "https://www.sports-reference.com/cbb/boxscores/2026-12-08-19-liberty_w.html",
+"title": "James Madison vs. Liberty Box Score (Women), December 8, 2026 | College Basketball at ...",
+"sub": "",
+"where": "sports-reference.com",
+"url": "https://www.sports-reference.com/cbb/boxscores/2026-12-08-19-liberty_w.html",
+"t": 1796840924,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Liberty Box Score (Women), December 8, 2026.",
 "why": ""
 },
 {
@@ -12779,56 +12827,8 @@
 "lists": [],
 "snippet": "... Westfield vs Kingsley-Pierson \u2013 December 7, 2026. Akron-Westfield. 0-2. Upcoming. Dec 7. Kingsley-Pierson. 1-0. Kingsley-Pierson. Akron ...",
 "why": ""
-},
-{
-"id": "t3_1yehtbn",
-"title": "Fixed it",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yehtbn/fixed_it/",
-"t": 1796591827,
-"author": "",
-"lists": [],
-"snippet": "Calling this part of Brooklyn as gentrified but not mentioning that in JC is wild tbh.",
-"why": ""
-},
-{
-"id": "t3_1yeexpd",
-"title": "anyone hiring around newport?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yeexpd/anyone_hiring_around_newport/",
-"t": 1796591827,
-"author": "",
-"lists": [],
-"snippet": "hii, i just moved to jc. i'm a 25F on a career break (attending grad school next year) and i live in newport. i've worked in corporate tech (EV\u2026",
-"why": ""
-},
-{
-"id": "t3_1yegd12",
-"title": "Another week of strange personnel headlines in City Hall. Does the city council have interest ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yegd12/another_week_of_strange_personnel_headlines_in/",
-"t": 1796591827,
-"author": "",
-"lists": [],
-"snippet": "Purely in regard to staffing churn and media leaks, the Solomon admin reminds me of the first Trump admin in 2017 and 2018. They both brought in a ...",
-"why": ""
-},
-{
-"id": "t3_1yefypr",
-"title": "r/jerseycity on Reddit: Urge Governor Sherrell to reject New Jersey Senate Bill S4497 which ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yefypr/urge_governor_sherrell_to_reject_new_jersey/",
-"t": 1796591827,
-"author": "",
-"lists": [],
-"snippet": "There should absolutely be these basic safety checks as well as a check for modified emissions/exhaust systems.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 135
 }
