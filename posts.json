@@ -1,5 +1,5 @@
 {
-"checked": 1796792608,
+"checked": 1796793550,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1414,7 +1414,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 26
+"count": 27
 },
 {
 "key": "afford",
@@ -1429,12 +1429,12 @@
 "count": 15
 },
 {
-"key": "coop",
+"key": "towns",
 "count": 6
 },
 {
-"key": "towns",
-"count": 6
+"key": "coop",
+"count": 5
 },
 {
 "key": "selling",
@@ -1446,18 +1446,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yc3mmr",
-"t": 1796334622,
-"topics": [
-"coop"
-]
-},
-{
-"id": "t3_1ybynw3",
-"t": 1796334626,
-"topics": []
-},
 {
 "id": "t3_1yc4pse",
 "t": 1796334626,
@@ -5641,9 +5629,45 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/balanced-effort-lifts-no-11-westfield-boys-ice-hockey-to-win-over-rival.html",
+"t": 1796792888,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam7bc33e51d8",
+"t": 1796784936,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/balanced-effort-lifts-no-11-westfield-boys-ice-hockey-to-win-over-rival.html",
+"title": "Balanced effort lifts No. 11 Westfield boys ice hockey to win over rival - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/balanced-effort-lifts-no-11-westfield-boys-ice-hockey-to-win-over-rival.html",
+"t": 1796792888,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 09, 2026, 12:00 a.m.. Boys Hockey: Westfield vs Governor Livingston-New Providence on January 14, 2026 Chris Smok (37) of Westfield ...",
+"why": ""
+},
+{
+"id": "https://bangthebook.com/james-madison-dukes-vs-north-carolina-a-t-aggies-prediction-2026-12-09/",
+"title": "James Madison vs North Carolina A&T Basketball Prediction \u2013 Dec 9 - Bang The Book",
+"sub": "",
+"where": "bangthebook.com",
+"url": "https://bangthebook.com/james-madison-dukes-vs-north-carolina-a-t-aggies-prediction-2026-12-09/",
+"t": 1796792758,
+"author": "",
+"lists": [],
+"snippet": "James Madison visits North Carolina A&T in Greensboro. See how the Dukes' scoring and the Aggies' recent defensive results shape the pick.",
+"why": ""
+},
 {
 "id": "t3_1ygarj5",
 "title": "laundromat",
@@ -5810,6 +5834,18 @@
 "author": "",
 "lists": [],
 "snippet": "Montclair vs SPP - Boys Junior Varsity Basketball 12/09/2026 | Watch Live & On Demand. Saint Peter's Prep vs. Montclair High School. Dec 9, 2026 | 1 ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam7bc33e51d8",
+"title": "Montclair vs SPP - Boys Varsity Basketball 12/09/2026 | Live & On Demand - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam7bc33e51d8",
+"t": 1796784936,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs SPP - Boys Varsity Basketball 12/09/2026 | Watch Live & On Demand. Saint Peter's Prep vs. Montclair High School. Dec 9, 2026 | 3:00 PM ...",
 "why": ""
 },
 {
@@ -12807,44 +12843,8 @@
 "lists": [],
 "snippet": "A little about me, I'm a recent fine art graduate and currently live in Brooklyn. I just turned 27 (F) and work as a photographer for a luxury jewelry ...",
 "why": ""
-},
-{
-"id": "t3_1ydxh3f",
-"title": "How to deal with the heat!!??",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ydxh3f/how_to_deal_with_the_heat/video/",
-"t": 1796540315,
-"author": "",
-"lists": [],
-"snippet": "63 votes, 113 comments. I can't take it! It's so bad. I'm dying. I can only crack my windows because I have a cat and I'm on a high floor.",
-"why": ""
-},
-{
-"id": "t3_1ye1v91",
-"title": "Anyone live in StuyTown? How is it",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ye1v91/anyone_live_in_stuytown_how_is_it/",
-"t": 1796540315,
-"author": "",
-"lists": [],
-"snippet": "The area looks nice but I'm curious about the safety and accessibility. Upvote 1. Downvote 2 Go to comments. Share. Comments Section.",
-"why": ""
-},
-{
-"id": "t3_1ydytrd",
-"title": "Packages keep getting stolen. Landlord does not seem to care (and other grievances)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ydytrd/packages_keep_getting_stolen_landlord_does_not/",
-"t": 1796540315,
-"author": "",
-"lists": [],
-"snippet": "I'm mostly just looking for advice. I had someone CUT into one of my packages in the lobby last week and remove the contents. Luckily it was just\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 144
 }
