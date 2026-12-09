@@ -1,5 +1,5 @@
 {
-"checked": 1796843319,
+"checked": 1796844218,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1384,7 +1384,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 27
+"count": 28
 },
 {
 "key": "afford",
@@ -1416,11 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycfzsv",
-"t": 1796372625,
-"topics": []
-},
 {
 "id": "t3_1yc8v9x",
 "t": 1796372625,
@@ -5623,9 +5618,64 @@
 "id": "t3_1ygwx49",
 "t": 1796843277,
 "topics": []
+},
+{
+"id": "t3_1ygxlvc",
+"t": 1796844172,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ygwlio",
+"title": "Buying home in 4-5 years. Where to invest / put savings?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygwlio/buying_home_in_45_years_where_to_invest_put/",
+"t": 1796844176,
+"author": "",
+"lists": [],
+"snippet": "Hi all, As the title says, I hope / plan to buy a house with my girlfriend in 4-5 years. I am wondering if we should be putting out money in a ...",
+"why": ""
+},
+{
+"id": "t3_1ygwhmv",
+"title": "Switching Lenders after being in contract. I'm so stressed.",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygwhmv/switching_lenders_after_being_in_contract_im_so/",
+"t": 1796844176,
+"author": "",
+"lists": [],
+"snippet": "My current lender has already issued a mortgage commitment, and I'm at 7.25%. We're still waiting on title clearance and the survey, ...",
+"why": ""
+},
+{
+"id": "t3_1ygvqq9",
+"title": "Got the keys Budapest, Hungary 175k, fix 2,9%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvqq9/got_the_keys_budapest_hungary_175k_fix_29/",
+"t": 1796844176,
+"author": "",
+"lists": [],
+"snippet": "160 votes, 37 comments. It was expensive, but at least its in my favorite VI. district! Very central but very quiet street, in a beautiful ...",
+"why": ""
+},
+{
+"id": "t3_1ygxlvc",
+"title": "People tend to go to NYC less the older they are",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygxlvc/people_tend_to_go_to_nyc_less_the_older_they_are/",
+"t": 1796844172,
+"author": "",
+"lists": [],
+"snippet": "This is something I'm noticing. I did high school and college in JC, I'd be in NY all the time. But now in my 30s, I'm in NY but not as often til\u2026",
+"why": ""
+},
 {
 "id": "t3_1ygwx49",
 "title": "How has the rental market caused you to compromise to something you normally wouldn't. I'll go first",
@@ -12777,56 +12827,8 @@
 "lists": [],
 "snippet": "There should absolutely be these basic safety checks as well as a check for modified emissions/exhaust systems.",
 "why": ""
-},
-{
-"id": "t3_1yeikpm",
-"title": "Buying near a light industrial zone?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yeikpm/buying_near_a_light_industrial_zone/",
-"t": 1796590025,
-"author": "",
-"lists": [],
-"snippet": "Hi all. I recently found a house that checks most of the boxes. It's on three acres, a brand new build, and is well insulated and has\u2026",
-"why": ""
-},
-{
-"id": "t3_1yei2oq",
-"title": "Newark Airport Airtrain",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yei2oq/newark_airport_airtrain/",
-"t": 1796589114,
-"author": "",
-"lists": [],
-"snippet": "Currently the Airtrain cars are stuck between Terminals A & B. Grab a shuttle if possible.",
-"why": ""
-},
-{
-"id": "t3_1yeilg9",
-"title": "Books rec",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yeilg9/books_rec/",
-"t": 1796589114,
-"author": "",
-"lists": [],
-"snippet": "I just noticed a trend in the books I'm reading currently, and just went f it, we're touring the states through books.",
-"why": ""
-},
-{
-"id": "t3_1yeiode",
-"title": "Classic Holiday Film Trivia at Bergen Hall in Jersey City!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yeiode/classic_holiday_film_trivia_at_bergen_hall_in/",
-"t": 1796589114,
-"author": "",
-"lists": [],
-"snippet": "This month our trivia theme is Classic Holiday Films! Questions will span decades of classic festive film history. Home Alone, A Christmas Story\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 140
+"checked_today": 141
 }
