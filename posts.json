@@ -1,5 +1,5 @@
 {
-"checked": 1796854161,
+"checked": 1796855060,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1392,7 +1392,7 @@
 },
 {
 "key": "commute",
-"count": 19
+"count": 20
 },
 {
 "key": "family",
@@ -1416,31 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yci86x",
-"t": 1796390288,
-"topics": []
-},
-{
-"id": "https://x.com/NJ_Sports/status/2128619636966977836",
-"t": 1796359363,
-"topics": []
-},
-{
-"id": "t3_1yca9c4",
-"t": 1796390322,
-"topics": []
-},
-{
-"id": "t3_1ycfxze",
-"t": 1796390322,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-oratory-prep-summit/12-10-2026/?c=3c3d83cd-d17f-4158-8392-3e2884a43676",
-"t": 1796378916,
-"topics": []
-},
 {
 "id": "https://www.nfhsnetwork.com/schools/ridgewood-high-school-ridgewood-nj/football/video/on-demand?gender=boys&level=varsity",
 "t": 1796378180,
@@ -5633,9 +5608,120 @@
 "id": "t3_1yh0ur9",
 "t": 1796851406,
 "topics": []
+},
+{
+"id": "t3_1yh15tb",
+"t": 1796855009,
+"topics": []
+},
+{
+"id": "t3_1yh0zo1",
+"t": 1796855009,
+"topics": []
+},
+{
+"id": "t3_1yh1sep",
+"t": 1796855011,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ygyny2",
+"t": 1796855011,
+"topics": []
+},
+{
+"id": "t3_1yh1dhj",
+"t": 1796855013,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yh0zz7",
+"title": "Should I buy a BMR (Below-the-market-price) house?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh0zz7/should_i_buy_a_bmr_belowthemarketprice_house/",
+"t": 1796855017,
+"author": "",
+"lists": [],
+"snippet": "I'm a new grad, I barely have money to cover the down payment but get paid enough to live + pay the monthly HOA+other payments. It's a BMR house\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh0jjm",
+"title": "Fed raises interest rates by quarter percentage point, projects at least two more hikes next year",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh0jjm/fed_raises_interest_rates_by_quarter_percentage/",
+"t": 1796855017,
+"author": "",
+"lists": [],
+"snippet": "I've accepted I'm just renting until I'm probably in my 40s, which I'm fine with. I have a landlord who hasn't raised rent in 4 years, ...",
+"why": ""
+},
+{
+"id": "t3_1yh1dhj",
+"title": "hey JC dog owners, any group dog training classes you'd recommend around downtown?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh1dhj/hey_jc_dog_owners_any_group_dog_training_classes/",
+"t": 1796855013,
+"author": "",
+"lists": [],
+"snippet": "my dog is reactive and we've been working online with a trainer and following the woofz program for 3 months. our trainer has now given us the ...",
+"why": ""
+},
+{
+"id": "t3_1yh1sep",
+"title": "10th and Willow",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yh1sep/10th_and_willow/",
+"t": 1796855011,
+"author": "",
+"lists": [],
+"snippet": "Is there any update on the water main break I can't seem to find anything nervous for the commute home.",
+"why": ""
+},
+{
+"id": "t3_1ygyny2",
+"title": "Looking for my twin - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ygyny2/looking_for_my_twin/",
+"t": 1796855011,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for my soulmate. I'm from Mexico. We seem to be the same age.",
+"why": ""
+},
+{
+"id": "t3_1yh15tb",
+"title": "What are some of your favorite songs about New Jersey?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yh15tb/what_are_some_of_your_favorite_songs_about_new/",
+"t": 1796855009,
+"author": "",
+"lists": [],
+"snippet": "New Jersey Falls Into the Ocean - Senses Fail. Night Falls on Hoboken - Yo La Tengo. The Legend of the Jersey Devil - Loop After Dark.",
+"why": ""
+},
+{
+"id": "t3_1yh0zo1",
+"title": "Date night specials recommendations?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yh0zo1/date_night_specials_recommendations/",
+"t": 1796855009,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have any recommendations for date night for this Friday. We want to eat a good steak since it's been awhile.",
+"why": ""
+},
 {
 "id": "https://www.flohockey.tv/video/16554150-replay-assumption-vs-aic-dec-8-7-pm",
 "title": "Replay: Assumption vs AIC | Dec 8 @ 7 PM - FloHockey",
@@ -8117,7 +8203,7 @@
 "t": 1796769051,
 "author": "",
 "lists": [],
-"snippet": "Hey everyone! I'm looking for a guy to take over my lease starting in March 2027. The lease runs through September 1, 2027, with the possibility ...",
+"snippet": "Comments Section ; Moving to Hoboken Looking for Daycare. 3. 17 ; Hoboken council gives initial OK for $161.2M budget with 11.5% tax increase \u00b7 35. 38 ...",
 "why": ""
 },
 {
@@ -10861,11 +10947,11 @@
 "title": "Looking for honest feedback on an offer",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfed81/looking_for_honest_feedback_on_an_offer/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfed81/looking_for_honest_feedback_on_an_offer/video/",
 "t": 1796681337,
 "author": "",
 "lists": [],
-"snippet": "We have fallen in love with a house that's been on the market for 4 months and has not gone under contract in that time. It's currently listed at\u2026",
+"snippet": "UPDATE--- We are offering 480000 plus they pay 3600 towards closing costs (3600 towards closing costs were already part of the original 499,00\u2026",
 "why": ""
 },
 {
@@ -12751,92 +12837,8 @@
 "lists": [],
 "snippet": "I'm looking for someone to take over my sublet in January ideally starting the 1st. The lease officially starts the 15th but you would be ...",
 "why": ""
-},
-{
-"id": "t3_1yentk4",
-"title": "We're Endless Storage, a ship-to-storage service, and wanted to introduce ourselves",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yentk4/were_endless_storage_a_shiptostorage_service_and/",
-"t": 1796603559,
-"author": "",
-"lists": [],
-"snippet": "We help people store their things by shipping boxes to us, instead of renting a regular storage unit. That tends to be useful in Jersey City if you've ...",
-"why": ""
-},
-{
-"id": "t3_1yenxvd",
-"title": "Anyone know where to get struffoli?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yenxvd/anyone_know_where_to_get_struffoli/",
-"t": 1796603559,
-"author": "",
-"lists": [],
-"snippet": "Always had them homemade growing up but can't make them myself.",
-"why": ""
-},
-{
-"id": "t3_1yener4",
-"title": "Shoutout to the kind couple on last night's 11:14 PM NJ Transit train to Trenton",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yener4/shoutout_to_the_kind_couple_on_last_nights_1114/",
-"t": 1796603554,
-"author": "",
-"lists": [],
-"snippet": "187 votes, 11 comments. Last night, my parents and I boarded the 11:14 PM train from NYC Penn Station to Trenton. It was packed, and my parents ...",
-"why": ""
-},
-{
-"id": "t3_1yeo3ge",
-"title": "looking for retro game stores / secondhand games stores in central new jersey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yeo3ge/looking_for_retro_game_stores_secondhand_games/",
-"t": 1796603554,
-"author": "",
-"lists": [],
-"snippet": "i'm looking for stores around central nj - i know about retro classics in somerville which is a fantastic store, but they have more of a focus on\u2026",
-"why": ""
-},
-{
-"id": "t3_1yem5ej",
-"title": "28 f into self improvement and workout classes looking for girls to do fun girly hang outs and ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yem5ej/28_f_into_self_improvement_and_workout_classes/",
-"t": 1796603554,
-"author": "",
-"lists": [],
-"snippet": "I'm also super easy to talk to love music conspiracy theories culture of all kinds I speak several languages so love to learn about everything.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/girls-wrestling/games/7014145-montclair-vs-tba",
-"title": "Montclair vs TBA Girls Wrestling - Dec 30, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/girls-wrestling/games/7014145-montclair-vs-tba",
-"t": 1796603144,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Montclair vs TBA California game on Dec 30, 2026.",
-"why": ""
-},
-{
-"id": "https://bigsouthsports.com/boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2F3yUPQbYWGYiPYxqFvID5M%2B2x3vZ93bcrVDpj5%2FTryFEpuTcJUg3I2OurD1RGbvvEddWeXNmIrVy%2BM99ULD%2BKbJ%2BZTSWjsf%2FGoh1EBs750C%2BrXi4%3D&path=mbball",
-"title": "James Madison vs Longwood - Men's Basketball - 12/6/2026 - Box Score",
-"sub": "",
-"where": "bigsouthsports.com",
-"url": "https://bigsouthsports.com/boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2F3yUPQbYWGYiPYxqFvID5M%2B2x3vZ93bcrVDpj5%2FTryFEpuTcJUg3I2OurD1RGbvvEddWeXNmIrVy%2BM99ULD%2BKbJ%2BZTSWjsf%2FGoh1EBs750C%2BrXi4%3D&path=mbball",
-"t": 1796601047,
-"author": "",
-"lists": [],
-"snippet": "The official Men's Basketball box score of James Madison vs Longwood on 12/6/2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 151
+"checked_today": 155
 }
