@@ -1,5 +1,5 @@
 {
-"checked": 1796825261,
+"checked": 1796826160,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1403,16 +1403,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycag92",
-"t": 1796356648,
-"topics": []
-},
-{
-"id": "t3_1ycamhz",
-"t": 1796356648,
-"topics": []
-},
 {
 "id": "t3_1yc9lav",
 "t": 1796356648,
@@ -5598,9 +5588,43 @@
 "id": "t3_1ygnrn2",
 "t": 1796818898,
 "topics": []
+},
+{
+"id": "t3_1ygmoxl",
+"t": 1796826114,
+"topics": []
+},
+{
+"id": "t3_1ygklef",
+"t": 1796826114,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygmoxl",
+"title": "A special thank you to Jersey City One of the communities that helped shape YourScene.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygmoxl/a_special_thank_you_to_jersey_city_one_of_the/",
+"t": 1796826114,
+"author": "",
+"lists": [],
+"snippet": "Thank you, JC! And just to be clear, we're not going anywhere! The weekly roundups are here to stay, and we're looking forward to helping even ...",
+"why": ""
+},
+{
+"id": "t3_1ygklef",
+"title": "Overnight Water Main Work on Newark Ave",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygklef/overnight_water_main_work_on_newark_ave/",
+"t": 1796826114,
+"author": "",
+"lists": [],
+"snippet": "However beneficial these repairs will be to the community. I think it is frustrating when construction caused noise levels reach constant 50 decibels ...",
+"why": ""
+},
 {
 "id": "t3_1ygnrn2",
 "title": "Mouse/Rodent Sounds in High Rise Apartment- What to do?",
@@ -12776,32 +12800,8 @@
 "lists": [],
 "snippet": "James Madison vs Longwood prediction: our model has James Madison to win. Top pick: Over 158.5 Total Points at -110. Free from Bet Better.",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlta904c7dd9c",
-"title": "Team Highlights: Varsity Girls Basketball Madison High School vs. James W Robinson High School",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlta904c7dd9c",
-"t": 1796549293,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. Robinson. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 5, 2026 | 10:00 AM PST | Fairfax, VA. Explore More. Warhawks Basketball Madison ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt7bb0dcfa35",
-"title": "Team Highlights: Varsity Girls Basketball Madison High School vs. C G Woodson ... - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlt7bb0dcfa35",
-"t": 1796549293,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. C.G. Woodson. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 5, 2026 | 11:45 AM PST | Fairfax, VA. Explore More. Warhawks Basketball ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 128
+"checked_today": 130
 }
