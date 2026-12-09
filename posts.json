@@ -1,8 +1,22 @@
 {
-"checked": 1796836997,
+"checked": 1796837901,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ygpvq3",
+"title": "3 bed Apartment buildings with elevator?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygpvq3/3_bed_apartment_buildings_with_elevator/",
+"t": 1796837856,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi everyone! During our search, we found Parker Towers in Forest Hills area which seem to be in a good location for transport and family vibes.",
+"why": ""
+},
 {
 "id": "t3_1ygob3u",
 "title": "Looking for a place or accommodation to stay",
@@ -1370,7 +1384,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 26
+"count": 27
 },
 {
 "key": "schools",
@@ -1402,36 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yca9fe",
-"t": 1796356655,
-"topics": []
-},
-{
-"id": "t3_1yc66py",
-"t": 1796356655,
-"topics": []
-},
-{
-"id": "t3_1ycbe10",
-"t": 1796356660,
-"topics": []
-},
-{
-"id": "t3_1ycc1ez",
-"t": 1796356660,
-"topics": []
-},
-{
-"id": "t3_1yc8yxy",
-"t": 1796356660,
-"topics": []
-},
-{
-"id": "t3_1ycc45t",
-"t": 1796356660,
-"topics": []
-},
 {
 "id": "t3_1yc86cd",
 "t": 1796356660,
@@ -5609,9 +5593,113 @@
 "id": "t3_1ygsmaf",
 "t": 1796836950,
 "topics": []
+},
+{
+"id": "t3_1ygimjc",
+"t": 1796837856,
+"topics": []
+},
+{
+"id": "t3_1yghipb",
+"t": 1796837856,
+"topics": []
+},
+{
+"id": "t3_1ygpvq3",
+"t": 1796837856,
+"topics": []
+},
+{
+"id": "t3_1ygs8ca",
+"t": 1796837856,
+"topics": []
+},
+{
+"id": "t3_1ygtqwz",
+"t": 1796837861,
+"topics": []
+},
+{
+"id": "t3_1ygunak",
+"t": 1796837861,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ygtqwz",
+"title": "Looking for sublease starting Jan",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygtqwz/looking_for_sublease_starting_jan/",
+"t": 1796837861,
+"author": "",
+"lists": [],
+"snippet": "My sublease ends soon and I'm looking for one starting in January. \u2022 Ideal Duration: Jan to August 2027, but open to a year long lease if necessary.",
+"why": ""
+},
+{
+"id": "t3_1ygunak",
+"title": "Looking for roommates in EV / LES",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygunak/looking_for_roommates_in_ev_les/",
+"t": 1796837861,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm looking for a roommate in EV / LES. My budget is $2500-$3000 / month. Looking so sign a lease / move in early January as I am\u2026",
+"why": ""
+},
+{
+"id": "t3_1yedvgr",
+"title": "Finding a realtor willing to help first time buyers?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yedvgr/finding_a_realtor_willing_to_help_first_time/video/",
+"t": 1796837858,
+"author": "",
+"lists": [],
+"snippet": "21 votes, 81 comments. I'm trying to buy my first home (looking since September), but I'm running into a situation with realtors, ...",
+"why": ""
+},
+{
+"id": "t3_1ygimjc",
+"title": "Moving to NY at 18/Escaping Abuse",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygimjc/moving_to_ny_at_18escaping_abuse/",
+"t": 1796837856,
+"author": "",
+"lists": [],
+"snippet": "So basically... I need advice from real people, and I'm in quite the dilemma. I'll be graduating college at 17, a few months before my 18th ...",
+"why": ""
+},
+{
+"id": "t3_1yghipb",
+"title": "Immigrant in Florida wanting to move to NYC. Looking for help with housing and a job!",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yghipb/immigrant_in_florida_wanting_to_move_to_nyc/",
+"t": 1796837856,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone, I'm an immigrant currently living in Florida, and I'm looking to move to NYC for a better future. The political situation in ...",
+"why": ""
+},
+{
+"id": "t3_1ygs8ca",
+"title": "What is the temperature in NYC like through the year?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygs8ca/what_is_the_temperature_in_nyc_like_through_the/",
+"t": 1796837856,
+"author": "",
+"lists": [],
+"snippet": "I'm from New England and have been considering moving to NYC after college. One of my biggest concerns is the weather, as I really enjoy warm ...",
+"why": ""
+},
 {
 "id": "t3_1ygu6tl",
 "title": "Wife and I struggling to find a home. Feel bad for our realtor",
@@ -6390,6 +6478,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs North Carolina A&T Stats & Insights - Dec 9. Skip to main content. UP NEXT. All sports. NCAAB. 8:00 AM, Dec 09. UMass ...",
+"why": ""
+},
+{
+"id": "https://masshshockey.com/games/55557",
+"title": "Westfield vs Pittsfield 3-7, Mar 6, 1976 - Mass High School Hockey",
+"sub": "",
+"where": "masshshockey.com",
+"url": "https://masshshockey.com/games/55557",
+"t": 1796797130,
+"author": "",
+"lists": [],
+"snippet": "Boys high school hockey, 1975-76 season, at Eastern States Coliseum.",
 "why": ""
 },
 {
@@ -12727,92 +12827,8 @@
 "lists": [],
 "snippet": "https://www.reddit.com/r/jerseycity/comments/1yc6b00/how_jersey_city_is_slowly_becoming_americas_next/",
 "why": ""
-},
-{
-"id": "t3_1yefoh1",
-"title": "Any good spots to dance on a Sunday in our beautiful battered rectangle of a State?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yefoh1/any_good_spots_to_dance_on_a_sunday_in_our/",
-"t": 1796581896,
-"author": "",
-"lists": [],
-"snippet": "I'm looking to shake a leg today. Where are people dancing?",
-"why": ""
-},
-{
-"id": "t3_1yefxlg",
-"title": "Urge Governor Sherrell to reject New Jersey Senate Bill S4497 which proposes to eliminate ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yefxlg/urge_governor_sherrell_to_reject_new_jersey/",
-"t": 1796581896,
-"author": "",
-"lists": [],
-"snippet": "Why? Granted inspection will return to being a bigger pain n the ass like it used to be, but this will also get a ton of unsafe cars fixed or off ...",
-"why": ""
-},
-{
-"id": "t3_1yefwrf",
-"title": "Found on IG: u/hoboken.ai.slop \u2014 bullying a local family",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yefwrf/found_on_ig_uhobokenaislop_bullying_a_local_family/",
-"t": 1796580806,
-"author": "",
-"lists": [],
-"snippet": "www.instagram.com/hoboken.ai.slop/ Why is there a Hoboken account like this targeting residents and local businesses? I'm not OP. But why is this\u2026",
-"why": ""
-},
-{
-"id": "t3_1yeccj5",
-"title": "1 Bed / 1 Bath Apartment in Marble Hill - $2,070.68/mo (Rent stabilized, ~5 min to subway ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yeccj5/1_bed_1_bath_apartment_in_marble_hill_207068mo/",
-"t": 1796579916,
-"author": "",
-"lists": [],
-"snippet": "Spacious and sunny rent stabilized apartment with easy transit access to the MTA 1 train and Metro-North Hudson line (~5 min walk) on Adrian\u2026",
-"why": ""
-},
-{
-"id": "t3_1yedg4l",
-"title": "ISO Sublet",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yedg4l/iso_sublet/",
-"t": 1796579916,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for a 1-2 bd NON SHARED apartment (preferably an amenity building) to sublet in Manhattan (UES or UWS but open to other areas as ...",
-"why": ""
-},
-{
-"id": "t3_1yed6qr",
-"title": "Winter sublease in Sunset Park, Brooklyn: Dec 23 \u2013 Jan 31 | $800 for Jan / $950 for entire duration",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yed6qr/winter_sublease_in_sunset_park_brooklyn_dec_23/",
-"t": 1796579916,
-"author": "",
-"lists": [],
-"snippet": "I'm a grad student at NYU and am looking for someone to take a sublease of my room from December 23rd to January 31st. Price: $800 (for month of ...",
-"why": ""
-},
-{
-"id": "t3_1yefepa",
-"title": "Misrepresented listings",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yefepa/misrepresented_listings/",
-"t": 1796579914,
-"author": "",
-"lists": [],
-"snippet": "Realtor says the 10k price difference is for the extra bedroom (and 3 full baths, whereas the other house only has 2 full baths and a half bath).",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 144
 }
