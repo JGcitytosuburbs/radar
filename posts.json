@@ -1,5 +1,5 @@
 {
-"checked": 1796846937,
+"checked": 1796847842,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1384,7 +1384,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 28
+"count": 29
 },
 {
 "key": "afford",
@@ -1416,41 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycebce",
-"t": 1796372631,
-"topics": []
-},
-{
-"id": "t3_1ycfq1i",
-"t": 1796372631,
-"topics": []
-},
-{
-"id": "t3_1ycbym9",
-"t": 1796372631,
-"topics": []
-},
-{
-"id": "t3_1yccwbd",
-"t": 1796372631,
-"topics": []
-},
-{
-"id": "t3_1yceugb",
-"t": 1796372631,
-"topics": []
-},
-{
-"id": "t3_1ycdn8n",
-"t": 1796372631,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/news/rexhZHFCk0WDWOrApWvEHw/soccer-recap-montclair-falls-to-millikan.htm",
-"t": 1796361648,
-"topics": []
-},
 {
 "id": "https://www.dailyrecord.com/picture-gallery/sports/high-school/hockey/2026/12/03/morristown-vs-west-morris-regional-union-ice-hockey-season-opener-photos/93053868007/",
 "t": 1796354561,
@@ -5625,9 +5590,130 @@
 "id": "t3_1ygwop4",
 "t": 1796845989,
 "topics": []
+},
+{
+"id": "t3_1ygyg5t",
+"t": 1796847792,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1ygxt60",
+"t": 1796847792,
+"topics": []
+},
+{
+"id": "t3_1ygxds0",
+"t": 1796847792,
+"topics": []
+},
+{
+"id": "t3_1ygyf7c",
+"t": 1796847792,
+"topics": []
+},
+{
+"id": "t3_1ygx2jv",
+"t": 1796847792,
+"topics": []
+},
+{
+"id": "t3_1ygy6qt",
+"t": 1796847792,
+"topics": []
+},
+{
+"id": "t3_1ygwm6t",
+"t": 1796847792,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygyg5t",
+"title": "Trenton high school basketball team wins season-opener 91-2",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygyg5t/trenton_high_school_basketball_team_wins/",
+"t": 1796847792,
+"author": "",
+"lists": [],
+"snippet": "One of the players from the winning team got himself suspended for dunking in the final seconds of the game with his team up by 80+ points.",
+"why": ""
+},
+{
+"id": "t3_1ygxt60",
+"title": "70% of NJ's top 10 tidal floods come from nor'easters and non-tropical systems, not hurricanes.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygxt60/analysis_70_of_njs_top_10_tidal_floods_come_from/",
+"t": 1796847792,
+"author": "",
+"lists": [],
+"snippet": "The Atlantic hurricane season may officially run from June through November, but at the Jersey Shore, the threat of significant tidal flooding ...",
+"why": ""
+},
+{
+"id": "t3_1ygxds0",
+"title": "Retiring Watson Coleman remains in a fight for the country",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygxds0/retiring_watson_coleman_remains_in_a_fight_for/",
+"t": 1796847792,
+"author": "",
+"lists": [],
+"snippet": "EWING - It will be a different experience for many New Jerseyans not to have Bonnie Watson Coleman in elected office.",
+"why": ""
+},
+{
+"id": "t3_1ygyf7c",
+"title": "I am incredibly worried about climate change. What can I do on a local level?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygyf7c/i_am_incredibly_worried_about_climate_change_what/",
+"t": 1796847792,
+"author": "",
+"lists": [],
+"snippet": "You can also do volunteer work with the NJ Department of Environmental Protection sometimes. Edit: Forgot to mention the Sierra Club. They have a few ...",
+"why": ""
+},
+{
+"id": "t3_1ygx2jv",
+"title": "Live view of Seaside Heights Boardwalk, New Jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygx2jv/live_view_of_seaside_heights_boardwalk_new_jersey/",
+"t": 1796847792,
+"author": "",
+"lists": [],
+"snippet": "Live view from Seaside Heights Boardwalk via EarthCam. Crazy seeing bright daylight there while it's late night here in India!",
+"why": ""
+},
+{
+"id": "t3_1ygy6qt",
+"title": "Airport expense",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygy6qt/airport_expense/",
+"t": 1796847792,
+"author": "",
+"lists": [],
+"snippet": "Hi all, I've recently moved to NJ and have been wondering about the trains, are there any trains available from piscataway to ewr aiport if yes\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygwm6t",
+"title": "MVC Problems",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygwm6t/mvc_problems/",
+"t": 1796847792,
+"author": "",
+"lists": [],
+"snippet": "If anyone could help that would be great me and my wife both received letters in the mail saying our registration would be suspended due to having ...",
+"why": ""
+},
 {
 "id": "t3_1ygxq3k",
 "title": "Looking for a 1\u20131.5 bedroom in Brooklyn!",
@@ -12743,92 +12829,8 @@
 "lists": [],
 "snippet": "3.25% interest rate. Owe $280k on mortgage. current monthly payment is $2100 including insurance and tax. New home in market for: budget $850k.",
 "why": ""
-},
-{
-"id": "t3_1yeiqv4",
-"title": "Buy now. Refinance later if rates go down.",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yeiqv4/buy_now_refinance_later_if_rates_go_down/",
-"t": 1796592737,
-"author": "",
-"lists": [],
-"snippet": "There is a giant backlog of homebuyers sitting on the fence. Any rate move down that triggers the stampede will start bidding wars.",
-"why": ""
-},
-{
-"id": "t3_1ydzomp",
-"title": "Is it worth paying $850 for structural engineer after home inspection revealed some ...",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ydzomp/is_it_worth_paying_850_for_structural_engineer/",
-"t": 1796592737,
-"author": "",
-"lists": [],
-"snippet": "I was getting a good deal from an all cash probate sale. I have a floor contractor lined up to replace the floors and other cosmetic fixes.",
-"why": ""
-},
-{
-"id": "t3_1yecbb2",
-"title": "How do you figure out how noisy a place is before buying/renting?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yecbb2/how_do_you_figure_out_how_noisy_a_place_is_before/video/",
-"t": 1796592737,
-"author": "",
-"lists": [],
-"snippet": "22 votes, 56 comments. I'm wondering how people looking to buy or rent actually think about noise when picking a place. Like is it something you\u2026",
-"why": ""
-},
-{
-"id": "t3_1ye03wi",
-"title": "[TX] Landlord offered to sell us the home after lease is up, well below market value",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ye03wi/tx_landlord_offered_to_sell_us_the_home_after/",
-"t": 1796592737,
-"author": "",
-"lists": [],
-"snippet": "109 votes, 173 comments. We rent. The owner made an offer to sell us the house at the end of the lease, nearly 30% below comparable homes in the\u2026",
-"why": ""
-},
-{
-"id": "t3_1yebxg7",
-"title": "Will we lose our deposit?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yebxg7/will_we_lose_our_deposit/video/",
-"t": 1796592737,
-"author": "",
-"lists": [],
-"snippet": "12 votes, 55 comments. Under contract, signed PnS after a short extension to our inspection window. Listing has a nice, wide 2 car driveway that\u2026",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/44726bc7-7728-41ef-a937-28726c05c827/",
-"title": "New Mexico vs Saint Mary's: Second Half College Basketball Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/44726bc7-7728-41ef-a937-28726c05c827/",
-"t": 1796592336,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Longwood: Second Half \u00b7 Total points in the December 8 Men's College Basketball Maine vs DePaul game \u00b7 Oklahoma vs Alabama State ...",
-"why": ""
-},
-{
-"id": "t3_1ye96e7",
-"title": "Looking for friends in NJ Union county",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ye96e7/looking_for_friends_in_nj_union_county/",
-"t": 1796592216,
-"author": "",
-"lists": [],
-"snippet": "I'm 25 looking forward to expanding my social circle,Anyone here in their 20s looking for a new friend,I'll be happy to respond back to you guys ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 142
 }
