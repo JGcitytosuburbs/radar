@@ -1,5 +1,5 @@
 {
-"checked": 1796787461,
+"checked": 1796790606,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1414,7 +1414,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 25
+"count": 26
 },
 {
 "key": "afford",
@@ -1446,33 +1446,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yc25ux",
-"t": 1796330825,
-"topics": []
-},
-{
-"id": "t3_1yc3tjb",
-"t": 1796330825,
-"topics": []
-},
-{
-"id": "t3_1yc3reh",
-"t": 1796330825,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ybuyr7",
-"t": 1796334620,
-"topics": []
-},
-{
-"id": "t3_1yc2qts",
-"t": 1796334622,
-"topics": []
-},
 {
 "id": "t3_1yc3mmr",
 "t": 1796334622,
@@ -5639,9 +5612,110 @@
 "id": "https://www.maxpreps.com/il/basketball/girls/game/ridgewood-norridge-vs-riverside-brookfield/freshman/12-8-2026/?c=a38dbcc9-9610-4165-816e-12cfe9e1bd32",
 "t": 1796768013,
 "topics": []
+},
+{
+"id": "t3_1ygarj5",
+"t": 1796790556,
+"topics": []
+},
+{
+"id": "t3_1ygfu7e",
+"t": 1796790556,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ygffdd",
+"t": 1796790556,
+"topics": []
+},
+{
+"id": "t3_1ygdryc",
+"t": 1796790556,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam1eb662e3c5",
+"t": 1796784937,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ygarj5",
+"title": "laundromat",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygarj5/laundromat/",
+"t": 1796790556,
+"author": "",
+"lists": [],
+"snippet": "every since laundromat i look up is an old listing and my washer/dryer acting STUPID like i don't have work clothes to clean im in downtown, ...",
+"why": ""
+},
+{
+"id": "t3_1ygfu7e",
+"title": "Lost airpods 5 case on 33rd-JSQ PATH train",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygfu7e/lost_airpods_5_case_on_33rdjsq_path_train/",
+"t": 1796790556,
+"author": "",
+"lists": [],
+"snippet": "Hey y'all, if you happen to find airpods case on the 33rd-JSQ train, please let me know! I just got off at Newport like 3 minutes ago and ...",
+"why": ""
+},
+{
+"id": "t3_1ygffdd",
+"title": "Anyone else randomly get a headache",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygffdd/anyone_else_randomly_get_a_headache/",
+"t": 1796790556,
+"author": "",
+"lists": [],
+"snippet": "Me, my boyfriend and our neighbour all randomly got a headache at the same time tonight, about an hour ago, so 8ish. We all live in JC.",
+"why": ""
+},
+{
+"id": "t3_1ygdryc",
+"title": "Lamb & Rice \u2014 (inverted pencil drawing)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygdryc/lamb_rice_inverted_pencil_drawing/",
+"t": 1796790556,
+"author": "",
+"lists": [],
+"snippet": "Absolutely amazing! I love the shading of the lights.",
+"why": ""
+},
+{
+"id": "https://kalshi.com/markets/kxncaambgame/mens-college-basketball-game/kxncaambgame-26dec09jmuncat",
+"title": "James Madison vs. North Carolina A&T Odds & Prediction, Dec 9 | Kalshi",
+"sub": "",
+"where": "kalshi.com",
+"url": "https://kalshi.com/markets/kxncaambgame/mens-college-basketball-game/kxncaambgame-26dec09jmuncat",
+"t": 1796790319,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. North Carolina A&T odds for Wednesday, Dec. 9: James Madison 70%, North Carolina A&T 31%. Live prices, spread and total on ...",
+"why": ""
+},
+{
+"id": "https://ats.io/matchup/college-basketball/james-madison-dukes-vs-north-carolina-a-t-aggies-prediction-09-12-2026/",
+"title": "James Madison vs North Carolina A&T Prediction - ATS.io",
+"sub": "",
+"where": "ats.io",
+"url": "https://ats.io/matchup/college-basketball/james-madison-dukes-vs-north-carolina-a-t-aggies-prediction-09-12-2026/",
+"t": 1796788655,
+"author": "",
+"lists": [],
+"snippet": "Get James Madison vs North Carolina A&T prediction, plus model-based win probabilities, team stats, and market insights for this college ...",
+"why": ""
+},
 {
 "id": "t3_1ygeut9",
 "title": "what do we do!!!",
@@ -5727,6 +5801,18 @@
 "why": ""
 },
 {
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam1eb662e3c5",
+"title": "Montclair vs SPP - Boys Junior Varsity Basketball 12/09/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam1eb662e3c5",
+"t": 1796784937,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs SPP - Boys Junior Varsity Basketball 12/09/2026 | Watch Live & On Demand. Saint Peter's Prep vs. Montclair High School. Dec 9, 2026 | 1 ...",
+"why": ""
+},
+{
 "id": "https://www.flohockey.tv/live/277189",
 "title": "Princeton vs Summerland - FloHockey",
 "sub": "",
@@ -5736,6 +5822,18 @@
 "author": "",
 "lists": [],
 "snippet": "Chatham vs LaSalle Upcoming. Chatham vs LaSalleDec 9 \u00b7 7:00 PM EST.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/madison-high-school-rexburg-id/gam1a6763a08c",
+"title": "Madison vs Pocatello - Girls Junior Varsity Basketball 12/08/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/madison-high-school-rexburg-id/gam1a6763a08c",
+"t": 1796782405,
+"author": "",
+"lists": [],
+"snippet": "Watch the Madison vs Pocatello - Girls Junior Varsity Basketball 12/08/2026 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -7344,6 +7442,18 @@
 "author": "",
 "lists": [],
 "snippet": "32 votes, 23 comments. Is anyone else in NJ battling this mystery virus? Started with soreness, aches, fatigue, and chills in the body the first ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ks/basketball/girls/game/madison-vs-neodesha/12-10-2026/?c=4cce9dfd-e4fb-43e4-92a2-8726aa9bfb0b",
+"title": "Madison vs Neodesha | Basketball | 12/10/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ks/basketball/girls/game/madison-vs-neodesha/12-10-2026/?c=4cce9dfd-e4fb-43e4-92a2-8726aa9bfb0b",
+"t": 1796738956,
+"author": "",
+"lists": [],
+"snippet": "The Madison varsity basketball team has an away non-conference game @ Neodesha (KS) on Thursday, December 10.",
 "why": ""
 },
 {
@@ -12733,116 +12843,8 @@
 "lists": [],
 "snippet": "I'm mostly just looking for advice. I had someone CUT into one of my packages in the lobby last week and remove the contents. Luckily it was just\u2026",
 "why": ""
-},
-{
-"id": "t3_1ye0f8n",
-"title": "So, what's the best way to pay the rent?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ye0f8n/so_whats_the_best_way_to_pay_the_rent/",
-"t": 1796540315,
-"author": "",
-"lists": [],
-"snippet": "I'm debating whether to do checks, money orders, tenant portal, or Flex. My landlord (?) is really pushing Flex.",
-"why": ""
-},
-{
-"id": "t3_1ye2bjx",
-"title": "Accident Involving Scooter and Bike",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ye2bjx/accident_involving_scooter_and_bike/",
-"t": 1796539410,
-"author": "",
-"lists": [],
-"snippet": "At around 10:40pm, a crash involving a scooter and bicycle occurred on Grand Street near Merseles after one of the riders (possibly the cyclist)\u2026",
-"why": ""
-},
-{
-"id": "https://www.bleachernation.com/picks/2026/12/05/james-madison-vs-longwood-prediction-picks-and-betting-odds-sunday-december-6-2026/",
-"title": "James Madison vs. Longwood Prediction: Picks and Betting Odds \u2013 Sunday, December 6, 2026",
-"sub": "",
-"where": "bleachernation.com",
-"url": "https://www.bleachernation.com/picks/2026/12/05/james-madison-vs-longwood-prediction-picks-and-betting-odds-sunday-december-6-2026/",
-"t": 1796536695,
-"author": "",
-"lists": [],
-"snippet": "The point total in the matchup is set at 157.5. James Madison vs. Longwood Odds. James Madison odds to win: -500; Longwood odds to win ...",
-"why": ""
-},
-{
-"id": "t3_1ydy4e9",
-"title": "UPS package",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ydy4e9/ups_package/",
-"t": 1796534894,
-"author": "",
-"lists": [],
-"snippet": "any chance anyone might've received a UPS package today that they did not order?? They delivered to the wrong address.",
-"why": ""
-},
-{
-"id": "t3_1ydyvvn",
-"title": "The \u201cgunshots\u201d at the Hudson",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ydyvvn/the_gunshots_at_the_hudson/",
-"t": 1796534894,
-"author": "",
-"lists": [],
-"snippet": "Only in America people confuse fireworks for gunshots lol.",
-"why": ""
-},
-{
-"id": "t3_1ydw6u1",
-"title": "What do you think of proposals like this?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ydw6u1/what_do_you_think_of_proposals_like_this/",
-"t": 1796534894,
-"author": "",
-"lists": [],
-"snippet": "29 votes, 78 comments. I personally find it a bit tacky. But maybe I am beyond the proposal age?",
-"why": ""
-},
-{
-"id": "t3_1ydyorv",
-"title": "Fireworks randomly tonight. Why and by who?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ydyorv/fireworks_randomly_tonight_why_and_by_who/",
-"t": 1796534894,
-"author": "",
-"lists": [],
-"snippet": "I'm at journal square so didn't hear anything tonight but there are many nights I fear we're under siege. It's crazy.",
-"why": ""
-},
-{
-"id": "t3_1ye07c8",
-"title": "Hey Westside JC - Have you visited us yet? CKO Kickboxing in Bayonne!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ye07c8/hey_westside_jc_have_you_visited_us_yet_cko/",
-"t": 1796534894,
-"author": "",
-"lists": [],
-"snippet": "Hey Westside JC! I'm Nicole, the owner of CKO Bayonne (your next door neighbor at 51st and Broadway) - . If you've been looking for something\u2026",
-"why": ""
-},
-{
-"id": "t3_1ydyn6g",
-"title": "Fireworks? (I hope)",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ydyn6g/fireworks_i_hope/",
-"t": 1796534894,
-"author": "",
-"lists": [],
-"snippet": "In the Powerhouse Arts District & hearing explosions. Anyone know what's going on?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 147
 }
