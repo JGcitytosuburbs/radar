@@ -1,5 +1,5 @@
 {
-"checked": 1796818035,
+"checked": 1796818939,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -155,7 +155,7 @@
 "best",
 "nj"
 ],
-"snippet": "We currently live in South Brunswick, NJ, and are considering moving to Hopewell. We're a couple in our early 30s (I'm a physician and my husband\u2026",
+"snippet": "Are townhomes around $640K a good value? How are property taxes and HOA fees? Is there enough to do for young families in terms of activities, ...",
 "why": "Family choosing a town"
 },
 {
@@ -1403,11 +1403,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yccf40",
-"t": 1796356648,
-"topics": []
-},
 {
 "id": "t3_1ycag92",
 "t": 1796356648,
@@ -5598,9 +5593,26 @@
 "id": "t3_1ygi362",
 "t": 1796816183,
 "topics": []
+},
+{
+"id": "t3_1ygnrn2",
+"t": 1796818898,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygnrn2",
+"title": "Mouse/Rodent Sounds in High Rise Apartment- What to do?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygnrn2/mouserodent_sounds_in_high_rise_apartment_what_to/",
+"t": 1796818898,
+"author": "",
+"lists": [],
+"snippet": "Since moving into my new apartment, I have heard scratching and pattering sounds late at night or early in the morning that to me sound ...",
+"why": ""
+},
 {
 "id": "t3_1ygi362",
 "title": "Is this acceptable living condition",
@@ -12788,20 +12800,8 @@
 "lists": [],
 "snippet": "Madison vs. C.G. Woodson. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 5, 2026 | 11:45 AM PST | Fairfax, VA. Explore More. Warhawks Basketball ...",
 "why": ""
-},
-{
-"id": "https://knup.com/sports/cbb/predictions/james-madison-vs-longwood-prediction-betting-tips-12-6-2026/",
-"title": "James Madison vs Longwood Prediction on 12/6/2026 - CBB Betting Tips & Pick | Knup",
-"sub": "",
-"where": "knup.com",
-"url": "https://knup.com/sports/cbb/predictions/james-madison-vs-longwood-prediction-betting-tips-12-6-2026/",
-"t": 1796548918,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Longwood prediction, free tips & betting odds for CBB on 12/6/2026. Knup has all your CBB predictions.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 132
 }
