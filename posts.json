@@ -1,5 +1,5 @@
 {
-"checked": 1796842421,
+"checked": 1796843319,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1416,11 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycfo1d",
-"t": 1796372625,
-"topics": []
-},
 {
 "id": "t3_1ycfzsv",
 "t": 1796372625,
@@ -5623,9 +5618,26 @@
 "id": "t3_1ygfn6p",
 "t": 1796842372,
 "topics": []
+},
+{
+"id": "t3_1ygwx49",
+"t": 1796843277,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygwx49",
+"title": "How has the rental market caused you to compromise to something you normally wouldn't. I'll go first",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygwx49/how_has_the_rental_market_caused_you_to/",
+"t": 1796843277,
+"author": "",
+"lists": [],
+"snippet": "I learn from the neighbors, that the former tenant died in the apartment (from health reasons). This is a bad example because i ultimately didn't pick ...",
+"why": ""
+},
 {
 "id": "t3_1ygw4st",
 "title": "Picture taken today, December 9, 2026. Flemington",
@@ -12813,20 +12825,8 @@
 "lists": [],
 "snippet": "This month our trivia theme is Classic Holiday Films! Questions will span decades of classic festive film history. Home Alone, A Christmas Story\u2026",
 "why": ""
-},
-{
-"id": "t3_1yei0nf",
-"title": "Willowbrook Mall Santa pictures are so scammy and expensive.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yei0nf/willowbrook_mall_santa_pictures_are_so_scammy_and/",
-"t": 1796589114,
-"author": "",
-"lists": [],
-"snippet": "First of all if you book the appointment online, which they heavily encourage you to do there is an extra almost $20 taxes and \"processing fee\"\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 144
+"checked_today": 140
 }
