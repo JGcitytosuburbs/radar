@@ -1,5 +1,5 @@
 {
-"checked": 1796793550,
+"checked": 1796794475,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1422,7 +1422,7 @@
 },
 {
 "key": "commute",
-"count": 21
+"count": 20
 },
 {
 "key": "family",
@@ -1446,28 +1446,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yc4pse",
-"t": 1796334626,
-"topics": []
-},
-{
-"id": "t3_1ybzylf",
-"t": 1796334626,
-"topics": []
-},
-{
-"id": "t3_1yc4vy6",
-"t": 1796334626,
-"topics": []
-},
-{
-"id": "t3_1yc40j6",
-"t": 1796334628,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1yc4ral",
 "t": 1796334633,
@@ -5641,9 +5619,89 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yggtaz",
+"t": 1796794423,
+"topics": []
+},
+{
+"id": "t3_1ygb6hv",
+"t": 1796794425,
+"topics": []
+},
+{
+"id": "t3_1yge79o",
+"t": 1796794425,
+"topics": []
+},
+{
+"id": "t3_1ygbelg",
+"t": 1796794425,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ydxh3f",
+"title": "How to deal with the heat!!??",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ydxh3f/how_to_deal_with_the_heat/video/",
+"t": 1796794434,
+"author": "",
+"lists": [],
+"snippet": "63 votes, 113 comments. I can't take it! It's so bad. I'm dying. I can only crack my windows because I have a cat and I'm on a high floor.",
+"why": ""
+},
+{
+"id": "t3_1ygb6hv",
+"title": "Please be safe out there while riding \u2014 just came across a bad e-bike crash heading into Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ygb6hv/please_be_safe_out_there_while_riding_just_came/",
+"t": 1796794425,
+"author": "",
+"lists": [],
+"snippet": "Hope he's ok. I don't know how many times I almost killed these guys when I'm driving. I almost killed one the 14th viaduct by the Trader Joe's ...",
+"why": ""
+},
+{
+"id": "t3_1yge79o",
+"title": "Cork City Beer Event",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yge79o/cork_city_beer_event/",
+"t": 1796794425,
+"author": "",
+"lists": [],
+"snippet": "Isn't it their annual 12 beers of Christmas? What details do you need? You just show up and drink beer. DirectPossibility194.",
+"why": ""
+},
+{
+"id": "t3_1ygbelg",
+"title": "Five volunteers needed for cell phone test experiment in Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ygbelg/five_volunteers_needed_for_cell_phone_test/",
+"t": 1796794425,
+"author": "",
+"lists": [],
+"snippet": "This is probably one of the more unusual requests you'll see on here. I'm a longtime Hoboken resident experiencing persistent text messaging ...",
+"why": ""
+},
+{
+"id": "t3_1yggtaz",
+"title": "Geminid Meteor Shower Stargazing",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yggtaz/geminid_meteor_shower_stargazing/",
+"t": 1796794423,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! Really wanted to go check out the Geminid shower and heard that Wharton State Park in NJ is a great place for stargazing near the\u2026",
+"why": ""
+},
 {
 "id": "https://www.nj.com/highschoolsports/2026/12/balanced-effort-lifts-no-11-westfield-boys-ice-hockey-to-win-over-rival.html",
 "title": "Balanced effort lifts No. 11 Westfield boys ice hockey to win over rival - NJ.com",
@@ -12783,68 +12841,8 @@
 "lists": [],
 "snippet": "See who our recommended best bet is for Longwood vs. James Madison. Read our Longwood vs. James Madison prediction and find out which side the ...",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
-"title": "Montclair vs Webb - Boys Junior Varsity Basketball 12/17/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
-"t": 1796541205,
-"author": "",
-"lists": [],
-"snippet": "Watch the Montclair vs Webb - Boys Junior Varsity Basketball 12/17/2026 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/leagues/10826758-greater-ontario-hockey-league-gohl/videos?playing=16396539&nav_id=480",
-"title": "Replay: Home - 2026 Chatham vs St. Marys | Nov 13 @ 7 PM - FloHockey - Hockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/leagues/10826758-greater-ontario-hockey-league-gohl/videos?playing=16396539&nav_id=480",
-"t": 1796540337,
-"author": "",
-"lists": [],
-"snippet": "Watch the Home - 2026 Chatham vs St. Marys replay on FloHockey, where every live and on-demand game is at your fingertips.",
-"why": ""
-},
-{
-"id": "t3_1ye0wlu",
-"title": "[South Bronx / Mott Haven] Room in 2BR/2BA apartment",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ye0wlu/south_bronx_mott_haven_room_in_2br2ba_apartment/",
-"t": 1796540315,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm looking for a responsible, clean, and considerate roommate to share my 2-bedroom, 2-bathroom apartment in the South Bronx.",
-"why": ""
-},
-{
-"id": "t3_1ye0i5d",
-"title": "urgent housing need studio, 1 bedroom, sublet",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ye0i5d/urgent_housing_need_studio_1_bedroom_sublet/",
-"t": 1796540315,
-"author": "",
-"lists": [],
-"snippet": "hey my current lease is up december 14th. Ive been looking for housing for over a month, been ghosted by brokers and subletters unfortunately! My\u2026",
-"why": ""
-},
-{
-"id": "t3_1ye1yjq",
-"title": "Looking for a Roommate/Room",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ye1yjq/looking_for_a_roommateroom/",
-"t": 1796540315,
-"author": "",
-"lists": [],
-"snippet": "A little about me, I'm a recent fine art graduate and currently live in Brooklyn. I just turned 27 (F) and work as a photographer for a luxury jewelry ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 144
+"checked_today": 148
 }
