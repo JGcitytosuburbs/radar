@@ -1,5 +1,5 @@
 {
-"checked": 1796841510,
+"checked": 1796842421,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1383,16 +1383,16 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
+"key": "schools",
 "count": 27
 },
 {
-"key": "schools",
+"key": "afford",
 "count": 26
 },
 {
 "key": "commute",
-"count": 20
+"count": 19
 },
 {
 "key": "family",
@@ -1416,30 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycfgn8",
-"t": 1796372621,
-"topics": []
-},
-{
-"id": "t3_1ycfne0",
-"t": 1796372621,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ycehmk",
-"t": 1796372621,
-"topics": []
-},
-{
-"id": "t3_1ycf36j",
-"t": 1796372621,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1ycfo1d",
 "t": 1796372625,
@@ -5625,9 +5601,79 @@
 "id": "t3_1ygut8t",
 "t": 1796840570,
 "topics": []
+},
+{
+"id": "t3_1ygw4st",
+"t": 1796842372,
+"topics": []
+},
+{
+"id": "t3_1ygsqfi",
+"t": 1796842372,
+"topics": []
+},
+{
+"id": "t3_1ygb0at",
+"t": 1796842372,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1ygfn6p",
+"t": 1796842372,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygw4st",
+"title": "Picture taken today, December 9, 2026. Flemington",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygw4st/picture_taken_today_december_9_2026_flemington/",
+"t": 1796842372,
+"author": "",
+"lists": [],
+"snippet": "Yup, I'm up north and found 3 cherry trees in bloom yesterday in my town. This isn't good.",
+"why": ""
+},
+{
+"id": "t3_1ygsqfi",
+"title": "McNair ousts Gusciora in Trenton mayoral runoff",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygsqfi/mcnair_ousts_gusciora_in_trenton_mayoral_runoff/",
+"t": 1796842372,
+"author": "",
+"lists": [],
+"snippet": "Trenton police detective Corey Isiah McNair has been elected mayor of New Jersey's capital city, ousting two-term incumbent Reed Gusciora in a\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygb0at",
+"title": "Speeding Ticket by Automatic Camera in Phili",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygb0at/speeding_ticket_by_automatic_camera_in_phili/",
+"t": 1796842372,
+"author": "",
+"lists": [],
+"snippet": "Hello just got a speeding ticket when I was in Phili a few weeks ago. It was by a speed camera. Said I was going 40 in 25 in a school zone.",
+"why": ""
+},
+{
+"id": "t3_1ygfn6p",
+"title": "A cool guide: Human Development Index (HDI) of the US by county",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygfn6p/a_cool_guide_human_development_index_hdi_of_the/",
+"t": 1796842372,
+"author": "",
+"lists": [],
+"snippet": "Proud of our state!",
+"why": ""
+},
 {
 "id": "t3_1ygvnpt",
 "title": "Worst title company\u2026. Is there a possibility they'll scam me or the buyer? (Michigan)",
@@ -12779,56 +12825,8 @@
 "lists": [],
 "snippet": "First of all if you book the appointment online, which they heavily encourage you to do there is an extra almost $20 taxes and \"processing fee\"\u2026",
 "why": ""
-},
-{
-"id": "t3_1yegfw4",
-"title": "Looking for a sublease budget of 1600",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yegfw4/looking_for_a_sublease_budget_of_1600/",
-"t": 1796588223,
-"author": "",
-"lists": [],
-"snippet": "Hi I'm at 25F paralegal and grad student! Looking for a room with a budget of 1600. I'm open to any neighborhood as long as there's a decent ...",
-"why": ""
-},
-{
-"id": "t3_1yehy8v",
-"title": "ISO Brooklyn Heights / Cobble Hill <$4000",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yehy8v/iso_brooklyn_heights_cobble_hill_4000/",
-"t": 1796588223,
-"author": "",
-"lists": [],
-"snippet": "Moving to live near family to help with childcare, and cement my position as favorite aunt! Great references and income, willing to pay broker ...",
-"why": ""
-},
-{
-"id": "https://www.reddit.com/r/NYCapartments/best/?after=dDNfMXllZ2Zkdw%3D%3D&sort=best&t=DAY",
-"title": "r/NYCapartments",
-"sub": "",
-"where": "reddit.com",
-"url": "https://www.reddit.com/r/NYCapartments/best/?after=dDNfMXllZ2Zkdw%3D%3D&sort=best&t=DAY",
-"t": 1796588223,
-"author": "",
-"lists": [],
-"snippet": "r/NYCapartments: All things NYC (and surrounding areas) Housing and Real Estate Related!",
-"why": ""
-},
-{
-"id": "t3_1yeg6ch",
-"title": "Need a referral for 351 Marin",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yeg6ch/need_a_referral_for_351_marin/",
-"t": 1796588217,
-"author": "",
-"lists": [],
-"snippet": "If you live in any of the Northern Chapter Company apartments: 18 Park, 225 Grand, 235 Grand, 351 Marin, 485 Marin, Grove Pointe, Journal Squared\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 140
+"checked_today": 144
 }
