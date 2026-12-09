@@ -1,8 +1,22 @@
 {
-"checked": 1796828872,
+"checked": 1796829776,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ygob3u",
+"title": "Looking for a place or accommodation to stay",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygob3u/looking_for_a_place_or_accommodation_to_stay/",
+"t": 1796829727,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I'm looking for a furnished room or short-term stay from December 29 to January 13 (15 nights). I will be playing in Carnegie Hall as a young pianist, ...",
+"why": ""
+},
 {
 "id": "t3_1ygbegt",
 "title": "Recommendations for Nice Apartment Buildings Near Newark Penn Station (PATH)",
@@ -1395,7 +1409,7 @@
 },
 {
 "key": "selling",
-"count": 3
+"count": 4
 },
 {
 "key": "taxes",
@@ -1403,46 +1417,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yc9lav",
-"t": 1796356648,
-"topics": []
-},
-{
-"id": "t3_1yc8o7g",
-"t": 1796356648,
-"topics": []
-},
-{
-"id": "t3_1yc3njl",
-"t": 1796356648,
-"topics": []
-},
-{
-"id": "t3_1yca9an",
-"t": 1796356648,
-"topics": []
-},
-{
-"id": "t3_1ycbkae",
-"t": 1796356648,
-"topics": []
-},
-{
-"id": "t3_1yc895x",
-"t": 1796356648,
-"topics": []
-},
-{
-"id": "t3_1yc82k3",
-"t": 1796356648,
-"topics": []
-},
-{
-"id": "t3_1yc8rke",
-"t": 1796356648,
-"topics": []
-},
 {
 "id": "t3_1yc7c0p",
 "t": 1796356648,
@@ -5598,9 +5572,135 @@
 "id": "t3_1ygklef",
 "t": 1796826114,
 "topics": []
+},
+{
+"id": "t3_1ygr58f",
+"t": 1796829727,
+"topics": []
+},
+{
+"id": "t3_1ygpkar",
+"t": 1796829727,
+"topics": []
+},
+{
+"id": "t3_1ygoes8",
+"t": 1796829727,
+"topics": [
+"selling"
+]
+},
+{
+"id": "t3_1ygofhe",
+"t": 1796829727,
+"topics": []
+},
+{
+"id": "t3_1ygob3u",
+"t": 1796829727,
+"topics": []
+},
+{
+"id": "t3_1ygpl9a",
+"t": 1796829732,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/union-county-conference-boys-soccer-postseason-honors-for-2026.html",
+"t": 1796824622,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/game/maplewood-cortland-vs-st-john-ashtabula/12-15-2026/?c=1fbc2371-8be7-4517-b619-a4f2c8719ddb",
+"t": 1796818857,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygpl9a",
+"title": "Got the keys NJ 385 k 6.99%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygpl9a/got_the_keys_nj_385_k_699/",
+"t": 1796829732,
+"author": "",
+"lists": [],
+"snippet": "Nice room, those brick window surrounds and that light floor are a great combo. Getting appraised above what you paid gives you a little breathing ...",
+"why": ""
+},
+{
+"id": "t3_1ygroo6",
+"title": "Are all realtors this scummy",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygroo6/are_all_realtors_this_scummy/",
+"t": 1796829732,
+"author": "",
+"lists": [],
+"snippet": "Looked at a house a couple months ago in the 750k range Sellers realtor kept saying the property was \u201clisted under appraised value \u201c because of ...",
+"why": ""
+},
+{
+"id": "t3_1ygr8pe",
+"title": "Drainage easement",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygr8pe/drainage_easement/",
+"t": 1796829732,
+"author": "",
+"lists": [],
+"snippet": "Experience with a Brisbane City Council drainage easement? Hi everyone, I'm currently under contract on a place in Richlands and noticed a ...",
+"why": ""
+},
+{
+"id": "t3_1ygr58f",
+"title": "Why are the food robots making high pitched gong noises",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygr58f/why_are_the_food_robots_making_high_pitched_gong/",
+"t": 1796829727,
+"author": "",
+"lists": [],
+"snippet": "This is not an improvement, it's just more noise pollution! I can hear them whining away from inside my apartment. They may have tried to make it\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygpkar",
+"title": "Checking the walk sign isn't enough anymore. (This morning).",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygpkar/checking_the_walk_sign_isnt_enough_anymore_this/",
+"t": 1796829727,
+"author": "",
+"lists": [],
+"snippet": "You know walking is bad even after checking. After the walk sign came on, I still check the bike lane coming from Bergen Ave that ends at the\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygoes8",
+"title": "Selling",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygoes8/selling/",
+"t": 1796829727,
+"author": "",
+"lists": [],
+"snippet": "Just trying to sell this and make space 32x32 corner desk 29-49 inches in height it is an adjustable standing desk. DM if interested trying to get ...",
+"why": ""
+},
+{
+"id": "t3_1ygofhe",
+"title": "dating in jc",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygofhe/dating_in_jc/",
+"t": 1796829727,
+"author": "",
+"lists": [],
+"snippet": "25F, just moved here. how do you recommend going about dating? i wanna have real conversations and the apps feel like a weird bird mating ritual.",
+"why": ""
+},
 {
 "id": "t3_1ygmoxl",
 "title": "A special thank you to Jersey City One of the communities that helped shape YourScene.",
@@ -5626,6 +5726,66 @@
 "why": ""
 },
 {
+"id": "https://www.nj.com/highschoolsports/2026/12/union-county-conference-boys-soccer-postseason-honors-for-2026.html",
+"title": "Union County Conference boys soccer postseason honors for 2026 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/union-county-conference-boys-soccer-postseason-honors-for-2026.html",
+"t": 1796824622,
+"author": "",
+"lists": [],
+"snippet": "Defensively he helped anchor a backline that allowed 13 goals with 10 shutouts. Summit vs Elizabeth Union County Championship Teddy Mixon, 4, Summit ...",
+"why": ""
+},
+{
+"id": "https://www.bleachernation.com/picks/2026/12/09/james-madison-vs-n-c-at-prediction-spread-total-points-moneyline-picks-wednesday-december-9-2026/",
+"title": "James Madison vs. N.C. A&T Prediction: Spread, Total Points, Moneyline Picks",
+"sub": "",
+"where": "bleachernation.com",
+"url": "https://www.bleachernation.com/picks/2026/12/09/james-madison-vs-n-c-at-prediction-spread-total-points-moneyline-picks-wednesday-december-9-2026/",
+"t": 1796824252,
+"author": "",
+"lists": [],
+"snippet": "The matchup airs on FloCollege. The matchup's over/under is set at 144.5. James Madison vs. N.C. A&T Odds. James Madison ...",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/9e80bfce-6fa5-4760-9f4b-895ed98495f0/",
+"title": "James Madison vs Georgia State: Second Half Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/9e80bfce-6fa5-4760-9f4b-895ed98495f0/",
+"t": 1796822491,
+"author": "",
+"lists": [],
+"snippet": "Who will win the Second Half of the James Madison vs Georgia State college basketball game originally scheduled for Dec 17, 2026?",
+"why": ""
+},
+{
+"id": "https://www.tonyspicks.com/2026/12/09/james-madison-vs-north-carolina-aandt-prediction-picks-12-9-26/",
+"title": "James Madison vs North Carolina A&T Predictions and Free College Basketball Picks \u2013 Wed, Dec 9",
+"sub": "",
+"where": "tonyspicks.com",
+"url": "https://www.tonyspicks.com/2026/12/09/james-madison-vs-north-carolina-aandt-prediction-picks-12-9-26/",
+"t": 1796821374,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs North Carolina A&T prediction for Wed, Dec 9: Ramon Scott takes A&T +5.5 at home. NCAAB picks and college basketball picks ...",
+"why": ""
+},
+{
+"id": "https://www.dimers.com/cbb/news/james-madison-vs-north-carolina-at-prediction-12-09-2026-ac",
+"title": "James Madison vs. North Carolina A&T prediction favors Dukes on Dec. 9, 2026 - Dimers",
+"sub": "",
+"where": "dimers.com",
+"url": "https://www.dimers.com/cbb/news/james-madison-vs-north-carolina-at-prediction-12-09-2026-ac",
+"t": 1796818943,
+"author": "",
+"lists": [],
+"snippet": "The Dukes have a 70.0% win probability, and the best value is on the over at 144.5. James Madison vs. North Carolina A&T Prediction.",
+"why": ""
+},
+{
 "id": "t3_1ygnrn2",
 "title": "Mouse/Rodent Sounds in High Rise Apartment- What to do?",
 "sub": "NYCapartments",
@@ -5635,6 +5795,18 @@
 "author": "",
 "lists": [],
 "snippet": "Since moving into my new apartment, I have heard scratching and pattering sounds late at night or early in the morning that to me sound ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/game/maplewood-cortland-vs-st-john-ashtabula/12-15-2026/?c=1fbc2371-8be7-4517-b619-a4f2c8719ddb",
+"title": "Maplewood vs St. John | Basketball | 12/15/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/oh/basketball/game/maplewood-cortland-vs-st-john-ashtabula/12-15-2026/?c=1fbc2371-8be7-4517-b619-a4f2c8719ddb",
+"t": 1796818857,
+"author": "",
+"lists": [],
+"snippet": "The Maplewood varsity basketball team has an away conference game @ St. John (Ashtabula, OH) on Tuesday, December 15 @ 7p.",
 "why": ""
 },
 {
@@ -5686,6 +5858,18 @@
 "why": ""
 },
 {
+"id": "https://knup.com/sports/cbb/predictions/north-carolina-a-t-vs-james-madison-prediction-betting-tips-12-9-2026/",
+"title": "James Madison vs North Carolina A&T Prediction & Betting Tips for CBB on 12/9/2026",
+"sub": "",
+"where": "knup.com",
+"url": "https://knup.com/sports/cbb/predictions/north-carolina-a-t-vs-james-madison-prediction-betting-tips-12-9-2026/",
+"t": 1796808186,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs North Carolina A&T Prediction & Betting Tips for CBB on 12/9/2026. Want our best North Carolina A&T vs James Madison prediction ...",
+"why": ""
+},
+{
 "id": "t3_1yggfua",
 "title": "Building or buying",
 "sub": "FirstTimeHomeBuyer",
@@ -5722,6 +5906,18 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/maine/basketball/games/7064914-madison-vs-greely",
+"title": "Madison vs Greely Boys Basketball - Nov 28, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/maine/basketball/games/7064914-madison-vs-greely",
+"t": 1796806298,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Greely Maine game on Nov 28, 2026.",
+"why": ""
+},
+{
 "id": "t3_1yggq88",
 "title": "Chess Coach for K-5th Grade in the Heights",
 "sub": "jerseycity",
@@ -5731,6 +5927,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi, anybody know of any chess coaches who would come up to the Heights for an hour lesson, once a week for a small group of kids?",
+"why": ""
+},
+{
+"id": "https://www.vegasinsider.com/college-basketball/matchups/james-madison-vs-north-carolina-at/",
+"title": "James Madison vs North Carolina A&T Odds, Betting Trends, and Line Movements - 12/09/2026",
+"sub": "",
+"where": "vegasinsider.com",
+"url": "https://www.vegasinsider.com/college-basketball/matchups/james-madison-vs-north-carolina-at/",
+"t": 1796803861,
+"author": "",
+"lists": [],
+"snippet": "View the best James Madison vs North Carolina A&T odds, betting trends, and line movements for 12/09/2026. We've got their head to head and last ...",
 "why": ""
 },
 {
@@ -12608,200 +12816,8 @@
 "lists": [],
 "snippet": "23M. Finally a home owner! 59sqm/635sqft A bunch of art yet to be hung up and still awaiting my kitchen table.",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/news/Cxw-zlVYPU2o9tvGRZ8GUw/soccer-recap-montclair-climbs-above-500-with-win-over-huntington-beach--how-to-watch.htm",
-"title": "Soccer Recap: Montclair Climbs Above .500 with Win over Huntington Beach + How To Watch",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/news/Cxw-zlVYPU2o9tvGRZ8GUw/soccer-recap-montclair-climbs-above-500-with-win-over-huntington-beach--how-to-watch.htm",
-"t": 1796563719,
-"author": "",
-"lists": [],
-"snippet": "MaxPreps News - Soccer Recap: Montclair vs. Huntington Beach.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/tn/jackson/madison-mustangs/baseball/media/news/?ftag=MPM-04-10aaa7i",
-"title": "News - Madison Mustangs (Jackson, TN) Baseball - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tn/jackson/madison-mustangs/baseball/media/news/?ftag=MPM-04-10aaa7i",
-"t": 1796563266,
-"author": "",
-"lists": [],
-"snippet": "39 articles \u00b7 Team Reports\u2022Apr 27, 2024. Baseball Recap: Madison falls despite strong effort from Wilson \u00b7 Team Reports\u2022Apr 26, 2024. Madison vs. \u00b7 Team ...",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/news/ncaam/james-madison-vs-longwood-where-to-watch-stream-info-tv-channel-and-live-updates-december-06-2026/",
-"title": "James Madison vs Longwood - Where to Watch, Stream Info, TV Channel, and Live Updates ...",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/news/ncaam/james-madison-vs-longwood-where-to-watch-stream-info-tv-channel-and-live-updates-december-06-2026/",
-"t": 1796561415,
-"author": "",
-"lists": [],
-"snippet": "How to Watch James Madison vs Longwood.. Date. December 06, 2026. \ud83d\udd70\ufe0f. Time. 04:00 PM ...",
-"why": ""
-},
-{
-"id": "t3_1ye7dz5",
-"title": "I did it! Indy 248k 6.375%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ye7dz5/i_did_it_indy_248k_6375/",
-"t": 1796558366,
-"author": "",
-"lists": [],
-"snippet": "She needs some work but I love her. I'm getting a new roof as part of closing concessions. It took me years to get here but I finally have my ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hltb337fdddff",
-"title": "Team Highlights: Varsity Girls Basketball Madison High School vs. C G Woodson ... - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hltb337fdddff",
-"t": 1796558084,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. C.G. Woodson. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 5, 2026 | 11:45 AM PST | Fairfax, VA. Explore More. Cavaliers Basketball C G ...",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/returning-super-essex-conference-boys-basketball-steals-leaders-for-2026-27-season.html",
-"title": "Returning Super Essex Conference boys basketball steals leaders for 2026-27 season",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/returning-super-essex-conference-boys-basketball-steals-leaders-for-2026-27-season.html",
-"t": 1796557868,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 06, 2026, 6:48 a.m.. Boys Basketball: NJSIAA N1G4 Semifinal - Montclair vs. East Orange, March 3, Elijah Caldwell (3) of East ...",
-"why": ""
-},
-{
-"id": "t3_1ye2tiq",
-"title": "The Atelier NYC",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ye2tiq/the_atelier_nyc/",
-"t": 1796557458,
-"author": "",
-"lists": [],
-"snippet": "Hey friends 28yo f Lil bit into tennis, not amazing, but want a place with a court Want something modern with floor-to-ceiling height windows ...",
-"why": ""
-},
-{
-"id": "t3_1ye0eyh",
-"title": "where to live 28yo social",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ye0eyh/where_to_live_28yo_social/",
-"t": 1796557458,
-"author": "",
-"lists": [],
-"snippet": "30yo F Wna live in a social place where I'm living with people around my age. Feel comfortable being social. I'm in PE, want to be around ...",
-"why": ""
-},
-{
-"id": "t3_1ye3bb6",
-"title": "amenitized buildings for 28yo f",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ye3bb6/amenitized_buildings_for_28yo_f/",
-"t": 1796557458,
-"author": "",
-"lists": [],
-"snippet": "Hi what manhattan buildings are good (WITHIN THE ISLAND NOT BROOKYLN OR LIC) with amenities but on the affordable side?",
-"why": ""
-},
-{
-"id": "t3_1ye5h0s",
-"title": "Moving soon!",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ye5h0s/moving_soon/",
-"t": 1796557458,
-"author": "",
-"lists": [],
-"snippet": "Tips for looking into moving to NYC? I am freshly post grad and looking for all the tips and tricks :) Not too picky about location, ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/match/francis-parker-san-diego-vs-madison-san-diego/jv/12-12-2026/?c=bae2400b-b6dc-4f40-93b2-9de66baaa982",
-"title": "Madison vs Francis Parker | Soccer | 12/12/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/soccer/match/francis-parker-san-diego-vs-madison-san-diego/jv/12-12-2026/?c=bae2400b-b6dc-4f40-93b2-9de66baaa982",
-"t": 1796557082,
-"author": "",
-"lists": [],
-"snippet": "The Madison JV soccer team has an away non-conference match @ Francis Parker (San Diego, CA) on Saturday, December 12 @ 1p.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/game/ridgewood-west-lafayette-vs-sandy-valley-magnolia/freshman/12-12-2026/?c=fab9661b-dbba-4dd1-bfc2-be13a4b56cee",
-"title": "Ridgewood vs Sandy Valley | Basketball | 12/12/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/oh/basketball/game/ridgewood-west-lafayette-vs-sandy-valley-magnolia/freshman/12-12-2026/?c=fab9661b-dbba-4dd1-bfc2-be13a4b56cee",
-"t": 1796554822,
-"author": "",
-"lists": [],
-"snippet": "The Ridgewood freshman basketball team has an away conference game @ Sandy Valley (Magnolia, OH) on Saturday, December 12 @ 11:15a.",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/teams/7940397-green-bay-gamblers/videos?playing=16537840",
-"title": "Replay: Home - 2026 Green Bay vs Madison | Dec 5 @ 7 PM - FloHockey - Hockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/teams/7940397-green-bay-gamblers/videos?playing=16537840",
-"t": 1796554007,
-"author": "",
-"lists": [],
-"snippet": "Replay: Home - 2026 Madison vs Green Bay | Nov 14 @ 6 PM. 3:25:00. Replay: Home - 2026 Madison vs Green Bay | Nov 14 @ 6 PM. Pro \u00b7 Nov 14 \u00b7 Replay ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamca0bb49aee",
-"title": "Montclair vs Linden - Girls Varsity Basketball 02/03/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamca0bb49aee",
-"t": 1796552716,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs Linden - Girls Varsity Basketball 02/03/2027 | Watch Live & On Demand. Linden High School vs. Montclair High School. Feb 3, 2027 | 4:00 ...",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/leagues/10826743-united-states-hockey-league-ushl/videos?playing=16283279&nav_id=76",
-"title": "Replay: Away - 2026 Sioux City vs Dubuque | Oct 23 @ 7 PM - FloHockey - Hockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/leagues/10826743-united-states-hockey-league-ushl/videos?playing=16283279&nav_id=76",
-"t": 1796551692,
-"author": "",
-"lists": [],
-"snippet": "Replay: Home - 2026 Madison vs Chicago | Dec 4 @ 7 PM. 2:55:34. Replay: Home - 2026 Madison vs Chicago | Dec 4 @ 7 PM. Pro \u00b7 1d ago. Replay: Away ...",
-"why": ""
-},
-{
-"id": "https://betbetter.world/james-madison-dukes-vs-longwood-lancers-prediction-picks-dont-miss-these-odds-3561",
-"title": "James Madison vs Longwood Prediction, Odds & Picks \u2014 Dec 6 (4:00 PM ET) | Bet Better",
-"sub": "",
-"where": "betbetter.world",
-"url": "https://betbetter.world/james-madison-dukes-vs-longwood-lancers-prediction-picks-dont-miss-these-odds-3561",
-"t": 1796550766,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Longwood prediction: our model has James Madison to win. Top pick: Over 158.5 Total Points at -110. Free from Bet Better.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 125
+"checked_today": 133
 }
