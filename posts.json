@@ -1,5 +1,5 @@
 {
-"checked": 1796836098,
+"checked": 1796836997,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1369,11 +1369,11 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "schools",
-"count": 27
+"key": "afford",
+"count": 26
 },
 {
-"key": "afford",
+"key": "schools",
 "count": 26
 },
 {
@@ -1382,7 +1382,7 @@
 },
 {
 "key": "family",
-"count": 16
+"count": 19
 },
 {
 "key": "towns",
@@ -1402,83 +1402,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yca40o",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1ycafq8",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc70ke",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1ycafat",
-"t": 1796356653,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yc9vq4",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc91wb",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc3wkj",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc7oub",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc8vnn",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc2tta",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc3hzq",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc6b00",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc47k3",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc62rn",
-"t": 1796356653,
-"topics": []
-},
-{
-"id": "t3_1yc8q7y",
-"t": 1796356655,
-"topics": []
-},
 {
 "id": "t3_1yca9fe",
 "t": 1796356655,
@@ -5605,9 +5528,294 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1ygih7h",
+"t": 1796836945,
+"topics": []
+},
+{
+"id": "t3_1ygrvop",
+"t": 1796836945,
+"topics": []
+},
+{
+"id": "t3_1ygtpwm",
+"t": 1796836945,
+"topics": []
+},
+{
+"id": "t3_1ygofcg",
+"t": 1796836945,
+"topics": []
+},
+{
+"id": "t3_1ygr0ug",
+"t": 1796836945,
+"topics": []
+},
+{
+"id": "t3_1ygtdb9",
+"t": 1796836945,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ygidnj",
+"t": 1796836945,
+"topics": []
+},
+{
+"id": "t3_1ygoccs",
+"t": 1796836945,
+"topics": []
+},
+{
+"id": "t3_1ygo4er",
+"t": 1796836945,
+"topics": []
+},
+{
+"id": "t3_1ygtsdc",
+"t": 1796836945,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ygdvn8",
+"t": 1796836945,
+"topics": []
+},
+{
+"id": "t3_1ygmfmx",
+"t": 1796836945,
+"topics": []
+},
+{
+"id": "t3_1ygsfi7",
+"t": 1796836945,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ygrntz",
+"t": 1796836950,
+"topics": []
+},
+{
+"id": "t3_1ygsmaf",
+"t": 1796836950,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygu6tl",
+"title": "Wife and I struggling to find a home. Feel bad for our realtor",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygu6tl/wife_and_i_struggling_to_find_a_home_feel_bad_for/",
+"t": 1796836954,
+"author": "",
+"lists": [],
+"snippet": "Third offer we lost to a pure cash offer and that was devastating, since we were in love with that house. And now, we're on our fourth offer. We got ...",
+"why": ""
+},
+{
+"id": "t3_1ygu493",
+"title": "Should I walk away?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygu493/should_i_walk_away/",
+"t": 1796836954,
+"author": "",
+"lists": [],
+"snippet": "We put in an offer slightly over asking on a house about 3 weeks ago. It was accepted the next day. With today's housing data, and comparing to ...",
+"why": ""
+},
+{
+"id": "t3_1ygrntz",
+"title": "Psychotic upstairs neighbor",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygrntz/psychotic_upstairs_neighbor/",
+"t": 1796836950,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have any experience dealing with an obnoxious upstairs neighbor? What's the best course of action? Last night this guy was stomping ...",
+"why": ""
+},
+{
+"id": "t3_1ygsmaf",
+"title": "Op-Ed: Jersey City's proposal for 128 Glenwood Ave has nothing to do with green spaces ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygsmaf/oped_jersey_citys_proposal_for_128_glenwood_ave/",
+"t": 1796836950,
+"author": "",
+"lists": [],
+"snippet": "like, I would literally prefer they use $1.2M to bribe the county to get the fuck out of 595 Newark and get moving on courthouse park.",
+"why": ""
+},
+{
+"id": "t3_1ygih7h",
+"title": "Are i95 and the Nj turnpike the same thing?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygih7h/are_i95_and_the_nj_turnpike_the_same_thing/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "80 votes, 81 comments. Pretty much. Still shocks me that a road that is federally funded and free to drive on in every other state it passes ...",
+"why": ""
+},
+{
+"id": "t3_1ygrvop",
+"title": "Tree is up now i relax and enjoy my bagel-nuff said!!!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygrvop/tree_is_up_now_i_relax_and_enjoy_my_bagelnuff_said/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "Lemme get one on an everything bagel, no ketchup.",
+"why": ""
+},
+{
+"id": "t3_1ygtpwm",
+"title": "The Metlife Stadium Tailgating Thread",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygtpwm/the_metlife_stadium_tailgating_thread/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "If you don't like tailgating, keep scrolling. Tailgating is the best. What is your go-to menu for a tailgate? Anyone have a tailgating vehicle ...",
+"why": ""
+},
+{
+"id": "t3_1ygofcg",
+"title": "Gottheimer blasts NBC over ad aired during 'Saturday Night Live' special",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygofcg/gottheimer_blasts_nbc_over_ad_aired_during/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "U.S. Rep. Josh Gottheimer (D-Tenafly) is demanding a public apology from NBCUniversal after the network aired an advertisement during its\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygr0ug",
+"title": "Carnegie Center Intersection",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygr0ug/carnegie_center_intersection/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have to go through this on Route 1 in Princeton everyday? it might be the WORST stoplight i've ever seen. so much congestion for a ...",
+"why": ""
+},
+{
+"id": "t3_1ygtdb9",
+"title": "r/newjersey - Youth sports injuries skyrocketing as need to succeed reaches fever pitch. 'We ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygtdb9/youth_sports_injuries_skyrocketing_as_need_to/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "What was meant to be a healthy outlet for children has evolved into a $40 billion industry that spurs an unforgiving pursuit of perfection.",
+"why": ""
+},
+{
+"id": "t3_1ygidnj",
+"title": "Midland City (2026) Self Titled Album - FFO: Free Throw, Snowing, Everyone Everywhere, Brave Bird",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygidnj/midland_city_2026_self_titled_album_ffo_free/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "Hello NJ music people We are a 3 piece band that wrote a record in 2014-15 and just finally released it this year. We recorded it ourselves and ...",
+"why": ""
+},
+{
+"id": "t3_1ygoccs",
+"title": "New Jersey Fall 2 \u201435mm",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygoccs/new_jersey_fall_2_35mm/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "These are the first rolls of film i shot in 5+ years. Its just a kodak snapic a1 cheapish point and shoot camera fixed apperture f9 and fixed ...",
+"why": ""
+},
+{
+"id": "t3_1ygo4er",
+"title": "Olympic athlete and Union County legend Milt Campbell was born in Plainfield on this date ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygo4er/olympic_athlete_and_union_county_legend_milt/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "Competed in track/football/swimming at Plainfield HS; became the first African American to win the gold medal in the decathlon in 1956; inducted into ...",
+"why": ""
+},
+{
+"id": "t3_1ygtsdc",
+"title": "I'm glad",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygtsdc/im_glad/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "Another brewery is banning kids in Morristown nj prolly due to millennial parents not parenting. Where will they take their 2 year old now???",
+"why": ""
+},
+{
+"id": "t3_1ygdvn8",
+"title": "SEO Specialist | Helping Real Estate, E-commerce, Restaurants & Local Businesses Get ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygdvn8/seo_specialist_helping_real_estate_ecommerce/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "Your potential customers are already searching on Google. The question is whether they are finding your business or your competitors. I help\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygmfmx",
+"title": "Camper in New Jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygmfmx/camper_in_new_jersey/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "My dad bought a camper off his neighbor (less than 5k). I bought it at two days later from my dad at what it cost him. He never had the camper put ...",
+"why": ""
+},
+{
+"id": "t3_1ygsfi7",
+"title": "New Jersey student saves 3-week-old baby just days after CPR lesson",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygsfi7/new_jersey_student_saves_3weekold_baby_just_days/",
+"t": 1796836945,
+"author": "",
+"lists": [],
+"snippet": "Ariana Leonardis put what she had learned in class into action.",
+"why": ""
+},
 {
 "id": "t3_1ygp81k",
 "title": "Castle III in Harlem",
@@ -12603,212 +12811,8 @@
 "lists": [],
 "snippet": "Realtor says the 10k price difference is for the extra bedroom (and 3 full baths, whereas the other house only has 2 full baths and a half bath).",
 "why": ""
-},
-{
-"id": "t3_1yeej3b",
-"title": "Thoughts on Rent-To-Own?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yeej3b/thoughts_on_renttoown/",
-"t": 1796579914,
-"author": "",
-"lists": [],
-"snippet": "I'd check that the purchase price is locked in writing, who pays for repairs and taxes while you're renting, and whether the seller has a mortgage on ...",
-"why": ""
-},
-{
-"id": "t3_1yedvgr",
-"title": "Finding a realtor willing to help first time buyers?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yedvgr/finding_a_realtor_willing_to_help_first_time/video/",
-"t": 1796579914,
-"author": "",
-"lists": [],
-"snippet": "21 votes, 81 comments. I'm trying to buy my first home (looking since September), but I'm running into a situation with realtors, ...",
-"why": ""
-},
-{
-"id": "t3_1yed3lp",
-"title": "How's this area of Chelsea for a 24F moving to NYC?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yed3lp/hows_this_area_of_chelsea_for_a_24f_moving_to_nyc/",
-"t": 1796579912,
-"author": "",
-"lists": [],
-"snippet": "I'd be working near Madison Square Park and potentially living alone. It seems like there are a lot of younger professionals in this area, ...",
-"why": ""
-},
-{
-"id": "t3_1yedp6j",
-"title": "Anyone know what's going on that caused state troopers to currently slow traffic on Garden ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yedp6j/anyone_know_whats_going_on_that_caused_state/",
-"t": 1796579905,
-"author": "",
-"lists": [],
-"snippet": "My family and I are currently driving on GSP south and saw several cops with their lights on speeding on GSP north. A few minutes later there ...",
-"why": ""
-},
-{
-"id": "t3_1yedlxl",
-"title": "What's it like living in Glenwood Apartments in Old Bridge",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yedlxl/whats_it_like_living_in_glenwood_apartments_in/",
-"t": 1796579905,
-"author": "",
-"lists": [],
-"snippet": "Hi I'm apartment hunting, and I was wondering if anyone here had experience living in Glenwood Apartments? I had a viewing here and the display\u2026",
-"why": ""
-},
-{
-"id": "t3_1ydt2zk",
-"title": "Letter from Atlantic City Electric saying I switched to Cleanchoice Energy",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ydt2zk/letter_from_atlantic_city_electric_saying_i/",
-"t": 1796579905,
-"author": "",
-"lists": [],
-"snippet": "Yep, you've been slammed a.k.a. a service/utility being moved to a different provider of some sort without your consent or permission.",
-"why": ""
-},
-{
-"id": "https://wiseguyteam.com/cbb/james-madison-vs-north-carolina-a-and-t-prediction",
-"title": "James Madison vs North Carolina A&T Prediction (Dec 9) | Wise Guy Team",
-"sub": "",
-"where": "wiseguyteam.com",
-"url": "https://wiseguyteam.com/cbb/james-madison-vs-north-carolina-a-and-t-prediction",
-"t": 1796576633,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs North Carolina A&T prediction for Dec 9: the opening line is not posted yet. This page updates when books post a number.",
-"why": ""
-},
-{
-"id": "t3_1yecbpg",
-"title": "Subleasing room in Greenpoint",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yecbpg/subleasing_room_in_greenpoint/",
-"t": 1796574610,
-"author": "",
-"lists": [],
-"snippet": "Sublease Available | December 10 \u2013 January 7 I'm subleasing my fully furnished room in Greenpoint near McGolrick park for $1700 (utilities\u2026",
-"why": ""
-},
-{
-"id": "t3_1yeazcw",
-"title": "Perquin closed??",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yeazcw/perquin_closed/",
-"t": 1796574603,
-"author": "",
-"lists": [],
-"snippet": "What happened to the Perquin restaurant near Washington Street? Been closed for a month and their website doesn't have any way to order. Are they\u2026",
-"why": ""
-},
-{
-"id": "t3_1ye0r6p",
-"title": "r/jerseycity on Reddit: Meet PATH's New Map (official PANYNJ blog about the new design of ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ye0r6p/meet_paths_new_map_official_panynj_blog_about_the/",
-"t": 1796574603,
-"author": "",
-"lists": [],
-"snippet": "I memorized it when I was a kid.",
-"why": ""
-},
-{
-"id": "t3_1yea521",
-"title": "How can I sublease or find a stay in Jersey City, excluding Airbnb and Hotels?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yea521/how_can_i_sublease_or_find_a_stay_in_jersey_city/",
-"t": 1796574603,
-"author": "",
-"lists": [],
-"snippet": "For a stay that length, I would look at Furnished Finder and the sublets section on Craigslist first, and post in the apartments megathread pinned in ...",
-"why": ""
-},
-{
-"id": "t3_1yebir8",
-"title": "Fatass request - best calzone in JC",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yebir8/fatass_request_best_calzone_in_jc/",
-"t": 1796574603,
-"author": "",
-"lists": [],
-"snippet": "You missed it yesterday \u2014 Madame meats at the farmers markets, not sure where else she will be this season. The cheeseburger calzone is always a ...",
-"why": ""
-},
-{
-"id": "t3_1yebl9l",
-"title": "Gym recommendations in Jersey City?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yebl9l/gym_recommendations_in_jersey_city/",
-"t": 1796574603,
-"author": "",
-"lists": [],
-"snippet": "Hey guys! Looking to join a gym in JC and wanted to see if anyone has recommendations. I'm open to places around Newport, Grove St, or Journal\u2026",
-"why": ""
-},
-{
-"id": "t3_1ye9zkz",
-"title": "Package theft in the heights",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ye9zkz/package_theft_in_the_heights/",
-"t": 1796574603,
-"author": "",
-"lists": [],
-"snippet": "Hope you like frozen dog food! Package was left around 9:15pm and stolen at 12:45AM from Thorne St in the Heights. Anyone else experience a theft\u2026",
-"why": ""
-},
-{
-"id": "t3_1ye98xb",
-"title": "Happy birthday to Internet dude and Morris County legend Craig Newmark. Born in Morristown",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ye98xb/happy_birthday_to_internet_dude_and_morris_county/",
-"t": 1796574599,
-"author": "",
-"lists": [],
-"snippet": "Thanks! I appreciate it, turning 74...",
-"why": ""
-},
-{
-"id": "t3_1ye9aeh",
-"title": "Writer & Middlesex County legend Joyce Kilmer was born in New Brunswick on this date in ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ye9aeh/writer_middlesex_county_legend_joyce_kilmer_was/",
-"t": 1796574599,
-"author": "",
-"lists": [],
-"snippet": "Writer & Middlesex County legend Joyce Kilmer was born in New Brunswick on this date in 1886. WWI vet; best known for a short poem titled \"Trees\" ...",
-"why": ""
-},
-{
-"id": "t3_1yeb6wo",
-"title": "More Data center Disasters",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yeb6wo/more_data_center_disasters/",
-"t": 1796574599,
-"author": "",
-"lists": [],
-"snippet": "wccftech.com. New Jersey residents are suing Microsoft, Nebius, and DataOne after an AI datacenter running 62 gas generators all day caused home ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 146
 }
