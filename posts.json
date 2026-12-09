@@ -1,7 +1,9 @@
 {
-"checked": 1796838802,
-"groups_ok": 32,
-"errors": [],
+"checked": 1796839740,
+"groups_ok": 31,
+"errors": [
+"alert nyc: <urlopen error _ssl.c:994: The handshake operation timed out>"
+],
 "posts": [
 {
 "id": "t3_1ygpvq3",
@@ -1416,16 +1418,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yc86cd",
-"t": 1796356660,
-"topics": []
-},
-{
-"id": "t3_1yc839x",
-"t": 1796356660,
-"topics": []
-},
 {
 "id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-recaps-and-photos-for-thursday-dec-3.html",
 "t": 1796346957,
@@ -5625,9 +5617,43 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1ygvntf",
+"t": 1796839657,
+"topics": []
+},
+{
+"id": "t3_1ygusrd",
+"t": 1796839657,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ygvntf",
+"title": "What NJ thing do outsiders always get wrong?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygvntf/what_nj_thing_do_outsiders_always_get_wrong/",
+"t": 1796839657,
+"author": "",
+"lists": [],
+"snippet": "11 votes, 17 comments. Every time someone from out of state visits, there is at least one thing about New Jersey they have completely wrong.",
+"why": ""
+},
+{
+"id": "t3_1ygusrd",
+"title": "Any beginner friendly run clubs in central NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygusrd/any_beginner_friendly_run_clubs_in_central_nj/",
+"t": 1796839657,
+"author": "",
+"lists": [],
+"snippet": "I've been on a fitness and health journey for the past 16 months and lost 90 pounds! I've been hitting the gym regularly for the past 6 months ...",
+"why": ""
+},
 {
 "id": "t3_1ygtqwz",
 "title": "Looking for sublease starting Jan",
@@ -6145,6 +6171,18 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/minnesota/basketball/games/7211458-st-paul-academysummit-vs-highland-park",
+"title": "St. Paul Academy-Summit vs Highland Park Boys Basketball - Dec 10, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/minnesota/basketball/games/7211458-st-paul-academysummit-vs-highland-park",
+"t": 1796827067,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the St. Paul Academy-Summit vs Highland Park Minnesota game on Dec 10, 2026.",
+"why": ""
+},
+{
 "id": "t3_1ygmoxl",
 "title": "A special thank you to Jersey City One of the communities that helped shape YourScene.",
 "sub": "jerseycity",
@@ -6217,6 +6255,18 @@
 "why": ""
 },
 {
+"id": "https://www.actionnetwork.com/ncaab-game/james-madison-north-carolina-at-score-odds-december-9-2026/298193",
+"title": "James Madison vs North Carolina A&T Odds, Picks & Predictions - December 9, 2026",
+"sub": "",
+"where": "actionnetwork.com",
+"url": "https://www.actionnetwork.com/ncaab-game/james-madison-north-carolina-at-score-odds-december-9-2026/298193",
+"t": 1796822518,
+"author": "",
+"lists": [],
+"snippet": "See betting odds, player props, and live scores for the James Madison Dukes vs North Carolina A&T Aggies College Basketball game on December 9, ...",
+"why": ""
+},
+{
 "id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/9e80bfce-6fa5-4760-9f4b-895ed98495f0/",
 "title": "James Madison vs Georgia State: Second Half Prediction Market - Robinhood",
 "sub": "",
@@ -6226,6 +6276,18 @@
 "author": "",
 "lists": [],
 "snippet": "Who will win the Second Half of the James Madison vs Georgia State college basketball game originally scheduled for Dec 17, 2026?",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/welcome/matches/bed22b27-4ff5-44e7-a9bb-6777c3ec09a6",
+"title": "Watch Delaware vs William & Mary - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/welcome/matches/bed22b27-4ff5-44e7-a9bb-6777c3ec09a6",
+"t": 1796821644,
+"author": "",
+"lists": [],
+"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs William & Mary. On Demand. Aired ...",
 "why": ""
 },
 {
@@ -12767,68 +12829,8 @@
 "lists": [],
 "snippet": "BBC Verify found nearly a third of rental listings in Manhattan posted on StreetEasy featured images with signs of AI editing or generation. Open.",
 "why": ""
-},
-{
-"id": "t3_1yeg4vs",
-"title": "Anyone know how to fix a window that won't close all the way?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yeg4vs/anyone_know_how_to_fix_a_window_that_wont_close/",
-"t": 1796581907,
-"author": "",
-"lists": [],
-"snippet": "I live in an old RS pre war building with the crappiest windows known to man- we constantly have to fight to get them open or closed.",
-"why": ""
-},
-{
-"id": "t3_1yef5pv",
-"title": "23m looking for an roommate or two to go apartment hunting with in the villages and soho",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yef5pv/23m_looking_for_an_roommate_or_two_to_go/",
-"t": 1796581907,
-"author": "",
-"lists": [],
-"snippet": "Hey im an 23 year old working on the growth side of an startup looking for some people to apartment hunt with preferably in the villages and soho ...",
-"why": ""
-},
-{
-"id": "t3_1yed0yk",
-"title": "Coffee / Tea Items For Sale!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yed0yk/coffee_tea_items_for_sale/",
-"t": 1796581901,
-"author": "",
-"lists": [],
-"snippet": "Barely used (I mean this when I say it..not even 2 months old), OXO Gooseneck Kettle and Maestri scale fir sale. I recently bought these items ...",
-"why": ""
-},
-{
-"id": "t3_1ydztjo",
-"title": "Recommendations for a photographer ? Want to get my 4 month old clicked.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ydztjo/recommendations_for_a_photographer_want_to_get_my/",
-"t": 1796581901,
-"author": "",
-"lists": [],
-"snippet": "Exactly as the title says. I live near grove if that helps . Upvote 3. Downvote 1 Go to comments. Share. Comments Section.",
-"why": ""
-},
-{
-"id": "t3_1yeer4q",
-"title": "How Jersey City Is Slowly Becoming America's Next Skyscraper City",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yeer4q/how_jersey_city_is_slowly_becoming_americas_next/",
-"t": 1796581901,
-"author": "",
-"lists": [],
-"snippet": "https://www.reddit.com/r/jerseycity/comments/1yc6b00/how_jersey_city_is_slowly_becoming_americas_next/",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 144
+"checked_today": 143
 }
