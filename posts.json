@@ -1,8 +1,22 @@
 {
-"checked": 1796858669,
+"checked": 1796859575,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yh3e8g",
+"title": "ISO 3-4 bed, 1.5+ bath in Sunset Park/Greenwood",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh3e8g/iso_34_bed_15_bath_in_sunset_parkgreenwood/",
+"t": 1796859533,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hello, as the title says, I'm looking for a 3-4 bed, 1.5+ bath apartment in sunset park/greenwood. max budget is about $4500 but we're willing to\u2026",
+"why": ""
+},
 {
 "id": "t3_1yh35u8",
 "title": "Moving to Jersey City - Apartments under 3k. New development or best bank for buck. Good ...",
@@ -1403,7 +1417,7 @@
 },
 {
 "key": "afford",
-"count": 28
+"count": 29
 },
 {
 "key": "family",
@@ -1431,36 +1445,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-torrance/jv/12-5-2026/?c=c08e9efd-356b-4979-9b7e-bcddd78f63ba",
-"t": 1796388502,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/madison-vs-summit/freshman/12-10-2026/?c=fcf0a9cd-5c86-4cd8-92de-d75a5ed87cdf",
-"t": 1796387772,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-norridge-il/gama5c5c71522?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
-"t": 1796369761,
-"topics": []
-},
-{
-"id": "t3_1ycpo6c",
-"t": 1796400836,
-"topics": []
-},
-{
-"id": "t3_1yco6j8",
-"t": 1796400836,
-"topics": []
-},
-{
-"id": "t3_1ycpp3i",
-"t": 1796400836,
-"topics": []
-},
 {
 "id": "t3_1ycq1fh",
 "t": 1796400836,
@@ -5648,9 +5632,101 @@
 "id": "t3_1yh1vki",
 "t": 1796858625,
 "topics": []
+},
+{
+"id": "t3_1yh3l9q",
+"t": 1796859533,
+"topics": []
+},
+{
+"id": "t3_1ygwbfc",
+"t": 1796859533,
+"topics": []
+},
+{
+"id": "t3_1yh2jf3",
+"t": 1796859533,
+"topics": []
+},
+{
+"id": "t3_1yh3ioh",
+"t": 1796859533,
+"topics": []
+},
+{
+"id": "t3_1yh2equ",
+"t": 1796859533,
+"topics": []
+},
+{
+"id": "t3_1yh3e8g",
+"t": 1796859533,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yh3l9q",
+"title": "Bait-and-Switch Pricing? (Brooklyn)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh3l9q/baitandswitch_pricing_brooklyn/",
+"t": 1796859533,
+"author": "",
+"lists": [],
+"snippet": "Went to an open-house about an hour ago for a 1.5B r/1Ba in Bed-Stuy, listed for $2000/mo. I get there to the open house, where a couple of ...",
+"why": ""
+},
+{
+"id": "t3_1ygwbfc",
+"title": "OVERSIZED LOFT-STYLE STUDIO FOR RENT - NOMAD AREA",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygwbfc/oversized_loftstyle_studio_for_rent_nomad_area/",
+"t": 1796859533,
+"author": "",
+"lists": [],
+"snippet": "Beautiful oversized loft-style studio in the heart of NoMad, just north of Madison Square Park, in a classic pre-war (built in 1923) elevator\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh2jf3",
+"title": "Upper East Side one bedroom apartment",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh2jf3/upper_east_side_one_bedroom_apartment/",
+"t": 1796859533,
+"author": "",
+"lists": [],
+"snippet": "Bright one bedroom in the heart of the Upper East Side Doorman, elevator, laundry $4195.",
+"why": ""
+},
+{
+"id": "t3_1yh3ioh",
+"title": "Rent",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh3ioh/rent/",
+"t": 1796859533,
+"author": "",
+"lists": [],
+"snippet": "Hello everyone I hope you're all doing well, I have a question. My landlord and my father are friends and the rent I'm paying is pretty low.",
+"why": ""
+},
+{
+"id": "t3_1yh2equ",
+"title": "Lease Break February 1st, 2027 - UWS 2 86th",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh2equ/lease_break_february_1st_2027_uws_2_86th/",
+"t": 1796859533,
+"author": "",
+"lists": [],
+"snippet": "Upper West Side 1BR, available February 1 Lease takeover at $4349/month through June 30, or a new 12-month lease 1 bed, 1 bath | about 630 sq ft ...",
+"why": ""
+},
 {
 "id": "t3_1yh25ku",
 "title": "Co op purchase",
@@ -12790,68 +12866,8 @@
 "lists": [],
 "snippet": "Anyone have a favorite place to buy art? Any artists selling out of NJ that want to share their shops? I'd love to curate a gallery wall and need\u2026",
 "why": ""
-},
-{
-"id": "t3_1yeqlx1",
-"title": "North Jersey \u2013 2nd Birthday Party Venue Recommendations",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yeqlx1/north_jersey_2nd_birthday_party_venue/",
-"t": 1796609870,
-"author": "",
-"lists": [],
-"snippet": "Looking for affordable indoor birthday party venues in or near Bergen County for my son's second birthday. Ideally, a restaurant or private event\u2026",
-"why": ""
-},
-{
-"id": "t3_1yepnzy",
-"title": "Fortress of Solitude - Newark, NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yepnzy/fortress_of_solitude_newark_nj/",
-"t": 1796609870,
-"author": "",
-"lists": [],
-"snippet": "By Rutgers - NWK campus.",
-"why": ""
-},
-{
-"id": "t3_1yeq3xp",
-"title": "Home inspections",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yeq3xp/home_inspections/",
-"t": 1796609870,
-"author": "",
-"lists": [],
-"snippet": "Anybody have any experience with 1st Inspection Services in Cherry Hill NJ for home inspections?",
-"why": ""
-},
-{
-"id": "t3_1yep144",
-"title": "26 East 13th Construction",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yep144/26_east_13th_construction/",
-"t": 1796608977,
-"author": "",
-"lists": [],
-"snippet": "Apparently the entire building is under construction and they are planning on fully gutting and renovating the 2nd and 3rd floors for additional units ...",
-"why": ""
-},
-{
-"id": "t3_1yepoof",
-"title": "How many applications does a landlord typically look at for a rental?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yepoof/how_many_applications_does_a_landlord_typically/",
-"t": 1796608977,
-"author": "",
-"lists": [],
-"snippet": "I recently applied for an apartment that I expect had a lot of interest. I'm pretty happy that I got past the initial screen of the listing agent ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 150
+"checked_today": 156
 }
