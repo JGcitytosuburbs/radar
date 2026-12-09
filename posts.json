@@ -1,5 +1,5 @@
 {
-"checked": 1796855961,
+"checked": 1796856867,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1384,7 +1384,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 30
+"count": 29
 },
 {
 "key": "afford",
@@ -1416,23 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/schools/ridgewood-high-school-ridgewood-nj/football/video/on-demand?gender=boys&level=varsity",
-"t": 1796378180,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ycnehy",
-"t": 1796392990,
-"topics": []
-},
-{
-"id": "t3_1ycmsq2",
-"t": 1796393001,
-"topics": []
-},
 {
 "id": "t3_1ycjrlz",
 "t": 1796393001,
@@ -5635,9 +5618,60 @@
 "id": "t3_1yh1dhj",
 "t": 1796855013,
 "topics": []
+},
+{
+"id": "t3_1yh11nv",
+"t": 1796856826,
+"topics": []
+},
+{
+"id": "t3_1yh16ez",
+"t": 1796856826,
+"topics": []
+},
+{
+"id": "t3_1yh1f7l",
+"t": 1796856826,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yh11nv",
+"title": "$1700 Brooklyn Room +1/2 for rent",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh11nv/1700_brooklyn_room_12_for_rent/",
+"t": 1796856826,
+"author": "",
+"lists": [],
+"snippet": "BEWARE OF SCAMMERS!! Only accept and reply to DM's from me about this listing!!! Newly renovated Full Room + Half available for rent.",
+"why": ""
+},
+{
+"id": "t3_1yh16ez",
+"title": "Looking for 1 Bd",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh16ez/looking_for_1_bd/",
+"t": 1796856826,
+"author": "",
+"lists": [],
+"snippet": "Hello I had a post removed earlier looking for honest brokers for not having enough info. I'm looking for a 1bd1ba for me and my girlfriend in ...",
+"why": ""
+},
+{
+"id": "t3_1yh1f7l",
+"title": "Junior 1-bedroom, Roosevelt Island, $3820/mo",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh1f7l/junior_1bedroom_roosevelt_island_3820mo/",
+"t": 1796856826,
+"author": "",
+"lists": [],
+"snippet": "3-minute walk from subway. 5 minutes from ferry + tram. Very peaceful neighborhood. South-facing city views Full kitchen: dishwasher + Microwave ...",
+"why": ""
+},
 {
 "id": "t3_1yh0zz7",
 "title": "Should I buy a BMR (Below-the-market-price) house?",
@@ -12801,44 +12835,8 @@
 "lists": [],
 "snippet": "Westfield vs Oak Knoll. Details. Date, Time, League, Season. December 14 ... Hoboken vs Westfield \u00b7 December 8, 2026 \u00b7 6:30 pm. Boys Ice Hockey. N/A ...",
 "why": ""
-},
-{
-"id": "https://www.on3.com/college/football/scoreboard/2011332/",
-"title": "College Football - James Madison vs Pittsburgh - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/football/scoreboard/2011332/",
-"t": 1796604332,
-"author": "",
-"lists": [],
-"snippet": "Preview, kickoff time and TV info for James Madison vs Pittsburgh.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/madison-high-school-madison-oh/gam9540b2a4c3",
-"title": "Madison vs Away - Boys Varsity Wrestling 02/04/2027 | Live & On Demand - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/madison-high-school-madison-oh/gam9540b2a4c3",
-"t": 1796604202,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Away - Boys Varsity Wrestling 02/04/2027 | Watch Live & On Demand. Away vs. Madison High School. Feb 4, 2027 | 3:00 PM PST Madison, OH ...",
-"why": ""
-},
-{
-"id": "t3_1yeo11g",
-"title": "Room for rent $950 starting January 1st, lease sign January 15th sunset park",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yeo11g/room_for_rent_950_starting_january_1st_lease_sign/",
-"t": 1796603565,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for someone to take over my sublet in January ideally starting the 1st. The lease officially starts the 15th but you would be ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 145
+"checked_today": 148
 }
