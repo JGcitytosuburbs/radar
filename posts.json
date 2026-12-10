@@ -1,5 +1,5 @@
 {
-"checked": 1796937212,
+"checked": 1796938116,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1402,7 +1402,7 @@
 },
 {
 "key": "schools",
-"count": 29
+"count": 30
 },
 {
 "key": "commute",
@@ -1418,7 +1418,7 @@
 },
 {
 "key": "towns",
-"count": 4
+"count": 3
 },
 {
 "key": "taxes",
@@ -1430,53 +1430,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yd8siv",
-"t": 1796488301,
-"topics": []
-},
-{
-"id": "t3_1yddnnb",
-"t": 1796488301,
-"topics": []
-},
-{
-"id": "t3_1yd800f",
-"t": 1796488301,
-"topics": []
-},
-{
-"id": "t3_1yd3yin",
-"t": 1796488301,
-"topics": [
-"towns"
-]
-},
-{
-"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gambf99077b0c",
-"t": 1796478126,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-ridgewood-nj/gam77e2ddada3?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa1h",
-"t": 1796456911,
-"topics": []
-},
-{
-"id": "t3_1yd90d8",
-"t": 1796489507,
-"topics": []
-},
-{
-"id": "t3_1ydj63c",
-"t": 1796489507,
-"topics": []
-},
-{
-"id": "t3_1ydh437",
-"t": 1796489507,
-"topics": []
-},
 {
 "id": "t3_1ydkafg",
 "t": 1796489507,
@@ -5646,9 +5599,164 @@
 "id": "t3_1yhrybi",
 "t": 1796934103,
 "topics": []
+},
+{
+"id": "t3_1yhs9g8",
+"t": 1796938066,
+"topics": []
+},
+{
+"id": "t3_1yhth3u",
+"t": 1796938066,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yhtck5",
+"t": 1796938066,
+"topics": []
+},
+{
+"id": "t3_1yhsnv9",
+"t": 1796938066,
+"topics": []
+},
+{
+"id": "t3_1yhsbvs",
+"t": 1796938066,
+"topics": []
+},
+{
+"id": "t3_1yhriqz",
+"t": 1796938070,
+"topics": []
+},
+{
+"id": "t3_1yhs1b6",
+"t": 1796938070,
+"topics": []
+},
+{
+"id": "t3_1yhpegv",
+"t": 1796938077,
+"topics": []
+},
+{
+"id": "t3_1yht0p2",
+"t": 1796938077,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhpegv",
+"title": "Lease Takeover for East Williamsburg 1BR/1BA \u2013 $3,450/mo",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhpegv/lease_takeover_for_east_williamsburg_1br1ba_3450mo/",
+"t": 1796938077,
+"author": "",
+"lists": [],
+"snippet": "My partner and I are relocating and have our apartment for the last two years available for lease takeover. We've loved living in this apartment ...",
+"why": ""
+},
+{
+"id": "t3_1yht0p2",
+"title": "Our 1BR w/ water feature",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yht0p2/our_1br_w_water_feature/",
+"t": 1796938077,
+"author": "",
+"lists": [],
+"snippet": "For context, our radiator has been really noisy (water hammering all over) the past weeks so we called our super. Turns out our steam vent wasn't\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhriqz",
+"title": "How thorough are Neptune prenups in New Jersey?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhriqz/how_thorough_are_neptune_prenups_in_new_jersey/",
+"t": 1796938070,
+"author": "",
+"lists": [],
+"snippet": "Between the cost of housing and childcare in Jersey City I think there's a lot more to discuss before getting married than just what each person ...",
+"why": ""
+},
+{
+"id": "t3_1yhs1b6",
+"title": "Jersey City Beauty",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhs1b6/jersey_city_beauty/",
+"t": 1796938070,
+"author": "",
+"lists": [],
+"snippet": "Just a collection of snaps from here and there. Hoping to beautify your feed just a little bit ;)",
+"why": ""
+},
+{
+"id": "t3_1yhs9g8",
+"title": "(Union) Kean Public Safety Threat",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhs9g8/union_kean_public_safety_threat/",
+"t": 1796938066,
+"author": "",
+"lists": [],
+"snippet": "What happened at Kean? They said main campus is closed due to a threat.",
+"why": ""
+},
+{
+"id": "t3_1yhth3u",
+"title": "NJ is one step closer to universal free breakfast in all New Jersey schools",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhth3u/nj_is_one_step_closer_to_universal_free_breakfast/",
+"t": 1796938066,
+"author": "",
+"lists": [],
+"snippet": "79 votes, 11 comments. Lawmakers in NJ advanced a bill to require all schools provide free breakfast for all students daily, regardless of their\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhtck5",
+"title": "What can I do about a street parking hogger?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhtck5/what_can_i_do_about_a_street_parking_hogger/",
+"t": 1796938066,
+"author": "",
+"lists": [],
+"snippet": "Im from Elizabeth, NJ! There is a car on my street that is constantly hogging up 2 spaces. I see it everyday and it's filthy so I can tell it's ...",
+"why": ""
+},
+{
+"id": "t3_1yhsnv9",
+"title": "Best bars to watch MLS?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhsnv9/best_bars_to_watch_mls/",
+"t": 1796938066,
+"author": "",
+"lists": [],
+"snippet": "I'm thinking about popping into a bar or similar to watch the MLS eastern conference finals. I know very little about MLS/soccer in general, ...",
+"why": ""
+},
+{
+"id": "t3_1yhsbvs",
+"title": "2 New Jerseyans in one WWE pack",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhsbvs/2_new_jerseyans_in_one_wwe_pack/",
+"t": 1796938066,
+"author": "",
+"lists": [],
+"snippet": "I thought it was interesting that both people in this WWE Action Figure 2-pack are from New Jersey with Liv Morgan being from Elmwood Park and ...",
+"why": ""
+},
 {
 "id": "t3_1yhq3bo",
 "title": "We did it! Ireland 365k 3,65%",
@@ -7555,6 +7663,18 @@
 "author": "",
 "lists": [],
 "snippet": "113 votes, 43 comments. Stephen Frankovsky suffered head injuries, bruising and other injuries.",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/video/16558680-replay-home-2026-komoka-vs-london-dec-9-6-pm",
+"title": "Replay: Home - 2026 Komoka vs London | Dec 9 @ 6 PM - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/video/16558680-replay-home-2026-komoka-vs-london-dec-9-6-pm",
+"t": 1796868945,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs LaSalle. LiveToday \u00b7 4:00 PM PST. Skidmore College vs VTSU-Castleton. LiveToday \u00b7 5:00 PM PST. Milwaukee vs Iowa. LiveToday \u00b7 6:00 PM PST.",
 "why": ""
 },
 {
@@ -12728,128 +12848,8 @@
 "lists": [],
 "snippet": "Chatham vs Tunstall - Girls Varsity Basketball 12/09/2026 | Watch Live & On Demand. Tunstall High School vs. Chatham High School. Dec 9, 2026 | 4:00 ...",
 "why": ""
-},
-{
-"id": "t3_1yfm4pu",
-"title": "Moving to NYC- Suggestions?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yfm4pu/moving_to_nyc_suggestions/",
-"t": 1796699939,
-"author": "",
-"lists": [],
-"snippet": "23 Male- Should I move to LES/EV or Williamsburg? I am working remote so co-work spaces are necessary for me. Is the public transit safe and ...",
-"why": ""
-},
-{
-"id": "t3_1yflcyn",
-"title": "Boston > Ridgewood",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yflcyn/boston_ridgewood/",
-"t": 1796699939,
-"author": "",
-"lists": [],
-"snippet": "I'd love to hear what it's actually like living there. Safety, parking, subway access, grocery stores, restaurants, etc. Also open to other nearby ...",
-"why": ""
-},
-{
-"id": "t3_1yfja2c",
-"title": "anyone else been approached by a psychic reader while walking ?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfja2c/anyone_else_been_approached_by_a_psychic_reader/",
-"t": 1796699937,
-"author": "",
-"lists": [],
-"snippet": "today i was approached by a lady claiming she had psychic senses then told me to sit with her in the cold windy weather outside today , gave me a\u2026",
-"why": ""
-},
-{
-"id": "https://www.on3.com/college/football/scoreboard/28789/",
-"title": "James Madison vs Delaware - College Football - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/football/scoreboard/28789/",
-"t": 1796699720,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs Delaware.",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-north-carolina-at-totals-dec-09-2026/",
-"title": "James Madison vs North Carolina A&T Totals College Basketball Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-north-carolina-at-totals-dec-09-2026/",
-"t": 1796699510,
-"author": "",
-"lists": [],
-"snippet": "What will be the Total points in the December 9 Men's College Basketball James Madison vs North Carolina A&T game? Get paid $1 per contract when ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/westfield-high-school-chantilly-va/gam13520e565f",
-"title": "Westfield vs Stone Bridge - Boys Junior Varsity Basketball 12/16/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/westfield-high-school-chantilly-va/gam13520e565f",
-"t": 1796699462,
-"author": "",
-"lists": [],
-"snippet": "Watch the Westfield vs Stone Bridge - Boys Junior Varsity Basketball 12/16/2026 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/james-madison-vs-pittsburgh-spreads-dec-26-2026/",
-"title": "December 26, 2026: James Madison vs Pittsburgh Spreads Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/james-madison-vs-pittsburgh-spreads-dec-26-2026/",
-"t": 1796699389,
-"author": "",
-"lists": [],
-"snippet": "What will be the Point difference in the December 26 College Football James Madison vs Pittsburgh game? Get paid $1 per contract when your ...",
-"why": ""
-},
-{
-"id": "t3_1yfin3n",
-"title": "Is this number of violations a red flag?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfin3n/is_this_number_of_violations_a_red_flag/",
-"t": 1796697096,
-"author": "",
-"lists": [],
-"snippet": "I'm looking to move to a new apartment in Brooklyn. This building has 50 units and just want some thoughts on whether this amount of\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfkp67",
-"title": "potentially moving out sooner than later! need guys who could be interested in a feb 1st ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfkp67/potentially_moving_out_sooner_than_later_need/",
-"t": 1796697096,
-"author": "",
-"lists": [],
-"snippet": "hey all! could be subletting my room here in brooklyn in a bit. still not confirmed but if you are a) a man 21-29 b) have a stable income + okay\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfjh5v",
-"title": "Need advice: The landlord lives above me and is so loud. How can I bring this up to them?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfjh5v/need_advice_the_landlord_lives_above_me_and_is_so/",
-"t": 1796697096,
-"author": "",
-"lists": [],
-"snippet": "I live in Brooklyn and moved from a very noisy two way street to a cute and quiet residential block. I am soo happy with the new apartment except ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 168
+"checked_today": 163
 }
