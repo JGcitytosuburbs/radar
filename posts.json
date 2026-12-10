@@ -1,5 +1,5 @@
 {
-"checked": 1796940821,
+"checked": 1796941720,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1402,15 +1402,15 @@
 },
 {
 "key": "schools",
-"count": 30
+"count": 29
 },
 {
 "key": "commute",
-"count": 20
+"count": 19
 },
 {
 "key": "family",
-"count": 17
+"count": 18
 },
 {
 "key": "coop",
@@ -1430,65 +1430,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydkafg",
-"t": 1796489507,
-"topics": []
-},
-{
-"id": "t3_1ydm2g1",
-"t": 1796493120,
-"topics": []
-},
-{
-"id": "t3_1ydlsyy",
-"t": 1796493120,
-"topics": []
-},
-{
-"id": "t3_1ydlp5a",
-"t": 1796493120,
-"topics": []
-},
-{
-"id": "t3_1ydfuov",
-"t": 1796493120,
-"topics": []
-},
-{
-"id": "t3_1ydld6q",
-"t": 1796493124,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ydluqg",
-"t": 1796493124,
-"topics": []
-},
-{
-"id": "t3_1ydmmvr",
-"t": 1796494033,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-ridgewood-nj/gamb1b41320b1",
-"t": 1796459854,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ydm78g",
-"t": 1796498325,
-"topics": []
-},
-{
-"id": "t3_1ydmri7",
-"t": 1796498327,
-"topics": []
-},
 {
 "id": "t3_1ydmqgu",
 "t": 1796498327,
@@ -5646,9 +5587,198 @@
 "id": "t3_1yht0p2",
 "t": 1796938077,
 "topics": []
+},
+{
+"id": "t3_1yhteem",
+"t": 1796941670,
+"topics": []
+},
+{
+"id": "t3_1yhtr29",
+"t": 1796941670,
+"topics": []
+},
+{
+"id": "t3_1yho8y2",
+"t": 1796941670,
+"topics": []
+},
+{
+"id": "t3_1yht6ip",
+"t": 1796941670,
+"topics": []
+},
+{
+"id": "t3_1yhp7up",
+"t": 1796941672,
+"topics": []
+},
+{
+"id": "t3_1yhsyeq",
+"t": 1796941672,
+"topics": []
+},
+{
+"id": "t3_1yhu2qw",
+"t": 1796941674,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yhotnt",
+"t": 1796941681,
+"topics": []
+},
+{
+"id": "t3_1yhri5n",
+"t": 1796941681,
+"topics": []
+},
+{
+"id": "t3_1yhuivq",
+"t": 1796941681,
+"topics": []
+},
+{
+"id": "t3_1yhtq4r",
+"t": 1796941681,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhotnt",
+"title": "LEASE TAKEOVER | Available Now | Through June 30, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhotnt/lease_takeover_lic_waterfront_studio_3765mo/",
+"t": 1796941681,
+"author": "",
+"lists": [],
+"snippet": "Manhattan skyline views, private balcony, tons of light. Gym, 24/7 front desk. Tennis courts, outdoor deck Pets allowed. DM me if you have questions, ...",
+"why": ""
+},
+{
+"id": "t3_1yhri5n",
+"title": "1bed - by Roosevelt Ave subway stop. Elevator and Laundry. Available now.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhri5n/1bed_woodside_2400_by_roosevelt_ave_subway_stop/",
+"t": 1796941681,
+"author": "",
+"lists": [],
+"snippet": "Two blocks away from 7, E, F, M and R trains at the Roosevelt Avenue station. Location: https://maps.app.goo.gl/pRM1C2NZXDpUMWA99 To qualify\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhuivq",
+"title": "3333 Broadway?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhuivq/3333_broadway/",
+"t": 1796941681,
+"author": "",
+"lists": [],
+"snippet": "New to NYc and looking to move there from Jan 1, but I've seen some concerns and complaints online so wanted to verify :/ I would be moving in ...",
+"why": ""
+},
+{
+"id": "t3_1yhtq4r",
+"title": "\"Pre-war apartment\" what does that even mean? A guide.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhtq4r/prewar_apartment_what_does_that_even_mean_a_guide/",
+"t": 1796941681,
+"author": "",
+"lists": [],
+"snippet": "Multiple Dwelling Law of 1929 was also a massive shift in housing standards, and prior to that 1901 Tenement House Act for NYC (aka \"New Law\") had a ...",
+"why": ""
+},
+{
+"id": "t3_1yhu2qw",
+"title": "Holiday Cheer",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhu2qw/holiday_cheer/",
+"t": 1796941674,
+"author": "",
+"lists": [],
+"snippet": "To the person driving down Montgomery who pulled over to give my toddler some goodies and $10, I hope and pray God blesses you endlessly.",
+"why": ""
+},
+{
+"id": "t3_1yhp7up",
+"title": "US coast guard and newport mall - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yhp7up/us_coast_guard_and_newport_mall/",
+"t": 1796941672,
+"author": "",
+"lists": [],
+"snippet": "I work around the area and was in the mall for lunch and saw US coast guard. Do we know what's going on?",
+"why": ""
+},
+{
+"id": "t3_1yhsyeq",
+"title": "ICE IN HOBOKEN GOING DOWN WILLOW TOWARDS JC",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yhsyeq/ice_in_hoboken_going_down_willow_towards_jc/",
+"t": 1796941672,
+"author": "",
+"lists": [],
+"snippet": "Great video, WTH. We're you blindfolded when you recorded this?",
+"why": ""
+},
+{
+"id": "t3_1yhteem",
+"title": "Here's what's happening in Jersey this weekend \u2013 12/11-12/13 \u2013 Broken out by county",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhteem/heres_whats_happening_in_jersey_this_weekend/",
+"t": 1796941670,
+"author": "",
+"lists": [],
+"snippet": "For upcoming activities across the state check out our atlas: https://rmn.pub/event-atlas Atlantic County Christmas Fantasy with Lights \u2014 Fri Dec ...",
+"why": ""
+},
+{
+"id": "t3_1yhtr29",
+"title": "Free NJ Weekend Events from 12/10/26 to 12/13/26",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhtr29/free_nj_weekend_events_from_121026_to_121326/",
+"t": 1796941670,
+"author": "",
+"lists": [],
+"snippet": "This weekend the events are starting early. They start tonight! Get ready for Christmas events, Chanukah events, markets and more!",
+"why": ""
+},
+{
+"id": "t3_1yho8y2",
+"title": "really good AYCE Sushi",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yho8y2/really_good_ayce_sushi/",
+"t": 1796941670,
+"author": "",
+"lists": [],
+"snippet": "Mizu 36 in WLB - surpisingly high quality for AYCE... and good service!",
+"why": ""
+},
+{
+"id": "t3_1yht6ip",
+"title": "Ezpass call center",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yht6ip/ezpass_call_center/",
+"t": 1796941670,
+"author": "",
+"lists": [],
+"snippet": "There is no reason why someone should be sitting on hold for more than an hour to speak to someone about their ezpass account. With all the money\u2026",
+"why": ""
+},
 {
 "id": "t3_1yht1oy",
 "title": "Asking for a price concession due to impending nearby construction?",
@@ -12716,140 +12846,8 @@
 "lists": [],
 "snippet": "Long shot, but looking for a vet tech who can administer insulin in Jersey City. Have called a few pet sitters but none do medical stuff. Feels\u2026",
 "why": ""
-},
-{
-"id": "t3_1yfmvf5",
-"title": "Brooklyn Move Feb 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfmvf5/brooklyn_move_feb_2027/",
-"t": 1796704035,
-"author": "",
-"lists": [],
-"snippet": "Hi! Currently live out of state and am planning a move to Brooklyn in February of 2027. Feeling very overwhelmed with the number of options and\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfku08",
-"title": "1BR in LIC lease takeover (1 month covered!)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfku08/1br_in_lic_lease_takeover_1_month_covered/",
-"t": 1796704035,
-"author": "",
-"lists": [],
-"snippet": "Looking for someone to take over our lease of a waterfront 1-bedroom apartment with balcony with Empire State Building view in Long Island City ...",
-"why": ""
-},
-{
-"id": "t3_1yflj32",
-"title": "78th St Upper East Side Studio Apartment - $2850/mo Available Mid Jan",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yflj32/78th_st_upper_east_side_studio_apartment_2850mo/",
-"t": 1796704035,
-"author": "",
-"lists": [],
-"snippet": "Hello! I am moving out of my upper east side studio to live with my partner. Management is offering a lease break for the remaining 6 months of ...",
-"why": ""
-},
-{
-"id": "t3_1yfl9d2",
-"title": "Has anyone ever been able to pickup, ABC, CBS, FOX, and NBC on an over the air digital ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfl9d2/has_anyone_ever_been_able_to_pickup_abc_cbs_fox/",
-"t": 1796704035,
-"author": "",
-"lists": [],
-"snippet": "Yes I added a channel master OBTV Filter and have a flat antenna angled towards the Empire State Building and can pull all four.",
-"why": ""
-},
-{
-"id": "t3_1yfnhl0",
-"title": "MetroNest",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfnhl0/metronest/",
-"t": 1796704035,
-"author": "",
-"lists": [],
-"snippet": "I'll be moving to NYC in January and am in touch with MetroNest and was wondering how they are since the apartment seems nice and relatively\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfkxqa",
-"title": "[EAST VILLAGE] $1,630 room in prime EV location",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfkxqa/east_village_1630_room_in_prime_ev_location/",
-"t": 1796704035,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone, looking for someone to move in January 1st. Room in 3-bedroom and 2-bathroom apartment, you will be sharing restroom only with one\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfn2mo",
-"title": "Looking for Someone in Northern NJ to Repair a Zoo Med NT-6P Paludarium",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfn2mo/looking_for_someone_in_northern_nj_to_repair_a/",
-"t": 1796704025,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for someone in Northern New Jersey who has experience repairing reptile enclosures, glass terrariums, or aquarium frames.",
-"why": ""
-},
-{
-"id": "t3_1yfmtvr",
-"title": "New Jersey has the best chinese take out anywhere-my favorite bedtime snack",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfmtvr/new_jersey_has_the_best_chinese_take_out/",
-"t": 1796704025,
-"author": "",
-"lists": [],
-"snippet": "If you're ever in the heights in Jersey City, please try Lee's on Summit Ave. I've been eating there since 97.",
-"why": ""
-},
-{
-"id": "t3_1yfce1y",
-"title": "Pork roll is so good! You guys turned me on!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfce1y/pork_roll_is_so_good_you_guys_turned_me_on/",
-"t": 1796704025,
-"author": "",
-"lists": [],
-"snippet": "Anyways it's so fun holding up the left lane and seeing how angry you guys get. Extremely funny how angry seething you all get. Makes my day.",
-"why": ""
-},
-{
-"id": "t3_1yflir5",
-"title": "Lost my job today. I feel so sad. Have you ever lost a job you loved? What was the outcome?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yflir5/lost_my_job_today_i_feel_so_sad_have_you_ever/",
-"t": 1796704025,
-"author": "",
-"lists": [],
-"snippet": "65 votes, 39 comments. I'm 24M. Currently finishing my Bachelor's in May 2027. I worked at my local library. It was my dream job.",
-"why": ""
-},
-{
-"id": "t3_1yfjc8g",
-"title": "Freestyle Flashback",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfjc8g/freestyle_flashback/",
-"t": 1796704025,
-"author": "",
-"lists": [],
-"snippet": "Who is going? January 16th in Englewood. I want to go but hubby is not into it at all.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 163
+"checked_today": 169
 }
