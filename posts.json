@@ -1,5 +1,5 @@
 {
-"checked": 1796933239,
+"checked": 1796934145,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1406,11 +1406,11 @@
 },
 {
 "key": "commute",
-"count": 19
+"count": 20
 },
 {
 "key": "family",
-"count": 16
+"count": 17
 },
 {
 "key": "coop",
@@ -1430,48 +1430,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydijxu",
-"t": 1796488297,
-"topics": []
-},
-{
-"id": "t3_1yd4q0e",
-"t": 1796488301,
-"topics": []
-},
-{
-"id": "t3_1yda5m0",
-"t": 1796488301,
-"topics": []
-},
-{
-"id": "t3_1yd4744",
-"t": 1796488301,
-"topics": []
-},
-{
-"id": "t3_1ydjk9s",
-"t": 1796488301,
-"topics": []
-},
-{
-"id": "t3_1yd5lkz",
-"t": 1796488301,
-"topics": []
-},
-{
-"id": "t3_1ydi748",
-"t": 1796488301,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yd9lvc",
-"t": 1796488301,
-"topics": []
-},
 {
 "id": "t3_1yd8siv",
 "t": 1796488301,
@@ -5643,9 +5601,150 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yhqpgx",
+"t": 1796934092,
+"topics": []
+},
+{
+"id": "t3_1yhnhsm",
+"t": 1796934092,
+"topics": []
+},
+{
+"id": "t3_1yhr5m9",
+"t": 1796934094,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yhr4w1",
+"t": 1796934096,
+"topics": []
+},
+{
+"id": "t3_1yhqmfk",
+"t": 1796934096,
+"topics": [
+"commute",
+"afford"
+]
+},
+{
+"id": "t3_1yhqhzz",
+"t": 1796934103,
+"topics": []
+},
+{
+"id": "t3_1yhquvw",
+"t": 1796934103,
+"topics": []
+},
+{
+"id": "t3_1yhrybi",
+"t": 1796934103,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhqhzz",
+"title": "Moving out of my East Williamsburg apartment ($2549 including utilities)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhqhzz/moving_out_of_my_east_williamsburg_apartment_2549/",
+"t": 1796934103,
+"author": "",
+"lists": [],
+"snippet": "Apartment details: 125 square feet room, including bathroom, furnished. Amenities include: fitness center, laundry room and roof deck Location: 9\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhquvw",
+"title": "NYC 90 Day Rent Increase Housing Law",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhquvw/nyc_90_day_rent_increase_housing_law/",
+"t": 1796934103,
+"author": "",
+"lists": [],
+"snippet": "Hi NYC Apartments! My landlord just sent a rent renewal increase of over 5% less than 90 days before my lease is supposed to be re-signed.",
+"why": ""
+},
+{
+"id": "t3_1yhrybi",
+"title": "Looking for a 2br apt in Lower/Mid Manhattan - Sublease - Jan to Jun 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhrybi/looking_for_a_2br_apt_in_lowermid_manhattan/",
+"t": 1796934103,
+"author": "",
+"lists": [],
+"snippet": "My friend and I (F) are moving into the city in Jan and looking for a 2 bedroom apt in Manhattan. Hoping to find an apt where the total rent ...",
+"why": ""
+},
+{
+"id": "t3_1yhr4w1",
+"title": "Rent increase without new lease.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhr4w1/rent_increase_without_new_lease/",
+"t": 1796934096,
+"author": "",
+"lists": [],
+"snippet": "Hello all. The online payment app that my landlord uses to collect our rent states that starting January 1, my rent will go up a certain ...",
+"why": ""
+},
+{
+"id": "t3_1yhqmfk",
+"title": "Marin light rail ticket check",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhqmfk/marin_light_rail_ticket_check/",
+"t": 1796934096,
+"author": "",
+"lists": [],
+"snippet": "I see all walks of life jumping the path. Like full grown adults with nice attire who can clearly afford the fare.",
+"why": ""
+},
+{
+"id": "t3_1yhr5m9",
+"title": "Hoboken library seems rarely not closed for renovation",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yhr5m9/hoboken_library_seems_rarely_not_closed_for/",
+"t": 1796934094,
+"author": "",
+"lists": [],
+"snippet": "This time they are closed from November to February. They were closed for a month just a while ago. My kid aged out of children's books the ...",
+"why": ""
+},
+{
+"id": "t3_1yhqpgx",
+"title": "recorded our debut album in Englewood and got Howie Weinberg to master it",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhqpgx/north_jersey_punk_band_recorded_our_debut_album/",
+"t": 1796934092,
+"author": "",
+"lists": [],
+"snippet": "My band The Stay At Home Dads tracked our record \"Persnickety\" at The Music Factory in Englewood and had Howie Weinberg master it.",
+"why": ""
+},
+{
+"id": "t3_1yhnhsm",
+"title": "Barber / Men's Hairstylist Relocating to North Jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhnhsm/barber_mens_hairstylist_relocating_to_north_jersey/",
+"t": 1796934092,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm moving to New Jersey from out of state and looking for an opportunity to work in an upscale, boutique barbershop or salon that\u2026",
+"why": ""
+},
 {
 "id": "t3_1yhgpr4",
 "title": "House for sale, newly renovated inside, trashed on outside.",
@@ -12749,104 +12848,8 @@
 "lists": [],
 "snippet": "128 votes, 26 comments. Foreclosure with some water damage in the basement- getting fixed now.",
 "why": ""
-},
-{
-"id": "t3_1yfjd1r",
-"title": "How much do I need to save?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfjd1r/how_much_do_i_need_to_save/",
-"t": 1796697094,
-"author": "",
-"lists": [],
-"snippet": "I'm planning on using a 401k loan for down payment and savings/home buyer assistance program for my closing costs. I'm getting savings ready for\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfj9u8",
-"title": "In my housing market it costs about $2000 a month to rent an apt and $4000 for a monthly ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfj9u8/in_my_housing_market_it_costs_about_2000_a_month/",
-"t": 1796697094,
-"author": "",
-"lists": [],
-"snippet": "It just seems like it doesn't make sense, but I'm curious if there's a case to be made. Obviously it's nice to be in control of where you live ...",
-"why": ""
-},
-{
-"id": "t3_1yfhxfz",
-"title": "We did it! Toronto 999k 3.9%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfhxfz/we_did_it_toronto_999k_39/",
-"t": 1796697094,
-"author": "",
-"lists": [],
-"snippet": "We went up to asking. It had previously been listed for ~1.2. Think they had a tough time selling it. It's huge though. Fully detached.",
-"why": ""
-},
-{
-"id": "t3_1yficag",
-"title": "Bayonne Flyer",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yficag/bayonne_flyer/",
-"t": 1796697089,
-"author": "",
-"lists": [],
-"snippet": "I rarely make Reddit posts but these flyers are getting ridiculous. There's no way in hell that I'm on 34th street in Bayonne just trying to get ...",
-"why": ""
-},
-{
-"id": "t3_1yfdpnz",
-"title": "Bruce Alston @ Fulop's Christmas Party",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfdpnz/bruce_alston_fulops_christmas_party/",
-"t": 1796697089,
-"author": "",
-"lists": [],
-"snippet": "I have no problem with the Tupac impersonator at the Christmas Party. What I do have a problem with, however, is Fulop's association with Bruce\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfir93",
-"title": "Electricity for Newport apartment",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfir93/electricity_for_newport_apartment/",
-"t": 1796697089,
-"author": "",
-"lists": [],
-"snippet": "I am planning to move into one of the newport rental apartments wanted to cross check what is the electricity bill for 2b2b apartment or 2b1b\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfh81z",
-"title": "Student looking for pediatric preceptor",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfh81z/student_looking_for_pediatric_preceptor/",
-"t": 1796697089,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm a Nurse Practitioner student and RN at Jersey City MedicaI Center. Im wondering if anyone would know of a a provider, can be MD, ...",
-"why": ""
-},
-{
-"id": "t3_1yfhewe",
-"title": "Things to do in Jersey City this week | December 7\u201313, 2026",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfhewe/things_to_do_in_jersey_city_this_week_december/",
-"t": 1796697089,
-"author": "",
-"lists": [],
-"snippet": "Hey JC! Hope everyone had a good weekend. Here's another roundup of things happening around Jersey City this week. I found a pretty good mix of ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 170
+"checked_today": 178
 }
