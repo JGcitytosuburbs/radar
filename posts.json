@@ -1,5 +1,5 @@
 {
-"checked": 1796919698,
+"checked": 1796920595,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1388,11 +1388,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/events/morristown-senior-high-school-morristown-ny/gamb66ffc30f4",
-"t": 1796431366,
-"topics": []
-},
 {
 "id": "t3_1yd4n0f",
 "t": 1796438001,
@@ -5607,6 +5602,11 @@
 "id": "t3_1yhlvi4",
 "t": 1796919658,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/nj-ice-hockey-conference-by-conference-divisional-alignments-for-2026-27.html",
+"t": 1796918298,
+"topics": []
 }
 ],
 "held": [
@@ -5707,6 +5707,18 @@
 "why": ""
 },
 {
+"id": "https://www.nj.com/highschoolsports/2026/12/nj-ice-hockey-conference-by-conference-divisional-alignments-for-2026-27.html",
+"title": "N.J. ice hockey conference-by-conference divisional alignments for 2026-27 - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/nj-ice-hockey-conference-by-conference-divisional-alignments-for-2026-27.html",
+"t": 1796918298,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 10, 2026, 10:54 a.m.. Boys Hockey: NJSIAA Public Final- Ridgewood vs Bridgewater-Raritan, March 9, Stanley Xenakis (18) of ...",
+"why": ""
+},
+{
 "id": "t3_1yhkbz6",
 "title": "AVAILABLE NOW \u2013 $2,500 LES Studio | Prime Orchard Street Location",
 "sub": "NYCapartments",
@@ -5776,6 +5788,18 @@
 "author": "",
 "lists": [],
 "snippet": "We just bought a house a month ago and decided to change the vinyl plank flooring for other vinyl plank flooring because of pet urine odor from\u2026",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/san-gabriel-academy-vs-summit-fontana/12-10-2026/?c=2ddc87e8-0d3d-4d6d-b6a9-fdc910cc277b",
+"title": "Summit vs San Gabriel Academy | Basketball | 12/10/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/san-gabriel-academy-vs-summit-fontana/12-10-2026/?c=2ddc87e8-0d3d-4d6d-b6a9-fdc910cc277b",
+"t": 1796912704,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Summit (Fontana, CA) vs San Gabriel Academy (San Gabriel, CA) Non-Conference Basketball Game ...",
 "why": ""
 },
 {
@@ -6760,6 +6784,18 @@
 "author": "",
 "lists": [],
 "snippet": "| Published: Dec. 09, 2026, 8:04 p.m.. Girls Ice Hockey: Glen Rock/Ridgewood vs. Princeton Day, December 2, Alexis Moslin (22) of Princeton Day ...",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/leagues/10826825-ontario-hockey-league-ohl/videos?nav_id=679&playing=16556413",
+"title": "Bogdan Yakushevsky Hat Trick Goal (14) | 2026 Windsor Spitfires vs London Knights | Dec 8",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/leagues/10826825-ontario-hockey-league-ohl/videos?nav_id=679&playing=16556413",
+"t": 1796864523,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs LaSalle. LiveToday \u00b7 4:00 PM PST. Pembina U18 AAA vs Bruins U18 AAA. LiveToday \u00b7 4:00 PM PST. Komoka vs London. LiveToday \u00b7 4:00 PM PST.",
 "why": ""
 },
 {
@@ -12773,44 +12809,8 @@
 "lists": [],
 "snippet": "Turn your artwork into a beautiful, table-ready placemat! Join the Make for Rescue Initiative to learn a relaxing art method and create a\u2026",
 "why": ""
-},
-{
-"id": "t3_1yesnmh",
-"title": "Mobile Mechanic - Serving Maplewood!",
-"sub": "Maplewood",
-"where": "r/Maplewood",
-"url": "https://www.reddit.com/r/Maplewood/comments/1yesnmh/mobile_mechanic_serving_maplewood/",
-"t": 1796677686,
-"author": "",
-"lists": [],
-"snippet": "He does everything from oil changes, brakes and battery replacements to diagnostics, pre-purchase inspections and more complex repairs. He comes ...",
-"why": ""
-},
-{
-"id": "t3_1yfc5hu",
-"title": "BRAND NEW APARTMENT, BUSHWICK, BK, $1700 a month. PERMANENT MOVE IN",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfc5hu/brand_new_apartment_bushwick_bk_1700_a_month/",
-"t": 1796677681,
-"author": "",
-"lists": [],
-"snippet": "Located in Bushwick, Brooklyn for $1700/month. Walking distance to the L & M trains. 1 block from Maria Hernandez Park. In ...",
-"why": ""
-},
-{
-"id": "t3_1yfbfjc",
-"title": "Murray Hill Room Available!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfbfjc/murray_hill_room_available/",
-"t": 1796677681,
-"author": "",
-"lists": [],
-"snippet": "Looking for a female roommate to sign onto a lease for a 2-bedroom in Murray Hill. The ideal candidate is ready to sign this week and is open to\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 171
+"checked_today": 167
 }
