@@ -1,5 +1,5 @@
 {
-"checked": 1796909596,
+"checked": 1796910775,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -304,13 +304,13 @@
 "title": "What is a known stable of the town you live in? Famous landmark? Famous Celebrity? etc.",
 "sub": "newjersey",
 "where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfci6i/what_is_a_known_stable_of_the_town_you_live_in/",
+"url": "https://www.reddit.com/r/newjersey/comments/1yfci6i/what_is_a_known_stable_of_the_town_you_live_in/video/",
 "t": 1796682228,
 "author": "",
 "lists": [
 "nj"
 ],
-"snippet": "I am suprised more and more that people visit the Columbus flea market. I have only visited there only a handful times in my life as visiting ...",
+"snippet": "42 votes, 165 comments. I am suprised more and more that people visit the Columbus flea market. I have only visited there only a handful times in ...",
 "why": ""
 },
 {
@@ -1388,21 +1388,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycrgg7",
-"t": 1796430771,
-"topics": []
-},
-{
-"id": "t3_1yd2n1j",
-"t": 1796430771,
-"topics": []
-},
-{
-"id": "t3_1yd2m84",
-"t": 1796430771,
-"topics": []
-},
 {
 "id": "t3_1yczxrq",
 "t": 1796430775,
@@ -5608,9 +5593,60 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yhid9p",
+"t": 1796910726,
+"topics": []
+},
+{
+"id": "t3_1yhi5fa",
+"t": 1796910726,
+"topics": []
+},
+{
+"id": "t3_1yhh0k4",
+"t": 1796910726,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhid9p",
+"title": "Free And Clear \u2022 Basking Ridge, NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhid9p/free_and_clear_basking_ridge_nj/",
+"t": 1796910726,
+"author": "",
+"lists": [],
+"snippet": "Free And Clear \u2022 Basking Ridge, NJ. Photo \u00b7 i.redd.it. Open. Have a great day, folks! Upvote 1. Downvote 0 Go to comments",
+"why": ""
+},
+{
+"id": "t3_1yhi5fa",
+"title": "What does Newark already have that other cities are trying to build?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhi5fa/what_does_newark_already_have_that_other_cities/",
+"t": 1796910726,
+"author": "",
+"lists": [],
+"snippet": "Been reading The Death and Life of Great American Cities by Jane Jacobs. For those unfamiliar with her, she was a writer and activist who ...",
+"why": ""
+},
+{
+"id": "t3_1yhh0k4",
+"title": "Looking for an in-person personal trainer in Central NJ (Union/Middlesex County)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhh0k4/looking_for_an_inperson_personal_trainer_in/",
+"t": 1796910726,
+"author": "",
+"lists": [],
+"snippet": "My primary goals are building muscle, improving my overall strength, and achieving a more sculpted, feminine physique, with an emphasis on arms, ...",
+"why": ""
+},
 {
 "id": "t3_1yhgsra",
 "title": "Looking for a room around $1600 or less",
@@ -12774,44 +12810,8 @@
 "lists": [],
 "snippet": "My goal is to create a group to make some you tube and instagram reels. I'm funny and creative if you are too hit me up Jersey city.",
 "why": ""
-},
-{
-"id": "t3_1yf5ymp",
-"title": "Physical therapist recs?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yf5ymp/physical_therapist_recs/",
-"t": 1796667986,
-"author": "",
-"lists": [],
-"snippet": "Hi all - I had surgery on my Achilles a few weeks ago and am starting to think about PT. I had a good experience at the JAG in downtown JC years ...",
-"why": ""
-},
-{
-"id": "t3_1yf2t77",
-"title": "Weather",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yf2t77/weather/",
-"t": 1796667986,
-"author": "",
-"lists": [],
-"snippet": "This is my third year living on the east coast and the Decembers have always been cold. Im really surprised with the current weather, ...",
-"why": ""
-},
-{
-"id": "t3_1yf6szo",
-"title": "Top floor, bright and stylish Williamsburg/Greenpoint 2bd apt (Dec 24-Jan 31)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yf6szo/top_floor_bright_and_stylish/",
-"t": 1796665289,
-"author": "",
-"lists": [],
-"snippet": "Our apartment on the border of Greenpoint and Williamsburg, one block from McCarren Park and two blocks from the G train, is available from ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 167
+"checked_today": 170
 }
