@@ -1,5 +1,5 @@
 {
-"checked": 1796916071,
+"checked": 1796916979,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1388,11 +1388,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yd2k28",
-"t": 1796430775,
-"topics": []
-},
 {
 "id": "t3_1yd0vx6",
 "t": 1796430775,
@@ -5608,6 +5603,11 @@
 "id": "t3_1yhkbz6",
 "t": 1796916031,
 "topics": []
+},
+{
+"id": "https://ny2lasports.com/article_one.aspx?articleid=6779",
+"t": 1796879691,
+"topics": []
 }
 ],
 "held": [
@@ -6257,6 +6257,18 @@
 "author": "",
 "lists": [],
 "snippet": "Purrfect Catpanion is urgently seeking new fosters throughout Hudson County to help us care for cats in need, as every cat we save needs a safe ...",
+"why": ""
+},
+{
+"id": "https://ny2lasports.com/article_one.aspx?articleid=6779",
+"title": "Game Recap: Ridgewood vs. Riverside Brookfield - NY2LA Sports",
+"sub": "",
+"where": "ny2lasports.com",
+"url": "https://ny2lasports.com/article_one.aspx?articleid=6779",
+"t": 1796879691,
+"author": "",
+"lists": [],
+"snippet": "GAME RECAP: RIDGEWOOD VS. RIVERSIDE BROOKFIELD. Dan Gibbs \u2014 Contributing Editor - NY2LASPORTS.COM. Riverside Brookfield traveled up to take on ...",
 "why": ""
 },
 {
@@ -12798,20 +12810,8 @@
 "lists": [],
 "snippet": "Hey everyone, I've been going to PureGym in Journal Square regularly, and they recently renovated the gym. Some of my friends mentioned that it's ...",
 "why": ""
-},
-{
-"id": "t3_1yf9r6g",
-"title": "Port Libert\u00e9 Residents",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yf9r6g/port_libert%C3%A9_residents/",
-"t": 1796677675,
-"author": "",
-"lists": [],
-"snippet": "Does anyone here live at Port Libert\u00e9 or work with the realty or management? I am a Licensed Massage Therapist and I want to create a connection ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 164
 }
