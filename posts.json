@@ -1,5 +1,5 @@
 {
-"checked": 1796880277,
+"checked": 1796881175,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1427,7 +1427,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 31
+"count": 32
 },
 {
 "key": "schools",
@@ -1439,7 +1439,7 @@
 },
 {
 "key": "family",
-"count": 18
+"count": 17
 },
 {
 "key": "towns",
@@ -1459,48 +1459,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycwan6",
-"t": 1796415434,
-"topics": []
-},
-{
-"id": "t3_1yctzx4",
-"t": 1796415434,
-"topics": []
-},
-{
-"id": "t3_1ycy52t",
-"t": 1796417234,
-"topics": []
-},
-{
-"id": "t3_1ycxx1w",
-"t": 1796417234,
-"topics": []
-},
-{
-"id": "t3_1ycx6kh",
-"t": 1796417234,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1ycsxbq",
-"t": 1796417234,
-"topics": []
-},
-{
-"id": "t3_1yctvlt",
-"t": 1796417245,
-"topics": []
-},
-{
-"id": "t3_1ycw107",
-"t": 1796417245,
-"topics": []
-},
 {
 "id": "t3_1ycuwm4",
 "t": 1796419044,
@@ -5681,9 +5639,147 @@
 "id": "t3_1yh7sxp",
 "t": 1796873756,
 "topics": []
+},
+{
+"id": "t3_1yh4t55",
+"t": 1796881127,
+"topics": []
+},
+{
+"id": "t3_1yh5qkh",
+"t": 1796881127,
+"topics": []
+},
+{
+"id": "t3_1yhaax9",
+"t": 1796881127,
+"topics": []
+},
+{
+"id": "t3_1yh7xd6",
+"t": 1796881127,
+"topics": []
+},
+{
+"id": "t3_1yha1pt",
+"t": 1796881129,
+"topics": []
+},
+{
+"id": "t3_1yh70ed",
+"t": 1796881129,
+"topics": []
+},
+{
+"id": "t3_1yh7vli",
+"t": 1796881129,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yh8lm4",
+"t": 1796881129,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yha1pt",
+"title": "Missing dog",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yha1pt/missing_dog/",
+"t": 1796881129,
+"author": "",
+"lists": [],
+"snippet": "Hi all posting for visibility! A neighbor lost his pittie in the Hamilton park area. Her name is Sammy and she is a 40ish pound staffy wearing a\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh70ed",
+"title": "128 Glenwood Ave Council Vote",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh70ed/128_glenwood_ave_council_vote/",
+"t": 1796881129,
+"author": "",
+"lists": [],
+"snippet": "17 votes, 31 comments. Council vote tonight on Ordinance 26-101, for the city to purchase 128 Glenwood for ~$1.24 million with Open Space Trust ...",
+"why": ""
+},
+{
+"id": "t3_1yh7vli",
+"title": "anywhere hiring in jc ?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh7vli/anywhere_hiring_in_jc/",
+"t": 1796881129,
+"author": "",
+"lists": [],
+"snippet": "can be any location that doesn't require too much experience , i'm a student and can only afford a part time job rn preferably around the newport\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh8lm4",
+"title": "Queens-Based Tea Shop Arteassan Opens in Jersey City",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh8lm4/queensbased_tea_shop_arteassan_opens_in_jersey/",
+"t": 1796881129,
+"author": "",
+"lists": [],
+"snippet": "Queens-based Arteassan Tea & Coffee is preparing to open its first New Jersey location in Jersey City, bringing a menu of inventive milk teas, ...",
+"why": ""
+},
+{
+"id": "t3_1yh4t55",
+"title": "Posting on behalf of the Hoboken/JC auto club, Toys for Tots Charity road rally in North ...",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yh4t55/posting_on_behalf_of_the_hobokenjc_auto_club_toys/",
+"t": 1796881127,
+"author": "",
+"lists": [],
+"snippet": "Hi all. I run the Hoboken / JC automotive and F1 group and some of us are attending the SCCA's 36th annual Toys for Tots charity road rally in ...",
+"why": ""
+},
+{
+"id": "t3_1yh5qkh",
+"title": "Trader Joe's micro totes",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yh5qkh/trader_joes_micro_totes/",
+"t": 1796881127,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know if Trader Joe's has the micro totes (foldable ones that goes in the mini bag)? TIA!!",
+"why": ""
+},
+{
+"id": "t3_1yhaax9",
+"title": "Now hiring",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yhaax9/now_hiring/",
+"t": 1796881127,
+"author": "",
+"lists": [],
+"snippet": "NOW HIRING \u2013 PIZZA MAKER! My friends at Mario's Pizza in Hoboken are looking for an experienced pizza maker to join their team!",
+"why": ""
+},
+{
+"id": "t3_1yh7xd6",
+"title": "URGENT: Local Cat Fosters Needed - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yh7xd6/urgent_local_cat_fosters_needed/",
+"t": 1796881127,
+"author": "",
+"lists": [],
+"snippet": "Purrfect Catpanion is urgently seeking new fosters throughout Hudson County to help us care for cats in need, as every cat we save needs a safe ...",
+"why": ""
+},
 {
 "id": "t3_1yh7285",
 "title": "NEED TO SUBLET A ROOM",
@@ -12787,104 +12883,8 @@
 "lists": [],
 "snippet": "Animal rescues need support more than ever, and all ticket sales will go straight to the animals. Help us make this new initiative a success by ...",
 "why": ""
-},
-{
-"id": "t3_1yetmrr",
-"title": "Popup art workshop- Play with prints, make your own accent pillow, tote or grocery bag",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yetmrr/popup_art_workshop_play_with_prints_make_your_own/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "We are opening sign ups for this workshops in collab with Keep Creating Art Wellness Center at Lackawanna! No art genes needed.",
-"why": ""
-},
-{
-"id": "t3_1yer4bj",
-"title": "Did you know Rutgers has a program helping local high school students explore careers in ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yer4bj/did_you_know_rutgers_has_a_program_helping_local/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "Please interact As part of a community health awareness project, I wanted to highlight a program at Rutgers Robert Wood Johnson Medical School ...",
-"why": ""
-},
-{
-"id": "t3_1yerzl5",
-"title": "New Jersey has some of the best bakery fresh bread in America....my shelf elf Oogatz confirms",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yerzl5/new_jersey_has_some_of_the_best_bakery_fresh/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "60 votes, 10 comments. I got into it with someone who claims we don't have bakeries. I'm sorry you only go to supermarkets and don't venture out ...",
-"why": ""
-},
-{
-"id": "t3_1yev8l4",
-"title": "Moving to a new town, what would be the best choices?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yev8l4/moving_to_a_new_town_what_would_be_the_best/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "I do want a place (not a fancy, big apartment) that the rent is at a reasonable prices($1.6k per month) and has access to grocery stores not being way ...",
-"why": ""
-},
-{
-"id": "t3_1yetiv8",
-"title": "Found Dog in North Bergen, at NB police station",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yetiv8/found_dog_in_north_bergen_at_nb_police_station/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "Cross posting for visibility. If she's your girl, I hope you're reunited soon!",
-"why": ""
-},
-{
-"id": "t3_1yetapr",
-"title": "Is this true and are portions of our property tax funding this? Shouldn't this be pro-bono and ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yetapr/is_this_true_and_are_portions_of_our_property_tax/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "This isn't new, it's been policy since 2018. No it doesn't come from property taxes, yes it comes from the state budget. The services are pro bono ...",
-"why": ""
-},
-{
-"id": "t3_1yeua4h",
-"title": "Young nj guy and I don't know if I should say shore to sound local",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yeua4h/young_nj_guy_and_i_dont_know_if_i_should_say/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "I love NJ but my family has always been split on shore and beach so I don't know. My father was an NY transplant and my mom lived in Bergen ...",
-"why": ""
-},
-{
-"id": "t3_1yerr5o",
-"title": "randolph driving test",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yerr5o/randolph_driving_test/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "how does the test look? i took my first test maybe a year or two ago in rahway but i failed. i was at college so i couldnt practice driving but ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 153
 }
