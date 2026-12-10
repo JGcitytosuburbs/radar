@@ -1,5 +1,5 @@
 {
-"checked": 1796930533,
+"checked": 1796931435,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1320,21 +1320,6 @@
 ],
 "snippet": "I'm a single dad with a 9-year-old daughter looking for a 1\u20132 bedroom apartment for us. Budget is up to $3000/month, looking to move ASAP.",
 "why": ""
-},
-{
-"id": "t3_1y5ftp8",
-"title": "Looking for a knowledgeable and Reliable real estate agent in rego park/forest hills",
-"sub": "Real_Estate",
-"where": "r/Real_Estate",
-"url": "https://www.reddit.com/r/Real_Estate/comments/1y5ftp8/looking_for_a_knowledgeable_and_reliable_real/",
-"t": 1795721334,
-"author": "",
-"lists": [
-"best",
-"agent"
-],
-"snippet": "seeking to find nyc dream apartment. 119. 22 ...",
-"why": "Asking for an agent"
 }
 ],
 "moves": [
@@ -1413,11 +1398,11 @@
 "topics": [
 {
 "key": "afford",
-"count": 30
+"count": 31
 },
 {
 "key": "schools",
-"count": 28
+"count": 29
 },
 {
 "key": "commute",
@@ -1437,7 +1422,7 @@
 },
 {
 "key": "taxes",
-"count": 2
+"count": 3
 },
 {
 "key": "selling",
@@ -1445,46 +1430,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.maxpreps.com/news/l5LE55416EqZByeIlerF4A/soccer-preview-montclair-arrives-off-a-win-while-huntington-beach-is-looking-to-bounce-back--how-to-watch.htm",
-"t": 1796471554,
-"topics": []
-},
-{
-"id": "t3_1ydjqof",
-"t": 1796484952,
-"topics": []
-},
-{
-"id": "t3_1ydjjsu",
-"t": 1796484952,
-"topics": []
-},
-{
-"id": "t3_1ydh3cj",
-"t": 1796484957,
-"topics": []
-},
-{
-"id": "t3_1ydj7vb",
-"t": 1796484957,
-"topics": []
-},
-{
-"id": "t3_1ydk5sk",
-"t": 1796488291,
-"topics": []
-},
-{
-"id": "t3_1ydl6u1",
-"t": 1796488291,
-"topics": []
-},
-{
-"id": "t3_1ydkzt4",
-"t": 1796488291,
-"topics": []
-},
 {
 "id": "t3_1ydijxu",
 "t": 1796488297,
@@ -5653,9 +5598,234 @@
 "id": "t3_1yhpmod",
 "t": 1796930493,
 "topics": []
+},
+{
+"id": "t3_1yhq9lq",
+"t": 1796931382,
+"topics": []
+},
+{
+"id": "t3_1yhh02j",
+"t": 1796931382,
+"topics": []
+},
+{
+"id": "t3_1yhqhr4",
+"t": 1796931382,
+"topics": []
+},
+{
+"id": "t3_1yho7zf",
+"t": 1796931382,
+"topics": []
+},
+{
+"id": "t3_1yhqiwv",
+"t": 1796931386,
+"topics": [
+"schools",
+"taxes"
+]
+},
+{
+"id": "t3_1yhq2qn",
+"t": 1796931388,
+"topics": []
+},
+{
+"id": "t3_1yhr1sx",
+"t": 1796931388,
+"topics": []
+},
+{
+"id": "t3_1yhet8w",
+"t": 1796931395,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yhgpr4",
+"title": "House for sale, newly renovated inside, trashed on outside.",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yhgpr4/house_for_sale_newly_renovated_inside_trashed_on/",
+"t": 1796931395,
+"author": "",
+"lists": [],
+"snippet": "10 votes, 28 comments. Wife and I have been looking at houses for about a year now. We just recently looked at a house we liked. But\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh7fyd",
+"title": "Sell at a loss or rent",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yh7fyd/sell_at_a_loss_or_rent/",
+"t": 1796931395,
+"author": "",
+"lists": [],
+"snippet": "We bought a 3/2 in rural KY in 2023 and paid it off last year. We are in the moving out of state for work and decided to put the house on the ...",
+"why": ""
+},
+{
+"id": "t3_1yhet8w",
+"title": "NY Homebuyer \u2014 Can sellers suddenly impose a Time of the Essence deadline if I switch lenders?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yhet8w/ny_homebuyer_can_sellers_suddenly_impose_a_time/",
+"t": 1796931395,
+"author": "",
+"lists": [],
+"snippet": "I'm under contract for a home in New York. My current lender has already issued a mortgage commitment, although the contractual mortgage ...",
+"why": ""
+},
+{
+"id": "t3_1yh9i0j",
+"title": "Not sure if this is the right sub for this. Trying to retire early, need some advice.",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yh9i0j/not_sure_if_this_is_the_right_sub_for_this_trying/",
+"t": 1796931395,
+"author": "",
+"lists": [],
+"snippet": "So I started shopping and thinking of ways to use the purchase as rental income when I eventually retire from my business. But with interest rates ...",
+"why": ""
+},
+{
+"id": "t3_1yh6tzg",
+"title": "Is there a conflict of my contractor knows the listing agent and suddenly I'm encouraged to ...",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yh6tzg/is_there_a_conflict_of_my_contractor_knows_the/",
+"t": 1796931395,
+"author": "",
+"lists": [],
+"snippet": "I'm in escrow to buy a fixer upper. I sent a handyman to go check it out giving him the listing agents name and number and gave the agent his ...",
+"why": ""
+},
+{
+"id": "t3_1yhnewj",
+"title": "Texas STR rules: does a 24/7 local contact or third-party HOT tax filer need a TREC or CPA license?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yhnewj/texas_str_rules_does_a_247_local_contact_or/",
+"t": 1796931395,
+"author": "",
+"lists": [],
+"snippet": "Under Texas Occ. Code \u00a7901.456(e)(3) and Tax Code \u00a7111.023, can a non-CPA bookkeeper prepare and file monthly state/local Hotel Occupancy Tax reports ...",
+"why": ""
+},
+{
+"id": "t3_1yh4c2g",
+"title": "Should I sell and just invest my profit ?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yh4c2g/should_i_sell_and_just_invest_my_profit/",
+"t": 1796931395,
+"author": "",
+"lists": [],
+"snippet": "I have around 92k left on the loan. Condo units in this same complex are now selling for 270-300k. My home was a dump when I bought it but I've fixed ...",
+"why": ""
+},
+{
+"id": "t3_1yh8x4a",
+"title": "Finally sold our house after 7 months on the market.",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yh8x4a/finally_sold_our_house_after_7_months_on_the/",
+"t": 1796931395,
+"author": "",
+"lists": [],
+"snippet": "166 votes, 36 comments. We listed our very old house beginning of May in a smallish town 40 minutes from The Triangle/RDU, NC. We lived in it for\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhq2qn",
+"title": "Finally found an apartment I love in Manhattan, but just found out I might lose my job. Should ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yhq2qn/finally_found_an_apartment_i_love_in_manhattan/",
+"t": 1796931388,
+"author": "",
+"lists": [],
+"snippet": "I've been saving money for quite some time with the goal of purchasing my own place in NYC. I currently live in a quiet neighborhood in Brooklyn\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhr1sx",
+"title": "phone number",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yhr1sx/phone_number/",
+"t": 1796931388,
+"author": "",
+"lists": [],
+"snippet": "moving from out of state to new york in a role that would require me to have lots of outreach within the local community. would it make sense to\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhqiwv",
+"title": "I hope mayor is taking note of this.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhqiwv/i_hope_mayor_is_taking_note_of_this/",
+"t": 1796931386,
+"author": "",
+"lists": [],
+"snippet": "Again higher property taxes did nothing. Got this from the school today.",
+"why": ""
+},
+{
+"id": "t3_1yhq9lq",
+"title": "Can Anyone Recommend A Lawyer Who Represents Tenants",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhq9lq/can_anyone_recommend_a_lawyer_who_represents/",
+"t": 1796931382,
+"author": "",
+"lists": [],
+"snippet": "My landlord is pulling some shiz and I need to get a lawyer located in the Nutley, Bloomfield, Montclair area. Thanks.",
+"why": ""
+},
+{
+"id": "t3_1yhh02j",
+"title": "r/newjersey on Reddit: Top 12 NJ arts events of the week: La Bamba's Holiday Hurrah, 'The ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhh02j/top_12_nj_arts_events_of_the_week_la_bambas/",
+"t": 1796931382,
+"author": "",
+"lists": [],
+"snippet": "Also Darlene Love, Remember Jones, Nai-Ni Chen tribute, more.",
+"why": ""
+},
+{
+"id": "t3_1yhqhr4",
+"title": "Cannabis ads in the mail",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhqhr4/cannabis_ads_in_the_mail/",
+"t": 1796931382,
+"author": "",
+"lists": [],
+"snippet": "I have been getting unwanted cannabis ads in the mail recently. Went to the dynamicard website on the card to opt out but still getting ads. I am\u2026",
+"why": ""
+},
+{
+"id": "t3_1yho7zf",
+"title": "How long to process police report for stolen item",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yho7zf/how_long_to_process_police_report_for_stolen_item/",
+"t": 1796931382,
+"author": "",
+"lists": [],
+"snippet": "My car was broken into in South Jersey and a laptop under the seat was stolen. I filed a police report the same day but their system was down due ...",
+"why": ""
+},
 {
 "id": "t3_1yhpmod",
 "title": "Jacob Realty",
@@ -5954,6 +6124,18 @@
 "author": "",
 "lists": [],
 "snippet": "My girlfriend and I asked our realtor to terminate our contract because we weren't happy with the services, The realtor agreed but then avoided ...",
+"why": ""
+},
+{
+"id": "https://247sports.com/video/fenway-bowl-predictions-james-madison-vs-pitt-14866950/",
+"title": "Fenway Bowl Picks: James Madison vs. Pitt - 247Sports",
+"sub": "",
+"where": "247sports.com",
+"url": "https://247sports.com/video/fenway-bowl-predictions-james-madison-vs-pitt-14866950/",
+"t": 1796924644,
+"author": "",
+"lists": [],
+"snippet": "Fenway Bowl Picks: James Madison vs. Pitt ... Danny Kanell & Leger Douzable join Tommy Tran to pick Pitt vs JMU on CBS Sports HQ. ... Who Do You Trust ...",
 "why": ""
 },
 {
@@ -12663,200 +12845,8 @@
 "lists": [],
 "snippet": "Hey JC! Hope everyone had a good weekend. Here's another roundup of things happening around Jersey City this week. I found a pretty good mix of ...",
 "why": ""
-},
-{
-"id": "t3_1yffm4v",
-"title": "Winter Job for College Student",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yffm4v/winter_job_for_college_student/",
-"t": 1796697089,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone, I'm a Rutgers student looking to make some extra money over winter break. I'll be available from December 15 to January 20 and am ...",
-"why": ""
-},
-{
-"id": "t3_1yfi944",
-"title": "Looking for a donated Christmas tree for our Giving Groove Toy Drive",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfi944/looking_for_a_donated_christmas_tree_for_our/",
-"t": 1796697089,
-"author": "",
-"lists": [],
-"snippet": "Hi Jersey City neighbors! We're looking for a Christmas tree to be donated for our Giving Groove Toy Drive. An artificial tree would be ideal so ...",
-"why": ""
-},
-{
-"id": "t3_1yfh8be",
-"title": "Student looking for pediatric preceptor",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yfh8be/student_looking_for_pediatric_preceptor/",
-"t": 1796697087,
-"author": "",
-"lists": [],
-"snippet": "Jersey City, Hoboken, Bayonne, Union City, and Newark would all work. If you're a pediatric provider who precepts FNP students, know a practice that ...",
-"why": ""
-},
-{
-"id": "t3_1yfgkqb",
-"title": "Live music in Hoboken?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yfgkqb/live_music_in_hoboken/",
-"t": 1796697087,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm looking for bars/ restaurants that have live music in Hoboken. Which places do you recommend and what days of the week do they usually ...",
-"why": ""
-},
-{
-"id": "t3_1yfi7m4",
-"title": "Cameras at Wallace School",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yfi7m4/cameras_at_wallace_school/",
-"t": 1796697087,
-"author": "",
-"lists": [],
-"snippet": "I see a lot of new / big cameras installed at Wallace school. Outside on the sides of the building and a big set up on the corners of the roof\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfjjt7",
-"title": "Bachelorette Party Ideas??",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfjjt7/bachelorette_party_ideas/",
-"t": 1796697084,
-"author": "",
-"lists": [],
-"snippet": "Hey guys! I'm MOH for my besties wedding! It's happening in early May south jersey. (party would be end of april) I wanted recommendations of\u2026",
-"why": ""
-},
-{
-"id": "t3_1yf0y8s",
-"title": "North NJ: Ready To Get In Shape?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yf0y8s/north_nj_ready_to_get_in_shape/",
-"t": 1796697084,
-"author": "",
-"lists": [],
-"snippet": "20+ years of fitness experience specializing in strength training, bodyweight exercises, boxing, and jump rope. Interested in getting started? Comment ...",
-"why": ""
-},
-{
-"id": "t3_1yfb2az",
-"title": "So we're trying to gentrify Paterson now?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfb2az/so_were_trying_to_gentrify_paterson_now/",
-"t": 1796697084,
-"author": "",
-"lists": [],
-"snippet": "I did think this was an SNL type skit at first, but the source is the Paterson Mayor: https://www.instagram.com/p/DgnKoFJk-QY/",
-"why": ""
-},
-{
-"id": "t3_1yfdjhb",
-"title": "Our Lady of Lourdes School of Nursing - Virtua",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfdjhb/our_lady_of_lourdes_school_of_nursing_virtua/",
-"t": 1796697084,
-"author": "",
-"lists": [],
-"snippet": "Would anyone be open to sending me their schedule of 2026 or the start of 2027 for the our lady of Lourdes nursing program virtua, i'm just\u2026",
-"why": ""
-},
-{
-"id": "https://kalshi.com/markets/kxncaawbgame/womens-college-basketball-game/kxncaawbgame-26dec08jmulib",
-"title": "James Madison vs. Liberty Odds & Prediction, Dec 8 - Kalshi",
-"sub": "",
-"where": "kalshi.com",
-"url": "https://kalshi.com/markets/kxncaawbgame/womens-college-basketball-game/kxncaawbgame-26dec08jmulib",
-"t": 1796696679,
-"author": "",
-"lists": [],
-"snippet": "Resolves Yes if Liberty wins the James Madison vs Liberty women's college basketball game originally scheduled for Dec 8, 2026.Outcome verified from ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/girls/game/morristown-vs-tri-straughn/12-8-2026/?c=4c635675-df11-4a00-bb4e-5875a4ad9e65",
-"title": "Morristown vs Tri | Basketball | 12/08/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/in/basketball/girls/game/morristown-vs-tri-straughn/12-8-2026/?c=4c635675-df11-4a00-bb4e-5875a4ad9e65",
-"t": 1796695734,
-"author": "",
-"lists": [],
-"snippet": "The Morristown varsity basketball team has an away non-conference game @ Tri (Straughn, IN) today @ 7:30p. Scorekeeper. Tri (Straughn).",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/girls/game/morristown-vs-tri-straughn/jv/12-8-2026/?c=285ee560-7590-48aa-8b34-c850e784b378",
-"title": "Morristown vs Tri | Basketball | 12/08/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/in/basketball/girls/game/morristown-vs-tri-straughn/jv/12-8-2026/?c=285ee560-7590-48aa-8b34-c850e784b378",
-"t": 1796695733,
-"author": "",
-"lists": [],
-"snippet": "The Morristown JV basketball team has an away non-conference game @ Tri (Straughn, IN) today @ 6p. Scorekeeper. Tri (Straughn). No Scorekeeper.",
-"why": ""
-},
-{
-"id": "https://www.dimers.com/cfb/predictions/2026_17_pitt_jmu",
-"title": "James Madison vs. Pittsburgh Prediction, Picks & Odds [12/26/2026] - Dimers",
-"sub": "",
-"where": "dimers.com",
-"url": "https://www.dimers.com/cfb/predictions/2026_17_pitt_jmu",
-"t": 1796690491,
-"author": "",
-"lists": [],
-"snippet": "Our expert computer model has simulated the result of James Madison vs. Pittsburgh 10000 times, offering the most up-to-date predictions, ...",
-"why": ""
-},
-{
-"id": "t3_1yfh37d",
-"title": "r/NYCapartments on Reddit: UWS Junior 1BR with private balcony + in-unit W/D, W 108th St ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfh37d/uws_junior_1br_with_private_balcony_inunit_wd_w/",
-"t": 1796689450,
-"author": "",
-"lists": [],
-"snippet": "Looking for someone to take over my lease on a Junior 1 bedroom in Manhattan Valley / Upper West Side. Available immediately.",
-"why": ""
-},
-{
-"id": "t3_1yfidv4",
-"title": "Ocean Hill safety",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfidv4/ocean_hill_safety/",
-"t": 1796689450,
-"author": "",
-"lists": [],
-"snippet": "For those that live near here or are familiar with the area, what is the safety like? Looking at an apartment here and would love to learn more ...",
-"why": ""
-},
-{
-"id": "t3_1yfdkmm",
-"title": "[NYC] Greenwich village 2b1b 1/17 to 2/28 sublet",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfdkmm/nyc_greenwich_village_2b1b_117_to_228_sublet/",
-"t": 1796689450,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for someone to sublet my apartment in greenwich village (14th st and 6th ave). The apartment has virtual doorman, mailroom, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 168
+"checked_today": 175
 }
