@@ -1,5 +1,5 @@
 {
-"checked": 1796867270,
+"checked": 1796868174,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1445,31 +1445,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yctzp2",
-"t": 1796406432,
-"topics": []
-},
-{
-"id": "t3_1yctmqz",
-"t": 1796406432,
-"topics": []
-},
-{
-"id": "t3_1ycr2nh",
-"t": 1796407328,
-"topics": []
-},
-{
-"id": "t3_1ycs15d",
-"t": 1796407328,
-"topics": []
-},
-{
-"id": "t3_1ycqqwe",
-"t": 1796408231,
-"topics": []
-},
 {
 "id": "t3_1ycphaf",
 "t": 1796408231,
@@ -5660,9 +5635,94 @@
 "id": "t3_1yh41uk",
 "t": 1796863844,
 "topics": []
+},
+{
+"id": "t3_1yh0mtb",
+"t": 1796868125,
+"topics": []
+},
+{
+"id": "t3_1yh57bq",
+"t": 1796868125,
+"topics": []
+},
+{
+"id": "t3_1yh5lu7",
+"t": 1796868125,
+"topics": []
+},
+{
+"id": "t3_1yh683e",
+"t": 1796868125,
+"topics": []
+},
+{
+"id": "t3_1yh4ybq",
+"t": 1796868125,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yh0mtb",
+"title": "Dresser - $50",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh0mtb/dresser_50/",
+"t": 1796868125,
+"author": "",
+"lists": [],
+"snippet": "Wanting to get rid of this dresser. It's older and has its quirks but is a beautiful piece! DM for details.",
+"why": ""
+},
+{
+"id": "t3_1yh57bq",
+"title": "Mouse sighting in the new Trader Joe's in downtown JC",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh57bq/mouse_sighting_in_the_new_trader_joes_in_downtown/",
+"t": 1796868125,
+"author": "",
+"lists": [],
+"snippet": "The building is only a few months old and already has a mouse problem.",
+"why": ""
+},
+{
+"id": "t3_1yh5lu7",
+"title": "Anyone need an extra set of hands this weekend?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh5lu7/anyone_need_an_extra_set_of_hands_this_weekend/",
+"t": 1796868125,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone, just looking to make some extra money on the side. I work full-time during the week but have some free time on the weekends.",
+"why": ""
+},
+{
+"id": "t3_1yh683e",
+"title": "Travel enthusiast capturing the beauty of Jersey City and beyond \u2013 would love your support!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh683e/travel_enthusiast_capturing_the_beauty_of_jersey/",
+"t": 1796868125,
+"author": "",
+"lists": [],
+"snippet": "Hello everyone! I'm passionate about traveling, exploring beautiful places, discovering hidden gems, and capturing memorable moments through\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh4ybq",
+"title": "Is there an event going on around the intersection of Sip Ave and Bergen Ave? Traffic is ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh4ybq/is_there_an_event_going_on_around_the/",
+"t": 1796868125,
+"author": "",
+"lists": [],
+"snippet": "Loews event a concert starts at 7 pm.",
+"why": ""
+},
 {
 "id": "t3_1yh5rc4",
 "title": "Is this a reasonable response from the builder to our realtor? Do we need a new realtor?",
@@ -12802,68 +12862,8 @@
 "lists": [],
 "snippet": "We just bought our first house. At the inspection last week the inspector said several smoke alarms are already expired, and they don't talk to ...",
 "why": ""
-},
-{
-"id": "t3_1yesbm3",
-"title": "Home Negotiation",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yesbm3/home_negotiation/",
-"t": 1796646251,
-"author": "",
-"lists": [],
-"snippet": "I found a home I really like and it's been on the market for 173 days listed at $300000 (it's a 3 bed, 2 bath, 1700 sq ft home), the home is\u2026",
-"why": ""
-},
-{
-"id": "t3_1yerhxp",
-"title": "I did it! SE Michigan, $300k, 6.875%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yerhxp/i_did_it_se_michigan_300k_6875/",
-"t": 1796646251,
-"author": "",
-"lists": [],
-"snippet": "195 votes, 23 comments. I've been renting in this subdivision for 3 years, and love the location. I'd started shopping in nearby areas, ...",
-"why": ""
-},
-{
-"id": "t3_1yeu29n",
-"title": "Moving in Jan!",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yeu29n/moving_in_jan/",
-"t": 1796646249,
-"author": "",
-"lists": [],
-"snippet": "Hey Guys, im moving from Boston to The UES on January 1. Anyone also moving in after the holidays? I am trying to get my bearings and meet new ...",
-"why": ""
-},
-{
-"id": "t3_1yer37l",
-"title": "Grandma Hobbies- Trying to find the right neighborhood",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yer37l/grandma_hobbies_trying_to_find_the_right/",
-"t": 1796646249,
-"author": "",
-"lists": [],
-"snippet": "I am a 36 year old single woman. I recently received a job offer that is located in Navy Yard but am trying to figure out a neighborhood that is ...",
-"why": ""
-},
-{
-"id": "t3_1yezji1",
-"title": "fire alarm going off near 4th st and manila",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yezji1/fire_alarm_going_off_near_4th_st_and_manila/",
-"t": 1796646247,
-"author": "",
-"lists": [],
-"snippet": "please help i'm literally going insane it's so loud. this has been going on since 4 am now. fire department came for 20-30 mins and left and the\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 165
+"checked_today": 159
 }
