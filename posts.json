@@ -1,5 +1,5 @@
 {
-"checked": 1796868174,
+"checked": 1796869082,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1412,20 +1412,20 @@
 "moves_checked": 1795469933,
 "topics": [
 {
+"key": "afford",
+"count": 30
+},
+{
 "key": "schools",
 "count": 28
 },
 {
-"key": "afford",
-"count": 28
+"key": "commute",
+"count": 19
 },
 {
 "key": "family",
-"count": 19
-},
-{
-"key": "commute",
-"count": 19
+"count": 18
 },
 {
 "key": "towns",
@@ -1445,33 +1445,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycphaf",
-"t": 1796408231,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-4.html",
-"t": 1796407747,
-"topics": []
-},
-{
-"id": "t3_1yctkpw",
-"t": 1796410010,
-"topics": []
-},
-{
-"id": "t3_1ycv21z",
-"t": 1796410916,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1ycvyyf",
-"t": 1796411834,
-"topics": []
-},
 {
 "id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gamf79c988f8e?maxpreps=maxpreps&utm_campaign=contest-league-games&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
 "t": 1796404929,
@@ -5660,9 +5633,74 @@
 "id": "t3_1yh4ybq",
 "t": 1796868125,
 "topics": []
+},
+{
+"id": "t3_1yg85ki",
+"t": 1796820850,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yh583x",
+"t": 1796869032,
+"topics": []
+},
+{
+"id": "t3_1yh5pik",
+"t": 1796869032,
+"topics": []
+},
+{
+"id": "t3_1yh61hu",
+"t": 1796869039,
+"topics": [
+"afford"
+]
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/game-winner-with-32-seconds-left-lifts-no-3-princeton-day-over-no-1-immaculate-heart.html",
+"t": 1796865046,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yh61hu",
+"title": "Personal trainer in person nyc",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yh61hu/personal_trainer_in_person_nyc/",
+"t": 1796869039,
+"author": "",
+"lists": [],
+"snippet": "I have a lot of injuries looking for a personal trainer in nyc!! My rate i can afford is $65.00 per session looking to train 2-3 days a week.",
+"why": ""
+},
+{
+"id": "t3_1yh583x",
+"title": "Does anyone know anyone who worked at Menlo Park Diner in Edison?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yh583x/does_anyone_know_anyone_who_worked_at_menlo_park/",
+"t": 1796869032,
+"author": "",
+"lists": [],
+"snippet": "We have fond memories of going there and I was looking for a recipe to give as gift for the holidays. So if anyone knows a former cook or ...",
+"why": ""
+},
+{
+"id": "t3_1yh5pik",
+"title": "Grandfather viciously beaten at NJ gas station after honking at car, family says",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yh5pik/grandfather_viciously_beaten_at_nj_gas_station/",
+"t": 1796869032,
+"author": "",
+"lists": [],
+"snippet": "113 votes, 43 comments. Stephen Frankovsky suffered head injuries, bruising and other injuries.",
+"why": ""
+},
 {
 "id": "t3_1yh0mtb",
 "title": "Dresser - $50",
@@ -5793,6 +5831,18 @@
 "author": "",
 "lists": [],
 "snippet": "Grats to you and happy holidays, even without the pizza/pet tax!! *virtual Yuengling/Rolling Rock beer* salute. We did it!",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/game-winner-with-32-seconds-left-lifts-no-3-princeton-day-over-no-1-immaculate-heart.html",
+"title": "Game-winner with 3.2 seconds left lifts No. 3 girls hockey team over No. 1 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/game-winner-with-32-seconds-left-lifts-no-3-princeton-day-over-no-1-immaculate-heart.html",
+"t": 1796865046,
+"author": "",
+"lists": [],
+"snippet": "| Published: Dec. 09, 2026, 8:04 p.m.. Girls Ice Hockey: Glen Rock/Ridgewood vs. Princeton Day, December 2, Alexis Moslin (22) of Princeton Day ...",
 "why": ""
 },
 {
@@ -6584,7 +6634,7 @@
 "t": 1796848705,
 "author": "",
 "lists": [],
-"snippet": "At this point I'm ready to pay the broker's fee. Are there any brokers in here that are no-nonsense and ready to make some money?",
+"snippet": "Skip to main content Looking for reliable broker NYC : r/NYCapartments. Neighborhoods for first-time renters in NYC.",
 "why": ""
 },
 {
@@ -7428,6 +7478,18 @@
 "why": ""
 },
 {
+"id": "https://www.facebook.com/worldtimesinstitute/photos/1196741652732246/",
+"title": "Summit vs Conference \u2014 What's the... - World Times Institute - Facebook",
+"sub": "",
+"where": "facebook.com",
+"url": "https://www.facebook.com/worldtimesinstitute/photos/1196741652732246/",
+"t": 1796832190,
+"author": "",
+"lists": [],
+"snippet": "Summit vs Conference \u2014 What's the Real Difference? Both bring people together, but their purpose, format and outcomes can differ significantly.",
+"why": ""
+},
+{
 "id": "t3_1ygpl9a",
 "title": "Got the keys NJ 385 k 6.99%",
 "sub": "FirstTimeHomeBuyer",
@@ -7641,6 +7703,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs North Carolina A&T prediction for Wed, Dec 9: Ramon Scott takes A&T +5.5 at home. NCAAB picks and college basketball picks ...",
+"why": ""
+},
+{
+"id": "t3_1yg85ki",
+"title": "r/circlejerknyc on Reddit: Ugh imagine not being able to afford nyc and moving to nj and still ...",
+"sub": "circlejerknyc",
+"where": "r/circlejerknyc",
+"url": "https://www.reddit.com/r/circlejerknyc/comments/1yg85ki/ugh_imagine_not_being_able_to_afford_nyc_and/",
+"t": 1796820850,
+"author": "",
+"lists": [],
+"snippet": "Ugh imagine not being able to afford nyc and moving to nj and still not able to afford nj and then moving to philly at that point just live in ...",
 "why": ""
 },
 {
@@ -12790,80 +12864,8 @@
 "lists": [],
 "snippet": "Hey everyone! I'm looking for a roommate to take the master bedroom in my corner 2 bed/1 bath in a 60+ story brand-new luxury building in LIC.",
 "why": ""
-},
-{
-"id": "t3_1yev6j2",
-"title": "ROOM AVAILABLE FOR RENT ASAP!! (Clinton Hill)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yev6j2/room_available_for_rent_asap_clinton_hill/",
-"t": 1796646253,
-"author": "",
-"lists": [],
-"snippet": "pro-rated rent first month, 1 month security deposit required. lease expires 6/1/27 - downstairs bedroom ($1525/mo + utilities) w/ air ...",
-"why": ""
-},
-{
-"id": "t3_1yev6m3",
-"title": "Does anyone know how I can fix this? Or if this is sm the super/landlord can fix?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yev6m3/does_anyone_know_how_i_can_fix_this_or_if_this_is/",
-"t": 1796646253,
-"author": "",
-"lists": [],
-"snippet": "This is part of living in nyc lol Some radiators sound even louder, you'll get used to it.",
-"why": ""
-},
-{
-"id": "t3_1yeq4i4",
-"title": "Urgent Lease Takeover : 2BR/2BA in Harrison, NJ",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yeq4i4/urgent_lease_takeover_2br2ba_in_harrison_nj/",
-"t": 1796646253,
-"author": "",
-"lists": [],
-"snippet": "Looking for an urgent lease takeover in a luxury apartment complex in Harrison, nj . Current rent is $4143. We have lived here for 2.5 years, ...",
-"why": ""
-},
-{
-"id": "t3_1yetndj",
-"title": "First time home buyer , how is this looking?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yetndj/first_time_home_buyer_how_is_this_looking/",
-"t": 1796646251,
-"author": "",
-"lists": [],
-"snippet": "Hence the variable rate. I don't plan to stay here super long but if i do i could refinance if rates go higher. Is that a flawed logic? Should i lock ...",
-"why": ""
-},
-{
-"id": "t3_1yetmc7",
-"title": "First Time Home Buyer - Questioning Rates",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yetmc7/first_time_home_buyer_questioning_rates/",
-"t": 1796646251,
-"author": "",
-"lists": [],
-"snippet": "I've explored several options across FHA and conventional loans. My best FHA rate was 6.8%. However, it came with a lot of fees and a PMI so high that ...",
-"why": ""
-},
-{
-"id": "t3_1yetqwc",
-"title": "Not sure what kind of smoke detector I should get",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yetqwc/not_sure_what_kind_of_smoke_detector_i_should_get/",
-"t": 1796646251,
-"author": "",
-"lists": [],
-"snippet": "We just bought our first house. At the inspection last week the inspector said several smoke alarms are already expired, and they don't talk to ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 159
+"checked_today": 152
 }
