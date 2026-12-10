@@ -1,5 +1,5 @@
 {
-"checked": 1796920595,
+"checked": 1796921501,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1376,7 +1376,7 @@
 },
 {
 "key": "coop",
-"count": 5
+"count": 6
 },
 {
 "key": "selling",
@@ -1388,11 +1388,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yd4n0f",
-"t": 1796438001,
-"topics": []
-},
 {
 "id": "t3_1yd700v",
 "t": 1796447181,
@@ -5607,9 +5602,40 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/nj-ice-hockey-conference-by-conference-divisional-alignments-for-2026-27.html",
 "t": 1796918298,
 "topics": []
+},
+{
+"id": "t3_1yhlxp6",
+"t": 1796921457,
+"topics": [
+"coop"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yhlt8t",
+"title": "Is opening a previously water-damaged ceiling worth it, or am I being overly cautious?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhlt8t/firsttime_homebuyer_is_opening_a_previously/",
+"t": 1796921457,
+"author": "",
+"lists": [],
+"snippet": "I'm currently under contract on a two-story home built in the late 2000s. A previous kitchen sink leak caused water damage to the living room ...",
+"why": ""
+},
+{
+"id": "t3_1yhlxp6",
+"title": "Is $575K for a new construction 1-bedroom condo with parking in Brooklyn a good deal?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhlxp6/is_575k_for_a_new_construction_1bedroom_condo/",
+"t": 1796921457,
+"author": "",
+"lists": [],
+"snippet": "My partner and I are 24 and looking to purchase our first apartment around Ditmas Park, Brooklyn. We've been negotiating with a sponsor for a new\u2026",
+"why": ""
+},
 {
 "id": "t3_1yhlpgo",
 "title": "ISO: Private Room in Brooklyn/ Ridgewood /Astoria | January Move-in",
@@ -12785,32 +12811,8 @@
 "lists": [],
 "snippet": "Hi all, Long story short, the wall hung closet system in our house yesterday decided to separate itself from the wall. Hoping folks here have\u2026",
 "why": ""
-},
-{
-"id": "t3_1yer82j",
-"title": "Verizon is shutting down POTS (old-fashioned copper line phone service)",
-"sub": "Maplewood",
-"where": "r/Maplewood",
-"url": "https://www.reddit.com/r/Maplewood/comments/1yer82j/verizon_is_shutting_down_pots_oldfashioned_copper/",
-"t": 1796677686,
-"author": "",
-"lists": [],
-"snippet": "They got permission to do this in 9 states (Arizona, Delaware, New Jersey, New Mexico, Ohio, Rhode Island, South Carolina, Utah, and Virginia).",
-"why": ""
-},
-{
-"id": "t3_1yeudmm",
-"title": "Turn your artwork into a table-ready placemat- popup art workshop",
-"sub": "Maplewood",
-"where": "r/Maplewood",
-"url": "https://www.reddit.com/r/Maplewood/comments/1yeudmm/turn_your_artwork_into_a_tableready_placemat/",
-"t": 1796677686,
-"author": "",
-"lists": [],
-"snippet": "Turn your artwork into a beautiful, table-ready placemat! Join the Make for Rescue Initiative to learn a relaxing art method and create a\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 167
+"checked_today": 162
 }
