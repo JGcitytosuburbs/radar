@@ -1,5 +1,5 @@
 {
-"checked": 1796941720,
+"checked": 1796943547,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1430,11 +1430,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydmqgu",
-"t": 1796498327,
-"topics": []
-},
 {
 "id": "t3_1ydm2ea",
 "t": 1796498327,
@@ -5644,6 +5639,11 @@
 "id": "t3_1yhtq4r",
 "t": 1796941681,
 "topics": []
+},
+{
+"id": "t3_1yh7bba",
+"t": 1796916674,
+"topics": []
 }
 ],
 "held": [
@@ -6917,6 +6917,18 @@
 "author": "",
 "lists": [],
 "snippet": "Published: Dec. 10, 2026, 10:54 a.m.. Boys Hockey: NJSIAA Public Final- Ridgewood vs Bridgewater-Raritan, March 9, Stanley Xenakis (18) of ...",
+"why": ""
+},
+{
+"id": "t3_1yh7bba",
+"title": "Montclair puffer xxxl",
+"sub": "RepPH",
+"where": "r/RepPH",
+"url": "https://www.reddit.com/r/RepPH/comments/1yh7bba/montclair_puffer_xxxl/",
+"t": 1796916674,
+"author": "",
+"lists": [],
+"snippet": "Comments Section \u00b7 Black Cedar Mountain, GC \u00b7 Closet Pull, Sportsman Maine Guide \u2713 \u00b7 Powhatan Lakes \u00b7 I am thinking of moving to Vermont and I had some ...",
 "why": ""
 },
 {
@@ -12834,20 +12846,8 @@
 "lists": [],
 "snippet": "What does one do or who to contact if there is an illegal AirbNb operating near our building in a property which was denied STR? I already put a\u2026",
 "why": ""
-},
-{
-"id": "t3_1yf9jfj",
-"title": "Vet Tech in Jersey City",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yf9jfj/vet_tech_in_jersey_city/",
-"t": 1796705481,
-"author": "",
-"lists": [],
-"snippet": "Long shot, but looking for a vet tech who can administer insulin in Jersey City. Have called a few pet sitters but none do medical stuff. Feels\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 167
 }
