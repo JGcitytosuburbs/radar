@@ -1,5 +1,5 @@
 {
-"checked": 1796918790,
+"checked": 1796919698,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1356,15 +1356,15 @@
 "topics": [
 {
 "key": "afford",
-"count": 33
+"count": 32
 },
 {
 "key": "schools",
-"count": 29
+"count": 28
 },
 {
 "key": "commute",
-"count": 19
+"count": 21
 },
 {
 "key": "family",
@@ -1372,7 +1372,7 @@
 },
 {
 "key": "towns",
-"count": 7
+"count": 6
 },
 {
 "key": "coop",
@@ -1388,46 +1388,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yd0vx6",
-"t": 1796430775,
-"topics": []
-},
-{
-"id": "t3_1yd10ps",
-"t": 1796434391,
-"topics": []
-},
-{
-"id": "t3_1yd3wwo",
-"t": 1796436190,
-"topics": []
-},
-{
-"id": "t3_1yd3pnw",
-"t": 1796436192,
-"topics": []
-},
-{
-"id": "t3_1yd24iy",
-"t": 1796436192,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yd5ez6",
-"t": 1796436192,
-"topics": [
-"towns",
-"afford"
-]
-},
-{
-"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-norridge-il/gam447bcc9c7b",
-"t": 1796434376,
-"topics": []
-},
 {
 "id": "https://www.nfhsnetwork.com/events/morristown-senior-high-school-morristown-ny/gamb66ffc30f4",
 "t": 1796431366,
@@ -5608,9 +5568,132 @@
 "id": "https://ny2lasports.com/article_one.aspx?articleid=6779",
 "t": 1796879691,
 "topics": []
+},
+{
+"id": "t3_1yhlyda",
+"t": 1796919648,
+"topics": []
+},
+{
+"id": "t3_1yhitwv",
+"t": 1796919652,
+"topics": []
+},
+{
+"id": "t3_1yhgtmg",
+"t": 1796919652,
+"topics": []
+},
+{
+"id": "t3_1yhgpfg",
+"t": 1796919652,
+"topics": []
+},
+{
+"id": "t3_1yhjbz7",
+"t": 1796919654,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yhlpgo",
+"t": 1796919658,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yhlvi4",
+"t": 1796919658,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhlpgo",
+"title": "ISO: Private Room in Brooklyn/ Ridgewood /Astoria | January Move-in",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhlpgo/iso_private_room_in_brooklyn_ridgewood_astoria/",
+"t": 1796919658,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm a 25F working full-time as a Data Analyst in Midtown while pursuing my master's degree at NYU. I'm looking for a room starting\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhlvi4",
+"title": "Apt for Rent by Elmhurst Hosptial - No Fee $2300 please read !",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhlvi4/apt_for_rent_by_elmhurst_hosptial_no_fee_2300/",
+"t": 1796919658,
+"author": "",
+"lists": [],
+"snippet": "For Rent 1 Br Apt $2300 Steps to Elmhurst Hospital in Rent Stabilized Bldg ! Second floor of walk up building. One Bedroom Apartment w/ separate\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhjbz7",
+"title": "Starting over in the Rockaways: dogs and commutes",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yhjbz7/starting_over_in_the_rockaways_dogs_and_commutes/",
+"t": 1796919654,
+"author": "",
+"lists": [],
+"snippet": "Hi all, I'm 30f and moving to the Rockaways in early March. I'm a nanny, and I'm hoping to find work in Manhattan. I'm also bringing my doggo.",
+"why": ""
+},
+{
+"id": "t3_1yhitwv",
+"title": "Hey drivers of JC, when you see a stop sign, remember it's the break pedal you need to hit ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhitwv/hey_drivers_of_jc_when_you_see_a_stop_sign/",
+"t": 1796919652,
+"author": "",
+"lists": [],
+"snippet": "When there's little to no consequences for violating traffic laws that happens. But tbf JCPD finally seems to be moving in the right direction in ...",
+"why": ""
+},
+{
+"id": "t3_1yhgtmg",
+"title": "By far this has been my favorite",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhgtmg/by_far_this_has_been_my_favorite/",
+"t": 1796919652,
+"author": "",
+"lists": [],
+"snippet": "r/jerseycity - A mug displays illustrations of various New Jersey backyard birds, identified.",
+"why": ""
+},
+{
+"id": "t3_1yhgpfg",
+"title": "Hudson County hospital system linked to 'bulk surgical mill' scam, NYC claims in court",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhgpfg/hudson_county_hospital_system_linked_to_bulk/",
+"t": 1796919652,
+"author": "",
+"lists": [],
+"snippet": "NYC claims a NJ hospital system chair oversees a \"bulk surgical mill\" that drives patients to his Secaucus hospital while lining his pockets.",
+"why": ""
+},
+{
+"id": "t3_1yhlyda",
+"title": "NJ Temporary Disability and Family Leave Insurance: My experience and ongoing portal issues",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhlyda/nj_temporary_disability_and_family_leave/",
+"t": 1796919648,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm a New Jersey mom currently trying to transition from Temporary Disability Insurance (TDI) to Family Leave Insurance (bonding).",
+"why": ""
+},
 {
 "id": "t3_1yhkmn7",
 "title": "Would you compromise?",
@@ -12726,92 +12809,8 @@
 "lists": [],
 "snippet": "Looking for a female roommate to sign onto a lease for a 2-bedroom in Murray Hill. The ideal candidate is ready to sign this week and is open to\u2026",
 "why": ""
-},
-{
-"id": "t3_1yf92d9",
-"title": "ROOMMATE WANTED \u2013 PARK SLOPE, BROOKLYN | $2,300/MONTH",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yf92d9/roommate_wanted_park_slope_brooklyn_2300month/",
-"t": 1796677681,
-"author": "",
-"lists": [],
-"snippet": "96 Sterling Place, Brooklyn, NY 11217 Flexible Move-in: December 29, 2026 \u2013 January 15, 2027 Rent: $2300/month + utilities Security ...",
-"why": ""
-},
-{
-"id": "t3_1yfcd71",
-"title": "GREENPOINT | 1BR WITH PRIVATE BACKYARD | AVAILABLE JANUARY 15",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfcd71/greenpoint_1br_with_private_backyard_available/",
-"t": 1796677681,
-"author": "",
-"lists": [],
-"snippet": "My spacious, furnished one-bedroom apartment in prime Greenpoint is available for sublet from January 15 through at least July, with some flexibility ...",
-"why": ""
-},
-{
-"id": "t3_1yf9vyt",
-"title": "HUGE furnished master bedroom in LIC - next to Court Sq Station - ROOMMATE NEEDED ASAP",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yf9vyt/huge_furnished_master_bedroom_in_lic_2k_next_to/",
-"t": 1796677681,
-"author": "",
-"lists": [],
-"snippet": "Looking for a roommate to take over a furnished room in a 2BR in Long Island City, right next to Court Sq (7, E, M, G). The room: Comes furnished\u2026",
-"why": ""
-},
-{
-"id": "t3_1yf9ede",
-"title": "new apt hunter trying not to get scammed (pls help)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yf9ede/new_apt_hunter_trying_not_to_get_scammed_pls_help/",
-"t": 1796677681,
-"author": "",
-"lists": [],
-"snippet": "Hi!! i've been causally looking for apts through the regular channels (apt.com, street easy, zillow) for 2 months now and i've gotten follow up\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfazdj",
-"title": "Zillow Downpayment Loan",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfazdj/zillow_downpayment_loan/",
-"t": 1796677679,
-"author": "",
-"lists": [],
-"snippet": "I'm interested in purchasing my first home and have done some research online and have seen Zillow is offering to pay 3.5% of the down payment of ...",
-"why": ""
-},
-{
-"id": "t3_1yfcud0",
-"title": "Part time or seasonal jobs in area?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfcud0/part_time_or_seasonal_jobs_in_area/",
-"t": 1796677675,
-"author": "",
-"lists": [],
-"snippet": "Currently a freelance video editor/producer but have been struggling to find consistent work in this crazy economy. Last week my wife and I found ...",
-"why": ""
-},
-{
-"id": "t3_1yf6zsn",
-"title": "Family activity planner - founded by me, a Jersey City mom! \u2764\ufe0f",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yf6zsn/family_activity_planner_founded_by_me_a_jersey/",
-"t": 1796677675,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm a Jersey City mom of 2 (4YO and <1) and I recently built a (totally free) website to solve a classic mom problem: I was tired of\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 164
+"checked_today": 171
 }
