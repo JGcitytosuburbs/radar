@@ -1,8 +1,37 @@
 {
-"checked": 1796927821,
+"checked": 1796928725,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yhitj2",
+"title": "ISO: Long-term 2+ bedroom rental with private yard in Central NJ",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yhitj2/iso_longterm_2_bedroom_rental_with_private_yard/",
+"t": 1796928714,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Looking for a PET-FRIENDLY long-term rental, available ASAP. We're particularly interested in private landlords and off-market opportunities\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhkjpm",
+"title": "Moving from CT to North NJ before baby arrives- rent first or stretch to buy?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yhkjpm/moving_from_ct_to_north_nj_before_baby_arrives/",
+"t": 1796928714,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "My wife and I (both 31) just found out we're 6 weeks pregnant (due around August 2027) and are planning to relocate from central CT to North ...",
+"why": "Buying"
+},
 {
 "id": "t3_1yhm7lv",
 "title": "How unrealistic is 2k/mo rent in manhattan in July??",
@@ -1374,7 +1403,7 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 28
 },
 {
 "key": "commute",
@@ -1382,7 +1411,7 @@
 },
 {
 "key": "family",
-"count": 15
+"count": 16
 },
 {
 "key": "coop",
@@ -1402,41 +1431,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yd7krd",
-"t": 1796468350,
-"topics": []
-},
-{
-"id": "t3_1yd3xeh",
-"t": 1796468350,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-norridge-il/gam39e1d8f5c1",
-"t": 1796460521,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/pa/basketball/game/maplewood-guys-mills-vs-northwestern-albion/jv/12-11-2026/?c=4052bb99-6936-47dd-a4a7-62db58b72501",
-"t": 1796459695,
-"topics": []
-},
-{
-"id": "t3_1yd7zhk",
-"t": 1796471090,
-"topics": []
-},
-{
-"id": "t3_1ydgkej",
-"t": 1796474662,
-"topics": []
-},
-{
-"id": "t3_1ydh7zm",
-"t": 1796480981,
-"topics": []
-},
 {
 "id": "t3_1ydimff",
 "t": 1796480981,
@@ -5606,9 +5600,120 @@
 "id": "t3_1yho2xb",
 "t": 1796926881,
 "topics": []
+},
+{
+"id": "t3_1yhpb8c",
+"t": 1796928672,
+"topics": []
+},
+{
+"id": "t3_1yhp0c2",
+"t": 1796928672,
+"topics": []
+},
+{
+"id": "t3_1yhp5mq",
+"t": 1796928676,
+"topics": []
+},
+{
+"id": "t3_1yhkwjn",
+"t": 1796928676,
+"topics": []
+},
+{
+"id": "t3_1yhmddg",
+"t": 1796928714,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yhitj2",
+"t": 1796928714,
+"topics": []
+},
+{
+"id": "t3_1yhkjpm",
+"t": 1796928714,
+"topics": [
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yhmddg",
+"title": "possible NJ cities/neighborhoods?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yhmddg/possible_nj_citiesneighborhoods/",
+"t": 1796928714,
+"author": "",
+"lists": [],
+"snippet": "Hi, What high schools/school zones/city I should consider for these possible job opportunities in these locations: Morristown Trenton/Hopewell\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhp5mq",
+"title": "Coast guard in Newport mall",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhp5mq/coast_guard_in_newport_mall/",
+"t": 1796928676,
+"author": "",
+"lists": [],
+"snippet": "Holiday shopping or getting lunch I'd assume. Unless there is a water fountain somewhere that requires a rescue diver. lastinglovehandles.",
+"why": ""
+},
+{
+"id": "t3_1yhkwjn",
+"title": "Dog park at Agnes",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhkwjn/dog_park_at_agnes/",
+"t": 1796928676,
+"author": "",
+"lists": [],
+"snippet": "Isn't it for residents only? I don't live in Agnes but when I've walked over there that's what the sign says. There are 2 public ones in Lincoln park.",
+"why": ""
+},
+{
+"id": "t3_1yfd8ga",
+"title": "Creep on Coles and 12th",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yfd8ga/creep_on_coles_and_12th/video/",
+"t": 1796928676,
+"author": "",
+"lists": [],
+"snippet": "108 votes, 21 comments. 2:30. Just had to intervene on some weird white guy in plaid pj's stalking/following a mom/nanny walking with a new born ...",
+"why": ""
+},
+{
+"id": "t3_1yhpb8c",
+"title": "Which delivery service should I work for? doordash etc",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhpb8c/which_delivery_service_should_i_work_for_doordash/",
+"t": 1796928672,
+"author": "",
+"lists": [],
+"snippet": "Looking to do something on the side . I live in Kendall park near princeton and Hamilton if that helps.",
+"why": ""
+},
+{
+"id": "t3_1yhp0c2",
+"title": "Does anyone know about Quality Gental Dental Care in East Orange NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhp0c2/does_anyone_know_about_quality_gental_dental_care/",
+"t": 1796928672,
+"author": "",
+"lists": [],
+"snippet": "The commercials they play for this place are absolutely horrific, gums dripping blood, rotting teeth, some of the most graphic images Ive ever seen, ...",
+"why": ""
+},
 {
 "id": "t3_1yhn5y8",
 "title": "Warsaw (Wilanow), 625k Eur, 5,5%, 30% down payment : r/FirstTimeHomeBuyer - We did it",
@@ -12736,80 +12841,8 @@
 "lists": [],
 "snippet": "26 M moving to nyc in spring/summer 2027 for work - timeline is still up in the air. Midwestern guy working in finance + a photography business ...",
 "why": ""
-},
-{
-"id": "t3_1yfh8ha",
-"title": "Advise on a new home",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfh8ha/advise_on_a_new_home/",
-"t": 1796689448,
-"author": "",
-"lists": [],
-"snippet": "We liked a 2 bed 2 bath 11 year old condo in Clayton, Surrey. Size is 1000sqft. It was listed for 589900 We put in an offer for $550000 And the\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfgn0o",
-"title": "We Did It! St. Paul, 265k, 7.25%!",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfgn0o/we_did_it_st_paul_265k_725/",
-"t": 1796689448,
-"author": "",
-"lists": [],
-"snippet": "237 votes, 43 comments. I know those are silver keys, but somehow it's JUST out of focus enough to look like a crack pipe lol I was about to say ...",
-"why": ""
-},
-{
-"id": "t3_1yfem6e",
-"title": "I did it! New Jersey, 399K, 7%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfem6e/i_did_it_new_jersey_399k_7/",
-"t": 1796689448,
-"author": "",
-"lists": [],
-"snippet": "That's a mighty fine looking pizza. The house is cool too I guess. Congrats!",
-"why": ""
-},
-{
-"id": "t3_1yffn4m",
-"title": "Good credit, low recent income",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yffn4m/good_credit_low_recent_income/",
-"t": 1796689448,
-"author": "",
-"lists": [],
-"snippet": "If you're making $3,000 gross per month, a 45% debt-to-income ratio (DTI) would allow for $1,350 in total monthly debt payments. A $200K home at a 7.5 ...",
-"why": ""
-},
-{
-"id": "t3_1yfh22q",
-"title": "Why are the rt 139 parks closed?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfh22q/why_are_the_rt_139_parks_closed/",
-"t": 1796689443,
-"author": "",
-"lists": [],
-"snippet": "I coulda sworn these were opened for a short time before being closed again. Upvote 3. Downvote 0 Go to comments",
-"why": ""
-},
-{
-"id": "t3_1yfdbok",
-"title": "Presschool/2s programs in Jersey City",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfdbok/presschool2s_programs_in_jersey_city/",
-"t": 1796689443,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! We're exploring 2s preschool programs in Downtown Jersey City, and based on our initial research, OLC's Tiny Tikes program and ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 164
+"checked_today": 171
 }
