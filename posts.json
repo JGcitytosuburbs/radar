@@ -1,5 +1,5 @@
 {
-"checked": 1796923309,
+"checked": 1796924210,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1388,11 +1388,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycoqcn",
-"t": 1796447190,
-"topics": []
-},
 {
 "id": "t3_1ycogs3",
 "t": 1796447194,
@@ -5599,6 +5594,11 @@
 "id": "t3_1yhna8j",
 "t": 1796923266,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/complete-2026-27-nj-ice-hockey-season-preview.html",
+"t": 1796921910,
+"topics": []
 }
 ],
 "held": [
@@ -5783,6 +5783,18 @@
 "why": ""
 },
 {
+"id": "https://www.nj.com/highschoolsports/2026/12/complete-2026-27-nj-ice-hockey-season-preview.html",
+"title": "Complete 2026-27 N.J. ice hockey season preview - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/complete-2026-27-nj-ice-hockey-season-preview.html",
+"t": 1796921910,
+"author": "",
+"lists": [],
+"snippet": "Ice Hockey: McInnis Cup Final- Westfield vs Livingston, Feb 18, 2026. Liam Reed (29) of Westfield fires a shot against Livingston during the ...",
+"why": ""
+},
+{
 "id": "t3_1yhlt8t",
 "title": "Is opening a previously water-damaged ceiling worth it, or am I being overly cautious?",
 "sub": "FirstTimeHomeBuyer",
@@ -5900,6 +5912,18 @@
 "author": "",
 "lists": [],
 "snippet": "My fianc\u00e9's one must have when we started looking at homes was a 2 car garage to fit our vehicles. The problem? He has a 2019 Chevy Silverado that's ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/oregon/basketball/games/7226866-summit-vs-wilsonville",
+"title": "Summit vs Wilsonville Boys Basketball - Dec 11, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/oregon/basketball/games/7226866-summit-vs-wilsonville",
+"t": 1796918647,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Summit vs Wilsonville Oregon game on Dec 11, 2026.",
 "why": ""
 },
 {
@@ -6968,6 +6992,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs NC A&T. Men's Basketball. LiveToday \u00b7 4:00 PM PST. Voorhees vs Charleston. Men's Basketball. LiveToday \u00b7 4:35 PM PST. Tusculum vs ...",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/teams/11213193-boston-imperials-u14/events?date=2027-03-01",
+"title": "Boston Imperials U14 - Schedule - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/teams/11213193-boston-imperials-u14/events?date=2027-03-01",
+"t": 1796865399,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs LaSalle \u00b7 LiveToday \u00b7 4:05 PM PST. South Carolina vs Greenville \u00b7 LiveToday \u00b7 4:07 PM PST. Sudbury vs Soo \u00b7 LiveToday \u00b7 5:00 PM PST.",
 "why": ""
 },
 {
@@ -12765,44 +12801,8 @@
 "lists": [],
 "snippet": "I'm new here, I REALLY NEED a vape. FLAVORED VAPE. Can y'all help.",
 "why": ""
-},
-{
-"id": "t3_1yffhu4",
-"title": "Wind gusts hit 59 mph in N.J. today. How bad was it near you? (Leaning pole and power ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yffhu4/wind_gusts_hit_59_mph_in_nj_today_how_bad_was_it/",
-"t": 1796682228,
-"author": "",
-"lists": [],
-"snippet": "A cold front sent strong winds across New Jersey on Monday. As of 3 p.m., the strongest gust was 59 mph in Absecon, followed by 57 mph in Brick ...",
-"why": ""
-},
-{
-"id": "t3_1yfaowp",
-"title": "Recently made a post about how bad drivers are here and\u2026",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfaowp/recently_made_a_post_about_how_bad_drivers_are/",
-"t": 1796682228,
-"author": "",
-"lists": [],
-"snippet": "172 votes, 65 comments. Was driving through an intersection. I have the right of way, crossing section had stop signs. Woman decided to just not ...",
-"why": ""
-},
-{
-"id": "t3_1yfe3v7",
-"title": "r/newjersey on Reddit: American Dream Mall bondholders will pick up just $10M of owed ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfe3v7/american_dream_mall_bondholders_will_pick_up_just/",
-"t": 1796682228,
-"author": "",
-"lists": [],
-"snippet": "On Tuesday, holders of roughly $800 million in municipal bonds tied to the East Rutherford property will receive about 37 percent of the interest they ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 176
+"checked_today": 162
 }
