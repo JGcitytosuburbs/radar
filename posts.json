@@ -1,5 +1,5 @@
 {
-"checked": 1796921501,
+"checked": 1796923309,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1356,7 +1356,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 32
+"count": 30
 },
 {
 "key": "schools",
@@ -1364,15 +1364,11 @@
 },
 {
 "key": "commute",
-"count": 21
+"count": 19
 },
 {
 "key": "family",
 "count": 16
-},
-{
-"key": "towns",
-"count": 6
 },
 {
 "key": "coop",
@@ -1383,91 +1379,15 @@
 "count": 4
 },
 {
+"key": "towns",
+"count": 4
+},
+{
 "key": "taxes",
 "count": 2
 }
 ],
 "seen": [
-{
-"id": "t3_1yd700v",
-"t": 1796447181,
-"topics": []
-},
-{
-"id": "t3_1yd8bug",
-"t": 1796447181,
-"topics": []
-},
-{
-"id": "t3_1yd804y",
-"t": 1796447181,
-"topics": []
-},
-{
-"id": "t3_1yd3kfq",
-"t": 1796447181,
-"topics": []
-},
-{
-"id": "t3_1yd3uwj",
-"t": 1796447181,
-"topics": []
-},
-{
-"id": "t3_1yd4x01",
-"t": 1796447181,
-"topics": []
-},
-{
-"id": "t3_1yd6u74",
-"t": 1796447184,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yd4okx",
-"t": 1796447184,
-"topics": []
-},
-{
-"id": "t3_1yd5hy9",
-"t": 1796447184,
-"topics": []
-},
-{
-"id": "t3_1yd6a78",
-"t": 1796447186,
-"topics": [
-"commute",
-"towns"
-]
-},
-{
-"id": "t3_1yd6kha",
-"t": 1796447186,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1yd6qmf",
-"t": 1796447186,
-"topics": []
-},
-{
-"id": "t3_1yd4r8w",
-"t": 1796447190,
-"topics": []
-},
-{
-"id": "t3_1yd5hmu",
-"t": 1796447190,
-"topics": [
-"commute",
-"afford"
-]
-},
 {
 "id": "t3_1ycoqcn",
 "t": 1796447190,
@@ -5609,9 +5529,259 @@
 "topics": [
 "coop"
 ]
+},
+{
+"id": "t3_1yhn5nk",
+"t": 1796923256,
+"topics": []
+},
+{
+"id": "t3_1yhlkg7",
+"t": 1796923256,
+"topics": []
+},
+{
+"id": "t3_1yhm017",
+"t": 1796923256,
+"topics": []
+},
+{
+"id": "t3_1yhmlpl",
+"t": 1796923256,
+"topics": []
+},
+{
+"id": "t3_1yhjuj8",
+"t": 1796923258,
+"topics": []
+},
+{
+"id": "t3_1yhkigf",
+"t": 1796923258,
+"topics": []
+},
+{
+"id": "t3_1yhhnyu",
+"t": 1796923258,
+"topics": []
+},
+{
+"id": "t3_1yhjrop",
+"t": 1796923258,
+"topics": []
+},
+{
+"id": "t3_1yhjzl9",
+"t": 1796923260,
+"topics": []
+},
+{
+"id": "t3_1yhn910",
+"t": 1796923260,
+"topics": []
+},
+{
+"id": "t3_1yhjr6z",
+"t": 1796923260,
+"topics": []
+},
+{
+"id": "t3_1yhn4ic",
+"t": 1796923266,
+"topics": []
+},
+{
+"id": "t3_1yhmxag",
+"t": 1796923266,
+"topics": []
+},
+{
+"id": "t3_1yhna8j",
+"t": 1796923266,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhn4ic",
+"title": "r/NYCapartments - [Lease Takeover] Greenpoint / E. Williamsburg 1BR/1BA",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhn4ic/lease_takeover_greenpoint_e_williamsburg_1br1ba/",
+"t": 1796923266,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! My partner and I are relocating and looking for someone to take over our lease (either as a lease takeover through Oct 31, 2027, ...",
+"why": ""
+},
+{
+"id": "t3_1yhmxag",
+"title": "Feb 1 Lease Takeover Williamsburg",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhmxag/feb_1_lease_takeover_williamsburg/",
+"t": 1796923266,
+"author": "",
+"lists": [],
+"snippet": "Hi! Looking for someone to take over my Williamsburg lease. Lease currently goes through 2/28, this would be a 2/1 start with renewal through ...",
+"why": ""
+},
+{
+"id": "t3_1yhna8j",
+"title": "Filling out applications before viewing?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhna8j/filling_out_applications_before_viewing/",
+"t": 1796923266,
+"author": "",
+"lists": [],
+"snippet": "Hello! I am a little new to the whole apartment hunting thing since I have been living with Roomates for a while, but I am trying to get a place ...",
+"why": ""
+},
+{
+"id": "t3_1yhjzl9",
+"title": "Not a fan of working",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhjzl9/not_a_fan_of_working/",
+"t": 1796923260,
+"author": "",
+"lists": [],
+"snippet": "Even during the industrial revolution people usually had 6 day working weeks in factories etc. However, now work is more likely to be mentally taxing ...",
+"why": ""
+},
+{
+"id": "t3_1yhn910",
+"title": "what is wrong with the 1 bus",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhn910/what_is_wrong_with_the_1_bus/",
+"t": 1796923260,
+"author": "",
+"lists": [],
+"snippet": "Make sure to be pay for the lightrail. 29. 13 ; Bus transfers?? 6. 6 ; 119 Ridership Restriction \u00b7 41. 17 ; To add to today's light rail shenanigans, ...",
+"why": ""
+},
+{
+"id": "t3_1yhjr6z",
+"title": "HOLIDAY MARKET - SATURDAY 12/12 @ PET SHOP",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhjr6z/holiday_market_saturday_1212_pet_shop/",
+"t": 1796923260,
+"author": "",
+"lists": [],
+"snippet": "PET SHOP and BURNOUT PRESENTS... The 2nd Annual Punk Rock Holiday Market! Celebrate the holidays with 2 floors of fun featuring: \u2744\ufe0fVinyl DJs ...",
+"why": ""
+},
+{
+"id": "t3_1yhjuj8",
+"title": "Volunteer Recommendations?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yhjuj8/volunteer_recommendations/",
+"t": 1796923258,
+"author": "",
+"lists": [],
+"snippet": "Looking to volunteer in Hoboken or anywhere nearby? Looking mainly for nursing homes or animal shelters, thanks!",
+"why": ""
+},
+{
+"id": "t3_1yhkigf",
+"title": "water out ?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yhkigf/water_out/",
+"t": 1796923258,
+"author": "",
+"lists": [],
+"snippet": "downtown and no water on madison street.",
+"why": ""
+},
+{
+"id": "t3_1yhhnyu",
+"title": "Amazon package delivered to wrong address - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yhhnyu/amazon_package_delivered_to_wrong_address/",
+"t": 1796923258,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know where this doorway is located?",
+"why": ""
+},
+{
+"id": "t3_1yhjrop",
+"title": "HOLIDAY MARKET - SATURDAY 12/12 @ PET SHOP",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yhjrop/holiday_market_saturday_1212_pet_shop/",
+"t": 1796923258,
+"author": "",
+"lists": [],
+"snippet": "PET SHOP and BURNOUT PRESENTS... The 2nd Annual Punk Rock Holiday Market! Celebrate the holidays with 2 floors of fun featuring: \u2744\ufe0fVinyl DJs ...",
+"why": ""
+},
+{
+"id": "t3_1yhn5nk",
+"title": "ny ezpass threatening to make my account \u201cinvalid\u201d despite maintaining a positive balance ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhn5nk/ny_ezpass_threatening_to_make_my_account_invalid/",
+"t": 1796923256,
+"author": "",
+"lists": [],
+"snippet": "Hi guys, I just got this email from NY ezpass: \"Dear [NAME], As of the date of this notification, your account balance for your E-ZPass account\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhlkg7",
+"title": "Randolph NJ/Morris County newspapers or publications",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhlkg7/randolph_njmorris_county_newspapers_or/",
+"t": 1796923256,
+"author": "",
+"lists": [],
+"snippet": "hi, does anyone live in or around Randolph NJ and know what local newspapers are in circulation ? my grandparents lived there for most of their\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhm017",
+"title": "From the StorageTheft community on Reddit: My Storage Theft Story with SecureSpace Self ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhm017/from_the_storagetheft_community_on_reddit_my/",
+"t": 1796923256,
+"author": "",
+"lists": [],
+"snippet": "In August of 2025, life circumstances forced me to move to a small living space. I needed to rent storage to keep my belongings, as there was no ...",
+"why": ""
+},
+{
+"id": "t3_1yhmlpl",
+"title": "Considering Wildwood for a summer job",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhmlpl/considering_wildwood_for_a_summer_job/",
+"t": 1796923256,
+"author": "",
+"lists": [],
+"snippet": "Hey guys, im an international student and im considering to apply for a summer job in Wildwood NJ with Work and Travel program. Can you give\u2026",
+"why": ""
+},
+{
+"id": "https://www.lines.com/prediction-markets/sports/cbb-jmad-ncat-2026-12-09",
+"title": "James Madison vs North Carolina A&T Prediction Dec 9 Result: Settled | Lines.com",
+"sub": "",
+"where": "lines.com",
+"url": "https://www.lines.com/prediction-markets/sports/cbb-jmad-ncat-2026-12-09",
+"t": 1796922194,
+"author": "",
+"lists": [],
+"snippet": "The Aggies (7-2) host with a five-game home winning streak on the line. James Madison vs North Carolina A&T Odds on Polymarket. James Madison Dukes ...",
+"why": ""
+},
 {
 "id": "t3_1yhlt8t",
 "title": "Is opening a previously water-damaged ceiling worth it, or am I being overly cautious?",
@@ -12631,188 +12801,8 @@
 "lists": [],
 "snippet": "On Tuesday, holders of roughly $800 million in municipal bonds tied to the East Rutherford property will receive about 37 percent of the interest they ...",
 "why": ""
-},
-{
-"id": "t3_1yfekep",
-"title": "Where to buy mens work pants? (Office Job)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfekep/where_to_buy_mens_work_pants_office_job/",
-"t": 1796682228,
-"author": "",
-"lists": [],
-"snippet": "Hi, starting my first office job. I have checked burlington, tj maxx etc. Is there a store or mall close to essex and union county.....where I ...",
-"why": ""
-},
-{
-"id": "t3_1yfcxyb",
-"title": "MEDIUM SIZE BEDROOM",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfcxyb/medium_size_bedroom/",
-"t": 1796681339,
-"author": "",
-"lists": [],
-"snippet": "MEDIUM SIZE BEDROOM - BK Move-in date: January 1 2027 Deposit: 2200.00 Rent: 1100 a month Wi-Fi and electricity separate Medium bedroom available ...",
-"why": ""
-},
-{
-"id": "t3_1yfeuw8",
-"title": "Final Walkthrough Issues",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfeuw8/final_walkthrough_issues/",
-"t": 1796681337,
-"author": "",
-"lists": [],
-"snippet": "So I found the same electrical issue that was present before going under contract.(Lights Pulsing/Flicking) never heard anything else about it\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfed81",
-"title": "Looking for honest feedback on an offer",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfed81/looking_for_honest_feedback_on_an_offer/video/",
-"t": 1796681337,
-"author": "",
-"lists": [],
-"snippet": "UPDATE--- We are offering 480000 plus they pay 3600 towards closing costs (3600 towards closing costs were already part of the original 499,00\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfb3ol",
-"title": "I did it! Warszawa, Poland, 125 000 EUR, 0,0%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfb3ol/i_did_it_warszawa_poland_125_000_eur_00/",
-"t": 1796681337,
-"author": "",
-"lists": [],
-"snippet": "156 votes, 14 comments. 40 m\u00b2, not far from the city center, 1 bedroom, without loan.",
-"why": ""
-},
-{
-"id": "t3_1yfdzw4",
-"title": "What does an offer letter look like",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfdzw4/what_does_an_offer_letter_look_like/",
-"t": 1796681337,
-"author": "",
-"lists": [],
-"snippet": "For those of you that went without a buyers agent what did your offer letters look like?",
-"why": ""
-},
-{
-"id": "t3_1yf8fnc",
-"title": "\"Precious Memory\" found, possibly from a mover's error",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yf8fnc/precious_memory_found_possibly_from_a_movers_error/",
-"t": 1796681332,
-"author": "",
-"lists": [],
-"snippet": "A couple of boxes were left on a sidewalk, damaged by rain, started falling apart. Packed with cooking equipment (only checked one box) was this\u2026",
-"why": ""
-},
-{
-"id": "t3_1yf4bd6",
-"title": "Free Car Wash JC/ Bayonne",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yf4bd6/free_car_wash_jc_bayonne/",
-"t": 1796681332,
-"author": "",
-"lists": [],
-"snippet": "Free Car wash $23 value with this link. Express Auto Spa is located on Bayonne border next to McDonalds. 1505 JFK. They will email you a bar code\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfa6hm",
-"title": "Any Dindigul Thalapakatti Chicken biryani recs??",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfa6hm/any_dindigul_thalapakatti_chicken_biryani_recs/",
-"t": 1796681332,
-"author": "",
-"lists": [],
-"snippet": "As title, I recently moved here from bay area. There I used to have the thalapakatti biryani from Dindigul Thalapakatti restaurant ehich used to ...",
-"why": ""
-},
-{
-"id": "t3_1yf9r7p",
-"title": "Room Available in Jersey City \u2013 $1350/month (Everything Included Except Electricity)",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yf9r7p/room_available_in_jersey_city_1350month/",
-"t": 1796681325,
-"author": "",
-"lists": [],
-"snippet": "Fully furnished private bedroom with two wardrobes. Wooden desk with a wheeled chair. Wooden four-drawer dresser. Two table lamps. Private bathroom ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/kennedy-paterson-vs-montclair/12-12-2026/?c=7fc6f435-14cb-42bd-b38e-b2c32f7998e1",
-"title": "Montclair vs Kennedy | Basketball | 12/12/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/kennedy-paterson-vs-montclair/12-12-2026/?c=7fc6f435-14cb-42bd-b38e-b2c32f7998e1",
-"t": 1796679269,
-"author": "",
-"lists": [],
-"snippet": "The Montclair varsity basketball team has an away non-conference game @ Kennedy (Paterson, NJ) on Saturday, December 12 @ 2:30p.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/tx/basketball/game/mckinney-boyd-vs-westfield-houston/12-10-2026/?c=4d19fdf0-0845-4efc-bc3e-9f239d5b2561",
-"title": "Westfield vs McKinney Boyd | Basketball | 12/10/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tx/basketball/game/mckinney-boyd-vs-westfield-houston/12-10-2026/?c=4d19fdf0-0845-4efc-bc3e-9f239d5b2561",
-"t": 1796679209,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Westfield (Houston, TX) vs McKinney Boyd (McKinney, TX) Tournament Basketball Game on Thu, ...",
-"why": ""
-},
-{
-"id": "https://www.fanduel.com/research/james-madison-vs-pittsburgh-fenway-bowl-college-football-odds-picks-best-bets-for-12-26-2026",
-"title": "James Madison vs Pittsburgh Prediction, Odds, Picks, Best Bets for Fenway Bowl 2026",
-"sub": "",
-"where": "fanduel.com",
-"url": "https://www.fanduel.com/research/james-madison-vs-pittsburgh-fenway-bowl-college-football-odds-picks-best-bets-for-12-26-2026",
-"t": 1796678896,
-"author": "",
-"lists": [],
-"snippet": "Find James Madison vs Pittsburgh betting odds, moneyline, spread, over/under and more for the Fenway Bowl on Dec. 26.",
-"why": ""
-},
-{
-"id": "t3_1yefh9t",
-"title": "Craft Sale at The Wheelhouse Today",
-"sub": "Maplewood",
-"where": "r/Maplewood",
-"url": "https://www.reddit.com/r/Maplewood/comments/1yefh9t/craft_sale_at_the_wheelhouse_today/",
-"t": 1796677686,
-"author": "",
-"lists": [],
-"snippet": "Ceramics! Menopause survival kits! Tie dyes! And great sandwiches and cheese to boot! 417 Boyden.",
-"why": ""
-},
-{
-"id": "t3_1yedtr1",
-"title": "Closet design recommendations?",
-"sub": "Maplewood",
-"where": "r/Maplewood",
-"url": "https://www.reddit.com/r/Maplewood/comments/1yedtr1/closet_design_recommendations/",
-"t": 1796677686,
-"author": "",
-"lists": [],
-"snippet": "Hi all, Long story short, the wall hung closet system in our house yesterday decided to separate itself from the wall. Hoping folks here have\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 162
+"checked_today": 176
 }
