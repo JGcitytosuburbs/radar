@@ -1,8 +1,22 @@
 {
-"checked": 1796871300,
+"checked": 1796873796,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yh6iak",
+"title": "Looking for housing incoming Baruch transfer student",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh6iak/looking_for_housing_incoming_baruch_transfer/",
+"t": 1796873756,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I am moving to NYC from Atlanta with school starting at the end of January 2027. Currently looking for a place to move in ideally Midtown East, ...",
+"why": ""
+},
 {
 "id": "t3_1yh3e8g",
 "title": "ISO 3-4 bed, 1.5+ bath in Sunset Park/Greenwood",
@@ -1413,15 +1427,15 @@
 "topics": [
 {
 "key": "afford",
-"count": 30
+"count": 31
 },
 {
 "key": "schools",
-"count": 28
+"count": 29
 },
 {
 "key": "commute",
-"count": 19
+"count": 20
 },
 {
 "key": "family",
@@ -1445,36 +1459,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycw0bf",
-"t": 1796413624,
-"topics": []
-},
-{
-"id": "t3_1ycx72e",
-"t": 1796413624,
-"topics": []
-},
-{
-"id": "t3_1ycw7kg",
-"t": 1796413624,
-"topics": []
-},
-{
-"id": "t3_1ycvo2k",
-"t": 1796414528,
-"topics": []
-},
-{
-"id": "t3_1ycqjkh",
-"t": 1796415434,
-"topics": []
-},
-{
-"id": "t3_1ycvgm5",
-"t": 1796415434,
-"topics": []
-},
 {
 "id": "t3_1ycwan6",
 "t": 1796415434,
@@ -5662,9 +5646,140 @@
 "id": "t3_1yh7cyd",
 "t": 1796869939,
 "topics": []
+},
+{
+"id": "t3_1yh6zvt",
+"t": 1796873750,
+"topics": []
+},
+{
+"id": "t3_1yh73q4",
+"t": 1796873750,
+"topics": []
+},
+{
+"id": "t3_1yh7vlm",
+"t": 1796873750,
+"topics": []
+},
+{
+"id": "t3_1yh7285",
+"t": 1796873756,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yh6iak",
+"t": 1796873756,
+"topics": [
+"commute",
+"schools"
+]
+},
+{
+"id": "t3_1yh7sxp",
+"t": 1796873756,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yh7285",
+"title": "NEED TO SUBLET A ROOM",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh7285/need_to_sublet_a_room/",
+"t": 1796873756,
+"author": "",
+"lists": [],
+"snippet": "hi, 25 female looking for sublet near nyu nursing. kips bay, murray hill, stuytown !! budget up to 2.5 k, move in jan 1, female roomies pls.",
+"why": ""
+},
+{
+"id": "t3_1yh7sxp",
+"title": "Sending application via email",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh7sxp/sending_application_via_email/",
+"t": 1796873756,
+"author": "",
+"lists": [],
+"snippet": "I'm trying to apply for a lease takeover and management sent me a pdf to fill out along with a list of other documents to send back to them.",
+"why": ""
+},
+{
+"id": "t3_1yh7fko",
+"title": "Got The Keys! Suffolk NY 703k 6.5%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh7fko/got_the_keys_suffolk_ny_703k_65/",
+"t": 1796873754,
+"author": "",
+"lists": [],
+"snippet": "114 votes, 19 comments. Congrats! I'm a longtime Suffolk resident so I know the market here is very competitive. Which township?",
+"why": ""
+},
+{
+"id": "t3_1ygt4z4",
+"title": "Did you push for seller credits for minor things?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygt4z4/did_you_push_for_seller_credits_for_minor_things/",
+"t": 1796873754,
+"author": "",
+"lists": [],
+"snippet": "In contract and our inspection was for the most part very good. There were a few things called out like 2 broken outside panes on windows ($750)\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh7cjy",
+"title": "Found out our first home is 85 sqft smaller than advertised. Is it worth pursuing or should we ...",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh7cjy/found_out_our_first_home_is_85_sqft_smaller_than/",
+"t": 1796873754,
+"author": "",
+"lists": [],
+"snippet": "My partner and I purchased our first home about a year ago for $550k. It was a new construction home advertised as having 1567 sqft of living ...",
+"why": ""
+},
+{
+"id": "t3_1yh6zvt",
+"title": "Zuppa being the deciding vote for 128 Glenwood",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh6zvt/zuppa_being_the_deciding_vote_for_128_glenwood/",
+"t": 1796873750,
+"author": "",
+"lists": [],
+"snippet": "more greenspace in Ward C. Open Space funds (he called it \"county money\") rather than the original funding proposal. Based on his other votes in city ...",
+"why": ""
+},
+{
+"id": "t3_1yh73q4",
+"title": "I'm looking for someone to outsource my life too",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh73q4/im_looking_for_someone_to_outsource_my_life_too/",
+"t": 1796873750,
+"author": "",
+"lists": [],
+"snippet": "HELP WANTED: Human Remote Control Operator After decades of questionable life decisions, professional instability and repeatedly second-guessing\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh7vlm",
+"title": "Leptospirosis vaccine for dogs?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh7vlm/leptospirosis_vaccine_for_dogs/",
+"t": 1796873750,
+"author": "",
+"lists": [],
+"snippet": "With all the mice and rats, do you all vaccinate your dogs for leptospirosis? Vet told me it's not a core vaccine but she can do it if I want.",
+"why": ""
+},
 {
 "id": "t3_1yh6dg3",
 "title": "Only ACH for payments?",
@@ -6806,6 +6921,18 @@
 "why": ""
 },
 {
+"id": "https://lassen.site/compare/summit-vs-basecamp",
+"title": "lassen Summit vs. lassen Basecamp Pricing & Features",
+"sub": "",
+"where": "lassen.site",
+"url": "https://lassen.site/compare/summit-vs-basecamp",
+"t": 1796844942,
+"author": "",
+"lists": [],
+"snippet": "lassen/ lassen Summit vs. Basecamp. LASSEN VOICE MODELS COMPARED. lassen Summit (25\u00a2/min) vs. lassen Basecamp Beta (15\u00a2/min).",
+"why": ""
+},
+{
 "id": "t3_1ygwlio",
 "title": "Buying home in 4-5 years. Where to invest / put savings?",
 "sub": "FirstTimeHomeBuyer",
@@ -7607,6 +7734,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the St. Paul Academy-Summit vs Highland Park Minnesota game on Dec 10, 2026.",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=73F6FI-ViZA",
+"title": "James Madison Vs South County - 2026 VHSL Football Region/State Brackets (Virginia)",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=73F6FI-ViZA",
+"t": 1796826940,
+"author": "",
+"lists": [],
+"snippet": "James Madison Vs South County - 2026 VHSL Football Region/State Brackets (Virginia) Watch Live On Demand: Click Link In The Live Chat, ...",
 "why": ""
 },
 {
@@ -12743,126 +12882,6 @@
 "author": "",
 "lists": [],
 "snippet": "how does the test look? i took my first test maybe a year or two ago in rahway but i failed. i was at college so i couldnt practice driving but ...",
-"why": ""
-},
-{
-"id": "t3_1yewt3l",
-"title": "German Wheel",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yewt3l/german_wheel/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "I'm an adult interested in finding German wheel classes or a coach in NJ. I've taken a workshop out of state once and really loved it.",
-"why": ""
-},
-{
-"id": "t3_1yetld0",
-"title": "Where to find korean honey sweet potatoes in north Jersey?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yetld0/where_to_find_korean_honey_sweet_potatoes_in/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "Every Asian grocery store I've been to sells only the CHESTNUT variety, but I'm looking for the sweeter variety which is the HONEY kind.",
-"why": ""
-},
-{
-"id": "t3_1yet9a2",
-"title": "NJ matchboxes?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yet9a2/nj_matchboxes/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "Hi, I've seen a bunch of people collecting branded matchbooks from bars and restaurants in New York, and I've just started doing it myself.",
-"why": ""
-},
-{
-"id": "t3_1yemu9t",
-"title": "Urgent Lease Takeover Harrison, NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yemu9t/urgent_lease_takeover_harrison_nj/",
-"t": 1796651320,
-"author": "",
-"lists": [],
-"snippet": "Available before Jan 10. Walking distance from Path station . Please DM for details!",
-"why": ""
-},
-{
-"id": "t3_1yezabv",
-"title": "Let's make funny videos together",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yezabv/lets_make_funny_videos_together/",
-"t": 1796650422,
-"author": "",
-"lists": [],
-"snippet": "My goal is to create a group to make some you tube and instagram reels. I'm funny and creative if you are too hit me up Jersey city.",
-"why": ""
-},
-{
-"id": "t3_1yex955",
-"title": "Uf vs uw madison vs uiuc.",
-"sub": "ApplyingToCollege",
-"where": "r/ApplyingToCollege",
-"url": "https://www.reddit.com/r/ApplyingToCollege/comments/1yex955/uf_vs_uw_madison_vs_uiuc/",
-"t": 1796647000,
-"author": "",
-"lists": [],
-"snippet": "Uf vs uw madison vs uiuc. College Questions. I have applied for uwm and uiuc, and thinking of applying in uf next for ms in information systems ...",
-"why": ""
-},
-{
-"id": "t3_1yesw5a",
-"title": "Veteran's widow (my step mother) facing stalled VA short sale with United Wholesale ...",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yesw5a/veterans_widow_my_step_mother_facing_stalled_va/",
-"t": 1796646255,
-"author": "",
-"lists": [],
-"snippet": "My father passed away on December 15, 2025. My stepmother is now trying to complete a short sale on their home in Melbourne, Florida, which has a\u2026",
-"why": ""
-},
-{
-"id": "t3_1yemx7n",
-"title": "Putting an offer when our own home doesn't have one",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yemx7n/putting_an_offer_when_our_own_home_doesnt_have_one/",
-"t": 1796646255,
-"author": "",
-"lists": [],
-"snippet": "15 votes, 48 comments. Our house has been on the market for 3 weeks. We lowered our price, had a few showings the other day.",
-"why": ""
-},
-{
-"id": "t3_1yevyb8",
-"title": "East Harlem",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yevyb8/east_harlem/",
-"t": 1796646253,
-"author": "",
-"lists": [],
-"snippet": "I've really only spent time in West Harlem and am not on the East side much so I dont know. A lot of what I see online about East Harlem online is ...",
-"why": ""
-},
-{
-"id": "t3_1yeuh3z",
-"title": "Looking for sublet in Brooklyn | jun 1 - jul 1 | budget 3000 | 2b 2b preferred",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yeuh3z/looking_for_sublet_in_brooklyn_jun_1_jul_1_budget/",
-"t": 1796646253,
-"author": "",
-"lists": [],
-"snippet": "I'm 25 and currently living in Louisville, Kentucky. I'm planning to relocate to New York with my friend Rudy. We're both excited about this next\u2026",
 "why": ""
 }
 ],
