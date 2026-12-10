@@ -1,5 +1,5 @@
 {
-"checked": 1796869082,
+"checked": 1796869982,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1445,16 +1445,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gamf79c988f8e?maxpreps=maxpreps&utm_campaign=contest-league-games&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"t": 1796404929,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/morristown-high-school-morristown-nj/gam9e4f8e5623",
-"t": 1796394446,
-"topics": []
-},
 {
 "id": "t3_1ycw0bf",
 "t": 1796413624,
@@ -5662,9 +5652,43 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/game-winner-with-32-seconds-left-lifts-no-3-princeton-day-over-no-1-immaculate-heart.html",
 "t": 1796865046,
 "topics": []
+},
+{
+"id": "t3_1yh6dg3",
+"t": 1796869939,
+"topics": []
+},
+{
+"id": "t3_1yh7cyd",
+"t": 1796869939,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yh6dg3",
+"title": "Only ACH for payments?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh6dg3/only_ach_for_payments/",
+"t": 1796869939,
+"author": "",
+"lists": [],
+"snippet": "My LL is requiring ACH for first month and deposit. I have their bank details, but my bank says they can't do an ACH to an external account.",
+"why": ""
+},
+{
+"id": "t3_1yh7cyd",
+"title": "Been in building for 5 years in a non RS unit, many have come available since I moved in ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh7cyd/been_in_building_for_5_years_in_a_non_rs_unit/",
+"t": 1796869939,
+"author": "",
+"lists": [],
+"snippet": "Title. Was screwed over in the beginning of the lease thinking that rent stabilized building meant rent stabilized apartment.",
+"why": ""
+},
 {
 "id": "t3_1yh61hu",
 "title": "Personal trainer in person nyc",
@@ -12840,32 +12864,8 @@
 "lists": [],
 "snippet": "I'm 25 and currently living in Louisville, Kentucky. I'm planning to relocate to New York with my friend Rudy. We're both excited about this next\u2026",
 "why": ""
-},
-{
-"id": "t3_1yetd8i",
-"title": "Lease Takeover I Chelsea Studio | $4025 | Jan 6 l Pets welcome, doorman, in-unit W/D and ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yetd8i/lease_takeover_i_chelsea_studio_4025_jan_6_l_pets/",
-"t": 1796646253,
-"author": "",
-"lists": [],
-"snippet": "Spacious, light-filled studio with beautiful herringbone hardwood floors, fantastic amenities and an excellent location in the heart of Chelsea.",
-"why": ""
-},
-{
-"id": "t3_1yevh9h",
-"title": "\ufe0f Master Bedroom in a Corner Unit 2BR/1BA \u2013 Long Island City, LIC | DM FOR PHOTOS",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yevh9h/master_bedroom_in_a_corner_unit_2br1ba_long/",
-"t": 1796646253,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm looking for a roommate to take the master bedroom in my corner 2 bed/1 bath in a 60+ story brand-new luxury building in LIC.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 152
+"checked_today": 154
 }
