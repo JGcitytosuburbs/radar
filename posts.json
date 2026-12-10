@@ -1,5 +1,5 @@
 {
-"checked": 1796915171,
+"checked": 1796916071,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1388,16 +1388,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yczxrq",
-"t": 1796430775,
-"topics": []
-},
-{
-"id": "t3_1yd318c",
-"t": 1796430775,
-"topics": []
-},
 {
 "id": "t3_1yd2k28",
 "t": 1796430775,
@@ -5608,9 +5598,79 @@
 "id": "t3_1yhh0k4",
 "t": 1796910726,
 "topics": []
+},
+{
+"id": "t3_1yhkomw",
+"t": 1796916020,
+"topics": []
+},
+{
+"id": "t3_1yhkbz6",
+"t": 1796916031,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhkbz6",
+"title": "AVAILABLE NOW \u2013 $2,500 LES Studio | Prime Orchard Street Location",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhkbz6/available_now_2500_les_studio_prime_orchard/",
+"t": 1796916031,
+"author": "",
+"lists": [],
+"snippet": "My subtenant's plans changed (dropped out at last second, I'm starting to realize why people hire agents for this stuff lol.",
+"why": ""
+},
+{
+"id": "t3_1yhjy4p",
+"title": "We did it! North Carolina (Triangle), $450k VA loan, 6.5%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhjy4p/we_did_it_north_carolina_triangle_450k_va_loan_65/",
+"t": 1796916029,
+"author": "",
+"lists": [],
+"snippet": "97 votes, 13 comments. Our first home! ~1 acre lot about 20 mins south of Raleigh. 4bed/3bath. Thanks for all the support and everyone who keeps ...",
+"why": ""
+},
+{
+"id": "t3_1yhjbvi",
+"title": "Hostility toward financing extension?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhjbvi/hostility_toward_financing_extension/",
+"t": 1796916029,
+"author": "",
+"lists": [],
+"snippet": "I'm a first-time homebuyer currently under contract with a house. I stupidly agreed to a shortened financing period (20 days instead of 30) plus ...",
+"why": ""
+},
+{
+"id": "t3_1yhkomw",
+"title": "What ever happened to the Union Hotel in Flemington?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhkomw/what_ever_happened_to_the_union_hotel_in/",
+"t": 1796916020,
+"author": "",
+"lists": [],
+"snippet": "It was remodeled extensively over the past many years and is just reopening now with a new steakhouse right in front.",
+"why": ""
+},
+{
+"id": "t3_1yhi1fp",
+"title": "Suspected AI cyberattacks hit multiple state unemployment websites",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhi1fp/suspected_ai_cyberattacks_hit_multiple_state/",
+"t": 1796916020,
+"author": "",
+"lists": [],
+"snippet": "Maryland officials say a cybersecurity incident that hit the state's unemployment insurance system is widespread, affecting \"multiple states ...",
+"why": ""
+},
 {
 "id": "t3_1yhevh2",
 "title": "Slab Foundation Help",
@@ -5705,6 +5765,30 @@
 "author": "",
 "lists": [],
 "snippet": "Please do Share this Post with your cat lover friends. #CatRescue #Kittens #Cats #Charity #OutdoorCats. #NeighborhoodCats #CommunityCats.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlt22adac329b",
+"title": "Team Highlights: Varsity Boys Basketball Chatham High School vs. Tunstall High School",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlt22adac329b",
+"t": 1796898564,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs. Tunstall. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 9, 2026 | 4:00 PM PST | Dry Fork, VA. Explore More. Trojans Basketball Tunstall ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlt0de0a9715d",
+"title": "Varsity Boys Basketball Chatham High School vs. Tunstall High School Game Recap",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlt0de0a9715d",
+"t": 1796898564,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs. Tunstall. GAME RECAP. Varsity Boys Basketball. Dec 9, 2026 | 4:00 PM PST | Dry Fork, VA. Explore More. Trojans Basketball \u00b7 Cavaliers ...",
 "why": ""
 },
 {
@@ -7325,6 +7409,18 @@
 "author": "",
 "lists": [],
 "snippet": "It's one of his most cherished childhood places. He really loved their Roast Beef Sandwich and Au Jus sauce. Is there anyone here that has worked ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/il/basketball/game/glenwood-chatham-vs-lincoln/jv/12-11-2026/?c=faba0338-d286-4f93-ac98-d4abff208f5e",
+"title": "Glenwood vs Lincoln | Basketball | 12/11/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/il/basketball/game/glenwood-chatham-vs-lincoln/jv/12-11-2026/?c=faba0338-d286-4f93-ac98-d4abff208f5e",
+"t": 1796851388,
+"author": "",
+"lists": [],
+"snippet": "The Glenwood JV basketball team has an away conference game @ Lincoln (IL) on Friday, December 11 @ 5:30p. Scorekeeper. Lincoln.",
 "why": ""
 },
 {
@@ -12714,104 +12810,8 @@
 "lists": [],
 "snippet": "Does anyone here live at Port Libert\u00e9 or work with the realty or management? I am a Licensed Massage Therapist and I want to create a connection ...",
 "why": ""
-},
-{
-"id": "t3_1yfbyq1",
-"title": "Struggling to find a decent apartment in New Jersey. Any advice on where to look?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfbyq1/struggling_to_find_a_decent_apartment_in_new/",
-"t": 1796677670,
-"author": "",
-"lists": [],
-"snippet": "Between overpriced apartments, poorly maintained properties, questionable landlords, misleading listings, and people who seem to be trying to take ...",
-"why": ""
-},
-{
-"id": "t3_1yf8gpp",
-"title": "You're a billionaire funding a new NJ Transit line, where would it be?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yf8gpp/youre_a_billionaire_funding_a_new_nj_transit_line/",
-"t": 1796677670,
-"author": "",
-"lists": [],
-"snippet": "15 votes, 87 comments. I would make a line that goes straight to Lakewood specifically to avoid the traffic from New Yorkers coming down south.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/delbarton-morristown-vs-phillipsburg/jv/12-7-2026/?c=688c3686-0ad5-4b79-ad1f-75d1372a0e23",
-"title": "Delbarton vs Phillipsburg | Basketball | 12/07/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/delbarton-morristown-vs-phillipsburg/jv/12-7-2026/?c=688c3686-0ad5-4b79-ad1f-75d1372a0e23",
-"t": 1796672974,
-"author": "",
-"lists": [],
-"snippet": "The Delbarton JV basketball team has an away non-conference game @ Phillipsburg (NJ) today @ 4p. Scorekeeper. Phillipsburg. No Scorekeeper.",
-"why": ""
-},
-{
-"id": "https://www.ncaa.com/game/6679713",
-"title": "James Madison vs Pittsburgh Football Game Summary - December 26, 2026 | NCAA.com",
-"sub": "",
-"where": "ncaa.com",
-"url": "https://www.ncaa.com/game/6679713",
-"t": 1796669498,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh Football Game Summary - December 26, 2026 | NCAA.com \u00b7 FBS Football \u00b7 NCAA Footer Navigation Menu.",
-"why": ""
-},
-{
-"id": "t3_1yf8bqs",
-"title": "Residency in New York",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yf8bqs/residency_in_new_york/",
-"t": 1796668892,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for artist residency's in New York. Any suggestions? Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
-"why": ""
-},
-{
-"id": "t3_1yf9ghy",
-"title": "How to travel from JFK airport to Morningside Heights. I am an international student and ...",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yf9ghy/how_to_travel_from_jfk_airport_to_morningside/",
-"t": 1796668892,
-"author": "",
-"lists": [],
-"snippet": "I have heard New York subway is not safe so suggest me the best option if travelling solo.",
-"why": ""
-},
-{
-"id": "t3_1yf4c5e",
-"title": "mon morning cops?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yf4c5e/mon_morning_cops/",
-"t": 1796667986,
-"author": "",
-"lists": [],
-"snippet": "why are there so many cops everywhere this morning?",
-"why": ""
-},
-{
-"id": "t3_1yf3lyz",
-"title": "Looking for my Spotify twin! - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yf3lyz/looking_for_my_spotify_twin/",
-"t": 1796667986,
-"author": "",
-"lists": [],
-"snippet": "We both listen to Fred again.. and Jarom\u00edr Nohavica, love indie folk and apparently both enjoy Bad Bunny. One of the artist being Czech makes me feel ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 167
+"checked_today": 169
 }
