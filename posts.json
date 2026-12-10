@@ -1,5 +1,5 @@
 {
-"checked": 1796909428,
+"checked": 1796909596,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1360,7 +1360,7 @@
 },
 {
 "key": "schools",
-"count": 28
+"count": 29
 },
 {
 "key": "commute",
@@ -1388,11 +1388,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yd2sax",
-"t": 1796428970,
-"topics": []
-},
 {
 "id": "t3_1ycrgg7",
 "t": 1796430771,
@@ -5606,9 +5601,28 @@
 "id": "t3_1yhes76",
 "t": 1796899045,
 "topics": []
+},
+{
+"id": "t3_1yhgsra",
+"t": 1796909557,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yhgsra",
+"title": "Looking for a room around $1600 or less",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhgsra/looking_for_a_room_around_1600_or_less/",
+"t": 1796909557,
+"author": "",
+"lists": [],
+"snippet": "Prefer in Astoria or LES. 28 years old, male, and I work in social services and will be starting grad school in the fall. Clean and normal.",
+"why": ""
+},
 {
 "id": "t3_1ygvzxr",
 "title": "Why is this home not selling?",
@@ -12796,20 +12810,8 @@
 "lists": [],
 "snippet": "Our apartment on the border of Greenpoint and Williamsburg, one block from McCarren Park and two blocks from the G train, is available from ...",
 "why": ""
-},
-{
-"id": "t3_1yf6u6q",
-"title": "housing lawyer needed - bed bugs",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yf6u6q/housing_lawyer_needed_bed_bugs/",
-"t": 1796665289,
-"author": "",
-"lists": [],
-"snippet": "hi all! friend of mine has discovered a bedbug infestation in her apartment. they had to move out (couch crashing) and have been trying to reach\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 166
+"checked_today": 167
 }
