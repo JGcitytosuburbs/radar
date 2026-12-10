@@ -1,5 +1,5 @@
 {
-"checked": 1796926013,
+"checked": 1796926921,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1374,7 +1374,7 @@
 },
 {
 "key": "schools",
-"count": 28
+"count": 27
 },
 {
 "key": "commute",
@@ -1382,7 +1382,7 @@
 },
 {
 "key": "family",
-"count": 16
+"count": 15
 },
 {
 "key": "coop",
@@ -1393,50 +1393,15 @@
 "count": 4
 },
 {
-"key": "selling",
-"count": 3
+"key": "taxes",
+"count": 2
 },
 {
-"key": "taxes",
+"key": "selling",
 "count": 2
 }
 ],
 "seen": [
-{
-"id": "https://www.maxpreps.com/news/s0iwu4M0x0SPHtuqlavBCg/soccer-recap-montclair-escapes-with-a-win--how-to-watch.htm",
-"t": 1796448629,
-"topics": []
-},
-{
-"id": "t3_1yd9j8p",
-"t": 1796457843,
-"topics": [
-"selling"
-]
-},
-{
-"id": "t3_1ydbwqo",
-"t": 1796468350,
-"topics": []
-},
-{
-"id": "t3_1yd57n8",
-"t": 1796468350,
-"topics": [
-"schools",
-"family"
-]
-},
-{
-"id": "t3_1yd57yq",
-"t": 1796468350,
-"topics": []
-},
-{
-"id": "t3_1yd7huu",
-"t": 1796468350,
-"topics": []
-},
 {
 "id": "t3_1yd7krd",
 "t": 1796468350,
@@ -5611,9 +5576,99 @@
 "id": "t3_1yhnrut",
 "t": 1796925505,
 "topics": []
+},
+{
+"id": "t3_1yhjgf0",
+"t": 1796913217,
+"topics": []
+},
+{
+"id": "t3_1yhp7zz",
+"t": 1796926881,
+"topics": []
+},
+{
+"id": "t3_1yhp7ke",
+"t": 1796926881,
+"topics": []
+},
+{
+"id": "t3_1yhosw8",
+"t": 1796926881,
+"topics": []
+},
+{
+"id": "t3_1yho3kr",
+"t": 1796926881,
+"topics": []
+},
+{
+"id": "t3_1yho2xb",
+"t": 1796926881,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhp7zz",
+"title": "Super problems - anything we can do? It's feeling unsafe",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhp7zz/super_problems_anything_we_can_do_its_feeling/",
+"t": 1796926881,
+"author": "",
+"lists": [],
+"snippet": "Last week, my live-in super was charged with menacing, harassment, and criminal possession of a weapon after threatening another tenant in my building ...",
+"why": ""
+},
+{
+"id": "t3_1yhp7ke",
+"title": "Do you need a crash pad for a few weekends a month? Or a few months a year? Room for rent!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhp7ke/do_you_need_a_crash_pad_for_a_few_weekends_a/",
+"t": 1796926881,
+"author": "",
+"lists": [],
+"snippet": "Hello! My name is Sarah and I am looking for someone to rent my spare room in my 2-bedroom brownstone in Sunset Park.",
+"why": ""
+},
+{
+"id": "t3_1yhosw8",
+"title": "Experience withholding rent as a means to negotiate repairs?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhosw8/experience_withholding_rent_as_a_means_to/",
+"t": 1796926881,
+"author": "",
+"lists": [],
+"snippet": "There are other units with less serious water damage and leak situations but ceiling leaks nonetheless. There is also a major bug/roach problem in the ...",
+"why": ""
+},
+{
+"id": "t3_1yho3kr",
+"title": "Incredible Views, In-Unit, Great Location, Pet Friendly, Shared Rooftop & Washer/Dryer",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yho3kr/park_slope_1br_available_incredible_views_inunit/",
+"t": 1796926881,
+"author": "",
+"lists": [],
+"snippet": "My wife and I just moved out of our apartment at 223 4th Avenue, Apt 9D, after six wonderful years of living there, and we'd love to help find\u2026",
+"why": ""
+},
+{
+"id": "t3_1yho2xb",
+"title": "Has anyone seen this article? \"Mamdani proposes NYC crackdown on AI-doctored ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yho2xb/has_anyone_seen_this_article_mamdani_proposes_nyc/",
+"t": 1796926881,
+"author": "",
+"lists": [],
+"snippet": "103 votes, 12 comments. Apparently Mamdani is proposing in January that apartment listings will require disclosure of digitally altered listing\u2026",
+"why": ""
+},
 {
 "id": "t3_1yh4tx4",
 "title": "r/jerseycity on Reddit: Posting on behalf of the Hoboken/JC auto club, Toys for Tots Charity ...",
@@ -6104,6 +6159,18 @@
 "author": "",
 "lists": [],
 "snippet": "We just bought a house a month ago and decided to change the vinyl plank flooring for other vinyl plank flooring because of pet urine odor from\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhjgf0",
+"title": "Moving from NYC to LA",
+"sub": "MovingToLosAngeles",
+"where": "r/MovingToLosAngeles",
+"url": "https://www.reddit.com/r/MovingToLosAngeles/comments/1yhjgf0/moving_from_nyc_to_la/",
+"t": 1796913217,
+"author": "",
+"lists": [],
+"snippet": "Hi all - I'm moving from NYC to LA for a new job and looking at potential neighborhoods/ streets to live on. Would ideally love to be close to ...",
 "why": ""
 },
 {
@@ -12741,80 +12808,8 @@
 "lists": [],
 "snippet": "I work nightshift at my current job and depending on the week I have either 3 or 4 days off a week on Sunday to Tuesday nights with every other\u2026",
 "why": ""
-},
-{
-"id": "https://www.pinnacle.com/en/football/ncaa/james-madison-vs-pittsburgh/1641857842/",
-"title": "James Madison vs Pittsburgh Betting Odds | NCAA Odds - Pinnacle",
-"sub": "",
-"where": "pinnacle.com",
-"url": "https://www.pinnacle.com/en/football/ncaa/james-madison-vs-pittsburgh/1641857842/",
-"t": 1796685638,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh Betting Odds | NCAA Odds.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/christian-el-cajon-vs-madison-san-diego/12-11-2026/?c=921bf64a-9cd6-4779-ac9e-b23850d1b651",
-"title": "Madison vs Christian | Basketball | 12/11/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/christian-el-cajon-vs-madison-san-diego/12-11-2026/?c=921bf64a-9cd6-4779-ac9e-b23850d1b651",
-"t": 1796684150,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has an away tournament game @ Christian (El Cajon, CA) on Friday, December 11 @ 5:30p.",
-"why": ""
-},
-{
-"id": "t3_1yfgj0p",
-"title": "Moving from out of state...advice?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yfgj0p/moving_from_out_of_stateadvice/",
-"t": 1796683137,
-"author": "",
-"lists": [],
-"snippet": "I have a lot saved for the move but I work in hospitality so i def need roommates. What is the timeline of finding someone or a sublet, like within a ...",
-"why": ""
-},
-{
-"id": "t3_1yff371",
-"title": "Help us identify kid-friendly neighborhoods with max walkability/bike-ability?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yff371/help_us_identify_kidfriendly_neighborhoods_with/",
-"t": 1796683137,
-"author": "",
-"lists": [],
-"snippet": "My family (2 adults, twin 10 year-olds + one 6 year-old, 1 dog, 1 cat) will be moving to NYC this next summer from Washington state.",
-"why": ""
-},
-{
-"id": "https://get.nfhsnetwork.com/events/westfield-high-school-chantilly-va/game834af1f5c",
-"title": "Westfield vs McLean - Boys Varsity Basketball 12/09/2026 | Live & On Demand",
-"sub": "",
-"where": "get.nfhsnetwork.com",
-"url": "https://get.nfhsnetwork.com/events/westfield-high-school-chantilly-va/game834af1f5c",
-"t": 1796682771,
-"author": "",
-"lists": [],
-"snippet": "Westfield vs McLean - Boys Varsity Basketball 12/09/2026 | Watch Live & On Demand. McLean High School vs. Westfield High School. Dec 9, 2026 | 4:30 ...",
-"why": ""
-},
-{
-"id": "t3_1yfeon1",
-"title": "UWS Luxury 2BR/2.5 BATH - Lease Break",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfeon1/uws_luxury_2br25_bath_lease_break/",
-"t": 1796682238,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone, Sharing our lease break (permission from the building management with an option to extend) 2 Bed / 2.5 Bath 1286 sq. feet - 60 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 163
+"checked_today": 167
 }
