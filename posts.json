@@ -1,5 +1,5 @@
 {
-"checked": 1796861377,
+"checked": 1796863883,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1413,11 +1413,11 @@
 "topics": [
 {
 "key": "schools",
-"count": 29
+"count": 28
 },
 {
 "key": "afford",
-"count": 29
+"count": 28
 },
 {
 "key": "family",
@@ -1445,100 +1445,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ycq1fh",
-"t": 1796400836,
-"topics": []
-},
-{
-"id": "t3_1ycoycd",
-"t": 1796400836,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ycql2d",
-"t": 1796400847,
-"topics": [
-"afford"
-]
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamb61e238d73?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-04-10aaa8d",
-"t": 1796371465,
-"topics": []
-},
-{
-"id": "t3_1ycqs52",
-"t": 1796401743,
-"topics": []
-},
-{
-"id": "t3_1ycpnar",
-"t": 1796401743,
-"topics": []
-},
-{
-"id": "t3_1ycr5e2",
-"t": 1796401743,
-"topics": []
-},
-{
-"id": "t3_1ycqpan",
-"t": 1796401743,
-"topics": []
-},
-{
-"id": "t3_1ycnu6q",
-"t": 1796402652,
-"topics": []
-},
-{
-"id": "t3_1ycazny",
-"t": 1796405004,
-"topics": []
-},
-{
-"id": "t3_1ycri6t",
-"t": 1796405004,
-"topics": []
-},
-{
-"id": "t3_1ycsdpy",
-"t": 1796406422,
-"topics": []
-},
-{
-"id": "t3_1ycsa5x",
-"t": 1796406422,
-"topics": []
-},
-{
-"id": "t3_1ycrbfh",
-"t": 1796406422,
-"topics": []
-},
-{
-"id": "t3_1ycqwyb",
-"t": 1796406422,
-"topics": []
-},
-{
-"id": "t3_1ycu1nx",
-"t": 1796406422,
-"topics": []
-},
-{
-"id": "t3_1yctwre",
-"t": 1796406430,
-"topics": []
-},
-{
-"id": "t3_1yct290",
-"t": 1796406432,
-"topics": []
-},
 {
 "id": "t3_1yctzp2",
 "t": 1796406432,
@@ -5664,9 +5570,363 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yh3w66",
+"t": 1796863833,
+"topics": []
+},
+{
+"id": "t3_1yh465u",
+"t": 1796863833,
+"topics": []
+},
+{
+"id": "t3_1yh2ip5",
+"t": 1796863833,
+"topics": []
+},
+{
+"id": "t3_1ygx15s",
+"t": 1796863833,
+"topics": []
+},
+{
+"id": "t3_1yh2obv",
+"t": 1796863833,
+"topics": []
+},
+{
+"id": "t3_1yh3v7a",
+"t": 1796863836,
+"topics": []
+},
+{
+"id": "t3_1yh29ry",
+"t": 1796863836,
+"topics": []
+},
+{
+"id": "t3_1yh3bdb",
+"t": 1796863836,
+"topics": []
+},
+{
+"id": "t3_1yh3187",
+"t": 1796863838,
+"topics": []
+},
+{
+"id": "t3_1yh3d6m",
+"t": 1796863838,
+"topics": []
+},
+{
+"id": "t3_1ygznh0",
+"t": 1796863838,
+"topics": []
+},
+{
+"id": "t3_1ygzu6l",
+"t": 1796863838,
+"topics": []
+},
+{
+"id": "t3_1yh2jny",
+"t": 1796863838,
+"topics": []
+},
+{
+"id": "t3_1yh1c6d",
+"t": 1796863838,
+"topics": []
+},
+{
+"id": "t3_1yh2e8i",
+"t": 1796863844,
+"topics": []
+},
+{
+"id": "t3_1yh49dy",
+"t": 1796863844,
+"topics": []
+},
+{
+"id": "t3_1yh3xwd",
+"t": 1796863844,
+"topics": []
+},
+{
+"id": "t3_1yh41uk",
+"t": 1796863844,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yh2e8i",
+"title": "HUGE furnished room in 2B1B in East Village | $3,000/mo all-in",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh2e8i/huge_furnished_room_in_2b1b_in_east_village/",
+"t": 1796863844,
+"author": "",
+"lists": [],
+"snippet": "Sub-letting my room in the East Village from January 1 through March 31 (dates flexible). $3000/month with EVERYTHING included all utilities, ...",
+"why": ""
+},
+{
+"id": "t3_1yh49dy",
+"title": "Is it normal to use bank transfers for deposit",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh49dy/is_it_normal_to_use_bank_transfers_for_deposit/",
+"t": 1796863844,
+"author": "",
+"lists": [],
+"snippet": "Hi, I'm moving from out of state to NY. The apartment that I selected it asking me to make the deposit/first month via bank transfer. I've always\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh3xwd",
+"title": "Williamsburg room in 3BR/2BA \u2014 $2400/mo + utilities, Jan 1\u2013May 31, no deposit",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh3xwd/williamsburg_room_in_3br2ba_2400mo_utilities_jan/",
+"t": 1796863844,
+"author": "",
+"lists": [],
+"snippet": "I'm subletting my bedroom in a 3-bedroom, 2-bathroom apartment near North 4th Street and Kent Avenue in Williamsburg. Available January 1 through ...",
+"why": ""
+},
+{
+"id": "t3_1yh41uk",
+"title": "should I leave my rent stabilized apartment?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yh41uk/should_i_leave_my_rent_stabilized_apartment/",
+"t": 1796863844,
+"author": "",
+"lists": [],
+"snippet": "My spouse and I (early 50s) currently live in a 1 bed, 1 bath rent stabilized apartment in NYC (rent 1500s/month), with three teenagers (yes I ...",
+"why": ""
+},
+{
+"id": "t3_1yh3y8p",
+"title": "Seller isn't providing full Reserve Fund Study",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh3y8p/seller_isnt_providing_full_reserve_fund_study/",
+"t": 1796863842,
+"author": "",
+"lists": [],
+"snippet": "I'm buying an apartment in a small building with 13 units. I've seen the Reserve Fund Study summary, which lays out the YoY financials but it ...",
+"why": ""
+},
+{
+"id": "t3_1yh3jjf",
+"title": "Teacher in Texas looking to buy a house!",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh3jjf/teacher_in_texas_looking_to_buy_a_house/",
+"t": 1796863842,
+"author": "",
+"lists": [],
+"snippet": "Single, purchasing on one income. 750 credit score. $20,000 in savings. No credit card debt. Outstanding student loans and a car loan. 15 years ...",
+"why": ""
+},
+{
+"id": "t3_1yh43xs",
+"title": "What is the highest mortgage rate anyone has gotten in 2026?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh43xs/what_is_the_highest_mortgage_rate_anyone_has/",
+"t": 1796863842,
+"author": "",
+"lists": [],
+"snippet": "On this sub, we often see people getting the keys with rates in the 4s and 5s, much below the going rate due to builder incentives or other ...",
+"why": ""
+},
+{
+"id": "t3_1yh3187",
+"title": "Looking for Job Recommendations in Jersey City \u2013 Visually Impaired",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh3187/looking_for_job_recommendations_in_jersey_city/",
+"t": 1796863838,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know of any companies, businesses, organizations, or specific jobs in the Jersey City or surrounding areas that hire visually impaired ...",
+"why": ""
+},
+{
+"id": "t3_1yh3d6m",
+"title": "Desperate & Trying to avoid homelessness",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh3d6m/desperate_trying_to_avoid_homelessness/",
+"t": 1796863838,
+"author": "",
+"lists": [],
+"snippet": "My name is Steven. I am a born & raised Brooklynite and now a NJ resident the past 5 years. I am quiet, reserved professional in the marketing ...",
+"why": ""
+},
+{
+"id": "t3_1ygznh0",
+"title": "Suggestions for Christmas Eve catering?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygznh0/suggestions_for_christmas_eve_catering/",
+"t": 1796863838,
+"author": "",
+"lists": [],
+"snippet": "What the title says. Looking for any places folks have had good experiences with. Small group 6-8 max. Open to all cuisines. Thank you!",
+"why": ""
+},
+{
+"id": "t3_1ygzu6l",
+"title": "Heavy construction material hanging over Hudson St",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygzu6l/heavy_construction_material_hanging_over_hudson_st/",
+"t": 1796863838,
+"author": "",
+"lists": [],
+"snippet": "The construction on Columbus/Hudson has been hanging steel and materials over the street and light rail all day. I don't think they're allowed to ...",
+"why": ""
+},
+{
+"id": "t3_1yh2jny",
+"title": "Downtown JC Apartment Referral",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh2jny/downtown_jc_apartment_referral/",
+"t": 1796863838,
+"author": "",
+"lists": [],
+"snippet": "Looking for a referral for Vantage JC, looking to move in the next 1-2 months. Please reply/dm if interested.",
+"why": ""
+},
+{
+"id": "t3_1yh1c6d",
+"title": "JCPD arrested the window shitter\u2026..",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yh1c6d/jcpd_arrested_the_window_shitter/",
+"t": 1796863838,
+"author": "",
+"lists": [],
+"snippet": "30 votes, 22 comments. (not paywalled as of 12/9/26 4:23 pm) Man behind bars after smearing feces on nail salon, cops say Updated: Dec. 09, 2026\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh3v7a",
+"title": "Cat spotted on Adams",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yh3v7a/cat_spotted_on_adams/",
+"t": 1796863836,
+"author": "",
+"lists": [],
+"snippet": "Spotted a small, young-looking dark tabby cat (no collar visible) in front of Fiore's on Adams Street today around 6:00 PM. Did not approach so I\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh29ry",
+"title": "Johnny Rockets Closed",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yh29ry/johnny_rockets_closed/",
+"t": 1796863836,
+"author": "",
+"lists": [],
+"snippet": "21 votes, 23 comments. We all knew that was going when they didn't reopen https://jerseydigs.com/cabana-boy-opening-hoboken/",
+"why": ""
+},
+{
+"id": "t3_1yh3bdb",
+"title": "Desperate",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yh3bdb/desperate/",
+"t": 1796863836,
+"author": "",
+"lists": [],
+"snippet": "My name is Steven. I am a born & raised Brooklynite and now a NJ resident the past 5 years. I am quiet, reserved professional in the marketing\u2026",
+"why": ""
+},
+{
+"id": "t3_1yh3w66",
+"title": "I applied to NJ family care for insurance since I'm 30 and only work part time",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yh3w66/i_applied_to_nj_family_care_for_insurance_since/",
+"t": 1796863833,
+"author": "",
+"lists": [],
+"snippet": "I'm in my 30s and don't have insurance and so my mom recommended to call some number for some insurance that I'd have to pay every month (by not ...",
+"why": ""
+},
+{
+"id": "t3_1yh465u",
+"title": "Sayreville career EMT & Jersey musician here\u2014I just got hand-picked for Rolling Stone's ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yh465u/sayreville_career_emt_jersey_musician_herei_just/",
+"t": 1796863833,
+"author": "",
+"lists": [],
+"snippet": "Wanted to share a quick positive Jersey milestone with you guys (that's me behind the kit at the Stone Pony on my competition profile).",
+"why": ""
+},
+{
+"id": "t3_1yh2ip5",
+"title": "NJ EZ PASS: The worst experience ever",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yh2ip5/nj_ez_pass_the_worst_experience_ever/",
+"t": 1796863833,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, I recently moved from Pennsylvania to New Jersey and have been hit with over $1000 in administrative fees for approximately $100 in\u2026",
+"why": ""
+},
+{
+"id": "t3_1ygx15s",
+"title": "Can't wait for spring!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ygx15s/cant_wait_for_spring/",
+"t": 1796863833,
+"author": "",
+"lists": [],
+"snippet": "Had my wedding rehearsal dinner here it was amazing.",
+"why": ""
+},
+{
+"id": "t3_1yh2obv",
+"title": "Why are all the workers at American Eagle at Garden State Plaza so rude?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yh2obv/why_are_all_the_workers_at_american_eagle_at/",
+"t": 1796863833,
+"author": "",
+"lists": [],
+"snippet": "Went to pick up an online order. There was a girl greeter who did say hi. So then I went to the counter and a worker asked what my order number ...",
+"why": ""
+},
+{
+"id": "https://www.flohoops.com/events/16267992/live",
+"title": "2026 James Madison vs North Carolina A&T - Men's - Live - FloHoops",
+"sub": "",
+"where": "flohoops.com",
+"url": "https://www.flohoops.com/events/16267992/live",
+"t": 1796861874,
+"author": "",
+"lists": [],
+"snippet": "Watch 2026 James Madison vs North Carolina A&T - Men's live on FloHoops!",
+"why": ""
+},
 {
 "id": "t3_1yh3l9q",
 "title": "Bait-and-Switch Pricing? (Brooklyn)",
@@ -5809,6 +6069,30 @@
 "author": "",
 "lists": [],
 "snippet": "3-minute walk from subway. 5 minutes from ferry + tram. Very peaceful neighborhood. South-facing city views Full kitchen: dishwasher + Microwave ...",
+"why": ""
+},
+{
+"id": "https://247sports.com/video/fenway-bowl-predictions-james-madison-vs-pitt-14866950",
+"title": "Fenway Bowl Picks: James Madison vs. Pitt - 247Sports",
+"sub": "",
+"where": "247sports.com",
+"url": "https://247sports.com/video/fenway-bowl-predictions-james-madison-vs-pitt-14866950",
+"t": 1796856702,
+"author": "",
+"lists": [],
+"snippet": "Fenway Bowl Picks: James Madison vs. Pitt ... Danny Kanell & Leger Douzable join Tommy Tran to pick Pitt vs JMU on CBS Sports HQ. Dec 9th, 2026 - 4:03 ...",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/articles/16557695-army-has-taken-college-hockey-by-storm",
+"title": "Army Has Taken College Hockey By Storm - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/articles/16557695-army-has-taken-college-hockey-by-storm",
+"t": 1796856636,
+"author": "",
+"lists": [],
+"snippet": "Tomorrow \u00b7 4:00 PM PST. Chatham vs LaSalle \u00b7 Tomorrow \u00b7 4:00 PM PST. Worcester vs Reading \u00b7 Schedule \u00b7 Schedule \u00b7 Home \u00b7 AHL \u00b7 ECHL \u00b7 OHL \u00b7 QMJHL ...",
 "why": ""
 },
 {
@@ -12578,296 +12862,8 @@
 "lists": [],
 "snippet": "This AI narrator and script makes me want to throw up.",
 "why": ""
-},
-{
-"id": "t3_1yexpph",
-"title": "uptown fire?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yexpph/uptown_fire/",
-"t": 1796646245,
-"author": "",
-"lists": [],
-"snippet": "anyone else just smell smoke approx 12th and washington st area uptown, fire trucks responding ?",
-"why": ""
-},
-{
-"id": "t3_1yeptmy",
-"title": "Acme cops",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yeptmy/acme_cops/",
-"t": 1796646245,
-"author": "",
-"lists": [],
-"snippet": "What's going on at Acme rn? 10 police cars with caution tape.",
-"why": ""
-},
-{
-"id": "t3_1yevud3",
-"title": "NY Waterway shuttle during morning rush hour \u2013 how reliable and crowded is it?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yevud3/ny_waterway_shuttle_during_morning_rush_hour_how/",
-"t": 1796646245,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm considering moving to NJ (Hoboken or Weehawken) and commuting to an office near 57th St and Park Ave in Midtown. I'm planning to\u2026",
-"why": ""
-},
-{
-"id": "t3_1yeqbe7",
-"title": "Secondary poisoning of wildlife in Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yeqbe7/secondary_poisoning_of_wildlife_in_hoboken/",
-"t": 1796646245,
-"author": "",
-"lists": [],
-"snippet": "Poisoned rats are actually MORE likely to be eaten by urban wildlife (such as foxes and birds) because a poisoned rat becomes \"easy prey\". Some people ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/tx/basketball/game/madison-san-antonio-vs-steele-cibolo/jv/12-8-2026/?c=da24bf98-9dc2-44c9-9f7f-e13e79d267a1",
-"title": "Madison vs Steele | Basketball | 12/08/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tx/basketball/game/madison-san-antonio-vs-steele-cibolo/jv/12-8-2026/?c=da24bf98-9dc2-44c9-9f7f-e13e79d267a1",
-"t": 1796645454,
-"author": "",
-"lists": [],
-"snippet": "The Madison JV basketball team has an away non-conference game @ Steele (Cibolo, TX) on Tuesday, December 8 @ 5:30p.",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/6e58f0ce-eef3-4da6-b653-1f257df68a35",
-"title": "Watch Liberty vs James Madison - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/6e58f0ce-eef3-4da6-b653-1f257df68a35",
-"t": 1796643391,
-"author": "",
-"lists": [],
-"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs East Carolina. On Demand. Aired Sun ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/summit-vs-watchung-hills-regional-warren/12-28-2026/?c=a2d4785b-e656-413c-abb5-91a948e27d0b",
-"title": "Watchung Hills Regional vs Summit | Basketball | 12/28/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/summit-vs-watchung-hills-regional-warren/12-28-2026/?c=a2d4785b-e656-413c-abb5-91a948e27d0b",
-"t": 1796640956,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Watchung Hills Regional (Warren, NJ) vs Summit (NJ) Non-Conference Basketball Game on Mon, ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-newark-tech/12-12-2026/?c=e02695c1-3dfa-49af-aeaa-458043828017",
-"title": "Montclair vs Newark Tech | Basketball | 12/12/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-newark-tech/12-12-2026/?c=e02695c1-3dfa-49af-aeaa-458043828017",
-"t": 1796639121,
-"author": "",
-"lists": [],
-"snippet": "The Montclair varsity basketball team has an away non-conference game @ Newark Tech (Newark, NJ) on Saturday, December 12 @ 2p.",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/abfb4f11-4ee7-4c85-b7e3-5e8bc1fceecf",
-"title": "Watch Bucknell vs Susquehanna - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/abfb4f11-4ee7-4c85-b7e3-5e8bc1fceecf",
-"t": 1796639049,
-"author": "",
-"lists": [],
-"snippet": "Catch college basketball's top regional rivalries and conference matchups. James Madison vs Bucknell. On Demand. Aired Sat Dec 05, 2:00pm ET \u2022 ...",
-"why": ""
-},
-{
-"id": "https://get.nfhsnetwork.com/events/chatham-high-school-chatham-va/gam03472cc718",
-"title": "Chatham vs WCHS - Boys Junior Varsity Basketball 01/29/2027 | Live & On Demand",
-"sub": "",
-"where": "get.nfhsnetwork.com",
-"url": "https://get.nfhsnetwork.com/events/chatham-high-school-chatham-va/gam03472cc718",
-"t": 1796634967,
-"author": "",
-"lists": [],
-"snippet": "Watch the Chatham vs WCHS - Boys Junior Varsity Basketball 01/29/2027 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/columbia-maplewood-vs-west-caldwell-tech/12-23-2026/?c=8afab7e2-7720-4649-9def-88c78b4f3042",
-"title": "West Caldwell Tech vs Columbia | Basketball | 12/23/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/columbia-maplewood-vs-west-caldwell-tech/12-23-2026/?c=8afab7e2-7720-4649-9def-88c78b4f3042",
-"t": 1796633721,
-"author": "",
-"lists": [],
-"snippet": "The West Caldwell Tech varsity basketball team has an away non-conference game @ Columbia (Maplewood, NJ) on Wednesday, December 23 @ 7p.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/missouri/girls-basketball/games/7184761-madison-vs-confluence-prep-academy",
-"title": "Madison vs Confluence Prep Academy Girls Basketball - Dec 7, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/missouri/girls-basketball/games/7184761-madison-vs-confluence-prep-academy",
-"t": 1796631125,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs Confluence Prep Academy Missouri game on Dec 7, 2026.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/madison-area-memorial-high-school-madison-me/gam80a3c81daf?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"title": "Madison vs Monmouth Aca. - Boys Junior Varsity Basketball 01/30/2027 - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/madison-area-memorial-high-school-madison-me/gam80a3c81daf?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"t": 1796629667,
-"author": "",
-"lists": [],
-"snippet": "Watch the Madison vs Monmouth Aca. - Boys Junior Varsity Basketball 01/30/2027 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/columbia-maplewood-vs-stuart-country-day-princeton/12-29-2026/?c=b695c735-0c2e-44f8-8e19-6085273ac387",
-"title": "Columbia vs Stuart Country Day | Basketball | 12/29/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/girls/game/columbia-maplewood-vs-stuart-country-day-princeton/12-29-2026/?c=b695c735-0c2e-44f8-8e19-6085273ac387",
-"t": 1796628056,
-"author": "",
-"lists": [],
-"snippet": "The Columbia varsity basketball team has an away non-conference game @ Stuart Country Day (Princeton, NJ) on Tuesday, December 29 @ 5p.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/d1-media-pro/gamd50e4075c4",
-"title": "Montclair vs Bloomfield - Boys Varsity Basketball 01/19/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/d1-media-pro/gamd50e4075c4",
-"t": 1796627978,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs Bloomfield - Boys Varsity Basketball 01/19/2027 | Watch Live & On Demand. Bloomfield at Montclair HS. Jan 19, 2027 | 4:00 PM PST ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam1b67f48ff2",
-"title": "Montclair vs School of Globa - Girls Junior Varsity Basketball 12/21/2026 - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam1b67f48ff2",
-"t": 1796627975,
-"author": "",
-"lists": [],
-"snippet": "Watch the Montclair vs School of Globa - Girls Junior Varsity Basketball 12/21/2026 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-north-carolina-at-dec-09-2026-cb392205/",
-"title": "James Madison vs North Carolina A&T College Basketball Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-north-carolina-at-dec-09-2026-cb392205/",
-"t": 1796620270,
-"author": "",
-"lists": [],
-"snippet": "Who will win the December 9 James Madison vs North Carolina A&T Men's College Basketball game? Get paid $1 per contract when your prediction is ...",
-"why": ""
-},
-{
-"id": "https://www.watchwomenssportsirl.com/events/texas-am-university-vs-wisconsin-college-station-2027-04-10-0500",
-"title": "Where to Watch University of Wisconsin-Madison vs Texas A&M",
-"sub": "",
-"where": "watchwomenssportsirl.com",
-"url": "https://www.watchwomenssportsirl.com/events/texas-am-university-vs-wisconsin-college-station-2027-04-10-0500",
-"t": 1796618736,
-"author": "",
-"lists": [],
-"snippet": "Approximate \u2014 we have the campus for this venue, not the exact building. Tickets. Add either team's season to your calendar.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/delbarton-morristown-vs-phillipsburg/12-7-2026/?c=55a931a9-12c8-4572-8fb1-80da9d9c7623",
-"title": "Delbarton vs Phillipsburg | Basketball | 12/07/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/delbarton-morristown-vs-phillipsburg/12-7-2026/?c=55a931a9-12c8-4572-8fb1-80da9d9c7623",
-"t": 1796615464,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Delbarton (Morristown, NJ) vs Phillipsburg (NJ) Non-Conference Basketball Game on Mon, ...",
-"why": ""
-},
-{
-"id": "t3_1yerb71",
-"title": "How to get packages in a sublet?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yerb71/how_to_get_packages_in_a_sublet/",
-"t": 1796612590,
-"author": "",
-"lists": [],
-"snippet": "Besides Amazon pickup, how can I get packages from other carriers delivered? I've looked into PO boxes, but I want to be able to get stuff from USPS, ...",
-"why": ""
-},
-{
-"id": "t3_1yepqds",
-"title": "Hold up I just seen a video he said he was moving to New Jersey. What happen to that lol ...",
-"sub": "TharookhaulerTikTok",
-"where": "r/TharookhaulerTikTok",
-"url": "https://www.reddit.com/r/TharookhaulerTikTok/comments/1yepqds/hold_up_i_just_seen_a_video_he_said_he_was_moving/",
-"t": 1796611572,
-"author": "",
-"lists": [],
-"snippet": "Hold up I just seen a video he said he was moving to New Jersey. What happen to that lol he said that in September another like I guess lol. Upvote 5",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae",
-"title": "Montclair vs Webb - Boys Junior Varsity Basketball 12/17/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae",
-"t": 1796611372,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs Webb - Boys Junior Varsity Basketball 12/17/2026 | Watch Live & On Demand. The Webb Schools vs. Montclair High School. Dec 17, 2026 | 4 ...",
-"why": ""
-},
-{
-"id": "t3_1yeqr3f",
-"title": "New Jersey has been in a severe ICE surge for months and nobody seems to realize",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yeqr3f/new_jersey_has_been_in_a_severe_ice_surge_for/",
-"t": 1796609870,
-"author": "",
-"lists": [],
-"snippet": "Detainees are on another hunger strike in Delaney Hall (which DHS agreed to purchase), hidden transfer flights with immigrants in shackles happen out ...",
-"why": ""
-},
-{
-"id": "t3_1yephm5",
-"title": "Artists based out of nj",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yephm5/artists_based_out_of_nj/",
-"t": 1796609870,
-"author": "",
-"lists": [],
-"snippet": "Anyone have a favorite place to buy art? Any artists selling out of NJ that want to share their shops? I'd love to curate a gallery wall and need\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 165
 }
