@@ -1,5 +1,5 @@
 {
-"checked": 1796904932,
+"checked": 1796907616,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -5609,6 +5609,18 @@
 }
 ],
 "held": [
+{
+"id": "t3_1ygvzxr",
+"title": "Why is this home not selling?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvzxr/why_is_this_home_not_selling/",
+"t": 1796907574,
+"author": "",
+"lists": [],
+"snippet": "https://www.zillow.com/homedetails/1227-Victoria-Ln-West-Chester-PA-19380/9193167_zpid/?utm_campaign=iosappmessage&utm_medium=referral&utm_source= ...",
+"why": ""
+},
 {
 "id": "t3_1yhdwpc",
 "title": "Sellers dragging feet",
@@ -12796,20 +12808,8 @@
 "lists": [],
 "snippet": "I'm subleasing my fully furnished room in Greenpoint near McGolrick park for $1500. The apartment has central AC and heat, and laundry in the\u2026",
 "why": ""
-},
-{
-"id": "t3_1yf8j8q",
-"title": "Closing Costs",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yf8j8q/closing_costs/",
-"t": 1796665287,
-"author": "",
-"lists": [],
-"snippet": "We asked our realtor to put in our offer that the seller pays all of the closing costs. Wanting to keep as much cash in our pockets as possible.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 170
+"checked_today": 166
 }
