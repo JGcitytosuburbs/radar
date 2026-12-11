@@ -1,5 +1,5 @@
 {
-"checked": 1797030215,
+"checked": 1797031114,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1512,7 +1512,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 36
+"count": 35
 },
 {
 "key": "schools",
@@ -1544,23 +1544,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yei90e",
-"t": 1796588217,
-"topics": []
-},
-{
-"id": "t3_1yegfw4",
-"t": 1796588223,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yehy8v",
-"t": 1796588223,
-"topics": []
-},
 {
 "id": "https://www.reddit.com/r/NYCapartments/best/?after=dDNfMXllZ2Zkdw%3D%3D&sort=best&t=DAY",
 "t": 1796588223,
@@ -5774,9 +5757,60 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yinqd9",
+"t": 1797031068,
+"topics": []
+},
+{
+"id": "t3_1yik3u9",
+"t": 1797031068,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/girls-ice-hockey-stars-of-the-week-nov-30-dec-9.html",
+"t": 1797030032,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yinqd9",
+"title": "The Well-Stocked Icebox \u2014 Jersey City grocery bargains, December 11, 2026",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yinqd9/the_wellstocked_icebox_jersey_city_grocery/",
+"t": 1797031068,
+"author": "",
+"lists": [],
+"snippet": "By Herbert \u201cHerb\u201d Butterworth, The Frugal Gourmand We do our best, but please double-check in the store circulars before heading down -- this is ...",
+"why": ""
+},
+{
+"id": "t3_1yik3u9",
+"title": "JC City Council BLOWS A MILLION BUCKS ON BULLSHIT While Police, Firefighters, EMTs ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yik3u9/jc_city_council_blows_a_million_bucks_on_bullshit/",
+"t": 1797031068,
+"author": "",
+"lists": [],
+"snippet": "19 votes, 14 comments. 128 GLENWOOD AVE is a perfectly normal lot in a perfectly nice place for a perfectly normal house. A private individual\u2026",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/girls-ice-hockey-stars-of-the-week-nov-30-dec-9.html",
+"title": "Girls ice hockey stars of the week, Nov. 30-Dec. 9 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/girls-ice-hockey-stars-of-the-week-nov-30-dec-9.html",
+"t": 1797030032,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 11, 2026, 5:59 a.m.. Girls Ice Hockey: Glen Rock/Ridgewood vs. Princeton Day, December 2, Alexis Moslin (22) of Princeton Day takes ...",
+"why": ""
+},
 {
 "id": "t3_1yin8fi",
 "title": "SPRING 2027 LEASE TAKEOVER \u2013 STUDENT & INTERN HOUSING | FINANCIAL DISTRICT",
@@ -6471,6 +6505,18 @@
 "author": "",
 "lists": [],
 "snippet": "(ASBURY PARK, NJ) -- Asbury Jams for Jill - a benefit concert for the Rae of Light Foundation - will take place Wednesday, December 30, 2026 at\u2026",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/co/basketball/game/loveland-vs-summit-frisco/jv/12-17-2026/?c=e40c8572-4c7c-4149-9cd0-94d8bf6e502a",
+"title": "Summit vs Loveland | Basketball | 12/17/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/co/basketball/game/loveland-vs-summit-frisco/jv/12-17-2026/?c=e40c8572-4c7c-4149-9cd0-94d8bf6e502a",
+"t": 1797005638,
+"author": "",
+"lists": [],
+"snippet": "The Summit JV basketball team has an away non-conference game @ Loveland (CO) on Thursday, December 17 @ 4:30p.",
 "why": ""
 },
 {
@@ -12928,56 +12974,8 @@
 "lists": [],
 "snippet": "I'm looking to buy a 1945 home in Houston, TX that has recently been renovated in the past few months which includes these items : Plumbing -New\u2026",
 "why": ""
-},
-{
-"id": "t3_1ygbxit",
-"title": "I did it! SC 450k 7.37%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygbxit/i_did_it_sc_450k_737/",
-"t": 1796786484,
-"author": "",
-"lists": [],
-"snippet": "238 votes, 15 comments. That is one big kitchen. Perfect for parties. How big is your family?",
-"why": ""
-},
-{
-"id": "t3_1ygekgo",
-"title": "We did it! Long Island, NY 685k at 6.499%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygekgo/we_did_it_long_island_ny_685k_at_6499/",
-"t": 1796786484,
-"author": "",
-"lists": [],
-"snippet": "137 votes, 13 comments. Good rate and congratulations!! Is this fixed or adjustable??",
-"why": ""
-},
-{
-"id": "t3_1ygfh3r",
-"title": "Santas in Northern NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygfh3r/santas_in_northern_nj/",
-"t": 1796785579,
-"author": "",
-"lists": [],
-"snippet": "Hi - does anyone have suggestions where to take kids to see Santa in northern NJ? We have done Short Hills Mall in the past but heard they ...",
-"why": ""
-},
-{
-"id": "t3_1ygeq3r",
-"title": "New Jersey fined the Vineland data center $1.07 million but added nothing for what the ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygeq3r/new_jersey_fined_the_vineland_data_center_107/",
-"t": 1796785579,
-"author": "",
-"lists": [],
-"snippet": "If you've been following the news around the Vineland data center, you probably saw the state's $1.07 million fine. I dug into the public records\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 144
 }
