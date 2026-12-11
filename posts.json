@@ -1,5 +1,5 @@
 {
-"checked": 1797025817,
+"checked": 1797027702,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1516,11 +1516,11 @@
 },
 {
 "key": "schools",
-"count": 29
+"count": 31
 },
 {
 "key": "commute",
-"count": 18
+"count": 19
 },
 {
 "key": "family",
@@ -1544,61 +1544,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydztjo",
-"t": 1796581901,
-"topics": []
-},
-{
-"id": "t3_1yeer4q",
-"t": 1796581901,
-"topics": []
-},
-{
-"id": "t3_1yeg38q",
-"t": 1796581907,
-"topics": []
-},
-{
-"id": "t3_1yeg4vs",
-"t": 1796581907,
-"topics": []
-},
-{
-"id": "t3_1yef5pv",
-"t": 1796581907,
-"topics": []
-},
-{
-"id": "t3_1yegai0",
-"t": 1796581907,
-"topics": []
-},
-{
-"id": "t3_1yegfdw",
-"t": 1796584612,
-"topics": []
-},
-{
-"id": "t3_1yeihz9",
-"t": 1796587310,
-"topics": []
-},
-{
-"id": "t3_1yei9tg",
-"t": 1796587310,
-"topics": []
-},
-{
-"id": "t3_1yeg6ch",
-"t": 1796588217,
-"topics": []
-},
-{
-"id": "t3_1yeimqe",
-"t": 1796588217,
-"topics": []
-},
 {
 "id": "t3_1yei90e",
 "t": 1796588217,
@@ -5768,9 +5713,190 @@
 "id": "https://www.facebook.com/ClaxonSports/posts/gameday-at-ridgewood-ridgewood-takes-on-malvern-tonight-and-claxon-sports-will-b/1590943483057367/",
 "t": 1797023139,
 "topics": []
+},
+{
+"id": "t3_1yim6uy",
+"t": 1797027652,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yimmtq",
+"t": 1797027652,
+"topics": []
+},
+{
+"id": "t3_1yimh49",
+"t": 1797027652,
+"topics": []
+},
+{
+"id": "t3_1yi967y",
+"t": 1797027652,
+"topics": []
+},
+{
+"id": "t3_1yils1w",
+"t": 1797027654,
+"topics": []
+},
+{
+"id": "t3_1yinkn3",
+"t": 1797027654,
+"topics": []
+},
+{
+"id": "t3_1yijvcg",
+"t": 1797027656,
+"topics": []
+},
+{
+"id": "t3_1yii6ac",
+"t": 1797027656,
+"topics": []
+},
+{
+"id": "t3_1yin8fi",
+"t": 1797027662,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yimyai",
+"t": 1797027662,
+"topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/california/water-polo/games/6929175-montclair-vs-chino",
+"t": 1797019606,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yin8fi",
+"title": "SPRING 2027 LEASE TAKEOVER \u2013 STUDENT & INTERN HOUSING | FINANCIAL DISTRICT",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yin8fi/spring_2027_lease_takeover_student_intern_housing/",
+"t": 1797027662,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm a Fordham Law School student looking for someone to take over my lease at FOUND Study Financial District starting in January ...",
+"why": ""
+},
+{
+"id": "t3_1yimyai",
+"title": "Lawyer recommendations",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yimyai/lawyer_recommendations/",
+"t": 1797027662,
+"author": "",
+"lists": [],
+"snippet": "Help! I need a lawyer who represents tenants in nyc specializing in rent stabilization.",
+"why": ""
+},
+{
+"id": "t3_1yijvcg",
+"title": "Hemp and full spectrum cbd bad",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yijvcg/hemp_and_full_spectrum_cbd_bad/",
+"t": 1797027656,
+"author": "",
+"lists": [],
+"snippet": "CBD and low thc users: we have to share info on where to find products now, from regular nj dispensaries, because of the stupid federal hemp ban\u2026",
+"why": ""
+},
+{
+"id": "t3_1yii6ac",
+"title": "Quick Breakdown of JCMUA",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yii6ac/quick_breakdown_of_jcmua/",
+"t": 1797027656,
+"author": "",
+"lists": [],
+"snippet": "Friend forwarded to me from Facebook. Her name is Melissa Mathews, former BA of Bayonne. She breaks down the current JCMUA debacle\u2026 very ...",
+"why": ""
+},
+{
+"id": "t3_1yils1w",
+"title": "Renting a parking spot",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yils1w/renting_a_parking_spot/",
+"t": 1797027654,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking to rent a monthly parking spot in a garage to park my car, how do people usually go about finding people that are renting their ...",
+"why": ""
+},
+{
+"id": "t3_1yinkn3",
+"title": "Video Game Club",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yinkn3/video_game_club/",
+"t": 1797027654,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm Nick! I'm new to Hoboken and I'm looking to create a video game club that would function like a book club. We'd take turns picking games ...",
+"why": ""
+},
+{
+"id": "t3_1yim6uy",
+"title": "Overnight weekend parking at Lyons NJ Transit Station",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yim6uy/overnight_weekend_parking_at_lyons_nj_transit/",
+"t": 1797027652,
+"author": "",
+"lists": [],
+"snippet": "Hey Reddit Im from upstate NY and planning to leave my car at Lyons train station from Friday evening to Sunday evening.",
+"why": ""
+},
+{
+"id": "t3_1yimmtq",
+"title": "Jets over Bergen County?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yimmtq/jets_over_bergen_county/",
+"t": 1797027652,
+"author": "",
+"lists": [],
+"snippet": "According to POTUS schedule, he is attending Army-Navy game at MetLife tomorrow. I'm guessing it's either practice for the flyover or just general ...",
+"why": ""
+},
+{
+"id": "t3_1yimh49",
+"title": "Tomorrow, December 12, your New Jersey Devils look for their 10th win a row traveling to Boston!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yimh49/tomorrow_december_12_your_new_jersey_devils_look/",
+"t": 1797027652,
+"author": "",
+"lists": [],
+"snippet": "76 votes, 14 comments. The New Jersey Devils in their last 5 games have scored 5+ goals and 7+ goals in their last 3. They're the hottest team in ...",
+"why": ""
+},
+{
+"id": "t3_1yi967y",
+"title": "Sen. Andy Kim discusses his push to get more Americans health insurance, including ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi967y/sen_andy_kim_discusses_his_push_to_get_more/",
+"t": 1797027652,
+"author": "",
+"lists": [],
+"snippet": "40 votes, 16 comments. This isn't fun but it is a fact - the majority of Americans have put off going to the doctor in the last two years because\u2026",
+"why": ""
+},
 {
 "id": "t3_1yie5h4",
 "title": "Single woman late 20s where should I move?",
@@ -5997,6 +6123,18 @@
 "author": "",
 "lists": [],
 "snippet": "Looking for someone to take over my lease for a 1 bed, 1 bath apartment at Southampton (20 River Ct), Newport, Jersey City.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/california/water-polo/games/6929175-montclair-vs-chino",
+"title": "Montclair vs Chino JV Boys Water Polo - Sep 21, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/california/water-polo/games/6929175-montclair-vs-chino",
+"t": 1797019606,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Montclair vs Chino California game on Sep 21, 2027.",
 "why": ""
 },
 {
@@ -12838,140 +12976,8 @@
 "lists": [],
 "snippet": "If you've been following the news around the Vineland data center, you probably saw the state's $1.07 million fine. I dug into the public records\u2026",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam1eb662e3c5",
-"title": "Montclair vs SPP - Boys Junior Varsity Basketball 12/09/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam1eb662e3c5",
-"t": 1796784937,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs SPP - Boys Junior Varsity Basketball 12/09/2026 | Watch Live & On Demand. Saint Peter's Prep vs. Montclair High School. Dec 9, 2026 | 1 ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam7bc33e51d8",
-"title": "Montclair vs SPP - Boys Varsity Basketball 12/09/2026 | Live & On Demand - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam7bc33e51d8",
-"t": 1796784936,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs SPP - Boys Varsity Basketball 12/09/2026 | Watch Live & On Demand. Saint Peter's Prep vs. Montclair High School. Dec 9, 2026 | 3:00 PM ...",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/live/277189",
-"title": "Princeton vs Summerland - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/live/277189",
-"t": 1796784273,
-"author": "",
-"lists": [],
-"snippet": "Chatham vs LaSalle Upcoming. Chatham vs LaSalleDec 9 \u00b7 7:00 PM EST.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/madison-high-school-rexburg-id/gam1a6763a08c",
-"title": "Madison vs Pocatello - Girls Junior Varsity Basketball 12/08/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/madison-high-school-rexburg-id/gam1a6763a08c",
-"t": 1796782405,
-"author": "",
-"lists": [],
-"snippet": "Watch the Madison vs Pocatello - Girls Junior Varsity Basketball 12/08/2026 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "t3_1ygd9xx",
-"title": "[WEST VILLAGE] ROOMMATE WANTED $2683/month + utilities",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygd9xx/west_village_roommate_wanted_2683month_utilities/",
-"t": 1796781972,
-"author": "",
-"lists": [],
-"snippet": "Hi, new to Reddit, but my friend is moving to Brooklyn so I am looking to fill his room. The lease officially ends January 31, and we would be\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygckay",
-"title": "Would Jersey City residents benefit from a reliable local airport transportation service?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygckay/would_jersey_city_residents_benefit_from_a/",
-"t": 1796781966,
-"author": "",
-"lists": [],
-"snippet": "- Transparent pricing without surprise surge charges. - A comfortable, spacious 2026 Honda Pilot. - Luggage assistance. I'm currently researching ...",
-"why": ""
-},
-{
-"id": "t3_1ygcn3y",
-"title": "Anyone noticing more rats recently? Feel like I see one every night Downtown. Just saw 3 ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygcn3y/anyone_noticing_more_rats_recently_feel_like_i/",
-"t": 1796781966,
-"author": "",
-"lists": [],
-"snippet": "I agree. I have lived in NYC my entire life and I moved to Jersey, and I have never seen so many of them within the past couple years (both NYC ...",
-"why": ""
-},
-{
-"id": "t3_1yga4f0",
-"title": "Best burrito in the heights?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yga4f0/best_burrito_in_the_heights/",
-"t": 1796781966,
-"author": "",
-"lists": [],
-"snippet": "Irma's is no longer. Comment Image. It's now a Mexican restaurant. Menu looked good. Efficient_Welcome951. \u2022.",
-"why": ""
-},
-{
-"id": "t3_1yg8xyd",
-"title": "Douch Canoe",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg8xyd/douch_canoe/",
-"t": 1796781961,
-"author": "",
-"lists": [],
-"snippet": "And the smallest dik award goes to...... Upvote 3. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave. Be the first to comment.",
-"why": ""
-},
-{
-"id": "t3_1ygcpl7",
-"title": "Front Page News today: \"Franklin Road Bridge Remains Undefeated Against Nation's ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygcpl7/front_page_news_today_franklin_road_bridge/",
-"t": 1796781961,
-"author": "",
-"lists": [],
-"snippet": "Independent humor and satire: music, sports, local news, culture and matters of questionable importance.",
-"why": ""
-},
-{
-"id": "t3_1yg9e6c",
-"title": "Priest among 11 NJ men arrested in online child sex sting",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg9e6c/priest_among_11_nj_men_arrested_in_online_child/",
-"t": 1796781961,
-"author": "",
-"lists": [],
-"snippet": "247 votes, 28 comments. https://www.nj.com/middlesex/2026/12/priest-among-11-nj-men-arrested-in-online-child-sex-sting.html\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 152
 }
