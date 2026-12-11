@@ -1,5 +1,5 @@
 {
-"checked": 1797002215,
+"checked": 1797003116,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1416,7 +1416,7 @@
 },
 {
 "key": "schools",
-"count": 30
+"count": 31
 },
 {
 "key": "commute",
@@ -1444,36 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ye2bjx",
-"t": 1796539410,
-"topics": []
-},
-{
-"id": "t3_1ye0wlu",
-"t": 1796540315,
-"topics": []
-},
-{
-"id": "t3_1ye0i5d",
-"t": 1796540315,
-"topics": []
-},
-{
-"id": "t3_1ye1yjq",
-"t": 1796540315,
-"topics": []
-},
-{
-"id": "t3_1ye0234",
-"t": 1796540315,
-"topics": []
-},
-{
-"id": "t3_1ydxh3f",
-"t": 1796540315,
-"topics": []
-},
 {
 "id": "t3_1ye1v91",
 "t": 1796540315,
@@ -5671,9 +5641,125 @@
 "id": "t3_1yhvjaf",
 "t": 1796999457,
 "topics": []
+},
+{
+"id": "t3_1yibqbk",
+"t": 1797003066,
+"topics": []
+},
+{
+"id": "t3_1yidtbj",
+"t": 1797003066,
+"topics": []
+},
+{
+"id": "t3_1yi9yq2",
+"t": 1797003066,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yiaaj6",
+"t": 1797003066,
+"topics": []
+},
+{
+"id": "t3_1yic13f",
+"t": 1797003066,
+"topics": []
+},
+{
+"id": "t3_1yhox11",
+"t": 1797003072,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yia4rt",
+"title": "Mid Inspection",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yia4rt/mid_inspection/",
+"t": 1797003074,
+"author": "",
+"lists": [],
+"snippet": "My inspection was partially completed but the seller has not connected plumbing/water or gas. It's been a week plus since the original inspection ...",
+"why": ""
+},
+{
+"id": "t3_1yhox11",
+"title": "La mejor calidad del mundo NYC",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yhox11/la_mejor_calidad_del_mundo_nyc/",
+"t": 1797003072,
+"author": "",
+"lists": [],
+"snippet": "La ciudad de New York no discrimina y tiene apoyo y ayuda para todo aquel que da lo mejor de su vida para hacer un futuro mejor en los estados ...",
+"why": ""
+},
+{
+"id": "t3_1yibqbk",
+"title": "Do you refer to the MVC as the \"DMV\" or \"MVC\"?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yibqbk/do_you_refer_to_the_mvc_as_the_dmv_or_mvc/",
+"t": 1797003066,
+"author": "",
+"lists": [],
+"snippet": "10 votes, 27 comments. Saying MVC sounds unnatural to me, but I've only been here 15 years.",
+"why": ""
+},
+{
+"id": "t3_1yidtbj",
+"title": "IVF meds donation",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yidtbj/ivf_meds_donation/",
+"t": 1797003066,
+"author": "",
+"lists": [],
+"snippet": "I have some progesterone vials (I believe 5) and a ton of disposable syringes that I would love to donate to someone. If you're in need, ...",
+"why": ""
+},
+{
+"id": "t3_1yi9yq2",
+"title": "The Velvet Underground played their first paying gig on this date in 1965, opening for the ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi9yq2/the_velvet_underground_played_their_first_paying/",
+"t": 1797003066,
+"author": "",
+"lists": [],
+"snippet": "https://americansongwriter.com/december-11-1965-the-velvet-underground-play-their-first-paid-show-in-a-high-school-auditorium\u2026",
+"why": ""
+},
+{
+"id": "t3_1yiaaj6",
+"title": "Breakfast sandwich pricing around Monmouth County",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yiaaj6/breakfast_sandwich_pricing_around_monmouth_county/",
+"t": 1797003066,
+"author": "",
+"lists": [],
+"snippet": "Cost for a Bacon, Egg and Cheese or a pork roll, egg and cheese in the Bayshore/Middletown area ranges from $8.45 (Gems) - $11.75 (Bagel Nook).",
+"why": ""
+},
+{
+"id": "t3_1yic13f",
+"title": "Scoop: Heath Freeman's Trentonian and two of its reporters, including a current Axios ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yic13f/scoop_heath_freemans_trentonian_and_two_of_its/",
+"t": 1797003066,
+"author": "",
+"lists": [],
+"snippet": "A never-before-told story for Mercer and Gloucester counties about a lawsuit settled in 2023 and an article that has since disappeared from the\u2026",
+"why": ""
+},
 {
 "id": "t3_1yi9c0x",
 "title": "Moment of Zen - Dec 11, 2026",
@@ -12789,92 +12875,8 @@
 "lists": [],
 "snippet": "Hi everyone! Posting anonymously as I'm currently exploring opportunities for a part-time position to supplement my full-time work. I'm local in\u2026",
 "why": ""
-},
-{
-"id": "t3_1yg23lp",
-"title": "Babysitter looking for clientele",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg23lp/babysitter_looking_for_clientele/",
-"t": 1796767103,
-"author": "",
-"lists": [],
-"snippet": "Im a lady who works in healthacre and has several years of childcare experience. I would love to increase my babysitting clientele on my days off!",
-"why": ""
-},
-{
-"id": "t3_1yg3jmn",
-"title": "If you've been going on a paintball gun shooting spree recently, Atlantic County cops would ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg3jmn/if_youve_been_going_on_a_paintball_gun_shooting/",
-"t": 1796767099,
-"author": "",
-"lists": [],
-"snippet": "A group of masked individuals fired paintball guns at homes in Absecon, striking at least one woman, before fleeing in two vehicles prior to ...",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/playlist?list=PLfhAar24CNjo",
-"title": "Madison vs Christian - Live Broadcast - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/playlist?list=PLfhAar24CNjo",
-"t": 1796766006,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Christian - Live Broadcast. Naomi Phelps. Playlist\u202213 videos\u2022No views. Madison @ Christian - High School Basketball ...more",
-"why": ""
-},
-{
-"id": "https://www.espn.com/espnplus/player/_/eventCalendarId/401912512",
-"title": "James Madison vs. Liberty 12/8/26 - Stream the Game Live - Watch ESPN",
-"sub": "",
-"where": "espn.com",
-"url": "https://www.espn.com/espnplus/player/_/eventCalendarId/401912512",
-"t": 1796765657,
-"author": "",
-"lists": [],
-"snippet": "Back. James Madison vs. Liberty. 7:00 PM. Key Plays. James Madison vs. Liberty. ESPN+ \u2022 NCAA Women's Basketball. Live. Live ...",
-"why": ""
-},
-{
-"id": "t3_1yg6ybj",
-"title": "Apartment for sublet 20th St & 1st Ave Stuytown Jan - June!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg6ybj/apartment_for_sublet_20th_st_1st_ave_stuytown_jan/",
-"t": 1796761451,
-"author": "",
-"lists": [],
-"snippet": "STUYTOWN 20th St & 1st Ave 3 BED / 1 BATH \u2014 JANUARY\u2013JUNE 2027 Looking for individuals or a group of three to sublet our apartment in StuyTown ...",
-"why": ""
-},
-{
-"id": "t3_1yg6mnk",
-"title": "$1350 Cozy Furnished Room Available Now in Bedstuy 3bd 1.5ba",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg6mnk/1350_cozy_furnished_room_available_now_in_bedstuy/",
-"t": 1796761451,
-"author": "",
-"lists": [],
-"snippet": "Bedstuy Sublet in 3bd/1.5bath apt Roommate and i are looking for someone to sublet in bushwick/bedstuy on ASAP as our 3rd roommate has to move\u2026",
-"why": ""
-},
-{
-"id": "t3_1yg5cvz",
-"title": "I did it for her 178k 4.51% BC Canada, 24F",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg5cvz/i_did_it_for_her_178k_451_bc_canada_24f/",
-"t": 1796761449,
-"author": "",
-"lists": [],
-"snippet": "367 votes, 43 comments. finally a post with realistic pricing not ruining ones future forever - congrats op nice kitteh.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 158
+"checked_today": 161
 }
