@@ -1,5 +1,5 @@
 {
-"checked": 1796990491,
+"checked": 1796991383,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1416,7 +1416,7 @@
 },
 {
 "key": "schools",
-"count": 29
+"count": 30
 },
 {
 "key": "commute",
@@ -1444,11 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ye171y",
-"t": 1796534890,
-"topics": []
-},
 {
 "id": "t3_1ydy4e9",
 "t": 1796534894,
@@ -5672,6 +5667,13 @@
 "id": "t3_1yi326k",
 "t": 1796988629,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/nj-hockeys-conference-by-conference-stars-of-the-week-for-dec-11.html",
+"t": 1796988469,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -5733,6 +5735,18 @@
 "author": "",
 "lists": [],
 "snippet": "What's going on in Route 1 before Menlo Park Mall going north. Saw a bunch of cop cars driving slowly on the right two lanes and 2 army people ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/nj-hockeys-conference-by-conference-stars-of-the-week-for-dec-11.html",
+"title": "N.J. hockey's conference-by-conference stars of the week for Dec. 11 - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/nj-hockeys-conference-by-conference-stars-of-the-week-for-dec-11.html",
+"t": 1796988469,
+"author": "",
+"lists": [],
+"snippet": "| Published: Dec. 11, 2026, 6:00 a.m.. High School Boys Ice Hockey: Hoboken vs. A.L. Johnson on January 11, 2026 Hoboken goalie Christian Ferullo ...",
 "why": ""
 },
 {
@@ -6045,6 +6059,18 @@
 "author": "",
 "lists": [],
 "snippet": "I'm looking to make an end of the year donation to a jersey city based charity. Personally, I would like to donate to an org that specializes in\u2026",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/mansfield-summit-high-school-arlington-tx/gam5abdbfffe6?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
+"title": "M'field Summit vs Timberview - Girls Varsity Soccer 02/05/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/mansfield-summit-high-school-arlington-tx/gam5abdbfffe6?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
+"t": 1796977123,
+"author": "",
+"lists": [],
+"snippet": "Watch the M'field Summit vs Timberview - Girls Varsity Soccer 02/05/2027 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -12850,32 +12876,8 @@
 "lists": [],
 "snippet": "Is this a mystery virus side effect? I randomly came down with vertigo pretty intense dizziness & it seems that a lot of people around me have ...",
 "why": ""
-},
-{
-"id": "t3_1yg4xyw",
-"title": "Dark Side of the Moo is closing December 20th :(",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg4xyw/dark_side_of_the_moo_is_closing_december_20th/",
-"t": 1796757831,
-"author": "",
-"lists": [],
-"snippet": "Another sad loss :(",
-"why": ""
-},
-{
-"id": "t3_1yg4aef",
-"title": "can someone explain what this symbol is supposed to mean is on my parking ticket",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg4aef/can_someone_explain_what_this_symbol_is_supposed/",
-"t": 1796757831,
-"author": "",
-"lists": [],
-"snippet": "sign language interpretation (and deaf/hard-of-hearing accessibility services) are available. ... It's the ASL symbol for \"interpreter available\".",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 155
+"checked_today": 156
 }
