@@ -1,8 +1,23 @@
 {
-"checked": 1797013968,
+"checked": 1797014867,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yi9ehe",
+"title": "East River Housing (Grand St co-op) rejected our purchase after 5 months, no reason given ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yi9ehe/east_river_housing_grand_st_coop_rejected_our/",
+"t": 1797014827,
+"author": "",
+"lists": [
+"best",
+"nyc"
+],
+"snippet": "We sublet at East River Housing for two years. The board approved us and collected sublet fees from our landlord the whole time.",
+"why": "Buying"
+},
 {
 "id": "t3_1yi2ms2",
 "title": "Where to live in NJ as a late-20s DINK couple? Considering Princeton, Montclair or Harrison",
@@ -1485,7 +1500,7 @@
 },
 {
 "key": "coop",
-"count": 5
+"count": 6
 },
 {
 "key": "taxes",
@@ -1501,16 +1516,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ye98xb",
-"t": 1796574599,
-"topics": []
-},
-{
-"id": "t3_1ye9aeh",
-"t": 1796574599,
-"topics": []
-},
 {
 "id": "t3_1yeb6wo",
 "t": 1796574599,
@@ -5721,9 +5726,33 @@
 "id": "t3_1yih0q2",
 "t": 1797013920,
 "topics": []
+},
+{
+"id": "t3_1yi9ehe",
+"t": 1797014827,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1yih8m4",
+"t": 1797014827,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yih8m4",
+"title": "Furnished 2 BD/2BA apartment in Hell's Kitchen luxury building available for lease takeover Jan 9th",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yih8m4/furnished_2_bd2ba_apartment_in_hells_kitchen/",
+"t": 1797014827,
+"author": "",
+"lists": [],
+"snippet": "We are leaving NYC and have 3.5 months left on a beautiful apartment in Hell's Kitchen and are looking for someone to take over our lease from\u2026",
+"why": ""
+},
 {
 "id": "t3_1yigvia",
 "title": "Should we switch realtors",
@@ -7018,6 +7047,18 @@
 "author": "",
 "lists": [],
 "snippet": "Replay: Home - 2026 Chatham vs LaSalle | Dec 9 @ 6 PM. 3:02:30. Replay: Home - 2026 Chatham vs LaSalle | Dec 9 @ 6 PM \u00b7 Replay: Home - 2026 Komoka ...",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/video/16564975-replay-home-2026-pelham-vs-hamilton-dec-10-7-pm",
+"title": "Replay: Home - 2026 Pelham vs Hamilton | Dec 10 @ 7 PM - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/video/16564975-replay-home-2026-pelham-vs-hamilton-dec-10-7-pm",
+"t": 1796956537,
+"author": "",
+"lists": [],
+"snippet": "Replay: Home - 2026 Chatham vs LaSalle | Dec 9 @ 6 PM. 3:02:30. Replay: Home - 2026 Chatham vs LaSalle | Dec 9 @ 6 PM. Replay: Home - 2026 Komoka ...",
 "why": ""
 },
 {
@@ -12899,32 +12940,8 @@
 "lists": [],
 "snippet": "Recently viewed a co op and really liked it. Put in an offer and was accepted. Now comes time for contract. Before I signed, I had the financials ...",
 "why": ""
-},
-{
-"id": "t3_1ygadtm",
-"title": "NEED TO FIND A SUBLET",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygadtm/need_to_find_a_sublet/",
-"t": 1796775752,
-"author": "",
-"lists": [],
-"snippet": "hi, 25 female looking for sublet near nyu nursing. kips bay, murray hill, stuytown !!",
-"why": ""
-},
-{
-"id": "t3_1yg8xe4",
-"title": "Just looking for moving advice and friends",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yg8xe4/just_looking_for_moving_advice_and_friends/",
-"t": 1796775752,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm a twenty six year old trans guy looking at moving to NYC. I'll be honest still narrowing down exactly where and it's not a ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 151
+"checked_today": 153
 }
