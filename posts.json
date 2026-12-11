@@ -1,8 +1,23 @@
 {
-"checked": 1797013072,
+"checked": 1797013968,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yi2ms2",
+"title": "Where to live in NJ as a late-20s DINK couple? Considering Princeton, Montclair or Harrison",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi2ms2/where_to_live_in_nj_as_a_late20s_dink_couple/",
+"t": 1797013915,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "I recently moved to NJ from Ottawa, Canada, and my husband and I are trying to figure out where we'd be happiest living long-term.",
+"why": "Moving to New Jersey"
+},
 {
 "id": "t3_1yie9h6",
 "title": "Anybody renting an entire basement in NYC?",
@@ -1462,7 +1477,7 @@
 },
 {
 "key": "commute",
-"count": 19
+"count": 18
 },
 {
 "key": "family",
@@ -1477,52 +1492,15 @@
 "count": 4
 },
 {
-"key": "selling",
-"count": 3
+"key": "towns",
+"count": 4
 },
 {
-"key": "towns",
+"key": "selling",
 "count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1ye2ei8",
-"t": 1796567380,
-"topics": []
-},
-{
-"id": "t3_1ye9dhs",
-"t": 1796567380,
-"topics": []
-},
-{
-"id": "t3_1ye8qza",
-"t": 1796567390,
-"topics": []
-},
-{
-"id": "t3_1yduzvx",
-"t": 1796568281,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ydqax9",
-"t": 1796568281,
-"topics": []
-},
-{
-"id": "t3_1ye7om5",
-"t": 1796573697,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/news/Cxw-zlVYPU2o9tvGRZ8GUw/soccer-recap-montclair-climbs-above-500-with-win-over-huntington-beach--how-to-watch.htm",
-"t": 1796563719,
-"topics": []
-},
 {
 "id": "t3_1ye98xb",
 "t": 1796574599,
@@ -5706,9 +5684,130 @@
 "id": "t3_1yif80d",
 "t": 1797012122,
 "topics": []
+},
+{
+"id": "t3_1yihq1i",
+"t": 1797013915,
+"topics": []
+},
+{
+"id": "t3_1yii3ko",
+"t": 1797013915,
+"topics": []
+},
+{
+"id": "t3_1yi2ms2",
+"t": 1797013915,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1yi3b3d",
+"t": 1797013915,
+"topics": []
+},
+{
+"id": "t3_1yigv9o",
+"t": 1797013917,
+"topics": []
+},
+{
+"id": "t3_1yigsnj",
+"t": 1797013917,
+"topics": []
+},
+{
+"id": "t3_1yih0q2",
+"t": 1797013920,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yigvia",
+"title": "Should we switch realtors",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yigvia/should_we_switch_realtors/",
+"t": 1797013924,
+"author": "",
+"lists": [],
+"snippet": "My husband and I started working with a realtor about two months ago. He's nice and was being helpful but we have had a few hiccups along the way\u2026",
+"why": ""
+},
+{
+"id": "t3_1yih0q2",
+"title": "Best Gynecologist in JC for menopause?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yih0q2/best_gynecologist_in_jc_for_menopause/",
+"t": 1797013920,
+"author": "",
+"lists": [],
+"snippet": "Any women out there found a great practitioner here in JC who listens and is smart and kind? Looking for someone who keeps up with current ...",
+"why": ""
+},
+{
+"id": "t3_1yigv9o",
+"title": "What did you pay for your prenup? - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yigv9o/what_did_you_pay_for_your_prenup/",
+"t": 1797013917,
+"author": "",
+"lists": [],
+"snippet": "Our firm charges a hybrid retainer for prenups. Basics are usually $2,500 and a more complicated asset structure (e.g. businesses, trusts, massive ...",
+"why": ""
+},
+{
+"id": "t3_1yigsnj",
+"title": "126 bus",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yigsnj/126_bus/",
+"t": 1797013917,
+"author": "",
+"lists": [],
+"snippet": "Traffic and construction in the tunnel/surrounding areas. The buses don't always get that long layovers at either terminal so if it's arriving ...",
+"why": ""
+},
+{
+"id": "t3_1yihq1i",
+"title": "Pompton Lakes to Radio City Drivetime Saturday at noon",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yihq1i/pompton_lakes_to_radio_city_drivetime_saturday_at/",
+"t": 1797013915,
+"author": "",
+"lists": [],
+"snippet": "Edit: Leaving at 10. Thanks! Driving to NYC tomorrow and we need to be standing in front of Radio City at 12:30pm. What time would you leave?",
+"why": ""
+},
+{
+"id": "t3_1yii3ko",
+"title": "Best spots in NJ to watch Geminid meteor shower this Sunday",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yii3ko/best_spots_in_nj_to_watch_geminid_meteor_shower/",
+"t": 1797013915,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I am planning to watch the Geminids meteor shower this Sunday and want to find a spot with less light pollution.",
+"why": ""
+},
+{
+"id": "t3_1yi3b3d",
+"title": "How do y'all pronounce 'often'?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi3b3d/how_do_yall_pronounce_often/",
+"t": 1797013915,
+"author": "",
+"lists": [],
+"snippet": "124 votes, 127 comments. I just saw a post on Twitter saying that pronouncing the T in \"often\" is considered a signifier that someone is nouveau\u2026",
+"why": ""
+},
 {
 "id": "t3_1yif80d",
 "title": "$4181 per month Studio in Gotham West (W45) with w/d in unit",
@@ -12824,92 +12923,8 @@
 "lists": [],
 "snippet": "Hi everyone! I'm a twenty six year old trans guy looking at moving to NYC. I'll be honest still narrowing down exactly where and it's not a ...",
 "why": ""
-},
-{
-"id": "t3_1ygb0yt",
-"title": "Dating in NYC",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygb0yt/dating_in_nyc/",
-"t": 1796775752,
-"author": "",
-"lists": [],
-"snippet": "Hi, for those who have found their partner or sig other, would you mind sharing how you met?",
-"why": ""
-},
-{
-"id": "t3_1ygax4d",
-"title": "Considering a move to East Harlem \u2013 which areas should I be looking at?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygax4d/considering_a_move_to_east_harlem_which_areas/",
-"t": 1796775752,
-"author": "",
-"lists": [],
-"snippet": "Looking to make the move into Manhattan next year. I commute to Westchester for work, so I'm trying to find a balance between living \u201cin the ...",
-"why": ""
-},
-{
-"id": "t3_1yg9a12",
-"title": "Baking Mama in the Heights",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg9a12/baking_mama_in_the_heights/",
-"t": 1796775750,
-"author": "",
-"lists": [],
-"snippet": "Anyone know when that's opening? A paper sign has been on the door for a while now. I know it takes time to open something new. Just curious if\u2026",
-"why": ""
-},
-{
-"id": "t3_1yg9ejw",
-"title": "Gov. Sherrill has established what her administration says is the nation's first state-level ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg9ejw/gov_sherrill_has_established_what_her/",
-"t": 1796775746,
-"author": "",
-"lists": [],
-"snippet": "Gov. Mikie Sherrill has established what her administration says is the nation's first state-level Veterans Experience Office, an initiative aimed ...",
-"why": ""
-},
-{
-"id": "https://www.espn.com/watch/player?bucketId=6200&id=d420cfbc-052b-4e50-bca7-4d77261d2250&appName=NFLMobile",
-"title": "WatchESPN: Live Sports, Game Replays, Video Highlights",
-"sub": "",
-"where": "espn.com",
-"url": "https://www.espn.com/watch/player?bucketId=6200&id=d420cfbc-052b-4e50-bca7-4d77261d2250&appName=NFLMobile",
-"t": 1796774396,
-"author": "",
-"lists": [],
-"snippet": "To stream this event on your phone, you need the ESPN App. James Madison vs. Liberty. ESPN+ \u2022 NCAA Women's Basketball. Download the ESPN App.",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=Zxam_mBvYuM",
-"title": "HS Today: Akron-Westfield vs Dakota Valley LIVE - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=Zxam_mBvYuM",
-"t": 1796772828,
-"author": "",
-"lists": [],
-"snippet": "HS Today: Akron-Westfield vs Dakota Valley LIVE \u00b7 When Comedians Make Hecklers Lose It \u00b7 Guest SCHOOLS The View Hosts On Jesus And Leaves Panel ...",
-"why": ""
-},
-{
-"id": "https://www.facebook.com/ClaxonSports/posts/gameday-at-ridgewood-ridgewood-takes-on-newcomerstown-tonight-in-boys-basketball/1587412513410464/",
-"title": "Ridgewood vs Newcomerstown boys basketball game - Facebook",
-"sub": "",
-"where": "facebook.com",
-"url": "https://www.facebook.com/ClaxonSports/posts/gameday-at-ridgewood-ridgewood-takes-on-newcomerstown-tonight-in-boys-basketball/1587412513410464/",
-"t": 1796771497,
-"author": "",
-"lists": [],
-"snippet": "Tomorrow Tues at 5pm Wood vs Elizabeth NJ at Dunn Athletic complex #NJSIAA #hoops WINNERS ARE WOOD by 3!! #BoysBasketball: Ridgewood vs. East Orange, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 151
 }
