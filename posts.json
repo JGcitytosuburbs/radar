@@ -1,5 +1,5 @@
 {
-"checked": 1797011255,
+"checked": 1797012164,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1486,11 +1486,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ye7ff0",
-"t": 1796567380,
-"topics": []
-},
 {
 "id": "t3_1ye2ei8",
 "t": 1796567380,
@@ -5706,9 +5701,26 @@
 "id": "t3_1yie9h6",
 "t": 1797010317,
 "topics": []
+},
+{
+"id": "t3_1yif80d",
+"t": 1797012122,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yif80d",
+"title": "$4181 per month Studio in Gotham West (W45) with w/d in unit",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yif80d/4181_per_month_studio_in_gotham_west_w45_with_wd/",
+"t": 1797012122,
+"author": "",
+"lists": [],
+"snippet": "Modern tranquil studio facing the garden on second floor of the Gotham West residential complex. This is reassignment until July 18, 2027, with\u2026",
+"why": ""
+},
 {
 "id": "t3_1yifk4r",
 "title": "How are we hanging Christmas lights?",
@@ -6187,6 +6199,18 @@
 "author": "",
 "lists": [],
 "snippet": "| Published: Dec. 11, 2026, 6:00 a.m.. High School Boys Ice Hockey: Hoboken vs. A.L. Johnson on January 11, 2026 Hoboken goalie Christian Ferullo ...",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/7efcd573-29fc-429d-9230-9b929e6a669c/",
+"title": "South Dakota vs Tarleton State: First Half Total Points Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/7efcd573-29fc-429d-9230-9b929e6a669c/",
+"t": 1796987756,
+"author": "",
+"lists": [],
+"snippet": "Point difference in the December 26 College Football James Madison vs Pittsburgh game \u00b7 Total points in the December 30 College Football Louisville ...",
 "why": ""
 },
 {
@@ -12884,32 +12908,8 @@
 "lists": [],
 "snippet": "Tomorrow Tues at 5pm Wood vs Elizabeth NJ at Dunn Athletic complex #NJSIAA #hoops WINNERS ARE WOOD by 3!! #BoysBasketball: Ridgewood vs. East Orange, ...",
 "why": ""
-},
-{
-"id": "https://www.gobound.com/wi/schools/milwaukeemadison/boysbasketball/v/powerindex/2026-27",
-"title": "Power Index \u2014 Milwaukee Madison Varsity Boys Basketball - Bound",
-"sub": "",
-"where": "gobound.com",
-"url": "https://www.gobound.com/wi/schools/milwaukeemadison/boysbasketball/v/powerindex/2026-27",
-"t": 1796770064,
-"author": "",
-"lists": [],
-"snippet": "Milwaukee Madison vs Greendale \u00b7 Thu Dec 10 5:00 PM PT. Milwaukee Madison0-2. at Obama SCTE0-1. Varsity. Milwaukee Madison vs Obama SCTE \u00b7 Sat Dec 12 ...",
-"why": ""
-},
-{
-"id": "t3_1yg8yq2",
-"title": "1BR Greenpoint Waterfront 1-Bedroom for Sublet | Dec 19 \u2013 Feb 19",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg8yq2/1br_greenpoint_waterfront_1bedroom_for_sublet_dec/",
-"t": 1796769059,
-"author": "",
-"lists": [],
-"snippet": "This is my beloved space! It's a spacious 1-bedroom, 1-bathroom (with tub) on the 23rd floor of a high-rise building. The apartment gets a lot of ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 155
+"checked_today": 149
 }
