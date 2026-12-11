@@ -1,5 +1,5 @@
 {
-"checked": 1796955274,
+"checked": 1796956176,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1402,26 +1402,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydm8em",
-"t": 1796507262,
-"topics": []
-},
-{
-"id": "t3_1ydnuhw",
-"t": 1796507262,
-"topics": []
-},
-{
-"id": "t3_1ydn7cg",
-"t": 1796507265,
-"topics": []
-},
-{
-"id": "t3_1ydqe51",
-"t": 1796507269,
-"topics": []
-},
 {
 "id": "t3_1ydmvw5",
 "t": 1796507269,
@@ -5616,9 +5596,77 @@
 "id": "t3_1yhumyh",
 "t": 1796955224,
 "topics": []
+},
+{
+"id": "t3_1yhgf71",
+"t": 1796956137,
+"topics": []
+},
+{
+"id": "t3_1yhxpyg",
+"t": 1796956137,
+"topics": []
+},
+{
+"id": "t3_1yhzlju",
+"t": 1796956137,
+"topics": []
+},
+{
+"id": "t3_1yhxfyr",
+"t": 1796956137,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhgf71",
+"title": "I built a free site that shows what's going on with any NYC building before you sign a lease",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhgf71/i_built_a_free_site_that_shows_whats_going_on/",
+"t": 1796956137,
+"author": "",
+"lists": [],
+"snippet": "the apartment \u00b7 sunlight: a 3D view showing how much sun the building gets by hour and season, including shade from the buildings next door \u00b7 the ...",
+"why": ""
+},
+{
+"id": "t3_1yhxpyg",
+"title": "Newly renovated 2 bed 2 bath in Harlem!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhxpyg/newly_renovated_2_bed_2_bath_in_harlem/",
+"t": 1796956137,
+"author": "",
+"lists": [],
+"snippet": "Available for a 1/5 move-in, in-unit laundry, 12-month lease, $3375. 125th and St Nicolas Terrace. Unit is occupied until 12/31.",
+"why": ""
+},
+{
+"id": "t3_1yhzlju",
+"title": "r/NYCapartments on Reddit: [Lease Takeover] Crown Heights | Studio | In-unit laundry",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhzlju/lease_takeover_crown_heights_studio_inunit/",
+"t": 1796956137,
+"author": "",
+"lists": [],
+"snippet": "I'm moving out to a rent-stabilized apartment and am looking for someone to take over the remaining ~7 months of my lease. Move-in Date: Dec 22, ...",
+"why": ""
+},
+{
+"id": "t3_1yhxfyr",
+"title": "Private Bedroom in Luxury Downtown Brooklyn Apartment | Jan 1 \u2013 July 30, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhxfyr/1980month_private_bedroom_in_luxury_downtown/",
+"t": 1796956137,
+"author": "",
+"lists": [],
+"snippet": "month | Private Bedroom in Luxury Downtown Brooklyn High-Rise | Jan\u2013July 2027 | Lease Takeover Hi everyone! I'm an NYU student looking for\u2026",
+"why": ""
+},
 {
 "id": "t3_1yhxvvu",
 "title": "need to switch to a traditional car brand after 3 year lease",
@@ -12770,56 +12818,8 @@
 "lists": [],
 "snippet": "Three local north jersey bands playing original music! Flight Feathers: https://flightfeathers.bandcamp.com/album/ghosts-in-the-shadows Taronges\u2026",
 "why": ""
-},
-{
-"id": "t3_1yfoi6b",
-"title": "Looking for roommates for this 3br Bushwick apartment, Price range is 1310-1350 per room",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfoi6b/looking_for_roommates_for_this_3br_bushwick/",
-"t": 1796728960,
-"author": "",
-"lists": [],
-"snippet": "Three spacious rooms available for immediate move-in in a beautiful 3.5-bedroom, 1.5-bathroom apartment on Broadway, near Myrtle\u2013Broadway. Enjoy ...",
-"why": ""
-},
-{
-"id": "t3_1yfq0nu",
-"title": "[LONG ISLAND CITY] 63rd-Floor 2BR Lease Takeover \u2013 NO FEE \u2013 Jan 20 Move-in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfq0nu/long_island_city_63rdfloor_2br_lease_takeover_no/",
-"t": 1796728960,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! We're moving and looking for someone to take over our lease at Lumen LIC (23-15 44th Road, Long Island City).",
-"why": ""
-},
-{
-"id": "t3_1yfoh3n",
-"title": "24M looking for potential roommates/lease takeover/semi-long term sublets",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yfoh3n/24m_looking_for_potential_roommateslease/",
-"t": 1796728960,
-"author": "",
-"lists": [],
-"snippet": "Just moved to NYC from seattle for a tech job at a bank. Budget is 1.9-2K, would like my own room but im cool with sharing a bathroom.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/arkansas/girls-basketball/games/7202243-yellvillesummit-vs-elkins",
-"title": "Yellville-Summit vs Elkins Girls Basketball - Dec 9, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/arkansas/girls-basketball/games/7202243-yellvillesummit-vs-elkins",
-"t": 1796726076,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Yellville-Summit vs Elkins Arkansas game on Dec 9, 2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 153
+"checked_today": 154
 }
