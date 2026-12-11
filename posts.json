@@ -1,8 +1,22 @@
 {
-"checked": 1797008553,
+"checked": 1797009448,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yif0ln",
+"title": "Looking for a spacious 1BR or 2BR in Manhattan",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yif0ln/looking_for_a_spacious_1br_or_2br_in_manhattan/",
+"t": 1797009409,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "If anyone knows of upcoming vacancies, lease takeovers, rent-stabilized apartments or buildings worth checking out, text me! Thanks!",
+"why": ""
+},
 {
 "id": "t3_1yidrog",
 "title": "ISO: STUDIO/ALCOVE in Manhattan for 3.5k",
@@ -1430,7 +1444,7 @@
 },
 {
 "key": "schools",
-"count": 31
+"count": 30
 },
 {
 "key": "commute",
@@ -1458,28 +1472,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ye5h0s",
-"t": 1796557458,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/returning-super-essex-conference-boys-basketball-steals-leaders-for-2026-27-season.html",
-"t": 1796557868,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/game/ridgewood-west-lafayette-vs-sandy-valley-magnolia/freshman/12-12-2026/?c=fab9661b-dbba-4dd1-bfc2-be13a4b56cee",
-"t": 1796554822,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam00100e6b6a",
-"t": 1796544655,
-"topics": [
-"schools"
-]
-},
 {
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
 "t": 1796541205,
@@ -5679,9 +5671,53 @@
 "id": "t3_1yiep0b",
 "t": 1797006685,
 "topics": []
+},
+{
+"id": "t3_1yif0ln",
+"t": 1797009409,
+"topics": []
+},
+{
+"id": "t3_1yifed7",
+"t": 1797009409,
+"topics": []
+},
+{
+"id": "t3_1yig07n",
+"t": 1797009409,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-11.html",
+"t": 1797002427,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yifed7",
+"title": "Rent-Stabilized 1 Bed/1 Bath in Prospect Heights/Crown Heights. Pet-friendly building with ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yifed7/rentstabilized_1_bed1_bath_in_prospect/",
+"t": 1797009409,
+"author": "",
+"lists": [],
+"snippet": "Spacious rent-stabilized 1 bed/1 bath with ample storage and sunlight. Pet-friendly building on the border of Prospect Heights and Crown Heights ...",
+"why": ""
+},
+{
+"id": "t3_1yig07n",
+"title": "Huge bedroom in Williamsburg 2BR duplex with terrace",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yig07n/huge_bedroom_in_williamsburg_2br_duplex_with/",
+"t": 1797009409,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm moving in with my girlfriend and looking for someone to take over my room long-term in a spacious 2-bedroom, 1-bathroom duplex ...",
+"why": ""
+},
 {
 "id": "t3_1yieao7",
 "title": "[Listing] 1bd with king bed in Kew Gardens Hills, QUEENS",
@@ -5896,6 +5932,18 @@
 "author": "",
 "lists": [],
 "snippet": "A never-before-told story for Mercer and Gloucester counties about a lawsuit settled in 2023 and an article that has since disappeared from the\u2026",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-11.html",
+"title": "Ice Hockey: Results and recaps for Friday, Dec. 11 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-11.html",
+"t": 1797002427,
+"author": "",
+"lists": [],
+"snippet": "FEATURED GAMES \u00b7 No. 9 Bridgewater-Raritan vs. Pingry, 7 \u00b7 No. 11 Westfield vs. Livingston, 6:30 \u00b7 No. 20 Catholic at St. John Vianney, 5:30 \u00b7 No. 2 ...",
 "why": ""
 },
 {
@@ -12845,44 +12893,8 @@
 "lists": [],
 "snippet": "I don't get my nails done that often so I'm not sure how normal this is, but I went to a nail salon in JC that uses a dremel to to cut down your\u2026",
 "why": ""
-},
-{
-"id": "t3_1yg27vc",
-"title": "JC municipal court says I need to do a defensive driving course",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg27vc/jc_municipal_court_says_i_need_to_do_a_defensive/",
-"t": 1796769053,
-"author": "",
-"lists": [],
-"snippet": "I had my date at Jersey City municipal court and the judge told me to complete a defensive driving course as part of it. The paperwork just says\u2026",
-"why": ""
-},
-{
-"id": "t3_1yg424p",
-"title": "Uptown Hoboken Lease Takeover | March 2027",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yg424p/uptown_hoboken_lease_takeover_march_2027_1800month/",
-"t": 1796769051,
-"author": "",
-"lists": [],
-"snippet": "Comments Section ; Moving to Hoboken Looking for Daycare. 3. 17 ; Hoboken council gives initial OK for $161.2M budget with 11.5% tax increase \u00b7 35. 38 ...",
-"why": ""
-},
-{
-"id": "t3_1yg9cih",
-"title": "I guess its a new thing in NJ-my dad is a vietnam veteran and when i was little in the 1970s ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg9cih/i_guess_its_a_new_thing_in_njmy_dad_is_a_vietnam/",
-"t": 1796769049,
-"author": "",
-"lists": [],
-"snippet": "My brother hired someone to put his lights up. I suppose it's safer, but I can't imagine paying for that. Putting the lights up with my dad was ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 162
+"checked_today": 166
 }
