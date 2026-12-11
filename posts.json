@@ -1,5 +1,5 @@
 {
-"checked": 1796994091,
+"checked": 1796994991,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1444,11 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydyvvn",
-"t": 1796534894,
-"topics": []
-},
 {
 "id": "t3_1ydw6u1",
 "t": 1796534894,
@@ -5671,6 +5666,11 @@
 "id": "t3_1yi905h",
 "t": 1796992247,
 "topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/jv/12-17-2026/?c=be0ce30f-5de5-4cd9-ac70-92fd6e641ec6",
+"t": 1796990963,
+"topics": []
 }
 ],
 "held": [
@@ -5696,6 +5696,18 @@
 "author": "",
 "lists": [],
 "snippet": "Disgraceful patient care, clinical ineptitude, and failed executive leadership. My father's hospitalization at University Hospital in Newark was ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/jv/12-17-2026/?c=be0ce30f-5de5-4cd9-ac70-92fd6e641ec6",
+"title": "Montclair vs Bloomfield | Basketball | 12/17/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/jv/12-17-2026/?c=be0ce30f-5de5-4cd9-ac70-92fd6e641ec6",
+"t": 1796990963,
+"author": "",
+"lists": [],
+"snippet": "The Montclair JV basketball team has an away conference game @ Bloomfield (NJ) on Thursday, December 17 @ 5:30p.",
 "why": ""
 },
 {
@@ -6308,6 +6320,18 @@
 "author": "",
 "lists": [],
 "snippet": "The 2027 Summit vs Fontana is a high school track and field meet at Fontana, CA on April 8, 2027. Schedule, meet information and live results from ...",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/850890ce-5db2-4db7-9722-0e9414a504f5/",
+"title": "December 12, 2026: Navy vs Army: Second Half Total Points Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/850890ce-5db2-4db7-9722-0e9414a504f5/",
+"t": 1796968544,
+"author": "",
+"lists": [],
+"snippet": "December 26 James Madison vs Pittsburgh College Football game \u00b7 Point difference in the December 18 College Football Cincinnati vs Alabama game.",
 "why": ""
 },
 {
@@ -12849,32 +12873,8 @@
 "lists": [],
 "snippet": "Looking for a subtenant for our lovely 1-bedroom, 1-bathroom apartment at 482 Seneca Avenue in Ridgewood, Queens, right on the Bushwick border!",
 "why": ""
-},
-{
-"id": "t3_1yg1mnl",
-"title": "1 LARGE BEDROOM APARTMENT FOR RENT - NOMAD/FLATIRON AREA - $3450",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg1mnl/1_large_bedroom_apartment_for_rent_nomadflatiron/",
-"t": 1796757842,
-"author": "",
-"lists": [],
-"snippet": "34 votes, 15 comments. Large 1 bedroom apartment in the heart of Nomad/Flatiron area in a 5 floor elevator building. The apartment is on the ...",
-"why": ""
-},
-{
-"id": "t3_1yg53ss",
-"title": "Room Available in Bushwick 2BR \u2013 $1925/month \u2013 January 3-Feb 1 Move-In",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg53ss/room_available_in_bushwick_2br_1925month_january/",
-"t": 1796757842,
-"author": "",
-"lists": [],
-"snippet": "The Apartment: Private, unfurnished bedroom. Monthly rent: $1,925 ; January free (Effective $1685). Spacious 2BR/1BA with a large kitchen, stainless ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 158
+"checked_today": 159
 }
