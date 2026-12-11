@@ -1,5 +1,5 @@
 {
-"checked": 1796997703,
+"checked": 1796998608,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1444,11 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydyorv",
-"t": 1796534894,
-"topics": []
-},
 {
 "id": "t3_1ye07c8",
 "t": 1796534894,
@@ -5671,6 +5666,11 @@
 "id": "t3_1yhq8mw",
 "t": 1796995848,
 "topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/freshman/12-17-2026/?c=f227e29a-e1b3-49dd-a50e-d1f7e743ce87",
+"t": 1796990963,
+"topics": []
 }
 ],
 "held": [
@@ -5732,6 +5732,30 @@
 "author": "",
 "lists": [],
 "snippet": "The Montclair JV basketball team has an away conference game @ Bloomfield (NJ) on Thursday, December 17 @ 5:30p.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/freshman/12-17-2026/?c=f227e29a-e1b3-49dd-a50e-d1f7e743ce87",
+"title": "Montclair vs Bloomfield | Basketball | 12/17/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/freshman/12-17-2026/?c=f227e29a-e1b3-49dd-a50e-d1f7e743ce87",
+"t": 1796990963,
+"author": "",
+"lists": [],
+"snippet": "The Montclair freshman basketball team has an away conference game @ Bloomfield (NJ) on Thursday, December 17 @ 4p.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/texas/basketball/games/7242343-madison-vs-chavez",
+"title": "Madison vs Chavez Boys Basketball - Dec 12, 2026 - High School On SI - Sports Illustrated",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/texas/basketball/games/7242343-madison-vs-chavez",
+"t": 1796990806,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Chavez Texas game on Dec 12, 2026.",
 "why": ""
 },
 {
@@ -12849,32 +12873,8 @@
 "lists": [],
 "snippet": "Should I be concerned about the former aero marine site/cancer cluster?",
 "why": ""
-},
-{
-"id": "t3_1yg66mc",
-"title": "r/newjersey on Reddit: The Ford assembly plant in Edgewater officially open on this date in ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg66mc/the_ford_assembly_plant_in_edgewater_officially/",
-"t": 1796761441,
-"author": "",
-"lists": [],
-"snippet": "Then Mahwah closed after dumping paint sludge in nearby abandoned mines, now a Superfund site.",
-"why": ""
-},
-{
-"id": "https://www.sportsbettingdime.com/college-basketball/odds/matchup/james-madison-vs-north-carolina-at/",
-"title": "James Madison Dukes vs No.Carolina A&T Aggies Odds, Betting Lines & Spreads",
-"sub": "",
-"where": "sportsbettingdime.com",
-"url": "https://www.sportsbettingdime.com/college-basketball/odds/matchup/james-madison-vs-north-carolina-at/",
-"t": 1796761178,
-"author": "",
-"lists": [],
-"snippet": "NCAAB. Futures Odds Public Betting Props ATS Records News \u00b7 Home \u00bb NCAA Basketball Betting \u00bb College Basketball Odds \u00bb james madison vs north carolina ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 157
 }
