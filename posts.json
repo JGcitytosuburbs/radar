@@ -1,5 +1,5 @@
 {
-"checked": 1796986868,
+"checked": 1796987770,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1444,16 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydvjnd",
-"t": 1796523061,
-"topics": []
-},
-{
-"id": "t3_1ydvtuw",
-"t": 1796523061,
-"topics": []
-},
 {
 "id": "t3_1ydycxh",
 "t": 1796531279,
@@ -5669,9 +5659,31 @@
 "id": "t3_1yi2ckm",
 "t": 1796985030,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-stars-of-the-week-nov-30-dec-9.html",
+"t": 1796986823,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/12-17-2026/?c=b1260aac-953f-493a-baac-09bc94a060d1",
+"t": 1796970940,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-stars-of-the-week-nov-30-dec-9.html",
+"title": "Skyland Conference hockey stars of the week, Nov. 30-Dec. 9 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-stars-of-the-week-nov-30-dec-9.html",
+"t": 1796986823,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 11, 2026, 5:58 a.m.. Boys Hockey: NJSIAA Public Final- Ridgewood vs Bridgewater-Raritan, March 9, Justin Madison (34) of ...",
+"why": ""
+},
 {
 "id": "t3_1yi2ckm",
 "title": "STUDIO FOR RENT SUBLET \u2013 LINCOLN CENTER / UWS (West 63rd St)",
@@ -6018,6 +6030,18 @@
 "author": "",
 "lists": [],
 "snippet": "MaxPreps News - Soccer Recap: Montclair vs. Etiwanda.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/12-17-2026/?c=b1260aac-953f-493a-baac-09bc94a060d1",
+"title": "Montclair vs Upland | Soccer | 12/17/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/12-17-2026/?c=b1260aac-953f-493a-baac-09bc94a060d1",
+"t": 1796970940,
+"author": "",
+"lists": [],
+"snippet": "The Montclair varsity soccer team has an away non-conference match @ Upland (CA) on Thursday, December 17 @ 5:30p.",
 "why": ""
 },
 {
@@ -12847,32 +12871,8 @@
 "lists": [],
 "snippet": "110 votes, 209 comments. What's the point if rent will take 40-60% of my paycheck? Even with roommates? Oh I'm sooo so so so grateful to be next ...",
 "why": ""
-},
-{
-"id": "t3_1yg29pu",
-"title": "5-story building going up in backyard. What do be aware of?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yg29pu/5story_building_going_up_in_backyard_what_do_be/",
-"t": 1796756027,
-"author": "",
-"lists": [],
-"snippet": "If you've lived through construction next door: What went wrong that you didn't see coming? What did you get in writing (survey, vibration monitoring, ...",
-"why": ""
-},
-{
-"id": "t3_1yg3cth",
-"title": "Lease Takeover / Lease Break - Massive 1BR/1BA in Nomad, $5800/month Available Jan 1",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg3cth/lease_takeover_lease_break_massive_1br1ba_in/",
-"t": 1796754237,
-"author": "",
-"lists": [],
-"snippet": "Photos in comments! We're looking for a lease break on our apartment starting January 1, 2027. Some highlights on the space/building: - 1 bedroom ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 151
 }
