@@ -1,5 +1,5 @@
 {
-"checked": 1796974233,
+"checked": 1796975134,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1416,7 +1416,7 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 28
 },
 {
 "key": "family",
@@ -1444,11 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydsmas",
-"t": 1796511878,
-"topics": []
-},
 {
 "id": "t3_1ydti4f",
 "t": 1796512777,
@@ -5661,6 +5656,13 @@
 "id": "t3_1yi4ut9",
 "t": 1796974192,
 "topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlt93f2247d2e",
+"t": 1796954741,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -5830,6 +5832,18 @@
 "author": "",
 "lists": [],
 "snippet": "39 votes, 35 comments. Got 5 pieces of junk mail trying to scam us on mortgage BS just today. How long until this ends?",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/missouri/basketball/games/7225271-madison-vs-soldan-international-studies",
+"title": "Madison vs Soldan International Studies Boys Basketball - Dec 11, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/missouri/basketball/games/7225271-madison-vs-soldan-international-studies",
+"t": 1796963646,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Soldan International Studies Missouri game on Dec 11, 2026.",
 "why": ""
 },
 {
@@ -6010,6 +6024,18 @@
 "author": "",
 "lists": [],
 "snippet": "Photo courtesy of Corey McNair Forty-eight hours after the December 8th election, I find myself reflecting on the people, the conversations, the\u2026",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlt93f2247d2e",
+"title": "Team Highlights: Varsity Girls Basketball Madison High School vs. Morris Hills ... - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlt93f2247d2e",
+"t": 1796954741,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Morris Hills. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 10, 2026 | 9:00 PM UTC | ROCKAWAY, NJ. Explore More. Scarlet Knights ...",
 "why": ""
 },
 {
@@ -12839,32 +12865,8 @@
 "lists": [],
 "snippet": "I'm looking for some ideas for festive downtowns to stroll or inexpensive holiday activities throughout the state.",
 "why": ""
-},
-{
-"id": "t3_1yfzrr5",
-"title": "Toll Brothers says buyer demand slowed sharply as mortgage rates rose. Anyone else ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfzrr5/toll_brothers_says_buyer_demand_slowed_sharply_as/",
-"t": 1796746100,
-"author": "",
-"lists": [],
-"snippet": "19 votes, 27 comments. Toll Brothers, the luxury homebuilder, just forecast 8500 to 9500 home deliveries for 2027, down from 10484 this year. New\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfyiff",
-"title": "Lower Offer- how to approach",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfyiff/lower_offer_how_to_approach/",
-"t": 1796746100,
-"author": "",
-"lists": [],
-"snippet": "Hello! My husband and I have been searching for a home to raise our family, we're quite picky considering this is hopefully going to be endgame\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 153
+"checked_today": 154
 }
