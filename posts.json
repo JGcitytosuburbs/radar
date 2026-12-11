@@ -1,5 +1,5 @@
 {
-"checked": 1796998608,
+"checked": 1796999509,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1444,16 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ye07c8",
-"t": 1796534894,
-"topics": []
-},
-{
-"id": "t3_1ydyn6g",
-"t": 1796534894,
-"topics": []
-},
 {
 "id": "t3_1ye2bjx",
 "t": 1796539410,
@@ -5671,9 +5661,43 @@
 "id": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/freshman/12-17-2026/?c=f227e29a-e1b3-49dd-a50e-d1f7e743ce87",
 "t": 1796990963,
 "topics": []
+},
+{
+"id": "t3_1yi9c0x",
+"t": 1796999457,
+"topics": []
+},
+{
+"id": "t3_1yhvjaf",
+"t": 1796999457,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yi9c0x",
+"title": "Moment of Zen - Dec 11, 2026",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yi9c0x/moment_of_zen_dec_11_2026/",
+"t": 1796999457,
+"author": "",
+"lists": [],
+"snippet": "Picture would look the same at 5PM, just find these funny. You do you! Queue the Washington Street holiday photo.",
+"why": ""
+},
+{
+"id": "t3_1yhvjaf",
+"title": "Looking for my spotify twin !",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yhvjaf/looking_for_my_spotify_twin/",
+"t": 1796999457,
+"author": "",
+"lists": [],
+"snippet": "Hi, I'm a french guy, 30 years old, living in Montpellier, France, and I'm looking for my spotify twin !",
+"why": ""
+},
 {
 "id": "t3_1yi9tbb",
 "title": "How do you figure out how much repairing defects on an inspection report will cost?",
@@ -12849,32 +12873,8 @@
 "lists": [],
 "snippet": "367 votes, 43 comments. finally a post with realistic pricing not ruining ones future forever - congrats op nice kitteh.",
 "why": ""
-},
-{
-"id": "t3_1yg63gl",
-"title": "Why haven't realtors been replaced with a contract template",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg63gl/why_havent_realtors_been_replaced_with_a_contract/",
-"t": 1796761449,
-"author": "",
-"lists": [],
-"snippet": "The only thing holding me back is OTHER REALTORS gatekeeping access to home tours and disclosures/not allowing me to see a house without a realtor.",
-"why": ""
-},
-{
-"id": "t3_1yg5zi3",
-"title": "Moving to Keyport",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg5zi3/moving_to_keyport/",
-"t": 1796761441,
-"author": "",
-"lists": [],
-"snippet": "Should I be concerned about the former aero marine site/cancer cluster?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 157
+"checked_today": 159
 }
