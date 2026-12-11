@@ -1,5 +1,5 @@
 {
-"checked": 1797005821,
+"checked": 1797006728,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1426,7 +1426,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 35
+"count": 34
 },
 {
 "key": "schools",
@@ -1434,7 +1434,7 @@
 },
 {
 "key": "commute",
-"count": 20
+"count": 19
 },
 {
 "key": "family",
@@ -1445,55 +1445,19 @@
 "count": 5
 },
 {
-"key": "towns",
-"count": 4
-},
-{
 "key": "taxes",
 "count": 3
 },
 {
 "key": "selling",
 "count": 3
+},
+{
+"key": "towns",
+"count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1ye2cmz",
-"t": 1796545721,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ye06r3",
-"t": 1796545721,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamb70ab52750?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPG-06-10aaa3b%2CMPG-06-10aaa3b",
-"t": 1796526383,
-"topics": []
-},
-{
-"id": "t3_1ye0eyh",
-"t": 1796557458,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1ye3bb6",
-"t": 1796557458,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ye2tiq",
-"t": 1796557458,
-"topics": []
-},
 {
 "id": "t3_1ye5h0s",
 "t": 1796557458,
@@ -5685,9 +5649,123 @@
 "id": "t3_1yic2k2",
 "t": 1797003976,
 "topics": []
+},
+{
+"id": "t3_1yierfo",
+"t": 1797006674,
+"topics": []
+},
+{
+"id": "t3_1yieanc",
+"t": 1797006674,
+"topics": []
+},
+{
+"id": "t3_1yhwhsl",
+"t": 1797006674,
+"topics": []
+},
+{
+"id": "t3_1yibq8n",
+"t": 1797006678,
+"topics": []
+},
+{
+"id": "t3_1yieao7",
+"t": 1797006685,
+"topics": []
+},
+{
+"id": "t3_1yiep0b",
+"t": 1797006685,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yieao7",
+"title": "[Listing] 1bd with king bed in Kew Gardens Hills, QUEENS",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yieao7/listing_1bd_with_king_bed_in_kew_gardens_hills/",
+"t": 1797006685,
+"author": "",
+"lists": [],
+"snippet": "1bd with king bed in Kew Gardens Hills, QUEENS Hello friends, renting my apt (board approved) for January, February, with possible March and ...",
+"why": ""
+},
+{
+"id": "t3_1yiep0b",
+"title": "Sofa help pleaseeee",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yiep0b/sofa_help_pleaseeee/",
+"t": 1797006685,
+"author": "",
+"lists": [],
+"snippet": "Our current couch is the Ashley Kestrel Sofa Chaise which we had to couch doctor to get it inside the unit when we first moved \u2026 So modularity or at ...",
+"why": ""
+},
+{
+"id": "t3_1yiehzq",
+"title": "Would you keep the smart lock that came with your house?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiehzq/would_you_keep_the_smart_lock_that_came_with_your/",
+"t": 1797006683,
+"author": "",
+"lists": [],
+"snippet": "We just closed on our first house. The seller gave us the code for the front door and the key to the back door. I was planning to replace both ...",
+"why": ""
+},
+{
+"id": "t3_1yibq8n",
+"title": "All this for a fare evasion!!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yibq8n/all_this_for_a_fare_evasion/",
+"t": 1797006678,
+"author": "",
+"lists": [],
+"snippet": "Don't know what happened, but the guy mentioned that she just evaded the fare. To the looks of it i think she was a minor (not sure).",
+"why": ""
+},
+{
+"id": "t3_1yierfo",
+"title": "Very close town hall locations?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yierfo/very_close_town_hall_locations/",
+"t": 1797006674,
+"author": "",
+"lists": [],
+"snippet": "I was just thinking about this today. Aberdeen and Matawan's town halls are separated by less than half a mile. They are located on the same road ...",
+"why": ""
+},
+{
+"id": "t3_1yieanc",
+"title": "What is the worst natural disaster you have lived through while living in NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yieanc/what_is_the_worst_natural_disaster_you_have_lived/",
+"t": 1797006674,
+"author": "",
+"lists": [],
+"snippet": "33 votes, 73 comments. Sandy Never heard multiple trees falling throughout the night (or day) before or since Never seen trees snapped in half 5 ...",
+"why": ""
+},
+{
+"id": "t3_1yhwhsl",
+"title": "Asbury Jams for Jill to take place at Asbury Lanes",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhwhsl/asbury_jams_for_jill_to_take_place_at_asbury_lanes/",
+"t": 1797006674,
+"author": "",
+"lists": [],
+"snippet": "(ASBURY PARK, NJ) -- Asbury Jams for Jill - a benefit concert for the Rae of Light Foundation - will take place Wednesday, December 30, 2026 at\u2026",
+"why": ""
+},
 {
 "id": "t3_1yhwiix",
 "title": "Renters and homebuyers struggle as New York housing costs climb",
@@ -10169,11 +10247,11 @@
 "title": "Fed raises interest rates by quarter percentage point, projects at least two more hikes next year",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh0jjm/fed_raises_interest_rates_by_quarter_percentage/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh0jjm/fed_raises_interest_rates_by_quarter_percentage/video/",
 "t": 1796855017,
 "author": "",
 "lists": [],
-"snippet": "I've accepted I'm just renting until I'm probably in my 40s, which I'm fine with. I have a landlord who hasn't raised rent in 4 years, ...",
+"snippet": "613 votes, 349 comments. If you can buy, do it sooner rather than later.",
 "why": ""
 },
 {
@@ -12803,92 +12881,8 @@
 "lists": [],
 "snippet": "My brother hired someone to put his lights up. I suppose it's safer, but I can't imagine paying for that. Putting the lights up with my dad was ...",
 "why": ""
-},
-{
-"id": "t3_1yg8nlo",
-"title": "Monmouth County Vehicle Inspection",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg8nlo/monmouth_county_vehicle_inspection/",
-"t": 1796769049,
-"author": "",
-"lists": [],
-"snippet": "How's it going? Looking for a local garage or mechanic in Monmouth County that does vehicle inspections. I know I can go to a DMV, ...",
-"why": ""
-},
-{
-"id": "t3_1yg9q1q",
-"title": "How to transfer title in my name?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg9q1q/how_to_transfer_title_in_my_name/",
-"t": 1796769049,
-"author": "",
-"lists": [],
-"snippet": "Hello, I am moving out soon (on my own accord for personal reasons/job opportunities) but I want to put a car that is under my moms name into ...",
-"why": ""
-},
-{
-"id": "t3_1yg8vuw",
-"title": "Taylor Swift or Pork Roll Swift?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg8vuw/taylor_swift_or_pork_roll_swift/",
-"t": 1796769049,
-"author": "",
-"lists": [],
-"snippet": "As a lifelong North Jersey resident and vehement defender of the Taylor Ham moniker. I want you guys to have this one, and I too will call her ...",
-"why": ""
-},
-{
-"id": "t3_1yg989v",
-"title": "nothing is wrong with mobile homes",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg989v/nothing_is_wrong_with_mobile_homes/",
-"t": 1796768016,
-"author": "",
-"lists": [],
-"snippet": "what's wrong with them if they're on a slab and not mobile? you wouldn't have to fix a 1900's house thatd cost the same as building all of it ...",
-"why": ""
-},
-{
-"id": "t3_1yg83q1",
-"title": "I did it! West Virginia 199k 6.75%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg83q1/i_did_it_west_virginia_199k_675/",
-"t": 1796768016,
-"author": "",
-"lists": [],
-"snippet": "Congrats! I like all the natural light... One piece of advice: pick your battles on the changes you want to make. Live in your space a bit before ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/il/basketball/girls/game/ridgewood-norridge-vs-riverside-brookfield/freshman/12-8-2026/?c=a38dbcc9-9610-4165-816e-12cfe9e1bd32",
-"title": "Ridgewood vs Riverside-Brookfield | Basketball | 12/08/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/il/basketball/girls/game/ridgewood-norridge-vs-riverside-brookfield/freshman/12-8-2026/?c=a38dbcc9-9610-4165-816e-12cfe9e1bd32",
-"t": 1796768013,
-"author": "",
-"lists": [],
-"snippet": "The Ridgewood freshman basketball team has an away conference game @ Riverside-Brookfield (Riverside, IL) today @ 6:15p.",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/video/16550099-130-lbs-5th-place-match-brooklyn-mitchell-south-tama-vs-aubree-bunnell-fort-madison",
-"title": "130 lbs 5th Place Match - Brooklyn Mitchell, South Tama vs Aubree Bunnell, Fort Madison",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/video/16550099-130-lbs-5th-place-match-brooklyn-mitchell-south-tama-vs-aubree-bunnell-fort-madison",
-"t": 1796767631,
-"author": "",
-"lists": [],
-"snippet": "130 lbs Quarterfinal - Aubree Bunnell, Fort Madison vs Skyler Hoyt, Iowa Valley,. 8:07. 130 lbs Quarterfinal - Aubree Bunnell, Fort Madison vs Skyler ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 165
+"checked_today": 164
 }
