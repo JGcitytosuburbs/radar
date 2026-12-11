@@ -1,5 +1,5 @@
 {
-"checked": 1796954369,
+"checked": 1796955274,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1370,19 +1370,19 @@
 "topics": [
 {
 "key": "afford",
-"count": 30
+"count": 31
 },
 {
 "key": "schools",
 "count": 29
 },
 {
-"key": "commute",
+"key": "family",
 "count": 19
 },
 {
-"key": "family",
-"count": 19
+"key": "commute",
+"count": 18
 },
 {
 "key": "coop",
@@ -1402,18 +1402,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydl8i4",
-"t": 1796507262,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ydkvxy",
-"t": 1796507262,
-"topics": []
-},
 {
 "id": "t3_1ydm8em",
 "t": 1796507262,
@@ -5616,9 +5604,45 @@
 "id": "t3_1yhxfhf",
 "t": 1796954323,
 "topics": []
+},
+{
+"id": "t3_1yhxvvu",
+"t": 1796955224,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yhumyh",
+"t": 1796955224,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhxvvu",
+"title": "need to switch to a traditional car brand after 3 year lease",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhxvvu/need_to_switch_to_a_traditional_car_brand_after_3/",
+"t": 1796955224,
+"author": "",
+"lists": [],
+"snippet": "So sad it's over! Loved this car, but need more affordable lease and insurance. My first car I ever signed for 330ix is ending in 2 months ...",
+"why": ""
+},
+{
+"id": "t3_1yhumyh",
+"title": "Trenton, I'm ready to serve you!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhumyh/trenton_im_ready_to_serve_you/",
+"t": 1796955224,
+"author": "",
+"lists": [],
+"snippet": "Photo courtesy of Corey McNair Forty-eight hours after the December 8th election, I find myself reflecting on the people, the conversations, the\u2026",
+"why": ""
+},
 {
 "id": "t3_1yhxsu0",
 "title": "CalHFA Dream for all chat post",
@@ -6685,6 +6709,18 @@
 "author": "",
 "lists": [],
 "snippet": "After a good year finally bought a place for me and my wife. Put down 30% and took around 450k eur loan. 102 square meters + 70m terrace, ...",
+"why": ""
+},
+{
+"id": "https://www.flohoops.com/events/16268049-2026-voorhees-college-vs-charleston-mens/videos?playing=16560956&limit=60",
+"title": "Charleston vs. Voorhees Men's Basketball Highlights | 2026 CAA Basketball - FloHoops",
+"sub": "",
+"where": "flohoops.com",
+"url": "https://www.flohoops.com/events/16268049-2026-voorhees-college-vs-charleston-mens/videos?playing=16560956&limit=60",
+"t": 1796927736,
+"author": "",
+"lists": [],
+"snippet": "Replay: James Madison vs NC A&T | Dec 9 @ 7 PM. 2:07:37. Replay: James Madison vs NC A&T | Dec 9 @ 7 PM \u00b7 Replay: Wilmington (DE) vs Hofstra | Dec 9 ...",
 "why": ""
 },
 {
@@ -12782,44 +12818,8 @@
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Yellville-Summit vs Elkins Arkansas game on Dec 9, 2026.",
 "why": ""
-},
-{
-"id": "https://ticketsdata.com/tickets/james-madison-vs-pittsburgh-dec-26-2026-7116851",
-"title": "Fenway Bowl - James Madison vs Pittsburgh Tickets: Dec 26, 2026 - TicketsData",
-"sub": "",
-"where": "ticketsdata.com",
-"url": "https://ticketsdata.com/tickets/james-madison-vs-pittsburgh-dec-26-2026-7116851",
-"t": 1796720173,
-"author": "",
-"lists": [],
-"snippet": "Fenway Bowl - James Madison vs Pittsburgh tickets, Dec 26, 2026 at Fenway Park: from $46 before fees. Daily price history since Oct 30, 2026.",
-"why": ""
-},
-{
-"id": "t3_1yfp3o8",
-"title": "Wanting to move to NYC at 28",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yfp3o8/wanting_to_move_to_nyc_at_28/",
-"t": 1796719930,
-"author": "",
-"lists": [],
-"snippet": "I've lived on the west coast minus a couple of years on Hawaii for my entire life and I just want something different, bigger, and vibrant.",
-"why": ""
-},
-{
-"id": "https://fueledbysports.com/cfb/series/james-madison-vs-texas-state-football-series/",
-"title": "James Madison vs Texas State Football Series - Fueled by Sports",
-"sub": "",
-"where": "fueledbysports.com",
-"url": "https://fueledbysports.com/cfb/series/james-madison-vs-texas-state-football-series/",
-"t": 1796719700,
-"author": "",
-"lists": [],
-"snippet": "Explore the James Madison vs Texas State football series: all-time record, scores, streaks, biggest wins and every meeting in series history.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 153
 }
