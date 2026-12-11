@@ -1,8 +1,22 @@
 {
-"checked": 1797009448,
+"checked": 1797010360,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yie9h6",
+"title": "Anybody renting an entire basement in NYC?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yie9h6/anybody_renting_an_entire_basement_in_nyc/",
+"t": 1797010317,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Looking to spend $1500-1700 for an entire basement with bathroom. Anywhere borough is okay. Just moved here from Texas and I'm spending about ...",
+"why": ""
+},
 {
 "id": "t3_1yif0ln",
 "title": "Looking for a spacious 1BR or 2BR in Manhattan",
@@ -1440,11 +1454,11 @@
 "topics": [
 {
 "key": "afford",
-"count": 34
+"count": 35
 },
 {
 "key": "schools",
-"count": 30
+"count": 29
 },
 {
 "key": "commute",
@@ -1460,7 +1474,7 @@
 },
 {
 "key": "taxes",
-"count": 3
+"count": 4
 },
 {
 "key": "selling",
@@ -1472,23 +1486,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
-"t": 1796541205,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamca0bb49aee",
-"t": 1796552716,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ye9gvt",
-"t": 1796567380,
-"topics": []
-},
 {
 "id": "t3_1ye7ff0",
 "t": 1796567380,
@@ -5691,9 +5688,63 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-11.html",
 "t": 1797002427,
 "topics": []
+},
+{
+"id": "t3_1yig2ur",
+"t": 1797010310,
+"topics": []
+},
+{
+"id": "t3_1yif5b0",
+"t": 1797010315,
+"topics": [
+"taxes",
+"afford"
+]
+},
+{
+"id": "t3_1yie9h6",
+"t": 1797010317,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yifk4r",
+"title": "How are we hanging Christmas lights?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yifk4r/how_are_we_hanging_christmas_lights/",
+"t": 1797010319,
+"author": "",
+"lists": [],
+"snippet": "I want to hang lights along the edge of my roof and I have an amazingly long ladder that came with house, but I absolutely will not be able to ...",
+"why": ""
+},
+{
+"id": "t3_1yif5b0",
+"title": "Op-Ed: Jersey City needs drastic intervention from the state's fiscal monitor",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yif5b0/oped_jersey_city_needs_drastic_intervention_from/",
+"t": 1797010315,
+"author": "",
+"lists": [],
+"snippet": "\u201cEnabled a 15.15% property tax increase by approving six months of emergency spending. No questions asked. Cut VIA's budget and services, ...",
+"why": ""
+},
+{
+"id": "t3_1yig2ur",
+"title": "ICE in Asbury Park on Sewell Ave this morning.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yig2ur/ice_in_asbury_park_on_sewell_ave_this_morning/",
+"t": 1797010310,
+"author": "",
+"lists": [],
+"snippet": "What you shouldn't do, not even once, is get a needle nose plier and rip out the valve stem on at least two of the tires.",
+"why": ""
+},
 {
 "id": "t3_1yifed7",
 "title": "Rent-Stabilized 1 Bed/1 Bath in Prospect Heights/Crown Heights. Pet-friendly building with ...",
@@ -6040,6 +6091,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Montclair freshman basketball team has an away conference game @ Bloomfield (NJ) on Thursday, December 17 @ 4p.",
+"why": ""
+},
+{
+"id": "https://www.facebook.com/thewestfieldschool/posts/its-game-day-for-our-varsity-basketball-teams-our-girls-play-tonight-at-6-pm-and/1793313109460608/",
+"title": "Westfield vs Southland basketball Dec 11 - Facebook",
+"sub": "",
+"where": "facebook.com",
+"url": "https://www.facebook.com/thewestfieldschool/posts/its-game-day-for-our-varsity-basketball-teams-our-girls-play-tonight-at-6-pm-and/1793313109460608/",
+"t": 1796990950,
+"author": "",
+"lists": [],
+"snippet": "The Westfield School | Westfield vs Southland basketball Dec 11. Westfield vs Southland basketball Dec 11. Summarized by AI from the post below.",
 "why": ""
 },
 {
@@ -12845,56 +12908,8 @@
 "lists": [],
 "snippet": "This is my beloved space! It's a spacious 1-bedroom, 1-bathroom (with tub) on the 23rd floor of a high-rise building. The apartment gets a lot of ...",
 "why": ""
-},
-{
-"id": "t3_1yg5k43",
-"title": "Ephros keeps introducing ordinances with zero research",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg5k43/ephros_keeps_introducing_ordinances_with_zero/",
-"t": 1796769053,
-"author": "",
-"lists": [],
-"snippet": "12 votes, 17 comments. The video of the caucus meeting cut out but the audio can be heard. Regardless if the idea is good Ephros keeps ...",
-"why": ""
-},
-{
-"id": "t3_1yg7vds",
-"title": "Hosting Game night!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg7vds/hosting_game_night/",
-"t": 1796769053,
-"author": "",
-"lists": [],
-"snippet": "Hey Jersey fam, Hosting game night this Friday 9:00pm 1/3 NL Texas Holdem and Sunday 1:00pm 2/5 NL Texas Holdem. Would love to welcome any ...",
-"why": ""
-},
-{
-"id": "t3_1yg5f1y",
-"title": "Almost got ran over by speeding motorist at a red light walk sign on in front of Shop Right.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg5f1y/almost_got_ran_over_by_speeding_motorist_at_a_red/",
-"t": 1796769053,
-"author": "",
-"lists": [],
-"snippet": "Do better Jersey City!!! That new crosswalk is really dangerous people are speeding and unaware of the intersection there.",
-"why": ""
-},
-{
-"id": "t3_1yg8z8b",
-"title": "JC nail salon - hygiene question",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg8z8b/jc_nail_salon_hygiene_question/",
-"t": 1796769053,
-"author": "",
-"lists": [],
-"snippet": "I don't get my nails done that often so I'm not sure how normal this is, but I went to a nail salon in JC that uses a dremel to to cut down your\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 166
+"checked_today": 155
 }
