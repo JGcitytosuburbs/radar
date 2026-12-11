@@ -1,5 +1,5 @@
 {
-"checked": 1796980552,
+"checked": 1796981458,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1412,23 +1412,23 @@
 "topics": [
 {
 "key": "afford",
-"count": 34
+"count": 36
 },
 {
 "key": "schools",
-"count": 28
-},
-{
-"key": "family",
-"count": 19
+"count": 29
 },
 {
 "key": "commute",
-"count": 19
+"count": 20
+},
+{
+"key": "family",
+"count": 18
 },
 {
 "key": "coop",
-"count": 6
+"count": 5
 },
 {
 "key": "towns",
@@ -1444,75 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam014c2f4664",
-"t": 1796493713,
-"topics": []
-},
-{
-"id": "t3_1ydr8th",
-"t": 1796515070,
-"topics": [
-"coop"
-]
-},
-{
-"id": "t3_1ydsw77",
-"t": 1796515962,
-"topics": []
-},
-{
-"id": "t3_1ydtdzv",
-"t": 1796515962,
-"topics": []
-},
-{
-"id": "t3_1ydu622",
-"t": 1796516867,
-"topics": []
-},
-{
-"id": "t3_1ydtb61",
-"t": 1796516867,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1ydvam5",
-"t": 1796516867,
-"topics": []
-},
-{
-"id": "t3_1yduuzz",
-"t": 1796516867,
-"topics": []
-},
-{
-"id": "t3_1ydsiiy",
-"t": 1796516867,
-"topics": []
-},
-{
-"id": "t3_1ydw192",
-"t": 1796517890,
-"topics": []
-},
-{
-"id": "t3_1ydvams",
-"t": 1796517890,
-"topics": []
-},
-{
-"id": "t3_1ydvjqb",
-"t": 1796520356,
-"topics": []
-},
-{
-"id": "t3_1ydwykb",
-"t": 1796523057,
-"topics": []
-},
 {
 "id": "t3_1ydxg7e",
 "t": 1796523057,
@@ -5663,9 +5594,238 @@
 "id": "https://www.maxpreps.com/news/ikBUWkRKe0uoZh4oAx6cyw/soccer-recap-montclair-plays-to-a-tie--how-to-watch.htm",
 "t": 1796970940,
 "topics": []
+},
+{
+"id": "t3_1yi1rdx",
+"t": 1796981403,
+"topics": []
+},
+{
+"id": "t3_1yi1m4c",
+"t": 1796981403,
+"topics": []
+},
+{
+"id": "t3_1yi1sj5",
+"t": 1796981403,
+"topics": []
+},
+{
+"id": "t3_1yi3mt2",
+"t": 1796981403,
+"topics": []
+},
+{
+"id": "t3_1yi1yl6",
+"t": 1796981403,
+"topics": []
+},
+{
+"id": "t3_1yi4gam",
+"t": 1796981403,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yhtvv0",
+"t": 1796981403,
+"topics": []
+},
+{
+"id": "t3_1yi48kd",
+"t": 1796981403,
+"topics": []
+},
+{
+"id": "t3_1yi0to8",
+"t": 1796981403,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yi1q9w",
+"t": 1796981403,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yi0obo",
+"t": 1796981403,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yi0cnx",
+"t": 1796981403,
+"topics": []
+},
+{
+"id": "t3_1yheect",
+"t": 1796981414,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yheect",
+"title": "What's it like living in Clinton Hill or Fort Greene near the A/C?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yheect/whats_it_like_living_in_clinton_hill_or_fort/",
+"t": 1796981414,
+"author": "",
+"lists": [],
+"snippet": "The C is a bit unreliable. Especially during the weekends and after 9pm on weekdays. It's a pretty residential area so if you're looking for a ...",
+"why": ""
+},
+{
+"id": "t3_1yi1rdx",
+"title": "ICE violently brutalized father and son protesters and disappeared the father (Cinnaminson, NJ)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi1rdx/ice_violently_brutalized_father_and_son/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "278 votes, 48 comments. Neighbors in Cinnaminson, NJ gathered on the private property where they live because ICE was using it to stage an ...",
+"why": ""
+},
+{
+"id": "t3_1yi1m4c",
+"title": "Looking for job leads for my fianc\u00e9 ($80k+, open to roles) after months of interview ghosting",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi1m4c/central_nj_looking_for_job_leads_for_my_fianc%C3%A9/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "Hi r/newjersey , hoping to tap into the local network here. My fianc\u00e9 lost his job back in June and has been actively interviewing nonstop ever\u2026",
+"why": ""
+},
+{
+"id": "t3_1yi1sj5",
+"title": "Burger King or McDonald's with a play place?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi1sj5/burger_king_or_mcdonalds_with_a_play_place/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "Comments Section \u00b7 461 Piaget Ave, Clifton, NJ 07011 (Indoor) \u00b7 147 New Brunswick Ave, Hopelawn, NJ 08861 (Indoor) \u00b7 963 Livingston Ave, North Brunswick ...",
+"why": ""
+},
+{
+"id": "t3_1yi3mt2",
+"title": "New Jersey is a litmus test for the AI data center fight",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi3mt2/new_jersey_is_a_litmus_test_for_the_ai_data/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "A massive data center in Vineland, New Jersey, became the focus of one congressional race during the midterm elections. The Democrat opposing the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yi1yl6",
+"title": "Gifts for a man missing Jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi1yl6/gifts_for_a_man_missing_jersey/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "21 votes, 63 comments. I'm trying to buy holiday gifts for my boss. He's stuck in TX but his heart's back in Jersey.",
+"why": ""
+},
+{
+"id": "t3_1yi4gam",
+"title": "Looking for an affordable car for dialysis (Union, NJ)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi4gam/looking_for_an_affordable_car_for_dialysis_union/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "Looking for an affordable car for dialysis (Union, NJ) I'm a dialysis patient struggling financially after losing my job, and my car is breaking\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhtvv0",
+"title": "Two pieces of New Jersey railroad history saved from demolition in Waldwick",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhtvv0/two_pieces_of_new_jersey_railroad_history_saved/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "Some photos from my 2016 visit to Waldwick in Bergen County. The station was built in 1886, and the nearby Erie Interlocking Tower dates to 1890\u2026",
+"why": ""
+},
+{
+"id": "t3_1yi48kd",
+"title": "Economic Relief for Affected New Jersey Families",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi48kd/economic_relief_for_affected_new_jersey_families/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "Just moved to NJ a few months ago, and just got this. Is this legit or a scam? Does NJ do this? Thanks.",
+"why": ""
+},
+{
+"id": "t3_1yi0to8",
+"title": "NJ tolls are insane",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi0to8/nj_tolls_are_insane/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "65 votes, 48 comments. Hi I pay $20 in tolls every day total just to go to work. I commute from central NJ to North Jersey it's a one hour drive.",
+"why": ""
+},
+{
+"id": "t3_1yi1q9w",
+"title": "\"Disco Fries\" Cheesesteak (Belleville, NJ area)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi1q9w/disco_fries_cheesesteak_belleville_nj_area/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "Back in high school, my absolute favorite sandwich was from a spot called Joey's Pizzeria on Joralemon St. in Belleville, NJ. They were known for\u2026",
+"why": ""
+},
+{
+"id": "t3_1yi0obo",
+"title": "Infused Private Chefs",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi0obo/infused_private_chefs/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "Can anybody provide some recommendations for chefs who are able to curate a 3 to 5 course cannabis infused meal? Due to budget I am hoping to air ...",
+"why": ""
+},
+{
+"id": "t3_1yi0cnx",
+"title": "Shuttered Livingston Mall property owner Kohan faces foreclosure as they owe $64.2 million",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi0cnx/shuttered_livingston_mall_property_owner_kohan/",
+"t": 1796981403,
+"author": "",
+"lists": [],
+"snippet": "The company that made a $42 million loan to the now-closed Livingston Mall in Essex County has launched a foreclosure case against the property\u2026",
+"why": ""
+},
 {
 "id": "t3_1yhwfh6",
 "title": "NYC Brand 10,000 Coffee Opening in Jersey City | Jersey Digs",
@@ -12709,164 +12869,8 @@
 "lists": [],
 "snippet": "So, I have an opportunity to buy a 43m\u00b2 1.5-room apartment in a location I've wanted to live in for years, arguably one of the best in the city\u2026",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/madison-high-school-madison-nj/gam8a9ec14da8",
-"title": "Madison vs Montville - Boys Varsity Basketball 12/08/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/madison-high-school-madison-nj/gam8a9ec14da8",
-"t": 1796752361,
-"author": "",
-"lists": [],
-"snippet": "Watch the Madison vs Montville - Boys Varsity Basketball 12/08/2026 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://kalshi.com/markets/kxncaawbspread/womens-college-basketball-spread/kxncaawbspread-26dec08jmulib",
-"title": "James Madison vs Liberty: Spread NCAA Basketball (W) Odds & Predictions - Kalshi",
-"sub": "",
-"where": "kalshi.com",
-"url": "https://kalshi.com/markets/kxncaawbspread/womens-college-basketball-spread/kxncaawbspread-26dec08jmulib",
-"t": 1796751563,
-"author": "",
-"lists": [],
-"snippet": "Track what Kalshi's markets predict for \"James Madison vs Liberty: Spread\", or trade it yourself.",
-"why": ""
-},
-{
-"id": "t3_1yg1171",
-"title": "Overlook 311 Complaints?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg1171/overlook_311_complaints/",
-"t": 1796750620,
-"author": "",
-"lists": [],
-"snippet": "I viewed my dream apartment yesterday. Massive rooms, east and west facing windows, unobstructed treeline views, top floor, directly next to my\u2026",
-"why": ""
-},
-{
-"id": "t3_1yg0xo3",
-"title": "Outpost/June Homes move-out charges \u2013 anyone else experience this?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg0xo3/outpostjune_homes_moveout_charges_anyone_else/",
-"t": 1796750620,
-"author": "",
-"lists": [],
-"snippet": "Back in January 2025, I'd moved into an Outpost Club co-op in Ridgewood as my first apartment \u2013 the listed price of $999/mo seemed hard to beat, ...",
-"why": ""
-},
-{
-"id": "t3_1yg1ug9",
-"title": "New Jersey's 101 best restaurants, ranked for 2026",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg1ug9/new_jerseys_101_best_restaurants_ranked_for_2026/",
-"t": 1796750609,
-"author": "",
-"lists": [],
-"snippet": "Your ultimate New Jersey dining guide is back and better than ever!",
-"why": ""
-},
-{
-"id": "t3_1yg1iyb",
-"title": "Environmental group and indigenous tribe join lawsuit to stop construction on Lenape ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg1iyb/environmental_group_and_indigenous_tribe_join/",
-"t": 1796750609,
-"author": "",
-"lists": [],
-"snippet": "Superior Court Judge Aldo Russo granted a motion last week to allow both WeCare NJ, the nonprofit leading the opposition to the development, ...",
-"why": ""
-},
-{
-"id": "t3_1yg1coh",
-"title": "The Man With a Thousand Speeding Tickets",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg1coh/the_man_with_a_thousand_speeding_tickets/",
-"t": 1796750609,
-"author": "",
-"lists": [],
-"snippet": "Eli Mbazbaz's 1158 speeding tickets are the logical outcome of New York's reluctance to confront and police reckless drivers.",
-"why": ""
-},
-{
-"id": "t3_1yg1ifk",
-"title": "NJ lawmakers' bid to fix law targeting data brokers needs its own fix, critics say \u2022 New Jersey Monitor",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg1ifk/nj_lawmakers_bid_to_fix_law_targeting_data/",
-"t": 1796750609,
-"author": "",
-"lists": [],
-"snippet": "careful, our lawmakers are trying to sneak in something stinky while we're all celebrating not sure why political campaigns have any right to my\u2026",
-"why": ""
-},
-{
-"id": "t3_1yg21y9",
-"title": "First Choice Pregnancy Centers/Crisis Pregnancy Centers: Be Aware",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg21y9/first_choice_pregnancy_centerscrisis_pregnancy/",
-"t": 1796750609,
-"author": "",
-"lists": [],
-"snippet": "Not looking to start a debate, rather to raise awareness about an issue stemming from a Supreme Court Case based out of NJ that was decided ...",
-"why": ""
-},
-{
-"id": "t3_1yg0arp",
-"title": "Appraisal then Homeowners insurance?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg0arp/appraisal_then_homeowners_insurance/",
-"t": 1796749714,
-"author": "",
-"lists": [],
-"snippet": "Does it really matter which order to have an appraisal 1st, then sign up for homeowners insurance? I don't think it will fluctuate much. Any\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfy6km",
-"title": "City to Add Dog Waste Stations, Make Other Improvements to Trash Collection",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfy6km/city_to_add_dog_waste_stations_make_other/",
-"t": 1796749710,
-"author": "",
-"lists": [],
-"snippet": "Overall, I still think this \"pilot\" is, uh, misguided at best. Trash cans collect trash. News at 11... If they are collecting \"household trash\" ...",
-"why": ""
-},
-{
-"id": "t3_1yfxreq",
-"title": "Proposed Jersey City Law Could Raise Rents HOA Fees For Residents of Non-Doorman Buildings",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfxreq/proposed_jersey_city_law_could_raise_rents_hoa/",
-"t": 1796749710,
-"author": "",
-"lists": [],
-"snippet": "24 votes, 13 comments. Pretty bold from the \u201cdefund the police\u201d councilman to force residential buildings to hire 24/7 security at the tenants ...",
-"why": ""
-},
-{
-"id": "t3_1yfq0jn",
-"title": "I entered a photography competition and would love your support!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfq0jn/i_entered_a_photography_competition_and_would/",
-"t": 1796749710,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm a photographer and content creator based around NYC. Photography has become a huge part of my life, and I recently decided to ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 146
 }
