@@ -1,5 +1,5 @@
 {
-"checked": 1797031114,
+"checked": 1797032023,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1516,7 +1516,7 @@
 },
 {
 "key": "schools",
-"count": 31
+"count": 30
 },
 {
 "key": "commute",
@@ -1535,54 +1535,15 @@
 "count": 5
 },
 {
-"key": "taxes",
-"count": 4
+"key": "selling",
+"count": 3
 },
 {
-"key": "selling",
+"key": "taxes",
 "count": 3
 }
 ],
 "seen": [
-{
-"id": "https://www.reddit.com/r/NYCapartments/best/?after=dDNfMXllZ2Zkdw%3D%3D&sort=best&t=DAY",
-"t": 1796588223,
-"topics": []
-},
-{
-"id": "t3_1yei2oq",
-"t": 1796589114,
-"topics": []
-},
-{
-"id": "t3_1yeilg9",
-"t": 1796589114,
-"topics": []
-},
-{
-"id": "t3_1yeiode",
-"t": 1796589114,
-"topics": []
-},
-{
-"id": "t3_1yei0nf",
-"t": 1796589114,
-"topics": [
-"taxes"
-]
-},
-{
-"id": "t3_1yehtbn",
-"t": 1796591827,
-"topics": []
-},
-{
-"id": "t3_1yeexpd",
-"t": 1796591827,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1yegd12",
 "t": 1796591827,
@@ -5772,9 +5733,152 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/girls-ice-hockey-stars-of-the-week-nov-30-dec-9.html",
 "t": 1797030032,
 "topics": []
+},
+{
+"id": "t3_1yio3r9",
+"t": 1797031973,
+"topics": []
+},
+{
+"id": "t3_1yioc32",
+"t": 1797031973,
+"topics": []
+},
+{
+"id": "t3_1yijolm",
+"t": 1797031980,
+"topics": []
+},
+{
+"id": "t3_1yio87t",
+"t": 1797031980,
+"topics": []
+},
+{
+"id": "t3_1yio3e0",
+"t": 1797031984,
+"topics": []
+},
+{
+"id": "t3_1yinoav",
+"t": 1797031984,
+"topics": []
+},
+{
+"id": "t3_1yikini",
+"t": 1797031984,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yio3e0",
+"title": "r/NYCapartments on Reddit: Gramercy, Studio / 1 Bath - [1 Room] [Lease Takeover] [No Fee ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yio3e0/gramercy_studio_1_bath_1_room_lease_takeover_no/",
+"t": 1797031984,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to take over my apartment ASAP. The building will give the new tenant a new 12-month lease. The details Rent: $3675/month\u2026",
+"why": ""
+},
+{
+"id": "t3_1yinoav",
+"title": "Rent-Stabilized 1BR in Downtown Brooklyn | Luxury Doorman Building, In-Unit W/D",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yinoav/rentstabilized_1br_in_downtown_brooklyn_luxury/",
+"t": 1797031984,
+"author": "",
+"lists": [],
+"snippet": "Hi! My husband and I are looking for someone to take over our rent-stabilized one-bedroom at 388 Bridge Street in Downtown Brooklyn.",
+"why": ""
+},
+{
+"id": "t3_1yikini",
+"title": "1 Bed 1 Bath in Duane St",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yikini/1_bed_1_bath_in_duane_st/",
+"t": 1797031984,
+"author": "",
+"lists": [],
+"snippet": "1 Bed 1 Bath - Apartment 105 Duane St, Manhattan, NY 10007, United States Please note that we're looking for a responsible, clean, ...",
+"why": ""
+},
+{
+"id": "t3_1yioki0",
+"title": "Offer night is in a few days and I can't stop spiralling. How did you cope?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yioki0/offer_night_is_in_a_few_days_and_i_cant_stop/",
+"t": 1797031982,
+"author": "",
+"lists": [],
+"snippet": "My wife and I are first-time buyers in a big Canadian city. After a couple of months of looking, we finally found The One.",
+"why": ""
+},
+{
+"id": "t3_1yip0dr",
+"title": "First time homebuyer stress! lol",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yip0dr/first_time_homebuyer_stress_lol/",
+"t": 1797031982,
+"author": "",
+"lists": [],
+"snippet": "I knew there was a lot that went into buying a home, but my gosh, it really is so much more than you think or expect! We just finished our\u2026",
+"why": ""
+},
+{
+"id": "t3_1yijolm",
+"title": "West Coast Social Worker Seeking City Job Application Tips and General Advice",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yijolm/west_coast_social_worker_seeking_city_job/",
+"t": 1797031980,
+"author": "",
+"lists": [],
+"snippet": "I'm a 35 y/o clinical social worker with 1700 direct clinical hours under my belt as a CSWA, not an LMSW. I know there is not much reciprocity\u2026",
+"why": ""
+},
+{
+"id": "t3_1yio87t",
+"title": "moving to queens, anything i should know?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yio87t/moving_to_queens_anything_i_should_know/",
+"t": 1797031980,
+"author": "",
+"lists": [],
+"snippet": "i'm originally from manhattan, been living upstate for the past 6~ ish years. moving to kew gardens area by mid 2028 what should i know about the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yio3r9",
+"title": "ICE Activities Around Hightstown Leave Community On Edge, Concerned for Residents' Safety",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yio3r9/ice_activities_around_hightstown_leave_community/",
+"t": 1797031973,
+"author": "",
+"lists": [],
+"snippet": "Hightstown residents report a string of masked ICE detentions, including one near a food pantry, as police say they weren't involved.",
+"why": ""
+},
+{
+"id": "t3_1yioc32",
+"title": "Happiness is living in NJ-coffee and brownie at bakery then italian sib at a deli and then ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yioc32/happiness_is_living_in_njcoffee_and_brownie_at/",
+"t": 1797031973,
+"author": "",
+"lists": [],
+"snippet": "Those iced brownies just hit different. Chefs kiss.",
+"why": ""
+},
 {
 "id": "t3_1yinqd9",
 "title": "The Well-Stocked Icebox \u2014 Jersey City grocery bargains, December 11, 2026",
@@ -6685,6 +6789,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi, I'm a french guy, 30 years old, living in Montpellier, France, and I'm looking for my spotify twin !",
+"why": ""
+},
+{
+"id": "https://x.com/ashthelittlefox/status/2131098003234865177",
+"title": "adrien palmer on X: \"They're not the Mikey Madison vs Demi Moore \" / X",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/ashthelittlefox/status/2131098003234865177",
+"t": 1796997387,
+"author": "",
+"lists": [],
+"snippet": "They're not the Mikey Madison vs Demi Moore. @PopBase \u00b7 Pop Base \u00b7 @PopBase \u00b7 19h. Julianne Moore and Inde Navarrette are the Top 2 leading ...",
 "why": ""
 },
 {
@@ -11756,11 +11872,11 @@
 "title": "How do we feel about LVP flooring?",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvz1o/how_do_we_feel_about_lvp_flooring/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvz1o/how_do_we_feel_about_lvp_flooring/video/",
 "t": 1796840568,
 "author": "",
 "lists": [],
-"snippet": "Durable and good value. Better than carpet or sheet vinyl, not as nice as hardwood or tile.",
+"snippet": "How durable is this? Lots of new construction where we are looking has this. I prefer it over carpet but I worry about possible spills and ...",
 "why": ""
 },
 {
@@ -12853,126 +12969,6 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison visits North Carolina A&T in Greensboro. See how the Dukes' scoring and the Aggies' recent defensive results shape the pick.",
-"why": ""
-},
-{
-"id": "https://www.directv.com/sports-info/watch/basketball/ncaabw/james-madison-vs-liberty-2026-12-08-207373e41pn1bxu",
-"title": "How to watch Basketball College Basketball (W) James Madison vs. Liberty on Dec 8, 2026 ...",
-"sub": "",
-"where": "directv.com",
-"url": "https://www.directv.com/sports-info/watch/basketball/ncaabw/james-madison-vs-liberty-2026-12-08-207373e41pn1bxu",
-"t": 1796790694,
-"author": "",
-"lists": [],
-"snippet": "Catch James Madison vs. Liberty on Dec 8, 2026. Here's how to watch live on TV and Streaming.",
-"why": ""
-},
-{
-"id": "t3_1ygarj5",
-"title": "laundromat",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygarj5/laundromat/",
-"t": 1796790556,
-"author": "",
-"lists": [],
-"snippet": "every since laundromat i look up is an old listing and my washer/dryer acting STUPID like i don't have work clothes to clean im in downtown, ...",
-"why": ""
-},
-{
-"id": "t3_1ygfu7e",
-"title": "Lost airpods 5 case on 33rd-JSQ PATH train",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygfu7e/lost_airpods_5_case_on_33rdjsq_path_train/",
-"t": 1796790556,
-"author": "",
-"lists": [],
-"snippet": "Hey y'all, if you happen to find airpods case on the 33rd-JSQ train, please let me know! I just got off at Newport like 3 minutes ago and ...",
-"why": ""
-},
-{
-"id": "t3_1ygffdd",
-"title": "Anyone else randomly get a headache",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygffdd/anyone_else_randomly_get_a_headache/",
-"t": 1796790556,
-"author": "",
-"lists": [],
-"snippet": "Me, my boyfriend and our neighbour all randomly got a headache at the same time tonight, about an hour ago, so 8ish. We all live in JC.",
-"why": ""
-},
-{
-"id": "t3_1ygdryc",
-"title": "Lamb & Rice \u2014 (inverted pencil drawing)",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygdryc/lamb_rice_inverted_pencil_drawing/",
-"t": 1796790556,
-"author": "",
-"lists": [],
-"snippet": "Absolutely amazing! I love the shading of the lights.",
-"why": ""
-},
-{
-"id": "https://kalshi.com/markets/kxncaambgame/mens-college-basketball-game/kxncaambgame-26dec09jmuncat",
-"title": "James Madison vs. North Carolina A&T Odds & Prediction, Dec 9 | Kalshi",
-"sub": "",
-"where": "kalshi.com",
-"url": "https://kalshi.com/markets/kxncaambgame/mens-college-basketball-game/kxncaambgame-26dec09jmuncat",
-"t": 1796790319,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. North Carolina A&T odds for Wednesday, Dec. 9: James Madison 70%, North Carolina A&T 31%. Live prices, spread and total on ...",
-"why": ""
-},
-{
-"id": "https://ats.io/matchup/college-basketball/james-madison-dukes-vs-north-carolina-a-t-aggies-prediction-09-12-2026/",
-"title": "James Madison vs North Carolina A&T Prediction - ATS.io",
-"sub": "",
-"where": "ats.io",
-"url": "https://ats.io/matchup/college-basketball/james-madison-dukes-vs-north-carolina-a-t-aggies-prediction-09-12-2026/",
-"t": 1796788655,
-"author": "",
-"lists": [],
-"snippet": "Get James Madison vs North Carolina A&T prediction, plus model-based win probabilities, team stats, and market insights for this college ...",
-"why": ""
-},
-{
-"id": "t3_1ygeut9",
-"title": "what do we do!!!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygeut9/what_do_we_do/",
-"t": 1796786487,
-"author": "",
-"lists": [],
-"snippet": "my husband and i want to move into a 2 bedroom and we've had a decent amount of issues with our management company (cough theyre at the top of ...",
-"why": ""
-},
-{
-"id": "t3_1ygf2qt",
-"title": "[Ditmas Park] 1 BR/1Bath available from Jan-Nov 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygf2qt/ditmas_park_1_br1bath_available_from_jannov_2027/",
-"t": 1796786487,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone, just got a new job in deep Queens and would really like to move closer. However, I just signed this lease back at the end of ...",
-"why": ""
-},
-{
-"id": "t3_1yge8kn",
-"title": "1945 home with no renovation permits. Deal breaker or ok?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yge8kn/1945_home_with_no_renovation_permits_deal_breaker/",
-"t": 1796786484,
-"author": "",
-"lists": [],
-"snippet": "I'm looking to buy a 1945 home in Houston, TX that has recently been renovated in the past few months which includes these items : Plumbing -New\u2026",
 "why": ""
 }
 ],
