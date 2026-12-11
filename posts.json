@@ -1,8 +1,22 @@
 {
-"checked": 1797003116,
+"checked": 1797004016,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yidrog",
+"title": "ISO: STUDIO/ALCOVE in Manhattan for 3.5k",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yidrog/iso_studioalcove_in_manhattan_for_35k/",
+"t": 1797003976,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hello! ISO: studio / alcove studio in Manhattan under 75th St, or Williamsburg near Bedford. $3500 max My current lease ends Feb 1, ...",
+"why": ""
+},
 {
 "id": "t3_1yi3bg2",
 "title": "ISO: Williamsburg Lease Take Over / Rental starting Jan 1 or later.",
@@ -1424,7 +1438,7 @@
 },
 {
 "key": "family",
-"count": 18
+"count": 17
 },
 {
 "key": "coop",
@@ -1444,33 +1458,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ye1v91",
-"t": 1796540315,
-"topics": []
-},
-{
-"id": "t3_1ydytrd",
-"t": 1796540315,
-"topics": []
-},
-{
-"id": "t3_1ye0f8n",
-"t": 1796540315,
-"topics": []
-},
-{
-"id": "t3_1ye3qss",
-"t": 1796543924,
-"topics": []
-},
-{
-"id": "t3_1ye1cxn",
-"t": 1796545721,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1ye2cmz",
 "t": 1796545721,
@@ -5673,9 +5660,82 @@
 "id": "t3_1yhox11",
 "t": 1797003072,
 "topics": []
+},
+{
+"id": "t3_1yhwiix",
+"t": 1797003976,
+"topics": []
+},
+{
+"id": "t3_1yid3lj",
+"t": 1797003976,
+"topics": []
+},
+{
+"id": "t3_1yidrog",
+"t": 1797003976,
+"topics": []
+},
+{
+"id": "t3_1yidh7b",
+"t": 1797003976,
+"topics": []
+},
+{
+"id": "t3_1yic2k2",
+"t": 1797003976,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhwiix",
+"title": "Renters and homebuyers struggle as New York housing costs climb",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yhwiix/renters_and_homebuyers_struggle_as_new_york/",
+"t": 1797003976,
+"author": "",
+"lists": [],
+"snippet": "New York faces a severe housing crisis as 39% of households struggle with high costs, prompting state and city officials to propose various ...",
+"why": ""
+},
+{
+"id": "t3_1yid3lj",
+"title": "Bedroom for rent in Bed-Stuy apartment with a private patio starting January 15!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yid3lj/bedroom_for_rent_in_bedstuy_apartment_with_a/",
+"t": 1797003976,
+"author": "",
+"lists": [],
+"snippet": "3bed 2bathroom, $1425/month not including utilities. Female roommates preferred, no pets preferably (roommate is allergic to cats) Move-in/Lease\u2026",
+"why": ""
+},
+{
+"id": "t3_1yidh7b",
+"title": "Fishy Rent Report - what should we do next? [Manhattan]",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yidh7b/fishy_rent_report_what_should_we_do_next_manhattan/",
+"t": 1797003976,
+"author": "",
+"lists": [],
+"snippet": "We love our apartment and have started growing our family here. We'd love to stay but our rent keeps going up 8% each year, which is making it\u2026",
+"why": ""
+},
+{
+"id": "t3_1yic2k2",
+"title": "Exposed hot water pipe",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yic2k2/exposed_hot_water_pipe/",
+"t": 1797003976,
+"author": "",
+"lists": [],
+"snippet": "Pipe insulation used in residential installs is generally not fiberglass-based - it's typically closed-cell foam, and is very unlikely to be an ...",
+"why": ""
+},
 {
 "id": "t3_1yia4rt",
 "title": "Mid Inspection",
@@ -12827,56 +12887,8 @@
 "lists": [],
 "snippet": "130 lbs Quarterfinal - Aubree Bunnell, Fort Madison vs Skyler Hoyt, Iowa Valley,. 8:07. 130 lbs Quarterfinal - Aubree Bunnell, Fort Madison vs Skyler ...",
 "why": ""
-},
-{
-"id": "t3_1yg7bcj",
-"title": "Buying a house from our inlaws?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg7bcj/buying_a_house_from_our_inlaws/",
-"t": 1796767107,
-"author": "",
-"lists": [],
-"snippet": "TLDR: How to buy/go about asking inlaws about taking over the house we rent from them. Sorry in advance, i do not have a whole lot of knowledge ...",
-"why": ""
-},
-{
-"id": "t3_1yg7vux",
-"title": "Few months late but: South shore, Montr\u00e9al, 740k 3.45% semi-detached, Solo",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg7vux/few_months_late_but_south_shore_montr%C3%A9al_740k_345/",
-"t": 1796767107,
-"author": "",
-"lists": [],
-"snippet": "Could you please specify the amount of interest paid on a monthly basis?",
-"why": ""
-},
-{
-"id": "t3_1yg7hzf",
-"title": "Westchester/Putnam NY house hunting driving me crazy.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg7hzf/westchesterputnam_ny_house_hunting_driving_me/",
-"t": 1796767107,
-"author": "",
-"lists": [],
-"snippet": "Wanted to get some thoughts on giving up on a good school district and just getting a nice house with nice commute that's been sitting for months\u2026",
-"why": ""
-},
-{
-"id": "t3_1yg21se",
-"title": "Working professional seeking part time work night and weekends!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg21se/working_professional_seeking_part_time_work_night/",
-"t": 1796767103,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! Posting anonymously as I'm currently exploring opportunities for a part-time position to supplement my full-time work. I'm local in\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 161
+"checked_today": 166
 }
