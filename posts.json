@@ -1,5 +1,5 @@
 {
-"checked": 1797019502,
+"checked": 1797020403,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1530,11 +1530,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yea521",
-"t": 1796574603,
-"topics": []
-},
 {
 "id": "t3_1yebir8",
 "t": 1796574603,
@@ -5750,9 +5745,26 @@
 "topics": [
 "coop"
 ]
+},
+{
+"id": "t3_1yik7xw",
+"t": 1797020358,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yik7xw",
+"title": "LEASE TRANSFER - 1B1B Southampton, Newport - $3,250/month",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yik7xw/lease_transfer_1b1b_southampton_newport_3250month/",
+"t": 1797020358,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to take over my lease for a 1 bed, 1 bath apartment at Southampton (20 River Ct), Newport, Jersey City.",
+"why": ""
+},
 {
 "id": "t3_1yijepp",
 "title": "For those renters in less trendy neighborhoods, what's the going rates for rent?",
@@ -12940,20 +12952,8 @@
 "lists": [],
 "snippet": "I only discovered NJ Spotlight News about a year before it came to an end. Every morning I'd listen to a new podcast episode of around half an ...",
 "why": ""
-},
-{
-"id": "t3_1yg7ekz",
-"title": "50+ New Jersey weekend events for December 11\u201313, 2026. Add more to the comments",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg7ekz/50_new_jersey_weekend_events_for_december_1113/",
-"t": 1796781060,
-"author": "",
-"lists": [],
-"snippet": "New Jersey Isn't Boring's Guide to New Jersey Events December 11 - 13, 2026. Lots of shopping events, holiday festivals and more.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 142
 }
