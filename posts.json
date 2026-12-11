@@ -1,8 +1,22 @@
 {
-"checked": 1796959792,
+"checked": 1796960691,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yi09xb",
+"title": "UWS help",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yi09xb/uws_help/",
+"t": 1796960650,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Market is tough right now. Anyone have a broker or connections? looking for a studio alcove or 1 bed on the UWS ideally between 70th-82nd. Budget\u2026",
+"why": ""
+},
 {
 "id": "t3_1yhqpnn",
 "title": "AITA contacting a broker",
@@ -1370,7 +1384,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 31
+"count": 32
 },
 {
 "key": "schools",
@@ -1402,11 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydjscs",
-"t": 1796507269,
-"topics": []
-},
 {
 "id": "t3_1ydp1at",
 "t": 1796507269,
@@ -5616,6 +5625,13 @@
 "id": "t3_1yhwar5",
 "t": 1796957033,
 "topics": []
+},
+{
+"id": "t3_1yi09xb",
+"t": 1796960650,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
@@ -12821,5 +12837,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 153
+"checked_today": 148
 }
