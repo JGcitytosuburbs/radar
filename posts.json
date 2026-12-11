@@ -1,8 +1,22 @@
 {
-"checked": 1797016683,
+"checked": 1797017583,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yiihfb",
+"title": "apartment searching",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yiihfb/apartment_searching/",
+"t": 1797017539,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "hi yall! moving to nyc in a few months (mid february/march). the plan is to sublet then sign a lease oct-dec 2027. i'm from dc and have seen\u2026",
+"why": ""
+},
 {
 "id": "t3_1yi9ehe",
 "title": "East River Housing (Grand St co-op) rejected our purchase after 5 months, no reason given ...",
@@ -1496,7 +1510,7 @@
 },
 {
 "key": "family",
-"count": 17
+"count": 16
 },
 {
 "key": "coop",
@@ -1516,28 +1530,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yeb6wo",
-"t": 1796574599,
-"topics": []
-},
-{
-"id": "t3_1yed58q",
-"t": 1796574599,
-"topics": []
-},
-{
-"id": "t3_1yebm0y",
-"t": 1796574599,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yeazcw",
-"t": 1796574603,
-"topics": []
-},
 {
 "id": "t3_1ye0r6p",
 "t": 1796574603,
@@ -5738,9 +5730,77 @@
 "id": "t3_1yih8m4",
 "t": 1797014827,
 "topics": []
+},
+{
+"id": "t3_1yieuqi",
+"t": 1797017533,
+"topics": []
+},
+{
+"id": "t3_1yids38",
+"t": 1797017533,
+"topics": []
+},
+{
+"id": "t3_1yhwth0",
+"t": 1797017533,
+"topics": []
+},
+{
+"id": "t3_1yiihfb",
+"t": 1797017539,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yiiy1o",
+"title": "Touring houses in December when it gets dark at 4:30",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiiy1o/touring_houses_in_december_when_it_gets_dark_at/",
+"t": 1797017541,
+"author": "",
+"lists": [],
+"snippet": "10 votes, 12 comments. My agent keeps telling me winter is the sweet spot because there is way less competition right now.",
+"why": ""
+},
+{
+"id": "t3_1yieuqi",
+"title": "Anyone just see a whole parade of military helicopters flying super low, going north west out ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yieuqi/anyone_just_see_a_whole_parade_of_military/",
+"t": 1797017533,
+"author": "",
+"lists": [],
+"snippet": "I'm typically in that flight path in morris county. I often get to see a lot of cool military aircraft. Earlier in the week we had a small parade ...",
+"why": ""
+},
+{
+"id": "t3_1yids38",
+"title": "Bill passes to name eggplant as the official N.J. state crop",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yids38/bill_passes_to_name_eggplant_as_the_official_nj/",
+"t": 1797017533,
+"author": "",
+"lists": [],
+"snippet": "75 votes, 45 comments. You'd think tomatoes would be New Jersey's official state crop, but eggplant is making a strong case. The Garden State\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhwth0",
+"title": "2 moms whose sons were killed now help others dealing with grief",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhwth0/2_moms_whose_sons_were_killed_now_help_others/",
+"t": 1797017533,
+"author": "",
+"lists": [],
+"snippet": "After losing their sons under vastly different circumstances, Melissa Carter and Dellwanna Miller found purpose and sisterhood at the Paterson\u2026",
+"why": ""
+},
 {
 "id": "t3_1yih8m4",
 "title": "Furnished 2 BD/2BA apartment in Hell's Kitchen luxury building available for lease takeover Jan 9th",
@@ -12892,56 +12952,8 @@
 "lists": [],
 "snippet": "We're deciding between Brooklyn Heights, DUMBO, Tribeca, Downtown Brooklyn, the Upper East Side, and the Upper West Side. My husband will work in the ...",
 "why": ""
-},
-{
-"id": "t3_1ygbmnz",
-"title": "Termite damage in first time house? Wwyd?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygbmnz/termite_damage_in_first_time_house_wwyd/",
-"t": 1796775755,
-"author": "",
-"lists": [],
-"snippet": "Seems to be subterranean termites but we have to further investigate - seller has agreed to do so. Would you walk or tentatively proceed?",
-"why": ""
-},
-{
-"id": "t3_1yga652",
-"title": "I did it! Outside Portland Or 565k 6.49%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yga652/i_did_it_outside_portland_or_565k_649/",
-"t": 1796775755,
-"author": "",
-"lists": [],
-"snippet": "Got just a bit ago, but after so many years of saving, at almost 40 got one! Absolutely our dream home and forever home. Saved for 25% down (took\u2026",
-"why": ""
-},
-{
-"id": "t3_1yg9aki",
-"title": "I did it! Lansing, MI 128k at 5.875%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yg9aki/i_did_it_lansing_mi_128k_at_5875/",
-"t": 1796775755,
-"author": "",
-"lists": [],
-"snippet": "277 votes, 16 comments. Congrats! I am in the area too. This is a very local post feel. :)",
-"why": ""
-},
-{
-"id": "t3_1ygadx6",
-"title": "Co op deficit?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygadx6/co_op_deficit/",
-"t": 1796775755,
-"author": "",
-"lists": [],
-"snippet": "Recently viewed a co op and really liked it. Put in an offer and was accepted. Now comes time for contract. Before I signed, I had the financials ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 148
 }
