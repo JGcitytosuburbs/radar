@@ -1,5 +1,5 @@
 {
-"checked": 1797017583,
+"checked": 1797018604,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1510,11 +1510,11 @@
 },
 {
 "key": "family",
-"count": 16
+"count": 15
 },
 {
 "key": "coop",
-"count": 6
+"count": 7
 },
 {
 "key": "taxes",
@@ -1530,13 +1530,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ye0r6p",
-"t": 1796574603,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1yea521",
 "t": 1796574603,
@@ -5750,9 +5743,28 @@
 "id": "t3_1yiihfb",
 "t": 1797017539,
 "topics": []
+},
+{
+"id": "t3_1yijepp",
+"t": 1797018565,
+"topics": [
+"coop"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yijepp",
+"title": "For those renters in less trendy neighborhoods, what's the going rates for rent?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yijepp/for_those_renters_in_less_trendy_neighborhoods/",
+"t": 1797018565,
+"author": "",
+"lists": [],
+"snippet": "Kew Gardens / Forest Hills is somehow still not-trendy (thank god) but a typical 1 bedroom depends on if its a new build or a pre-war or a condo.",
+"why": ""
+},
 {
 "id": "t3_1yiiy1o",
 "title": "Touring houses in December when it gets dark at 4:30",
@@ -12940,20 +12952,8 @@
 "lists": [],
 "snippet": "New Jersey Isn't Boring's Guide to New Jersey Events December 11 - 13, 2026. Lots of shopping events, holiday festivals and more.",
 "why": ""
-},
-{
-"id": "t3_1yg63il",
-"title": "If you had 10 months in NYC with a 2-year-old, which neighborhood would you choose and why?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg63il/if_you_had_10_months_in_nyc_with_a_2yearold_which/",
-"t": 1796775757,
-"author": "",
-"lists": [],
-"snippet": "We're deciding between Brooklyn Heights, DUMBO, Tribeca, Downtown Brooklyn, the Upper East Side, and the Upper West Side. My husband will work in the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 141
 }
