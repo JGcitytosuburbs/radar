@@ -1,5 +1,5 @@
 {
-"checked": 1796973332,
+"checked": 1796974233,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1444,11 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydqypr",
-"t": 1796511878,
-"topics": []
-},
 {
 "id": "t3_1ydsmas",
 "t": 1796511878,
@@ -5661,9 +5656,26 @@
 "id": "t3_1yi17db",
 "t": 1796970584,
 "topics": []
+},
+{
+"id": "t3_1yi4ut9",
+"t": 1796974192,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yi4ut9",
+"title": "June Homes moved me into a Manhattan apartment with cockroaches everywhere on night one",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yi4ut9/june_homes_moved_me_into_a_manhattan_apartment/",
+"t": 1796974192,
+"author": "",
+"lists": [],
+"snippet": "I moved into a June Homes room in East Harlem on December 10 for a stay until January 9. I paid for a furnished room and expected a desk and\u2026",
+"why": ""
+},
 {
 "id": "t3_1yi2c1p",
 "title": "1 Bed 1 Bath Lease Takeover- Massive 1 bed in Kips Bay",
@@ -12851,20 +12863,8 @@
 "lists": [],
 "snippet": "Hello! My husband and I have been searching for a home to raise our family, we're quite picky considering this is hopefully going to be endgame\u2026",
 "why": ""
-},
-{
-"id": "t3_1yfzk2w",
-"title": "Should I Trade My Tesla for a $7,500 Prius to Improve Cash Flow and Prepare for a ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfzk2w/should_i_trade_my_tesla_for_a_7500_prius_to/",
-"t": 1796746100,
-"author": "",
-"lists": [],
-"snippet": "I'm 27, have an 800 credit score, no student loans, and am trying to make the smartest financial decisions before purchasing a 2\u20134 unit ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 152
+"checked_today": 153
 }
