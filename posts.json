@@ -1,5 +1,5 @@
 {
-"checked": 1796987770,
+"checked": 1796988679,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1420,7 +1420,7 @@
 },
 {
 "key": "commute",
-"count": 20
+"count": 21
 },
 {
 "key": "family",
@@ -1432,7 +1432,7 @@
 },
 {
 "key": "towns",
-"count": 3
+"count": 4
 },
 {
 "key": "taxes",
@@ -1444,26 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydycxh",
-"t": 1796531279,
-"topics": []
-},
-{
-"id": "t3_1ydu3yd",
-"t": 1796531279,
-"topics": []
-},
-{
-"id": "t3_1ydy9q5",
-"t": 1796531279,
-"topics": []
-},
-{
-"id": "t3_1ydy2bk",
-"t": 1796531279,
-"topics": []
-},
 {
 "id": "t3_1ye171y",
 "t": 1796534890,
@@ -5669,9 +5649,80 @@
 "id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/12-17-2026/?c=b1260aac-953f-493a-baac-09bc94a060d1",
 "t": 1796970940,
 "topics": []
+},
+{
+"id": "t3_1yi85l5",
+"t": 1796988623,
+"topics": []
+},
+{
+"id": "t3_1yi3osg",
+"t": 1796988629,
+"topics": [
+"commute",
+"towns"
+]
+},
+{
+"id": "t3_1yhpyg5",
+"t": 1796988629,
+"topics": []
+},
+{
+"id": "t3_1yi326k",
+"t": 1796988629,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yi3osg",
+"title": "Job offer in financial district of New York! Where are some good places to live with a decent ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yi3osg/job_offer_in_financial_district_of_new_york_where/",
+"t": 1796988629,
+"author": "",
+"lists": [],
+"snippet": "The PATH train from NJ goes straight to the financial district in NYC, look up the stops on the PATH WTC line and you'll find some good neighborhood ...",
+"why": ""
+},
+{
+"id": "t3_1yhpyg5",
+"title": "Finally found my dream apartment in NYC, but just learned I might lose my job. Should I take ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yhpyg5/finally_found_my_dream_apartment_in_nyc_but_just/",
+"t": 1796988629,
+"author": "",
+"lists": [],
+"snippet": "I'm 30 and have managed to save over $100K in cash. I've been living in a quiet neighborhood in Brooklyn, paying around $700 a month in rent, ...",
+"why": ""
+},
+{
+"id": "t3_1yi326k",
+"title": "Moving from DC to NYC? Here's What You Should Know Before Hiring Movers",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yi326k/moving_from_dc_to_nyc_heres_what_you_should_know/",
+"t": 1796988629,
+"author": "",
+"lists": [],
+"snippet": "Moving brokers: Find out whether the company you hire will actually perform your move. Certificate of Insurance (COI): Many New York apartment ...",
+"why": ""
+},
+{
+"id": "t3_1yi85l5",
+"title": "Route 1",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi85l5/route_1/",
+"t": 1796988623,
+"author": "",
+"lists": [],
+"snippet": "What's going on in Route 1 before Menlo Park Mall going north. Saw a bunch of cop cars driving slowly on the right two lanes and 2 army people ...",
+"why": ""
+},
 {
 "id": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-stars-of-the-week-nov-30-dec-9.html",
 "title": "Skyland Conference hockey stars of the week, Nov. 30-Dec. 9 - NJ.com",
@@ -12823,56 +12874,8 @@
 "lists": [],
 "snippet": "A bipartisan bill advancing through the state Legislature aims to close that digital divide by providing $2.5 million in grants to expand ...",
 "why": ""
-},
-{
-"id": "t3_1yg2ur4",
-"title": "Here's where Jersey City restaurants landed on N.J.'s 101 best list",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg2ur4/heres_where_jersey_city_restaurants_landed_on_njs/",
-"t": 1796756030,
-"author": "",
-"lists": [],
-"snippet": "2. Korai Kitchen 5. Razza Pizza Artigianale 12. 15 Fox Place 61. Bread and Salt 88. El Ranchero Taqueria 90. Mariscos El Submarino Click the ...",
-"why": ""
-},
-{
-"id": "t3_1yg351q",
-"title": "Jersey City businesses targeted in feces vandalism",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg351q/jersey_city_businesses_targeted_in_feces_vandalism/",
-"t": 1796756030,
-"author": "",
-"lists": [],
-"snippet": "The latest attack occurred at Blooming Nails and Spa on Summit Avenue, where owner Linh Bui arrived to open her business and discovered feces ...",
-"why": ""
-},
-{
-"id": "t3_1yg34qv",
-"title": "Dark Side of the Moo is closing December 20th :(",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg34qv/dark_side_of_the_moo_is_closing_december_20th/",
-"t": 1796756030,
-"author": "",
-"lists": [],
-"snippet": "I was thinking about them the other day. They used to be in NYC, but i didn't know they moved to jersey. Oh well. Their burgers were good, but a\u2026",
-"why": ""
-},
-{
-"id": "t3_1yg017g",
-"title": "What's the point if I can't afford to live",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg017g/whats_the_point_if_i_cant_afford_to_live/video/",
-"t": 1796756030,
-"author": "",
-"lists": [],
-"snippet": "110 votes, 209 comments. What's the point if rent will take 40-60% of my paycheck? Even with roommates? Oh I'm sooo so so so grateful to be next ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 151
+"checked_today": 155
 }
