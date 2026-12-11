@@ -1,5 +1,5 @@
 {
-"checked": 1796994991,
+"checked": 1796995893,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1444,11 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydw6u1",
-"t": 1796534894,
-"topics": []
-},
 {
 "id": "t3_1ydyorv",
 "t": 1796534894,
@@ -5671,9 +5666,38 @@
 "id": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/jv/12-17-2026/?c=be0ce30f-5de5-4cd9-ac70-92fd6e641ec6",
 "t": 1796990963,
 "topics": []
+},
+{
+"id": "t3_1yhq8mw",
+"t": 1796995848,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yi9tbb",
+"title": "How do you figure out how much repairing defects on an inspection report will cost?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yi9tbb/how_do_you_figure_out_how_much_repairing_defects/",
+"t": 1796995852,
+"author": "",
+"lists": [],
+"snippet": "There is a house I like that had an inspection report already done. I took a look and there's a lot of stuff on there that \"needs immediate ...",
+"why": ""
+},
+{
+"id": "t3_1yhq8mw",
+"title": "r/jerseycity on Reddit: This is the Romab team! We're so excited to see your experience with ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhq8mw/this_is_the_romab_team_were_so_excited_to_see/",
+"t": 1796995848,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! We're the team behind Romab, a mobile app we've been developing with the idea of making it easier for people to discover local ...",
+"why": ""
+},
 {
 "id": "t3_1yi905h",
 "title": "Sublet Feb - June/July",
@@ -12849,32 +12873,8 @@
 "lists": [],
 "snippet": "Chatham vs. Halifax County. Halifax (2-0) started the game strong, outscoring Chatham 18-4 in the opening quarter. Bryanna Barksdale led the Comets ...",
 "why": ""
-},
-{
-"id": "t3_1yg5b60",
-"title": "SUBLET Bushwick, 1 Bed / 1 Bath - Entire Apartment, Furnished, Jan 1-May 8, $2925 ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg5b60/sublet_bushwick_1_bed_1_bath_entire_apartment/",
-"t": 1796757842,
-"author": "",
-"lists": [],
-"snippet": "Move in: January 1st, 2027 Move out: Flexible, 1\u20134 month stay (through May 8 at the latest) Rent: $2925/Month Utilities: All included, including\u2026",
-"why": ""
-},
-{
-"id": "t3_1yg4bsv",
-"title": "r/NYCapartments on Reddit: LEASE TAKEOVER - Ridgewood True 1BR Apartment",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg4bsv/lease_takeover_ridgewood_true_1br_apartment_2940/",
-"t": 1796757842,
-"author": "",
-"lists": [],
-"snippet": "Looking for a subtenant for our lovely 1-bedroom, 1-bathroom apartment at 482 Seneca Avenue in Ridgewood, Queens, right on the Bushwick border!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 159
+"checked_today": 160
 }
