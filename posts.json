@@ -1,8 +1,22 @@
 {
-"checked": 1797024016,
+"checked": 1797024920,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yilnb4",
+"title": "Apartment hunting in NJ \u2013 recommendations for towns and apartment buildings? ($3500 budget)",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yilnb4/apartment_hunting_in_nj_recommendations_for_towns/",
+"t": 1797024866,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "In terms of apartments, we're looking for: A spacious 1-bedroom + den, or 2-bedroom. Maximum rent of $3,500/month. Parking availability.",
+"why": ""
+},
 {
 "id": "t3_1yiihfb",
 "title": "apartment searching",
@@ -1498,7 +1512,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 35
+"count": 36
 },
 {
 "key": "schools",
@@ -1517,11 +1531,11 @@
 "count": 7
 },
 {
-"key": "taxes",
-"count": 4
+"key": "towns",
+"count": 5
 },
 {
-"key": "towns",
+"key": "taxes",
 "count": 4
 },
 {
@@ -1530,21 +1544,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yefoh1",
-"t": 1796581896,
-"topics": []
-},
-{
-"id": "t3_1yefxlg",
-"t": 1796581896,
-"topics": []
-},
-{
-"id": "t3_1yed0yk",
-"t": 1796581901,
-"topics": []
-},
 {
 "id": "t3_1ydztjo",
 "t": 1796581901,
@@ -5750,9 +5749,40 @@
 "id": "t3_1yilfre",
 "t": 1797023975,
 "topics": []
+},
+{
+"id": "t3_1yie5h4",
+"t": 1797024866,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1yilnb4",
+"t": 1797024866,
+"topics": [
+"afford"
+]
+},
+{
+"id": "https://www.facebook.com/ClaxonSports/posts/gameday-at-ridgewood-ridgewood-takes-on-malvern-tonight-and-claxon-sports-will-b/1590943483057367/",
+"t": 1797023139,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yie5h4",
+"title": "Single woman late 20s where should I move?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yie5h4/single_woman_late_20s_where_should_i_move/",
+"t": 1797024866,
+"author": "",
+"lists": [],
+"snippet": "I work in Trenton and been living in Princeton Junction for a year and a half. I really don't like it here. The proximity to my job is nice, but\u2026",
+"why": ""
+},
 {
 "id": "t3_1yii5qm",
 "title": "r/NYCapartments on Reddit: 1br in South Slope, BK | Fenced in Backyard for Dogs",
@@ -5835,6 +5865,18 @@
 "author": "",
 "lists": [],
 "snippet": "Edsel Brown has been missing since April. Please let us know If you have any information regarding his whereabouts. He is currently missing and\u2026",
+"why": ""
+},
+{
+"id": "https://www.facebook.com/ClaxonSports/posts/gameday-at-ridgewood-ridgewood-takes-on-malvern-tonight-and-claxon-sports-will-b/1590943483057367/",
+"title": "Ridgewood vs Malvern basketball game 12.11 7pm - Facebook",
+"sub": "",
+"where": "facebook.com",
+"url": "https://www.facebook.com/ClaxonSports/posts/gameday-at-ridgewood-ridgewood-takes-on-malvern-tonight-and-claxon-sports-will-b/1590943483057367/",
+"t": 1797023139,
+"author": "",
+"lists": [],
+"snippet": "Ridgewood vs Newcomerstown #UnrealHighlights!! \u2022 Ridgewood celebrated Senior Night with a 46-11 win over Newcomerstown for a historic 19th win ...",
 "why": ""
 },
 {
@@ -5967,6 +6009,18 @@
 "author": "",
 "lists": [],
 "snippet": "Kew Gardens / Forest Hills is somehow still not-trendy (thank god) but a typical 1 bedroom depends on if its a new build or a pre-war or a condo.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/texas/basketball/games/7244247-westfield-vs-emerson",
+"title": "Westfield vs Emerson Boys Basketball - Dec 11, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/texas/basketball/games/7244247-westfield-vs-emerson",
+"t": 1797018050,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Westfield vs Emerson Texas game on Dec 11, 2026.",
 "why": ""
 },
 {
@@ -6111,6 +6165,18 @@
 "author": "",
 "lists": [],
 "snippet": "124 votes, 127 comments. I just saw a post on Twitter saying that pronouncing the T in \"often\" is considered a signifier that someone is nouveau\u2026",
+"why": ""
+},
+{
+"id": "https://get.nfhsnetwork.com/events/madison-high-school-madison-heights-madison-heights-mi/gamaed34099a1",
+"title": "Madison vs New Haven - Girls Varsity Basketball 02/03/2027 | Live & On Demand",
+"sub": "",
+"where": "get.nfhsnetwork.com",
+"url": "https://get.nfhsnetwork.com/events/madison-high-school-madison-heights-madison-heights-mi/gamaed34099a1",
+"t": 1797013159,
+"author": "",
+"lists": [],
+"snippet": "Watch the Madison vs New Haven - Girls Varsity Basketball 02/03/2027 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -12904,56 +12970,8 @@
 "lists": [],
 "snippet": "247 votes, 28 comments. https://www.nj.com/middlesex/2026/12/priest-among-11-nj-men-arrested-in-online-child-sex-sting.html\u2026",
 "why": ""
-},
-{
-"id": "t3_1ygch35",
-"title": "Activity date ideas",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygch35/activity_date_ideas/",
-"t": 1796781961,
-"author": "",
-"lists": [],
-"snippet": "Somerville is really nice and there's a yestercade there if you like video games/arcade games. There's also good food options and a nice downtown area ...",
-"why": ""
-},
-{
-"id": "t3_1ygahyv",
-"title": "New to South Bound Brook, NJ \u2013 Looking for Local Food Recommendations!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygahyv/new_to_south_bound_brook_nj_looking_for_local/",
-"t": 1796781961,
-"author": "",
-"lists": [],
-"snippet": "Italian, Latin/Hispanic, Asian, American, pizza, and anything in between! Local favorites or underrated spots that we might not find just by Googling.",
-"why": ""
-},
-{
-"id": "t3_1yge061",
-"title": "Advice Needed! NJ HUD/Public Housing + Medicaid (Disabled)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yge061/advice_needed_nj_hudpublic_housing_medicaid/",
-"t": 1796781961,
-"author": "",
-"lists": [],
-"snippet": "Good evening, I am looking to move into public housing. I am in the process of applying for Social Security Disability income for multiple\u2026",
-"why": ""
-},
-{
-"id": "t3_1yg8hvu",
-"title": "South Jersey Poker Room",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg8hvu/south_jersey_poker_room/",
-"t": 1796781961,
-"author": "",
-"lists": [],
-"snippet": "Anywhere in SJ where I could get some pals together to play some poker, smoke cigars, and have a drink? Any recommendations?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 141
 }
