@@ -1,5 +1,5 @@
 {
-"checked": 1796963400,
+"checked": 1796964304,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1416,11 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydl10o",
-"t": 1796507269,
-"topics": []
-},
 {
 "id": "t3_1ydmdw5",
 "t": 1796507269,
@@ -5632,6 +5627,11 @@
 "id": "t3_1yi140z",
 "t": 1796963352,
 "topics": []
+},
+{
+"id": "https://x.com/Gibbs_Dan_/status/2130830767043604574",
+"t": 1796949963,
+"topics": []
 }
 ],
 "held": [
@@ -5912,6 +5912,18 @@
 "why": ""
 },
 {
+"id": "https://x.com/Gibbs_Dan_/status/2130830767043604574",
+"title": "Dan Gibbs on X: \"Game Recap: Ridgewood vs. Riverside Brookfield https://t.co/uiO0Y8hftn ...",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/Gibbs_Dan_/status/2130830767043604574",
+"t": 1796949963,
+"author": "",
+"lists": [],
+"snippet": "Game Recap: Ridgewood vs. Riverside Brookfield https://t.co/uiO0Y8hftn @Noah_van16 Noah Nano @jelacadusan3 @dinogiannin1.",
+"why": ""
+},
+{
 "id": "t3_1yhxawj",
 "title": "Louisiana : TN Please help: Need to have address & state redacted for real estate notary",
 "sub": "RealEstate",
@@ -5993,6 +6005,18 @@
 "author": "",
 "lists": [],
 "snippet": "12 votes, 35 comments. Why didn't we boo Joel? Because no one expects anything out of that doof, but Zuppa you were supposed to rise above the\u2026",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=GQFdSlsfp3Q",
+"title": "Madison vs Richwood - Varsity Girls Basketball LIVE - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=GQFdSlsfp3Q",
+"t": 1796945708,
+"author": "",
+"lists": [],
+"snippet": "Madison vs Richwood - 2026 Louisiana High School Girls Basketball Live Stream : Madison Jaguars High School : Richwood Rams High School ...",
 "why": ""
 },
 {
@@ -6089,6 +6113,18 @@
 "author": "",
 "lists": [],
 "snippet": "Back. James Madison vs. Pittsburgh. 12/26 2:00 PM. Key Plays. James Madison vs. Pittsburgh. ESPN \u2022 NCAA Football. Live. Live ...",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=VuHLyJpEY1E",
+"title": "Fenway Bowl - James Madison vs Pittsburgh - (Xbox Series X) [4K60FPS] - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=VuHLyJpEY1E",
+"t": 1796941683,
+"author": "",
+"lists": [],
+"snippet": "College Football 27 Gameplay: Fenway Bowl - James Madison vs Pittsburgh - (Xbox Series X) [4K60FPS]. @Mouthofthesouthable No likes 1 waiting.",
 "why": ""
 },
 {
@@ -12798,44 +12834,8 @@
 "lists": [],
 "snippet": "The Westfield freshman basketball team has an away non-conference game @ Chicopee (MA) on Monday, December 14 @ 4p.",
 "why": ""
-},
-{
-"id": "https://getthebreakdown.com/games/2026-12-09/375760/",
-"title": "James Madison vs North Carolina A&T Prediction, Dec 9 - GetTheBreakdown",
-"sub": "",
-"where": "getthebreakdown.com",
-"url": "https://getthebreakdown.com/games/2026-12-09/375760/",
-"t": 1796736847,
-"author": "",
-"lists": [],
-"snippet": "Home\u203aGames\u203aDec 9\u203aPreview. Preview \u00b7 Dec 9 \u00b7 7:00 PM ET \u00b7 On FloSports \u00b7 Greensboro, NC. James Madison vs North Carolina A&T prediction.",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/people/0DnVHHheA7kZkcnjp-nigel-pruitt/videos",
-"title": "Nigel Pruitt - FloWrestling",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/people/0DnVHHheA7kZkcnjp-nigel-pruitt/videos",
-"t": 1796736200,
-"author": "",
-"lists": [],
-"snippet": "... Summit vs Nigel Pruitt. 3:18. Dec 10, 2022. 220 lbs Round 2 (4 Team) - Luke Justice, Summit vs Nigel Pruitt, Christian Brothers. Teammates. Aaron ...",
-"why": ""
-},
-{
-"id": "t3_1yfo5ke",
-"title": "The Shakespeare Theatre of New Jersey presents Merry, Merry Mischief, the final ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfo5ke/the_shakespeare_theatre_of_new_jersey_presents/",
-"t": 1796736164,
-"author": "",
-"lists": [],
-"snippet": "(MADISON, NJ) -- The Shakespeare Theatre of New Jersey (STNJ) presents Merry, Merry Mischief, the final installment in the Theatre's popular ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 150
 }
