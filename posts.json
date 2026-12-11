@@ -1,5 +1,5 @@
 {
-"checked": 1796965206,
+"checked": 1796966106,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -5635,6 +5635,18 @@
 }
 ],
 "held": [
+{
+"id": "t3_1yhyc9t",
+"title": "This shit is ridiculous. When does it stop?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhyc9t/this_shit_is_ridiculous_when_does_it_stop/",
+"t": 1796966063,
+"author": "",
+"lists": [],
+"snippet": "39 votes, 35 comments. Got 5 pieces of junk mail trying to scam us on mortgage BS just today. How long until this ends?",
+"why": ""
+},
 {
 "id": "t3_1yi140z",
 "title": "Homeless people infront of the Old Bergen church",
@@ -12822,20 +12834,8 @@
 "lists": [],
 "snippet": "The Madison varsity basketball team has an away non-conference game @ Neodesha (KS) on Thursday, December 10.",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/ma/basketball/game/chicopee-vs-westfield/freshman/12-14-2026/?c=f90aabf5-1a29-4d9f-b823-8eaeeb464051",
-"title": "Westfield vs Chicopee | Basketball | 12/14/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ma/basketball/game/chicopee-vs-westfield/freshman/12-14-2026/?c=f90aabf5-1a29-4d9f-b823-8eaeeb464051",
-"t": 1796737411,
-"author": "",
-"lists": [],
-"snippet": "The Westfield freshman basketball team has an away non-conference game @ Chicopee (MA) on Monday, December 14 @ 4p.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 150
+"checked_today": 149
 }
