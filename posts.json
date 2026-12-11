@@ -1,5 +1,5 @@
 {
-"checked": 1796962503,
+"checked": 1796963400,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1416,11 +1416,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydp1at",
-"t": 1796507269,
-"topics": []
-},
 {
 "id": "t3_1ydl10o",
 "t": 1796507269,
@@ -5632,9 +5627,26 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yi140z",
+"t": 1796963352,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yi140z",
+"title": "Homeless people infront of the Old Bergen church",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yi140z/homeless_people_infront_of_the_old_bergen_church/",
+"t": 1796963352,
+"author": "",
+"lists": [],
+"snippet": "Have any of you interacted with them? I'm aware of two old women there who are very paranoid but one of them sometimes begs for money. The area\u2026",
+"why": ""
+},
 {
 "id": "t3_1yi1ij1",
 "title": "How long did you \u201cfinancially cleanse\u201d before going to a lender?",
@@ -12822,20 +12834,8 @@
 "lists": [],
 "snippet": "(MADISON, NJ) -- The Shakespeare Theatre of New Jersey (STNJ) presents Merry, Merry Mischief, the final installment in the Theatre's popular ...",
 "why": ""
-},
-{
-"id": "t3_1yfsm3i",
-"title": "Inheritance scam",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfsm3i/inheritance_scam/",
-"t": 1796736164,
-"author": "",
-"lists": [],
-"snippet": "Has anyone else gotten one of these letters? I received it yesterday in Jersey City. It was addressed to a location that I've not been at for over ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 149
 }
