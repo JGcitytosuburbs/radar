@@ -1,5 +1,5 @@
 {
-"checked": 1796948959,
+"checked": 1796949860,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1398,7 +1398,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 31
+"count": 30
 },
 {
 "key": "schools",
@@ -1430,23 +1430,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-saturday-and-sunday-dec-5-6.html",
-"t": 1796496402,
-"topics": []
-},
-{
-"id": "t3_1ydntsb",
-"t": 1796507258,
-"topics": []
-},
-{
-"id": "t3_1ydpfg1",
-"t": 1796507258,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1ydqdpb",
 "t": 1796507258,
@@ -5646,9 +5629,72 @@
 "id": "https://www.maxpreps.com/ca/soccer/match/el-segundo-vs-montclair/jv/12-12-2026/?c=2520f46f-dc35-4df4-a5e4-88632a804b7b",
 "t": 1796897362,
 "topics": []
+},
+{
+"id": "t3_1yhwdir",
+"t": 1796949807,
+"topics": []
+},
+{
+"id": "t3_1yhwqqp",
+"t": 1796949807,
+"topics": []
+},
+{
+"id": "t3_1yhqph0",
+"t": 1796949807,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhxawj",
+"title": "Louisiana : TN Please help: Need to have address & state redacted for real estate notary",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yhxawj/louisiana_tn_please_help_need_to_have_address/",
+"t": 1796949820,
+"author": "",
+"lists": [],
+"snippet": "My mom divorced my dad 1.5 years ago and now she is about to receive the last portion of her settlement from the sale of one of his properties.",
+"why": ""
+},
+{
+"id": "t3_1yhwdir",
+"title": "A rare illness stole NJ family's strength. Not their determination.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhwdir/a_rare_illness_stole_nj_familys_strength_not/",
+"t": 1796949807,
+"author": "",
+"lists": [],
+"snippet": "524K subscribers in the newjersey community. News, discussion, and current events for the state of New Jersey.",
+"why": ""
+},
+{
+"id": "t3_1yhwqqp",
+"title": "It was hard to find things to do in AC...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhwqqp/it_was_hard_to_find_things_to_do_in_ac/",
+"t": 1796949807,
+"author": "",
+"lists": [],
+"snippet": "so I made a comprehensive guide to all things going on in Atlantic City. AC Now The goal here is - clarity - getting people to do things they\u2026",
+"why": ""
+},
+{
+"id": "t3_1yhqph0",
+"title": "Hire Me!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yhqph0/hire_me/",
+"t": 1796949807,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for my next full-time opportunity and I'm willing to pay a $100 \u201cfinder's fee\u201d to anyone who connects me with the right job that actually ...",
+"why": ""
+},
 {
 "id": "t3_1yhwaaj",
 "title": "Lowball offer on a house with obvious issues?",
@@ -12800,56 +12846,8 @@
 "lists": [],
 "snippet": "The listing, which is several hundred thousand below what other homes are going for, says \"This home will be sold As IS and Where IS. Most likely\u2026",
 "why": ""
-},
-{
-"id": "t3_1yflnta",
-"title": "Smoke Detectors Keep Activating When Using High-Power Appliances in New Construction Home",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yflnta/smoke_detectors_keep_activating_when_using/",
-"t": 1796716313,
-"author": "",
-"lists": [],
-"snippet": "Our newly constructed home, built in 2026, came equipped with hardwired smoke detectors. Since installing a bidet, I've noticed that whenever I ...",
-"why": ""
-},
-{
-"id": "t3_1yfl7b3",
-"title": "Wife and I finally did it. $515k. 5% down. 6.9%. Rhode Island.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yfl7b3/wife_and_i_finally_did_it_515k_5_down_69_rhode/",
-"t": 1796716313,
-"author": "",
-"lists": [],
-"snippet": "I've been on this sub for years and finally get to post. My wife and I signed today and got the keys. Took our dogs over and they loved having ...",
-"why": ""
-},
-{
-"id": "https://x.com/AlfredEzman/status/2130103567923196267",
-"title": "Alfred Ezman on X: \"ICYMI: Fenway Park and Yankee Stadium will host college football bowl ...",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/AlfredEzman/status/2130103567923196267",
-"t": 1796714829,
-"author": "",
-"lists": [],
-"snippet": "ICYMI: Fenway Park and Yankee Stadium will host college football bowl games on Dec. 26 Fenway Bowl: James Madison vs Pitt - 2 p.m. ET ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hltc754f424d3",
-"title": "Varsity Girls Basketball Chatham High School vs. Halifax County High School Game Recap",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hltc754f424d3",
-"t": 1796714765,
-"author": "",
-"lists": [],
-"snippet": "Chatham vs. Halifax County. GAME RECAP. Varsity Girls Basketball. Dec 7, 2026 | 4:00 PM PST | South Boston, VA. Explore More. Comets Basketball ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 172
 }
