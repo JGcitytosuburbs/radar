@@ -1,5 +1,5 @@
 {
-"checked": 1796983267,
+"checked": 1796984163,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1444,16 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydxg7e",
-"t": 1796523057,
-"topics": []
-},
-{
-"id": "t3_1ydxgcm",
-"t": 1796523057,
-"topics": []
-},
 {
 "id": "t3_1ydxebh",
 "t": 1796523057,
@@ -5667,9 +5657,43 @@
 "id": "t3_1yheect",
 "t": 1796981414,
 "topics": []
+},
+{
+"id": "t3_1yi1aag",
+"t": 1796984152,
+"topics": []
+},
+{
+"id": "t3_1yi3xxr",
+"t": 1796984152,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yi1aag",
+"title": "Washer fluid for winter",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yi1aag/washer_fluid_for_winter/",
+"t": 1796984152,
+"author": "",
+"lists": [],
+"snippet": "Just want some advice on what type of washer fluid should I get for the winter , is it the de-icer or just the -20 degrees.",
+"why": ""
+},
+{
+"id": "t3_1yi3xxr",
+"title": "Queer community in Morristown?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yi3xxr/queer_community_in_morristown/",
+"t": 1796984152,
+"author": "",
+"lists": [],
+"snippet": "I grew up in a NY suburb and have spent a not insignificant amount of time visiting NJ so I wouldn't say there will be a culture shock. But I am also ...",
+"why": ""
+},
 {
 "id": "t3_1yg1iey",
 "title": "How do I go about buying a foreclosed home? How is the process different? Who is actually ...",
@@ -12845,32 +12869,8 @@
 "lists": [],
 "snippet": "I'm getting married in October 2028 and I am STRUGGLING to find venues that fit my vibe. I'm looking for dark, moody lighting, kind of\u2026",
 "why": ""
-},
-{
-"id": "t3_1yg23oc",
-"title": "Woman running down the Parkway North this morning",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg23oc/woman_running_down_the_parkway_north_this_morning/",
-"t": 1796754225,
-"author": "",
-"lists": [],
-"snippet": "It happened in heavy traffic around 8:30 near exit 145 this morning. All of a sudden, a woman was jogging in the opposite direction in between ...",
-"why": ""
-},
-{
-"id": "t3_1yfnz7m",
-"title": "Housing inventory finally back to pre-pandemic levels",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yfnz7m/housing_inventory_finally_back_to_prepandemic/",
-"t": 1796753338,
-"author": "",
-"lists": [],
-"snippet": "37 votes, 10 comments. Today the fred finally announced housing inventory (active list count) numbers for the month of November (1161659) it was\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 147
 }
