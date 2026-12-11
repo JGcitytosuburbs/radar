@@ -1,5 +1,5 @@
 {
-"checked": 1796980160,
+"checked": 1796980552,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1444,11 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydqkbh",
-"t": 1796512782,
-"topics": []
-},
 {
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam014c2f4664",
 "t": 1796493713,
@@ -5663,6 +5658,11 @@
 "id": "t3_1yhwulk",
 "t": 1796979600,
 "topics": []
+},
+{
+"id": "https://www.maxpreps.com/news/ikBUWkRKe0uoZh4oAx6cyw/soccer-recap-montclair-plays-to-a-tie--how-to-watch.htm",
+"t": 1796970940,
+"topics": []
 }
 ],
 "held": [
@@ -5736,6 +5736,18 @@
 "author": "",
 "lists": [],
 "snippet": "I moved into a June Homes room in East Harlem on December 10 for a stay until January 9. I paid for a furnished room and expected a desk and\u2026",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/news/ikBUWkRKe0uoZh4oAx6cyw/soccer-recap-montclair-plays-to-a-tie--how-to-watch.htm",
+"title": "Soccer Recap: Montclair Plays to a Tie + How To Watch - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/news/ikBUWkRKe0uoZh4oAx6cyw/soccer-recap-montclair-plays-to-a-tie--how-to-watch.htm",
+"t": 1796970940,
+"author": "",
+"lists": [],
+"snippet": "MaxPreps News - Soccer Recap: Montclair vs. Etiwanda.",
 "why": ""
 },
 {
@@ -5892,6 +5904,18 @@
 "author": "",
 "lists": [],
 "snippet": "this is the cta in chicago... but why not the light rail? logistically how can we make this happen for next year? who do we need to convince that\u2026",
+"why": ""
+},
+{
+"id": "https://sports.deseret.com/high-school/girls-basketball/game/2026-12-10/north-summit-girls-basketball-vs-layton-christian-girls-basketball/280908",
+"title": "North Summit vs. Layton Christian - Girls Basketball Game - Deseret News",
+"sub": "",
+"where": "sports.deseret.com",
+"url": "https://sports.deseret.com/high-school/girls-basketball/game/2026-12-10/north-summit-girls-basketball-vs-layton-christian-girls-basketball/280908",
+"t": 1796966937,
+"author": "",
+"lists": [],
+"snippet": "Scores and updates from the North Summit vs. Layton Christian Girls Basketball game in Utah.",
 "why": ""
 },
 {
@@ -12841,32 +12865,8 @@
 "lists": [],
 "snippet": "Hey everyone! I'm a photographer and content creator based around NYC. Photography has become a huge part of my life, and I recently decided to ...",
 "why": ""
-},
-{
-"id": "t3_1yg0cd2",
-"title": "Street Cleaning Time?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg0cd2/street_cleaning_time/",
-"t": 1796749710,
-"author": "",
-"lists": [],
-"snippet": "Just moved to Jersey City and plan to park on the street and move the car during street cleaning as I WFH. Does street cleaning come at the exact\u2026",
-"why": ""
-},
-{
-"id": "t3_1yfz5wk",
-"title": "What reason West Hamilton closed in Hamilton Park",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfz5wk/what_reason_west_hamilton_closed_in_hamilton_park/",
-"t": 1796749710,
-"author": "",
-"lists": [],
-"snippet": "Why is this phrased like a google search.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 142
 }
