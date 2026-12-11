@@ -1,5 +1,5 @@
 {
-"checked": 1797023114,
+"checked": 1797024016,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1530,41 +1530,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydt2zk",
-"t": 1796579905,
-"topics": []
-},
-{
-"id": "t3_1yed3lp",
-"t": 1796579912,
-"topics": []
-},
-{
-"id": "t3_1yecl21",
-"t": 1796579912,
-"topics": []
-},
-{
-"id": "t3_1yeccj5",
-"t": 1796579916,
-"topics": []
-},
-{
-"id": "t3_1yedg4l",
-"t": 1796579916,
-"topics": []
-},
-{
-"id": "t3_1yed6qr",
-"t": 1796579916,
-"topics": []
-},
-{
-"id": "t3_1yefwrf",
-"t": 1796580806,
-"topics": []
-},
 {
 "id": "t3_1yefoh1",
 "t": 1796581896,
@@ -5750,9 +5715,128 @@
 "id": "t3_1yik6lu",
 "t": 1797021268,
 "topics": []
+},
+{
+"id": "t3_1yimdhg",
+"t": 1797023964,
+"topics": []
+},
+{
+"id": "t3_1yik9x3",
+"t": 1797023964,
+"topics": []
+},
+{
+"id": "t3_1yi2f9y",
+"t": 1797023964,
+"topics": []
+},
+{
+"id": "t3_1yilqs6",
+"t": 1797023968,
+"topics": []
+},
+{
+"id": "t3_1yilopx",
+"t": 1797023968,
+"topics": []
+},
+{
+"id": "t3_1yii5qm",
+"t": 1797023975,
+"topics": []
+},
+{
+"id": "t3_1yilfre",
+"t": 1797023975,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yii5qm",
+"title": "r/NYCapartments on Reddit: 1br in South Slope, BK | Fenced in Backyard for Dogs",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yii5qm/1br_in_south_slope_bk_fenced_in_backyard_for_dogs/",
+"t": 1797023975,
+"author": "",
+"lists": [],
+"snippet": "Great opportunity for a lease takeover in South Slope Brooklyn on 19th st between 4th and 5th ave. We have been in this apartment since 2018 and ...",
+"why": ""
+},
+{
+"id": "t3_1yilfre",
+"title": "Median rents in Manhattan, Brooklyn soar to eye-popping numbers during Mamdani's 1st ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yilfre/median_rents_in_manhattan_brooklyn_soar_to/",
+"t": 1797023975,
+"author": "",
+"lists": [],
+"snippet": "The mayor can only freeze the rent for rent-stabilized units, which account for about ~1M homes in NYC. Even before Mamdani, RS units tended to ...",
+"why": ""
+},
+{
+"id": "t3_1yilqs6",
+"title": "ICE IN HOBOKEN GOING DOWN WILLOW TOWARDS JC",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yilqs6/ice_in_hoboken_going_down_willow_towards_jc/",
+"t": 1797023968,
+"author": "",
+"lists": [],
+"snippet": "can you not repost this more than a day later?? causes undue panic.",
+"why": ""
+},
+{
+"id": "t3_1yilopx",
+"title": "NYC sues HRH owner Moshe over alleged scheme to push patients to Secaucus",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yilopx/nyc_sues_hrh_owner_moshe_over_alleged_scheme_to/",
+"t": 1797023968,
+"author": "",
+"lists": [],
+"snippet": "The City of New York has taken legal action alleging that a cohort of personal injury doctors has been pushing patients to Hudson Regional ...",
+"why": ""
+},
+{
+"id": "t3_1yimdhg",
+"title": "Elm Street, Newark Air B and B",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yimdhg/elm_street_newark_air_b_and_b/",
+"t": 1797023964,
+"author": "",
+"lists": [],
+"snippet": "Hey there! My brother and I were planning a trip to NYC and we're planning to stay in Newark, NJ. The place is in the 0 block of Elm Street and ...",
+"why": ""
+},
+{
+"id": "t3_1yik9x3",
+"title": "New Jersey's Randolph Police, PBA Raise Funds for Officer Sameep Khadka's Family ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yik9x3/new_jerseys_randolph_police_pba_raise_funds_for/",
+"t": 1797023964,
+"author": "",
+"lists": [],
+"snippet": "RANDOLPH, N.J.\u2014 A fundraiser established by the police union representing Randolph Township police officers is seeking $24000 to support the ...",
+"why": ""
+},
+{
+"id": "t3_1yi2f9y",
+"title": "Missing Person",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi2f9y/missing_person/",
+"t": 1797023964,
+"author": "",
+"lists": [],
+"snippet": "Edsel Brown has been missing since April. Please let us know If you have any information regarding his whereabouts. He is currently missing and\u2026",
+"why": ""
+},
 {
 "id": "t3_1yii9g3",
 "title": "People need to stop calling houses \"homes\"",
@@ -11278,11 +11362,11 @@
 "title": "How has the rental market caused you to compromise to something you normally wouldn't. I'll go first",
 "sub": "NYCapartments",
 "where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygwx49/how_has_the_rental_market_caused_you_to/",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ygwx49/how_has_the_rental_market_caused_you_to/video/",
 "t": 1796843277,
 "author": "",
 "lists": [],
-"snippet": "I learn from the neighbors, that the former tenant died in the apartment (from health reasons). This is a bad example because i ultimately didn't pick ...",
+"snippet": "15 votes, 31 comments. This was about a year ago, in bay ridge. Old school homey place, a lot of square ft, seemed like an absolute steal.",
 "why": ""
 },
 {
@@ -12868,92 +12952,8 @@
 "lists": [],
 "snippet": "Anywhere in SJ where I could get some pals together to play some poker, smoke cigars, and have a drink? Any recommendations?",
 "why": ""
-},
-{
-"id": "t3_1ygdr7h",
-"title": "Independent Owned NJ vets",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygdr7h/independent_owned_nj_vets/",
-"t": 1796781961,
-"author": "",
-"lists": [],
-"snippet": "14 votes, 16 comments. Looking for good independent owned vet recs in NJ. Preferably central. I'm looking for primary care, as well as emergency ...",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/no-5-hobokenweehawkensecaucus-defeats-westfield-girls-ice-hockey-recap.html",
-"title": "No. 5 Hoboken/Weehawken/Secaucus defeats Westfield - Girls ice hockey recap - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/no-5-hobokenweehawkensecaucus-defeats-westfield-girls-ice-hockey-recap.html",
-"t": 1796781493,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 08, 2026, 7:58 p.m.. Girls Hockey: Annis Cup Final- Morristown vs Hoboken-Weehawken-Secaucus , Feb Wren Napolitani (92) of ...",
-"why": ""
-},
-{
-"id": "t3_1ygc1at",
-"title": "First time looking for an apartment, need to move in a few months",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygc1at/first_time_looking_for_an_apartment_need_to_move/",
-"t": 1796781071,
-"author": "",
-"lists": [],
-"snippet": "Edit: Looking to rent btw! Hi all, my family's living situation has changed recently and my mom and some family are moving to Florida, they're in ...",
-"why": ""
-},
-{
-"id": "t3_1yg9naq",
-"title": "Looking for Room under $2300 starting January 18th",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg9naq/looking_for_room_under_2300_starting_january_18th/",
-"t": 1796781071,
-"author": "",
-"lists": [],
-"snippet": "Hello! My name is Eric, Chinese-american raised in the Dominican Republic. Moving to NYC for work (finance). I enjoy cooking, cheap-eats\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygacwm",
-"title": "NEED TO SUBLET SOMEONE'S ROOM",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygacwm/need_to_sublet_someones_room/",
-"t": 1796781071,
-"author": "",
-"lists": [],
-"snippet": "hi, 25 female looking for sublet near nyu nursing. kips bay, murray hill, stuytown !!",
-"why": ""
-},
-{
-"id": "t3_1ygc2o1",
-"title": "Looking for Roommates or spot in a apartment",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygc2o1/looking_for_roommates_or_spot_in_a_apartment/",
-"t": 1796781071,
-"author": "",
-"lists": [],
-"snippet": "I am looking for 2/3 roommates to lease a 2b2b or 3b/2b in midtown or ues. Let me know if you are interested . If you have a spot in your ...",
-"why": ""
-},
-{
-"id": "t3_1ygbxvr",
-"title": "24M seeking advice. Buying house in East Texas.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygbxvr/24m_seeking_advice_buying_house_in_east_texas/",
-"t": 1796781069,
-"author": "",
-"lists": [],
-"snippet": "Hello everyone! I'm a 24M (single) currently making around $75K a year in Southeast Texas, with a credit score of approximately 780.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 140
+"checked_today": 147
 }
