@@ -1,5 +1,5 @@
 {
-"checked": 1796978748,
+"checked": 1796979646,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1444,21 +1444,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ydti4f",
-"t": 1796512777,
-"topics": []
-},
-{
-"id": "t3_1ydtybp",
-"t": 1796512777,
-"topics": []
-},
-{
-"id": "t3_1ydtz50",
-"t": 1796512782,
-"topics": []
-},
 {
 "id": "t3_1ydqkbh",
 "t": 1796512782,
@@ -5663,9 +5648,60 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yhwfh6",
+"t": 1796979600,
+"topics": []
+},
+{
+"id": "t3_1yi3nxi",
+"t": 1796979600,
+"topics": []
+},
+{
+"id": "t3_1yhwulk",
+"t": 1796979600,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yhwfh6",
+"title": "NYC Brand 10,000 Coffee Opening in Jersey City | Jersey Digs",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhwfh6/nyc_brand_10000_coffee_opening_in_jersey_city/",
+"t": 1796979600,
+"author": "",
+"lists": [],
+"snippet": "The Jersey City waterfront will be gaining a new high-end coffee shop serving Australian-style drinks at their first Garden State location.",
+"why": ""
+},
+{
+"id": "t3_1yi3nxi",
+"title": "shut the fuck up about solomon",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yi3nxi/shut_the_fuck_up_about_solomon/",
+"t": 1796979600,
+"author": "",
+"lists": [],
+"snippet": "when the city council blatantly blows a million dollars and tells the public to eat farts and pound sand, NO mayor could make line go up.",
+"why": ""
+},
+{
+"id": "t3_1yhwulk",
+"title": "Charity Search",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yhwulk/charity_search/",
+"t": 1796979600,
+"author": "",
+"lists": [],
+"snippet": "I'm looking to make an end of the year donation to a jersey city based charity. Personally, I would like to donate to an org that specializes in\u2026",
+"why": ""
+},
 {
 "id": "t3_1yhro83",
 "title": "NACA - delayed closing",
@@ -12829,44 +12865,8 @@
 "lists": [],
 "snippet": "Why is this phrased like a google search.",
 "why": ""
-},
-{
-"id": "t3_1yfy7hw",
-"title": "who do we call / email to fix the Hoboken Terminal clocks?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yfy7hw/who_do_we_call_email_to_fix_the_hoboken_terminal/",
-"t": 1796749707,
-"author": "",
-"lists": [],
-"snippet": "The clock on the Lackawanna sign tower now literally runs fast for some reason, like the minute hand is at second hand speed.",
-"why": ""
-},
-{
-"id": "https://www.sports-reference.com/cfb/boxscores/2026-12-26-pittsburgh.html",
-"title": "James Madison vs Pitt Preview, December 26, 2026 | College Football at Sports-Reference.com",
-"sub": "",
-"where": "sports-reference.com",
-"url": "https://www.sports-reference.com/cfb/boxscores/2026-12-26-pittsburgh.html",
-"t": 1796748631,
-"author": "",
-"lists": [],
-"snippet": "Fenway Bowl - James Madison vs Pitt Preview, December 26, 2026.",
-"why": ""
-},
-{
-"id": "t3_1yg0ntg",
-"title": "How do I get my landlord to fumigate the building and also fix the cold in winter?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg0ntg/how_do_i_get_my_landlord_to_fumigate_the_building/",
-"t": 1796747006,
-"author": "",
-"lists": [],
-"snippet": "Been living here my entire life. For at least the last ten years, if not longer, it's been freezing in winter. Last year I had to wear a coat to ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 138
+"checked_today": 141
 }
