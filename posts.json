@@ -1,5 +1,5 @@
 {
-"checked": 1796984163,
+"checked": 1796985073,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1440,25 +1440,10 @@
 },
 {
 "key": "selling",
-"count": 2
+"count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1ydxebh",
-"t": 1796523057,
-"topics": []
-},
-{
-"id": "t3_1ydxwxh",
-"t": 1796523057,
-"topics": []
-},
-{
-"id": "t3_1ydtd11",
-"t": 1796523061,
-"topics": []
-},
 {
 "id": "t3_1ydvjnd",
 "t": 1796523061,
@@ -5667,9 +5652,62 @@
 "id": "t3_1yi3xxr",
 "t": 1796984152,
 "topics": []
+},
+{
+"id": "t3_1yi6h6t",
+"t": 1796985019,
+"topics": [
+"selling"
+]
+},
+{
+"id": "t3_1yi79cr",
+"t": 1796985019,
+"topics": []
+},
+{
+"id": "t3_1yi2ckm",
+"t": 1796985030,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yi2ckm",
+"title": "STUDIO FOR RENT SUBLET \u2013 LINCOLN CENTER / UWS (West 63rd St)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yi2ckm/studio_for_rent_sublet_lincoln_center_uws_west/",
+"t": 1796985030,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to take over / sublet my private studio on West 63rd Street, right next to Lincoln Center and minutes from Central Park. RENT\u2026",
+"why": ""
+},
+{
+"id": "t3_1yi6h6t",
+"title": "Long shot but does anyone know someone who is selling an Infiniti g20?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi6h6t/long_shot_but_does_anyone_know_someone_who_is/",
+"t": 1796985019,
+"author": "",
+"lists": [],
+"snippet": "What an odd specific vehicle to be shopping for. Not too many G20s left on the road. Why not a G35? It's a better car.",
+"why": ""
+},
+{
+"id": "t3_1yi79cr",
+"title": "Best spot to move to?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yi79cr/best_spot_to_move_to/",
+"t": 1796985019,
+"author": "",
+"lists": [],
+"snippet": "Hello, I'm a 25 year old college graduate who's planning on moving up north out of Florida and New Jersey seems like a great state to move to.",
+"why": ""
+},
 {
 "id": "t3_1yi1aag",
 "title": "Washer fluid for winter",
@@ -12833,44 +12871,8 @@
 "lists": [],
 "snippet": "Photos in comments! We're looking for a lease break on our apartment starting January 1, 2027. Some highlights on the space/building: - 1 bedroom ...",
 "why": ""
-},
-{
-"id": "t3_1yg36vl",
-"title": "Lodi driving test",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg36vl/lodi_driving_test/",
-"t": 1796754225,
-"author": "",
-"lists": [],
-"snippet": "Just drive the speed limit, do full three second stops and use your blinker for everything including parking and you should be fine. Edit: Oh and keep ...",
-"why": ""
-},
-{
-"id": "t3_1yg2oaa",
-"title": "Help me. DM me",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg2oaa/help_me_dm_me/",
-"t": 1796754225,
-"author": "",
-"lists": [],
-"snippet": "I need to find someone relatively near Keansburg to get fentanyl from bc I want to kill myself. As soon as possible thanks.",
-"why": ""
-},
-{
-"id": "t3_1yg3cko",
-"title": "NJ dark/moody wedding venue?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yg3cko/nj_darkmoody_wedding_venue/",
-"t": 1796754225,
-"author": "",
-"lists": [],
-"snippet": "I'm getting married in October 2028 and I am STRUGGLING to find venues that fit my vibe. I'm looking for dark, moody lighting, kind of\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 150
 }
