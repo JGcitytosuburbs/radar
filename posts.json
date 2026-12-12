@@ -1,8 +1,22 @@
 {
-"checked": 1797036561,
+"checked": 1797037461,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yiq0a0",
+"title": "Where to live near Whippany, New Jersey?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yiq0a0/where_to_live_near_whippany_new_jersey/",
+"t": 1797037411,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "My girlfriend (25F) got a job in Whippany, New Jersey and will be moving there this summer. She enjoys the outdoors, she is short, likes to run\u2026",
+"why": ""
+},
 {
 "id": "t3_1yilnb4",
 "title": "Apartment hunting in NJ \u2013 recommendations for towns and apartment buildings? ($3500 budget)",
@@ -1516,7 +1530,7 @@
 },
 {
 "key": "schools",
-"count": 30
+"count": 28
 },
 {
 "key": "commute",
@@ -1532,7 +1546,7 @@
 },
 {
 "key": "towns",
-"count": 5
+"count": 6
 },
 {
 "key": "selling",
@@ -1544,35 +1558,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yefypr",
-"t": 1796591827,
-"topics": []
-},
-{
-"id": "https://www.si.com/high-school/stats/girls-wrestling/games/6948892-montclair-vs-tba",
-"t": 1796585679,
-"topics": [
-"schools"
-]
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gambea24537c4",
-"t": 1796544984,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ye96e7",
-"t": 1796592216,
-"topics": []
-},
-{
-"id": "t3_1yekepq",
-"t": 1796592216,
-"topics": []
-},
 {
 "id": "t3_1yeisi9",
 "t": 1796592223,
@@ -5768,9 +5753,108 @@
 "id": "t3_1yifeny",
 "t": 1797036512,
 "topics": []
+},
+{
+"id": "t3_1yin1sl",
+"t": 1797037411,
+"topics": []
+},
+{
+"id": "t3_1yiq0a0",
+"t": 1797037411,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1yiqny3",
+"t": 1797037411,
+"topics": []
+},
+{
+"id": "t3_1yioukm",
+"t": 1797037421,
+"topics": []
+},
+{
+"id": "t3_1yiq1bd",
+"t": 1797037421,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yioukm",
+"title": "Room For Rent Lease Takeover sunset park $850",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yioukm/room_for_rent_lease_takeover_sunset_park_850/",
+"t": 1797037421,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for someone to take over my lease in January starting the 1st. The lease officially starts the 15th but you would be subletting from ...",
+"why": ""
+},
+{
+"id": "t3_1yiq1bd",
+"title": "ISO lease takeover- NYU masters student",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yiq1bd/iso_lease_takeover_nyu_masters_student/",
+"t": 1797037421,
+"author": "",
+"lists": [],
+"snippet": "Hi! If you are subleasing/breaking lease, please comment below. Grad flutist/Hospitality and Sales associate looking for a place to call home!",
+"why": ""
+},
+{
+"id": "t3_1yiq1wu",
+"title": "First Time Buyer Program",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiq1wu/first_time_buyer_program/",
+"t": 1797037419,
+"author": "",
+"lists": [],
+"snippet": "So I'm new to this and looking for advise. I'm currently renting but my fiance is pressuring me to hunt for a home. A local program (Hawaii), was\u2026",
+"why": ""
+},
+{
+"id": "t3_1yimwhk",
+"title": "When do neighbors start to introduce themselves?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yimwhk/when_do_neighbors_start_to_introduce_themselves/",
+"t": 1797037419,
+"author": "",
+"lists": [],
+"snippet": "Like, if my neighbor beside us is outside at the same time, I'm not going to be the first to say hello, however I'll gladly have a nice long ...",
+"why": ""
+},
+{
+"id": "t3_1yin1sl",
+"title": "Same NJ dispensary ounce is $120 in Camden and $190 in Woodbury today",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yin1sl/same_nj_dispensary_ounce_is_120_in_camden_and_190/",
+"t": 1797037411,
+"author": "",
+"lists": [],
+"snippet": "Built a free site to compare live NJ dispensary prices by driving distance: https://dankdetour.com Checked South Jersey today (before tax): Savvy\u2026",
+"why": ""
+},
+{
+"id": "t3_1yiqny3",
+"title": "Anybody have experience with momentum solar in Morris county?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yiqny3/anybody_have_experience_with_momentum_solar_in/",
+"t": 1797037411,
+"author": "",
+"lists": [],
+"snippet": "A sales rep from the company showed up yesterday trying to sell me on this. Says it's no cost, government program etc etc.",
+"why": ""
+},
 {
 "id": "t3_1yifeny",
 "title": "Spa Recommendations",
@@ -12898,80 +12982,8 @@
 "lists": [],
 "snippet": "James Madison vs North Carolina A&T Stats & Insights - Dec 9. Skip to main content. UP NEXT. All sports. NCAAB. 8:00 AM, Dec 09. UMass ...",
 "why": ""
-},
-{
-"id": "https://masshshockey.com/games/55557",
-"title": "Westfield vs Pittsfield 3-7, Mar 6, 1976 - Mass High School Hockey",
-"sub": "",
-"where": "masshshockey.com",
-"url": "https://masshshockey.com/games/55557",
-"t": 1796797130,
-"author": "",
-"lists": [],
-"snippet": "Boys high school hockey, 1975-76 season, at Eastern States Coliseum.",
-"why": ""
-},
-{
-"id": "t3_1ydxh3f",
-"title": "How to deal with the heat!!??",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ydxh3f/how_to_deal_with_the_heat/video/",
-"t": 1796794434,
-"author": "",
-"lists": [],
-"snippet": "63 votes, 113 comments. I can't take it! It's so bad. I'm dying. I can only crack my windows because I have a cat and I'm on a high floor.",
-"why": ""
-},
-{
-"id": "t3_1ygb6hv",
-"title": "Please be safe out there while riding \u2014 just came across a bad e-bike crash heading into Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ygb6hv/please_be_safe_out_there_while_riding_just_came/",
-"t": 1796794425,
-"author": "",
-"lists": [],
-"snippet": "Hope he's ok. I don't know how many times I almost killed these guys when I'm driving. I almost killed one the 14th viaduct by the Trader Joe's ...",
-"why": ""
-},
-{
-"id": "t3_1yge79o",
-"title": "Cork City Beer Event",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yge79o/cork_city_beer_event/",
-"t": 1796794425,
-"author": "",
-"lists": [],
-"snippet": "Isn't it their annual 12 beers of Christmas? What details do you need? You just show up and drink beer. DirectPossibility194.",
-"why": ""
-},
-{
-"id": "t3_1ygbelg",
-"title": "Five volunteers needed for cell phone test experiment in Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ygbelg/five_volunteers_needed_for_cell_phone_test/",
-"t": 1796794425,
-"author": "",
-"lists": [],
-"snippet": "This is probably one of the more unusual requests you'll see on here. I'm a longtime Hoboken resident experiencing persistent text messaging ...",
-"why": ""
-},
-{
-"id": "t3_1yggtaz",
-"title": "Geminid Meteor Shower Stargazing",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yggtaz/geminid_meteor_shower_stargazing/",
-"t": 1796794423,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! Really wanted to go check out the Geminid shower and heard that Wharton State Park in NJ is a great place for stargazing near the\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 139
+"checked_today": 144
 }
