@@ -1,5 +1,5 @@
 {
-"checked": 1797106836,
+"checked": 1797109841,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1615,26 +1615,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yf5v4e",
-"t": 1796662573,
-"topics": []
-},
-{
-"id": "t3_1yf6hvs",
-"t": 1796662576,
-"topics": []
-},
-{
-"id": "t3_1yf7upe",
-"t": 1796663477,
-"topics": []
-},
-{
-"id": "t3_1yf57dy",
-"t": 1796663477,
-"topics": []
-},
 {
 "id": "t3_1yf5gcn",
 "t": 1796663477,
@@ -5828,9 +5808,77 @@
 "id": "t3_1yjawbo",
 "t": 1797106785,
 "topics": []
+},
+{
+"id": "t3_1yjd69q",
+"t": 1797109791,
+"topics": []
+},
+{
+"id": "t3_1yjbuww",
+"t": 1797109793,
+"topics": []
+},
+{
+"id": "t3_1yjc3em",
+"t": 1797109793,
+"topics": []
+},
+{
+"id": "t3_1yjbehv",
+"t": 1797109799,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yjbehv",
+"title": "Finally did it! South Orange County, CA; $1.5M, 5.85%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjbehv/finally_did_it_south_orange_county_ca_15m_585/",
+"t": 1797109799,
+"author": "",
+"lists": [],
+"snippet": "81 votes, 21 comments. \"Hey babe, lets collect our keys, but we HAVE TO get a Christmas Tree up too!\" 5.85% with a 3/2/1 buydown. 2.85% / 3.85%\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjbuww",
+"title": "Joe and the Juice",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yjbuww/joe_and_the_juice/",
+"t": 1797109793,
+"author": "",
+"lists": [],
+"snippet": "I need to know what the hold up is here. It looks like a finished restaurant inside. Obviously some permit issues but it will be good to have ...",
+"why": ""
+},
+{
+"id": "t3_1yjc3em",
+"title": "Where do I go? I am a disabled woman trying to flee DV.",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yjc3em/where_do_i_go_i_am_a_disabled_woman_trying_to/",
+"t": 1797109793,
+"author": "",
+"lists": [],
+"snippet": "I was moved here 6 months ago, I have nothing and no one but him. I can't take anymore I'm disabled with a service animal. He controls everything\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjd69q",
+"title": "To the folks trying to fit 65\" ONN TV into a compact cat at the Walmart parking lot",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjd69q/to_the_folks_trying_to_fit_65_onn_tv_into_a/",
+"t": 1797109791,
+"author": "",
+"lists": [],
+"snippet": "18 votes, 11 comments. I hope your ambitions for 2027 are just as grand. *car.",
+"why": ""
+},
 {
 "id": "t3_1yjbwz1",
 "title": "$0 government money, 30% of tolls to social programs, about $3 billion a year back to the economy",
@@ -12982,56 +13030,8 @@
 "lists": [],
 "snippet": "my dog is reactive and we've been working online with a trainer and following the woofz program for 3 months. our trainer has now given us the ...",
 "why": ""
-},
-{
-"id": "t3_1yh1sep",
-"title": "10th and Willow",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yh1sep/10th_and_willow/",
-"t": 1796855011,
-"author": "",
-"lists": [],
-"snippet": "Is there any update on the water main break I can't seem to find anything nervous for the commute home.",
-"why": ""
-},
-{
-"id": "t3_1ygyny2",
-"title": "Looking for my twin - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ygyny2/looking_for_my_twin/",
-"t": 1796855011,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for my soulmate. I'm from Mexico. We seem to be the same age.",
-"why": ""
-},
-{
-"id": "t3_1yh15tb",
-"title": "What are some of your favorite songs about New Jersey?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh15tb/what_are_some_of_your_favorite_songs_about_new/",
-"t": 1796855009,
-"author": "",
-"lists": [],
-"snippet": "New Jersey Falls Into the Ocean - Senses Fail. Night Falls on Hoboken - Yo La Tengo. The Legend of the Jersey Devil - Loop After Dark.",
-"why": ""
-},
-{
-"id": "t3_1yh0zo1",
-"title": "Date night specials recommendations?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh0zo1/date_night_specials_recommendations/",
-"t": 1796855009,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have any recommendations for date night for this Friday. We want to eat a good steak since it's been awhile.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 139
+"checked_today": 136
 }
