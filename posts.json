@@ -1,5 +1,5 @@
 {
-"checked": 1797092504,
+"checked": 1797093402,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1566,7 +1566,7 @@
 },
 {
 "key": "family",
-"count": 13
+"count": 14
 },
 {
 "key": "coop",
@@ -1586,21 +1586,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yerueq",
-"t": 1796651320,
-"topics": []
-},
-{
-"id": "t3_1yeucv3",
-"t": 1796651320,
-"topics": []
-},
-{
-"id": "t3_1yetmrr",
-"t": 1796651320,
-"topics": []
-},
 {
 "id": "t3_1yer4bj",
 "t": 1796651320,
@@ -5798,9 +5783,74 @@
 "id": "https://www.maxpreps.com/nj/ice-hockey/game/madison-vs-summit/12-18-2026/?c=d73b84e1-c5e2-4679-8f14-1396d9f446b0",
 "t": 1797066686,
 "topics": []
+},
+{
+"id": "t3_1yj435m",
+"t": 1797093357,
+"topics": []
+},
+{
+"id": "t3_1yj60fa",
+"t": 1797093357,
+"topics": [
+"family"
+]
+},
+{
+"id": "https://www.facebook.com/alenakornievich/videos/james-madison-vs-new-utrecht-danial-126-lbs-every-match-is-another-opportunity-t/1609866467612405/",
+"t": 1797091960,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yj6evt",
+"title": "I did it! Seville, Spain 305k\u20ac 1,84%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yj6evt/i_did_it_seville_spain_305k_184/",
+"t": 1797093361,
+"author": "",
+"lists": [],
+"snippet": "Congrats! 1.84% is an amazing rate these days \u2013 is that fixed for the whole term or variable with Euribor? Enjoy those big windows, ...",
+"why": ""
+},
+{
+"id": "t3_1yj435m",
+"title": "Quality Items for Sale (Razer Monitors, Secretlab Magnus Arms, Nespresso and Air Fryer)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yj435m/quality_items_for_sale_razer_monitors_secretlab/",
+"t": 1797093357,
+"author": "",
+"lists": [],
+"snippet": "Hi! Just moved to JC and need to clear out a few items that are no longer needed for my living situation. Prices listed are fair, please, ...",
+"why": ""
+},
+{
+"id": "t3_1yj60fa",
+"title": "Fluoride water",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yj60fa/fluoride_water/",
+"t": 1797093357,
+"author": "",
+"lists": [],
+"snippet": "Our pediatrician said we needed to get fluoride water and fluoride toothpaste for our toddler because the fluoride in our tap water is not\u2026",
+"why": ""
+},
+{
+"id": "https://www.facebook.com/alenakornievich/videos/james-madison-vs-new-utrecht-danial-126-lbs-every-match-is-another-opportunity-t/1609866467612405/",
+"title": "James Madison vs New Utrecht Wrestling Dual in Brooklyn, NY | Alena Kornievich",
+"sub": "",
+"where": "facebook.com",
+"url": "https://www.facebook.com/alenakornievich/videos/james-madison-vs-new-utrecht-danial-126-lbs-every-match-is-another-opportunity-t/1609866467612405/",
+"t": 1797091960,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. New Utrecht \u200d\u2642\ufe0f Danial | 126 lbs Every match is another opportunity to grow, improve, and prove yourself.",
+"why": ""
+},
 {
 "id": "t3_1yj2j5j",
 "title": "What's your Jersey City grocery store tier list?",
@@ -12952,56 +13002,8 @@
 "lists": [],
 "snippet": "Hi all, As the title says, I hope / plan to buy a house with my girlfriend in 4-5 years. I am wondering if we should be putting out money in a ...",
 "why": ""
-},
-{
-"id": "t3_1ygwhmv",
-"title": "Switching Lenders after being in contract. I'm so stressed.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygwhmv/switching_lenders_after_being_in_contract_im_so/",
-"t": 1796844176,
-"author": "",
-"lists": [],
-"snippet": "My current lender has already issued a mortgage commitment, and I'm at 7.25%. We're still waiting on title clearance and the survey, ...",
-"why": ""
-},
-{
-"id": "t3_1ygvqq9",
-"title": "Got the keys Budapest, Hungary 175k, fix 2,9%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvqq9/got_the_keys_budapest_hungary_175k_fix_29/",
-"t": 1796844176,
-"author": "",
-"lists": [],
-"snippet": "160 votes, 37 comments. It was expensive, but at least its in my favorite VI. district! Very central but very quiet street, in a beautiful ...",
-"why": ""
-},
-{
-"id": "t3_1ygxlvc",
-"title": "People tend to go to NYC less the older they are",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygxlvc/people_tend_to_go_to_nyc_less_the_older_they_are/",
-"t": 1796844172,
-"author": "",
-"lists": [],
-"snippet": "This is something I'm noticing. I did high school and college in JC, I'd be in NY all the time. But now in my 30s, I'm in NY but not as often til\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygwx49",
-"title": "How has the rental market caused you to compromise to something you normally wouldn't. I'll go first",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygwx49/how_has_the_rental_market_caused_you_to/video/",
-"t": 1796843277,
-"author": "",
-"lists": [],
-"snippet": "15 votes, 31 comments. This was about a year ago, in bay ridge. Old school homey place, a lot of square ft, seemed like an absolute steal.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 132
+"checked_today": 129
 }
