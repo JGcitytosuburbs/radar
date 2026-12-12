@@ -1,5 +1,5 @@
 {
-"checked": 1797052805,
+"checked": 1797053710,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1548,7 +1548,7 @@
 },
 {
 "key": "commute",
-"count": 18
+"count": 17
 },
 {
 "key": "family",
@@ -1572,13 +1572,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yener4",
-"t": 1796603554,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1yeo3ge",
 "t": 1796603554,
@@ -5788,9 +5781,26 @@
 "id": "t3_1yifp5s",
 "t": 1797033252,
 "topics": []
+},
+{
+"id": "t3_1yiv2se",
+"t": 1797053661,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yiv2se",
+"title": "Bayonne vs. Jersey City for a young single professional \u2013 Bay 151 or 3 Acres?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yiv2se/bayonne_vs_jersey_city_for_a_young_single/",
+"t": 1797053661,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm a young female working professional considering moving into a 2-bed/2-bath apartment with a roommate. I'm currently deciding\u2026",
+"why": ""
+},
 {
 "id": "t3_1yir0r5",
 "title": "Who would you say is the most beloved New Jerseyian of all time?",
@@ -12978,20 +12988,8 @@
 "lists": [],
 "snippet": "Defensively he helped anchor a backline that allowed 13 goals with 10 shutouts. Summit vs Elizabeth Union County Championship Teddy Mixon, 4, Summit ...",
 "why": ""
-},
-{
-"id": "https://www.bleachernation.com/picks/2026/12/09/james-madison-vs-n-c-at-prediction-spread-total-points-moneyline-picks-wednesday-december-9-2026/",
-"title": "James Madison vs. N.C. A&T Prediction: Spread, Total Points, Moneyline Picks",
-"sub": "",
-"where": "bleachernation.com",
-"url": "https://www.bleachernation.com/picks/2026/12/09/james-madison-vs-n-c-at-prediction-spread-total-points-moneyline-picks-wednesday-december-9-2026/",
-"t": 1796824252,
-"author": "",
-"lists": [],
-"snippet": "The matchup airs on FloCollege. The matchup's over/under is set at 144.5. James Madison vs. N.C. A&T Odds. James Madison ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 150
 }
