@@ -1,5 +1,5 @@
 {
-"checked": 1797062733,
+"checked": 1797063633,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1540,7 +1540,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 34
+"count": 35
 },
 {
 "key": "schools",
@@ -1552,11 +1552,11 @@
 },
 {
 "key": "family",
-"count": 13
+"count": 12
 },
 {
 "key": "coop",
-"count": 7
+"count": 6
 },
 {
 "key": "towns",
@@ -1568,38 +1568,10 @@
 },
 {
 "key": "selling",
-"count": 2
+"count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1yeqe07",
-"t": 1796610782,
-"topics": []
-},
-{
-"id": "t3_1yerb71",
-"t": 1796612590,
-"topics": []
-},
-{
-"id": "t3_1yer51o",
-"t": 1796612590,
-"topics": [
-"coop",
-"family"
-]
-},
-{
-"id": "t3_1yeq5hp",
-"t": 1796646245,
-"topics": []
-},
-{
-"id": "t3_1yexpph",
-"t": 1796646245,
-"topics": []
-},
 {
 "id": "t3_1yeptmy",
 "t": 1796646245,
@@ -5784,9 +5756,98 @@
 "id": "t3_1yirzs8",
 "t": 1797061779,
 "topics": []
+},
+{
+"id": "t3_1yiuico",
+"t": 1797063591,
+"topics": []
+},
+{
+"id": "t3_1yixj3z",
+"t": 1797063591,
+"topics": []
+},
+{
+"id": "t3_1yivbdb",
+"t": 1797063591,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yisy08",
+"t": 1797063591,
+"topics": [
+"selling"
+]
+},
+{
+"id": "t3_1yiuevg",
+"t": 1797063591,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yiuico",
+"title": "[Lease Takeover / No Fee] Upper East Side Studio (E 88th St)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yiuico/lease_takeover_no_fee_upper_east_side_studio_e/",
+"t": 1797063591,
+"author": "",
+"lists": [],
+"snippet": "Looking for a qualified replacement tenant to sign a new 1-year lease directly with building management for a sunny studio on the Upper East Side\u2026",
+"why": ""
+},
+{
+"id": "t3_1yixj3z",
+"title": "No Fee! Bright 2 Bedroom and 1 bedroom in Prime Bedstuy Brooklyn apartments",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yixj3z/no_fee_bright_2_bedroom_and_1_bedroom_in_prime/",
+"t": 1797063591,
+"author": "",
+"lists": [],
+"snippet": "No Fee! Bright 2 Bedroom abd 1 bedroom abailsbke apartments seperate building apt in same area with Kitchen near the G Train | 584 Lafayette Ave\u2026",
+"why": ""
+},
+{
+"id": "t3_1yivbdb",
+"title": "ISO",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yivbdb/iso/",
+"t": 1797063591,
+"author": "",
+"lists": [],
+"snippet": "Hey I'm 24 and am looking to rent a room starting January 1st or earlier in the Bushwick/Ridgewood area\u2026.Budget is around or under $950.",
+"why": ""
+},
+{
+"id": "t3_1yisy08",
+"title": "Like new ACs",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yisy08/like_new_acs/",
+"t": 1797063591,
+"author": "",
+"lists": [],
+"snippet": "Hi! Wanted to ask if someone knows where i could potentially sell my two ACs I have that I used only for a few months? Looking to sell for quite\u2026",
+"why": ""
+},
+{
+"id": "t3_1yiuevg",
+"title": "Bushwick Houses has 4,834 repairs waiting, 8% more than a year ago",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yiuevg/bushwick_houses_has_4834_repairs_waiting_8_more/",
+"t": 1797063591,
+"author": "",
+"lists": [],
+"snippet": "So Mamdani is beating on landlords worse than ever but the city is just slacking even more than before with upkeep on their own buildings? How is\u2026",
+"why": ""
+},
 {
 "id": "t3_1yix3ir",
 "title": "Birds caused deadly 2025 Hudson River helicopter crash, NTSB finds",
@@ -12926,68 +12987,8 @@
 "lists": [],
 "snippet": "My dad bought a camper off his neighbor (less than 5k). I bought it at two days later from my dad at what it cost him. He never had the camper put ...",
 "why": ""
-},
-{
-"id": "t3_1ygsfi7",
-"title": "New Jersey student saves 3-week-old baby just days after CPR lesson",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygsfi7/new_jersey_student_saves_3weekold_baby_just_days/",
-"t": 1796836945,
-"author": "",
-"lists": [],
-"snippet": "Ariana Leonardis put what she had learned in class into action.",
-"why": ""
-},
-{
-"id": "https://sports.betmgm.com/en/blog/ncaab/james-madison-north-carolina-at-prediction-odds-picks-dec-9-college-basketball-jaa/",
-"title": "James Madison vs North Carolina A&T Prediction, Odds & Best Bets Today - NCAAB, Dec. 9",
-"sub": "",
-"where": "sports.betmgm.com",
-"url": "https://sports.betmgm.com/en/blog/ncaab/james-madison-north-carolina-at-prediction-odds-picks-dec-9-college-basketball-jaa/",
-"t": 1796835916,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs North Carolina A&T Prediction, Odds & Best Bets Today \u2013 NCAAB, Dec. 9. BetMGM Betting Dec 09, 2026, 9:46 AM. min read.",
-"why": ""
-},
-{
-"id": "t3_1ygp81k",
-"title": "Castle III in Harlem",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygp81k/castle_iii_in_harlem/",
-"t": 1796834248,
-"author": "",
-"lists": [],
-"snippet": "Is anybody in this subreddit living in this building? I wanna see some pictures of the units to get an idea of what it's like inside but I can't ...",
-"why": ""
-},
-{
-"id": "t3_1ygtyn5",
-"title": "Looking for Affordable Female Accommodation in NYC (Dec 24 \u2013 Jan 2) \u2013 Is $30\u2013$40/night ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygtyn5/looking_for_affordable_female_accommodation_in/",
-"t": 1796834248,
-"author": "",
-"lists": [],
-"snippet": "I'm open to a private room in a shared apartment, a female-only shared room, or a short-term sublet. My budget is around $30\u2013$40 per night in total. I ...",
-"why": ""
-},
-{
-"id": "t3_1ygrsuk",
-"title": "in my mid-20s currently living in NYC and looking for a new place to call home. I'm studying ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygrsuk/in_my_mid20s_currently_living_in_nyc_and_looking/",
-"t": 1796834248,
-"author": "",
-"lists": [],
-"snippet": "in my mid-20s currently living in NYC and looking for a new place to call home. I'm studying marketing, pursuing creative projects, and have a ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 150
+"checked_today": 155
 }
