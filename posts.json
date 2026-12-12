@@ -1,5 +1,5 @@
 {
-"checked": 1797099804,
+"checked": 1797100706,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1572,7 +1572,7 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 26
 },
 {
 "key": "commute",
@@ -1600,18 +1600,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yf2hhp",
-"t": 1796660123,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam1b67f48ff2",
-"t": 1796627975,
-"topics": [
-"schools"
-]
-},
 {
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae",
 "t": 1796611372,
@@ -5815,9 +5803,43 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1yj8zd0",
+"t": 1797100656,
+"topics": []
+},
+{
+"id": "t3_1yj8zy4",
+"t": 1797100656,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yj8zd0",
+"title": "Best NJ holiday lights and winter markets right now?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj8zd0/best_nj_holiday_lights_and_winter_markets_right/",
+"t": 1797100656,
+"author": "",
+"lists": [],
+"snippet": "Trying to make the most of December in New Jersey. Where are the best holiday lights, winter markets, or seasonal spots to visit right now?",
+"why": ""
+},
+{
+"id": "t3_1yj8zy4",
+"title": "Where in the World is Carmen Sandiego?, NJ edition",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj8zy4/where_in_the_world_is_carmen_sandiego_nj_edition/",
+"t": 1797100656,
+"author": "",
+"lists": [],
+"snippet": "Where in the World is Carmen Sandiego?, NJ edition. Amusing. Play. Starts 18:37 in. Upvote 1. Downvote 0 Go to comments. Share. Comments Section.",
+"why": ""
+},
 {
 "id": "t3_1yj7kf8",
 "title": "BUSHWICK AFFORDABLE 1BR SUBLET AVAILABLE 1/1 to 2/28 \u26a1\ufe0f",
@@ -5864,6 +5886,18 @@
 "author": "",
 "lists": [],
 "snippet": "If you collect pokemon tcg. The Target in JSQ is stacked with Delta Reign ETBs, booster boxes, and blisters!",
+"why": ""
+},
+{
+"id": "https://www.facebook.com/DetroitNews/posts/photos-summit-vs-cass-tech-at-the-chris-webber-best-of-michigan-showcase-on-dec/1600494362114828/",
+"title": "Summit vs. Cass Tech at the Chris Webber Best of Michigan Showcase on Dec. 11, 2026 in ...",
+"sub": "",
+"where": "facebook.com",
+"url": "https://www.facebook.com/DetroitNews/posts/photos-summit-vs-cass-tech-at-the-chris-webber-best-of-michigan-showcase-on-dec/1600494362114828/",
+"t": 1797099698,
+"author": "",
+"lists": [],
+"snippet": "Photos: Summit vs. Cass Tech at the Chris Webber Best of Michigan Showcase on Dec. 11, 2026 in Detroit, Mich. See link below \u2b07\ufe0f Benjamin Lelek, ...",
 "why": ""
 },
 {
@@ -12981,44 +13015,8 @@
 "lists": [],
 "snippet": "The Glenwood JV basketball team has an away conference game @ Lincoln (IL) on Friday, December 11 @ 5:30p. Scorekeeper. Lincoln.",
 "why": ""
-},
-{
-"id": "t3_1yebxg7",
-"title": "Will we lose our deposit?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yebxg7/will_we_lose_our_deposit/video/",
-"t": 1796848707,
-"author": "",
-"lists": [],
-"snippet": "12 votes, 55 comments. Under contract, signed PnS after a short extension to our inspection window. Listing has a nice, wide 2 car driveway that\u2026",
-"why": ""
-},
-{
-"id": "t3_1yecbb2",
-"title": "How do you figure out how noisy a place is before buying/renting?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yecbb2/how_do_you_figure_out_how_noisy_a_place_is_before/video/",
-"t": 1796848707,
-"author": "",
-"lists": [],
-"snippet": "22 votes, 56 comments. I'm wondering how people looking to buy or rent actually think about noise when picking a place. Like is it something you\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygz7u3",
-"title": "Subleasing a furnished studio in LIC for 3125",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygz7u3/subleasing_a_furnished_studio_in_lic_for_3125/",
-"t": 1796848705,
-"author": "",
-"lists": [],
-"snippet": "Monthly rent: $3125 + wifi and utilities Move in date: Jan 1, 2027 Length of lease: 12 months Location: LIC, intersection of Queens Plaza N and ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 138
+"checked_today": 133
 }
