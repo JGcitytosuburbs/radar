@@ -1,5 +1,5 @@
 {
-"checked": 1797050100,
+"checked": 1797051001,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1552,7 +1552,7 @@
 },
 {
 "key": "family",
-"count": 14
+"count": 13
 },
 {
 "key": "coop",
@@ -1572,38 +1572,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yejh7g",
-"t": 1796599052,
-"topics": []
-},
-{
-"id": "t3_1yejymb",
-"t": 1796599052,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yemn7g",
-"t": 1796599944,
-"topics": []
-},
-{
-"id": "t3_1yem994",
-"t": 1796599944,
-"topics": []
-},
-{
-"id": "t3_1yemwnr",
-"t": 1796599944,
-"topics": []
-},
-{
-"id": "t3_1yejjaz",
-"t": 1796599950,
-"topics": []
-},
 {
 "id": "t3_1yen9ah",
 "t": 1796599950,
@@ -5790,9 +5758,111 @@
 "id": "t3_1yiqye5",
 "t": 1797049148,
 "topics": []
+},
+{
+"id": "t3_1yir0r5",
+"t": 1797050949,
+"topics": []
+},
+{
+"id": "t3_1yis2ej",
+"t": 1797050949,
+"topics": []
+},
+{
+"id": "t3_1yirwc2",
+"t": 1797050949,
+"topics": []
+},
+{
+"id": "t3_1yium22",
+"t": 1797050949,
+"topics": []
+},
+{
+"id": "t3_1yit0ql",
+"t": 1797050949,
+"topics": []
+},
+{
+"id": "t3_1yihuzt",
+"t": 1797050949,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yir0r5",
+"title": "Who would you say is the most beloved New Jerseyian of all time?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yir0r5/who_would_you_say_is_the_most_beloved_new/",
+"t": 1797050949,
+"author": "",
+"lists": [],
+"snippet": "38 votes, 187 comments. I'm sure that is not Jack Hughes from NJ Devils.",
+"why": ""
+},
+{
+"id": "t3_1yis2ej",
+"title": "Tractor Santa \u2022 Gillette, NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yis2ej/tractor_santa_gillette_nj/",
+"t": 1797050949,
+"author": "",
+"lists": [],
+"snippet": "You dont deliver coal in a magic sleigh.",
+"why": ""
+},
+{
+"id": "t3_1yirwc2",
+"title": "NJ lawmakers take step to require age verification on explicit sites",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yirwc2/nj_lawmakers_take_step_to_require_age/",
+"t": 1797050949,
+"author": "",
+"lists": [],
+"snippet": "77 votes, 54 comments. NJ state Sen. John McKeon describes a proposed board that would study gambling in New Jersey and recommend ways to protect\u2026",
+"why": ""
+},
+{
+"id": "t3_1yium22",
+"title": "Agnes tags in Monmouth County",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yium22/agnes_tags_in_monmouth_county/",
+"t": 1797050949,
+"author": "",
+"lists": [],
+"snippet": "Been seeing this writer's tags all over Monmouth County, started collecting flicks whenever I come across one. Anyone else spotting AGNES around\u2026",
+"why": ""
+},
+{
+"id": "t3_1yit0ql",
+"title": "Do any of y'all remember Q and A NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yit0ql/do_any_of_yall_remember_q_and_a_nj/",
+"t": 1797050949,
+"author": "",
+"lists": [],
+"snippet": "Between 2001 and 2011, New Jersey had a free, 24-hour online chat service where you could ask questions conversationally and have real librarians find ...",
+"why": ""
+},
+{
+"id": "t3_1yihuzt",
+"title": "r/newjersey on Reddit: Masked ICE Agents Ram Car, Blast Pepper Spray at U.S. Citizens ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yihuzt/masked_ice_agents_ram_car_blast_pepper_spray_at/",
+"t": 1797050949,
+"author": "",
+"lists": [],
+"snippet": "339 votes, 32 comments. Isn't there a group of dickheads who previously couldn't shut up about their fears of the government turning violently\u2026",
+"why": ""
+},
 {
 "id": "t3_1yinfym",
 "title": "Classic shit drivers",
@@ -12920,80 +12990,8 @@
 "lists": [],
 "snippet": "See betting odds, player props, and live scores for the James Madison Dukes vs North Carolina A&T Aggies College Basketball game on December 9, ...",
 "why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/9e80bfce-6fa5-4760-9f4b-895ed98495f0/",
-"title": "James Madison vs Georgia State: Second Half Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/9e80bfce-6fa5-4760-9f4b-895ed98495f0/",
-"t": 1796822491,
-"author": "",
-"lists": [],
-"snippet": "Who will win the Second Half of the James Madison vs Georgia State college basketball game originally scheduled for Dec 17, 2026?",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/bed22b27-4ff5-44e7-a9bb-6777c3ec09a6",
-"title": "Watch Delaware vs William & Mary - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/bed22b27-4ff5-44e7-a9bb-6777c3ec09a6",
-"t": 1796821644,
-"author": "",
-"lists": [],
-"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs William & Mary. On Demand. Aired ...",
-"why": ""
-},
-{
-"id": "https://www.tonyspicks.com/2026/12/09/james-madison-vs-north-carolina-aandt-prediction-picks-12-9-26/",
-"title": "James Madison vs North Carolina A&T Predictions and Free College Basketball Picks \u2013 Wed, Dec 9",
-"sub": "",
-"where": "tonyspicks.com",
-"url": "https://www.tonyspicks.com/2026/12/09/james-madison-vs-north-carolina-aandt-prediction-picks-12-9-26/",
-"t": 1796821374,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs North Carolina A&T prediction for Wed, Dec 9: Ramon Scott takes A&T +5.5 at home. NCAAB picks and college basketball picks ...",
-"why": ""
-},
-{
-"id": "t3_1yg85ki",
-"title": "r/circlejerknyc on Reddit: Ugh imagine not being able to afford nyc and moving to nj and still ...",
-"sub": "circlejerknyc",
-"where": "r/circlejerknyc",
-"url": "https://www.reddit.com/r/circlejerknyc/comments/1yg85ki/ugh_imagine_not_being_able_to_afford_nyc_and/",
-"t": 1796820850,
-"author": "",
-"lists": [],
-"snippet": "Ugh imagine not being able to afford nyc and moving to nj and still not able to afford nj and then moving to philly at that point just live in ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/ice-hockey/girls/game/madison-vs-summit/12-15-2026/?c=e3bdf138-d1bc-43db-ab67-c37b3cab61dd",
-"title": "Summit vs Madison | Ice Hockey | 12/15/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/ice-hockey/girls/game/madison-vs-summit/12-15-2026/?c=e3bdf138-d1bc-43db-ab67-c37b3cab61dd",
-"t": 1796819709,
-"author": "",
-"lists": [],
-"snippet": "The Summit varsity ice hockey team has an away non-conference game @ Madison (NJ) on Tuesday, December 15 @ 4:45p. Matchup. Game Details.",
-"why": ""
-},
-{
-"id": "https://www.dimers.com/cbb/news/james-madison-vs-north-carolina-at-prediction-12-09-2026-ac",
-"title": "James Madison vs. North Carolina A&T prediction favors Dukes on Dec. 9, 2026 - Dimers",
-"sub": "",
-"where": "dimers.com",
-"url": "https://www.dimers.com/cbb/news/james-madison-vs-north-carolina-at-prediction-12-09-2026-ac",
-"t": 1796818943,
-"author": "",
-"lists": [],
-"snippet": "The Dukes have a 70.0% win probability, and the best value is on the over at 144.5. James Madison vs. North Carolina A&T Prediction.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 147
 }
