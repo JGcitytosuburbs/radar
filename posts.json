@@ -1,5 +1,5 @@
 {
-"checked": 1797055512,
+"checked": 1797056416,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1572,16 +1572,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yeo3ge",
-"t": 1796603554,
-"topics": []
-},
-{
-"id": "t3_1yem5ej",
-"t": 1796603554,
-"topics": []
-},
 {
 "id": "t3_1yentk4",
 "t": 1796603559,
@@ -5786,9 +5776,43 @@
 "id": "t3_1yiv2se",
 "t": 1797053661,
 "topics": []
+},
+{
+"id": "t3_1yiv3zn",
+"t": 1797056363,
+"topics": []
+},
+{
+"id": "t3_1yiv8i8",
+"t": 1797056363,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yiv3zn",
+"title": "Bayonne vs. Jersey City for a young single professional \u2013 Bay 151 or 3 Acres?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yiv3zn/bayonne_vs_jersey_city_for_a_young_single/",
+"t": 1797056363,
+"author": "",
+"lists": [],
+"snippet": "Reasonable car parking charges. Opportunities to socialize, make friends and meet other young professionals. Access to Indian communities, grocery ...",
+"why": ""
+},
+{
+"id": "t3_1yiv8i8",
+"title": "NJT Map - 1981",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yiv8i8/njt_map_1981/",
+"t": 1797056363,
+"author": "",
+"lists": [],
+"snippet": "22 votes, 10 comments. NJT's first rail map dating back to 1981. We would lose Cape May, Ocean City, West Trenton, and Phillipsburg soon after.",
+"why": ""
+},
 {
 "id": "t3_1yituqn",
 "title": "we did it!! $750k @ 6.75% in lower westchester",
@@ -12964,32 +12988,8 @@
 "lists": [],
 "snippet": "James Madison Vs South County - 2026 VHSL Football Region/State Brackets (Virginia) Watch Live On Demand: Click Link In The Live Chat, ...",
 "why": ""
-},
-{
-"id": "t3_1ygmoxl",
-"title": "A special thank you to Jersey City One of the communities that helped shape YourScene.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygmoxl/a_special_thank_you_to_jersey_city_one_of_the/",
-"t": 1796826114,
-"author": "",
-"lists": [],
-"snippet": "Thank you, JC! And just to be clear, we're not going anywhere! The weekly roundups are here to stay, and we're looking forward to helping even ...",
-"why": ""
-},
-{
-"id": "t3_1ygklef",
-"title": "Overnight Water Main Work on Newark Ave",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygklef/overnight_water_main_work_on_newark_ave/",
-"t": 1796826114,
-"author": "",
-"lists": [],
-"snippet": "However beneficial these repairs will be to the community. I think it is frustrating when construction caused noise levels reach constant 50 decibels ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 150
+"checked_today": 152
 }
