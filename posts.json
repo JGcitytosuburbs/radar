@@ -1,8 +1,23 @@
 {
-"checked": 1797105028,
+"checked": 1797105931,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yj60l9",
+"title": "Jersey City vs. Hoboken vs. Bayonne \u2013 Apartment recommendations for hybrid NYC commute?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yj60l9/jersey_city_vs_hoboken_vs_bayonne_apartment/",
+"t": 1797105921,
+"author": "",
+"lists": [
+"nj",
+"rent"
+],
+"snippet": "Hi everyone! I'm currently looking for a modern 2-bedroom, 2-bathroom apartment with a budget of around $3500\u2013$4000. I work in Midtown Manhattan\u2026",
+"why": ""
+},
 {
 "id": "t3_1yj67lg",
 "title": "[Looking For] Furnished Studio/1BR | Apr 1 | Easy Midtown East Commute",
@@ -71,7 +86,7 @@
 "lists": [
 "nj"
 ],
-"snippet": "Our realtor and attorney just had one already working on everything. Didn't even think of it honestly. They were good though, and gifted us a framed ...",
+"snippet": "Depending on where you are buying in NJ, even most basic real estate transactions typically are done by lawyers. Further south was traditionally more ...",
 "why": ""
 },
 {
@@ -1568,15 +1583,15 @@
 "topics": [
 {
 "key": "afford",
-"count": 35
+"count": 36
 },
 {
 "key": "schools",
-"count": 25
+"count": 24
 },
 {
 "key": "commute",
-"count": 20
+"count": 21
 },
 {
 "key": "family",
@@ -1600,13 +1615,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yf6ado",
-"t": 1796661018,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1yf5tln",
 "t": 1796661018,
@@ -5814,6 +5822,14 @@
 "id": "t3_1yj9jfu",
 "t": 1797104087,
 "topics": []
+},
+{
+"id": "t3_1yj60l9",
+"t": 1797105921,
+"topics": [
+"commute",
+"afford"
+]
 }
 ],
 "held": [
@@ -13019,5 +13035,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 138
+"checked_today": 139
 }
