@@ -1,5 +1,5 @@
 {
-"checked": 1797044687,
+"checked": 1797045590,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1552,7 +1552,7 @@
 },
 {
 "key": "family",
-"count": 15
+"count": 14
 },
 {
 "key": "coop",
@@ -1572,13 +1572,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yeini5",
-"t": 1796595436,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1yehbb8",
 "t": 1796595443,
@@ -5794,6 +5787,11 @@
 "id": "t3_1yirk83",
 "t": 1797042839,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/hat-trick-lifts-west-morris-regional-boys-ice-hockey-to-victory-over-kjs-united.html",
+"t": 1797040917,
+"topics": []
 }
 ],
 "held": [
@@ -5858,6 +5856,18 @@
 "why": ""
 },
 {
+"id": "https://www.flohockey.tv/video/16582085-replay-home-2026-st-marys-vs-brantford-dec-11-6-pm",
+"title": "Replay: Home - 2026 St. Marys vs Brantford | Dec 11 @ 6 PM - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/video/16582085-replay-home-2026-st-marys-vs-brantford-dec-11-6-pm",
+"t": 1797043370,
+"author": "",
+"lists": [],
+"snippet": "Replay: Home - 2026 Chatham vs LaSalle | Dec 9 @ 6 PM. 3:02:30. Replay: Home - 2026 Chatham vs LaSalle | Dec 9 @ 6 PM \u00b7 Customer SupportCareersFAQ ...",
+"why": ""
+},
+{
 "id": "t3_1yirk83",
 "title": "Williamsburg Sublet | Alcove Studio with XL Terrace | mid-Jan to mid-May",
 "sub": "NYCapartments",
@@ -5879,6 +5889,30 @@
 "author": "",
 "lists": [],
 "snippet": "My partner and I live in a three-bedroom apartment with a third roommate. Over the past couple of months, we have received multiple emails from ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/hat-trick-lifts-west-morris-regional-boys-ice-hockey-to-victory-over-kjs-united.html",
+"title": "Hat-trick lifts West Morris Regional boys ice hockey to victory over KJS United - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/hat-trick-lifts-west-morris-regional-boys-ice-hockey-to-victory-over-kjs-united.html",
+"t": 1797040917,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 11, 2026, 8:46 p.m.. Boys Ice Hockey: Madison vs. West Morris, January 14, 2025 Rhone Armijo (44) of West Morris, who recorded a ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/texas/soccer/games/7229478-madison-vs-western-hills",
+"title": "Madison vs Western Hills Boys Soccer - Dec 11, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/texas/soccer/games/7229478-madison-vs-western-hills",
+"t": 1797039653,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Western Hills Texas game on Dec 11, 2026.",
 "why": ""
 },
 {
@@ -12960,44 +12994,8 @@
 "lists": [],
 "snippet": "January 1st move in $1060 rent + deposit, utilities come out to $40-50 per month (per person) Spacious 4th floor walk-up with a large living room\u2026",
 "why": ""
-},
-{
-"id": "t3_1yggi08",
-"title": "Top floor NYC walk up, valve hissing every morning at 5-6 am",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yggi08/top_floor_nyc_walk_up_valve_hissing_every_morning/",
-"t": 1796814209,
-"author": "",
-"lists": [],
-"snippet": "Hey everybody, I'm in need for a bit of advice. I live in a prewar walk up building on the top floor. Since the heat has turned on, there has been ...",
-"why": ""
-},
-{
-"id": "https://knup.com/sports/cbb/predictions/north-carolina-a-t-vs-james-madison-prediction-betting-tips-12-9-2026/",
-"title": "James Madison vs North Carolina A&T Prediction & Betting Tips for CBB on 12/9/2026",
-"sub": "",
-"where": "knup.com",
-"url": "https://knup.com/sports/cbb/predictions/north-carolina-a-t-vs-james-madison-prediction-betting-tips-12-9-2026/",
-"t": 1796808186,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs North Carolina A&T Prediction & Betting Tips for CBB on 12/9/2026. Want our best North Carolina A&T vs James Madison prediction ...",
-"why": ""
-},
-{
-"id": "t3_1yggfua",
-"title": "Building or buying",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yggfua/building_or_buying/",
-"t": 1796807974,
-"author": "",
-"lists": [],
-"snippet": "If you have the chance would buy a house in a location you like which will be probably old house and rundown or build a house the way you like in ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 136
+"checked_today": 137
 }
