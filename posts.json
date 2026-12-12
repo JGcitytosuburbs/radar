@@ -1,5 +1,5 @@
 {
-"checked": 1797102327,
+"checked": 1797103230,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1568,7 +1568,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 34
+"count": 35
 },
 {
 "key": "schools",
@@ -1583,12 +1583,12 @@
 "count": 14
 },
 {
-"key": "towns",
+"key": "coop",
 "count": 6
 },
 {
-"key": "coop",
-"count": 5
+"key": "towns",
+"count": 6
 },
 {
 "key": "selling",
@@ -1600,16 +1600,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yf5m9k",
-"t": 1796661014,
-"topics": []
-},
-{
-"id": "t3_1yf3ws5",
-"t": 1796661014,
-"topics": []
-},
 {
 "id": "t3_1yf4gbd",
 "t": 1796661014,
@@ -5813,9 +5803,47 @@
 "id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-the-webb-school-gauls-claremont/freshman/12-17-2026/?c=34427945-69b5-45c9-9b9e-edc2949b0f72",
 "t": 1797089811,
 "topics": []
+},
+{
+"id": "t3_1yjanoj",
+"t": 1797103191,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1yj965u",
+"t": 1797103191,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yjanoj",
+"title": "holiday tips to super, porter",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjanoj/holiday_tips_to_super_porter/",
+"t": 1797103191,
+"author": "",
+"lists": [],
+"snippet": "It is that time. How much does everyone give? I live in a non-doorman building uptown. Co-op. Populated by owners, a small number of renters.",
+"why": ""
+},
+{
+"id": "t3_1yj965u",
+"title": "ISO Lease Takeover | 1 bed+ | Feb 2027 move in",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yj965u/iso_lease_takeover_1_bed_feb_2027_move_in/",
+"t": 1797103191,
+"author": "",
+"lists": [],
+"snippet": "Hi! My boyfriend and I are looking to move apartments in February 2027. Our budget max is $5000 and we're ideally looking in Manhattan with an\u2026",
+"why": ""
+},
 {
 "id": "t3_1yj750b",
 "title": "Recommendations for a great primary care doctor and sports medicine specialist in JC?",
@@ -12991,32 +13019,8 @@
 "lists": [],
 "snippet": "Is $3,375 max doable for a 1 bed 1 bath? And if so, which neighborhoods? I'm a remote worker in my late 20s so my apartment comfort is super important ...",
 "why": ""
-},
-{
-"id": "t3_1yguw18",
-"title": "Doggie Day Care",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yguw18/doggie_day_care/",
-"t": 1796851400,
-"author": "",
-"lists": [],
-"snippet": "Looking for a day care for my dog. He's a little 8lb yorkie and doesn't love other dogs (wants to just sniff around on his own and will growl if ...",
-"why": ""
-},
-{
-"id": "t3_1ygzppz",
-"title": "2 doorway scammers Downtown in 2 days",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygzppz/2_doorway_scammers_downtown_in_2_days/",
-"t": 1796851400,
-"author": "",
-"lists": [],
-"snippet": "Just wanted to alert any redditors, I live near Grove St. Yesterday and today I was approached at the door by people impersonating both PSEG and\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 136
+"checked_today": 138
 }
