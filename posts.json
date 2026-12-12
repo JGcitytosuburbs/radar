@@ -1,5 +1,5 @@
 {
-"checked": 1797084380,
+"checked": 1797085292,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1543,16 +1543,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yepkvh",
-"t": 1796646247,
-"topics": []
-},
-{
-"id": "t3_1yex6du",
-"t": 1796646249,
-"topics": []
-},
 {
 "id": "t3_1yergx9",
 "t": 1796646249,
@@ -5756,9 +5746,43 @@
 "id": "t3_1yivk70",
 "t": 1797083425,
 "topics": []
+},
+{
+"id": "t3_1yigp2u",
+"t": 1797085252,
+"topics": []
+},
+{
+"id": "t3_1yj3jch",
+"t": 1797085252,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yigp2u",
+"title": "Two Bedrooms Available in Amazing Astoria Apartment \u2013 January 1st!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yigp2u/two_bedrooms_available_in_amazing_astoria/",
+"t": 1797085252,
+"author": "",
+"lists": [],
+"snippet": "Huge Room \u2013 $1175 | Cozy Room \u2013 $975 Looking for great new roommates to join our beautiful 3-bedroom apartment in the heart of Astoria!",
+"why": ""
+},
+{
+"id": "t3_1yj3jch",
+"title": "What will the NYC arts sector look like in 10 years?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yj3jch/what_will_the_nyc_arts_sector_look_like_in_10/",
+"t": 1797085252,
+"author": "",
+"lists": [],
+"snippet": "What is the current state of the arts sector? Do people feel optimistic about its future?",
+"why": ""
+},
 {
 "id": "t3_1yixnf9",
 "title": "First time buyer. Won auction on 14th Nov. Checks are being carried out now, but seller ...",
@@ -12934,32 +12958,8 @@
 "lists": [],
 "snippet": "Hey everyone, I'm an immigrant currently living in Florida, and I'm looking to move to NYC for a better future. The political situation in ...",
 "why": ""
-},
-{
-"id": "t3_1ygs8ca",
-"title": "What is the temperature in NYC like through the year?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygs8ca/what_is_the_temperature_in_nyc_like_through_the/",
-"t": 1796837856,
-"author": "",
-"lists": [],
-"snippet": "I'm from New England and have been considering moving to NYC after college. One of my biggest concerns is the weather, as I really enjoy warm ...",
-"why": ""
-},
-{
-"id": "t3_1ygu6tl",
-"title": "Wife and I struggling to find a home. Feel bad for our realtor",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygu6tl/wife_and_i_struggling_to_find_a_home_feel_bad_for/",
-"t": 1796836954,
-"author": "",
-"lists": [],
-"snippet": "Third offer we lost to a pure cash offer and that was devastating, since we were in love with that house. And now, we're on our fourth offer. We got ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 131
+"checked_today": 133
 }
