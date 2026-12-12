@@ -1,5 +1,5 @@
 {
-"checked": 1797048292,
+"checked": 1797049197,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1548,7 +1548,7 @@
 },
 {
 "key": "commute",
-"count": 19
+"count": 18
 },
 {
 "key": "family",
@@ -1572,23 +1572,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yellxg",
-"t": 1796599045,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yemaj5",
-"t": 1796599052,
-"topics": []
-},
-{
-"id": "t3_1yemph3",
-"t": 1796599052,
-"topics": []
-},
 {
 "id": "t3_1yejh7g",
 "t": 1796599052,
@@ -5792,9 +5775,60 @@
 "id": "t3_1yisxza",
 "t": 1797046444,
 "topics": []
+},
+{
+"id": "t3_1yinfym",
+"t": 1797049148,
+"topics": []
+},
+{
+"id": "t3_1yipchr",
+"t": 1797049148,
+"topics": []
+},
+{
+"id": "t3_1yiqye5",
+"t": 1797049148,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yinfym",
+"title": "Classic shit drivers",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yinfym/classic_shit_drivers/",
+"t": 1797049148,
+"author": "",
+"lists": [],
+"snippet": "Crossing on a pedestrian crossing, the driver doesn't slow or give way. Yells abuse at me. Fuk these arseholes. It's dangerous BS and we need\u2026",
+"why": ""
+},
+{
+"id": "t3_1yipchr",
+"title": "Zuppa's vote for the Glenwood garden was always there",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yipchr/zuppas_vote_for_the_glenwood_garden_was_always/",
+"t": 1797049148,
+"author": "",
+"lists": [],
+"snippet": "from May 2025 before he was a councilman, it could've been 5M and he would have supported it. i'm not saying supporting community groups is wrong ...",
+"why": ""
+},
+{
+"id": "t3_1yiqye5",
+"title": "Same Onle Casey Jones ounce is $150 in Jersey City and $200 in Elizabeth",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yiqye5/same_onle_casey_jones_ounce_is_150_in_jersey_city/",
+"t": 1797049148,
+"author": "",
+"lists": [],
+"snippet": "Same Onle Casey Jones 28g. Hamm & Chaz in Jersey City has it for $150, Urge in Elizabeth has it for $200. Regular price at both, both in stock.",
+"why": ""
+},
 {
 "id": "t3_1yirzeg",
 "title": "Hundreds of seagulls posted up",
@@ -12958,44 +12992,8 @@
 "lists": [],
 "snippet": "The Dukes have a 70.0% win probability, and the best value is on the over at 144.5. James Madison vs. North Carolina A&T Prediction.",
 "why": ""
-},
-{
-"id": "t3_1ygnrn2",
-"title": "Mouse/Rodent Sounds in High Rise Apartment- What to do?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygnrn2/mouserodent_sounds_in_high_rise_apartment_what_to/",
-"t": 1796818898,
-"author": "",
-"lists": [],
-"snippet": "Since moving into my new apartment, I have heard scratching and pattering sounds late at night or early in the morning that to me sound ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/game/maplewood-cortland-vs-st-john-ashtabula/12-15-2026/?c=1fbc2371-8be7-4517-b619-a4f2c8719ddb",
-"title": "Maplewood vs St. John | Basketball | 12/15/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/oh/basketball/game/maplewood-cortland-vs-st-john-ashtabula/12-15-2026/?c=1fbc2371-8be7-4517-b619-a4f2c8719ddb",
-"t": 1796818857,
-"author": "",
-"lists": [],
-"snippet": "The Maplewood varsity basketball team has an away conference game @ St. John (Ashtabula, OH) on Tuesday, December 15 @ 7p.",
-"why": ""
-},
-{
-"id": "t3_1ygi362",
-"title": "Is this acceptable living condition",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygi362/is_this_acceptable_living_condition/",
-"t": 1796816183,
-"author": "",
-"lists": [],
-"snippet": "Sharing pictures of the hallway outside my apartment where major renovation work has been ongoing for weeks. The construction has brought ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 139
+"checked_today": 142
 }
