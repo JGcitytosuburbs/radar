@@ -1,5 +1,5 @@
 {
-"checked": 1797103230,
+"checked": 1797104131,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1572,7 +1572,7 @@
 },
 {
 "key": "schools",
-"count": 26
+"count": 25
 },
 {
 "key": "commute",
@@ -1580,7 +1580,7 @@
 },
 {
 "key": "family",
-"count": 14
+"count": 13
 },
 {
 "key": "coop",
@@ -1600,34 +1600,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yf4gbd",
-"t": 1796661014,
-"topics": []
-},
-{
-"id": "t3_1yf6bd2",
-"t": 1796661014,
-"topics": [
-"schools",
-"family"
-]
-},
-{
-"id": "t3_1yf4j7t",
-"t": 1796661014,
-"topics": []
-},
-{
-"id": "t3_1yf3440",
-"t": 1796661014,
-"topics": []
-},
-{
-"id": "t3_1yf2st1",
-"t": 1796661014,
-"topics": []
-},
 {
 "id": "t3_1yf6ado",
 "t": 1796661018,
@@ -5817,9 +5789,130 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yj9v51",
+"t": 1797104078,
+"topics": []
+},
+{
+"id": "t3_1yj9sbn",
+"t": 1797104078,
+"topics": []
+},
+{
+"id": "t3_1yj9dch",
+"t": 1797104078,
+"topics": []
+},
+{
+"id": "t3_1yjaoco",
+"t": 1797104083,
+"topics": []
+},
+{
+"id": "t3_1yj9jfu",
+"t": 1797104087,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yj9vxc",
+"title": "I did it! NE Ohio, 289k @ 6.99%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yj9vxc/i_did_it_ne_ohio_289k_699/",
+"t": 1797104087,
+"author": "",
+"lists": [],
+"snippet": "79 votes, 16 comments. Congrats, that's huge! Those original hardwood floors and the french doors are gorgeous \u2013 they don't make them like that\u2026",
+"why": ""
+},
+{
+"id": "t3_1yja1di",
+"title": "Closing costs MN?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yja1di/closing_costs_mn/",
+"t": 1797104087,
+"author": "",
+"lists": [],
+"snippet": "How much in closing costs would you anticipate paying as a buyer of a 200k condo in small town/ rural MN? No PMI. Thanks!",
+"why": ""
+},
+{
+"id": "t3_1yj9jfu",
+"title": "Finally! NYC - 1.4mm - 6.25%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yj9jfu/finally_nyc_14mm_625/",
+"t": 1797104087,
+"author": "",
+"lists": [],
+"snippet": "We're gaining a lot of cabinet space and near unlimited long-term / hard to access storage, but losing a lot of closet space compared to our ...",
+"why": ""
+},
+{
+"id": "t3_1yj9zwh",
+"title": "We did it! Central Florida | $315k | 7.375%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yj9zwh/we_did_it_central_florida_315k_7375/",
+"t": 1797104087,
+"author": "",
+"lists": [],
+"snippet": "The first pizza on the floor of your own place hits different. Congrats, and enjoy Central Florida!",
+"why": ""
+},
+{
+"id": "t3_1yjaoco",
+"title": "Air Force 1 just flew over JC super low! 475 ft",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjaoco/air_force_1_just_flew_over_jc_super_low_475_ft/",
+"t": 1797104083,
+"author": "",
+"lists": [],
+"snippet": "39 votes, 25 comments. Heard it too! Apparently it's a scheduled planed low altitude flyover near statue of liberty.",
+"why": ""
+},
+{
+"id": "t3_1yj9v51",
+"title": "Help Stop the Kenilworth AI Data Center \u200d\u2642\ufe0f",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj9v51/help_stop_the_kenilworth_ai_data_center/",
+"t": 1797104078,
+"author": "",
+"lists": [],
+"snippet": "Hi Jersey neighbors! There's a major vote WEDNESDAY in Kenilworth to approve a 30-year tax break for the data center.",
+"why": ""
+},
+{
+"id": "t3_1yj9sbn",
+"title": "New Jersey bill would fine AI companies up to $5 million for facilitating crimes",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj9sbn/new_jersey_bill_would_fine_ai_companies_up_to_5/",
+"t": 1797104078,
+"author": "",
+"lists": [],
+"snippet": "Lawmakers substantially expanded the legislation Thursday, increasing financial penalties, broadening corporate liability, and eliminating ...",
+"why": ""
+},
+{
+"id": "t3_1yj9dch",
+"title": "December 20th Auction Walkthrough: Nike Dunks, Jordans, Fine Jewelry, An...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj9dch/december_20th_auction_walkthrough_nike_dunks/",
+"t": 1797104078,
+"author": "",
+"lists": [],
+"snippet": "Join South Jersey Auction for a full walkthrough and live preview of our upcoming December 20, 2026 Auction! Bid online now at\u2026",
+"why": ""
+},
 {
 "id": "t3_1yjanoj",
 "title": "holiday tips to super, porter",
@@ -5866,6 +5959,18 @@
 "author": "",
 "lists": [],
 "snippet": "does Hoboken parking check every street/every car ? Do they take off ever? I don't usually keep my car here but want to for a few days between ...",
+"why": ""
+},
+{
+"id": "https://ggbredellegance.ajg.com/video/dtx/video-james-madison-south-county-tv723105017.html",
+"title": "[WATCHLIVE]TV!] James Madison vs South County LIVE \uff26\uff52\uff45\uff45 StReAm On 12 December 2026",
+"sub": "",
+"where": "ggbredellegance.ajg.com",
+"url": "https://ggbredellegance.ajg.com/video/dtx/video-james-madison-south-county-tv723105017.html",
+"t": 1797101932,
+"author": "",
+"lists": [],
+"snippet": "Every team in the James Madison vs South County has two wins apiece as we go into the final two game weeks. James Madison vs South County will host ...",
 "why": ""
 },
 {
@@ -12911,116 +13016,8 @@
 "lists": [],
 "snippet": "Hello everyone! I am making this post on behalf of my friend. They are currently in Brooklyn trying to obtain long term housing; however, ...",
 "why": ""
-},
-{
-"id": "t3_1ygzw97",
-"title": "$1450 room available all utilities included. Male only.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygzw97/1450_room_available_all_utilities_included_male/",
-"t": 1796851406,
-"author": "",
-"lists": [],
-"snippet": "Hey guys! Seeking a male roommate to move into a large room with 1 closet, good light from 2 windows, bed and ac unit included.",
-"why": ""
-},
-{
-"id": "t3_1ygzy6w",
-"title": "What's it like living in this part of Park Slope / Windsor Terrace?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygzy6w/whats_it_like_living_in_this_part_of_park_slope/",
-"t": 1796851406,
-"author": "",
-"lists": [],
-"snippet": "Considering moving here from DTBK. Thanks!",
-"why": ""
-},
-{
-"id": "t3_1yh0rca",
-"title": "NYC Apartment Scams",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yh0rca/nyc_apartment_scams/",
-"t": 1796851406,
-"author": "",
-"lists": [],
-"snippet": "I've been looking on apartment.com and Zillow while bored at work while apartment hunting and I see this very obvious scam listings where the ...",
-"why": ""
-},
-{
-"id": "t3_1yh07ug",
-"title": "Moving to NYC around March 1 \u2013 Looking for a Roommate / Room in a Dog-Friendly Apartment!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yh07ug/moving_to_nyc_around_march_1_looking_for_a/",
-"t": 1796851406,
-"author": "",
-"lists": [],
-"snippet": "I'm particularly interested in Brooklyn, including areas like Park Slope, South Slope, Bushwick, and Bed-Stuy, but open to other NYC neighborhoods for ...",
-"why": ""
-},
-{
-"id": "t3_1yh0snb",
-"title": "Ridgewood 2BR 1BATH (Available for rent, $3,300 /month)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yh0snb/ridgewood_2br_1bath_available_for_rent_3300_month/",
-"t": 1796851406,
-"author": "",
-"lists": [],
-"snippet": "Available immediately: Spacious 2-bedroom, 1-bathroom apartment on the first floor of a two-family home on Himrod Street, near Metropolitan ...",
-"why": ""
-},
-{
-"id": "t3_1yh0ur9",
-"title": "Lease Break starting Jan 1 - LES",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yh0ur9/lease_break_starting_jan_1_les/",
-"t": 1796851406,
-"author": "",
-"lists": [],
-"snippet": "Studio apartment in the Lower East Side up for grabs starting Jan 1. Quiet apartment, lots of natural light, close to all the best bars &\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygvmt2",
-"title": "Got the keys! SK, 259k 4.7%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvmt2/got_the_keys_sk_259k_47/",
-"t": 1796851404,
-"author": "",
-"lists": [],
-"snippet": "86 votes, 11 comments. 1100 square feet detached bi level split 2 bed 2 bath :)",
-"why": ""
-},
-{
-"id": "t3_1ygzlog",
-"title": "First-time homebuyer looking for advice on a 1927 house.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygzlog/firsttime_homebuyer_looking_for_advice_on_a_1927/",
-"t": 1796851404,
-"author": "",
-"lists": [],
-"snippet": "Since my initial renovation budget is limited, even thought that seller was nice to accept to give credits and reduce house price after the ...",
-"why": ""
-},
-{
-"id": "t3_1ygy9ql",
-"title": "Living alone vs roommates for my situation?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygy9ql/living_alone_vs_roommates_for_my_situation/",
-"t": 1796851402,
-"author": "",
-"lists": [],
-"snippet": "Is $3,375 max doable for a 1 bed 1 bath? And if so, which neighborhoods? I'm a remote worker in my late 20s so my apartment comfort is super important ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 138
+"checked_today": 139
 }
