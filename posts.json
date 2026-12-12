@@ -1,5 +1,5 @@
 {
-"checked": 1797093402,
+"checked": 1797094310,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1558,7 +1558,7 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 26
 },
 {
 "key": "commute",
@@ -1586,13 +1586,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yer4bj",
-"t": 1796651320,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1yerzl5",
 "t": 1796651320,
@@ -5800,9 +5793,26 @@
 "id": "https://www.facebook.com/alenakornievich/videos/james-madison-vs-new-utrecht-danial-126-lbs-every-match-is-another-opportunity-t/1609866467612405/",
 "t": 1797091960,
 "topics": []
+},
+{
+"id": "t3_1yj7qvo",
+"t": 1797094260,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yj7qvo",
+"title": "Where to park for Army Navy game today?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj7qvo/where_to_park_for_army_navy_game_today/",
+"t": 1797094260,
+"author": "",
+"lists": [],
+"snippet": "Was thinking of parking at LAZ at Edison Parkfast (the one by Secaucus junction) and taking the MRL to MetLife. Is this the move for avoiding ...",
+"why": ""
+},
 {
 "id": "t3_1yj6evt",
 "title": "I did it! Seville, Spain 305k\u20ac 1,84%",
@@ -12990,20 +13000,8 @@
 "lists": [],
 "snippet": "lassen/ lassen Summit vs. Basecamp. LASSEN VOICE MODELS COMPARED. lassen Summit (25\u00a2/min) vs. lassen Basecamp Beta (15\u00a2/min).",
 "why": ""
-},
-{
-"id": "t3_1ygwlio",
-"title": "Buying home in 4-5 years. Where to invest / put savings?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygwlio/buying_home_in_45_years_where_to_invest_put/",
-"t": 1796844176,
-"author": "",
-"lists": [],
-"snippet": "Hi all, As the title says, I hope / plan to buy a house with my girlfriend in 4-5 years. I am wondering if we should be putting out money in a ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 129
+"checked_today": 130
 }
