@@ -1,8 +1,22 @@
 {
-"checked": 1797082580,
+"checked": 1797083477,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yivk70",
+"title": "Title company?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yivk70/title_company/",
+"t": 1797083425,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Our realtor and attorney just had one already working on everything. Didn't even think of it honestly. They were good though, and gifted us a framed ...",
+"why": ""
+},
 {
 "id": "t3_1yj04bq",
 "title": "Looking for 1BR | Jan 1 | Manhattan, Queens or easy Midtown commute",
@@ -1529,11 +1543,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yeq4uf",
-"t": 1796646247,
-"topics": []
-},
 {
 "id": "t3_1yepkvh",
 "t": 1796646247,
@@ -5742,9 +5751,38 @@
 "id": "t3_1yj1jgd",
 "t": 1797078014,
 "topics": []
+},
+{
+"id": "t3_1yivk70",
+"t": 1797083425,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yixnf9",
+"title": "First time buyer. Won auction on 14th Nov. Checks are being carried out now, but seller ...",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yixnf9/first_time_buyer_won_auction_on_14th_nov_checks/",
+"t": 1797083436,
+"author": "",
+"lists": [],
+"snippet": "I knew she was eager to get out to be with her family for Christmas, but she wants the completion date set for NEXT WEEK - the date most ...",
+"why": ""
+},
+{
+"id": "t3_1yj2r8e",
+"title": "In escrow- house has no power",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yj2r8e/in_escrow_house_has_no_power/",
+"t": 1797083436,
+"author": "",
+"lists": [],
+"snippet": "I just went to the PG&E website and it says 2027 contracts/work might be delayed 1-6 months. We're in California, and this is likely the nicest place/ ...",
+"why": ""
+},
 {
 "id": "t3_1yj1jgd",
 "title": "r/newjersey on Reddit: A man attempting to illegally hitchhike across the New Jersey ...",
@@ -12920,32 +12958,8 @@
 "lists": [],
 "snippet": "Third offer we lost to a pure cash offer and that was devastating, since we were in love with that house. And now, we're on our fourth offer. We got ...",
 "why": ""
-},
-{
-"id": "t3_1ygu493",
-"title": "Should I walk away?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygu493/should_i_walk_away/",
-"t": 1796836954,
-"author": "",
-"lists": [],
-"snippet": "We put in an offer slightly over asking on a house about 3 weeks ago. It was accepted the next day. With today's housing data, and comparing to ...",
-"why": ""
-},
-{
-"id": "t3_1ygrntz",
-"title": "Psychotic upstairs neighbor",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygrntz/psychotic_upstairs_neighbor/",
-"t": 1796836950,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have any experience dealing with an obnoxious upstairs neighbor? What's the best course of action? Last night this guy was stomping ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 130
+"checked_today": 131
 }
