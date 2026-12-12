@@ -1,5 +1,5 @@
 {
-"checked": 1797094310,
+"checked": 1797095206,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -40,11 +40,11 @@
 "t": 1797089019,
 "author": "",
 "lists": [
-"best",
-"nj"
+"nj",
+"rent"
 ],
 "snippet": "Jersey City vs. Hoboken vs. Bayonne \u2013 Apartment recommendations for hybrid NYC commute? \u00b7 3 Acres \u00b7 The Agnes \u00b7 Soho Lofts \u00b7 Cast Iron Lofts I & II \u00b7 One ...",
-"why": "Asking about Jersey City"
+"why": ""
 },
 {
 "id": "t3_1yivk70",
@@ -1554,11 +1554,11 @@
 "topics": [
 {
 "key": "afford",
-"count": 34
+"count": 33
 },
 {
 "key": "schools",
-"count": 26
+"count": 27
 },
 {
 "key": "commute",
@@ -1577,53 +1577,15 @@
 "count": 6
 },
 {
-"key": "taxes",
-"count": 3
+"key": "selling",
+"count": 4
 },
 {
-"key": "selling",
-"count": 3
+"key": "taxes",
+"count": 2
 }
 ],
 "seen": [
-{
-"id": "t3_1yerzl5",
-"t": 1796651320,
-"topics": []
-},
-{
-"id": "t3_1yev8l4",
-"t": 1796651320,
-"topics": []
-},
-{
-"id": "t3_1yetiv8",
-"t": 1796651320,
-"topics": []
-},
-{
-"id": "t3_1yetapr",
-"t": 1796651320,
-"topics": [
-"taxes",
-"afford"
-]
-},
-{
-"id": "t3_1yeua4h",
-"t": 1796651320,
-"topics": []
-},
-{
-"id": "t3_1yerr5o",
-"t": 1796651320,
-"topics": []
-},
-{
-"id": "t3_1yewt3l",
-"t": 1796651320,
-"topics": []
-},
 {
 "id": "t3_1yetld0",
 "t": 1796651320,
@@ -5798,9 +5760,108 @@
 "id": "t3_1yj7qvo",
 "t": 1797094260,
 "topics": []
+},
+{
+"id": "t3_1yj5bkb",
+"t": 1797095159,
+"topics": []
+},
+{
+"id": "t3_1yj5ojg",
+"t": 1797095159,
+"topics": [
+"selling"
+]
+},
+{
+"id": "t3_1yj30t5",
+"t": 1797095159,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yj4xek",
+"t": 1797095159,
+"topics": []
+},
+{
+"id": "t3_1yj4bh0",
+"t": 1797095159,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/news/3M5twXtWMkKi-81G3Skajw/soccer-recap-montclair-blanks-bonita--how-to-watch.htm",
+"t": 1797090113,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/jv/12-17-2026/?c=ce3b6308-383a-47ac-97b9-da148ea51239",
+"t": 1797089811,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yj5bkb",
+"title": "Ugh, Santacon is today - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yj5bkb/ugh_santacon_is_today/",
+"t": 1797095159,
+"author": "",
+"lists": [],
+"snippet": "I've always had so much more respect, and more patronage, to the bars/restaurants than ban the Santas.",
+"why": ""
+},
+{
+"id": "t3_1yj5ojg",
+"title": "Selling Santacon Ticket",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yj5ojg/selling_santacon_ticket/",
+"t": 1797095159,
+"author": "",
+"lists": [],
+"snippet": "Selling 1 Hoboken SantaCon ticket for Saturday, December 19! 10am Texas Arizona check-in. Paid $42, asking $38. DM me if interested!",
+"why": ""
+},
+{
+"id": "t3_1yj30t5",
+"title": "Donate Gaming Equipment!",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yj30t5/donate_gaming_equipment/",
+"t": 1797095159,
+"author": "",
+"lists": [],
+"snippet": "Community Lifestyle is a great non-profit in town - they provide free after-school programming, tutoring, flag football, summer camp and just a\u2026",
+"why": ""
+},
+{
+"id": "t3_1yj4xek",
+"title": "Package (dog food) got incorrectly delivered here, which building is this?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yj4xek/package_dog_food_got_incorrectly_delivered_here/",
+"t": 1797095159,
+"author": "",
+"lists": [],
+"snippet": "I am out of dog food and ordered from chewy and they said they delivered it and sent this pic. this is not my mail room. can someone tell me ...",
+"why": ""
+},
+{
+"id": "t3_1yj4bh0",
+"title": "Frank!",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yj4bh0/frank/",
+"t": 1797095159,
+"author": "",
+"lists": [],
+"snippet": "Happy Birthday to Hoboken's own Frank Sinatra! Born on this day 111 years ago.",
+"why": ""
+},
 {
 "id": "t3_1yj7qvo",
 "title": "Where to park for Army Navy game today?",
@@ -5958,6 +6019,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/news/3M5twXtWMkKi-81G3Skajw/soccer-recap-montclair-blanks-bonita--how-to-watch.htm",
+"title": "Soccer Recap: Montclair Blanks Bonita + How To Watch - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/news/3M5twXtWMkKi-81G3Skajw/soccer-recap-montclair-blanks-bonita--how-to-watch.htm",
+"t": 1797090113,
+"author": "",
+"lists": [],
+"snippet": "MaxPreps News - Soccer Recap: Montclair vs. Bonita.",
+"why": ""
+},
+{
 "id": "https://www.tapinto.net/towns/summit/sections/sports/articles/summit-girls-swimming-remains-undefeated-with-back-to-back-victories",
 "title": "Summit Girls Swimming Remains Undefeated with Back-to-Back Victories - TAPinto",
 "sub": "",
@@ -5982,6 +6055,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/jv/12-17-2026/?c=ce3b6308-383a-47ac-97b9-da148ea51239",
+"title": "Montclair vs Upland | Soccer | 12/17/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/jv/12-17-2026/?c=ce3b6308-383a-47ac-97b9-da148ea51239",
+"t": 1797089811,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Montclair (CA) vs Upland (CA) Non-Conference Soccer Match on Thu, 12/17/2026.",
+"why": ""
+},
+{
 "id": "t3_1yj3tib",
 "title": "Emergency fund amount?",
 "sub": "FirstTimeHomeBuyer",
@@ -6003,6 +6088,18 @@
 "author": "",
 "lists": [],
 "snippet": "| Published: Dec. 12, 2026, 6:00 a.m.. Football: Summit vs. Bernards, October 11, 2025 Luke Dolan (77) of Summit drives back Fouzi Danial (15) of ...",
+"why": ""
+},
+{
+"id": "https://www.dailypress.com/2026/12/12/vhsl-state-championship-game-scoreboard-maury-and-green-run-play-for-class-5-title/",
+"title": "VHSL state championship game scoreboard: Maury and Green Run play for Class 5 title",
+"sub": "",
+"where": "dailypress.com",
+"url": "https://www.dailypress.com/2026/12/12/vhsl-state-championship-game-scoreboard-maury-and-green-run-play-for-class-5-title/",
+"t": 1797089517,
+"author": "",
+"lists": [],
+"snippet": "Tickets: $10, plus a $1.50 service fee, on sale at vhsl.org/football. Class 6 championship at JMU. James Madison vs. South County, 5 p.m. Saturday.",
 "why": ""
 },
 {
@@ -6051,6 +6148,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Westfield varsity basketball team has a neutral tournament game vs. Haltom (Haltom City, TX) today @ 1:30p.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/va/basketball/game/washington-liberty-arlington-vs-westfield-chantilly/12-12-2026/?c=060a3271-9716-433f-b081-e65087185a3c",
+"title": "Westfield vs Washington-Liberty | Basketball | 12/12/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/va/basketball/game/washington-liberty-arlington-vs-westfield-chantilly/12-12-2026/?c=060a3271-9716-433f-b081-e65087185a3c",
+"t": 1797083654,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Westfield (Chantilly, VA) vs Washington-Liberty (Arlington, VA) Non-Conference Basketball ...",
 "why": ""
 },
 {
@@ -12892,116 +13001,8 @@
 "lists": [],
 "snippet": "Live view from Seaside Heights Boardwalk via EarthCam. Crazy seeing bright daylight there while it's late night here in India!",
 "why": ""
-},
-{
-"id": "t3_1ygy6qt",
-"title": "Airport expense",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygy6qt/airport_expense/",
-"t": 1796847792,
-"author": "",
-"lists": [],
-"snippet": "Hi all, I've recently moved to NJ and have been wondering about the trains, are there any trains available from piscataway to ewr aiport if yes\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygwm6t",
-"title": "MVC Problems",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygwm6t/mvc_problems/",
-"t": 1796847792,
-"author": "",
-"lists": [],
-"snippet": "If anyone could help that would be great me and my wife both received letters in the mail saying our registration would be suspended due to having ...",
-"why": ""
-},
-{
-"id": "t3_1ygxq3k",
-"title": "Looking for a 1\u20131.5 bedroom in Brooklyn!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygxq3k/looking_for_a_115_bedroom_in_brooklyn/",
-"t": 1796845989,
-"author": "",
-"lists": [],
-"snippet": "Clinton Hill. Fort Greene. Crown Heights. Boreum Hill. Ideally looking for: Hardwood floors. Dishwasher. Laundry in-unit ...",
-"why": ""
-},
-{
-"id": "t3_1ygwop4",
-"title": "$3995 1BR East Village (EV) - Lease Takeover",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygwop4/3995_1br_east_village_ev_lease_takeover/",
-"t": 1796845989,
-"author": "",
-"lists": [],
-"snippet": "month NO FEE. Great 1BR in EV, exceptional lighting, direct bedroom views of the Empire State Building (bed can fit a queen bed, large desk\u2026",
-"why": ""
-},
-{
-"id": "https://masshshockey.com/games/56386",
-"title": "Westfield vs Scituate 3-4, Mar 12, 1985 - Mass High School Hockey",
-"sub": "",
-"where": "masshshockey.com",
-"url": "https://masshshockey.com/games/56386",
-"t": 1796845474,
-"author": "",
-"lists": [],
-"snippet": "Boys high school hockey, 1984-85 season, at Worcester Centrum.",
-"why": ""
-},
-{
-"id": "t3_1ygep1w",
-"title": "Astoria",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygep1w/astoria/",
-"t": 1796845083,
-"author": "",
-"lists": [],
-"snippet": "I heard that Astoria is majority LGBTQ? Is that true? I'm a straight guy that wanted to move there for its 'affordable' rents (compared to ...",
-"why": ""
-},
-{
-"id": "t3_1ygwie0",
-"title": "Entertaining a move to NYC in my early 30s",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygwie0/entertaining_a_move_to_nyc_in_my_early_30s/",
-"t": 1796845083,
-"author": "",
-"lists": [],
-"snippet": "I'm originally from Toronto and currently live in Atlanta, working in corporate finance/accounting. I'm considering an internal transfer to my\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygesfq",
-"title": "Stage and theater events this week in New Jersey from December 8-14, 2026",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygesfq/stage_and_theater_events_this_week_in_new_jersey/",
-"t": 1796845077,
-"author": "",
-"lists": [],
-"snippet": "Here is a look at upcoming events taking place from December 8-14, 2026 along with our featured listings. New Jersey Stage offers previews of ...",
-"why": ""
-},
-{
-"id": "https://lassen.site/compare/summit-vs-basecamp",
-"title": "lassen Summit vs. lassen Basecamp Pricing & Features",
-"sub": "",
-"where": "lassen.site",
-"url": "https://lassen.site/compare/summit-vs-basecamp",
-"t": 1796844942,
-"author": "",
-"lists": [],
-"snippet": "lassen/ lassen Summit vs. Basecamp. LASSEN VOICE MODELS COMPARED. lassen Summit (25\u00a2/min) vs. lassen Basecamp Beta (15\u00a2/min).",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 130
+"checked_today": 137
 }
