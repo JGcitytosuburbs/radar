@@ -1,5 +1,5 @@
 {
-"checked": 1797100706,
+"checked": 1797102327,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1600,33 +1600,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam38181399ae",
-"t": 1796611372,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yf36fi",
-"t": 1796661014,
-"topics": []
-},
-{
-"id": "t3_1yf1b1z",
-"t": 1796661014,
-"topics": []
-},
-{
-"id": "t3_1yf548f",
-"t": 1796661014,
-"topics": []
-},
-{
-"id": "t3_1yf1yhb",
-"t": 1796661014,
-"topics": []
-},
 {
 "id": "t3_1yf5m9k",
 "t": 1796661014,
@@ -5813,9 +5786,60 @@
 "id": "t3_1yj8zy4",
 "t": 1797100656,
 "topics": []
+},
+{
+"id": "t3_1yj97hn",
+"t": 1797102276,
+"topics": []
+},
+{
+"id": "t3_1yj750b",
+"t": 1797102278,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hltdf94f6014d",
+"t": 1797089834,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/girls/match/montclair-vs-upland/jv/12-17-2026/?c=3a962826-00f5-4494-839e-45e8d123a846",
+"t": 1797089812,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-the-webb-school-gauls-claremont/freshman/12-17-2026/?c=34427945-69b5-45c9-9b9e-edc2949b0f72",
+"t": 1797089811,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yj750b",
+"title": "Recommendations for a great primary care doctor and sports medicine specialist in JC?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yj750b/recommendations_for_a_great_primary_care_doctor/",
+"t": 1797102278,
+"author": "",
+"lists": [],
+"snippet": "I'm 32M, very active, and looking for recommendations for two things. Primary care physician- Someone for routine visits, annual physicals, bloodwork, ...",
+"why": ""
+},
+{
+"id": "t3_1yj97hn",
+"title": "Parking Xmas break - New years",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yj97hn/parking_xmas_break_new_years/",
+"t": 1797102276,
+"author": "",
+"lists": [],
+"snippet": "does Hoboken parking check every street/every car ? Do they take off ever? I don't usually keep my car here but want to for a few days between ...",
+"why": ""
+},
 {
 "id": "t3_1yj8zd0",
 "title": "Best NJ holiday lights and winter markets right now?",
@@ -6165,6 +6189,18 @@
 "why": ""
 },
 {
+"id": "https://www.nfhsnetwork.com/highlights/hltdf94f6014d",
+"title": "Team Highlights: Varsity Boys Basketball Montclair High School vs. Bonita High School",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hltdf94f6014d",
+"t": 1797089834,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs. Bonita. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 11, 2026 | 7:30 PM PST | Montclair, CA. Explore More. Bearcats Basketball Bonita ...",
+"why": ""
+},
+{
 "id": "https://www.tapinto.net/towns/summit/sections/sports/articles/summit-girls-swimming-remains-undefeated-with-back-to-back-victories",
 "title": "Summit Girls Swimming Remains Undefeated with Back-to-Back Victories - TAPinto",
 "sub": "",
@@ -6189,6 +6225,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/ca/soccer/girls/match/montclair-vs-upland/jv/12-17-2026/?c=3a962826-00f5-4494-839e-45e8d123a846",
+"title": "Upland vs Montclair | Soccer | 12/17/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/soccer/girls/match/montclair-vs-upland/jv/12-17-2026/?c=3a962826-00f5-4494-839e-45e8d123a846",
+"t": 1797089812,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Upland (CA) vs Montclair (CA) Non-Conference Soccer Match on Thu, 12/17/2026.",
+"why": ""
+},
+{
 "id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/jv/12-17-2026/?c=ce3b6308-383a-47ac-97b9-da148ea51239",
 "title": "Montclair vs Upland | Soccer | 12/17/2026 - MaxPreps",
 "sub": "",
@@ -6198,6 +6246,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, in-game and post-game details from the Montclair (CA) vs Upland (CA) Non-Conference Soccer Match on Thu, 12/17/2026.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-the-webb-school-gauls-claremont/freshman/12-17-2026/?c=34427945-69b5-45c9-9b9e-edc2949b0f72",
+"title": "Webb vs Montclair | Basketball | 12/17/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-the-webb-school-gauls-claremont/freshman/12-17-2026/?c=34427945-69b5-45c9-9b9e-edc2949b0f72",
+"t": 1797089811,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Webb (Claremont, CA) vs Montclair (CA) Non-Conference Basketball Game on Thu, 12/17/2026.",
 "why": ""
 },
 {
@@ -12955,68 +13015,8 @@
 "lists": [],
 "snippet": "Just wanted to alert any redditors, I live near Grove St. Yesterday and today I was approached at the door by people impersonating both PSEG and\u2026",
 "why": ""
-},
-{
-"id": "t3_1ygungs",
-"title": "Study buddy! Regular weekly meet up? 20s F",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygungs/study_buddy_regular_weekly_meet_up_20s_f/",
-"t": 1796851400,
-"author": "",
-"lists": [],
-"snippet": "Lets lock in together!!! Looking to find someone to hold study sessions and do parallel work. Its nice to be able to have company so studying ...",
-"why": ""
-},
-{
-"id": "t3_1yh0ikw",
-"title": "Car insurance cost raise 4.5 years after incident.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh0ikw/car_insurance_cost_raise_45_years_after_incident/",
-"t": 1796851395,
-"author": "",
-"lists": [],
-"snippet": "I'm unsure if this is the correct sub for this type of question, but figured I could start here. On June 1st 2022 I was in Asbury Park drivinQg ...",
-"why": ""
-},
-{
-"id": "t3_1ygzs13",
-"title": "New Jersey high school band filmed by MTV reunites 25 years later in Mom's living room ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygzs13/new_jersey_high_school_band_filmed_by_mtv/",
-"t": 1796851395,
-"author": "",
-"lists": [],
-"snippet": "(GALLOWAY, NJ) -- One Pedaled Bike, the New Jersey high school band that was filmed by MTV's Made and played all over New Jersey and at New York ...",
-"why": ""
-},
-{
-"id": "t3_1yh0fth",
-"title": "Question About The Crow's Nest - Hackensack (Recipe)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh0fth/question_about_the_crows_nest_hackensack_recipe/",
-"t": 1796851395,
-"author": "",
-"lists": [],
-"snippet": "It's one of his most cherished childhood places. He really loved their Roast Beef Sandwich and Au Jus sauce. Is there anyone here that has worked ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/il/basketball/game/glenwood-chatham-vs-lincoln/jv/12-11-2026/?c=faba0338-d286-4f93-ac98-d4abff208f5e",
-"title": "Glenwood vs Lincoln | Basketball | 12/11/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/il/basketball/game/glenwood-chatham-vs-lincoln/jv/12-11-2026/?c=faba0338-d286-4f93-ac98-d4abff208f5e",
-"t": 1796851388,
-"author": "",
-"lists": [],
-"snippet": "The Glenwood JV basketball team has an away conference game @ Lincoln (IL) on Friday, December 11 @ 5:30p. Scorekeeper. Lincoln.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 136
 }
