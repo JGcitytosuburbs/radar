@@ -1,5 +1,5 @@
 {
-"checked": 1797060926,
+"checked": 1797061825,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1572,16 +1572,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yepnzy",
-"t": 1796609870,
-"topics": []
-},
-{
-"id": "t3_1yeq3xp",
-"t": 1796609870,
-"topics": []
-},
 {
 "id": "t3_1yeqe07",
 "t": 1796610782,
@@ -5784,9 +5774,43 @@
 "id": "https://www.facebook.com/ClaxonSports/videos/latham-lays-3-in-with-430-left-in-the-game-ridgewood-37-malvern-61/1219439877312890/",
 "t": 1797043696,
 "topics": []
+},
+{
+"id": "t3_1yix3ir",
+"t": 1797061779,
+"topics": []
+},
+{
+"id": "t3_1yirzs8",
+"t": 1797061779,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yix3ir",
+"title": "Birds caused deadly 2025 Hudson River helicopter crash, NTSB finds",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yix3ir/birds_caused_deadly_2025_hudson_river_helicopter/",
+"t": 1797061779,
+"author": "",
+"lists": [],
+"snippet": "Man, that one guy that keeps posting that the helicopters are coming to end us all is really not going to like this news.",
+"why": ""
+},
+{
+"id": "t3_1yirzs8",
+"title": "Hundreds of seagulls posted up",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yirzs8/hundreds_of_seagulls_posted_up/",
+"t": 1797061779,
+"author": "",
+"lists": [],
+"snippet": "It begins\u2026..",
+"why": ""
+},
 {
 "id": "t3_1yixn19",
 "title": "Starter Homes",
@@ -12962,32 +12986,8 @@
 "lists": [],
 "snippet": "in my mid-20s currently living in NYC and looking for a new place to call home. I'm studying marketing, pursuing creative projects, and have a ...",
 "why": ""
-},
-{
-"id": "t3_1ygqlst",
-"title": "26 M for roommates in Manhattan next year",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygqlst/26_m_for_roommates_in_manhattan_next_year/",
-"t": 1796834248,
-"author": "",
-"lists": [],
-"snippet": "Looking for bros into working out, sports, live music / bars, and are comfortable with nudity at home. Ideally want to move by summer '27.",
-"why": ""
-},
-{
-"id": "t3_1ygtxll",
-"title": "Journalist inquiry - sudden rent increases in Crown Heights area",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygtxll/journalist_inquiry_sudden_rent_increases_in_crown/",
-"t": 1796834248,
-"author": "",
-"lists": [],
-"snippet": "Hi, I'm a reporter working on a story for a local news outlet about landlords pricing tenants out with rent increases in Crown Heights.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 150
 }
