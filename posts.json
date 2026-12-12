@@ -1,5 +1,5 @@
 {
-"checked": 1797105931,
+"checked": 1797106836,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1587,7 +1587,7 @@
 },
 {
 "key": "schools",
-"count": 24
+"count": 23
 },
 {
 "key": "commute",
@@ -1615,18 +1615,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yf5tln",
-"t": 1796661018,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yf4xix",
-"t": 1796662573,
-"topics": []
-},
 {
 "id": "t3_1yf5v4e",
 "t": 1796662573,
@@ -5830,9 +5818,43 @@
 "commute",
 "afford"
 ]
+},
+{
+"id": "t3_1yjbwz1",
+"t": 1797106785,
+"topics": []
+},
+{
+"id": "t3_1yjawbo",
+"t": 1797106785,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yjbwz1",
+"title": "$0 government money, 30% of tolls to social programs, about $3 billion a year back to the economy",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjbwz1/i_have_an_idea_lets_build_20_private_tunnels/",
+"t": 1797106785,
+"author": "",
+"lists": [],
+"snippet": "Idea: 10 private tunnels from NJ to Manhattan, 10 private tunnels from Brooklyn and Queens to Manhattan. Maps in the images. - Government role is\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjawbo",
+"title": "Fight over North NJ airport expansion heats up as environmentalists sound alarm",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjawbo/fight_over_north_nj_airport_expansion_heats_up_as/",
+"t": 1797106785,
+"author": "",
+"lists": [],
+"snippet": "In a court filing, they warn the project will worsen flooding in the Meadowlands.",
+"why": ""
+},
 {
 "id": "t3_1yj9vxc",
 "title": "I did it! NE Ohio, 289k @ 6.99%",
@@ -13007,30 +13029,6 @@
 "author": "",
 "lists": [],
 "snippet": "Does anyone have any recommendations for date night for this Friday. We want to eat a good steak since it's been awhile.",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/video/16554150-replay-assumption-vs-aic-dec-8-7-pm",
-"title": "Replay: Assumption vs AIC | Dec 8 @ 7 PM - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/video/16554150-replay-assumption-vs-aic-dec-8-7-pm",
-"t": 1796851852,
-"author": "",
-"lists": [],
-"snippet": "Today \u00b7 4:00 PM PST. Chatham vs LaSalle \u00b7 Today \u00b7 4:00 PM PST. Worcester vs Reading \u00b7 Schedule \u00b7 Schedule \u00b7 Home \u00b7 AHL \u00b7 ECHL \u00b7 OHL \u00b7 QMJHL \u00b7 USHL ...",
-"why": ""
-},
-{
-"id": "t3_1yh0kxp",
-"title": "ISO Short/Longterm Sublet or roommate for 26 yo she/they in Brooklyn ASAP",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yh0kxp/iso_shortlongterm_sublet_or_roommate_for_26_yo/",
-"t": 1796851406,
-"author": "",
-"lists": [],
-"snippet": "Hello everyone! I am making this post on behalf of my friend. They are currently in Brooklyn trying to obtain long term housing; however, ...",
 "why": ""
 }
 ],
