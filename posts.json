@@ -1,5 +1,5 @@
 {
-"checked": 1797072657,
+"checked": 1797073555,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1586,26 +1586,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yeqbe7",
-"t": 1796646245,
-"topics": []
-},
-{
-"id": "t3_1yezji1",
-"t": 1796646247,
-"topics": []
-},
-{
-"id": "t3_1yete2u",
-"t": 1796646247,
-"topics": []
-},
-{
-"id": "t3_1yeqdy2",
-"t": 1796646247,
-"topics": []
-},
 {
 "id": "t3_1yeqms2",
 "t": 1796646247,
@@ -5799,9 +5779,77 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1yiqwcs",
+"t": 1797073507,
+"topics": []
+},
+{
+"id": "t3_1yis8so",
+"t": 1797073507,
+"topics": []
+},
+{
+"id": "t3_1yixrdv",
+"t": 1797073507,
+"topics": []
+},
+{
+"id": "t3_1yix4tk",
+"t": 1797073507,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yiqwcs",
+"title": "Coffee / Tea Items For Sale!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yiqwcs/coffee_tea_items_for_sale/",
+"t": 1797073507,
+"author": "",
+"lists": [],
+"snippet": "Barely used (I mean this when I say it) OXO Gooseneck Kettle and Maestri scale for sale. I recently bought these items which work great, ...",
+"why": ""
+},
+{
+"id": "t3_1yis8so",
+"title": "Smells Like Plastic Burning",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yis8so/smells_like_plastic_burning/",
+"t": 1797073507,
+"author": "",
+"lists": [],
+"snippet": "Has anyone else in the Greenville area noticed a strong smell of burning plastic lately? This seems to be happening again, and the odor is\u2026",
+"why": ""
+},
+{
+"id": "t3_1yixrdv",
+"title": "A bit lonely in the big city/Jersey City",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yixrdv/a_bit_lonely_in_the_big_cityjersey_city/",
+"t": 1797073507,
+"author": "",
+"lists": [],
+"snippet": "I was going to post this in the jc Facebook group but couldn't do it anonymously. Knowing how cruel people can be on the internet, ...",
+"why": ""
+},
+{
+"id": "t3_1yix4tk",
+"title": "The Song of Roland, as translated by Dorothy L. Sayers -- Introductory Remarks & Sz. 1-8",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yix4tk/the_song_of_roland_as_translated_by_dorothy_l/",
+"t": 1797073507,
+"author": "",
+"lists": [],
+"snippet": "In this first class, which began slightly late & was interrupted by various things and then ended abruptly due to a lack of drive space (though ...",
+"why": ""
+},
 {
 "id": "https://www.fubo.tv/welcome/matches/a1789d3b-c23f-46be-8650-32d522b7b71e",
 "title": "Watch James Madison vs High Point - Fubo",
@@ -12953,56 +13001,8 @@
 "lists": [],
 "snippet": "Lemme get one on an everything bagel, no ketchup.",
 "why": ""
-},
-{
-"id": "t3_1ygtpwm",
-"title": "The Metlife Stadium Tailgating Thread",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygtpwm/the_metlife_stadium_tailgating_thread/",
-"t": 1796836945,
-"author": "",
-"lists": [],
-"snippet": "If you don't like tailgating, keep scrolling. Tailgating is the best. What is your go-to menu for a tailgate? Anyone have a tailgating vehicle ...",
-"why": ""
-},
-{
-"id": "t3_1ygofcg",
-"title": "Gottheimer blasts NBC over ad aired during 'Saturday Night Live' special",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygofcg/gottheimer_blasts_nbc_over_ad_aired_during/",
-"t": 1796836945,
-"author": "",
-"lists": [],
-"snippet": "U.S. Rep. Josh Gottheimer (D-Tenafly) is demanding a public apology from NBCUniversal after the network aired an advertisement during its\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygr0ug",
-"title": "Carnegie Center Intersection",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygr0ug/carnegie_center_intersection/",
-"t": 1796836945,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have to go through this on Route 1 in Princeton everyday? it might be the WORST stoplight i've ever seen. so much congestion for a ...",
-"why": ""
-},
-{
-"id": "t3_1ygtdb9",
-"title": "r/newjersey - Youth sports injuries skyrocketing as need to succeed reaches fever pitch. 'We ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygtdb9/youth_sports_injuries_skyrocketing_as_need_to/",
-"t": 1796836945,
-"author": "",
-"lists": [],
-"snippet": "What was meant to be a healthy outlet for children has evolved into a $40 billion industry that spurs an unforgiving pursuit of perfection.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 136
+"checked_today": 139
 }
