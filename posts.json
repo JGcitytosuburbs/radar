@@ -1,5 +1,5 @@
 {
-"checked": 1797095206,
+"checked": 1797096108,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1586,16 +1586,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yetld0",
-"t": 1796651320,
-"topics": []
-},
-{
-"id": "t3_1yet9a2",
-"t": 1796651320,
-"topics": []
-},
 {
 "id": "t3_1yemu9t",
 "t": 1796651320,
@@ -5799,9 +5789,43 @@
 "id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/jv/12-17-2026/?c=ce3b6308-383a-47ac-97b9-da148ea51239",
 "t": 1797089811,
 "topics": []
+},
+{
+"id": "t3_1yj7k02",
+"t": 1797096068,
+"topics": []
+},
+{
+"id": "t3_1yj7jsp",
+"t": 1797096068,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yj7k02",
+"title": "Larry David Paid $57 a Month for This Manhattan Apartment; Today, a 1-Bedroom in the ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yj7k02/larry_david_paid_57_a_month_for_this_manhattan/",
+"t": 1797096068,
+"author": "",
+"lists": [],
+"snippet": "So the city started renting it to SAG and AFTRA actors and filled it easily because they all worked around the area on 42 and in Broadway. To rent in ...",
+"why": ""
+},
+{
+"id": "t3_1yj7jsp",
+"title": "I made a map of every NYC apartment building and it's HPD, 311, Bed Bug Complaints",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yj7jsp/i_made_a_map_of_every_nyc_apartment_building_and/",
+"t": 1797096068,
+"author": "",
+"lists": [],
+"snippet": "I vibe coded a website that maps every apartment building in NYC and pulls HPD violations, bedbug reports, 311 complaints, and owners into a ...",
+"why": ""
+},
 {
 "id": "t3_1yj5bkb",
 "title": "Ugh, Santacon is today - Hoboken",
@@ -12977,32 +13001,8 @@
 "lists": [],
 "snippet": "EWING - It will be a different experience for many New Jerseyans not to have Bonnie Watson Coleman in elected office.",
 "why": ""
-},
-{
-"id": "t3_1ygyf7c",
-"title": "I am incredibly worried about climate change. What can I do on a local level?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygyf7c/i_am_incredibly_worried_about_climate_change_what/",
-"t": 1796847792,
-"author": "",
-"lists": [],
-"snippet": "You can also do volunteer work with the NJ Department of Environmental Protection sometimes. Edit: Forgot to mention the Sierra Club. They have a few ...",
-"why": ""
-},
-{
-"id": "t3_1ygx2jv",
-"title": "Live view of Seaside Heights Boardwalk, New Jersey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygx2jv/live_view_of_seaside_heights_boardwalk_new_jersey/",
-"t": 1796847792,
-"author": "",
-"lists": [],
-"snippet": "Live view from Seaside Heights Boardwalk via EarthCam. Crazy seeing bright daylight there while it's late night here in India!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 136
 }
