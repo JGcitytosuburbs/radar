@@ -1,8 +1,22 @@
 {
-"checked": 1797040167,
+"checked": 1797041071,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yioasf",
+"title": "iso 3 bed apartment in Bed Stuy",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yioasf/iso_3_bed_apartment_in_bed_stuy/",
+"t": 1797041032,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I'll take a shot in the dark here. >$4000, 3 bedrooms, good income with a sole guarantor making 300k, need to sign before January 1st.",
+"why": ""
+},
 {
 "id": "t3_1yiq0a0",
 "title": "Where to live near Whippany, New Jersey?",
@@ -1558,11 +1572,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yeisi9",
-"t": 1796592223,
-"topics": []
-},
 {
 "id": "t3_1yej5c8",
 "t": 1796595436,
@@ -5779,6 +5788,11 @@
 {
 "id": "t3_1yiq1bd",
 "t": 1797037421,
+"topics": []
+},
+{
+"id": "t3_1yioasf",
+"t": 1797041032,
 "topics": []
 }
 ],
@@ -12985,5 +12999,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 144
+"checked_today": 142
 }
