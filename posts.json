@@ -1,5 +1,5 @@
 {
-"checked": 1797097014,
+"checked": 1797097916,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1586,11 +1586,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yemu9t",
-"t": 1796651320,
-"topics": []
-},
 {
 "id": "t3_1yf0ns7",
 "t": 1796651361,
@@ -5799,9 +5794,26 @@
 "id": "t3_1yj7jsp",
 "t": 1797096068,
 "topics": []
+},
+{
+"id": "t3_1yj215e",
+"t": 1797097864,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yj215e",
+"title": "Francis Albert Sinatra was born in an upstairs Hoboken tenement (415 Monroe St) on this ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj215e/francis_albert_sinatra_was_born_in_an_upstairs/",
+"t": 1797097864,
+"author": "",
+"lists": [],
+"snippet": "My girlfriend's grandmother arrived in Hoboken in the early 1920s as a young girl from Belgium. She always claimed that Sinatra had asked her on ...",
+"why": ""
+},
 {
 "id": "t3_1yj7k02",
 "title": "Larry David Paid $57 a Month for This Manhattan Apartment; Today, a 1-Bedroom in the ...",
@@ -12989,20 +13001,8 @@
 "lists": [],
 "snippet": "The Atlantic hurricane season may officially run from June through November, but at the Jersey Shore, the threat of significant tidal flooding ...",
 "why": ""
-},
-{
-"id": "t3_1ygxds0",
-"title": "Retiring Watson Coleman remains in a fight for the country",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygxds0/retiring_watson_coleman_remains_in_a_fight_for/",
-"t": 1796847792,
-"author": "",
-"lists": [],
-"snippet": "EWING - It will be a different experience for many New Jerseyans not to have Bonnie Watson Coleman in elected office.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 134
 }
