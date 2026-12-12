@@ -1,5 +1,5 @@
 {
-"checked": 1797041071,
+"checked": 1797041978,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1572,11 +1572,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yej5c8",
-"t": 1796595436,
-"topics": []
-},
 {
 "id": "t3_1yebw2s",
 "t": 1796595436,
@@ -5794,9 +5789,26 @@
 "id": "t3_1yioasf",
 "t": 1797041032,
 "topics": []
+},
+{
+"id": "t3_1yinz89",
+"t": 1797041931,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yinz89",
+"title": "What to do when your roommate stops paying rent?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yinz89/what_to_do_when_your_roommate_stops_paying_rent/",
+"t": 1797041931,
+"author": "",
+"lists": [],
+"snippet": "My partner and I live in a three-bedroom apartment with a third roommate. Over the past couple of months, we have received multiple emails from ...",
+"why": ""
+},
 {
 "id": "t3_1yioukm",
 "title": "Room For Rent Lease Takeover sunset park $850",
@@ -12984,20 +12996,8 @@
 "lists": [],
 "snippet": "James Madison vs. N.C. A&T Time, TV & Stream \u2013 Dec. 9. Dec 8, 2026. NCAA Men's Basketball Tournament - Practice Day - Indianapolis. Photo: Andy Lyons ...",
 "why": ""
-},
-{
-"id": "t3_1yge9dt",
-"title": "Apartment buildings where life quality is good?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yge9dt/apartment_buildings_where_life_quality_is_good/",
-"t": 1796800748,
-"author": "",
-"lists": [],
-"snippet": "Feels like most posts are about complaints. What building do u /did u live in that was genuinely enjoyable or at least decent?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 140
 }
