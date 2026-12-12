@@ -1,8 +1,36 @@
 {
-"checked": 1797091604,
+"checked": 1797092504,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yj5wg3",
+"title": "Moving in a few months",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yj5wg3/moving_in_a_few_months/",
+"t": 1797092458,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "How viable is it to move here with 10k-15k saved up with a guarantor? Also i'm looking for advice from people who live here solo in a studio\u2026",
+"why": ""
+},
+{
+"id": "t3_1yj6sty",
+"title": "Is a broker necessary/smart to find the right place in today's market?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yj6sty/is_a_broker_necessarysmart_to_find_the_right/",
+"t": 1797092458,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "My family and I are living in Atlanta now but are planning to move back to NYC in early 2027 after a year away. We were long time residents of ...",
+"why": ""
+},
 {
 "id": "t3_1yj600e",
 "title": "Jersey City vs. Hoboken vs. Bayonne \u2013 Apartment recommendations for hybrid NYC commute?",
@@ -1530,7 +1558,7 @@
 },
 {
 "key": "schools",
-"count": 28
+"count": 27
 },
 {
 "key": "commute",
@@ -1558,23 +1586,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yebow4",
-"t": 1796570673,
-"topics": []
-},
-{
-"id": "https://www.si.com/high-school/stats/girls-wrestling/games/7014145-montclair-vs-tba",
-"t": 1796603144,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yezabv",
-"t": 1796650422,
-"topics": []
-},
 {
 "id": "t3_1yerueq",
 "t": 1796651320,
@@ -5772,6 +5783,21 @@
 "id": "t3_1yj53o3",
 "t": 1797091557,
 "topics": []
+},
+{
+"id": "t3_1yj5wg3",
+"t": 1797092458,
+"topics": []
+},
+{
+"id": "t3_1yj6sty",
+"t": 1797092458,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/ice-hockey/game/madison-vs-summit/12-18-2026/?c=d73b84e1-c5e2-4679-8f14-1396d9f446b0",
+"t": 1797066686,
+"topics": []
 }
 ],
 "held": [
@@ -5872,6 +5898,30 @@
 "why": ""
 },
 {
+"id": "https://www.tapinto.net/towns/summit/sections/sports/articles/summit-girls-swimming-remains-undefeated-with-back-to-back-victories",
+"title": "Summit Girls Swimming Remains Undefeated with Back-to-Back Victories - TAPinto",
+"sub": "",
+"where": "tapinto.net",
+"url": "https://www.tapinto.net/towns/summit/sections/sports/articles/summit-girls-swimming-remains-undefeated-with-back-to-back-victories",
+"t": 1797089821,
+"author": "",
+"lists": [],
+"snippet": "200 Freestyle Relay: Addison Reheis, Samantha Arias, Emerson Reheis and Isabella Patyk-Ardon. Summit vs. Oak Knoll \u2014 December 9. The Hilltoppers ...",
+"why": ""
+},
+{
+"id": "https://www.tapinto.net/towns/summit/sections/sports/articles/summit-boys-swimming-opens-season-with-win-over-union-falls-to-oratory-prep",
+"title": "Summit Boys Swimming Opens Season With Win Over Union, Falls to Oratory Prep",
+"sub": "",
+"where": "tapinto.net",
+"url": "https://www.tapinto.net/towns/summit/sections/sports/articles/summit-boys-swimming-opens-season-with-win-over-union-falls-to-oratory-prep",
+"t": 1797089820,
+"author": "",
+"lists": [],
+"snippet": "Led by captains Owen Fagan and Julien Misiewicz, the 14-member team is demonstrating versatility and teamwork across a variety of events. Summit vs.",
+"why": ""
+},
+{
 "id": "t3_1yj3tib",
 "title": "Emergency fund amount?",
 "sub": "FirstTimeHomeBuyer",
@@ -5881,6 +5931,18 @@
 "author": "",
 "lists": [],
 "snippet": "So I'm saving up and buying in the central Florida area. I will have around 110k when I'm ready to buy. After all costs and buying furniture ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/6-foot-8-nj-ot-commits-to-play-d1-football-for-legendary-coach-6x-super-bowl-champion.html",
+"title": "6-foot-8 N.J. OT commits to play D1 football for legendary coach, 6x Super Bowl champion",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/6-foot-8-nj-ot-commits-to-play-d1-football-for-legendary-coach-6x-super-bowl-champion.html",
+"t": 1797089663,
+"author": "",
+"lists": [],
+"snippet": "| Published: Dec. 12, 2026, 6:00 a.m.. Football: Summit vs. Bernards, October 11, 2025 Luke Dolan (77) of Summit drives back Fouzi Danial (15) of ...",
 "why": ""
 },
 {
@@ -5920,6 +5982,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/tx/basketball/game/haltom-haltom-city-vs-westfield-houston/12-12-2026/?c=649e0f9a-0f25-48fa-80c2-3877f360cbf7",
+"title": "Westfield vs Haltom | Basketball | 12/12/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/tx/basketball/game/haltom-haltom-city-vs-westfield-houston/12-12-2026/?c=649e0f9a-0f25-48fa-80c2-3877f360cbf7",
+"t": 1797083917,
+"author": "",
+"lists": [],
+"snippet": "The Westfield varsity basketball team has a neutral tournament game vs. Haltom (Haltom City, TX) today @ 1:30p.",
+"why": ""
+},
+{
 "id": "t3_1yixnf9",
 "title": "First time buyer. Won auction on 14th Nov. Checks are being carried out now, but seller ...",
 "sub": "FirstTimeHomeBuyer",
@@ -5941,6 +6015,18 @@
 "author": "",
 "lists": [],
 "snippet": "I just went to the PG&E website and it says 2027 contracts/work might be delayed 1-6 months. We're in California, and this is likely the nicest place/ ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/me/basketball/game/hall-dale-farmingdale-vs-madison/jv/12-18-2026/?c=1f71f235-ddc5-4866-b0b9-cc07d5f75ae2",
+"title": "Madison vs Hall-Dale | Basketball | 12/18/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/me/basketball/game/hall-dale-farmingdale-vs-madison/jv/12-18-2026/?c=1f71f235-ddc5-4866-b0b9-cc07d5f75ae2",
+"t": 1797080588,
+"author": "",
+"lists": [],
+"snippet": "The Madison JV basketball team has an away non-conference game @ Hall-Dale (Farmingdale, ME) on Friday, December 18 @ 5p.",
 "why": ""
 },
 {
@@ -6052,6 +6138,30 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/nj/ice-hockey/game/madison-vs-summit/12-18-2026/?c=d73b84e1-c5e2-4679-8f14-1396d9f446b0",
+"title": "Summit vs Madison | Ice Hockey | 12/18/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/ice-hockey/game/madison-vs-summit/12-18-2026/?c=d73b84e1-c5e2-4679-8f14-1396d9f446b0",
+"t": 1797066686,
+"author": "",
+"lists": [],
+"snippet": "The Summit varsity ice hockey team has an away non-conference game @ Madison (NJ) on Friday, December 18 @ 8:30p.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/in/basketball/game/blue-river-valley-mt-summit-vs-cowan-muncie/12-12-2026/?c=630691d1-026a-4895-b284-68b0c563b42c",
+"title": "Blue River Valley vs Cowan | Basketball | 12/12/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/in/basketball/game/blue-river-valley-mt-summit-vs-cowan-muncie/12-12-2026/?c=630691d1-026a-4895-b284-68b0c563b42c",
+"t": 1797066611,
+"author": "",
+"lists": [],
+"snippet": "The Blue River Valley varsity basketball team has an away conference game @ Cowan (Muncie, IN) today @ 7:30p.",
+"why": ""
+},
+{
 "id": "t3_1yiuico",
 "title": "[Lease Takeover / No Fee] Upper East Side Studio (E 88th St)",
 "sub": "NYCapartments",
@@ -6133,6 +6243,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Westfield freshman basketball team has an away conference game @ Nimitz (Houston, TX) on Friday, December 18 @ 1p.",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/75bdd09c-5f79-4dd1-8274-072f57d47a8f/",
+"title": "South Dakota vs Tarleton State: First Quarter Total Points College Football Prediction Market",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/75bdd09c-5f79-4dd1-8274-072f57d47a8f/",
+"t": 1797062839,
+"author": "",
+"lists": [],
+"snippet": "December 26 James Madison vs Pittsburgh College Football game \u00b7 December 18 Connecticut vs Florida Atlantic College Football game \u00b7 Navy vs Army ...",
 "why": ""
 },
 {
@@ -6421,6 +6543,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Madison varsity basketball team has a neutral tournament game vs. Richland (Prosper, TX) today @ 8:30a. Scorekeeper.",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/31aa7343-40e3-4629-8183-ac3f30054c0c/",
+"title": "Texas Tech vs Miami Florida: First Half Spread College Football Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/31aa7343-40e3-4629-8183-ac3f30054c0c/",
+"t": 1797052540,
+"author": "",
+"lists": [],
+"snippet": "December 26 James Madison vs Pittsburgh College Football game \u00b7 December 19 Texas Tech vs Miami (FL) College Football game \u00b7 Point difference in the ...",
 "why": ""
 },
 {
@@ -12866,116 +13000,8 @@
 "lists": [],
 "snippet": "15 votes, 31 comments. This was about a year ago, in bay ridge. Old school homey place, a lot of square ft, seemed like an absolute steal.",
 "why": ""
-},
-{
-"id": "t3_1ygw4st",
-"title": "Picture taken today, December 9, 2026. Flemington",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygw4st/picture_taken_today_december_9_2026_flemington/",
-"t": 1796842372,
-"author": "",
-"lists": [],
-"snippet": "Yup, I'm up north and found 3 cherry trees in bloom yesterday in my town. This isn't good.",
-"why": ""
-},
-{
-"id": "t3_1ygsqfi",
-"title": "McNair ousts Gusciora in Trenton mayoral runoff",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygsqfi/mcnair_ousts_gusciora_in_trenton_mayoral_runoff/",
-"t": 1796842372,
-"author": "",
-"lists": [],
-"snippet": "Trenton police detective Corey Isiah McNair has been elected mayor of New Jersey's capital city, ousting two-term incumbent Reed Gusciora in a\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygb0at",
-"title": "Speeding Ticket by Automatic Camera in Phili",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygb0at/speeding_ticket_by_automatic_camera_in_phili/",
-"t": 1796842372,
-"author": "",
-"lists": [],
-"snippet": "Hello just got a speeding ticket when I was in Phili a few weeks ago. It was by a speed camera. Said I was going 40 in 25 in a school zone.",
-"why": ""
-},
-{
-"id": "t3_1ygfn6p",
-"title": "A cool guide: Human Development Index (HDI) of the US by county",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygfn6p/a_cool_guide_human_development_index_hdi_of_the/",
-"t": 1796842372,
-"author": "",
-"lists": [],
-"snippet": "Proud of our state!",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/teams/7971073-providence-bruins/schedule",
-"title": "Providence Bruins - Schedule - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/teams/7971073-providence-bruins/schedule",
-"t": 1796842126,
-"author": "",
-"lists": [],
-"snippet": "Chatham vs LaSalle \u00b7 Schedule \u00b7 Schedule \u00b7 Home \u00b7 AHL \u00b7 ECHL \u00b7 OHL \u00b7 QMJHL \u00b7 USHL \u00b7 SPHL \u00b7 SHL \u00b7 College \u00b7 CJHL \u00b7 Junior \u00b7 Youth \u00b7 NewsSchedule ...",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/video/16556439-luca-santala-goal-15-2026-sarnia-sting-vs-kitchener-rangers-dec-8",
-"title": "Luca Santala Goal (15) | 2026 Sarnia Sting vs Kitchener Rangers | Dec 8 - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/video/16556439-luca-santala-goal-15-2026-sarnia-sting-vs-kitchener-rangers-dec-8",
-"t": 1796842113,
-"author": "",
-"lists": [],
-"snippet": "Chatham vs LaSalle. Schedule \u00b7 Schedule \u00b7 Home \u00b7 AHL \u00b7 ECHL \u00b7 OHL \u00b7 QMJHL \u00b7 USHL \u00b7 SPHL \u00b7 SHL \u00b7 College \u00b7 CJHL \u00b7 Junior \u00b7 Youth \u00b7 NewsScheduleRankings ...",
-"why": ""
-},
-{
-"id": "t3_1ygvnpt",
-"title": "Worst title company\u2026. Is there a possibility they'll scam me or the buyer? (Michigan)",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ygvnpt/worst_title_company_is_there_a_possibility_theyll/",
-"t": 1796841473,
-"author": "",
-"lists": [],
-"snippet": "I'm a seller. In all my years of buying and selling houses, I've never encountered a title company and underwriter that's pushed so hard to delay ...",
-"why": ""
-},
-{
-"id": "t3_1ygt1ho",
-"title": "Trying to find former adult group homes for sale (Michigan)",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ygt1ho/trying_to_find_former_adult_group_homes_for_sale/",
-"t": 1796841473,
-"author": "",
-"lists": [],
-"snippet": "Good morning, everyone! My family and I are in a bit of a unique situation. My wife has a physical disability, and has been advised by her ...",
-"why": ""
-},
-{
-"id": "https://www.sports-reference.com/cbb/boxscores/2026-12-08-19-liberty_w.html",
-"title": "James Madison vs. Liberty Box Score (Women), December 8, 2026 | College Basketball at ...",
-"sub": "",
-"where": "sports-reference.com",
-"url": "https://www.sports-reference.com/cbb/boxscores/2026-12-08-19-liberty_w.html",
-"t": 1796840924,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Liberty Box Score (Women), December 8, 2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 129
+"checked_today": 132
 }
