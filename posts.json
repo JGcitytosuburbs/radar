@@ -1,5 +1,5 @@
 {
-"checked": 1797056416,
+"checked": 1797057312,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1548,7 +1548,7 @@
 },
 {
 "key": "commute",
-"count": 17
+"count": 18
 },
 {
 "key": "family",
@@ -1572,31 +1572,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yentk4",
-"t": 1796603559,
-"topics": []
-},
-{
-"id": "t3_1yenxvd",
-"t": 1796603559,
-"topics": []
-},
-{
-"id": "t3_1yeo11g",
-"t": 1796603565,
-"topics": []
-},
-{
-"id": "t3_1yeml90",
-"t": 1796608971,
-"topics": []
-},
-{
-"id": "t3_1yepyyk",
-"t": 1796608973,
-"topics": []
-},
 {
 "id": "t3_1yep144",
 "t": 1796608977,
@@ -5786,9 +5761,96 @@
 "id": "t3_1yiv8i8",
 "t": 1797056363,
 "topics": []
+},
+{
+"id": "t3_1yismck",
+"t": 1797057267,
+"topics": []
+},
+{
+"id": "t3_1yiun95",
+"t": 1797057267,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yir3yt",
+"t": 1797057267,
+"topics": []
+},
+{
+"id": "t3_1yiufj6",
+"t": 1797057274,
+"topics": []
+},
+{
+"id": "t3_1yiwp0v",
+"t": 1797057274,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yiufj6",
+"title": "$1250 room in house with backyard, Long Island City",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yiufj6/1250_room_in_house_with_backyard_long_island_city/",
+"t": 1797057274,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone I'm looking for a roommate end of Dec-early Jan to take over the one who's leaving. 2 bedrooms 1 bathroom, WiFi & utilites included\u2026",
+"why": ""
+},
+{
+"id": "t3_1yiwp0v",
+"title": "How is there a Rent surge?!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yiwp0v/how_is_there_a_rent_surge/",
+"t": 1797057274,
+"author": "",
+"lists": [],
+"snippet": "Manhattan vacancy rate dropped to 1.15% ?? 14.6% of new Manhattan leases and 22.7% of new Brooklyn leases closed above the landlord's asking price ...",
+"why": ""
+},
+{
+"id": "t3_1yismck",
+"title": "Seeking friends for drinks, sports, and casual hangouts in Jersey in 30s (Male here)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yismck/seeking_friends_for_drinks_sports_and_casual/",
+"t": 1797057267,
+"author": "",
+"lists": [],
+"snippet": "The recurring thing is what works in your 30s, way more than one off meetups. Pick one weekly anchor where the same people show up, a rec sports\u2026",
+"why": ""
+},
+{
+"id": "t3_1yiun95",
+"title": "Intimidation and threats of violence on the path",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yiun95/intimidation_and_threats_of_violence_on_the_path/",
+"t": 1797057267,
+"author": "",
+"lists": [],
+"snippet": "Hey, I know Jersey city is a city and stuff like this happens on the regular. But I noticed that it was maybe a repeat offender and that the ...",
+"why": ""
+},
+{
+"id": "t3_1yir3yt",
+"title": "Why are the courts of McGovern Park forgotten?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yir3yt/why_are_the_courts_of_mcgovern_park_forgotten/",
+"t": 1797057267,
+"author": "",
+"lists": [],
+"snippet": "They could upgrade the tennis court, and easily fit a Futsal Field, Pickleball Court, and a basketball court where the old rink is.",
+"why": ""
+},
 {
 "id": "t3_1yiv3zn",
 "title": "Bayonne vs. Jersey City for a young single professional \u2013 Bay 151 or 3 Acres?",
@@ -12928,68 +12990,8 @@
 "lists": [],
 "snippet": "This is not an improvement, it's just more noise pollution! I can hear them whining away from inside my apartment. They may have tried to make it\u2026",
 "why": ""
-},
-{
-"id": "t3_1ygpkar",
-"title": "Checking the walk sign isn't enough anymore. (This morning).",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygpkar/checking_the_walk_sign_isnt_enough_anymore_this/",
-"t": 1796829727,
-"author": "",
-"lists": [],
-"snippet": "You know walking is bad even after checking. After the walk sign came on, I still check the bike lane coming from Bergen Ave that ends at the\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygoes8",
-"title": "Selling",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygoes8/selling/",
-"t": 1796829727,
-"author": "",
-"lists": [],
-"snippet": "Just trying to sell this and make space 32x32 corner desk 29-49 inches in height it is an adjustable standing desk. DM if interested trying to get ...",
-"why": ""
-},
-{
-"id": "t3_1ygofhe",
-"title": "dating in jc",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygofhe/dating_in_jc/",
-"t": 1796829727,
-"author": "",
-"lists": [],
-"snippet": "25F, just moved here. how do you recommend going about dating? i wanna have real conversations and the apps feel like a weird bird mating ritual.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/minnesota/basketball/games/7211458-st-paul-academysummit-vs-highland-park",
-"title": "St. Paul Academy-Summit vs Highland Park Boys Basketball - Dec 10, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/minnesota/basketball/games/7211458-st-paul-academysummit-vs-highland-park",
-"t": 1796827067,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the St. Paul Academy-Summit vs Highland Park Minnesota game on Dec 10, 2026.",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=73F6FI-ViZA",
-"title": "James Madison Vs South County - 2026 VHSL Football Region/State Brackets (Virginia)",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=73F6FI-ViZA",
-"t": 1796826940,
-"author": "",
-"lists": [],
-"snippet": "James Madison Vs South County - 2026 VHSL Football Region/State Brackets (Virginia) Watch Live On Demand: Click Link In The Live Chat, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 152
+"checked_today": 146
 }
