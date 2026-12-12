@@ -1,5 +1,5 @@
 {
-"checked": 1797090698,
+"checked": 1797091604,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1526,7 +1526,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 35
+"count": 34
 },
 {
 "key": "schools",
@@ -1538,7 +1538,7 @@
 },
 {
 "key": "family",
-"count": 12
+"count": 13
 },
 {
 "key": "coop",
@@ -1558,45 +1558,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yeuh3z",
-"t": 1796646253,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yetd8i",
-"t": 1796646253,
-"topics": []
-},
-{
-"id": "t3_1yevh9h",
-"t": 1796646253,
-"topics": []
-},
-{
-"id": "t3_1yev6j2",
-"t": 1796646253,
-"topics": []
-},
-{
-"id": "t3_1yev6m3",
-"t": 1796646253,
-"topics": []
-},
-{
-"id": "t3_1yescmx",
-"t": 1796646253,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yeq4i4",
-"t": 1796646253,
-"topics": []
-},
 {
 "id": "t3_1yebow4",
 "t": 1796570673,
@@ -5773,9 +5734,143 @@
 "id": "https://www.facebook.com/ClaxonSports/posts/latham-lays-3-in-with-430-left-in-the-game-ridgewood-37-malvern-61/1591142966370752/",
 "t": 1797056979,
 "topics": []
+},
+{
+"id": "t3_1yj23vz",
+"t": 1797091553,
+"topics": []
+},
+{
+"id": "t3_1yj2dye",
+"t": 1797091553,
+"topics": []
+},
+{
+"id": "t3_1yifuk2",
+"t": 1797091553,
+"topics": []
+},
+{
+"id": "t3_1yj5m1y",
+"t": 1797091553,
+"topics": []
+},
+{
+"id": "t3_1yj42qh",
+"t": 1797091553,
+"topics": [
+"afford",
+"family"
+]
+},
+{
+"id": "t3_1yj2j5j",
+"t": 1797091557,
+"topics": []
+},
+{
+"id": "t3_1yj53o3",
+"t": 1797091557,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yj2j5j",
+"title": "What's your Jersey City grocery store tier list?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yj2j5j/whats_your_jersey_city_grocery_store_tier_list/",
+"t": 1797091557,
+"author": "",
+"lists": [],
+"snippet": "How do the grocery stores in Jersey City rank, in your opinion? Price, quality, size, etc.",
+"why": ""
+},
+{
+"id": "t3_1yj53o3",
+"title": "Liberty state park off leash dog",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yj53o3/liberty_state_park_off_leash_dog/",
+"t": 1797091557,
+"author": "",
+"lists": [],
+"snippet": "I was just at the park walking my dog taking pictures in the grass when this guy saw us and let his dog charged at us. His dog wasn't super big ...",
+"why": ""
+},
+{
+"id": "t3_1ygofhe",
+"title": "dating in jc",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ygofhe/dating_in_jc/video/",
+"t": 1797091557,
+"author": "",
+"lists": [],
+"snippet": "27 votes, 47 comments. 25F, just moved here. how do you recommend going about dating? i wanna have real conversations and the apps feel like a ...",
+"why": ""
+},
+{
+"id": "t3_1yj23vz",
+"title": "Happy birthday to singer, actress, television host, New Jersey Hall of Famer, and Essex ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj23vz/happy_birthday_to_singer_actress_television_host/",
+"t": 1797091553,
+"author": "",
+"lists": [],
+"snippet": "Born in Orange; East Orange HS grad (class of '59); ranks among the 40 biggest hit makers between 1955 and 1999; 56 of her singles landed on the ...",
+"why": ""
+},
+{
+"id": "t3_1yj2dye",
+"title": "Restaurants in or around Newark",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj2dye/restaurants_in_or_around_newark/",
+"t": 1797091553,
+"author": "",
+"lists": [],
+"snippet": "Tonight we're going to a concert at the Performing arts center in Newark and the show doesn't start till 8. Any recommendations on good eats in ...",
+"why": ""
+},
+{
+"id": "t3_1yifuk2",
+"title": "Anything fun to do lindenwold area?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yifuk2/anything_fun_to_do_lindenwold_area/",
+"t": 1797091553,
+"author": "",
+"lists": [],
+"snippet": "The new Edelman Fossil Museum is pretty cool!",
+"why": ""
+},
+{
+"id": "t3_1yj5m1y",
+"title": "NNJ - sixtel kegs anywhere?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj5m1y/nnj_sixtel_kegs_anywhere/",
+"t": 1797091553,
+"author": "",
+"lists": [],
+"snippet": "Hey - anywhere in West Orange, Montclair, Livingston that will order sixtel kegs for an at-home kegerator? Stouts and other dark beers preferred\u2026",
+"why": ""
+},
+{
+"id": "t3_1yj42qh",
+"title": "Affordable basketball coach or indoor court",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yj42qh/affordable_basketball_coach_or_indoor_court/",
+"t": 1797091553,
+"author": "",
+"lists": [],
+"snippet": "Looking for an affordable indoor basketball court or trainer with an indoor court for my kids in Union or Middlesex County.",
+"why": ""
+},
 {
 "id": "t3_1yj3tib",
 "title": "Emergency fund amount?",
@@ -12879,104 +12974,8 @@
 "lists": [],
 "snippet": "James Madison vs. Liberty Box Score (Women), December 8, 2026.",
 "why": ""
-},
-{
-"id": "t3_1ygut8t",
-"title": "1 Bed / 1 Bath, Rent Stabilized Apt in Clinton Hill (Modern Build)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygut8t/1_bed_1_bath_rent_stabilized_apt_in_clinton_hill/",
-"t": 1796840570,
-"author": "",
-"lists": [],
-"snippet": "Edit 12/10 This has been rented Edit Monthly rent is $3687 Bright & Spacious 1BR in Clinton Hill | Pet-Friendly, In-Unit Laundry & Great Amenities ...",
-"why": ""
-},
-{
-"id": "t3_1ygvaf4",
-"title": "Would we be making a huge mistake?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvaf4/would_we_be_making_a_huge_mistake/",
-"t": 1796840568,
-"author": "",
-"lists": [],
-"snippet": "So my fianc\u00e9 and I are in the process of buying a house. We placed an offer at asking price with the exception that the seller pays closing costs\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygvz1o",
-"title": "How do we feel about LVP flooring?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ygvz1o/how_do_we_feel_about_lvp_flooring/video/",
-"t": 1796840568,
-"author": "",
-"lists": [],
-"snippet": "How durable is this? Lots of new construction where we are looking has this. I prefer it over carpet but I worry about possible spills and ...",
-"why": ""
-},
-{
-"id": "t3_1ygspf7",
-"title": "Local food favorites that ship",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ygspf7/local_food_favorites_that_ship/",
-"t": 1796840561,
-"author": "",
-"lists": [],
-"snippet": "I want to send my family located in the tristate area some (food) treats from Hoboken as a thank you. Any recs for places that would directly ...",
-"why": ""
-},
-{
-"id": "t3_1ygvjtr",
-"title": "Area between Willow 1st and 2nd - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ygvjtr/area_between_willow_1st_and_2nd/",
-"t": 1796840561,
-"author": "",
-"lists": [],
-"snippet": "I live about a block from there. It's a great location and I like it here, but Willow is one of the busier streets in Hoboken. Even so, it's not loud ...",
-"why": ""
-},
-{
-"id": "t3_1ygvntf",
-"title": "What NJ thing do outsiders always get wrong?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygvntf/what_nj_thing_do_outsiders_always_get_wrong/",
-"t": 1796839657,
-"author": "",
-"lists": [],
-"snippet": "11 votes, 17 comments. Every time someone from out of state visits, there is at least one thing about New Jersey they have completely wrong.",
-"why": ""
-},
-{
-"id": "t3_1ygusrd",
-"title": "Any beginner friendly run clubs in central NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygusrd/any_beginner_friendly_run_clubs_in_central_nj/",
-"t": 1796839657,
-"author": "",
-"lists": [],
-"snippet": "I've been on a fitness and health journey for the past 16 months and lost 90 pounds! I've been hitting the gym regularly for the past 6 months ...",
-"why": ""
-},
-{
-"id": "t3_1ygtqwz",
-"title": "Looking for sublease starting Jan",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygtqwz/looking_for_sublease_starting_jan/",
-"t": 1796837861,
-"author": "",
-"lists": [],
-"snippet": "My sublease ends soon and I'm looking for one starting in January. \u2022 Ideal Duration: Jan to August 2027, but open to a year long lease if necessary.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 122
+"checked_today": 129
 }
