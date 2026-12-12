@@ -1,5 +1,5 @@
 {
-"checked": 1797087989,
+"checked": 1797088894,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1543,11 +1543,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yergx9",
-"t": 1796646249,
-"topics": []
-},
 {
 "id": "t3_1yer37l",
 "t": 1796646249,
@@ -5756,9 +5751,26 @@
 "id": "t3_1yj3jch",
 "t": 1797085252,
 "topics": []
+},
+{
+"id": "t3_1yiv1ec",
+"t": 1797088854,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yiv1ec",
+"title": "BK ALL UTILITIES FURNISHED MASTER BED W FIRE ESCAPE AND WASHER DRYER ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yiv1ec/bk_all_utilities_furnished_master_bed_w_fire/",
+"t": 1797088854,
+"author": "",
+"lists": [],
+"snippet": "MOVE IN IMMEDIATELY !! MASTER Furnished Room - Dec 19 \u2013 May 20 - Open to shorter | $1650/mo | ALL UTILITIES INCLUDED - No credit check. Sunny\u2026",
+"why": ""
+},
 {
 "id": "t3_1yigp2u",
 "title": "Two Bedrooms Available in Amazing Astoria Apartment \u2013 January 1st!",
@@ -12945,18 +12957,6 @@
 "author": "",
 "lists": [],
 "snippet": "So basically... I need advice from real people, and I'm in quite the dilemma. I'll be graduating college at 17, a few months before my 18th ...",
-"why": ""
-},
-{
-"id": "t3_1yghipb",
-"title": "Immigrant in Florida wanting to move to NYC. Looking for help with housing and a job!",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yghipb/immigrant_in_florida_wanting_to_move_to_nyc/",
-"t": 1796837856,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone, I'm an immigrant currently living in Florida, and I'm looking to move to NYC for a better future. The political situation in ...",
 "why": ""
 }
 ],
