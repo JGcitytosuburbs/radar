@@ -1,5 +1,5 @@
 {
-"checked": 1797035656,
+"checked": 1797036561,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1544,11 +1544,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yegd12",
-"t": 1796591827,
-"topics": []
-},
 {
 "id": "t3_1yefypr",
 "t": 1796591827,
@@ -5768,9 +5763,38 @@
 "id": "t3_1yikini",
 "t": 1797031984,
 "topics": []
+},
+{
+"id": "t3_1yifeny",
+"t": 1797036512,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yifeny",
+"title": "Spa Recommendations",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yifeny/spa_recommendations/",
+"t": 1797036512,
+"author": "",
+"lists": [],
+"snippet": "Spa treatments are not really my thing and I don't live in JC so I'm hoping that someone could offer a recommendation for a nice clean, relaxing spa ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/james-madison-high-school-dallas-tx/gam36249d13e3",
+"title": "James Madison vs Inspired Vision - Girls Varsity Basketball 12/11/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/james-madison-high-school-dallas-tx/gam36249d13e3",
+"t": 1797032725,
+"author": "",
+"lists": [],
+"snippet": "Watch the James Madison vs Inspired Vision - Girls Varsity Basketball 12/11/2026 live and on demand online on the NFHS Network.",
+"why": ""
+},
 {
 "id": "t3_1yio3e0",
 "title": "r/NYCapartments on Reddit: Gramercy, Studio / 1 Bath - [1 Room] [Lease Takeover] [No Fee ...",
@@ -5901,6 +5925,18 @@
 "author": "",
 "lists": [],
 "snippet": "19 votes, 14 comments. 128 GLENWOOD AVE is a perfectly normal lot in a perfectly nice place for a perfectly normal house. A private individual\u2026",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ks/basketball/game/madison-vs-sedan/12-11-2026/?c=0f653629-2f35-4a77-b49c-c76f187c5267",
+"title": "Madison vs Sedan | Basketball | 12/11/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ks/basketball/game/madison-vs-sedan/12-11-2026/?c=0f653629-2f35-4a77-b49c-c76f187c5267",
+"t": 1797030839,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Madison (KS) vs Sedan (KS) Tournament Basketball Game on Fri, 12/11/2026.",
 "why": ""
 },
 {
@@ -12934,44 +12970,8 @@
 "lists": [],
 "snippet": "Hey everyone! Really wanted to go check out the Geminid shower and heard that Wharton State Park in NJ is a great place for stargazing near the\u2026",
 "why": ""
-},
-{
-"id": "https://www.versussportssimulator.com/womens-college-basketball/game-preview/2026-12-08/James%20Madison-vs-Liberty",
-"title": "James Madison vs Liberty Women's Basketball Prediction, Dec. 8, 2026",
-"sub": "",
-"where": "versussportssimulator.com",
-"url": "https://www.versussportssimulator.com/womens-college-basketball/game-preview/2026-12-08/James%20Madison-vs-Liberty",
-"t": 1796792898,
-"author": "",
-"lists": [],
-"snippet": "Versus projects James Madison to beat Liberty 57-56, with a 52% chance to win. Free Women's D1 women's college basketball game preview for Tuesday ...",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/balanced-effort-lifts-no-11-westfield-boys-ice-hockey-to-win-over-rival.html",
-"title": "Balanced effort lifts No. 11 Westfield boys ice hockey to win over rival - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/balanced-effort-lifts-no-11-westfield-boys-ice-hockey-to-win-over-rival.html",
-"t": 1796792888,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 09, 2026, 12:00 a.m.. Boys Hockey: Westfield vs Governor Livingston-New Providence on January 14, 2026 Chris Smok (37) of Westfield ...",
-"why": ""
-},
-{
-"id": "https://bangthebook.com/james-madison-dukes-vs-north-carolina-a-t-aggies-prediction-2026-12-09/",
-"title": "James Madison vs North Carolina A&T Basketball Prediction \u2013 Dec 9 - Bang The Book",
-"sub": "",
-"where": "bangthebook.com",
-"url": "https://bangthebook.com/james-madison-dukes-vs-north-carolina-a-t-aggies-prediction-2026-12-09/",
-"t": 1796792758,
-"author": "",
-"lists": [],
-"snippet": "James Madison visits North Carolina A&T in Greensboro. See how the Dukes' scoring and the Aggies' recent defensive results shape the pick.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 139
 }
