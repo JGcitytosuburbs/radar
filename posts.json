@@ -1,5 +1,5 @@
 {
-"checked": 1797051001,
+"checked": 1797051899,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1572,16 +1572,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yen9ah",
-"t": 1796599950,
-"topics": []
-},
-{
-"id": "t3_1yemh6u",
-"t": 1796600889,
-"topics": []
-},
 {
 "id": "t3_1yener4",
 "t": 1796603554,
@@ -5788,6 +5778,16 @@
 "id": "t3_1yihuzt",
 "t": 1797050949,
 "topics": []
+},
+{
+"id": "t3_1yistdz",
+"t": 1797043648,
+"topics": []
+},
+{
+"id": "t3_1yifp5s",
+"t": 1797033252,
+"topics": []
 }
 ],
 "held": [
@@ -5996,6 +5996,18 @@
 "why": ""
 },
 {
+"id": "t3_1yistdz",
+"title": "Hoboken",
+"sub": "UberEatsDrivers",
+"where": "r/UberEatsDrivers",
+"url": "https://www.reddit.com/r/UberEatsDrivers/comments/1yistdz/hoboken/",
+"t": 1797043648,
+"author": "",
+"lists": [],
+"snippet": "Comments Section ; Old Hoboken \u00b7 149. 14 ; DONT USE GPS IN NYC \u00b7 0. 153 ; What are the realities of moving to Hoboken from Brooklyn? 6. 66 ; Old Hoboken \u00b7 73.",
+"why": ""
+},
+{
 "id": "https://www.flohockey.tv/video/16582085-replay-home-2026-st-marys-vs-brantford-dec-11-6-pm",
 "title": "Replay: Home - 2026 St. Marys vs Brantford | Dec 11 @ 6 PM - FloHockey",
 "sub": "",
@@ -6137,6 +6149,18 @@
 "author": "",
 "lists": [],
 "snippet": "Spa treatments are not really my thing and I don't live in JC so I'm hoping that someone could offer a recommendation for a nice clean, relaxing spa ...",
+"why": ""
+},
+{
+"id": "t3_1yifp5s",
+"title": "Jersey City , Hoboken is it profitable and or busy",
+"sub": "grubhubdrivers",
+"where": "r/grubhubdrivers",
+"url": "https://www.reddit.com/r/grubhubdrivers/comments/1yifp5s/jersey_city_hoboken_is_it_profitable_and_or_busy/",
+"t": 1797033252,
+"author": "",
+"lists": [],
+"snippet": "Comments Section ; Cultural shock moving to Hoboken from Queens NY. 193 ; Feeling bad of moving to Hoboken. 34 ; Hello, Hoboken! Greetings from Hoboken.",
 "why": ""
 },
 {
@@ -12966,32 +12990,8 @@
 "lists": [],
 "snippet": "The matchup airs on FloCollege. The matchup's over/under is set at 144.5. James Madison vs. N.C. A&T Odds. James Madison ...",
 "why": ""
-},
-{
-"id": "https://keithparnell.com/basketball/mens-college-basketball/games/james-madison-at-north-carolina-a-t-2026-12-09/",
-"title": "James Madison vs. North Carolina A&T: Time, TV and Preview (Dec. 9, 2026) | KP Sports",
-"sub": "",
-"where": "keithparnell.com",
-"url": "https://keithparnell.com/basketball/mens-college-basketball/games/james-madison-at-north-carolina-a-t-2026-12-09/",
-"t": 1796822987,
-"author": "",
-"lists": [],
-"snippet": "James Madison Dukes at North Carolina A&T Aggies, Dec. 9, 2026 at 7:00 PM ET at Ellis Corbett Sports Center, Greensboro, NC on FloSports.",
-"why": ""
-},
-{
-"id": "https://www.actionnetwork.com/ncaab-game/james-madison-north-carolina-at-score-odds-december-9-2026/298193",
-"title": "James Madison vs North Carolina A&T Odds, Picks & Predictions - December 9, 2026",
-"sub": "",
-"where": "actionnetwork.com",
-"url": "https://www.actionnetwork.com/ncaab-game/james-madison-north-carolina-at-score-odds-december-9-2026/298193",
-"t": 1796822518,
-"author": "",
-"lists": [],
-"snippet": "See betting odds, player props, and live scores for the James Madison Dukes vs North Carolina A&T Aggies College Basketball game on December 9, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 149
 }
