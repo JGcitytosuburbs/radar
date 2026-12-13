@@ -1,8 +1,36 @@
 {
-"checked": 1797203735,
+"checked": 1797204644,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yjzp44",
+"title": "ISO: Affordable Studio or 1-Bedroom Apartment \u2013 Late January 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjzp44/iso_affordable_studio_or_1bedroom_apartment_late/",
+"t": 1797204603,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi everyone! I'm relocating from South Florida to New York and looking for an affordable private apartment available toward the end of January ...",
+"why": ""
+},
+{
+"id": "t3_1yjzbjn",
+"title": "Looking for 1br / studio Jan 31 first date/feb1st around 2700 max",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjzbjn/looking_for_1br_studio_jan_31_first_datefeb1st/",
+"t": 1797204603,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hey all. Checking the waters early for anybody possibly looking to longer term sublease or lease transfer their studio/ 1bed.",
+"why": ""
+},
 {
 "id": "t3_1yjx65n",
 "title": "Desperately looking for a place to stay",
@@ -1640,7 +1668,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 38
+"count": 39
 },
 {
 "key": "commute",
@@ -1672,31 +1700,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yg4bsv",
-"t": 1796757842,
-"topics": []
-},
-{
-"id": "t3_1yg1mnl",
-"t": 1796757842,
-"topics": []
-},
-{
-"id": "t3_1yg53ss",
-"t": 1796757842,
-"topics": []
-},
-{
-"id": "t3_1yg475q",
-"t": 1796757842,
-"topics": []
-},
-{
-"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gama0248f3f1f",
-"t": 1796711111,
-"topics": []
-},
 {
 "id": "t3_1yg5zi3",
 "t": 1796761441,
@@ -5903,9 +5906,108 @@
 "id": "t3_1yk68jk",
 "t": 1797203685,
 "topics": []
+},
+{
+"id": "t3_1yk74ae",
+"t": 1797204596,
+"topics": []
+},
+{
+"id": "t3_1yjzp44",
+"t": 1797204603,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yk2d0z",
+"t": 1797204603,
+"topics": []
+},
+{
+"id": "t3_1yk0kty",
+"t": 1797204603,
+"topics": []
+},
+{
+"id": "t3_1yjzbjn",
+"t": 1797204603,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yk2d0z",
+"title": "Hii looking for room move in December 23, anything under 1200 pls",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yk2d0z/hii_looking_for_room_move_in_december_23_anything/",
+"t": 1797204603,
+"author": "",
+"lists": [],
+"snippet": "Comments Section ; Moving company recommendations??? 46 upvotes \u00b7 146 comments ; [Listing] West Village full furnished studio near Cristopher 1 | $3200 ...",
+"why": ""
+},
+{
+"id": "t3_1yk0kty",
+"title": "Downtown studio space for sublet",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yk0kty/downtown_studio_space_for_sublet/",
+"t": 1797204603,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, I have a studio space in Chinatown/dime Square area for sublet available ASAP up to three months 3k a mo reach out if interested.",
+"why": ""
+},
+{
+"id": "t3_1yk6o7u",
+"title": "Am I getting screwed? Why are my closing costs so expensive?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk6o7u/am_i_getting_screwed_why_are_my_closing_costs_so/",
+"t": 1797204600,
+"author": "",
+"lists": [],
+"snippet": "First-time home buyer in the Monterey Bay Area, California. 30 year fixed rate.",
+"why": ""
+},
+{
+"id": "t3_1yk6u7m",
+"title": "Careful posting key photos",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk6u7m/careful_posting_key_photos/",
+"t": 1797204600,
+"author": "",
+"lists": [],
+"snippet": "This person on TikTok evenafterfree showed how you can 3D print a key using free GitHub tools from a single clear photo. Try and obscure your key\u2026",
+"why": ""
+},
+{
+"id": "t3_1yk6kit",
+"title": "Got the keys! Hamilton, Canada. 850K @ 3.79% Adjustable.",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk6kit/got_the_keys_hamilton_canada_850k_379_adjustable/",
+"t": 1797204600,
+"author": "",
+"lists": [],
+"snippet": "104 votes, 30 comments. Interest rate hiked the day we closed, so our new rate is 4.05%, but we are officially in our new home!!!!",
+"why": ""
+},
+{
+"id": "t3_1yk74ae",
+"title": "Pictures from 50 Hudson",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yk74ae/pictures_from_50_hudson/",
+"t": 1797204596,
+"author": "",
+"lists": [],
+"snippet": "Nice view. I wish one of these buildings would open a public observatory, though. Late-Temporary1043. \u2022. in 23h. Good good good good.",
+"why": ""
+},
 {
 "id": "t3_1yk70ug",
 "title": "Quickchek charging 3 dollars for air in Red Bank.",
@@ -13033,80 +13135,8 @@
 "lists": [],
 "snippet": "524K subscribers in the newjersey community. News, discussion, and current events for the state of New Jersey.",
 "why": ""
-},
-{
-"id": "t3_1yhwqqp",
-"title": "It was hard to find things to do in AC...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhwqqp/it_was_hard_to_find_things_to_do_in_ac/",
-"t": 1796949807,
-"author": "",
-"lists": [],
-"snippet": "so I made a comprehensive guide to all things going on in Atlantic City. AC Now The goal here is - clarity - getting people to do things they\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhqph0",
-"title": "Hire Me!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhqph0/hire_me/",
-"t": 1796949807,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for my next full-time opportunity and I'm willing to pay a $100 \u201cfinder's fee\u201d to anyone who connects me with the right job that actually ...",
-"why": ""
-},
-{
-"id": "t3_1yhwaaj",
-"title": "Lowball offer on a house with obvious issues?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhwaaj/lowball_offer_on_a_house_with_obvious_issues/",
-"t": 1796948914,
-"author": "",
-"lists": [],
-"snippet": "Hardwood floors need to be refinished. Upstairs floors slightly sloping towards center of the house. Old windows with obvious holes/insulation issues ...",
-"why": ""
-},
-{
-"id": "t3_1yhprd7",
-"title": "Working on a climbing gym pricing & event tracker, open to ideas!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yhprd7/working_on_a_climbing_gym_pricing_event_tracker/",
-"t": 1796948909,
-"author": "",
-"lists": [],
-"snippet": "Hi all! I'm Chudy, an NYU student who's spent way too much time gym-hopping around NYC and NJ (Method, VITAL LES/BK, Brooklyn Bouldering Project, ...",
-"why": ""
-},
-{
-"id": "t3_1yhv2xu",
-"title": "[Trigger Warning] Zuppa votes to spend 1.2M of your tax dollars",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yhv2xu/trigger_warning_zuppa_votes_to_spend_12m_of_your/",
-"t": 1796948909,
-"author": "",
-"lists": [],
-"snippet": "12 votes, 35 comments. Why didn't we boo Joel? Because no one expects anything out of that doof, but Zuppa you were supposed to rise above the\u2026",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=R3hTlNgZKZU",
-"title": "Madison vs Mansfield Summit Varsity Basketball LIVE - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=R3hTlNgZKZU",
-"t": 1796946165,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Mansfield Summit - 2026 Texas High School Basketball Live Stream : Madison Mavericks High School : Mansfield Summit Jaguars High ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 197
+"checked_today": 202
 }
