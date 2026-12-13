@@ -1,5 +1,5 @@
 {
-"checked": 1797181140,
+"checked": 1797182037,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1658,21 +1658,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yfsltp",
-"t": 1796731699,
-"topics": []
-},
-{
-"id": "t3_1yfot16",
-"t": 1796731699,
-"topics": []
-},
-{
-"id": "t3_1yflw74",
-"t": 1796731699,
-"topics": []
-},
 {
 "id": "t3_1yfm09t",
 "t": 1796731699,
@@ -5893,9 +5878,60 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yjyukr",
+"t": 1797181986,
+"topics": []
+},
+{
+"id": "t3_1yjyin0",
+"t": 1797181986,
+"topics": []
+},
+{
+"id": "t3_1yjxzdo",
+"t": 1797181986,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yjyukr",
+"title": "Jets flying over Union county",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjyukr/jets_flying_over_union_county/",
+"t": 1797181986,
+"author": "",
+"lists": [],
+"snippet": "Our pedo dictator was around yesterday, so likely related to that and army/navy game. Linenoise77. \u2022.",
+"why": ""
+},
+{
+"id": "t3_1yjyin0",
+"title": "Holly Jolly Market @ Princeton MarketFair",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjyin0/holly_jolly_market_princeton_marketfair/",
+"t": 1797181986,
+"author": "",
+"lists": [],
+"snippet": "This weekend and next weekend, myself and many other handcrafted artisans are vending at the annual holiday popup market within the Princeton\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjxzdo",
+"title": "Recs for a minibus/charter bus from Great Neck to North Jersey and back (date TBD, short notice",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjxzdo/recs_for_a_minibuscharter_bus_from_great_neck_to/",
+"t": 1797181986,
+"author": "",
+"lists": [],
+"snippet": "Don't know anyone up there, but with a standard NJ Drivers license you are allowed 14 passengers. Lots of the rental companies have 15 passenger\u2026",
+"why": ""
+},
 {
 "id": "t3_1yjunz5",
 "title": "Apartment Swap: Berlin for New York City | Late December \u2013 January",
@@ -13059,44 +13095,8 @@
 "lists": [],
 "snippet": "Looking to do something on the side . I live in Kendall park near princeton and Hamilton if that helps.",
 "why": ""
-},
-{
-"id": "t3_1yhp0c2",
-"title": "Does anyone know about Quality Gental Dental Care in East Orange NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhp0c2/does_anyone_know_about_quality_gental_dental_care/",
-"t": 1796928672,
-"author": "",
-"lists": [],
-"snippet": "The commercials they play for this place are absolutely horrific, gums dripping blood, rotting teeth, some of the most graphic images Ive ever seen, ...",
-"why": ""
-},
-{
-"id": "https://www.cbssports.com/watch/general/video/fenway-bowl-predictions-james-madison-vs-pitt",
-"title": "Fenway Bowl Picks: James Madison vs. Pitt - CBS Sports",
-"sub": "",
-"where": "cbssports.com",
-"url": "https://www.cbssports.com/watch/general/video/fenway-bowl-predictions-james-madison-vs-pitt",
-"t": 1796927887,
-"author": "",
-"lists": [],
-"snippet": "Fenway Bowl Picks: James Madison vs. Pitt \u00b7 Danny Kanell & Leger Douzable join Tommy Tran to pick Pitt vs JMU on CBS Sports HQ. \u00b7 More Live & Upcoming.",
-"why": ""
-},
-{
-"id": "t3_1yhn5y8",
-"title": "Warsaw (Wilanow), 625k Eur, 5,5%, 30% down payment : r/FirstTimeHomeBuyer - We did it",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhn5y8/we_did_it_warsaw_wilanow_625k_eur_55_30_down/",
-"t": 1796927777,
-"author": "",
-"lists": [],
-"snippet": "After a good year finally bought a place for me and my wife. Put down 30% and took around 450k eur loan. 102 square meters + 70m terrace, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 173
+"checked_today": 171
 }
