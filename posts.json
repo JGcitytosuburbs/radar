@@ -1,5 +1,5 @@
 {
-"checked": 1797202838,
+"checked": 1797203735,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1672,16 +1672,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yg49h7",
-"t": 1796757831,
-"topics": []
-},
-{
-"id": "t3_1yg5b60",
-"t": 1796757842,
-"topics": []
-},
 {
 "id": "t3_1yg4bsv",
 "t": 1796757842,
@@ -5903,9 +5893,43 @@
 "id": "t3_1yk3lbz",
 "t": 1797200985,
 "topics": []
+},
+{
+"id": "t3_1yk70ug",
+"t": 1797203685,
+"topics": []
+},
+{
+"id": "t3_1yk68jk",
+"t": 1797203685,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yk70ug",
+"title": "Quickchek charging 3 dollars for air in Red Bank.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yk70ug/quickchek_charging_3_dollars_for_air_in_red_bank/",
+"t": 1797203685,
+"author": "",
+"lists": [],
+"snippet": "I honestly wish Wawa would charge for air. Maybe savages would break the machines less often. It's like worse odds than a coin toss pulling into ...",
+"why": ""
+},
+{
+"id": "t3_1yk68jk",
+"title": "Looking for a night of Salsa dancing in northern Ocean or southern Monmouth county",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yk68jk/looking_for_a_night_of_salsa_dancing_in_northern/",
+"t": 1797203685,
+"author": "",
+"lists": [],
+"snippet": "My wife's 40th is in January, and she wants to go salsa dancing. We used to go to Europa South in Point Beach on Saturday nights, ...",
+"why": ""
+},
 {
 "id": "t3_1yhw85q",
 "title": "Not sure what to do about NJ DOL",
@@ -11647,11 +11671,11 @@
 "title": "What is the worst natural disaster you have lived through while living in NJ?",
 "sub": "newjersey",
 "where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yieanc/what_is_the_worst_natural_disaster_you_have_lived/",
+"url": "https://www.reddit.com/r/newjersey/comments/1yieanc/what_is_the_worst_natural_disaster_you_have_lived/video/",
 "t": 1797006674,
 "author": "",
 "lists": [],
-"snippet": "33 votes, 73 comments. Sandy Never heard multiple trees falling throughout the night (or day) before or since Never seen trees snapped in half 5 ...",
+"snippet": "132 votes, 302 comments. I would say the two horrendous winters in New Jersey. 1993-94 and 1995-96 we had snow accumulations of 76 inches both ...",
 "why": ""
 },
 {
@@ -13081,32 +13105,8 @@
 "lists": [],
 "snippet": "Madison vs Mansfield Summit - 2026 Texas High School Basketball Live Stream : Madison Mavericks High School : Mansfield Summit Jaguars High ...",
 "why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=GQFdSlsfp3Q",
-"title": "Madison vs Richwood - Varsity Girls Basketball LIVE - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=GQFdSlsfp3Q",
-"t": 1796945708,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Richwood - 2026 Louisiana High School Girls Basketball Live Stream : Madison Jaguars High School : Richwood Rams High School ...",
-"why": ""
-},
-{
-"id": "t3_1yhuek4",
-"title": "Rent stabilized 1 bedroom in Kensington Brooklyn $2250",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yhuek4/rent_stabilized_1_bedroom_in_kensington_brooklyn/",
-"t": 1796945306,
-"author": "",
-"lists": [],
-"snippet": "Available for lease 12/15 start date pr Jan 1 move in. 16-18 month term. 3rd floor walk up 1 bedroom 1 bath Laundry in building.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 195
+"checked_today": 197
 }
