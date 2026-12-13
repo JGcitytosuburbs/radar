@@ -1,5 +1,5 @@
 {
-"checked": 1797185648,
+"checked": 1797186547,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1640,7 +1640,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 41
+"count": 42
 },
 {
 "key": "commute",
@@ -1664,7 +1664,7 @@
 },
 {
 "key": "selling",
-"count": 5
+"count": 6
 },
 {
 "key": "taxes",
@@ -1672,31 +1672,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yfzjs9",
-"t": 1796743386,
-"topics": []
-},
-{
-"id": "t3_1yflmti",
-"t": 1796743396,
-"topics": []
-},
-{
-"id": "t3_1yfyolj",
-"t": 1796743396,
-"topics": []
-},
-{
-"id": "t3_1yfzbt3",
-"t": 1796746996,
-"topics": []
-},
-{
-"id": "t3_1yfw2st",
-"t": 1796747002,
-"topics": []
-},
 {
 "id": "t3_1yg0ntg",
 "t": 1796747006,
@@ -5911,9 +5886,110 @@
 "id": "t3_1yjz89y",
 "t": 1797185596,
 "topics": []
+},
+{
+"id": "t3_1yjxeej",
+"t": 1797186499,
+"topics": []
+},
+{
+"id": "t3_1yjx061",
+"t": 1797186499,
+"topics": [
+"selling"
+]
+},
+{
+"id": "t3_1yjzgbm",
+"t": 1797186499,
+"topics": []
+},
+{
+"id": "t3_1yjy6oz",
+"t": 1797186499,
+"topics": []
+},
+{
+"id": "t3_1yjyi3x",
+"t": 1797186501,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yk06xp",
+"title": "Gift Ideas for In-Laws helping SUBSTANTIALLY with downpayment for first home",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk06xp/gift_ideas_for_inlaws_helping_substantially_with/",
+"t": 1797186505,
+"author": "",
+"lists": [],
+"snippet": "Hi all! My mother/father in law and my sister/brother in-laws are both helping us substantially with a down payment for a house (over 50%). Home\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjyi3x",
+"title": "Tell the Port Authority what you think of their 2027 Budget!!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjyi3x/tell_the_port_authority_what_you_think_of_their/",
+"t": 1797186501,
+"author": "",
+"lists": [],
+"snippet": "The PA's structure means they have shockingly little public accountability, but this is one of the few chances PATH riders have to make ourselves\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjxeej",
+"title": "UFOS",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yjxeej/ufos/",
+"t": 1797186499,
+"author": "",
+"lists": [],
+"snippet": "Genuinely curious if any Hoboken natives ever experienced seeing a ufo in Hoboken? I lived in Hoboken for about 24 years before I moved and I\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjx061",
+"title": "Selling Santacon Ticket",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yjx061/selling_santacon_ticket/",
+"t": 1797186499,
+"author": "",
+"lists": [],
+"snippet": "Selling 1 Hoboken SantaCon ticket for Saturday, December 19! 10am Texas Arizona check-in. Paid $42, asking $30! DM me if interested!",
+"why": ""
+},
+{
+"id": "t3_1yjzgbm",
+"title": "all path trains suspended",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yjzgbm/all_path_trains_suspended/",
+"t": 1797186499,
+"author": "",
+"lists": [],
+"snippet": "Apparently there was some explosion that took out some of the main electrical systems - hence the system-wide signal issue.",
+"why": ""
+},
+{
+"id": "t3_1yjy6oz",
+"title": "More flyovers??",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yjy6oz/more_flyovers/",
+"t": 1797186499,
+"author": "",
+"lists": [],
+"snippet": "Anyone else hearing planes? I haven't been able to see any of them but I've been hearing loud planes for a few seconds at a time.",
+"why": ""
+},
 {
 "id": "t3_1yjz89y",
 "title": "I love my nation New Jersey",
@@ -13040,78 +13116,6 @@
 "author": "",
 "lists": [],
 "snippet": "I'm under contract for a home in New York. My current lender has already issued a mortgage commitment, although the contractual mortgage ...",
-"why": ""
-},
-{
-"id": "t3_1yh9i0j",
-"title": "Not sure if this is the right sub for this. Trying to retire early, need some advice.",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yh9i0j/not_sure_if_this_is_the_right_sub_for_this_trying/",
-"t": 1796931395,
-"author": "",
-"lists": [],
-"snippet": "So I started shopping and thinking of ways to use the purchase as rental income when I eventually retire from my business. But with interest rates ...",
-"why": ""
-},
-{
-"id": "t3_1yh6tzg",
-"title": "Is there a conflict of my contractor knows the listing agent and suddenly I'm encouraged to ...",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yh6tzg/is_there_a_conflict_of_my_contractor_knows_the/",
-"t": 1796931395,
-"author": "",
-"lists": [],
-"snippet": "I'm in escrow to buy a fixer upper. I sent a handyman to go check it out giving him the listing agents name and number and gave the agent his ...",
-"why": ""
-},
-{
-"id": "t3_1yhnewj",
-"title": "Texas STR rules: does a 24/7 local contact or third-party HOT tax filer need a TREC or CPA license?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yhnewj/texas_str_rules_does_a_247_local_contact_or/",
-"t": 1796931395,
-"author": "",
-"lists": [],
-"snippet": "Under Texas Occ. Code \u00a7901.456(e)(3) and Tax Code \u00a7111.023, can a non-CPA bookkeeper prepare and file monthly state/local Hotel Occupancy Tax reports ...",
-"why": ""
-},
-{
-"id": "t3_1yh4c2g",
-"title": "Should I sell and just invest my profit ?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yh4c2g/should_i_sell_and_just_invest_my_profit/",
-"t": 1796931395,
-"author": "",
-"lists": [],
-"snippet": "I have around 92k left on the loan. Condo units in this same complex are now selling for 270-300k. My home was a dump when I bought it but I've fixed ...",
-"why": ""
-},
-{
-"id": "t3_1yh8x4a",
-"title": "Finally sold our house after 7 months on the market.",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yh8x4a/finally_sold_our_house_after_7_months_on_the/",
-"t": 1796931395,
-"author": "",
-"lists": [],
-"snippet": "166 votes, 36 comments. We listed our very old house beginning of May in a smallish town 40 minutes from The Triangle/RDU, NC. We lived in it for\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhq2qn",
-"title": "Finally found an apartment I love in Manhattan, but just found out I might lose my job. Should ...",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yhq2qn/finally_found_an_apartment_i_love_in_manhattan/",
-"t": 1796931388,
-"author": "",
-"lists": [],
-"snippet": "I've been saving money for quite some time with the goal of purchasing my own place in NYC. I currently live in a quiet neighborhood in Brooklyn\u2026",
 "why": ""
 }
 ],
