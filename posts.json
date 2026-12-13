@@ -1,5 +1,5 @@
 {
-"checked": 1797186547,
+"checked": 1797187450,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1672,11 +1672,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yg0ntg",
-"t": 1796747006,
-"topics": []
-},
 {
 "id": "t3_1yfztw6",
 "t": 1796747006,
@@ -5915,9 +5910,26 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yjhgw7",
+"t": 1797187410,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yjhgw7",
+"title": "Trying to fix Banging radiator - is this 2 pipe or 1 pipe?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjhgw7/trying_to_fix_banging_radiator_is_this_2_pipe_or/",
+"t": 1797187410,
+"author": "",
+"lists": [],
+"snippet": "Right side pics 1-3 Left side pics 4-5 Which way is it supposed to tilt ?",
+"why": ""
+},
 {
 "id": "t3_1yk06xp",
 "title": "Gift Ideas for In-Laws helping SUBSTANTIALLY with downpayment for first home",
@@ -13105,20 +13117,8 @@
 "lists": [],
 "snippet": "We bought a 3/2 in rural KY in 2023 and paid it off last year. We are in the moving out of state for work and decided to put the house on the ...",
 "why": ""
-},
-{
-"id": "t3_1yhet8w",
-"title": "NY Homebuyer \u2014 Can sellers suddenly impose a Time of the Essence deadline if I switch lenders?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yhet8w/ny_homebuyer_can_sellers_suddenly_impose_a_time/",
-"t": 1796931395,
-"author": "",
-"lists": [],
-"snippet": "I'm under contract for a home in New York. My current lender has already issued a mortgage commitment, although the contractual mortgage ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 179
+"checked_today": 178
 }
