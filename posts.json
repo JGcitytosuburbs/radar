@@ -1,5 +1,5 @@
 {
-"checked": 1797188355,
+"checked": 1797189257,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1656,7 +1656,7 @@
 },
 {
 "key": "coop",
-"count": 7
+"count": 6
 },
 {
 "key": "towns",
@@ -1672,18 +1672,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yfztw6",
-"t": 1796747006,
-"topics": []
-},
-{
-"id": "t3_1yfv2pf",
-"t": 1796732278,
-"topics": [
-"coop"
-]
-},
 {
 "id": "t3_1yfy7hw",
 "t": 1796749707,
@@ -5915,9 +5903,43 @@
 "id": "t3_1yjhgw7",
 "t": 1797187410,
 "topics": []
+},
+{
+"id": "t3_1yk1u4e",
+"t": 1797189204,
+"topics": []
+},
+{
+"id": "t3_1yk2b06",
+"t": 1797189204,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yk1u4e",
+"title": "Weehawken and Northern NJ History at the Weehawken Time Machine",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yk1u4e/weehawken_and_northern_nj_history_at_the/",
+"t": 1797189204,
+"author": "",
+"lists": [],
+"snippet": "Come visit our newly revamped history site for over 1300 pictures, artifacts, books and more about the history of Weehawken and the surrounding ...",
+"why": ""
+},
+{
+"id": "t3_1yk2b06",
+"title": "I know this will make me sound like a Grinch, but Santa parades with sirens going should be illegal.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yk2b06/i_know_this_will_make_me_sound_like_a_grinch_but/",
+"t": 1797189204,
+"author": "",
+"lists": [],
+"snippet": "I don't know where else to put this lol. I enjoy the Holiday season as much as the next guy, but the hours of sirens wailing while the Santa ...",
+"why": ""
+},
 {
 "id": "t3_1yjhgw7",
 "title": "Trying to fix Banging radiator - is this 2 pipe or 1 pipe?",
@@ -13092,30 +13114,6 @@
 "author": "",
 "lists": [],
 "snippet": "Hey everyone! I'm moving to New Jersey from out of state and looking for an opportunity to work in an upscale, boutique barbershop or salon that\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhgpr4",
-"title": "House for sale, newly renovated inside, trashed on outside.",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yhgpr4/house_for_sale_newly_renovated_inside_trashed_on/",
-"t": 1796931395,
-"author": "",
-"lists": [],
-"snippet": "10 votes, 28 comments. Wife and I have been looking at houses for about a year now. We just recently looked at a house we liked. But\u2026",
-"why": ""
-},
-{
-"id": "t3_1yh7fyd",
-"title": "Sell at a loss or rent",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yh7fyd/sell_at_a_loss_or_rent/",
-"t": 1796931395,
-"author": "",
-"lists": [],
-"snippet": "We bought a 3/2 in rural KY in 2023 and paid it off last year. We are in the moving out of state for work and decided to put the house on the ...",
 "why": ""
 }
 ],
