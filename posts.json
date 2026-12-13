@@ -1,5 +1,5 @@
 {
-"checked": 1797191965,
+"checked": 1797192864,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1672,21 +1672,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yg0cd2",
-"t": 1796749710,
-"topics": []
-},
-{
-"id": "t3_1yfz5wk",
-"t": 1796749710,
-"topics": []
-},
-{
-"id": "t3_1yg1ug9",
-"t": 1796750609,
-"topics": []
-},
 {
 "id": "t3_1yg1iyb",
 "t": 1796750609,
@@ -5913,9 +5898,48 @@
 "id": "t3_1yjhuyj",
 "t": 1797191028,
 "topics": []
+},
+{
+"id": "t3_1yk2u27",
+"t": 1797192814,
+"topics": []
+},
+{
+"id": "t3_1yk3if0",
+"t": 1797192814,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/kennedy-paterson-vs-ridgewood/12-19-2026/?c=5fc4b5a8-9740-44e5-9f56-81987af7157a",
+"t": 1797160288,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yk2u27",
+"title": "Horseman of the apocalypse (Oakland Bagel & Pastry)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yk2u27/horseman_of_the_apocalypse_oakland_bagel_pastry/",
+"t": 1797192814,
+"author": "",
+"lists": [],
+"snippet": "The AI was the last nail in the coffin for me. Upvote 11. Downvote 5 Go to comments. Share. Comments Section.",
+"why": ""
+},
+{
+"id": "t3_1yk3if0",
+"title": "Sherrill on if she bumps into Hegseth what she would say: \"Resign\"",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yk3if0/sherrill_on_if_she_bumps_into_hegseth_what_she/",
+"t": 1797192814,
+"author": "",
+"lists": [],
+"snippet": "Governor Sherrill has more courage and patriotism in her little toe than Kegsbreath has in his entire testosterone supplemented body!",
+"why": ""
+},
 {
 "id": "t3_1yjhuyj",
 "title": "Best spas, breweries for gift cards?",
@@ -7090,6 +7114,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Summit vs Tyee Washington game on Dec 14, 2026.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/kennedy-paterson-vs-ridgewood/12-19-2026/?c=5fc4b5a8-9740-44e5-9f56-81987af7157a",
+"title": "Ridgewood vs Kennedy | Basketball | 12/19/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/kennedy-paterson-vs-ridgewood/12-19-2026/?c=5fc4b5a8-9740-44e5-9f56-81987af7157a",
+"t": 1797160288,
+"author": "",
+"lists": [],
+"snippet": "The Ridgewood varsity basketball team has an away non-conference game @ Kennedy (Paterson, NJ) on Saturday, December 19 @ 3:30p.",
 "why": ""
 },
 {
@@ -13079,44 +13115,8 @@
 "lists": [],
 "snippet": "What did they offer you on a fixed term instead of that variable. I bought a place in April and it was 3.7 var and 3.9 fixed, which was the wiser ...",
 "why": ""
-},
-{
-"id": "t3_1yhseit",
-"title": "\u201cVerbal\u201d acceptance but awaiting the signed purchase agreement anxiety",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhseit/verbal_acceptance_but_awaiting_the_signed/",
-"t": 1796937167,
-"author": "",
-"lists": [],
-"snippet": "My partner and I walked away from a new construction townhome just as we were about to make an offer\u2014this happened on Tuesday.",
-"why": ""
-},
-{
-"id": "t3_1yhog3u",
-"title": "I did it! Madrid, 280.000\u20ac, 2.55% fixed",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhog3u/i_did_it_madrid_280000_255_fixed/",
-"t": 1796937167,
-"author": "",
-"lists": [],
-"snippet": "95 votes, 13 comments. This was quite a lucky buy... Bought a terrain 30 mins from Madrid last year where I wanted to build the house, but I was\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhqhzz",
-"title": "Moving out of my East Williamsburg apartment ($2549 including utilities)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yhqhzz/moving_out_of_my_east_williamsburg_apartment_2549/",
-"t": 1796934103,
-"author": "",
-"lists": [],
-"snippet": "Apartment details: 125 square feet room, including bathroom, furnished. Amenities include: fitness center, laundry room and roof deck Location: 9\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 175
+"checked_today": 177
 }
