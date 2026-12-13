@@ -1,5 +1,5 @@
 {
-"checked": 1797145429,
+"checked": 1797155071,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1705,7 +1705,7 @@
 },
 {
 "key": "schools",
-"count": 22
+"count": 20
 },
 {
 "key": "family",
@@ -1729,89 +1729,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yff7sd",
-"t": 1796689450,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yfh6u1",
-"t": 1796689450,
-"topics": [
-"afford"
-]
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/kennedy-paterson-vs-montclair/12-12-2026/?c=7fc6f435-14cb-42bd-b38e-b2c32f7998e1",
-"t": 1796679269,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/delbarton-morristown-vs-phillipsburg/jv/12-7-2026/?c=688c3686-0ad5-4b79-ad1f-75d1372a0e23",
-"t": 1796672974,
-"topics": []
-},
-{
-"id": "t3_1yepqds",
-"t": 1796611572,
-"topics": []
-},
-{
-"id": "t3_1yfhvzl",
-"t": 1796690304,
-"topics": []
-},
-{
-"id": "t3_1yfjjt7",
-"t": 1796697084,
-"topics": []
-},
-{
-"id": "t3_1yf0y8s",
-"t": 1796697084,
-"topics": []
-},
-{
-"id": "t3_1yfb2az",
-"t": 1796697084,
-"topics": []
-},
-{
-"id": "t3_1yfdjhb",
-"t": 1796697084,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yfh8be",
-"t": 1796697087,
-"topics": []
-},
-{
-"id": "t3_1yfgkqb",
-"t": 1796697087,
-"topics": []
-},
-{
-"id": "t3_1yfi7m4",
-"t": 1796697087,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yficag",
-"t": 1796697089,
-"topics": []
-},
-{
-"id": "t3_1yfdpnz",
-"t": 1796697089,
-"topics": []
-},
 {
 "id": "t3_1yfir93",
 "t": 1796697089,
@@ -5954,9 +5871,268 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/madison-boys-ice-hockey-doubles-up-montville-in-divisional-clash.html",
 "t": 1797129733,
 "topics": []
+},
+{
+"id": "t3_1yjngpg",
+"t": 1797155021,
+"topics": []
+},
+{
+"id": "t3_1yjo1f7",
+"t": 1797155021,
+"topics": []
+},
+{
+"id": "t3_1yjlhmq",
+"t": 1797155021,
+"topics": []
+},
+{
+"id": "t3_1yjnccj",
+"t": 1797155027,
+"topics": []
+},
+{
+"id": "t3_1yjib5a",
+"t": 1797155031,
+"topics": []
+},
+{
+"id": "t3_1yjp909",
+"t": 1797155031,
+"topics": []
+},
+{
+"id": "t3_1yjpqe1",
+"t": 1797155031,
+"topics": []
+},
+{
+"id": "t3_1yjlnww",
+"t": 1797155031,
+"topics": []
+},
+{
+"id": "t3_1yjnvq4",
+"t": 1797155031,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yjev5h",
+"t": 1797155031,
+"topics": []
+},
+{
+"id": "t3_1yjjju5",
+"t": 1797155031,
+"topics": []
+},
+{
+"id": "t3_1yjn3ka",
+"t": 1797155031,
+"topics": []
+},
+{
+"id": "t3_1yjfwy3",
+"t": 1797155031,
+"topics": []
+},
+{
+"id": "t3_1yjk25s",
+"t": 1797155031,
+"topics": []
+},
+{
+"id": "t3_1yjmnyh",
+"t": 1797155031,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yjib5a",
+"title": "r/NYCapartments on Reddit: Gramercy, Studio / 1 Bath - [1 Room] [Lease Takeover] [No Fee ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjib5a/gramercy_studio_1_bath_1_room_lease_takeover_no/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to take over my apartment ASAP. The building will give the new tenant a new 12-month lease. The details \u2022 \u2060Rent: $3675/month ...",
+"why": ""
+},
+{
+"id": "t3_1yjp909",
+"title": "Private room + en suite bathroom in Crown Heights, Brooklyn",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjp909/private_room_en_suite_bathroom_in_crown_heights/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! My partner and I are looking for one roommate to share our spacious four-bedroom apartment with us and our two cats. We're looking for a ...",
+"why": ""
+},
+{
+"id": "t3_1yjpqe1",
+"title": "How legit is Openigloo for NYC buildings?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjpqe1/how_legit_is_openigloo_for_nyc_buildings/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "Looking at a couple apartments in Brooklyn and wondering if openigloo is actually reliable for checking landlord history, building violations, ...",
+"why": ""
+},
+{
+"id": "t3_1yjlnww",
+"title": "2 unfurnished rooms in 3BR/1BA \u2013 East Village (151 2nd Ave) \u2013 Feb 1 to May 31, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjlnww/2_unfurnished_rooms_in_3br1ba_east_village_151/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "2 unfurnished bedrooms available in a 3BR/1BA on 151 SEE COMMENT SECTION FOR VIRTUAL WALKTHROUGH 2nd Ave (East Village) Includes shared kitchen ...",
+"why": ""
+},
+{
+"id": "t3_1yjnvq4",
+"title": "$2000Brooklyn Industry city Large luxury private room with own bedroom sublease ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjnvq4/2000brooklyn_industry_city_large_luxury_private/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "Original price is 2450, discount to 2000; Super convenient commute: Right across from Industry City, a 3-minute walk to the 36th St subway station ...",
+"why": ""
+},
+{
+"id": "t3_1yjev5h",
+"title": "Downtown JC across from PATH $3300/Month: Private Master Bedroom + WIC with a Large ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjev5h/downtown_jc_across_from_path_3300month_private/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "True Top Floor Living in DT Private Master Bedroom + WIC with a Large Balcony with quick, easy 10 min access to NYC/JC/NWK! (ONE PRICE - ALL\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjjju5",
+"title": "$1,000 rent credit referral for The Rocklyn (20 Rockwell Pl)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjjju5/1000_rent_credit_referral_for_the_rocklyn_20/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "For anyone looking to move into a new apartment \u2014 DM me if you want a $1000 rent credit for moving in, plus the full honest run-down of living at\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjn3ka",
+"title": "Do we actually believe housing costs could ever go down?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjn3ka/do_we_actually_believe_housing_costs_could_ever/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "Everyone says nyc is a bubble that's about to pop (they've been saying that for decades now lol). But now with Mandami and his plan to ...",
+"why": ""
+},
+{
+"id": "t3_1yjfwy3",
+"title": "East Village 1 bed / 1 bath - $3,500/month",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjfwy3/east_village_1_bed_1_bath_3500month/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "This is for an entire 1 bedroom apartment, nothing will be shared. Open to long term or short term lease, DM with info about yourself. Thanks!",
+"why": ""
+},
+{
+"id": "t3_1yjk25s",
+"title": "Rent-Stabilized East Harlem Border/Upper East Side Studio Lease Takeover | In-Unit W/D",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjk25s/rentstabilized_east_harlem_borderupper_east_side/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to take over my lease for a studio apartment in Manhattan! Great location, convenient transportation, and a rare find at this\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjmnyh",
+"title": "Looking for apt/roommate for March 2027 | $1,500 budget",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjmnyh/looking_for_aptroommate_for_march_2027_1500_budget/",
+"t": 1797155031,
+"author": "",
+"lists": [],
+"snippet": "Hi hello! I wanted to reach out and see if anyone has a apartment opening up in March, or would be interested in joining me in an apartment ...",
+"why": ""
+},
+{
+"id": "t3_1yjnccj",
+"title": "Is it easy to make friends and recognize people or do you get lost in the crowd because of ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yjnccj/is_it_easy_to_make_friends_and_recognize_people/",
+"t": 1797155027,
+"author": "",
+"lists": [],
+"snippet": "Some spots make me feel lost in the crowd but I've only been around Manhattan for a week. I do like being anonymous in the crowd but I also like\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjngpg",
+"title": "Where to go for New Year's Eve?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjngpg/where_to_go_for_new_years_eve/",
+"t": 1797155021,
+"author": "",
+"lists": [],
+"snippet": "Hello all! A friend of mine decided she'd like to get a little dressed up and go out for New Year's Eve this year. We're looking for some options\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjo1f7",
+"title": "Advice for first time renters or finding roomates?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjo1f7/advice_for_first_time_renters_or_finding_roomates/",
+"t": 1797155021,
+"author": "",
+"lists": [],
+"snippet": "Moving to New Jersey soon from Wisconsin but don't know where to look for rent.. I have atleast 15k saved up and want to leave the midwest.. how ...",
+"why": ""
+},
+{
+"id": "t3_1yjlhmq",
+"title": "What was with all the NYS troopers hanging out with lights flashing near the Montvale rest area?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjlhmq/what_was_with_all_the_nys_troopers_hanging_out/",
+"t": 1797155021,
+"author": "",
+"lists": [],
+"snippet": "About 8:15ish. About eight cars, maybe more, hanging out on the northbound side. There were another two cars further up near the Park Ridge exit.",
+"why": ""
+},
 {
 "id": "t3_1yjk8t2",
 "title": "How is the area around Garfield place/ivy hill?",
@@ -12976,188 +13152,8 @@
 "lists": [],
 "snippet": "The Madison varsity soccer team has an away non-conference match @ Kearny (San Diego, CA) on Tuesday, December 15 @ 6p.",
 "why": ""
-},
-{
-"id": "t3_1yh78ve",
-"title": "Everyone saying we don't *have* to do final walkthrough?!",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh78ve/everyone_saying_we_dont_have_to_do_final/video/",
-"t": 1796890569,
-"author": "",
-"lists": [],
-"snippet": "76 votes, 314 comments. Update: thanks everyone!! Just wanted confirmation that doing a final walkthrough was a reasonable request.",
-"why": ""
-},
-{
-"id": "t3_1yhbdk9",
-"title": "I did it! Sturgis,SD 220k 6.5% FHA",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhbdk9/i_did_it_sturgissd_220k_65_fha/",
-"t": 1796890569,
-"author": "",
-"lists": [],
-"snippet": "Congrats on the keys. FHA means mortgage insurance for the life of the loan unless you refi out later, so build that premium into the monthly ...",
-"why": ""
-},
-{
-"id": "t3_1yhbb99",
-"title": "Got the keys! Barton Creek, Austin, TX, $570K, 7%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhbb99/got_the_keys_barton_creek_austin_tx_570k_7/",
-"t": 1796890569,
-"author": "",
-"lists": [],
-"snippet": "Finallt after months and months of research. We have finally moved. So happyyyy. This feeling of finally getting our dream home is unreal, ...",
-"why": ""
-},
-{
-"id": "t3_1yh9ghd",
-"title": "Dream house with a difficult seller",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh9ghd/dream_house_with_a_difficult_seller/",
-"t": 1796890569,
-"author": "",
-"lists": [],
-"snippet": "We've been house hunting for a while, and the home we're considering checks most of our boxes. It's almost a dream home for us.",
-"why": ""
-},
-{
-"id": "t3_1yh7xbk",
-"title": "URGENT: Cat Fosters Needed in Hudson County",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yh7xbk/urgent_cat_fosters_needed_in_hudson_county/",
-"t": 1796890565,
-"author": "",
-"lists": [],
-"snippet": "Purrfect Catpanion is urgently seeking new fosters throughout Hudson County to help us care for cats in need, as every cat we save needs a safe ...",
-"why": ""
-},
-{
-"id": "t3_1yhaqcq",
-"title": "Pokemon cards odd hours?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhaqcq/pokemon_cards_odd_hours/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "Anyone know of stores open late or 24/7 that sells pokemon cards? I work odd hours so I've resorted to gas stations and vending machines.",
-"why": ""
-},
-{
-"id": "t3_1yh6xut",
-"title": "Exploring New Jersey and beyond through my lens \u2013 I'd love your support!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh6xut/exploring_new_jersey_and_beyond_through_my_lens/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "Hey New Jersey! I'm a passionate travel and photography enthusiast looking to grow my Instagram page, Travel'n'joy. I'd really appreciate your\u2026",
-"why": ""
-},
-{
-"id": "t3_1yh953b",
-"title": "Independent insurance brokers/agents",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh953b/independent_insurance_brokersagents/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "Who would be a good one to choose here in central Nj/Nj in general for both auto insurance/renters insurance later on soon? I don't know where to\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhbc82",
-"title": "Connecting with E-Verified Business Owners",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhbc82/connecting_with_everified_business_owners/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "I am looking to connect with business owners whose companies are E-Verified, regardless of whether they operate as an LLC or another entity\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhas9y",
-"title": "Unemployment sites in more than a dozen states hit by major cyberattacks",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhas9y/unemployment_sites_in_more_than_a_dozen_states/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "Is anyone else having trouble accessing the New Jersey Temporary Disability or Family Leave Insurance portal? I've been unable to access it for ...",
-"why": ""
-},
-{
-"id": "t3_1ygqh49",
-"title": "Is that Miles Davis?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ygqh49/is_that_miles_davis/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "Is this someone's uncle or something? He's just trying to get to east Rutherford. Upvote 2. Downvote 1 Go to comments",
-"why": ""
-},
-{
-"id": "t3_1yh6qoh",
-"title": "Is it possible to make friends at Jersey beaches?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh6qoh/is_it_possible_to_make_friends_at_jersey_beaches/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "Also not into drinking and bars and all that. I literally just want to talk to some people on the beach while eating some fruit and then hope that we ...",
-"why": ""
-},
-{
-"id": "t3_1yh8oii",
-"title": "Missed Connection: Lady in Red Leather Jacket 12/9 flight Jax to Newark",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh8oii/missed_connection_lady_in_red_leather_jacket_129/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "You were seated next to me(I had the window seat next to the right wing and you were to my immediate left) on United flight Jacksonville FL to ...",
-"why": ""
-},
-{
-"id": "t3_1yhce0q",
-"title": "Meteor above Morristown?!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhce0q/meteor_above_morristown/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "Driving home from New York City, I was on 80 West right before hopping onto 287 south and I saw but I guess was a large shooting star or meteor ...",
-"why": ""
-},
-{
-"id": "t3_1yh0plf",
-"title": "why are y'all the way y'all are",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh0plf/why_are_yall_the_way_yall_are/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "Why are you \u201cpeople\u201d loud and retarded? especially when you pour into other states like locusts.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 150
 }
