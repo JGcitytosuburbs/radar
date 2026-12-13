@@ -1,5 +1,5 @@
 {
-"checked": 1797192864,
+"checked": 1797193768,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1640,7 +1640,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 42
+"count": 41
 },
 {
 "key": "commute",
@@ -1655,10 +1655,6 @@
 "count": 11
 },
 {
-"key": "coop",
-"count": 6
-},
-{
 "key": "towns",
 "count": 6
 },
@@ -1667,50 +1663,15 @@
 "count": 6
 },
 {
+"key": "coop",
+"count": 5
+},
+{
 "key": "taxes",
 "count": 2
 }
 ],
 "seen": [
-{
-"id": "t3_1yg1iyb",
-"t": 1796750609,
-"topics": []
-},
-{
-"id": "t3_1yg1coh",
-"t": 1796750609,
-"topics": []
-},
-{
-"id": "t3_1yg1ifk",
-"t": 1796750609,
-"topics": []
-},
-{
-"id": "t3_1yg21y9",
-"t": 1796750609,
-"topics": []
-},
-{
-"id": "t3_1yg11n2",
-"t": 1796750620,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yg1171",
-"t": 1796750620,
-"topics": []
-},
-{
-"id": "t3_1yg0xo3",
-"t": 1796750620,
-"topics": [
-"coop"
-]
-},
 {
 "id": "t3_1yg34xm",
 "t": 1796753330,
@@ -5913,9 +5874,152 @@
 "id": "https://www.maxpreps.com/nj/basketball/game/kennedy-paterson-vs-ridgewood/12-19-2026/?c=5fc4b5a8-9740-44e5-9f56-81987af7157a",
 "t": 1797160288,
 "topics": []
+},
+{
+"id": "t3_1yk0a2p",
+"t": 1797193718,
+"topics": []
+},
+{
+"id": "t3_1yk3r19",
+"t": 1797193718,
+"topics": []
+},
+{
+"id": "t3_1yjyc7o",
+"t": 1797193718,
+"topics": []
+},
+{
+"id": "t3_1yk0zhq",
+"t": 1797193720,
+"topics": []
+},
+{
+"id": "t3_1yjj26g",
+"t": 1797193720,
+"topics": []
+},
+{
+"id": "t3_1yk2hkx",
+"t": 1797193720,
+"topics": []
+},
+{
+"id": "t3_1yk1vkd",
+"t": 1797193720,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yk2ybh",
+"title": "We did it! SE MI, 205k, 6.3%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk2ybh/we_did_it_se_mi_205k_63/",
+"t": 1797193725,
+"author": "",
+"lists": [],
+"snippet": "64 votes, 17 comments. Excuse me, just to get a feel for the future, what is the final monthly payment on this? I had a rental before that I ...",
+"why": ""
+},
+{
+"id": "t3_1yk32ei",
+"title": "We did it! North Rhine-Westphalia, Germany 540k\u20ac @ 4.5%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk32ei/we_did_it_north_rhinewestphalia_germany_540k_45/",
+"t": 1797193725,
+"author": "",
+"lists": [],
+"snippet": "Congratulations from the US! I really like the modern design and all that natural light coming through those windows. I'm always curious about ...",
+"why": ""
+},
+{
+"id": "t3_1yk0zhq",
+"title": "NWK-WTC and JSQ-33rd via HOB PATH resuming. HOB-WTC Suspended. 12:47 PM",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yk0zhq/nwkwtc_and_jsq33rd_via_hob_path_resuming_hobwtc/",
+"t": 1797193720,
+"author": "",
+"lists": [],
+"snippet": "The \u201chow we doing\u201d on top is just the cherry on top lol.",
+"why": ""
+},
+{
+"id": "t3_1yjj26g",
+"title": "Legal help needed for suing moving company",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjj26g/legal_help_needed_for_suing_moving_company/",
+"t": 1797193720,
+"author": "",
+"lists": [],
+"snippet": "Legally they can't blame the chargeback as a reason for delay since I did the chargeback after the 30 business days so they violated their contract ...",
+"why": ""
+},
+{
+"id": "t3_1yk2hkx",
+"title": "Best workout classes in JC/NYC?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yk2hkx/best_workout_classes_in_jcnyc/",
+"t": 1797193720,
+"author": "",
+"lists": [],
+"snippet": "I think I'm not motivated enough to go to the gym by myself. So classes that combine cardio and weights would be nice. (I'm thinking Orangetheory ...",
+"why": ""
+},
+{
+"id": "t3_1yk1vkd",
+"title": "PATH",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yk1vkd/path/",
+"t": 1797193720,
+"author": "",
+"lists": [],
+"snippet": "No what we need is even less enforcement for fare evasion because reducing available funds for the system will only make a bad situation even better ...",
+"why": ""
+},
+{
+"id": "t3_1yk0a2p",
+"title": "Bulletin boards around town?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yk0a2p/bulletin_boards_around_town/",
+"t": 1797193718,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'd love to put up flyers around Hoboken for my book that's coming out in April. Does anyone know of shops/areas with bulletin boards (like ...",
+"why": ""
+},
+{
+"id": "t3_1yk3r19",
+"title": "Hoboken Dog Training Tips",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yk3r19/hoboken_dog_training_tips/",
+"t": 1797193718,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! We just got a dog 2 months ago and he has become very hard to walk on a leash\u2026 whenever he sees other dogs he barks, lunges, pulls.",
+"why": ""
+},
+{
+"id": "t3_1yjyc7o",
+"title": "Rumbling - Sun AM",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yjyc7o/rumbling_sun_am/",
+"t": 1797193718,
+"author": "",
+"lists": [],
+"snippet": "Anyone hearing rumblings around 11 am this morning? Weird.",
+"why": ""
+},
 {
 "id": "t3_1yk2u27",
 "title": "Horseman of the apocalypse (Oakland Bagel & Pastry)",
@@ -11213,11 +11317,11 @@
 "title": "Would you keep the smart lock that came with your house?",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiehzq/would_you_keep_the_smart_lock_that_came_with_your/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiehzq/would_you_keep_the_smart_lock_that_came_with_your/video/",
 "t": 1797006683,
 "author": "",
 "lists": [],
-"snippet": "We just closed on our first house. The seller gave us the code for the front door and the key to the back door. I was planning to replace both ...",
+"snippet": "21 votes, 69 comments. We just closed on our first house. The seller gave us the code for the front door and the key to the back door.",
 "why": ""
 },
 {
@@ -13007,116 +13111,8 @@
 "lists": [],
 "snippet": "For context, our radiator has been really noisy (water hammering all over) the past weeks so we called our super. Turns out our steam vent wasn't\u2026",
 "why": ""
-},
-{
-"id": "t3_1yhriqz",
-"title": "How thorough are Neptune prenups in New Jersey?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yhriqz/how_thorough_are_neptune_prenups_in_new_jersey/",
-"t": 1796938070,
-"author": "",
-"lists": [],
-"snippet": "Between the cost of housing and childcare in Jersey City I think there's a lot more to discuss before getting married than just what each person ...",
-"why": ""
-},
-{
-"id": "t3_1yhs1b6",
-"title": "Jersey City Beauty",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yhs1b6/jersey_city_beauty/",
-"t": 1796938070,
-"author": "",
-"lists": [],
-"snippet": "Just a collection of snaps from here and there. Hoping to beautify your feed just a little bit ;)",
-"why": ""
-},
-{
-"id": "t3_1yhs9g8",
-"title": "(Union) Kean Public Safety Threat",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhs9g8/union_kean_public_safety_threat/",
-"t": 1796938066,
-"author": "",
-"lists": [],
-"snippet": "What happened at Kean? They said main campus is closed due to a threat.",
-"why": ""
-},
-{
-"id": "t3_1yhth3u",
-"title": "NJ is one step closer to universal free breakfast in all New Jersey schools",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhth3u/nj_is_one_step_closer_to_universal_free_breakfast/",
-"t": 1796938066,
-"author": "",
-"lists": [],
-"snippet": "79 votes, 11 comments. Lawmakers in NJ advanced a bill to require all schools provide free breakfast for all students daily, regardless of their\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhtck5",
-"title": "What can I do about a street parking hogger?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhtck5/what_can_i_do_about_a_street_parking_hogger/",
-"t": 1796938066,
-"author": "",
-"lists": [],
-"snippet": "Im from Elizabeth, NJ! There is a car on my street that is constantly hogging up 2 spaces. I see it everyday and it's filthy so I can tell it's ...",
-"why": ""
-},
-{
-"id": "t3_1yhsnv9",
-"title": "Best bars to watch MLS?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhsnv9/best_bars_to_watch_mls/",
-"t": 1796938066,
-"author": "",
-"lists": [],
-"snippet": "I'm thinking about popping into a bar or similar to watch the MLS eastern conference finals. I know very little about MLS/soccer in general, ...",
-"why": ""
-},
-{
-"id": "t3_1yhsbvs",
-"title": "2 New Jerseyans in one WWE pack",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhsbvs/2_new_jerseyans_in_one_wwe_pack/",
-"t": 1796938066,
-"author": "",
-"lists": [],
-"snippet": "I thought it was interesting that both people in this WWE Action Figure 2-pack are from New Jersey with Liv Morgan being from Elmwood Park and ...",
-"why": ""
-},
-{
-"id": "t3_1yhq3bo",
-"title": "We did it! Ireland 365k 3,65%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhq3bo/we_did_it_ireland_365k_365/",
-"t": 1796937167,
-"author": "",
-"lists": [],
-"snippet": "94 votes, 13 comments. Now onto tiling and flooring!!",
-"why": ""
-},
-{
-"id": "t3_1yhrnbm",
-"title": "got the keys toronto, $1.4m, 3.95%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhrnbm/got_the_keys_toronto_14m_395/",
-"t": 1796937167,
-"author": "",
-"lists": [],
-"snippet": "What did they offer you on a fixed term instead of that variable. I bought a place in April and it was 3.7 var and 3.9 fixed, which was the wiser ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 177
+"checked_today": 182
 }
