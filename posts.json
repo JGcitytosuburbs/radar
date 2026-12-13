@@ -1,5 +1,5 @@
 {
-"checked": 1797200123,
+"checked": 1797201024,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1640,7 +1640,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 39
+"count": 38
 },
 {
 "key": "commute",
@@ -1672,53 +1672,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yg3cth",
-"t": 1796754237,
-"topics": []
-},
-{
-"id": "t3_1yg29pu",
-"t": 1796756027,
-"topics": []
-},
-{
-"id": "t3_1yg2ur4",
-"t": 1796756030,
-"topics": []
-},
-{
-"id": "t3_1yg351q",
-"t": 1796756030,
-"topics": []
-},
-{
-"id": "t3_1yg34qv",
-"t": 1796756030,
-"topics": []
-},
-{
-"id": "t3_1yg017g",
-"t": 1796756030,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yg4gdy",
-"t": 1796757831,
-"topics": []
-},
-{
-"id": "t3_1yg4xyw",
-"t": 1796757831,
-"topics": []
-},
-{
-"id": "t3_1yg4aef",
-"t": 1796757831,
-"topics": []
-},
 {
 "id": "t3_1yg49h7",
 "t": 1796757831,
@@ -5905,9 +5858,186 @@
 "id": "t3_1yk50wo",
 "t": 1797200074,
 "topics": []
+},
+{
+"id": "t3_1yk18j7",
+"t": 1797200976,
+"topics": []
+},
+{
+"id": "t3_1yk60y6",
+"t": 1797200976,
+"topics": []
+},
+{
+"id": "t3_1yk5qb4",
+"t": 1797200976,
+"topics": []
+},
+{
+"id": "t3_1yk4tkh",
+"t": 1797200979,
+"topics": []
+},
+{
+"id": "t3_1yk3khe",
+"t": 1797200979,
+"topics": []
+},
+{
+"id": "t3_1yk5mvc",
+"t": 1797200979,
+"topics": []
+},
+{
+"id": "t3_1yjzucw",
+"t": 1797200979,
+"topics": []
+},
+{
+"id": "t3_1yk5b9z",
+"t": 1797200985,
+"topics": []
+},
+{
+"id": "t3_1yk3lbz",
+"t": 1797200985,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yk5b9z",
+"title": "[Looking for Roommate ASAP] 25F & 26M Looking for a Third Roommate in Rego Park, Queens",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yk5b9z/looking_for_roommate_asap_25f_26m_looking_for_a/",
+"t": 1797200985,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! My roommate (26M) and I (25F) are looking for a third roommate ASAP for a 3-bedroom, 1-bathroom apartment in Rego Park, Queens!",
+"why": ""
+},
+{
+"id": "t3_1yk3lbz",
+"title": "r/NYCapartments on Reddit: Rent Stabilized Studio. Upper East Side\u201494th & Madison. Jan ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yk3lbz/rent_stabilized_studio_upper_east_side94th/",
+"t": 1797200985,
+"author": "",
+"lists": [],
+"snippet": "44 votes, 12 comments. Leaving my rent stabilized studio a block from Central Park in the quiet Upper East Side a month before my lease ends.",
+"why": ""
+},
+{
+"id": "t3_1yjnrmm",
+"title": "We finally made it!! $500.7m @32.7% in Newport, RI",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjnrmm/we_finally_made_it_5007m_327_in_newport_ri/",
+"t": 1797200983,
+"author": "",
+"lists": [],
+"snippet": "how many bedrooms?",
+"why": ""
+},
+{
+"id": "t3_1yk5a7c",
+"title": "We did it! Finally! KY, 282k @ 6.95%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk5a7c/we_did_it_finally_ky_282k_695/",
+"t": 1797200983,
+"author": "",
+"lists": [],
+"snippet": "140 votes, 19 comments. About the house - built in 1995, total of about 2400 sq ft. (1200 upstairs and 1200 downstairs) - fully finished basement\u2026",
+"why": ""
+},
+{
+"id": "t3_1yk4tkh",
+"title": "path down again are you fuckkkking with us port authority",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yk4tkh/path_down_again_are_you_fuckkkking_with_us_port/",
+"t": 1797200979,
+"author": "",
+"lists": [],
+"snippet": "25 votes, 12 comments. Jus got off the train from wtc to exchange place. Seems to be running okay.",
+"why": ""
+},
+{
+"id": "t3_1yk3khe",
+"title": "Older apartment buildings with a social community and reasonable rent?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yk3khe/older_apartment_buildings_with_a_social_community/",
+"t": 1797200979,
+"author": "",
+"lists": [],
+"snippet": "Hey all \u2014 I'm a 32-year-old young professional relocating to Jersey City in January. I'll be living alone and would love to find a building where\u2026",
+"why": ""
+},
+{
+"id": "t3_1yk5mvc",
+"title": "Pokemon Toys McDonald's",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yk5mvc/pokemon_toys_mcdonalds/",
+"t": 1797200979,
+"author": "",
+"lists": [],
+"snippet": "Hi all, my kiddos have been collecting the Pokemon McDonald's toys and they're hoping to collect a few more before it ends. Has anyone been to a\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjzucw",
+"title": "Waking group",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjzucw/waking_group/",
+"t": 1797200979,
+"author": "",
+"lists": [],
+"snippet": "Looking to make a winter walking group 07305. Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave. Be the first to comment.",
+"why": ""
+},
+{
+"id": "t3_1yk18j7",
+"title": "Hoboken History Online - at the Weehawken Time Machine",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yk18j7/hoboken_history_online_at_the_weehawken_time/",
+"t": 1797200976,
+"author": "",
+"lists": [],
+"snippet": "Greetings from the unknown region north of Hoboken... Weehawken. We have just updated our local history site, https://www.weehawkenhistory.org ...",
+"why": ""
+},
+{
+"id": "t3_1yk60y6",
+"title": "Hoboken's Upcoming Ward Races",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yk60y6/hobokens_upcoming_ward_races/",
+"t": 1797200976,
+"author": "",
+"lists": [],
+"snippet": "My friends and I are actually taking bets on how many candidates each ward will have My money is on the 5th and 6th Wards having the most ...",
+"why": ""
+},
+{
+"id": "t3_1yk5qb4",
+"title": "Youths in Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yk5qb4/youths_in_hoboken/",
+"t": 1797200976,
+"author": "",
+"lists": [],
+"snippet": "So last night I saw a group of adolescent boys in front of the old Nike store joking around and roleplaying curb-stomping, and laughing about it, they ...",
+"why": ""
+},
 {
 "id": "t3_1yk600b",
 "title": "Transportation for new job",
@@ -6242,6 +6372,18 @@
 "author": "",
 "lists": [],
 "snippet": "So basically, my roommate and I are going to NYC for a little vacation and we are worried about how to get to the train station from New Jersey ...",
+"why": ""
+},
+{
+"id": "https://www.mma-core.com/videos/Ryan_Westfield_vs_Charlie_Broadbent_MTGP_Nov_8th/10699701",
+"title": "Ryan Westfield vs Charlie Broadbent // MTGP Nov 8th // - MMA-Core",
+"sub": "",
+"where": "mma-core.com",
+"url": "https://www.mma-core.com/videos/Ryan_Westfield_vs_Charlie_Broadbent_MTGP_Nov_8th/10699701",
+"t": 1797190017,
+"author": "",
+"lists": [],
+"snippet": "Ryan Westfield vs Charlie Broadbent // MTGP Nov 8th //. Posted by Thiago on Dec 13, 2026; 0 views. Tap to unmute. An error occurred. Try watching this ...",
 "why": ""
 },
 {
@@ -12963,152 +13105,8 @@
 "lists": [],
 "snippet": "Subletting my fully furnished 1-bed/1-bath in Bushwick while I'm away. Two minutes to the J/Z/M at Myrtle-Broadway, surrounded by grocery stores\u2026",
 "why": ""
-},
-{
-"id": "t3_1yhsxm2",
-"title": "ICE IN HOBOKEN GOING DOWN WILLOW TOWARDS JC",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yhsxm2/ice_in_hoboken_going_down_willow_towards_jc/",
-"t": 1796945299,
-"author": "",
-"lists": [],
-"snippet": "A view down a city street with parked cars and utility poles. This was taken around 3:25 pm at first and willow.",
-"why": ""
-},
-{
-"id": "t3_1yhw85q",
-"title": "Not sure what to do about NJ DOL",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhw85q/not_sure_what_to_do_about_nj_dol/video/",
-"t": 1796945295,
-"author": "",
-"lists": [],
-"snippet": "39 votes, 29 comments. My wife had a baby last month and we're both waiting on NJ Family Leave Insurance to kick in. With cyberattacks on\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhvj01",
-"title": "Ez pass",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhvj01/ez_pass/",
-"t": 1796945295,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone, Has anyone able to successfully get the admin fees waived for their tolls after they have used their 12 waivers?",
-"why": ""
-},
-{
-"id": "t3_1yhrewx",
-"title": "Do better New Jersey. \"Kissing\"?!?!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhrewx/do_better_new_jersey_kissing/",
-"t": 1796945295,
-"author": "",
-"lists": [],
-"snippet": "Comments Section ; NJ Dating thread July 2026. 150. 211 ; Tell me what you like about NJ because I strongly dislike it. 0. 52 ; NJ Dating Thread ...",
-"why": ""
-},
-{
-"id": "t3_1yhvi6z",
-"title": "Bat in house",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhvi6z/bat_in_house/",
-"t": 1796945295,
-"author": "",
-"lists": [],
-"snippet": "10 votes, 28 comments. I'm honestly in a full blown panic episode. My mom said she woke up to some sort of bird bat or something on her chest the\u2026",
-"why": ""
-},
-{
-"id": "https://www.espn.com/watch/player/_/eventCalendarId/401874418",
-"title": "James Madison vs. Pittsburgh 12/26/26 - Stream the Game Live - Watch ESPN",
-"sub": "",
-"where": "espn.com",
-"url": "https://www.espn.com/watch/player/_/eventCalendarId/401874418",
-"t": 1796942988,
-"author": "",
-"lists": [],
-"snippet": "Back. James Madison vs. Pittsburgh. 12/26 2:00 PM. Key Plays. James Madison vs. Pittsburgh. ESPN \u2022 NCAA Football. Live. Live ...",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=VuHLyJpEY1E",
-"title": "Fenway Bowl - James Madison vs Pittsburgh - (Xbox Series X) [4K60FPS] - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=VuHLyJpEY1E",
-"t": 1796941683,
-"author": "",
-"lists": [],
-"snippet": "College Football 27 Gameplay: Fenway Bowl - James Madison vs Pittsburgh - (Xbox Series X) [4K60FPS]. @Mouthofthesouthable No likes 1 waiting.",
-"why": ""
-},
-{
-"id": "t3_1yhotnt",
-"title": "LEASE TAKEOVER | Available Now | Through June 30, 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yhotnt/lease_takeover_lic_waterfront_studio_3765mo/",
-"t": 1796941681,
-"author": "",
-"lists": [],
-"snippet": "Manhattan skyline views, private balcony, tons of light. Gym, 24/7 front desk. Tennis courts, outdoor deck Pets allowed. DM me if you have questions, ...",
-"why": ""
-},
-{
-"id": "t3_1yhri5n",
-"title": "1bed - by Roosevelt Ave subway stop. Elevator and Laundry. Available now.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yhri5n/1bed_woodside_2400_by_roosevelt_ave_subway_stop/",
-"t": 1796941681,
-"author": "",
-"lists": [],
-"snippet": "Two blocks away from 7, E, F, M and R trains at the Roosevelt Avenue station. Location: https://maps.app.goo.gl/pRM1C2NZXDpUMWA99 To qualify\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhuivq",
-"title": "3333 Broadway?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yhuivq/3333_broadway/",
-"t": 1796941681,
-"author": "",
-"lists": [],
-"snippet": "New to NYc and looking to move there from Jan 1, but I've seen some concerns and complaints online so wanted to verify :/ I would be moving in ...",
-"why": ""
-},
-{
-"id": "t3_1yhtq4r",
-"title": "\"Pre-war apartment\" what does that even mean? A guide.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yhtq4r/prewar_apartment_what_does_that_even_mean_a_guide/",
-"t": 1796941681,
-"author": "",
-"lists": [],
-"snippet": "Multiple Dwelling Law of 1929 was also a massive shift in housing standards, and prior to that 1901 Tenement House Act for NYC (aka \"New Law\") had a ...",
-"why": ""
-},
-{
-"id": "t3_1yhu2qw",
-"title": "Holiday Cheer",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yhu2qw/holiday_cheer/",
-"t": 1796941674,
-"author": "",
-"lists": [],
-"snippet": "To the person driving down Montgomery who pulled over to give my toddler some goodies and $10, I hope and pray God blesses you endlessly.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 186
+"checked_today": 195
 }
