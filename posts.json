@@ -1,8 +1,22 @@
 {
-"checked": 1797182037,
+"checked": 1797182940,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yjx65n",
+"title": "Desperately looking for a place to stay",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjx65n/desperately_looking_for_a_place_to_stay/",
+"t": 1797182892,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I'm a young pianist from Mongolia who is with her mom traveling to Jersey City for my performance in Carnegie Hall. I'm genuinely upset that a ...",
+"why": ""
+},
 {
 "id": "t3_1yjuhd4",
 "title": "Studio or one bedroom - Hoboken",
@@ -1630,11 +1644,11 @@
 },
 {
 "key": "commute",
-"count": 31
+"count": 32
 },
 {
 "key": "schools",
-"count": 19
+"count": 20
 },
 {
 "key": "family",
@@ -1658,56 +1672,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yfm09t",
-"t": 1796731699,
-"topics": []
-},
-{
-"id": "t3_1yfo5ke",
-"t": 1796736164,
-"topics": []
-},
-{
-"id": "t3_1yfsm3i",
-"t": 1796736164,
-"topics": []
-},
-{
-"id": "t3_1yf9f8x",
-"t": 1796736164,
-"topics": []
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/0c3e2d06-9473-4c95-918c-7d2883ee3de6/",
-"t": 1796703053,
-"topics": []
-},
-{
-"id": "t3_1yfxdgg",
-"t": 1796739776,
-"topics": []
-},
-{
-"id": "t3_1yfx9y6",
-"t": 1796739786,
-"topics": []
-},
-{
-"id": "t3_1yfxufd",
-"t": 1796739786,
-"topics": []
-},
-{
-"id": "t3_1yfwbhf",
-"t": 1796739786,
-"topics": []
-},
-{
-"id": "t3_1yfrb6s",
-"t": 1796739786,
-"topics": []
-},
 {
 "id": "t3_1yfyjjw",
 "t": 1796743386,
@@ -5893,9 +5857,195 @@
 "id": "t3_1yjxzdo",
 "t": 1797181986,
 "topics": []
+},
+{
+"id": "t3_1yjukrg",
+"t": 1797182892,
+"topics": []
+},
+{
+"id": "t3_1yjz6fp",
+"t": 1797182892,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yjx65n",
+"t": 1797182892,
+"topics": []
+},
+{
+"id": "t3_1yjygrf",
+"t": 1797182892,
+"topics": []
+},
+{
+"id": "t3_1yjyzpt",
+"t": 1797182892,
+"topics": []
+},
+{
+"id": "t3_1yjwlwx",
+"t": 1797182892,
+"topics": []
+},
+{
+"id": "t3_1yjxu1x",
+"t": 1797182892,
+"topics": []
+},
+{
+"id": "t3_1yjyxaf",
+"t": 1797182892,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlt0937712186",
+"t": 1797152616,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-temple-city/12-12-2026/?c=e3d835dc-6e44-4062-8bcd-fc3597cc3e30",
+"t": 1797125632,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yjnd4c",
+"title": "Question for realtors about open house",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yjnd4c/question_for_realtors_about_open_house/",
+"t": 1797182900,
+"author": "",
+"lists": [],
+"snippet": "In today's world is there much value in having an open house? 30 years ago before the internet the only way to see a house throughout was ...",
+"why": ""
+},
+{
+"id": "t3_1yjkknt",
+"title": "Want to buy a foreclosed property during redemption period.",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yjkknt/want_to_buy_a_foreclosed_property_during/",
+"t": 1797182900,
+"author": "",
+"lists": [],
+"snippet": "ffer roughly 2x the outstanding debt, with part of the proceeds going directly toward covering the redemption amount (assuming the property is ...",
+"why": ""
+},
+{
+"id": "t3_1yjz77f",
+"title": "Is building your home more effective than buying?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjz77f/is_building_your_home_more_effective_than_buying/",
+"t": 1797182896,
+"author": "",
+"lists": [],
+"snippet": "My husband (25M) and I (22F) are self-employed and doing pretty well for ourselves making a combined income of nearly $200k in 2026. We currently rent ...",
+"why": ""
+},
+{
+"id": "t3_1yjzczu",
+"title": "Move in list???",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjzczu/move_in_list/",
+"t": 1797182896,
+"author": "",
+"lists": [],
+"snippet": "We are moving in a couple days and I wanted to know what are important items to have first week of moving? I'm thinking stock up the kitchen with\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjukrg",
+"title": "Rent",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjukrg/rent/",
+"t": 1797182892,
+"author": "",
+"lists": [],
+"snippet": "If anybody has a small studio in jersey city or around please dm or contact me Young professional No pets.",
+"why": ""
+},
+{
+"id": "t3_1yjz6fp",
+"title": "Day 2 of complete PATH system shutdown",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjz6fp/day_2_of_complete_path_system_shutdown/",
+"t": 1797182892,
+"author": "",
+"lists": [],
+"snippet": "59 votes, 25 comments. I really feel for those commuters today and yesterday. I'm very interested in what actually caused signal problems and how ...",
+"why": ""
+},
+{
+"id": "t3_1yjygrf",
+"title": "SO MUCH PATH MISINFORMATION!!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjygrf/so_much_path_misinformation/",
+"t": 1797182892,
+"author": "",
+"lists": [],
+"snippet": "I got on the train and the train pulls out from the station only to stop 2 minutes later on the tracks. The conductor comes on the speaker to say that ...",
+"why": ""
+},
+{
+"id": "t3_1yjyzpt",
+"title": "Downtown JC apartment recommendations",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjyzpt/downtown_jc_apartment_recommendations/",
+"t": 1797182892,
+"author": "",
+"lists": [],
+"snippet": "Our lease is up in the spring, and based on what other residents have shared about their renewals, I'm anticipating a $300\u2013$500 rent increase. Not ...",
+"why": ""
+},
+{
+"id": "t3_1yjwlwx",
+"title": "The dog poop problem",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjwlwx/the_dog_poop_problem/",
+"t": 1797182892,
+"author": "",
+"lists": [],
+"snippet": "Dog poop all over the place. Are there any active movements for stopping this? it feels illegal to see this much poop on the floor.",
+"why": ""
+},
+{
+"id": "t3_1yjxu1x",
+"title": "PATH suspended again",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjxu1x/path_suspended_again/",
+"t": 1797182892,
+"author": "",
+"lists": [],
+"snippet": "There are 5 tracks at the WTC though. Seriously, how did these trains operate before \"signal issues\" were even a thing? On the NWK-WTC line, ...",
+"why": ""
+},
+{
+"id": "t3_1yjyxaf",
+"title": "PATH signaling system costed ~23.2 million per mile to install",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yjyxaf/path_signaling_system_costed_232_million_per_mile/",
+"t": 1797182892,
+"author": "",
+"lists": [],
+"snippet": "23.2 million per track mile total track ~72.5 million per route mile Completed in 2018 with PTC Competed CBTC in 2022.",
+"why": ""
+},
 {
 "id": "t3_1yjyukr",
 "title": "Jets flying over Union county",
@@ -6362,6 +6512,18 @@
 "author": "",
 "lists": [],
 "snippet": "The wonderful ability of government to provide employment for those not able to obtain it by other means is something often unappreciated. Let me\u2026",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/carter-rialto-vs-summit-fontana/jv/12-18-2026/?c=9e0d883c-2887-4c3a-9529-75c16e780da6",
+"title": "Summit vs Carter | Basketball | 12/18/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/carter-rialto-vs-summit-fontana/jv/12-18-2026/?c=9e0d883c-2887-4c3a-9529-75c16e780da6",
+"t": 1797174075,
+"author": "",
+"lists": [],
+"snippet": "The Summit JV basketball team has an away non-conference game @ Carter (Rialto, CA) on Friday, December 18 @ 5:30p.",
 "why": ""
 },
 {
@@ -6938,6 +7100,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Pittsburgh projections: our predicted score, win chance, spread and total beside the market's, each side's form and FBS ranks, ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlt0937712186",
+"title": "Team Highlights: Varsity Boys Basketball Montclair High School vs. John F Kennedy High School",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlt0937712186",
+"t": 1797152616,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs. JFK. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 12, 2026 | 3:30 PM PST | Paterson, NJ. Explore More. Mounties Basketball Montclair ...",
 "why": ""
 },
 {
@@ -7586,6 +7760,18 @@
 "author": "",
 "lists": [],
 "snippet": "Football: James Madison vs South County | Class 6 Championship Highlights | Dec. 12, 2026. @NASAthleticZone 1 like 11 views 28 min ago. more.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-temple-city/12-12-2026/?c=e3d835dc-6e44-4062-8bcd-fc3597cc3e30",
+"title": "Temple City vs Montclair | Basketball | 12/12/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-temple-city/12-12-2026/?c=e3d835dc-6e44-4062-8bcd-fc3597cc3e30",
+"t": 1797125632,
+"author": "",
+"lists": [],
+"snippet": "On 12/12, the Temple City varsity basketball team won their away non-conference game against Montclair (CA) by a score of 56-49.",
 "why": ""
 },
 {
@@ -12927,176 +13113,8 @@
 "lists": [],
 "snippet": "Also Darlene Love, Remember Jones, Nai-Ni Chen tribute, more.",
 "why": ""
-},
-{
-"id": "t3_1yhqhr4",
-"title": "Cannabis ads in the mail",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhqhr4/cannabis_ads_in_the_mail/",
-"t": 1796931382,
-"author": "",
-"lists": [],
-"snippet": "I have been getting unwanted cannabis ads in the mail recently. Went to the dynamicard website on the card to opt out but still getting ads. I am\u2026",
-"why": ""
-},
-{
-"id": "t3_1yho7zf",
-"title": "How long to process police report for stolen item",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yho7zf/how_long_to_process_police_report_for_stolen_item/",
-"t": 1796931382,
-"author": "",
-"lists": [],
-"snippet": "My car was broken into in South Jersey and a laptop under the seat was stolen. I filed a police report the same day but their system was down due ...",
-"why": ""
-},
-{
-"id": "t3_1yhpmod",
-"title": "Jacob Realty",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yhpmod/jacob_realty/",
-"t": 1796930493,
-"author": "",
-"lists": [],
-"snippet": "Hi there, Has anyone worked with Jacob Realty before? Are they legit? We wanted to apply for an apartment and the Streeteasy lister is Century 21 ...",
-"why": ""
-},
-{
-"id": "t3_1yhpe59",
-"title": "Can I afford 220k FHA home at 110k salady",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhpe59/can_i_afford_220k_fha_home_at_110k_salady/",
-"t": 1796930491,
-"author": "",
-"lists": [],
-"snippet": "Hello, I'm currently looking for a home. My timeline was initially by July however my roommate is now kicking me out at the end of February\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhoi7m",
-"title": "Are we shooting our selves in the foot?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhoi7m/are_we_shooting_our_selves_in_the_foot/",
-"t": 1796930491,
-"author": "",
-"lists": [],
-"snippet": "I made the point/argument that if you REALLY wanted to buy a house in the near future, youd buy the cheaper couch, used car, eat at home more, etc.",
-"why": ""
-},
-{
-"id": "t3_1yhpr78",
-"title": "Horizontal basement crack and old waterproofing\u2014how concerned would you be?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhpr78/horizontal_basement_crack_and_old/",
-"t": 1796930491,
-"author": "",
-"lists": [],
-"snippet": "We're under contract on a 1987 house in Northeast Ohio and just got the inspection report back. The main concern is a horizontal crack in one\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhptct",
-"title": "Underwriting",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhptct/underwriting/",
-"t": 1796930491,
-"author": "",
-"lists": [],
-"snippet": "After months of searching and 3 other offers ending in bad inspections and being outbid I finally have a house under contract.",
-"why": ""
-},
-{
-"id": "https://www.facebook.com/events/virginia-high-school/livestream-james-madison-vs-south-county-virginia-hs-football-121226/1684066410115103/",
-"title": "LiveStream! James Madison vs South County. Virginia HS Football \u2014 12/12/26 - Facebook",
-"sub": "",
-"where": "facebook.com",
-"url": "https://www.facebook.com/events/virginia-high-school/livestream-james-madison-vs-south-county-virginia-hs-football-121226/1684066410115103/",
-"t": 1796930324,
-"author": "",
-"lists": [],
-"snippet": "LiveStream! James Madison vs South County. Virginia HS Football \u2014 12/12/26 ; Public \u00b7 Hosted by Itvstream Indiana ; Saturday, December 12, 2026 at 5: ...",
-"why": ""
-},
-{
-"id": "https://www.madisoncourier.com/sports/indiana-basketball-madison-girls-use-big-4th-quarter-to-pull-away-from-new-washington/article_2e814805-69c6-5fb8-a3ce-2a6d00bca339.html",
-"title": "INDIANA BASKETBALL: Madison girls use big 4th quarter to pull away from New Washington | Sports",
-"sub": "",
-"where": "madisoncourier.com",
-"url": "https://www.madisoncourier.com/sports/indiana-basketball-madison-girls-use-big-4th-quarter-to-pull-away-from-new-washington/article_2e814805-69c6-5fb8-a3ce-2a6d00bca339.html",
-"t": 1796928864,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. New Washington. Madison's Natty Montgomery (10) drives to the basket for two points during the Cubs' 43-34 win at New Washington on ...",
-"why": ""
-},
-{
-"id": "t3_1yhmddg",
-"title": "possible NJ cities/neighborhoods?",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yhmddg/possible_nj_citiesneighborhoods/",
-"t": 1796928714,
-"author": "",
-"lists": [],
-"snippet": "Hi, What high schools/school zones/city I should consider for these possible job opportunities in these locations: Morristown Trenton/Hopewell\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhp5mq",
-"title": "Coast guard in Newport mall",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yhp5mq/coast_guard_in_newport_mall/",
-"t": 1796928676,
-"author": "",
-"lists": [],
-"snippet": "Holiday shopping or getting lunch I'd assume. Unless there is a water fountain somewhere that requires a rescue diver. lastinglovehandles.",
-"why": ""
-},
-{
-"id": "t3_1yhkwjn",
-"title": "Dog park at Agnes",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yhkwjn/dog_park_at_agnes/",
-"t": 1796928676,
-"author": "",
-"lists": [],
-"snippet": "Isn't it for residents only? I don't live in Agnes but when I've walked over there that's what the sign says. There are 2 public ones in Lincoln park.",
-"why": ""
-},
-{
-"id": "t3_1yfd8ga",
-"title": "Creep on Coles and 12th",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yfd8ga/creep_on_coles_and_12th/video/",
-"t": 1796928676,
-"author": "",
-"lists": [],
-"snippet": "108 votes, 21 comments. 2:30. Just had to intervene on some weird white guy in plaid pj's stalking/following a mom/nanny walking with a new born ...",
-"why": ""
-},
-{
-"id": "t3_1yhpb8c",
-"title": "Which delivery service should I work for? doordash etc",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhpb8c/which_delivery_service_should_i_work_for_doordash/",
-"t": 1796928672,
-"author": "",
-"lists": [],
-"snippet": "Looking to do something on the side . I live in Kendall park near princeton and Hamilton if that helps.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 171
+"checked_today": 179
 }
