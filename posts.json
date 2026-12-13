@@ -1,8 +1,37 @@
 {
-"checked": 1797132232,
+"checked": 1797135402,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yjjoe7",
+"title": "Maple Ave - Irvington",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yjjoe7/maple_ave_irvington/",
+"t": 1797135392,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "Hello I am considering buying a home in Irvington; specifically in the Maple Ave area\u2026I'm moving from NYC and need a decent area but yall know ...",
+"why": "Leaving the city"
+},
+{
+"id": "t3_1yjih0e",
+"title": "Rentals near Wayne, NJ",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yjih0e/rentals_near_wayne_nj/",
+"t": 1797135392,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "I just got a job located at Wayne. What areas should I look to get good rentals? Searching for a pet friendly place. Budget is up to 2.200/month ...",
+"why": ""
+},
 {
 "id": "t3_1yjjq0z",
 "title": "Looking for a room/studio or 1BR apartment anywhere in Bronx/Brooklyn.",
@@ -1682,7 +1711,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 41
+"count": 42
 },
 {
 "key": "commute",
@@ -1714,56 +1743,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yfh22q",
-"t": 1796689443,
-"topics": []
-},
-{
-"id": "t3_1yfdbok",
-"t": 1796689443,
-"topics": []
-},
-{
-"id": "t3_1yfd8ga",
-"t": 1796689443,
-"topics": []
-},
-{
-"id": "t3_1yfgvjj",
-"t": 1796689443,
-"topics": []
-},
-{
-"id": "t3_1yfem6e",
-"t": 1796689448,
-"topics": []
-},
-{
-"id": "t3_1yfh37d",
-"t": 1796689450,
-"topics": []
-},
-{
-"id": "t3_1yfidv4",
-"t": 1796689450,
-"topics": []
-},
-{
-"id": "t3_1yfdkmm",
-"t": 1796689450,
-"topics": []
-},
-{
-"id": "t3_1yfgyug",
-"t": 1796689450,
-"topics": []
-},
-{
-"id": "t3_1yfgjni",
-"t": 1796689450,
-"topics": []
-},
 {
 "id": "t3_1yffuux",
 "t": 1796689450,
@@ -5939,9 +5918,157 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yjeovv",
+"t": 1797135353,
+"topics": []
+},
+{
+"id": "t3_1yjkycz",
+"t": 1797135353,
+"topics": []
+},
+{
+"id": "t3_1yjkr8x",
+"t": 1797135353,
+"topics": []
+},
+{
+"id": "t3_1yjjpde",
+"t": 1797135353,
+"topics": []
+},
+{
+"id": "t3_1yjk2bd",
+"t": 1797135353,
+"topics": []
+},
+{
+"id": "t3_1yjj2ci",
+"t": 1797135353,
+"topics": []
+},
+{
+"id": "t3_1yjklog",
+"t": 1797135353,
+"topics": []
+},
+{
+"id": "t3_1yjjoe7",
+"t": 1797135392,
+"topics": []
+},
+{
+"id": "t3_1yjhrzq",
+"t": 1797135392,
+"topics": []
+},
+{
+"id": "t3_1yjih0e",
+"t": 1797135392,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yjhrzq",
+"title": "First winter in New Jersey (Central Jersey) advice for driving on all-season tires?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yjhrzq/first_winter_in_new_jersey_central_jersey_advice/",
+"t": 1797135392,
+"author": "",
+"lists": [],
+"snippet": "I have a Mazda 3 with all-season tires. I recently moved from Florida to New Jersey, so this will be my first winter driving in snow and icy\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjeovv",
+"title": "I'm looking for the best tiramisu in the Summit area",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjeovv/im_looking_for_the_best_tiramisu_in_the_summit/",
+"t": 1797135353,
+"author": "",
+"lists": [],
+"snippet": "please tell us more about not liking hot dogs they are pretty delicious\u2026 have you tried them?",
+"why": ""
+},
+{
+"id": "t3_1yjkycz",
+"title": "Gov. Sherrill endorses Ocasio-Cortez for U.S. Senate in New York",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjkycz/gov_sherrill_endorses_ocasiocortez_for_us_senate/",
+"t": 1797135353,
+"author": "",
+"lists": [],
+"snippet": "Gov. Mikie Sherrill has endorsed Rep. Alexandria Ocasio-Cortez for the Democratic nomination for U.S. Senate in New York in 2028, weighing in on ...",
+"why": ""
+},
+{
+"id": "t3_1yjkr8x",
+"title": "True Crime Live NJ Conference - January 30, 2027",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjkr8x/true_crime_live_nj_conference_january_30_2027/",
+"t": 1797135353,
+"author": "",
+"lists": [],
+"snippet": "You are invited to True Crime Live NJ at the New Brunswick Performing Arts Center! This conference brings together true crime enthusiasts, ...",
+"why": ""
+},
+{
+"id": "t3_1yjjpde",
+"title": "Has anyone else had this 3 week long virus?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjjpde/has_anyone_else_had_this_3_week_long_virus/",
+"t": 1797135353,
+"author": "",
+"lists": [],
+"snippet": "26 votes, 34 comments. It started with a sore throat, cough, losing voice, yellow thick mucous... much of it has died down but my sore throat ...",
+"why": ""
+},
+{
+"id": "t3_1yjk2bd",
+"title": "Massive police response on 206 in Peapack NJ. Avoid the area.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjk2bd/massive_police_response_on_206_in_peapack_nj/",
+"t": 1797135353,
+"author": "",
+"lists": [],
+"snippet": "On 206, in Peapack NJ, just moments ago, were 20+ local cop cars surrounding a crashed car. Guns were being drawn as we got into the intersection, we ...",
+"why": ""
+},
+{
+"id": "t3_1yjj2ci",
+"title": "Can anyone confirm Verizon Fios outage in Central Jersey?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjj2ci/can_anyone_confirm_verizon_fios_outage_in_central/",
+"t": 1797135353,
+"author": "",
+"lists": [],
+"snippet": "i do not know if there is a bigger outage, but i am in north jersey and have been having intermittent connection issues with fios the past few ...",
+"why": ""
+},
+{
+"id": "t3_1yjklog",
+"title": "Our next President could be someone from NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjklog/our_next_president_could_be_someone_from_nj/",
+"t": 1797135353,
+"author": "",
+"lists": [],
+"snippet": "Mark Kelly for President . Born and raised in the Garden State He's got everything needed now and two years from now . Intelligence, integrity, a\u2026",
+"why": ""
+},
 {
 "id": "t3_1yji71t",
 "title": "26M Looking for room near Madison Square Park (Flatiron / NoMad / Gramercy / Kips Bay)",
@@ -13045,104 +13172,8 @@
 "lists": [],
 "snippet": "can be any location that doesn't require too much experience , i'm a student and can only afford a part time job rn preferably around the newport\u2026",
 "why": ""
-},
-{
-"id": "t3_1yh8lm4",
-"title": "Queens-Based Tea Shop Arteassan Opens in Jersey City",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yh8lm4/queensbased_tea_shop_arteassan_opens_in_jersey/",
-"t": 1796881129,
-"author": "",
-"lists": [],
-"snippet": "Queens-based Arteassan Tea & Coffee is preparing to open its first New Jersey location in Jersey City, bringing a menu of inventive milk teas, ...",
-"why": ""
-},
-{
-"id": "t3_1yh4t55",
-"title": "Posting on behalf of the Hoboken/JC auto club, Toys for Tots Charity road rally in North ...",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yh4t55/posting_on_behalf_of_the_hobokenjc_auto_club_toys/",
-"t": 1796881127,
-"author": "",
-"lists": [],
-"snippet": "Hi all. I run the Hoboken / JC automotive and F1 group and some of us are attending the SCCA's 36th annual Toys for Tots charity road rally in ...",
-"why": ""
-},
-{
-"id": "t3_1yh5qkh",
-"title": "Trader Joe's micro totes",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yh5qkh/trader_joes_micro_totes/",
-"t": 1796881127,
-"author": "",
-"lists": [],
-"snippet": "Does anyone know if Trader Joe's has the micro totes (foldable ones that goes in the mini bag)? TIA!!",
-"why": ""
-},
-{
-"id": "t3_1yhaax9",
-"title": "Now hiring",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yhaax9/now_hiring/",
-"t": 1796881127,
-"author": "",
-"lists": [],
-"snippet": "NOW HIRING \u2013 PIZZA MAKER! My friends at Mario's Pizza in Hoboken are looking for an experienced pizza maker to join their team!",
-"why": ""
-},
-{
-"id": "t3_1yh7xd6",
-"title": "URGENT: Local Cat Fosters Needed - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yh7xd6/urgent_local_cat_fosters_needed/",
-"t": 1796881127,
-"author": "",
-"lists": [],
-"snippet": "Purrfect Catpanion is urgently seeking new fosters throughout Hudson County to help us care for cats in need, as every cat we save needs a safe ...",
-"why": ""
-},
-{
-"id": "https://ny2lasports.com/article_one.aspx?articleid=6779",
-"title": "Game Recap: Ridgewood vs. Riverside Brookfield - NY2LA Sports",
-"sub": "",
-"where": "ny2lasports.com",
-"url": "https://ny2lasports.com/article_one.aspx?articleid=6779",
-"t": 1796879691,
-"author": "",
-"lists": [],
-"snippet": "GAME RECAP: RIDGEWOOD VS. RIVERSIDE BROOKFIELD. Dan Gibbs \u2014 Contributing Editor - NY2LASPORTS.COM. Riverside Brookfield traveled up to take on ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/madison-high-school-san-diego-ca/gamecb8e0b729",
-"title": "Madison vs Olympian - Boys Junior Varsity Soccer 12/10/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/madison-high-school-san-diego-ca/gamecb8e0b729",
-"t": 1796878981,
-"author": "",
-"lists": [],
-"snippet": "Watch the Madison vs Olympian - Boys Junior Varsity Soccer 12/10/2026 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/double-hat-tricks-highlight-madison-boys-ice-hockeys-win-over-parsippany-regional.html",
-"title": "Double hat tricks highlight Madison boys ice hockey's win over Parsippany Regional",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/double-hat-tricks-highlight-madison-boys-ice-hockeys-win-over-parsippany-regional.html",
-"t": 1796876454,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 09, 2026, 11:14 p.m.. Boys Ice Hockey: Madison vs. West Morris, January 14, 2025 Lucas Gero (13) of Madison passes the puck past ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 162
 }
