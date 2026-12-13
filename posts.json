@@ -1,5 +1,5 @@
 {
-"checked": 1797135402,
+"checked": 1797145429,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1619,20 +1619,6 @@
 ],
 "snippet": "My social interactions when I visit for holidays is limited to seeing family and elderly neighbors, squeezing in a work out at the YMCA or The ...",
 "why": "Moving to New Jersey"
-},
-{
-"id": "t3_1y7t2jc",
-"title": "On a co-op board with a nightmare neighbor. What actually worked for you?",
-"sub": "AskNYC",
-"where": "r/AskNYC",
-"url": "https://www.reddit.com/r/AskNYC/comments/1y7t2jc/on_a_coop_board_with_a_nightmare_neighbor_what/",
-"t": 1795933930,
-"author": "",
-"lists": [
-"nyc"
-],
-"snippet": "The lease's notice and cure requirements must be followed, and 40 West 67th Street v. Pullman applies the business judgment rule to a co-op board's ...",
-"why": ""
 }
 ],
 "moves": [
@@ -1711,7 +1697,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 42
+"count": 41
 },
 {
 "key": "commute",
@@ -1743,18 +1729,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yffuux",
-"t": 1796689450,
-"topics": []
-},
-{
-"id": "t3_1yfgrax",
-"t": 1796689450,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yff7sd",
 "t": 1796689450,
@@ -5970,9 +5944,91 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yjk8t2",
+"t": 1797145393,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/madison-boys-ice-hockey-doubles-up-montville-in-divisional-clash.html",
+"t": 1797129733,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yjk8t2",
+"title": "How is the area around Garfield place/ivy hill?",
+"sub": "Maplewood",
+"where": "r/Maplewood",
+"url": "https://www.reddit.com/r/Maplewood/comments/1yjk8t2/how_is_the_area_around_garfield_placeivy_hill/",
+"t": 1797145393,
+"author": "",
+"lists": [],
+"snippet": "Specifically between Boyden and Union ave. Young couple 30s starting our home search and considering that area as compared to some other\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjlfgy",
+"title": "Negotiating inspection findings - major or minor issues?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjlfgy/negotiating_inspection_findings_major_or_minor/",
+"t": 1797145386,
+"author": "",
+"lists": [],
+"snippet": "Currently under contract for a ~100 year old home. Major renovations 10 years ago + roof replaced in 2020. We are currently dealing with the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjmpbt",
+"title": "Can't Believe We Made It!! Orange County, CA 2.34M @ 6.25%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjmpbt/cant_believe_we_made_it_orange_county_ca_234m_625/",
+"t": 1797145386,
+"author": "",
+"lists": [],
+"snippet": "Jesus, wtf do you do for a living to be able to afford a multi million dollar home? I bought a condo in August in San Diego that was half a milli ...",
+"why": ""
+},
+{
+"id": "t3_1yjmumq",
+"title": "How long is it normal for a seller to sit on an offer?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjmumq/how_long_is_it_normal_for_a_seller_to_sit_on_an/",
+"t": 1797145386,
+"author": "",
+"lists": [],
+"snippet": "Put in an offer last week at full price, but did ask for closing concessions (so I realize that it is not really full price). Seller's agent\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjjccv",
+"title": "We did it! - Seacoast NH 855k 7.25%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjjccv/we_did_it_seacoast_nh_855k_725/",
+"t": 1797145386,
+"author": "",
+"lists": [],
+"snippet": "426 votes, 61 comments. Was set to close December 22 but underwriting went super smooth. Went from a small apartment to 3300 sq ft.",
+"why": ""
+},
+{
+"id": "t3_1yjkmds",
+"title": "Agent issues?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjkmds/agent_issues/",
+"t": 1797145386,
+"author": "",
+"lists": [],
+"snippet": "Is it normal for my agent to not want to show me properties until I get numbers from his lender? I already have multiple pre-approvals, ...",
+"why": ""
+},
 {
 "id": "t3_1yjhrzq",
 "title": "First winter in New Jersey (Central Jersey) advice for driving on all-season tires?",
@@ -6067,6 +6123,18 @@
 "author": "",
 "lists": [],
 "snippet": "Mark Kelly for President . Born and raised in the Garden State He's got everything needed now and two years from now . Intelligence, integrity, a\u2026",
+"why": ""
+},
+{
+"id": "https://wiathlete.com/basketball/games/5fb54091-974e-44c0-8bf1-04bb1874f503",
+"title": "Milwaukee Madison at Milwaukee South 53-80 \u2014 Boys Basketball Result - WI Athlete",
+"sub": "",
+"where": "wiathlete.com",
+"url": "https://wiathlete.com/basketball/games/5fb54091-974e-44c0-8bf1-04bb1874f503",
+"t": 1797134063,
+"author": "",
+"lists": [],
+"snippet": "Milwaukee Madison vs Milwaukee South Wisconsin high school boys basketball, Dec 12, 2026 \u2014 final 53-80. Result, match detail and both team pages.",
 "why": ""
 },
 {
@@ -6490,6 +6558,18 @@
 "why": ""
 },
 {
+"id": "https://www.nj.com/highschoolsports/2026/12/madison-boys-ice-hockey-doubles-up-montville-in-divisional-clash.html",
+"title": "Madison boys ice hockey doubles up Montville in divisional clash - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/madison-boys-ice-hockey-doubles-up-montville-in-divisional-clash.html",
+"t": 1797129733,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 12, 2026, 9:35 p.m.. Boys Ice Hockey: Madison vs. West Morris, January 14, 2025 Lucas Gero (13) of Madison looks to score on Mark ...",
+"why": ""
+},
+{
 "id": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-georgia-state/312696",
 "title": "Predictions for James Madison vs Georgia State - 17/12/2026 - Forebet",
 "sub": "",
@@ -6511,6 +6591,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Coastal Carolina. The intense athletic competition continues with the best afternoon games each and every week. Read more + ...",
+"why": ""
+},
+{
+"id": "https://www.flamboroughtoday.com/classifieds/events/community-events/2199414",
+"title": "James Madison vs. South County Live Updates: Virginia HS Football Class 6 State ...",
+"sub": "",
+"where": "flamboroughtoday.com",
+"url": "https://www.flamboroughtoday.com/classifieds/events/community-events/2199414",
+"t": 1797118898,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. South County Live Updates: Virginia HS Football Class 6 State Championship Game. Sunday, December 13, 2026 5:39 AM - Monday ...",
 "why": ""
 },
 {
@@ -6907,6 +6999,18 @@
 "author": "",
 "lists": [],
 "snippet": "Scammers in linden BJ's saying they are getting petition signed for disabled deaf people but they speak perfectly fine and hear perfectly fine.",
+"why": ""
+},
+{
+"id": "https://www.flocollege.com/teams/7919380-chatham-womens-lacrosse/videos",
+"title": "Chatham Women's Lacrosse - Videos - FloLive - FloCollege",
+"sub": "",
+"where": "flocollege.com",
+"url": "https://www.flocollege.com/teams/7919380-chatham-womens-lacrosse/videos",
+"t": 1797117341,
+"author": "",
+"lists": [],
+"snippet": "Chatham Women's Lacrosse \u00b7 Replay: Chatham vs Ohio Northern | Feb 28 @ 1 PM \u00b7 Replay: Chatham vs Marietta | Feb 21 @ 1 PM \u00b7 Replay: Chatham vs Muskingum ...",
 "why": ""
 },
 {
@@ -13052,128 +13156,8 @@
 "lists": [],
 "snippet": "Why are you \u201cpeople\u201d loud and retarded? especially when you pour into other states like locusts.",
 "why": ""
-},
-{
-"id": "t3_1yh9jjk",
-"title": "Want to start going to punk (or other) shows",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh9jjk/want_to_start_going_to_punk_or_other_shows/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "I really want to start getting into the jersey music scene. I've lived here all my life but have only gone to shows in NYC.",
-"why": ""
-},
-{
-"id": "t3_1yh8eyb",
-"title": "Sherrill triples winter shelter funding with $5M Code Blue boost \u2022 Jersey Vindicator",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh8eyb/sherrill_triples_winter_shelter_funding_with_5m/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "The move comes after a statewide coalition of more than 600 residents and groups warned of a looming crisis.",
-"why": ""
-},
-{
-"id": "t3_1yh6u1p",
-"title": "Men posing as Amazon drivers trick teen into opening the door and rob home at gunpoint",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh6u1p/men_posing_as_amazon_drivers_trick_teen_into/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "Wow I'm glad they got arrested. Guess I won't be opening my doors for delivery drivers anymore.",
-"why": ""
-},
-{
-"id": "t3_1yh7xa2",
-"title": "Urgent: Cat Fosters Needed in Hudson County",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yh7xa2/urgent_cat_fosters_needed_in_hudson_county/",
-"t": 1796890561,
-"author": "",
-"lists": [],
-"snippet": "Purrfect Catpanion is urgently seeking new fosters throughout Hudson County to help us care for cats in need, as every cat we save needs a safe ...",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/oh/west-lafayette/organization/17930/ridgewood-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjE5ZDE5YWJiNzhhYzg4MzJkZmEwNmM%3D&ot=TEAM&oi=361414",
-"title": "Watch - Ridgewood vs Newcomerstown \u2022 Game Recap \u2022 Dec 8, 2026 - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/oh/west-lafayette/organization/17930/ridgewood-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjE5ZDE5YWJiNzhhYzg4MzJkZmEwNmM%3D&ot=TEAM&oi=361414",
-"t": 1796889627,
-"author": "",
-"lists": [],
-"snippet": "Watch - Ridgewood vs Newcomerstown \u2022 Game Recap \u2022 Dec 8, 2026 on - Tue, Dec 8, 2026 @ 3:30 PM. Located in West Lafayette, OH.",
-"why": ""
-},
-{
-"id": "t3_1yh98qe",
-"title": "Builder wants me to pay earnest money before signing purchase contract",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh98qe/builder_wants_me_to_pay_earnest_money_before/",
-"t": 1796883975,
-"author": "",
-"lists": [],
-"snippet": "I'm not sure if this is normal and want to make sure I'm not falling for a scam. Working with a mass production builder on a new construction.",
-"why": ""
-},
-{
-"id": "t3_1yh9fh6",
-"title": "Is my mortgage broker misleading me?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh9fh6/is_my_mortgage_broker_misleading_me/",
-"t": 1796883975,
-"author": "",
-"lists": [],
-"snippet": "FTHB who is also an overthinker... I recently went under contract for a home (5 days) and have been working with a mortgage broker. Based on my\u2026",
-"why": ""
-},
-{
-"id": "t3_1yha1pt",
-"title": "Missing dog",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yha1pt/missing_dog/",
-"t": 1796881129,
-"author": "",
-"lists": [],
-"snippet": "Hi all posting for visibility! A neighbor lost his pittie in the Hamilton park area. Her name is Sammy and she is a 40ish pound staffy wearing a\u2026",
-"why": ""
-},
-{
-"id": "t3_1yh70ed",
-"title": "128 Glenwood Ave Council Vote",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yh70ed/128_glenwood_ave_council_vote/",
-"t": 1796881129,
-"author": "",
-"lists": [],
-"snippet": "17 votes, 31 comments. Council vote tonight on Ordinance 26-101, for the city to purchase 128 Glenwood for ~$1.24 million with Open Space Trust ...",
-"why": ""
-},
-{
-"id": "t3_1yh7vli",
-"title": "anywhere hiring in jc ?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yh7vli/anywhere_hiring_in_jc/",
-"t": 1796881129,
-"author": "",
-"lists": [],
-"snippet": "can be any location that doesn't require too much experience , i'm a student and can only afford a part time job rn preferably around the newport\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 162
+"checked_today": 146
 }
