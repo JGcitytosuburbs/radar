@@ -1,5 +1,5 @@
 {
-"checked": 1797199204,
+"checked": 1797200123,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1640,7 +1640,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 40
+"count": 39
 },
 {
 "key": "commute",
@@ -1672,18 +1672,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yg23oc",
-"t": 1796754225,
-"topics": []
-},
-{
-"id": "t3_1yg2nwg",
-"t": 1796754237,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yg3cth",
 "t": 1796754237,
@@ -5907,9 +5895,43 @@
 "id": "t3_1yk4kye",
 "t": 1797197329,
 "topics": []
+},
+{
+"id": "t3_1yk600b",
+"t": 1797200074,
+"topics": []
+},
+{
+"id": "t3_1yk50wo",
+"t": 1797200074,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yk600b",
+"title": "Transportation for new job",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yk600b/transportation_for_new_job/",
+"t": 1797200074,
+"author": "",
+"lists": [],
+"snippet": "Starting new job tomorrow and have training about 25 mins away. I'm absolutely broke and need help getting to/from job at least for my first day\u2026",
+"why": ""
+},
+{
+"id": "t3_1yk50wo",
+"title": "Fords Garage restaurant at Menlo Park Mall",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yk50wo/fords_garage_restaurant_at_menlo_park_mall/",
+"t": 1797200074,
+"author": "",
+"lists": [],
+"snippet": "Can anyone tell me if it is close to being open? I had ready about a year ago that it was supposed to open by the end of 2026.",
+"why": ""
+},
 {
 "id": "t3_1yk5ibj",
 "title": "Got the keys! Istanbul, T\u00fcrkiye, $210K. Cash.",
@@ -7552,6 +7574,18 @@
 "author": "",
 "lists": [],
 "snippet": "About 8:15ish. About eight cars, maybe more, hanging out on the northbound side. There were another two cars further up near the Park Ridge exit.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/il/basketball/girls/game/argo-summit-vs-riverside-brookfield/jv/12-19-2026/?c=8cad14b7-e214-4a63-8037-e2be2df7fcb4",
+"title": "Riverside-Brookfield vs Argo | Basketball | 12/19/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/il/basketball/girls/game/argo-summit-vs-riverside-brookfield/jv/12-19-2026/?c=8cad14b7-e214-4a63-8037-e2be2df7fcb4",
+"t": 1797153692,
+"author": "",
+"lists": [],
+"snippet": "The Riverside-Brookfield JV basketball team has an away non-conference game @ Argo (Summit, IL) on Saturday, December 19 @ 10a.",
 "why": ""
 },
 {
@@ -13073,44 +13107,8 @@
 "lists": [],
 "snippet": "To the person driving down Montgomery who pulled over to give my toddler some goodies and $10, I hope and pray God blesses you endlessly.",
 "why": ""
-},
-{
-"id": "t3_1yhp7up",
-"title": "US coast guard and newport mall - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yhp7up/us_coast_guard_and_newport_mall/",
-"t": 1796941672,
-"author": "",
-"lists": [],
-"snippet": "I work around the area and was in the mall for lunch and saw US coast guard. Do we know what's going on?",
-"why": ""
-},
-{
-"id": "t3_1yhsyeq",
-"title": "ICE IN HOBOKEN GOING DOWN WILLOW TOWARDS JC",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yhsyeq/ice_in_hoboken_going_down_willow_towards_jc/",
-"t": 1796941672,
-"author": "",
-"lists": [],
-"snippet": "Great video, WTH. We're you blindfolded when you recorded this?",
-"why": ""
-},
-{
-"id": "t3_1yhteem",
-"title": "Here's what's happening in Jersey this weekend \u2013 12/11-12/13 \u2013 Broken out by county",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhteem/heres_whats_happening_in_jersey_this_weekend/",
-"t": 1796941670,
-"author": "",
-"lists": [],
-"snippet": "For upcoming activities across the state check out our atlas: https://rmn.pub/event-atlas Atlantic County Christmas Fantasy with Lights \u2014 Fri Dec ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 184
+"checked_today": 186
 }
