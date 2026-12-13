@@ -1,5 +1,5 @@
 {
-"checked": 1797177523,
+"checked": 1797178425,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1616,7 +1616,7 @@
 },
 {
 "key": "commute",
-"count": 30
+"count": 31
 },
 {
 "key": "schools",
@@ -1644,36 +1644,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yfo7fw",
-"t": 1796710900,
-"topics": []
-},
-{
-"id": "t3_1yfolfb",
-"t": 1796710900,
-"topics": []
-},
-{
-"id": "t3_1yfkg4w",
-"t": 1796710900,
-"topics": []
-},
-{
-"id": "t3_1yfmfii",
-"t": 1796710900,
-"topics": []
-},
-{
-"id": "t3_1yfnj0y",
-"t": 1796710900,
-"topics": []
-},
-{
-"id": "t3_1yfphsv",
-"t": 1796712703,
-"topics": []
-},
 {
 "id": "t3_1yfllvi",
 "t": 1796714500,
@@ -5877,9 +5847,113 @@
 "id": "t3_1yjhfsq",
 "t": 1797175678,
 "topics": []
+},
+{
+"id": "t3_1yjwvmh",
+"t": 1797178375,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yjtnxj",
+"t": 1797178385,
+"topics": []
+},
+{
+"id": "t3_1yjumzl",
+"t": 1797178385,
+"topics": []
+},
+{
+"id": "t3_1yjwzf7",
+"t": 1797178385,
+"topics": []
+},
+{
+"id": "t3_1yjwmia",
+"t": 1797178385,
+"topics": []
+},
+{
+"id": "t3_1yjwttw",
+"t": 1797178385,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yjtnxj",
+"title": "When walking through an old apartment, make sure you see if the valves/latches turn",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjtnxj/when_walking_through_an_old_apartment_make_sure/",
+"t": 1797178385,
+"author": "",
+"lists": [],
+"snippet": "Went to lower the heat of a radiator valve in my apartment this week. It wouldn't budge. The stem/nut of the valve were painted over by whoever\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjumzl",
+"title": "Private Room in Flatiron Loft Available ASAP / $2080/mo",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjumzl/private_room_in_flatiron_loft_available_asap/",
+"t": 1797178385,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! Looking for someone to take over a room in a gorgeous 3 bed/1 bath loft in the heart of Flatiron, directly across from Madison ...",
+"why": ""
+},
+{
+"id": "t3_1yjwzf7",
+"title": "Experience with the Everly in Fort Greene regarding noise",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjwzf7/experience_with_the_everly_in_fort_greene/",
+"t": 1797178385,
+"author": "",
+"lists": [],
+"snippet": "I am considering moving to the Everly but my unit is facing the hospital, anyone living there has had any noise issues?",
+"why": ""
+},
+{
+"id": "t3_1yjwmia",
+"title": "Holiday Tipping",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjwmia/holiday_tipping/",
+"t": 1797178385,
+"author": "",
+"lists": [],
+"snippet": "Need some advice on tipping building staff! I moved into a new building less than 3 months ago, and it's time to tip the staff for the holidays.",
+"why": ""
+},
+{
+"id": "t3_1yjwttw",
+"title": "6 days without heat in a rent-stabilized Brooklyn apartment. Landlord barely responding and ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yjwttw/6_days_without_heat_in_a_rentstabilized_brooklyn/",
+"t": 1797178385,
+"author": "",
+"lists": [],
+"snippet": "15 votes, 36 comments. I've been without heat since Tuesday evening (12/8), and it's now Sunday (12/13). For context, I live in a rent-stabilized\u2026",
+"why": ""
+},
+{
+"id": "t3_1yjwvmh",
+"title": "Schedule for route 35 bridge?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjwvmh/schedule_for_route_35_bridge/",
+"t": 1797178375,
+"author": "",
+"lists": [],
+"snippet": "I have to take this bridge from point pleasant to Brielle for my news jobs commute. I realized the bridge was up at 8:15am prime commuting time!",
+"why": ""
+},
 {
 "id": "t3_1yjv0j1",
 "title": "What's the worst moving day you've ever had in NYC?",
@@ -6325,6 +6399,54 @@
 "why": ""
 },
 {
+"id": "https://espndeportes.espn.com/watch/player/_/eventCalendarId/401874418",
+"title": "James Madison vs. Pittsburgh 26/12/26 - Mira Juego en vivo - ESPN Deportes",
+"sub": "",
+"where": "espndeportes.espn.com",
+"url": "https://espndeportes.espn.com/watch/player/_/eventCalendarId/401874418",
+"t": 1797167302,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh ... GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8 ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/washington/basketball/games/7264642-summit-vs-tyee",
+"title": "Summit vs Tyee Boys Basketball - Dec 14, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/washington/basketball/games/7264642-summit-vs-tyee",
+"t": 1797162223,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Summit vs Tyee Washington game on Dec 14, 2026.",
+"why": ""
+},
+{
+"id": "https://polymarket.com/event/cfb-jmad-pitt-2026-12-26",
+"title": "James Madison vs. Pittsburgh Odds & Predictions (Dec. 26, 2026) | Polymarket",
+"sub": "",
+"where": "polymarket.com",
+"url": "https://polymarket.com/event/cfb-jmad-pitt-2026-12-26",
+"t": 1797158411,
+"author": "",
+"lists": [],
+"snippet": "Real-time College Football trading odds for James Madison vs. Pittsburgh on Dec. 26, 2026. Predict the winner and track live stats on Polymarket.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ma/basketball/game/holyoke-purple-knights-vs-westfield/2-8-2027/?c=b5b6be0d-ce74-4611-8881-1daa269ff3f7",
+"title": "Westfield vs Holyoke | Basketball | 02/08/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ma/basketball/game/holyoke-purple-knights-vs-westfield/2-8-2027/?c=b5b6be0d-ce74-4611-8881-1daa269ff3f7",
+"t": 1797157560,
+"author": "",
+"lists": [],
+"snippet": "The Westfield varsity basketball team has an away non-conference game @ Holyoke (MA) on Monday, February 8 @ 7p.",
+"why": ""
+},
+{
 "id": "t3_1yjib5a",
 "title": "r/NYCapartments on Reddit: Gramercy, Studio / 1 Bath - [1 Room] [Lease Takeover] [No Fee ...",
 "sub": "NYCapartments",
@@ -6502,6 +6624,18 @@
 "author": "",
 "lists": [],
 "snippet": "About 8:15ish. About eight cars, maybe more, hanging out on the northbound side. There were another two cars further up near the Park Ridge exit.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/co/basketball/game/non-freshman-opponent-intl-vs-summit-frisco-co/freshman/12-19-2026/?c=b7b07568-96f9-4088-a286-05227b69db4e",
+"title": "Summit vs Non Freshman Opponent | Basketball | 12/19/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/co/basketball/game/non-freshman-opponent-intl-vs-summit-frisco-co/freshman/12-19-2026/?c=b7b07568-96f9-4088-a286-05227b69db4e",
+"t": 1797149996,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Summit (Frisco, CO) vs Non Freshman Opponent Non-Conference Basketball Game on Sat, ...",
 "why": ""
 },
 {
@@ -7129,6 +7263,18 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/texas/basketball/games/7251669-mansfield-summit-vs-cypress-ranch",
+"title": "Mansfield Summit vs Cypress Ranch Boys Basketball - Dec 11, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/texas/basketball/games/7251669-mansfield-summit-vs-cypress-ranch",
+"t": 1797122688,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Mansfield Summit vs Cypress Ranch Texas game on Dec 11, 2026.",
+"why": ""
+},
+{
 "id": "https://www.fubo.tv/welcome/matches/EP062700993719",
 "title": "Watch James Madison at Pittsburgh - Fubo",
 "sub": "",
@@ -7558,6 +7704,18 @@
 "author": "",
 "lists": [],
 "snippet": "Chatham Women's Lacrosse \u00b7 Replay: Chatham vs Ohio Northern | Feb 28 @ 1 PM \u00b7 Replay: Chatham vs Marietta | Feb 21 @ 1 PM \u00b7 Replay: Chatham vs Muskingum ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/king-riverside-vs-summit-fontana/freshman/12-12-2026/?c=4fe6a848-39c5-465c-9964-7a1cbe0abc33",
+"title": "Summit vs King | Basketball | 12/12/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/king-riverside-vs-summit-fontana/freshman/12-12-2026/?c=4fe6a848-39c5-465c-9964-7a1cbe0abc33",
+"t": 1797117134,
+"author": "",
+"lists": [],
+"snippet": "Summit Boys Freshman Basketball vs. King. Game Info. The Summit freshman basketball team has a neutral tournament game vs. King (Riverside, CA) today ...",
 "why": ""
 },
 {
@@ -12923,164 +13081,8 @@
 "lists": [],
 "snippet": "Does anyone know where this doorway is located?",
 "why": ""
-},
-{
-"id": "t3_1yhjrop",
-"title": "HOLIDAY MARKET - SATURDAY 12/12 @ PET SHOP",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yhjrop/holiday_market_saturday_1212_pet_shop/",
-"t": 1796923258,
-"author": "",
-"lists": [],
-"snippet": "PET SHOP and BURNOUT PRESENTS... The 2nd Annual Punk Rock Holiday Market! Celebrate the holidays with 2 floors of fun featuring: \u2744\ufe0fVinyl DJs ...",
-"why": ""
-},
-{
-"id": "t3_1yhn5nk",
-"title": "ny ezpass threatening to make my account \u201cinvalid\u201d despite maintaining a positive balance ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhn5nk/ny_ezpass_threatening_to_make_my_account_invalid/",
-"t": 1796923256,
-"author": "",
-"lists": [],
-"snippet": "Hi guys, I just got this email from NY ezpass: \"Dear [NAME], As of the date of this notification, your account balance for your E-ZPass account\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhlkg7",
-"title": "Randolph NJ/Morris County newspapers or publications",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhlkg7/randolph_njmorris_county_newspapers_or/",
-"t": 1796923256,
-"author": "",
-"lists": [],
-"snippet": "hi, does anyone live in or around Randolph NJ and know what local newspapers are in circulation ? my grandparents lived there for most of their\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhm017",
-"title": "From the StorageTheft community on Reddit: My Storage Theft Story with SecureSpace Self ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhm017/from_the_storagetheft_community_on_reddit_my/",
-"t": 1796923256,
-"author": "",
-"lists": [],
-"snippet": "In August of 2025, life circumstances forced me to move to a small living space. I needed to rent storage to keep my belongings, as there was no ...",
-"why": ""
-},
-{
-"id": "t3_1yhmlpl",
-"title": "Considering Wildwood for a summer job",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhmlpl/considering_wildwood_for_a_summer_job/",
-"t": 1796923256,
-"author": "",
-"lists": [],
-"snippet": "Hey guys, im an international student and im considering to apply for a summer job in Wildwood NJ with Work and Travel program. Can you give\u2026",
-"why": ""
-},
-{
-"id": "https://www.lines.com/prediction-markets/sports/cbb-jmad-ncat-2026-12-09",
-"title": "James Madison vs North Carolina A&T Prediction Dec 9 Result: Settled | Lines.com",
-"sub": "",
-"where": "lines.com",
-"url": "https://www.lines.com/prediction-markets/sports/cbb-jmad-ncat-2026-12-09",
-"t": 1796922194,
-"author": "",
-"lists": [],
-"snippet": "The Aggies (7-2) host with a five-game home winning streak on the line. James Madison vs North Carolina A&T Odds on Polymarket. James Madison Dukes ...",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/complete-2026-27-nj-ice-hockey-season-preview.html",
-"title": "Complete 2026-27 N.J. ice hockey season preview - nj.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/complete-2026-27-nj-ice-hockey-season-preview.html",
-"t": 1796921910,
-"author": "",
-"lists": [],
-"snippet": "Ice Hockey: McInnis Cup Final- Westfield vs Livingston, Feb 18, 2026. Liam Reed (29) of Westfield fires a shot against Livingston during the ...",
-"why": ""
-},
-{
-"id": "t3_1yhlt8t",
-"title": "Is opening a previously water-damaged ceiling worth it, or am I being overly cautious?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhlt8t/firsttime_homebuyer_is_opening_a_previously/",
-"t": 1796921457,
-"author": "",
-"lists": [],
-"snippet": "I'm currently under contract on a two-story home built in the late 2000s. A previous kitchen sink leak caused water damage to the living room ...",
-"why": ""
-},
-{
-"id": "t3_1yhlxp6",
-"title": "Is $575K for a new construction 1-bedroom condo with parking in Brooklyn a good deal?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yhlxp6/is_575k_for_a_new_construction_1bedroom_condo/",
-"t": 1796921457,
-"author": "",
-"lists": [],
-"snippet": "My partner and I are 24 and looking to purchase our first apartment around Ditmas Park, Brooklyn. We've been negotiating with a sponsor for a new\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhlpgo",
-"title": "ISO: Private Room in Brooklyn/ Ridgewood /Astoria | January Move-in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yhlpgo/iso_private_room_in_brooklyn_ridgewood_astoria/",
-"t": 1796919658,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm a 25F working full-time as a Data Analyst in Midtown while pursuing my master's degree at NYU. I'm looking for a room starting\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhlvi4",
-"title": "Apt for Rent by Elmhurst Hosptial - No Fee $2300 please read !",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yhlvi4/apt_for_rent_by_elmhurst_hosptial_no_fee_2300/",
-"t": 1796919658,
-"author": "",
-"lists": [],
-"snippet": "For Rent 1 Br Apt $2300 Steps to Elmhurst Hospital in Rent Stabilized Bldg ! Second floor of walk up building. One Bedroom Apartment w/ separate\u2026",
-"why": ""
-},
-{
-"id": "t3_1yhjbz7",
-"title": "Starting over in the Rockaways: dogs and commutes",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yhjbz7/starting_over_in_the_rockaways_dogs_and_commutes/",
-"t": 1796919654,
-"author": "",
-"lists": [],
-"snippet": "Hi all, I'm 30f and moving to the Rockaways in early March. I'm a nanny, and I'm hoping to find work in Manhattan. I'm also bringing my doggo.",
-"why": ""
-},
-{
-"id": "t3_1yhitwv",
-"title": "Hey drivers of JC, when you see a stop sign, remember it's the break pedal you need to hit ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yhitwv/hey_drivers_of_jc_when_you_see_a_stop_sign/",
-"t": 1796919652,
-"author": "",
-"lists": [],
-"snippet": "When there's little to no consequences for violating traffic laws that happens. But tbf JCPD finally seems to be moving in the right direction in ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 170
+"checked_today": 168
 }
