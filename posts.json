@@ -1,5 +1,5 @@
 {
-"checked": 1797290710,
+"checked": 1797292485,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1630,21 +1630,6 @@
 ],
 "snippet": "54 votes, 148 comments. Money has done better in the market for the last 15 years. Apartments in Manhattan haven't appreciated for at least 10 ...",
 "why": "Buying"
-},
-{
-"id": "t3_1y9grfp",
-"title": "Moving to Lyndhurst",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1y9grfp/moving_to_lyndhurst/",
-"t": 1796082530,
-"author": "",
-"lists": [
-"best",
-"nj"
-],
-"snippet": "First time using reddit, My wife and I are planning on moving to Jersey into the Lyndhurst area so we can be close to Montclair.",
-"why": "Moving to New Jersey"
 }
 ],
 "moves": [
@@ -1723,7 +1708,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 35
+"count": 36
 },
 {
 "key": "commute",
@@ -1734,20 +1719,20 @@
 "count": 25
 },
 {
+"key": "selling",
+"count": 8
+},
+{
 "key": "family",
 "count": 7
 },
 {
-"key": "selling",
-"count": 7
+"key": "coop",
+"count": 6
 },
 {
 "key": "towns",
-"count": 6
-},
-{
-"key": "coop",
-"count": 6
+"count": 5
 },
 {
 "key": "taxes",
@@ -1755,23 +1740,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygy9ql",
-"t": 1796851402,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1yh0kxp",
-"t": 1796851406,
-"topics": []
-},
-{
-"id": "t3_1ygzw97",
-"t": 1796851406,
-"topics": []
-},
 {
 "id": "t3_1ygzy6w",
 "t": 1796851406,
@@ -5986,9 +5954,100 @@
 "id": "t3_1ykziat",
 "t": 1797290668,
 "topics": []
+},
+{
+"id": "t3_1ykuuo6",
+"t": 1797292443,
+"topics": [
+"selling"
+]
+},
+{
+"id": "t3_1yl0c23",
+"t": 1797292443,
+"topics": [
+"afford"
+]
+},
+{
+"id": "https://www.summitonenyc.com/nyc-observation-decks-winter-comparison/",
+"t": 1797274747,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykuuo6",
+"title": "1BR/1BA w/ balcony in Battery Park City by Owner",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykuuo6/1br1ba_w_balcony_in_battery_park_city_by_owner/",
+"t": 1797292443,
+"author": "",
+"lists": [],
+"snippet": "Listing my sunny, spacious 1BR/1BA in BPC for rent, available Jan 1, furnished or unfurnished. Kitchen, bathroom, and floors have been recently\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl0c23",
+"title": "Looking for room",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl0c23/looking_for_room/",
+"t": 1797292443,
+"author": "",
+"lists": [],
+"snippet": "Hello everyone! Shot in the dark, im looking for an available room or sublet starting Jan 4th 2027. My budget is $1400 for rent and 20-150 ...",
+"why": ""
+},
+{
+"id": "t3_1yl0mir",
+"title": "I bought a house with a fireplace",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl0mir/i_bought_a_house_with_a_fireplace/",
+"t": 1797292441,
+"author": "",
+"lists": [],
+"snippet": "And it's the worst decision I could have made. I signed a document at closing that says I would get a fireplace inspection to make sure it's in ...",
+"why": ""
+},
+{
+"id": "t3_1yl07i3",
+"title": "I DID IT! PA, 325k @5.75%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl07i3/i_did_it_pa_325k_575/",
+"t": 1797292441,
+"author": "",
+"lists": [],
+"snippet": "New build but short sale. My lowball offer went through and got a decent rate. Inspections came back with a basically flawless bill of health.",
+"why": ""
+},
+{
+"id": "t3_1ykz6co",
+"title": "Water damage but no moisture detected, how serious is this?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykz6co/water_damage_but_no_moisture_detected_how_serious/",
+"t": 1797292441,
+"author": "",
+"lists": [],
+"snippet": "No moisture was detected. Floor framing sill plate and rim joists appear solid. Suspected prior leakage at the roof sidewall flashing (kickoff is ...",
+"why": ""
+},
+{
+"id": "t3_1ykzlen",
+"title": "House that rejected our offer at $720k just sold for $660k",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykzlen/house_that_rejected_our_offer_at_720k_just_sold/",
+"t": 1797292441,
+"author": "",
+"lists": [],
+"snippet": "275 votes, 62 comments. There was house that I really liked. It was listed at $760k in March but only comped at $660k.",
+"why": ""
+},
 {
 "id": "t3_1ykzwvw",
 "title": "Looking for 1-2 Roommates to move into a 2-3 bed apartment in January",
@@ -6530,6 +6589,18 @@
 "why": ""
 },
 {
+"id": "https://www.summitonenyc.com/nyc-observation-decks-winter-comparison/",
+"title": "Best observation deck in NYC in winter: SUMMIT vs. Top of the Rock vs. Edge vs. Empire State",
+"sub": "",
+"where": "summitonenyc.com",
+"url": "https://www.summitonenyc.com/nyc-observation-decks-winter-comparison/",
+"t": 1797274747,
+"author": "",
+"lists": [],
+"snippet": "Best observation deck in NYC in winter: SUMMIT vs. Top of the Rock vs. Edge vs. Empire State. January in Manhattan is not the season for standing ...",
+"why": ""
+},
+{
 "id": "t3_1yku15x",
 "title": "Lauryn Hill and Wyclef Jean perform Fugees hits outside her parents' East Orange home",
 "sub": "newjersey",
@@ -7007,6 +7078,18 @@
 "author": "",
 "lists": [],
 "snippet": "I've loved living here, and I'm moving, so I'm looking for someone to take over the lease, properly through the building, and hopefully love this\u2026",
+"why": ""
+},
+{
+"id": "https://www.winsipedia.com/games/james-madison/vs/mars-hill",
+"title": "James Madison vs. Mars Hill Game-by-Game Results & Scores | Winsipedia",
+"sub": "",
+"where": "winsipedia.com",
+"url": "https://www.winsipedia.com/games/james-madison/vs/mars-hill",
+"t": 1797263604,
+"author": "",
+"lists": [],
+"snippet": "Complete game-by-game results for the James Madison vs. Mars Hill football series. View dates, scores, and bowl game matchups between these ...",
 "why": ""
 },
 {
@@ -13092,104 +13175,8 @@
 "lists": [],
 "snippet": "My partner and I live in a three-bedroom apartment with a third roommate. Over the past couple of months, we have received multiple emails from ...",
 "why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/hat-trick-lifts-west-morris-regional-boys-ice-hockey-to-victory-over-kjs-united.html",
-"title": "Hat-trick lifts West Morris Regional boys ice hockey to victory over KJS United - nj.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/hat-trick-lifts-west-morris-regional-boys-ice-hockey-to-victory-over-kjs-united.html",
-"t": 1797040917,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 11, 2026, 8:46 p.m.. Boys Ice Hockey: Madison vs. West Morris, January 14, 2025 Rhone Armijo (44) of West Morris, who recorded a ...",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/texas/soccer/games/7229478-madison-vs-western-hills",
-"title": "Madison vs Western Hills Boys Soccer - Dec 11, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/texas/soccer/games/7229478-madison-vs-western-hills",
-"t": 1797039653,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs Western Hills Texas game on Dec 11, 2026.",
-"why": ""
-},
-{
-"id": "t3_1yioukm",
-"title": "Room For Rent Lease Takeover sunset park $850",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yioukm/room_for_rent_lease_takeover_sunset_park_850/",
-"t": 1797037421,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for someone to take over my lease in January starting the 1st. The lease officially starts the 15th but you would be subletting from ...",
-"why": ""
-},
-{
-"id": "t3_1yiq1bd",
-"title": "ISO lease takeover- NYU masters student",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yiq1bd/iso_lease_takeover_nyu_masters_student/",
-"t": 1797037421,
-"author": "",
-"lists": [],
-"snippet": "Hi! If you are subleasing/breaking lease, please comment below. Grad flutist/Hospitality and Sales associate looking for a place to call home!",
-"why": ""
-},
-{
-"id": "t3_1yiq1wu",
-"title": "First Time Buyer Program",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiq1wu/first_time_buyer_program/",
-"t": 1797037419,
-"author": "",
-"lists": [],
-"snippet": "So I'm new to this and looking for advise. I'm currently renting but my fiance is pressuring me to hunt for a home. A local program (Hawaii), was\u2026",
-"why": ""
-},
-{
-"id": "t3_1yimwhk",
-"title": "When do neighbors start to introduce themselves?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yimwhk/when_do_neighbors_start_to_introduce_themselves/",
-"t": 1797037419,
-"author": "",
-"lists": [],
-"snippet": "Like, if my neighbor beside us is outside at the same time, I'm not going to be the first to say hello, however I'll gladly have a nice long ...",
-"why": ""
-},
-{
-"id": "t3_1yin1sl",
-"title": "Same NJ dispensary ounce is $120 in Camden and $190 in Woodbury today",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yin1sl/same_nj_dispensary_ounce_is_120_in_camden_and_190/",
-"t": 1797037411,
-"author": "",
-"lists": [],
-"snippet": "Built a free site to compare live NJ dispensary prices by driving distance: https://dankdetour.com Checked South Jersey today (before tax): Savvy\u2026",
-"why": ""
-},
-{
-"id": "t3_1yiqny3",
-"title": "Anybody have experience with momentum solar in Morris county?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yiqny3/anybody_have_experience_with_momentum_solar_in/",
-"t": 1797037411,
-"author": "",
-"lists": [],
-"snippet": "A sales rep from the company showed up yesterday trying to sell me on this. Says it's no cost, government program etc etc.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 157
+"checked_today": 155
 }
