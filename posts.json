@@ -1,5 +1,5 @@
 {
-"checked": 1797277537,
+"checked": 1797278432,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1740,21 +1740,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygvntf",
-"t": 1796839657,
-"topics": []
-},
-{
-"id": "t3_1ygusrd",
-"t": 1796839657,
-"topics": []
-},
-{
-"id": "t3_1ygspf7",
-"t": 1796840561,
-"topics": []
-},
 {
 "id": "t3_1ygvjtr",
 "t": 1796840561,
@@ -5977,9 +5962,60 @@
 "id": "t3_1ykt7bt",
 "t": 1797276581,
 "topics": []
+},
+{
+"id": "t3_1ykrblz",
+"t": 1797278393,
+"topics": []
+},
+{
+"id": "t3_1ykur4h",
+"t": 1797278393,
+"topics": []
+},
+{
+"id": "t3_1ykrv50",
+"t": 1797278393,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykrblz",
+"title": "[Short-term Sublet] Fully Furnished Brooklyn Heights Studio (Late Jan-March 2027) Flexible Dates",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykrblz/shortterm_sublet_fully_furnished_brooklyn_heights/",
+"t": 1797278393,
+"author": "",
+"lists": [],
+"snippet": "Availability: Move in as early as January 28th Move out by March 31st Slightly flexible on both ends The Apartment: $3800 per month 2nd floor walk ...",
+"why": ""
+},
+{
+"id": "t3_1ykur4h",
+"title": "Should I let my roommate sublet during Christmas?!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykur4h/should_i_let_my_roommate_sublet_during_christmas/",
+"t": 1797278393,
+"author": "",
+"lists": [],
+"snippet": "19 votes, 40 comments. I'm relatively new to NYC and not sure what the norms are around this. My roommate is going to her parents for two weeks ...",
+"why": ""
+},
+{
+"id": "t3_1ykrv50",
+"title": "Entire Apartment lease transfer! 2 bed 1 bath Washington Heights March 1st -Aug 14th",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykrv50/entire_apartment_lease_transfer_2_bed_1_bath/",
+"t": 1797278393,
+"author": "",
+"lists": [],
+"snippet": "a month plus $2800 refundable deposit \ud83d\udecf\ufe0fBoth rooms can fit queen size beds \ud83d\udecb\ufe0fLarge living room Laundry in building Lots of closet space ...",
+"why": ""
+},
 {
 "id": "t3_1yik09u",
 "title": "Builder put upgrades in wrong townhome",
@@ -13143,44 +13179,8 @@
 "lists": [],
 "snippet": "Hey there! My brother and I were planning a trip to NYC and we're planning to stay in Newark, NJ. The place is in the 0 block of Elm Street and ...",
 "why": ""
-},
-{
-"id": "t3_1yik9x3",
-"title": "New Jersey's Randolph Police, PBA Raise Funds for Officer Sameep Khadka's Family ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yik9x3/new_jerseys_randolph_police_pba_raise_funds_for/",
-"t": 1797023964,
-"author": "",
-"lists": [],
-"snippet": "RANDOLPH, N.J.\u2014 A fundraiser established by the police union representing Randolph Township police officers is seeking $24000 to support the ...",
-"why": ""
-},
-{
-"id": "t3_1yi2f9y",
-"title": "Missing Person",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yi2f9y/missing_person/",
-"t": 1797023964,
-"author": "",
-"lists": [],
-"snippet": "Edsel Brown has been missing since April. Please let us know If you have any information regarding his whereabouts. He is currently missing and\u2026",
-"why": ""
-},
-{
-"id": "https://www.facebook.com/ClaxonSports/posts/gameday-at-ridgewood-ridgewood-takes-on-malvern-tonight-and-claxon-sports-will-b/1590943483057367/",
-"title": "Ridgewood vs Malvern basketball game 12.11 7pm - Facebook",
-"sub": "",
-"where": "facebook.com",
-"url": "https://www.facebook.com/ClaxonSports/posts/gameday-at-ridgewood-ridgewood-takes-on-malvern-tonight-and-claxon-sports-will-b/1590943483057367/",
-"t": 1797023139,
-"author": "",
-"lists": [],
-"snippet": "Ridgewood vs Newcomerstown #UnrealHighlights!! \u2022 Ridgewood celebrated Senior Night with a 46-11 win over Newcomerstown for a historic 19th win ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 153
+"checked_today": 156
 }
