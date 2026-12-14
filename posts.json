@@ -1,5 +1,5 @@
 {
-"checked": 1797254301,
+"checked": 1797255207,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1683,7 +1683,7 @@
 },
 {
 "key": "selling",
-"count": 7
+"count": 8
 },
 {
 "key": "towns",
@@ -1699,26 +1699,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygb6hv",
-"t": 1796794425,
-"topics": []
-},
-{
-"id": "t3_1yge79o",
-"t": 1796794425,
-"topics": []
-},
-{
-"id": "t3_1ygbelg",
-"t": 1796794425,
-"topics": []
-},
-{
-"id": "t3_1yge9dt",
-"t": 1796800748,
-"topics": []
-},
 {
 "id": "t3_1yggkhl",
 "t": 1796800748,
@@ -5939,9 +5919,79 @@
 "id": "t3_1ykkyyz",
 "t": 1797253354,
 "topics": []
+},
+{
+"id": "t3_1yk8qof",
+"t": 1797255157,
+"topics": []
+},
+{
+"id": "t3_1ykctgp",
+"t": 1797255157,
+"topics": []
+},
+{
+"id": "t3_1yk997x",
+"t": 1797255157,
+"topics": []
+},
+{
+"id": "t3_1ykadq3",
+"t": 1797255157,
+"topics": [
+"selling"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yk8qof",
+"title": "Looking for Monthly Parking",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yk8qof/looking_for_monthly_parking/",
+"t": 1797255157,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for a monthly parking spot in a private garage for rent. Prefer something in a secure residential or commercial private garage.",
+"why": ""
+},
+{
+"id": "t3_1ykctgp",
+"title": "How to dispose of paint",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ykctgp/how_to_dispose_of_paint/",
+"t": 1797255157,
+"author": "",
+"lists": [],
+"snippet": "According to the City of Hoboken: Empty or completely dried-out cans can go in regular garbage. If the can is about half full, add cat litter, speedy ...",
+"why": ""
+},
+{
+"id": "t3_1yk997x",
+"title": "Has this happened to anyone else?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yk997x/has_this_happened_to_anyone_else/",
+"t": 1797255157,
+"author": "",
+"lists": [],
+"snippet": "Logged into Facebook to check Messenger and got a notification about adding actor Stephen Kalyn as a friend. Doesn't seem to be a bot?",
+"why": ""
+},
+{
+"id": "t3_1ykadq3",
+"title": "Christmas crackers",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ykadq3/christmas_crackers/",
+"t": 1797255157,
+"author": "",
+"lists": [],
+"snippet": "Do any local-ish shops sell them? Or is there a store in NYC that sells them? Have seen Williams sonoma online selling them but would rather get ...",
+"why": ""
+},
 {
 "id": "t3_1ykl4c2",
 "title": "Strong odor in rooms carpet removed hardwood floors underneath",
@@ -13093,56 +13143,8 @@
 "lists": [],
 "snippet": "Hi everyone! We're the team behind Romab, a mobile app we've been developing with the idea of making it easier for people to discover local ...",
 "why": ""
-},
-{
-"id": "t3_1yi905h",
-"title": "Sublet Feb - June/July",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yi905h/sublet_feb_junejuly/",
-"t": 1796992247,
-"author": "",
-"lists": [],
-"snippet": "I'm Darius, 24, from Munich, and I'm moving to NYC for work from February 1 to July 31, 2027. I'm looking for a furnished sublet, ideally a studio ...",
-"why": ""
-},
-{
-"id": "t3_1yi556q",
-"title": "University Hospital - Newark NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yi556q/university_hospital_newark_nj/",
-"t": 1796992236,
-"author": "",
-"lists": [],
-"snippet": "Disgraceful patient care, clinical ineptitude, and failed executive leadership. My father's hospitalization at University Hospital in Newark was ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/jv/12-17-2026/?c=be0ce30f-5de5-4cd9-ac70-92fd6e641ec6",
-"title": "Montclair vs Bloomfield | Basketball | 12/17/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/jv/12-17-2026/?c=be0ce30f-5de5-4cd9-ac70-92fd6e641ec6",
-"t": 1796990963,
-"author": "",
-"lists": [],
-"snippet": "The Montclair JV basketball team has an away conference game @ Bloomfield (NJ) on Thursday, December 17 @ 5:30p.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/freshman/12-17-2026/?c=f227e29a-e1b3-49dd-a50e-d1f7e743ce87",
-"title": "Montclair vs Bloomfield | Basketball | 12/17/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/bloomfield-vs-montclair/freshman/12-17-2026/?c=f227e29a-e1b3-49dd-a50e-d1f7e743ce87",
-"t": 1796990963,
-"author": "",
-"lists": [],
-"snippet": "The Montclair freshman basketball team has an away conference game @ Bloomfield (NJ) on Thursday, December 17 @ 4p.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 176
+"checked_today": 180
 }
