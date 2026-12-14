@@ -1,8 +1,22 @@
 {
-"checked": 1797273927,
+"checked": 1797274821,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ykubqc",
+"title": "Looking for apartment max 2000-2600",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykubqc/looking_for_apartment_max_20002600/",
+"t": 1797274781,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hello all I am in the need of housing and have a roommate prepared to join me. 2 25F with a guarantor and no pets. If anyone knows of apartments ...",
+"why": ""
+},
 {
 "id": "t3_1yket1i",
 "title": "I walked from NYC to Philadelphia, and New Jersey was so nice!",
@@ -1712,21 +1726,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygrntz",
-"t": 1796836950,
-"topics": []
-},
-{
-"id": "t3_1ygsmaf",
-"t": 1796836950,
-"topics": []
-},
-{
-"id": "t3_1ygimjc",
-"t": 1796837856,
-"topics": []
-},
 {
 "id": "t3_1yghipb",
 "t": 1796837856,
@@ -5951,9 +5950,48 @@
 "id": "t3_1ykt6u8",
 "t": 1797273874,
 "topics": []
+},
+{
+"id": "t3_1yku4ry",
+"t": 1797274781,
+"topics": []
+},
+{
+"id": "t3_1ykubqc",
+"t": 1797274781,
+"topics": []
+},
+{
+"id": "t3_1yktqe6",
+"t": 1797274781,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yku4ry",
+"title": "r/NYCapartments on Reddit: Private room + en suite bathroom in Crown Heights, Brooklyn",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yku4ry/private_room_en_suite_bathroom_in_crown_heights/",
+"t": 1797274781,
+"author": "",
+"lists": [],
+"snippet": "Re-uploading because I originally posted at like 3 am lol! Hi everyone! My partner and I are looking for one roommate to share our spacious\u2026",
+"why": ""
+},
+{
+"id": "t3_1yktqe6",
+"title": "34F & 26F | Early Search Roomates for Feb-March move-in!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yktqe6/34f_26f_early_search_roomates_for_febmarch_movein/",
+"t": 1797274781,
+"author": "",
+"lists": [],
+"snippet": "Hi all, I'm Vic I'm in my early 30s! My friend Elena (26) and I are currently ISO a third roommate for an apartment move-in late February\u2026",
+"why": ""
+},
 {
 "id": "t3_1yku15x",
 "title": "Lauryn Hill and Wyclef Jean perform Fugees hits outside her parents' East Orange home",
@@ -13129,32 +13167,8 @@
 "lists": [],
 "snippet": "Thanks very much for your help.",
 "why": ""
-},
-{
-"id": "t3_1yijcla",
-"title": "New Jersey Family Leave",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yijcla/new_jersey_family_leave/",
-"t": 1797021257,
-"author": "",
-"lists": [],
-"snippet": "I am utilizing NJFLI for bonding time with my newborn. I went to certify my application on the 7th, the start of my leave, and the website was ...",
-"why": ""
-},
-{
-"id": "t3_1yiju6c",
-"title": "Mikie Sherrill's 1st year as governor report card",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yiju6c/mikie_sherrills_1st_year_as_governor_report_card/",
-"t": 1797021257,
-"author": "",
-"lists": [],
-"snippet": "32 votes, 27 comments. Some might say the governor's report card should simply say \"incomplete.\" But that's no fun.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 152
+"checked_today": 155
 }
