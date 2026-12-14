@@ -1,5 +1,5 @@
 {
-"checked": 1797222645,
+"checked": 1797223550,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1714,11 +1714,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yg6nlh",
-"t": 1796781064,
-"topics": []
-},
 {
 "id": "t3_1ygb64r",
 "t": 1796781064,
@@ -5952,9 +5947,26 @@
 "id": "t3_1yk9luk",
 "t": 1797222605,
 "topics": []
+},
+{
+"id": "t3_1ykbl0f",
+"t": 1797223505,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykbl0f",
+"title": "Sublet options help",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ykbl0f/sublet_options_help/",
+"t": 1797223505,
+"author": "",
+"lists": [],
+"snippet": "My bf and I are moving to the city end of January. For our housing options, we were thinking we would sublet for the first month or two to find ...",
+"why": ""
+},
 {
 "id": "t3_1ykdnuj",
 "title": "What's one thing you wish you knew about each building while apartment hunting in NYC?",
@@ -13142,20 +13154,8 @@
 "lists": [],
 "snippet": "MaxPreps News - Soccer Recap: Montclair vs. Etiwanda.",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/12-17-2026/?c=b1260aac-953f-493a-baac-09bc94a060d1",
-"title": "Montclair vs Upland | Soccer | 12/17/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/12-17-2026/?c=b1260aac-953f-493a-baac-09bc94a060d1",
-"t": 1796970940,
-"author": "",
-"lists": [],
-"snippet": "The Montclair varsity soccer team has an away non-conference match @ Upland (CA) on Thursday, December 17 @ 5:30p.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 161
+"checked_today": 162
 }
