@@ -1,5 +1,5 @@
 {
-"checked": 1797269350,
+"checked": 1797270312,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1708,25 +1708,10 @@
 },
 {
 "key": "taxes",
-"count": 2
+"count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1ygtpwm",
-"t": 1796836945,
-"topics": []
-},
-{
-"id": "t3_1ygofcg",
-"t": 1796836945,
-"topics": []
-},
-{
-"id": "t3_1ygr0ug",
-"t": 1796836945,
-"topics": []
-},
 {
 "id": "t3_1ygtdb9",
 "t": 1796836945,
@@ -5951,9 +5936,62 @@
 "id": "t3_1ykrdkc",
 "t": 1797269309,
 "topics": []
+},
+{
+"id": "t3_1yks2ef",
+"t": 1797270258,
+"topics": []
+},
+{
+"id": "t3_1ykskm0",
+"t": 1797270258,
+"topics": []
+},
+{
+"id": "t3_1yks9xa",
+"t": 1797270258,
+"topics": [
+"taxes"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yks2ef",
+"title": "Route 17 aggression increased!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yks2ef/route_17_aggression_increased/",
+"t": 1797270258,
+"author": "",
+"lists": [],
+"snippet": "I'm on Route 17 A LOT. recently I've been closer to NY on 17 North in the evenings and MY GOD. I'll be above the speed limit center lane BEHIND\u2026",
+"why": ""
+},
+{
+"id": "t3_1ykskm0",
+"title": "Wedding dress alterations",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ykskm0/wedding_dress_alterations/",
+"t": 1797270258,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have any recommendations / good experiences in the morris county area to get wedding dress alterations? TIA.",
+"why": ""
+},
+{
+"id": "t3_1yks9xa",
+"title": "Cyber scammers stole more than $3M from a town \u2013 and now taxpayers are on the hook",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yks9xa/cyber_scammers_stole_more_than_3m_from_a_town_and/",
+"t": 1797270258,
+"author": "",
+"lists": [],
+"snippet": "Residents of Spotswood, New Jersey, could be forced to pay an additional $150 a year in property tax for the next seven years after thieves\u2026",
+"why": ""
+},
 {
 "id": "t3_1yko112",
 "title": "Holiday tipping (super and misc staff)",
@@ -6612,6 +6650,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Pittsburgh on Sat Dec 26th. Find the bars showing it near you with FANZO.",
+"why": ""
+},
+{
+"id": "https://sportscaster.com/feed/6113",
+"title": "ROMULUS SUMMIT VS CASS TECH (HALFTIME INTERVIEW SUMMIT COACH)",
+"sub": "",
+"where": "sportscaster.com",
+"url": "https://sportscaster.com/feed/6113",
+"t": 1797238547,
+"author": "",
+"lists": [],
+"snippet": "Watch ROMULUS SUMMIT VS CASS TECH (HALFTIME INTERVIEW SUMMIT COACH) from Lyric Sloan on SportsCaster, the home of local sportscasting.",
 "why": ""
 },
 {
@@ -13105,56 +13155,8 @@
 "lists": [],
 "snippet": "My husband and I started working with a realtor about two months ago. He's nice and was being helpful but we have had a few hiccups along the way\u2026",
 "why": ""
-},
-{
-"id": "t3_1yih0q2",
-"title": "Best Gynecologist in JC for menopause?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yih0q2/best_gynecologist_in_jc_for_menopause/",
-"t": 1797013920,
-"author": "",
-"lists": [],
-"snippet": "Any women out there found a great practitioner here in JC who listens and is smart and kind? Looking for someone who keeps up with current ...",
-"why": ""
-},
-{
-"id": "t3_1yigv9o",
-"title": "What did you pay for your prenup? - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yigv9o/what_did_you_pay_for_your_prenup/",
-"t": 1797013917,
-"author": "",
-"lists": [],
-"snippet": "Our firm charges a hybrid retainer for prenups. Basics are usually $2,500 and a more complicated asset structure (e.g. businesses, trusts, massive ...",
-"why": ""
-},
-{
-"id": "t3_1yigsnj",
-"title": "126 bus",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yigsnj/126_bus/",
-"t": 1797013917,
-"author": "",
-"lists": [],
-"snippet": "Traffic and construction in the tunnel/surrounding areas. The buses don't always get that long layovers at either terminal so if it's arriving ...",
-"why": ""
-},
-{
-"id": "t3_1yihq1i",
-"title": "Pompton Lakes to Radio City Drivetime Saturday at noon",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yihq1i/pompton_lakes_to_radio_city_drivetime_saturday_at/",
-"t": 1797013915,
-"author": "",
-"lists": [],
-"snippet": "Edit: Leaving at 10. Thanks! Driving to NYC tomorrow and we need to be standing in front of Radio City at 12:30pm. What time would you leave?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 151
 }
