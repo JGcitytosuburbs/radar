@@ -1,5 +1,5 @@
 {
-"checked": 1797259722,
+"checked": 1797260625,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1685,7 +1685,7 @@
 },
 {
 "key": "commute",
-"count": 31
+"count": 32
 },
 {
 "key": "schools",
@@ -1713,11 +1713,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygizfv",
-"t": 1796814209,
-"topics": []
-},
 {
 "id": "t3_1yggi08",
 "t": 1796814209,
@@ -5953,9 +5948,28 @@
 "id": "t3_1yk9rfm",
 "t": 1797257909,
 "topics": []
+},
+{
+"id": "t3_1ykjue7",
+"t": 1797260583,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ykjue7",
+"title": "Anyone pay more for a shorter commute and actually regret it?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykjue7/anyone_pay_more_for_a_shorter_commute_and/",
+"t": 1797260583,
+"author": "",
+"lists": [],
+"snippet": "did the extra rent feel worth it after a few months, or did you end up wishing you'd kept the cheaper place?",
+"why": ""
+},
 {
 "id": "t3_1yk2ju7",
 "title": "Living in The Reserve, East Harlem",
@@ -13142,18 +13156,6 @@
 "author": "",
 "lists": [],
 "snippet": "FEATURED GAMES \u00b7 No. 9 Bridgewater-Raritan vs. Pingry, 7 \u00b7 No. 11 Westfield vs. Livingston, 6:30 \u00b7 No. 20 Catholic at St. John Vianney, 5:30 \u00b7 No. 2 ...",
-"why": ""
-},
-{
-"id": "t3_1yi9c0x",
-"title": "Moment of Zen - Dec 11, 2026",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yi9c0x/moment_of_zen_dec_11_2026/",
-"t": 1796999457,
-"author": "",
-"lists": [],
-"snippet": "Picture would look the same at 5PM, just find these funny. You do you! Queue the Washington Street holiday photo.",
 "why": ""
 }
 ],
