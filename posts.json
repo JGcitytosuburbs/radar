@@ -1,8 +1,24 @@
 {
-"checked": 1797282048,
+"checked": 1797282949,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ykx71a",
+"title": "Moving to NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ykx71a/moving_to_nj/",
+"t": 1797282896,
+"author": "",
+"lists": [
+"best",
+"nj",
+"rent"
+],
+"snippet": "Need references for a real estate agent as I plan on purchasing property. In the meantime I'm looking for a rental property near Lyons or if ...",
+"why": "Moving to New Jersey"
+},
 {
 "id": "t3_1yku7mu",
 "title": "Airbnb for first month? Or sign lease now?",
@@ -1730,7 +1746,7 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 26
 },
 {
 "key": "family",
@@ -1754,28 +1770,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygxq3k",
-"t": 1796845989,
-"topics": []
-},
-{
-"id": "t3_1ygwop4",
-"t": 1796845989,
-"topics": []
-},
-{
-"id": "t3_1ygyg5t",
-"t": 1796847792,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ygxt60",
-"t": 1796847792,
-"topics": []
-},
 {
 "id": "t3_1ygxds0",
 "t": 1796847792,
@@ -5991,9 +5985,65 @@
 "id": "t3_1ykvo6y",
 "t": 1797282003,
 "topics": []
+},
+{
+"id": "t3_1ykx71a",
+"t": 1797282896,
+"topics": []
+},
+{
+"id": "t3_1ykwsa0",
+"t": 1797282896,
+"topics": []
+},
+{
+"id": "t3_1ykvtka",
+"t": 1797282900,
+"topics": []
+},
+{
+"id": "t3_1ykw51k",
+"t": 1797282900,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykvtka",
+"title": "Library Names First Jersey City Youth Poet Laureate",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ykvtka/library_names_first_jersey_city_youth_poet/",
+"t": 1797282900,
+"author": "",
+"lists": [],
+"snippet": "A Jersey City teen made history Friday when a panel of decorated poets named her the city's first youth poet laureate.",
+"why": ""
+},
+{
+"id": "t3_1ykw51k",
+"title": "Things to do in Jersey City this week | December 14\u201320, 2026",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ykw51k/things_to_do_in_jersey_city_this_week_december/",
+"t": 1797282900,
+"author": "",
+"lists": [],
+"snippet": "What's up JC! Back with another weekly roundup! We're trying something new this week. Over the past few months, we've been building YourScene\u2026",
+"why": ""
+},
+{
+"id": "t3_1ykwsa0",
+"title": "Njmvc giving me the runaround",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ykwsa0/njmvc_giving_me_the_runaround/",
+"t": 1797282896,
+"author": "",
+"lists": [],
+"snippet": "Hi all, a few months ago I received a letter from the NJMVC stating I had a dishonored check for around $1500 and if I did not pay the amount ...",
+"why": ""
+},
 {
 "id": "t3_1ykx67f",
 "title": "TF Cornerstone (TFC) Referral $2,000 Bonus",
@@ -11231,11 +11281,11 @@
 "title": "To the folks trying to fit 65\" ONN TV into a compact cat at the Walmart parking lot",
 "sub": "newjersey",
 "where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjd69q/to_the_folks_trying_to_fit_65_onn_tv_into_a/",
+"url": "https://www.reddit.com/r/newjersey/comments/1yjd69q/to_the_folks_trying_to_fit_65_onn_tv_into_a/video/",
 "t": 1797109791,
 "author": "",
 "lists": [],
-"snippet": "18 votes, 11 comments. I hope your ambitions for 2027 are just as grand. *car.",
+"snippet": "125 votes, 36 comments. I hope your ambitions for 2027 are just as grand. *car.",
 "why": ""
 },
 {
@@ -13157,44 +13207,8 @@
 "lists": [],
 "snippet": "CBD and low thc users: we have to share info on where to find products now, from regular nj dispensaries, because of the stupid federal hemp ban\u2026",
 "why": ""
-},
-{
-"id": "t3_1yii6ac",
-"title": "Quick Breakdown of JCMUA",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yii6ac/quick_breakdown_of_jcmua/",
-"t": 1797027656,
-"author": "",
-"lists": [],
-"snippet": "Friend forwarded to me from Facebook. Her name is Melissa Mathews, former BA of Bayonne. She breaks down the current JCMUA debacle\u2026 very ...",
-"why": ""
-},
-{
-"id": "t3_1yils1w",
-"title": "Renting a parking spot",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yils1w/renting_a_parking_spot/",
-"t": 1797027654,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm looking to rent a monthly parking spot in a garage to park my car, how do people usually go about finding people that are renting their ...",
-"why": ""
-},
-{
-"id": "t3_1yinkn3",
-"title": "Video Game Club",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yinkn3/video_game_club/",
-"t": 1797027654,
-"author": "",
-"lists": [],
-"snippet": "Hi I'm Nick! I'm new to Hoboken and I'm looking to create a video game club that would function like a book club. We'd take turns picking games ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 157
+"checked_today": 159
 }
