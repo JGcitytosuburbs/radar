@@ -1,5 +1,5 @@
 {
-"checked": 1797224457,
+"checked": 1797225360,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1690,7 +1690,7 @@
 },
 {
 "key": "schools",
-"count": 24
+"count": 25
 },
 {
 "key": "family",
@@ -1714,11 +1714,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygahyv",
-"t": 1796781961,
-"topics": []
-},
 {
 "id": "t3_1yge061",
 "t": 1796781961,
@@ -5952,6 +5947,13 @@
 "id": "t3_1yjxn3m",
 "t": 1797224406,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/dual-hat-tricks-power-undefeated-johnsondaytonroselle-park-boys-ice-hockey.html",
+"t": 1797222725,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -6085,6 +6087,18 @@
 "author": "",
 "lists": [],
 "snippet": "My bf and I are moving to the city end of January. For our housing options, we were thinking we would sublet for the first month or two to find ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/dual-hat-tricks-power-undefeated-johnsondaytonroselle-park-boys-ice-hockey.html",
+"title": "Dual hat tricks power undefeated Johnson/Dayton/Roselle Park boys ice hockey - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/dual-hat-tricks-power-undefeated-johnsondaytonroselle-park-boys-ice-hockey.html",
+"t": 1797222725,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 13, 2026, 11:27 p.m.. High School Boys Ice Hockey: Hoboken vs. A.L. Johnson on January 11, 2026 Logan Paskewich (26) and Jack ...",
 "why": ""
 },
 {
@@ -13142,20 +13156,8 @@
 "lists": [],
 "snippet": "Can anybody provide some recommendations for chefs who are able to curate a 3 to 5 course cannabis infused meal? Due to budget I am hoping to air ...",
 "why": ""
-},
-{
-"id": "t3_1yi0cnx",
-"title": "Shuttered Livingston Mall property owner Kohan faces foreclosure as they owe $64.2 million",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yi0cnx/shuttered_livingston_mall_property_owner_kohan/",
-"t": 1796981403,
-"author": "",
-"lists": [],
-"snippet": "The company that made a $42 million loan to the now-closed Livingston Mall in Essex County has launched a foreclosure case against the property\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 172
+"checked_today": 173
 }
