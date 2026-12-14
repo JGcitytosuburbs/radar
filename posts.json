@@ -1,5 +1,5 @@
 {
-"checked": 1797252499,
+"checked": 1797253401,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1675,7 +1675,7 @@
 },
 {
 "key": "schools",
-"count": 26
+"count": 25
 },
 {
 "key": "family",
@@ -1699,18 +1699,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam7bc33e51d8",
-"t": 1796784936,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yggtaz",
-"t": 1796794423,
-"topics": []
-},
 {
 "id": "t3_1ygb6hv",
 "t": 1796794425,
@@ -5941,9 +5929,55 @@
 "id": "t3_1ykgmkh",
 "t": 1797251556,
 "topics": []
+},
+{
+"id": "t3_1ykkzd2",
+"t": 1797253354,
+"topics": []
+},
+{
+"id": "t3_1ykkyyz",
+"t": 1797253354,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykl4c2",
+"title": "Strong odor in rooms carpet removed hardwood floors underneath",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykl4c2/strong_odor_in_rooms_carpet_removed_hardwood/",
+"t": 1797253358,
+"author": "",
+"lists": [],
+"snippet": "We just bought a house from a seller who smoked cigarettes, and one of the first things we did was remove carpets in the three bedrooms.",
+"why": ""
+},
+{
+"id": "t3_1ykkzd2",
+"title": "r/jerseycity - 'We're doing our best' for on-time PATH service Monday, service says after meltdowns",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ykkzd2/were_doing_our_best_for_ontime_path_service/",
+"t": 1797253354,
+"author": "",
+"lists": [],
+"snippet": "PATH said its extended service problems weren't connected to those that cancelled or delayed trains on other services this weekend. Open.",
+"why": ""
+},
+{
+"id": "t3_1ykkyyz",
+"title": "Roadkill Opossum in the Heights and close by",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ykkyyz/roadkill_opossum_in_the_heights_and_close_by/",
+"t": 1797253354,
+"author": "",
+"lists": [],
+"snippet": "Who travels frequently on Paterson Plank Road between Jersey City and Hoboken? Do you often see opossums that had been struck and killed by ...",
+"why": ""
+},
 {
 "id": "t3_1yjy71c",
 "title": "Maple Ave - Irvington",
@@ -13107,44 +13141,8 @@
 "lists": [],
 "snippet": "The Montclair freshman basketball team has an away conference game @ Bloomfield (NJ) on Thursday, December 17 @ 4p.",
 "why": ""
-},
-{
-"id": "https://www.facebook.com/thewestfieldschool/posts/its-game-day-for-our-varsity-basketball-teams-our-girls-play-tonight-at-6-pm-and/1793313109460608/",
-"title": "Westfield vs Southland basketball Dec 11 - Facebook",
-"sub": "",
-"where": "facebook.com",
-"url": "https://www.facebook.com/thewestfieldschool/posts/its-game-day-for-our-varsity-basketball-teams-our-girls-play-tonight-at-6-pm-and/1793313109460608/",
-"t": 1796990950,
-"author": "",
-"lists": [],
-"snippet": "The Westfield School | Westfield vs Southland basketball Dec 11. Westfield vs Southland basketball Dec 11. Summarized by AI from the post below.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/texas/basketball/games/7242343-madison-vs-chavez",
-"title": "Madison vs Chavez Boys Basketball - Dec 12, 2026 - High School On SI - Sports Illustrated",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/texas/basketball/games/7242343-madison-vs-chavez",
-"t": 1796990806,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs Chavez Texas game on Dec 12, 2026.",
-"why": ""
-},
-{
-"id": "t3_1yg017g",
-"title": "What's the point if I can't afford to live",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yg017g/whats_the_point_if_i_cant_afford_to_live/video/",
-"t": 1796989536,
-"author": "",
-"lists": [],
-"snippet": "110 votes, 209 comments. What's the point if rent will take 40-60% of my paycheck? Even with roommates? Oh I'm sooo so so so grateful to be next ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 174
+"checked_today": 176
 }
