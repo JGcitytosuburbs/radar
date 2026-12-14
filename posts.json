@@ -1,5 +1,5 @@
 {
-"checked": 1797273019,
+"checked": 1797273927,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1692,7 +1692,7 @@
 },
 {
 "key": "family",
-"count": 8
+"count": 7
 },
 {
 "key": "selling",
@@ -1712,23 +1712,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygdvn8",
-"t": 1796836945,
-"topics": []
-},
-{
-"id": "t3_1ygmfmx",
-"t": 1796836945,
-"topics": []
-},
-{
-"id": "t3_1ygsfi7",
-"t": 1796836945,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1ygrntz",
 "t": 1796836950,
@@ -5953,9 +5936,60 @@
 "id": "t3_1yjgmp2",
 "t": 1797241745,
 "topics": []
+},
+{
+"id": "t3_1yku15x",
+"t": 1797273874,
+"topics": []
+},
+{
+"id": "t3_1ykscb4",
+"t": 1797273874,
+"topics": []
+},
+{
+"id": "t3_1ykt6u8",
+"t": 1797273874,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yku15x",
+"title": "Lauryn Hill and Wyclef Jean perform Fugees hits outside her parents' East Orange home",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yku15x/lauryn_hill_and_wyclef_jean_perform_fugees_hits/",
+"t": 1797273874,
+"author": "",
+"lists": [],
+"snippet": "A trip down memory lane! Lauryn Hill and Wyclef Jean performed Fugees classics \u201cHow Many Mics\u201d and \u201cZealots\u201d on the porch of her parents' home ...",
+"why": ""
+},
+{
+"id": "t3_1ykscb4",
+"title": "Does Anyone Genuinely Like Their Neighbors?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ykscb4/does_anyone_genuinely_like_their_neighbors/",
+"t": 1797273874,
+"author": "",
+"lists": [],
+"snippet": "I live in Hunterdon County, which is a pretty mixed bag of backgrounds, politics, and finances. They get invites to the cookouts, birthday, and ...",
+"why": ""
+},
+{
+"id": "t3_1ykt6u8",
+"title": "How realistic is it to stay in the same neighborhood as your life changes around here?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ykt6u8/how_realistic_is_it_to_stay_in_the_same/",
+"t": 1797273874,
+"author": "",
+"lists": [],
+"snippet": "It got me thinking about how we build our communities. Having apartments, homes of different sizes and prices, local businesses and places to ...",
+"why": ""
+},
 {
 "id": "t3_1ykqz8z",
 "title": "I did it! 239k Downtown Ottawa / 4%",
@@ -13119,44 +13153,8 @@
 "lists": [],
 "snippet": "32 votes, 27 comments. Some might say the governor's report card should simply say \"incomplete.\" But that's no fun.",
 "why": ""
-},
-{
-"id": "t3_1yik7xw",
-"title": "LEASE TRANSFER - 1B1B Southampton, Newport - $3,250/month",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yik7xw/lease_transfer_1b1b_southampton_newport_3250month/",
-"t": 1797020358,
-"author": "",
-"lists": [],
-"snippet": "Looking for someone to take over my lease for a 1 bed, 1 bath apartment at Southampton (20 River Ct), Newport, Jersey City.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/california/water-polo/games/6929175-montclair-vs-chino",
-"title": "Montclair vs Chino JV Boys Water Polo - Sep 21, 2027 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/california/water-polo/games/6929175-montclair-vs-chino",
-"t": 1797019606,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Montclair vs Chino California game on Sep 21, 2027.",
-"why": ""
-},
-{
-"id": "t3_1yijepp",
-"title": "For those renters in less trendy neighborhoods, what's the going rates for rent?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yijepp/for_those_renters_in_less_trendy_neighborhoods/",
-"t": 1797018565,
-"author": "",
-"lists": [],
-"snippet": "Kew Gardens / Forest Hills is somehow still not-trendy (thank god) but a typical 1 bedroom depends on if its a new build or a pre-war or a condo.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 150
+"checked_today": 152
 }
