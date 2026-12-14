@@ -1,5 +1,5 @@
 {
-"checked": 1797244375,
+"checked": 1797245280,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1699,11 +1699,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygdryc",
-"t": 1796790556,
-"topics": []
-},
 {
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam1eb662e3c5",
 "t": 1796784937,
@@ -5943,9 +5938,26 @@
 "id": "t3_1ykaa5j",
 "t": 1797244327,
 "topics": []
+},
+{
+"id": "t3_1yk66u5",
+"t": 1797245240,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yk66u5",
+"title": "Adding a free CSV of 44,000+ NYC buildings to our Open Data Project",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yk66u5/adding_a_free_csv_of_44000_nyc_buildings_to_our/",
+"t": 1797245240,
+"author": "",
+"lists": [],
+"snippet": "Hi all, I'm Ben, and I run FirstMover. Since launch, we've been sharing all data we're collecting: NYC rental listing data and a rent-stabilized\u2026",
+"why": ""
+},
 {
 "id": "t3_1ykafjy",
 "title": "Full size bed for sale",
@@ -13133,20 +13145,8 @@
 "lists": [],
 "snippet": "Point difference in the December 26 College Football James Madison vs Pittsburgh game \u00b7 Total points in the December 30 College Football Louisville ...",
 "why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-stars-of-the-week-nov-30-dec-9.html",
-"title": "Skyland Conference hockey stars of the week, Nov. 30-Dec. 9 - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-stars-of-the-week-nov-30-dec-9.html",
-"t": 1796986823,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 11, 2026, 5:58 a.m.. Boys Hockey: NJSIAA Public Final- Ridgewood vs Bridgewater-Raritan, March 9, Justin Madison (34) of ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 172
+"checked_today": 173
 }
