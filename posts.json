@@ -1,5 +1,5 @@
 {
-"checked": 1797238965,
+"checked": 1797239863,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1675,7 +1675,7 @@
 },
 {
 "key": "schools",
-"count": 25
+"count": 27
 },
 {
 "key": "family",
@@ -1699,16 +1699,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygeq3r",
-"t": 1796785579,
-"topics": []
-},
-{
-"id": "t3_1ygeut9",
-"t": 1796786487,
-"topics": []
-},
 {
 "id": "t3_1ygf2qt",
 "t": 1796786487,
@@ -5941,9 +5931,47 @@
 "id": "t3_1yk3r36",
 "t": 1797237111,
 "topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/pennsylvania/basketball/games/7273870-maplewood-vs-cochranton",
+"t": 1797237293,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.maxpreps.com/nj/ice-hockey/girls/game/hoboken-vs-the-pingry-school-martinsville/12-14-2026/?c=263291e0-a63e-451e-be3f-512ae6aab984",
+"t": 1797230708,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "https://www.si.com/high-school/stats/oregon/basketball/games/7272517-summit-vs-silverton",
+"title": "Summit vs Silverton Boys Basketball - Dec 15, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/oregon/basketball/games/7272517-summit-vs-silverton",
+"t": 1797238012,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Summit vs Silverton Oregon game on Dec 15, 2026.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/pennsylvania/basketball/games/7273870-maplewood-vs-cochranton",
+"title": "Maplewood vs Cochranton Boys Basketball - Dec 15, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/pennsylvania/basketball/games/7273870-maplewood-vs-cochranton",
+"t": 1797237293,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Maplewood vs Cochranton Pennsylvania game on Dec 15, 2026.",
+"why": ""
+},
 {
 "id": "t3_1ykbs06",
 "title": "Norwood BX 2b 1 bath Apartment",
@@ -6050,6 +6078,30 @@
 "author": "",
 "lists": [],
 "snippet": "Hi! I'm looking for someone to take over my studio lease at The Biltmore, 271 W 47th Street in Midtown Manhattan. Rent: $4700/month; negotiable\u2026",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/ice-hockey/girls/game/hoboken-vs-the-pingry-school-martinsville/12-14-2026/?c=263291e0-a63e-451e-be3f-512ae6aab984",
+"title": "The Pingry School vs Hoboken | Ice Hockey | 12/14/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/ice-hockey/girls/game/hoboken-vs-the-pingry-school-martinsville/12-14-2026/?c=263291e0-a63e-451e-be3f-512ae6aab984",
+"t": 1797230708,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the The Pingry School (Martinsville, NJ) vs Hoboken (NJ) Non-Conference Ice Hockey Game on Mon, ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/california/baseball/games/6924377-madison-vs-granite-hills",
+"title": "Madison vs Granite Hills JV Baseball - Mar 31, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/california/baseball/games/6924377-madison-vs-granite-hills",
+"t": 1797226670,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Granite Hills California game on Mar 31, 2027.",
 "why": ""
 },
 {
@@ -13095,56 +13147,8 @@
 "lists": [],
 "snippet": "My real estate agent is affiliated with Intero Real Estate Services. He provided me a full year of complementary home warranty through First ...",
 "why": ""
-},
-{
-"id": "t3_1yi6h18",
-"title": "First time home buying project successfully made me lots of enemies",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yi6h18/first_time_home_buying_project_successfully_made/",
-"t": 1796982315,
-"author": "",
-"lists": [],
-"snippet": "Hey guys , I'm genuinely curious how others felt with their first homes. I'm 25 male and purchased my first home as an investment and I built so ...",
-"why": ""
-},
-{
-"id": "t3_1yheect",
-"title": "What's it like living in Clinton Hill or Fort Greene near the A/C?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yheect/whats_it_like_living_in_clinton_hill_or_fort/",
-"t": 1796981414,
-"author": "",
-"lists": [],
-"snippet": "The C is a bit unreliable. Especially during the weekends and after 9pm on weekdays. It's a pretty residential area so if you're looking for a ...",
-"why": ""
-},
-{
-"id": "t3_1yi1rdx",
-"title": "ICE violently brutalized father and son protesters and disappeared the father (Cinnaminson, NJ)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yi1rdx/ice_violently_brutalized_father_and_son/",
-"t": 1796981403,
-"author": "",
-"lists": [],
-"snippet": "278 votes, 48 comments. Neighbors in Cinnaminson, NJ gathered on the private property where they live because ICE was using it to stage an ...",
-"why": ""
-},
-{
-"id": "t3_1yi1m4c",
-"title": "Looking for job leads for my fianc\u00e9 ($80k+, open to roles) after months of interview ghosting",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yi1m4c/central_nj_looking_for_job_leads_for_my_fianc%C3%A9/",
-"t": 1796981403,
-"author": "",
-"lists": [],
-"snippet": "Hi r/newjersey , hoping to tap into the local network here. My fianc\u00e9 lost his job back in June and has been actively interviewing nonstop ever\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 181
+"checked_today": 182
 }
