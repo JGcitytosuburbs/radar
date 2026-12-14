@@ -1,5 +1,5 @@
 {
-"checked": 1797206477,
+"checked": 1797207379,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1700,11 +1700,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yg5zi3",
-"t": 1796761441,
-"topics": []
-},
 {
 "id": "t3_1yg66mc",
 "t": 1796761441,
@@ -5933,9 +5928,26 @@
 "id": "t3_1yjzbjn",
 "t": 1797204603,
 "topics": []
+},
+{
+"id": "t3_1yk7fyy",
+"t": 1797207326,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yk7fyy",
+"title": "Tom's River Mayor & Constituent Explode in Public Meeting",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yk7fyy/toms_river_mayor_constituent_explode_in_public/",
+"t": 1797207326,
+"author": "",
+"lists": [],
+"snippet": "100 votes, 36 comments. If you can't hold your position without insulting constituents you shouldn't be able to hold the position. To insult and\u2026",
+"why": ""
+},
 {
 "id": "t3_1yk2d0z",
 "title": "Hii looking for room move in December 23, anything under 1200 pls",
@@ -13123,20 +13135,8 @@
 "lists": [],
 "snippet": "My mom divorced my dad 1.5 years ago and now she is about to receive the last portion of her settlement from the sale of one of his properties.",
 "why": ""
-},
-{
-"id": "t3_1yhwdir",
-"title": "A rare illness stole NJ family's strength. Not their determination.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhwdir/a_rare_illness_stole_nj_familys_strength_not/",
-"t": 1796949807,
-"author": "",
-"lists": [],
-"snippet": "524K subscribers in the newjersey community. News, discussion, and current events for the state of New Jersey.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 173
+"checked_today": 174
 }
