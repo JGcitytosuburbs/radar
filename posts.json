@@ -1,5 +1,5 @@
 {
-"checked": 1797272114,
+"checked": 1797273019,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1692,19 +1692,19 @@
 },
 {
 "key": "family",
-"count": 9
+"count": 8
 },
 {
 "key": "selling",
 "count": 7
 },
 {
-"key": "coop",
+"key": "towns",
 "count": 6
 },
 {
-"key": "towns",
-"count": 5
+"key": "coop",
+"count": 6
 },
 {
 "key": "taxes",
@@ -1712,18 +1712,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygo4er",
-"t": 1796836945,
-"topics": []
-},
-{
-"id": "t3_1ygtsdc",
-"t": 1796836945,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1ygdvn8",
 "t": 1796836945,
@@ -5953,9 +5941,45 @@
 "id": "t3_1yksc5v",
 "t": 1797271175,
 "topics": []
+},
+{
+"id": "t3_1yka66w",
+"t": 1797272974,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1yjgmp2",
+"t": 1797241745,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykqz8z",
+"title": "I did it! 239k Downtown Ottawa / 4%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykqz8z/i_did_it_239k_downtown_ottawa_4/",
+"t": 1797272976,
+"author": "",
+"lists": [],
+"snippet": "169 votes, 19 comments. Congrats! I don't understand what I'm looking at on the right lol. Looks like a backstage had a baby with a skyscraper\u2026",
+"why": ""
+},
+{
+"id": "t3_1yka66w",
+"title": "Recs for where to move as a teacher- Brooklyn, Queens, Manhattan",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yka66w/recs_for_where_to_move_as_a_teacher_brooklyn/",
+"t": 1797272974,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking to move from LI to Brooklyn, Queens, or Manhattan this summer, without a car. My goal is to have an elementary teacher position ...",
+"why": ""
+},
 {
 "id": "t3_1ykr3zm",
 "title": "Utilities and their costs???",
@@ -6545,6 +6569,18 @@
 "why": ""
 },
 {
+"id": "https://oac.org/boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2FiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRbo1KPaI%2BYuZn1N1UhXD67LAKiIjitcwM%2FjMJG4QZkwAyr%2Fyfp%2BMm4TVPywXNiZlRZOscr8jNToxdqpiyBGm9POyRMjmp9G0OYOPVZIBQVnU%3D&path=mbball",
+"title": "Chatham vs Baldwin Wallace - Men's Basketball - 11/11/2026 - Box Score - Ohio Athletic Conference",
+"sub": "",
+"where": "oac.org",
+"url": "https://oac.org/boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2FiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRbo1KPaI%2BYuZn1N1UhXD67LAKiIjitcwM%2FjMJG4QZkwAyr%2Fyfp%2BMm4TVPywXNiZlRZOscr8jNToxdqpiyBGm9POyRMjmp9G0OYOPVZIBQVnU%3D&path=mbball",
+"t": 1797247703,
+"author": "",
+"lists": [],
+"snippet": "The official Men's Basketball box score of Chatham vs Baldwin Wallace on 11/11/2026.",
+"why": ""
+},
+{
 "id": "https://www.maxpreps.com/ny/basketball/girls/game/madison-brooklyn-vs-st-edmund-prep-brooklyn/jv/12-20-2026/?c=df873847-02e9-4e7e-9bf0-900650970597",
 "title": "Madison vs St. Edmund Prep | Basketball | 12/20/2026 - MaxPreps",
 "sub": "",
@@ -6650,6 +6686,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hey! I'm based in JC, so no PATH-related plot twists, lol. Feel free to check out my works/rates at yakovphoto.com and if they resonate - happy to ...",
+"why": ""
+},
+{
+"id": "t3_1yjgmp2",
+"title": "Best advice for any agent..join a team when starting. IMO. If you're completely new ...",
+"sub": "realtors",
+"where": "r/realtors",
+"url": "https://www.reddit.com/r/realtors/comments/1yjgmp2/best_advice_for_any_agentjoin_a_team_when/",
+"t": 1797241745,
+"author": "",
+"lists": [],
+"snippet": "I've been consulting with some very high-end teams in NYC and I would definitely join a team if I were a new agent. ... Considering becoming realtor \u00b7 r ...",
 "why": ""
 },
 {
@@ -13107,56 +13155,8 @@
 "lists": [],
 "snippet": "Kew Gardens / Forest Hills is somehow still not-trendy (thank god) but a typical 1 bedroom depends on if its a new build or a pre-war or a condo.",
 "why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/texas/basketball/games/7244247-westfield-vs-emerson",
-"title": "Westfield vs Emerson Boys Basketball - Dec 11, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/texas/basketball/games/7244247-westfield-vs-emerson",
-"t": 1797018050,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Westfield vs Emerson Texas game on Dec 11, 2026.",
-"why": ""
-},
-{
-"id": "t3_1yiiy1o",
-"title": "Touring houses in December when it gets dark at 4:30",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiiy1o/touring_houses_in_december_when_it_gets_dark_at/",
-"t": 1797017541,
-"author": "",
-"lists": [],
-"snippet": "10 votes, 12 comments. My agent keeps telling me winter is the sweet spot because there is way less competition right now.",
-"why": ""
-},
-{
-"id": "t3_1yieuqi",
-"title": "Anyone just see a whole parade of military helicopters flying super low, going north west out ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yieuqi/anyone_just_see_a_whole_parade_of_military/",
-"t": 1797017533,
-"author": "",
-"lists": [],
-"snippet": "I'm typically in that flight path in morris county. I often get to see a lot of cool military aircraft. Earlier in the week we had a small parade ...",
-"why": ""
-},
-{
-"id": "t3_1yids38",
-"title": "Bill passes to name eggplant as the official N.J. state crop",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yids38/bill_passes_to_name_eggplant_as_the_official_nj/",
-"t": 1797017533,
-"author": "",
-"lists": [],
-"snippet": "75 votes, 45 comments. You'd think tomatoes would be New Jersey's official state crop, but eggplant is making a strong case. The Garden State\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 153
+"checked_today": 150
 }
