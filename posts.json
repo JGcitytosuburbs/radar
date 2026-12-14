@@ -1,5 +1,5 @@
 {
-"checked": 1797250692,
+"checked": 1797251599,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1675,7 +1675,7 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 26
 },
 {
 "key": "family",
@@ -1699,18 +1699,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam1eb662e3c5",
-"t": 1796784937,
-"topics": [
-"schools"
-]
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/balanced-effort-lifts-no-11-westfield-boys-ice-hockey-to-win-over-rival.html",
-"t": 1796792888,
-"topics": []
-},
 {
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam7bc33e51d8",
 "t": 1796784936,
@@ -5943,9 +5931,55 @@
 "id": "t3_1yk66u5",
 "t": 1797245240,
 "topics": []
+},
+{
+"id": "t3_1yjy71c",
+"t": 1797251556,
+"topics": []
+},
+{
+"id": "t3_1ykgmkh",
+"t": 1797251556,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yjy71c",
+"title": "Maple Ave - Irvington",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yjy71c/maple_ave_irvington/",
+"t": 1797251556,
+"author": "",
+"lists": [],
+"snippet": "Hello I am considering buying a home in Irvington; specifically in the Maple Ave area\u2026I'm moving from NYC and need a decent area but yall know ...",
+"why": ""
+},
+{
+"id": "t3_1ykf734",
+"title": "Question for local music scene: Is there any demand for DIY music studios in the area?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ykf734/question_for_local_music_scene_is_there_any/",
+"t": 1797251556,
+"author": "",
+"lists": [],
+"snippet": "Moving in June from Michigan, and founded a nonprofit studio here and now have an excess of gear, and wondering what volume of it to bring.",
+"why": ""
+},
+{
+"id": "t3_1ykgmkh",
+"title": "is 5k enough to move to NYC?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ykgmkh/is_5k_enough_to_move_to_nyc/",
+"t": 1797251556,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm a 22 year old girl currently living in Florida, and I'm thinking about moving to NYC in March because I feel like I need a fresh\u2026",
+"why": ""
+},
 {
 "id": "t3_1ykj97h",
 "title": "Suggestion on negotiation",
@@ -13109,44 +13143,8 @@
 "lists": [],
 "snippet": "110 votes, 209 comments. What's the point if rent will take 40-60% of my paycheck? Even with roommates? Oh I'm sooo so so so grateful to be next ...",
 "why": ""
-},
-{
-"id": "t3_1yi3osg",
-"title": "Job offer in financial district of New York! Where are some good places to live with a decent ...",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yi3osg/job_offer_in_financial_district_of_new_york_where/",
-"t": 1796988629,
-"author": "",
-"lists": [],
-"snippet": "The PATH train from NJ goes straight to the financial district in NYC, look up the stops on the PATH WTC line and you'll find some good neighborhood ...",
-"why": ""
-},
-{
-"id": "t3_1yhpyg5",
-"title": "Finally found my dream apartment in NYC, but just learned I might lose my job. Should I take ...",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yhpyg5/finally_found_my_dream_apartment_in_nyc_but_just/",
-"t": 1796988629,
-"author": "",
-"lists": [],
-"snippet": "I'm 30 and have managed to save over $100K in cash. I've been living in a quiet neighborhood in Brooklyn, paying around $700 a month in rent, ...",
-"why": ""
-},
-{
-"id": "t3_1yi326k",
-"title": "Moving from DC to NYC? Here's What You Should Know Before Hiring Movers",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yi326k/moving_from_dc_to_nyc_heres_what_you_should_know/",
-"t": 1796988629,
-"author": "",
-"lists": [],
-"snippet": "Moving brokers: Find out whether the company you hire will actually perform your move. Certificate of Insurance (COI): Many New York apartment ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 172
+"checked_today": 174
 }
