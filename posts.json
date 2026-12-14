@@ -1,5 +1,5 @@
 {
-"checked": 1797281141,
+"checked": 1797282048,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1722,7 +1722,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 36
+"count": 35
 },
 {
 "key": "commute",
@@ -1754,18 +1754,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygep1w",
-"t": 1796845083,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ygwie0",
-"t": 1796845083,
-"topics": []
-},
 {
 "id": "t3_1ygxq3k",
 "t": 1796845989,
@@ -5993,9 +5981,43 @@
 "topics": [
 "taxes"
 ]
+},
+{
+"id": "t3_1ykx67f",
+"t": 1797282003,
+"topics": []
+},
+{
+"id": "t3_1ykvo6y",
+"t": 1797282003,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykx67f",
+"title": "TF Cornerstone (TFC) Referral $2,000 Bonus",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykx67f/tf_cornerstone_tfc_referral_2000_bonus/",
+"t": 1797282003,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! Just wondering if anyone here is planning to move into a TF Cornerstone (TFC) apartment in Manhattan, Brooklyn, or LIC.",
+"why": ""
+},
+{
+"id": "t3_1ykvo6y",
+"title": "Looking for a Long-Term Room in NYC (Astoria / LIC / Manhattan)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykvo6y/looking_for_a_longterm_room_in_nyc_astoria_lic/",
+"t": 1797282003,
+"author": "",
+"lists": [],
+"snippet": "A private room, preferably furnished. Full kitchen access, including the ability to cook my own meals. Clean and well-maintained shared spaces. A ...",
+"why": ""
+},
 {
 "id": "t3_1ykvct1",
 "title": "Wearable Tech study (Penn Station) (175 3hrs no experience needed)",
@@ -13171,32 +13193,8 @@
 "lists": [],
 "snippet": "Hi I'm Nick! I'm new to Hoboken and I'm looking to create a video game club that would function like a book club. We'd take turns picking games ...",
 "why": ""
-},
-{
-"id": "t3_1yim6uy",
-"title": "Overnight weekend parking at Lyons NJ Transit Station",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yim6uy/overnight_weekend_parking_at_lyons_nj_transit/",
-"t": 1797027652,
-"author": "",
-"lists": [],
-"snippet": "Hey Reddit Im from upstate NY and planning to leave my car at Lyons train station from Friday evening to Sunday evening.",
-"why": ""
-},
-{
-"id": "t3_1yimmtq",
-"title": "Jets over Bergen County?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yimmtq/jets_over_bergen_county/",
-"t": 1797027652,
-"author": "",
-"lists": [],
-"snippet": "According to POTUS schedule, he is attending Army-Navy game at MetLife tomorrow. I'm guessing it's either practice for the flyover or just general ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 157
 }
