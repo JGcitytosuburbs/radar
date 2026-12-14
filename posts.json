@@ -1,5 +1,5 @@
 {
-"checked": 1797284749,
+"checked": 1797285656,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1645,21 +1645,6 @@
 ],
 "snippet": "First time using reddit, My wife and I are planning on moving to Jersey into the Lyndhurst area so we can be close to Montclair.",
 "why": "Moving to New Jersey"
-},
-{
-"id": "t3_1y9ejlu",
-"title": "Living in Verona experiences",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1y9ejlu/living_in_verona_experiences/",
-"t": 1796075352,
-"author": "",
-"lists": [
-"best",
-"nj"
-],
-"snippet": "As a non white, liberal couple in our 30s, with no kids, will we encounter any issues living there? Are there many communiy events there or is social ...",
-"why": "Asking about Verona"
 }
 ],
 "moves": [
@@ -1770,16 +1755,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygxds0",
-"t": 1796847792,
-"topics": []
-},
-{
-"id": "t3_1ygyf7c",
-"t": 1796847792,
-"topics": []
-},
 {
 "id": "t3_1ygx2jv",
 "t": 1796847792,
@@ -6005,9 +5980,43 @@
 "id": "t3_1ykw51k",
 "t": 1797282900,
 "topics": []
+},
+{
+"id": "t3_1ykwzww",
+"t": 1797285612,
+"topics": []
+},
+{
+"id": "t3_1ykt0ma",
+"t": 1797285612,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykwzww",
+"title": "Tipping building staff?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykwzww/tipping_building_staff/",
+"t": 1797285612,
+"author": "",
+"lists": [],
+"snippet": "I live in a big building with A LOT of doormen, concierge, maintenence, and other staff. This is my first time living in an apartment building in ...",
+"why": ""
+},
+{
+"id": "t3_1ykt0ma",
+"title": "$6500 Gorgeous corner 1 bed with den with high move incentives (E39th st)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykt0ma/6500_gorgeous_corner_1_bed_with_den_with_high/",
+"t": 1797285612,
+"author": "",
+"lists": [],
+"snippet": "Welcome to PH2B at 255 East 39th Street, where luxury living meets urban charm. This Penthouse 1 bedroom with mini office den, has corner exposure ...",
+"why": ""
+},
 {
 "id": "t3_1ykwg2p",
 "title": "Just did inspection and need more honest advice",
@@ -13183,32 +13192,8 @@
 "lists": [],
 "snippet": "MGSL Basketball Broadcast: Westfield vs. FPD part 2. 17:12. MGSL Basketball Broadcast: Westfield vs. FPD part 2. 2 days ago \u00b7 1.4K views. MGSL ...",
 "why": ""
-},
-{
-"id": "t3_1yinqd9",
-"title": "The Well-Stocked Icebox \u2014 Jersey City grocery bargains, December 11, 2026",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yinqd9/the_wellstocked_icebox_jersey_city_grocery/",
-"t": 1797031068,
-"author": "",
-"lists": [],
-"snippet": "By Herbert \u201cHerb\u201d Butterworth, The Frugal Gourmand We do our best, but please double-check in the store circulars before heading down -- this is ...",
-"why": ""
-},
-{
-"id": "t3_1yik3u9",
-"title": "JC City Council BLOWS A MILLION BUCKS ON BULLSHIT While Police, Firefighters, EMTs ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yik3u9/jc_city_council_blows_a_million_bucks_on_bullshit/",
-"t": 1797031068,
-"author": "",
-"lists": [],
-"snippet": "19 votes, 14 comments. 128 GLENWOOD AVE is a perfectly normal lot in a perfectly nice place for a perfectly normal house. A private individual\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 157
+"checked_today": 159
 }
