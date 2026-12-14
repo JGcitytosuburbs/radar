@@ -1,5 +1,5 @@
 {
-"checked": 1797270312,
+"checked": 1797271217,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1688,11 +1688,11 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 28
 },
 {
 "key": "family",
-"count": 10
+"count": 9
 },
 {
 "key": "selling",
@@ -1712,23 +1712,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygtdb9",
-"t": 1796836945,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1ygidnj",
-"t": 1796836945,
-"topics": []
-},
-{
-"id": "t3_1ygoccs",
-"t": 1796836945,
-"topics": []
-},
 {
 "id": "t3_1ygo4er",
 "t": 1796836945,
@@ -5953,9 +5936,50 @@
 "topics": [
 "taxes"
 ]
+},
+{
+"id": "t3_1ykqj6g",
+"t": 1797264598,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1ykr3zm",
+"t": 1797271175,
+"topics": []
+},
+{
+"id": "t3_1yksc5v",
+"t": 1797271175,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykr3zm",
+"title": "Utilities and their costs???",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykr3zm/utilities_and_their_costs/",
+"t": 1797271175,
+"author": "",
+"lists": [],
+"snippet": "Interested in what people are currently paying for their utilities. Primarily in studio apartments, but also 1-bedroom apartments.",
+"why": ""
+},
+{
+"id": "t3_1yksc5v",
+"title": "JANUARY\u2013AUGUST LEASE TAKEOVER | COLUMBUS CIRCLE",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yksc5v/januaryaugust_lease_takeover_columbus_circle/",
+"t": 1797271175,
+"author": "",
+"lists": [],
+"snippet": "Private, unfurnished bedroom. Fully furnished common areas. Modern kitchen with stainless steel appliances, gas stove and dishwasher. Hardwood floors ...",
+"why": ""
+},
 {
 "id": "t3_1yks2ef",
 "title": "Route 17 aggression increased!",
@@ -6302,6 +6326,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi! My husband (32) & I (31) currently live in downtown Chicago (West Loop, if any of you are familiar with the area) in a 3 bed/3 bath condo that ...",
+"why": ""
+},
+{
+"id": "t3_1ykqj6g",
+"title": "Hoboken Resist wants to De-ICE Port Authority",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ykqj6g/hoboken_resist_wants_to_deice_port_authority/",
+"t": 1797264598,
+"author": "",
+"lists": [],
+"snippet": "Comments Section ; Brooklyn vs Hoboken for babies + good schools + mom scene? 0. 25 ; Feeling bad of moving to Hoboken. 34. 34 ; Hoboken District ...",
 "why": ""
 },
 {
@@ -13119,44 +13155,8 @@
 "lists": [],
 "snippet": "75 votes, 45 comments. You'd think tomatoes would be New Jersey's official state crop, but eggplant is making a strong case. The Garden State\u2026",
 "why": ""
-},
-{
-"id": "t3_1yhwth0",
-"title": "2 moms whose sons were killed now help others dealing with grief",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yhwth0/2_moms_whose_sons_were_killed_now_help_others/",
-"t": 1797017533,
-"author": "",
-"lists": [],
-"snippet": "After losing their sons under vastly different circumstances, Melissa Carter and Dellwanna Miller found purpose and sisterhood at the Paterson\u2026",
-"why": ""
-},
-{
-"id": "t3_1yih8m4",
-"title": "Furnished 2 BD/2BA apartment in Hell's Kitchen luxury building available for lease takeover Jan 9th",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yih8m4/furnished_2_bd2ba_apartment_in_hells_kitchen/",
-"t": 1797014827,
-"author": "",
-"lists": [],
-"snippet": "We are leaving NYC and have 3.5 months left on a beautiful apartment in Hell's Kitchen and are looking for someone to take over our lease from\u2026",
-"why": ""
-},
-{
-"id": "t3_1yigvia",
-"title": "Should we switch realtors",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yigvia/should_we_switch_realtors/",
-"t": 1797013924,
-"author": "",
-"lists": [],
-"snippet": "My husband and I started working with a realtor about two months ago. He's nice and was being helpful but we have had a few hiccups along the way\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 151
+"checked_today": 154
 }
