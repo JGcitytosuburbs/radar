@@ -1,5 +1,5 @@
 {
-"checked": 1797262428,
+"checked": 1797263329,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1713,11 +1713,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yggi08",
-"t": 1796814209,
-"topics": []
-},
 {
 "id": "t3_1ygbegt",
 "t": 1796814240,
@@ -5955,9 +5950,26 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1ykn1yc",
+"t": 1797263281,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykn1yc",
+"title": "\u201cJesus, take the wheel\u201d would've saved characters, PANYNJ",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ykn1yc/jesus_take_the_wheel_wouldve_saved_characters/",
+"t": 1797263281,
+"author": "",
+"lists": [],
+"snippet": "We live close to JSQ and I can hear the train running, but the words 'temporary fix' and 'doing our best' (particularly since I know what their ...",
+"why": ""
+},
 {
 "id": "t3_1ykjue7",
 "title": "Anyone pay more for a shorter commute and actually regret it?",
@@ -13145,20 +13157,8 @@
 "lists": [],
 "snippet": "A never-before-told story for Mercer and Gloucester counties about a lawsuit settled in 2023 and an article that has since disappeared from the\u2026",
 "why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-11.html",
-"title": "Ice Hockey: Results and recaps for Friday, Dec. 11 - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-11.html",
-"t": 1797002427,
-"author": "",
-"lists": [],
-"snippet": "FEATURED GAMES \u00b7 No. 9 Bridgewater-Raritan vs. Pingry, 7 \u00b7 No. 11 Westfield vs. Livingston, 6:30 \u00b7 No. 20 Catholic at St. John Vianney, 5:30 \u00b7 No. 2 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 148
 }
