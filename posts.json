@@ -1,5 +1,5 @@
 {
-"checked": 1797279337,
+"checked": 1797280237,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1726,11 +1726,11 @@
 },
 {
 "key": "commute",
-"count": 31
+"count": 32
 },
 {
 "key": "schools",
-"count": 28
+"count": 27
 },
 {
 "key": "family",
@@ -1750,22 +1750,10 @@
 },
 {
 "key": "taxes",
-"count": 3
+"count": 4
 }
 ],
 "seen": [
-{
-"id": "t3_1ygxlvc",
-"t": 1796844172,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ygesfq",
-"t": 1796845077,
-"topics": []
-},
 {
 "id": "t3_1ygep1w",
 "t": 1796845083,
@@ -5991,9 +5979,47 @@
 "id": "t3_1ykumwi",
 "t": 1797279292,
 "topics": []
+},
+{
+"id": "t3_1ykvct1",
+"t": 1797280191,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ykuxh6",
+"t": 1797280191,
+"topics": [
+"taxes"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ykvct1",
+"title": "Wearable Tech study (Penn Station) (175 3hrs no experience needed)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ykvct1/wearable_tech_study_penn_station_175_3hrs_no/",
+"t": 1797280191,
+"author": "",
+"lists": [],
+"snippet": "Looking for people to participate in a Wearable Tech Study (175 for 3hrs, no experience needed). Sessions are weekdays (9am & 1:30pm). The study\u2026",
+"why": ""
+},
+{
+"id": "t3_1ykuxh6",
+"title": "What will happen with the next tax reval?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ykuxh6/what_will_happen_with_the_next_tax_reval/",
+"t": 1797280191,
+"author": "",
+"lists": [],
+"snippet": "Jersey City's next tax revaluation could cut downtown bills 11% while raising south-side taxes 18%, analysis finds.",
+"why": ""
+},
 {
 "id": "t3_1ykvtpz",
 "title": "Looking for a Long-Term Room in NYC (Astoria / LIC / Manhattan)",
@@ -13169,32 +13195,8 @@
 "lists": [],
 "snippet": "According to POTUS schedule, he is attending Army-Navy game at MetLife tomorrow. I'm guessing it's either practice for the flyover or just general ...",
 "why": ""
-},
-{
-"id": "t3_1yimh49",
-"title": "Tomorrow, December 12, your New Jersey Devils look for their 10th win a row traveling to Boston!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yimh49/tomorrow_december_12_your_new_jersey_devils_look/",
-"t": 1797027652,
-"author": "",
-"lists": [],
-"snippet": "76 votes, 14 comments. The New Jersey Devils in their last 5 games have scored 5+ goals and 7+ goals in their last 3. They're the hottest team in ...",
-"why": ""
-},
-{
-"id": "t3_1yi967y",
-"title": "Sen. Andy Kim discusses his push to get more Americans health insurance, including ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yi967y/sen_andy_kim_discusses_his_push_to_get_more/",
-"t": 1797027652,
-"author": "",
-"lists": [],
-"snippet": "40 votes, 16 comments. This isn't fun but it is a fact - the majority of Americans have put off going to the doctor in the last two years because\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 161
+"checked_today": 156
 }
