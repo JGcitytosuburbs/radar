@@ -1,5 +1,5 @@
 {
-"checked": 1797218134,
+"checked": 1797219043,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -5943,6 +5943,18 @@
 }
 ],
 "held": [
+{
+"id": "t3_1ykcp4o",
+"title": "MTN Summit vs. MTN Pure",
+"sub": "Backcountry",
+"where": "r/Backcountry",
+"url": "https://www.reddit.com/r/Backcountry/comments/1ykcp4o/mtn_summit_vs_mtn_pure/",
+"t": 1797218372,
+"author": "",
+"lists": [],
+"snippet": "MTN Summit vs. MTN Pure. I'm looking for a pin binding for my QST Echos. I'm interested in the Summit and Pure. I used to have G3ion and another ...",
+"why": ""
+},
 {
 "id": "t3_1yjunxk",
 "title": "r/newjersey on Reddit: MLB Hall of Famer and Passaic County legend Larry Doby was born ...",
@@ -13130,20 +13142,8 @@
 "lists": [],
 "snippet": "The 2027 Summit vs Fontana is a high school track and field meet at Fontana, CA on April 8, 2027. Schedule, meet information and live results from ...",
 "why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/850890ce-5db2-4db7-9722-0e9414a504f5/",
-"title": "December 12, 2026: Navy vs Army: Second Half Total Points Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/850890ce-5db2-4db7-9722-0e9414a504f5/",
-"t": 1796968544,
-"author": "",
-"lists": [],
-"snippet": "December 26 James Madison vs Pittsburgh College Football game \u00b7 Point difference in the December 18 College Football Cincinnati vs Alabama game.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 200
+"checked_today": 166
 }
