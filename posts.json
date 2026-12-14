@@ -1,5 +1,5 @@
 {
-"checked": 1797256110,
+"checked": 1797257012,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1699,11 +1699,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yggkhl",
-"t": 1796800748,
-"topics": []
-},
 {
 "id": "t3_1yggq88",
 "t": 1796804360,
@@ -5941,9 +5936,38 @@
 "topics": [
 "selling"
 ]
+},
+{
+"id": "t3_1yk2ju7",
+"t": 1797256970,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yk2ju7",
+"title": "Living in The Reserve, East Harlem",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yk2ju7/living_in_the_reserve_east_harlem/",
+"t": 1797256970,
+"author": "",
+"lists": [],
+"snippet": "Has anyone lived in The Reserve at East Harlem? I'm getting mixed reviews online and would really just want to know what it's like living there\u2026",
+"why": ""
+},
+{
+"id": "t3_1ykmm85",
+"title": "Oil Tank Sweep Anomaly",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykmm85/oil_tank_sweep_anomaly/",
+"t": 1797256968,
+"author": "",
+"lists": [],
+"snippet": "I'm under contract for my first home and inspection came out fine. However, I also had an oil tank sweep done and the inspector found an \u201canomaly\u201d ...",
+"why": ""
+},
 {
 "id": "t3_1yk8qof",
 "title": "Looking for Monthly Parking",
@@ -13119,32 +13143,8 @@
 "lists": [],
 "snippet": "They're not the Mikey Madison vs Demi Moore. @PopBase \u00b7 Pop Base \u00b7 @PopBase \u00b7 19h. Julianne Moore and Inde Navarrette are the Top 2 leading ...",
 "why": ""
-},
-{
-"id": "t3_1yi9tbb",
-"title": "How do you figure out how much repairing defects on an inspection report will cost?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yi9tbb/how_do_you_figure_out_how_much_repairing_defects/",
-"t": 1796995852,
-"author": "",
-"lists": [],
-"snippet": "There is a house I like that had an inspection report already done. I took a look and there's a lot of stuff on there that \"needs immediate ...",
-"why": ""
-},
-{
-"id": "t3_1yhq8mw",
-"title": "r/jerseycity on Reddit: This is the Romab team! We're so excited to see your experience with ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yhq8mw/this_is_the_romab_team_were_so_excited_to_see/",
-"t": 1796995848,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! We're the team behind Romab, a mobile app we've been developing with the idea of making it easier for people to discover local ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 180
+"checked_today": 181
 }
