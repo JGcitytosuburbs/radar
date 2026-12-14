@@ -1,8 +1,22 @@
 {
-"checked": 1797264234,
+"checked": 1797265132,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ykpss3",
+"title": "22F | Looking for affordable housing and K-pop friends in NY/NJ",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ykpss3/22f_looking_for_affordable_housing_and_kpop/",
+"t": 1797265088,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi Everyone, 22F college student moving from Nebraska to New York to transfer schools here, looking for a place to stay for a semester.",
+"why": ""
+},
 {
 "id": "t3_1yk9rfm",
 "title": "Lesbian handywoman. Starting at $20 an hour",
@@ -1681,7 +1695,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 39
+"count": 40
 },
 {
 "key": "commute",
@@ -1689,7 +1703,7 @@
 },
 {
 "key": "schools",
-"count": 25
+"count": 26
 },
 {
 "key": "family",
@@ -1700,11 +1714,11 @@
 "count": 8
 },
 {
-"key": "towns",
-"count": 5
+"key": "coop",
+"count": 6
 },
 {
-"key": "coop",
+"key": "towns",
 "count": 5
 },
 {
@@ -1713,21 +1727,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygi362",
-"t": 1796816183,
-"topics": []
-},
-{
-"id": "t3_1ygnrn2",
-"t": 1796818898,
-"topics": []
-},
-{
-"id": "t3_1ygmoxl",
-"t": 1796826114,
-"topics": []
-},
 {
 "id": "t3_1ygklef",
 "t": 1796826114,
@@ -5953,9 +5952,41 @@
 "id": "t3_1ykq144",
 "t": 1797264193,
 "topics": []
+},
+{
+"id": "t3_1yko0d2",
+"t": 1797265088,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1ykpss3",
+"t": 1797265088,
+"topics": [
+"schools",
+"afford"
+]
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/cranford-vs-westfield/12-19-2026/?c=fe4c55e3-b3f7-4beb-b445-ce5103200982",
+"t": 1797221503,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yko0d2",
+"title": "Moving to NYC - Seeking Advice!",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yko0d2/moving_to_nyc_seeking_advice/",
+"t": 1797265088,
+"author": "",
+"lists": [],
+"snippet": "Hi! My husband (32) & I (31) currently live in downtown Chicago (West Loop, if any of you are familiar with the area) in a 3 bed/3 bath condo that ...",
+"why": ""
+},
 {
 "id": "t3_1ykq144",
 "title": "The Gotham, Paulus Hook 1BR (17th fl), $3400 locked thru Aug 2028, 6 min to PATH",
@@ -6194,6 +6225,18 @@
 "author": "",
 "lists": [],
 "snippet": "Published: Dec. 14, 2026, 5:41 a.m.. Football: Summit vs. Carteret, September 11, 2026 Naiquan Boseman (6) of Carteret carries the ball looking to ...",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/46b2386c-f9a9-47c3-b9cd-d628a1607fc9/",
+"title": "Western Michigan vs Texas State: First Quarter Total Points - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/46b2386c-f9a9-47c3-b9cd-d628a1607fc9/",
+"t": 1797244416,
+"author": "",
+"lists": [],
+"snippet": "Similar events. December 26 James Madison vs Pittsburgh College Football game \u00b7 Indiana @ BYU - Moneyline (3-Way) \u00b7 December 26 Marshall vs Central ...",
 "why": ""
 },
 {
@@ -6746,6 +6789,18 @@
 "author": "",
 "lists": [],
 "snippet": "I have a W-2 job in healthcare and have been in the same career field for several years. However, I am considering changing employers, and my income ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/cranford-vs-westfield/12-19-2026/?c=fe4c55e3-b3f7-4beb-b445-ce5103200982",
+"title": "Westfield vs Cranford | Basketball | 12/19/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/girls/game/cranford-vs-westfield/12-19-2026/?c=fe4c55e3-b3f7-4beb-b445-ce5103200982",
+"t": 1797221503,
+"author": "",
+"lists": [],
+"snippet": "The Westfield varsity basketball team has an away non-conference game @ Cranford (NJ) on Saturday, December 19 @ 10:30a.",
 "why": ""
 },
 {
@@ -13119,44 +13174,8 @@
 "lists": [],
 "snippet": "10 votes, 27 comments. Saying MVC sounds unnatural to me, but I've only been here 15 years.",
 "why": ""
-},
-{
-"id": "t3_1yidtbj",
-"title": "IVF meds donation",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yidtbj/ivf_meds_donation/",
-"t": 1797003066,
-"author": "",
-"lists": [],
-"snippet": "I have some progesterone vials (I believe 5) and a ton of disposable syringes that I would love to donate to someone. If you're in need, ...",
-"why": ""
-},
-{
-"id": "t3_1yi9yq2",
-"title": "The Velvet Underground played their first paying gig on this date in 1965, opening for the ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yi9yq2/the_velvet_underground_played_their_first_paying/",
-"t": 1797003066,
-"author": "",
-"lists": [],
-"snippet": "https://americansongwriter.com/december-11-1965-the-velvet-underground-play-their-first-paid-show-in-a-high-school-auditorium\u2026",
-"why": ""
-},
-{
-"id": "t3_1yiaaj6",
-"title": "Breakfast sandwich pricing around Monmouth County",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yiaaj6/breakfast_sandwich_pricing_around_monmouth_county/",
-"t": 1797003066,
-"author": "",
-"lists": [],
-"snippet": "Cost for a Bacon, Egg and Cheese or a pork roll, egg and cheese in the Bayshore/Middletown area ranges from $8.45 (Gems) - $11.75 (Bagel Nook).",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 146
 }
