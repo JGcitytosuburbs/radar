@@ -1,5 +1,5 @@
 {
-"checked": 1797232642,
+"checked": 1797233543,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1686,7 +1686,7 @@
 },
 {
 "key": "commute",
-"count": 31
+"count": 32
 },
 {
 "key": "schools",
@@ -1714,16 +1714,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yge061",
-"t": 1796781961,
-"topics": []
-},
-{
-"id": "t3_1yg8hvu",
-"t": 1796781961,
-"topics": []
-},
 {
 "id": "t3_1ygdr7h",
 "t": 1796781961,
@@ -5954,9 +5944,45 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ykdn9y",
+"t": 1797233504,
+"topics": []
+},
+{
+"id": "t3_1ykfgep",
+"t": 1797233504,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ykdn9y",
+"title": "Mar 15, Yorkville/Lenox, flex start&end dates, ext for end of March into Apr prorated $100/n",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykdn9y/sublet_1br_ues_3100_jan_15_mar_15_yorkvillelenox/",
+"t": 1797233504,
+"author": "",
+"lists": [],
+"snippet": "Sublet available Jan 15 - Mar 15 + flexible ext possibly into April, avail late March into April as well prorated by night $100/n Border of Lenox\u2026",
+"why": ""
+},
+{
+"id": "t3_1ykfgep",
+"title": "[listing] The Biltmore Studio Lease Takeover \u2014 Midtown West, Jan 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykfgep/listing_the_biltmore_studio_lease_takeover/",
+"t": 1797233504,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking for someone to take over my studio lease at The Biltmore, 271 W 47th Street in Midtown Manhattan. Rent: $4700/month; negotiable\u2026",
+"why": ""
+},
 {
 "id": "t3_1ykb6m7",
 "title": "I am completely, unequivocally, utterly speechless now",
@@ -13132,32 +13158,8 @@
 "lists": [],
 "snippet": "65 votes, 48 comments. Hi I pay $20 in tolls every day total just to go to work. I commute from central NJ to North Jersey it's a one hour drive.",
 "why": ""
-},
-{
-"id": "t3_1yi1q9w",
-"title": "\"Disco Fries\" Cheesesteak (Belleville, NJ area)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yi1q9w/disco_fries_cheesesteak_belleville_nj_area/",
-"t": 1796981403,
-"author": "",
-"lists": [],
-"snippet": "Back in high school, my absolute favorite sandwich was from a spot called Joey's Pizzeria on Joralemon St. in Belleville, NJ. They were known for\u2026",
-"why": ""
-},
-{
-"id": "t3_1yi0obo",
-"title": "Infused Private Chefs",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yi0obo/infused_private_chefs/",
-"t": 1796981403,
-"author": "",
-"lists": [],
-"snippet": "Can anybody provide some recommendations for chefs who are able to curate a 3 to 5 course cannabis infused meal? Due to budget I am hoping to air ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 172
+"checked_today": 174
 }
