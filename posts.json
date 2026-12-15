@@ -1,5 +1,5 @@
 {
-"checked": 1797305415,
+"checked": 1797306322,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1825,11 +1825,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yh2jny",
-"t": 1796863838,
-"topics": []
-},
 {
 "id": "t3_1yh1c6d",
 "t": 1796863838,
@@ -6064,9 +6059,26 @@
 "id": "t3_1ykxim1",
 "t": 1797304467,
 "topics": []
+},
+{
+"id": "t3_1yl2fg5",
+"t": 1797306281,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yl2fg5",
+"title": "Rent-Stabilized Lease Takeover | 1 Bed + Den at Eagle Lofts, LIC",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl2fg5/rentstabilized_lease_takeover_1_bed_den_at_eagle/",
+"t": 1797306281,
+"author": "",
+"lists": [],
+"snippet": "Bright 1-bedroom plus den with 13-foot ceilings, huge windows, and tons of natural light. The apartment has an in-unit washer and dryer and four\u2026",
+"why": ""
+},
 {
 "id": "t3_1yl1fg9",
 "title": "Parking on yellow lines",
@@ -13254,20 +13266,8 @@
 "lists": [],
 "snippet": "Latham Hits 3-Pointer with 4:30 Left: Ridgewood vs Malvern Basketball. Summarized by AI from the post below. Claxon Sports. 5h. Latham lays 3 in with ...",
 "why": ""
-},
-{
-"id": "t3_1yiv3zn",
-"title": "Bayonne vs. Jersey City for a young single professional \u2013 Bay 151 or 3 Acres?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yiv3zn/bayonne_vs_jersey_city_for_a_young_single/",
-"t": 1797056363,
-"author": "",
-"lists": [],
-"snippet": "Reasonable car parking charges. Opportunities to socialize, make friends and meet other young professionals. Access to Indian communities, grocery ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 162
+"checked_today": 163
 }
