@@ -1,8 +1,22 @@
 {
-"checked": 1797302291,
+"checked": 1797304515,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yl165r",
+"title": "I built an apartment search tool that factors in your commute to Manhattan",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yl165r/i_built_an_apartment_search_tool_that_factors_in/",
+"t": 1797304467,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hey everyone! I'm an NYC renter who built AptScout to simplify apartment hunting for myself and my roommates. It grades apartments based on your\u2026",
+"why": ""
+},
 {
 "id": "t3_1yl0yh0",
 "title": "Lease reassignment: Spacious 2BR/1BA Apt Steps from Central Park in Amenities Building, Jan 1",
@@ -1783,7 +1797,7 @@
 },
 {
 "key": "commute",
-"count": 31
+"count": 32
 },
 {
 "key": "schools",
@@ -1811,36 +1825,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yh29ry",
-"t": 1796863836,
-"topics": []
-},
-{
-"id": "t3_1yh3bdb",
-"t": 1796863836,
-"topics": []
-},
-{
-"id": "t3_1yh3187",
-"t": 1796863838,
-"topics": []
-},
-{
-"id": "t3_1yh3d6m",
-"t": 1796863838,
-"topics": []
-},
-{
-"id": "t3_1ygznh0",
-"t": 1796863838,
-"topics": []
-},
-{
-"id": "t3_1ygzu6l",
-"t": 1796863838,
-"topics": []
-},
 {
 "id": "t3_1yh2jny",
 "t": 1796863838,
@@ -6048,9 +6032,101 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yl1fg9",
+"t": 1797304467,
+"topics": []
+},
+{
+"id": "t3_1yl2jmv",
+"t": 1797304467,
+"topics": []
+},
+{
+"id": "t3_1yl165r",
+"t": 1797304467,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ykv5q9",
+"t": 1797304467,
+"topics": []
+},
+{
+"id": "t3_1yl4zx1",
+"t": 1797304467,
+"topics": []
+},
+{
+"id": "t3_1ykxim1",
+"t": 1797304467,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yl1fg9",
+"title": "Parking on yellow lines",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yl1fg9/parking_on_yellow_lines/",
+"t": 1797304467,
+"author": "",
+"lists": [],
+"snippet": "What's the \u201crules\u201d on parking on spots with those yellow lines running through them? I'm sure technically you can't park there but I see cars ...",
+"why": ""
+},
+{
+"id": "t3_1yl2jmv",
+"title": "How crappy weekend service makes me drive - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yl2jmv/how_crappy_weekend_service_makes_me_drive/",
+"t": 1797304467,
+"author": "",
+"lists": [],
+"snippet": "Yes, we talking transpo ! Bus is perfect during rush hour - mostly. Leave office at 7, on the bus at 7.10, uptown at 7.20 morning is a bit ...",
+"why": ""
+},
+{
+"id": "t3_1ykv5q9",
+"title": "Junk disposal",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ykv5q9/junk_disposal/",
+"t": 1797304467,
+"author": "",
+"lists": [],
+"snippet": "I need to get rid of a toilet and an old vanity. I'm assuming this is considered demo trash and the town won't pick it up.",
+"why": ""
+},
+{
+"id": "t3_1yl4zx1",
+"title": "Adult soccer",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yl4zx1/adult_soccer/",
+"t": 1797304467,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone!! I'm moving from Ohio to Hoboken in January. Looking for adults soccer or running club to make friends. Any recommendation?",
+"why": ""
+},
+{
+"id": "t3_1ykxim1",
+"title": "Anyone know of part-time job openings in Hoboken?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ykxim1/anyone_know_of_parttime_job_openings_in_hoboken/",
+"t": 1797304467,
+"author": "",
+"lists": [],
+"snippet": "I know google exists, but a lot of stores will put out \"now hiring\" signs without putting an ad up online. Coffee places, book stores, anything!",
+"why": ""
+},
 {
 "id": "t3_1yl1jwy",
 "title": "Studio Sublet at Roosevelt Island, NYC. Immediate Move-in preferred! Below Market rate!",
@@ -13190,68 +13266,8 @@
 "lists": [],
 "snippet": "Reasonable car parking charges. Opportunities to socialize, make friends and meet other young professionals. Access to Indian communities, grocery ...",
 "why": ""
-},
-{
-"id": "t3_1yiv8i8",
-"title": "NJT Map - 1981",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yiv8i8/njt_map_1981/",
-"t": 1797056363,
-"author": "",
-"lists": [],
-"snippet": "22 votes, 10 comments. NJT's first rail map dating back to 1981. We would lose Cape May, Ocean City, West Trenton, and Phillipsburg soon after.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt6300277974",
-"title": "Team Highlights: Varsity Boys Basketball Reynoldsburg High School vs. Canal Winchester ...",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlt6300277974",
-"t": 1797056113,
-"author": "",
-"lists": [],
-"snippet": "Explore More \u00b7 Team Highlights: Varsity Boys Basketball Reynoldsburg High School vs. \u00b7 Team Highlights: Varsity Girls Basketball Groveport Madison vs.",
-"why": ""
-},
-{
-"id": "t3_1yituqn",
-"title": "we did it!! $750k @ 6.75% in lower westchester",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yituqn/we_did_it_750k_675_in_lower_westchester/",
-"t": 1797054564,
-"author": "",
-"lists": [],
-"snippet": "88 votes, 10 comments. i never wanna do that again lol. what a painful experience. nearly had a catastrophe at the final walkthrough because the\u2026",
-"why": ""
-},
-{
-"id": "t3_1yiuy2g",
-"title": "Do we even have a shot?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiuy2g/do_we_even_have_a_shot/",
-"t": 1797054564,
-"author": "",
-"lists": [],
-"snippet": "My partner and I are not in the best place financially. We both have decent jobs, and make about $115k/yr combined. We had a (surprise) baby in ...",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/7cd0fbd3-ae11-4609-83a5-02ff8546a4e0/",
-"title": "Florida Gulf Coast vs Tarleton State: Second Half Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/7cd0fbd3-ae11-4609-83a5-02ff8546a4e0/",
-"t": 1797053744,
-"author": "",
-"lists": [],
-"snippet": "Similar events. Florida vs : Second Half \u00b7 James Madison vs Georgia State: Second Half \u00b7 Total points in the December 12 Men's College Basketball Old ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 164
+"checked_today": 162
 }
