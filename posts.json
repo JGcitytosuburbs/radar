@@ -1,5 +1,5 @@
 {
-"checked": 1797324039,
+"checked": 1797326690,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1892,7 +1892,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 34
+"count": 35
 },
 {
 "key": "afford",
@@ -1924,31 +1924,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ygqh49",
-"t": 1796890561,
-"topics": []
-},
-{
-"id": "t3_1yh6qoh",
-"t": 1796890561,
-"topics": []
-},
-{
-"id": "t3_1yh8oii",
-"t": 1796890561,
-"topics": []
-},
-{
-"id": "t3_1yhce0q",
-"t": 1796890561,
-"topics": []
-},
-{
-"id": "t3_1yh0plf",
-"t": 1796890561,
-"topics": []
-},
 {
 "id": "t3_1yh9jjk",
 "t": 1796890561,
@@ -6162,9 +6137,96 @@
 "id": "t3_1yl41kq",
 "t": 1797320857,
 "topics": []
+},
+{
+"id": "t3_1ykv0en",
+"t": 1797326642,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yl6w1z",
+"t": 1797326644,
+"topics": []
+},
+{
+"id": "t3_1yl6rfu",
+"t": 1797326644,
+"topics": []
+},
+{
+"id": "t3_1ykv1br",
+"t": 1797326644,
+"topics": []
+},
+{
+"id": "t3_1yl7th2",
+"t": 1797326644,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yl6w1z",
+"title": "[Lease Takeover] Private Bedroom in Luxury High-Rise | Jersey City \u2013 Journal Square | Female Only",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yl6w1z/lease_takeover_private_bedroom_in_luxury_highrise/",
+"t": 1797326644,
+"author": "",
+"lists": [],
+"snippet": "Looking for a female tenant to officially take over my lease at Singh Tower in Journal Square, Jersey City. I'm flexible with moving out anytime\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl6rfu",
+"title": "Yes let's put our hazard lights and reverse",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yl6rfu/yes_lets_put_our_hazard_lights_and_reverse/",
+"t": 1797326644,
+"author": "",
+"lists": [],
+"snippet": "A dashcam video shows a car driving at night on a wet road, passing by various businesses and highway signs. Upvote 10. Downvote 3 Go to comments",
+"why": ""
+},
+{
+"id": "t3_1ykv1br",
+"title": "Fare Evasion Video 12/11/26 JSQ",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ykv1br/fare_evasion_video_121126_jsq/",
+"t": 1797326644,
+"author": "",
+"lists": [],
+"snippet": "Hi someone posted a video of an arrest at JSQ, if you have that video please pm. thank you!",
+"why": ""
+},
+{
+"id": "t3_1yl7th2",
+"title": "What does date night look like these days ?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yl7th2/what_does_date_night_look_like_these_days/",
+"t": 1797326644,
+"author": "",
+"lists": [],
+"snippet": "Market Research: Date Nights and Quality Time (NJ & NYC Couples, 18+) I'm conducting independent market research to understand how couples in the ...",
+"why": ""
+},
+{
+"id": "t3_1ykv0en",
+"title": "Wearable Tech Study (Penn station) (175 3hrs no experience needed)",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ykv0en/wearable_tech_study_penn_station_175_3hrs_no/",
+"t": 1797326642,
+"author": "",
+"lists": [],
+"snippet": "Must have normal vision OR able to wear vision-correcting glasses/contacts on the day(s) of the experiment. Must have no history of epilepsy, seizures ...",
+"why": ""
+},
 {
 "id": "t3_1yl41kq",
 "title": "Seeking a roommate to apartment hunt with: 2BR, UES-ish, March 1, 2027",
@@ -6439,6 +6501,18 @@
 "author": "",
 "lists": [],
 "snippet": "146 votes, 18 comments. I read months ago that El Ni\u00f1o was going to make our winter stormier, wetter, and warmer. So far, that's all been true.",
+"why": ""
+},
+{
+"id": "t3_1yl3it7",
+"title": "[Meta Quest] The Last Block \u2013 Ground Zero, a digital co-op board game where you can ...",
+"sub": "digitaltabletop",
+"where": "r/digitaltabletop",
+"url": "https://www.reddit.com/r/digitaltabletop/comments/1yl3it7/meta_quest_the_last_block_ground_zero_a_digital/",
+"t": 1797311505,
+"author": "",
+"lists": [],
+"snippet": "[Meta Quest] The Last Block \u2013 Ground Zero, a digital co-op board game where you can move through a teammate to reach someone who's down. This video ...",
 "why": ""
 },
 {
@@ -13292,80 +13366,8 @@
 "lists": [],
 "snippet": "Montclair vs. Bonita. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 11, 2026 | 7:30 PM PST | Montclair, CA. Explore More. Bearcats Basketball Bonita ...",
 "why": ""
-},
-{
-"id": "https://www.tapinto.net/towns/summit/sections/sports/articles/summit-girls-swimming-remains-undefeated-with-back-to-back-victories",
-"title": "Summit Girls Swimming Remains Undefeated with Back-to-Back Victories - TAPinto",
-"sub": "",
-"where": "tapinto.net",
-"url": "https://www.tapinto.net/towns/summit/sections/sports/articles/summit-girls-swimming-remains-undefeated-with-back-to-back-victories",
-"t": 1797089821,
-"author": "",
-"lists": [],
-"snippet": "200 Freestyle Relay: Addison Reheis, Samantha Arias, Emerson Reheis and Isabella Patyk-Ardon. Summit vs. Oak Knoll \u2014 December 9. The Hilltoppers ...",
-"why": ""
-},
-{
-"id": "https://www.tapinto.net/towns/summit/sections/sports/articles/summit-boys-swimming-opens-season-with-win-over-union-falls-to-oratory-prep",
-"title": "Summit Boys Swimming Opens Season With Win Over Union, Falls to Oratory Prep",
-"sub": "",
-"where": "tapinto.net",
-"url": "https://www.tapinto.net/towns/summit/sections/sports/articles/summit-boys-swimming-opens-season-with-win-over-union-falls-to-oratory-prep",
-"t": 1797089820,
-"author": "",
-"lists": [],
-"snippet": "Led by captains Owen Fagan and Julien Misiewicz, the 14-member team is demonstrating versatility and teamwork across a variety of events. Summit vs.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/girls/match/montclair-vs-upland/jv/12-17-2026/?c=3a962826-00f5-4494-839e-45e8d123a846",
-"title": "Upland vs Montclair | Soccer | 12/17/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/soccer/girls/match/montclair-vs-upland/jv/12-17-2026/?c=3a962826-00f5-4494-839e-45e8d123a846",
-"t": 1797089812,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Upland (CA) vs Montclair (CA) Non-Conference Soccer Match on Thu, 12/17/2026.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/jv/12-17-2026/?c=ce3b6308-383a-47ac-97b9-da148ea51239",
-"title": "Montclair vs Upland | Soccer | 12/17/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/jv/12-17-2026/?c=ce3b6308-383a-47ac-97b9-da148ea51239",
-"t": 1797089811,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Montclair (CA) vs Upland (CA) Non-Conference Soccer Match on Thu, 12/17/2026.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-the-webb-school-gauls-claremont/freshman/12-17-2026/?c=34427945-69b5-45c9-9b9e-edc2949b0f72",
-"title": "Webb vs Montclair | Basketball | 12/17/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-the-webb-school-gauls-claremont/freshman/12-17-2026/?c=34427945-69b5-45c9-9b9e-edc2949b0f72",
-"t": 1797089811,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Webb (Claremont, CA) vs Montclair (CA) Non-Conference Basketball Game on Thu, 12/17/2026.",
-"why": ""
-},
-{
-"id": "t3_1yj3tib",
-"title": "Emergency fund amount?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yj3tib/emergency_fund_amount/",
-"t": 1797089759,
-"author": "",
-"lists": [],
-"snippet": "So I'm saving up and buying in the central Florida area. I will have around 110k when I'm ready to buy. After all costs and buying furniture ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 174
 }
