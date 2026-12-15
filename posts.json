@@ -1,8 +1,22 @@
 {
-"checked": 1797330305,
+"checked": 1797331206,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ylbx6j",
+"title": "Where to rent on a 2k max budget as a 24yr old moving in March",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ylbx6j/where_to_rent_on_a_2k_max_budget_as_a_24yr_old/",
+"t": 1797331160,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi everyone, I'm moving to NYC for work around the end of March, and I'm a bit lost on where to look. I'll be taking home around $5k a month and ...",
+"why": ""
+},
 {
 "id": "t3_1yl7edh",
 "title": "Is it worth waiting till peak season for an apartment?",
@@ -1896,7 +1910,7 @@
 },
 {
 "key": "afford",
-"count": 32
+"count": 33
 },
 {
 "key": "schools",
@@ -1924,11 +1938,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yh9jjk",
-"t": 1796890561,
-"topics": []
-},
 {
 "id": "t3_1yh8eyb",
 "t": 1796890561,
@@ -6164,9 +6173,28 @@
 "id": "t3_1yl7th2",
 "t": 1797326644,
 "topics": []
+},
+{
+"id": "t3_1ylbx6j",
+"t": 1797331160,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ylabus",
+"title": "Which neighborhood should I move to?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ylabus/which_neighborhood_should_i_move_to/",
+"t": 1797331160,
+"author": "",
+"lists": [],
+"snippet": "Girlfriend and I moving from Nashville around April/May. Both mid-late 20's. I work remote and my annual income is around $160k, and I bring in ...",
+"why": ""
+},
 {
 "id": "t3_1yl6w1z",
 "title": "[Lease Takeover] Private Bedroom in Luxury High-Rise | Jersey City \u2013 Journal Square | Female Only",
@@ -13354,20 +13382,8 @@
 "lists": [],
 "snippet": "MaxPreps News - Soccer Recap: Montclair vs. Bonita.",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hltdf94f6014d",
-"title": "Team Highlights: Varsity Boys Basketball Montclair High School vs. Bonita High School",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hltdf94f6014d",
-"t": 1797089834,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs. Bonita. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 11, 2026 | 7:30 PM PST | Montclair, CA. Explore More. Bearcats Basketball Bonita ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 173
+"checked_today": 169
 }
