@@ -1,5 +1,5 @@
 {
-"checked": 1797371761,
+"checked": 1797372660,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1777,7 +1777,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 36
+"count": 35
 },
 {
 "key": "commute",
@@ -1785,7 +1785,7 @@
 },
 {
 "key": "schools",
-"count": 26
+"count": 25
 },
 {
 "key": "selling",
@@ -1805,50 +1805,10 @@
 },
 {
 "key": "taxes",
-"count": 4
+"count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1yhqhr4",
-"t": 1796931382,
-"topics": []
-},
-{
-"id": "t3_1yho7zf",
-"t": 1796931382,
-"topics": []
-},
-{
-"id": "t3_1yhqiwv",
-"t": 1796931386,
-"topics": [
-"schools",
-"taxes"
-]
-},
-{
-"id": "t3_1yhq2qn",
-"t": 1796931388,
-"topics": []
-},
-{
-"id": "t3_1yhr1sx",
-"t": 1796931388,
-"topics": []
-},
-{
-"id": "t3_1yhet8w",
-"t": 1796931395,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yhqpgx",
-"t": 1796934092,
-"topics": []
-},
 {
 "id": "t3_1yhnhsm",
 "t": 1796934092,
@@ -6055,9 +6015,128 @@
 "id": "t3_1ylmbwz",
 "t": 1797370813,
 "topics": []
+},
+{
+"id": "t3_1ylqzf1",
+"t": 1797372607,
+"topics": []
+},
+{
+"id": "t3_1ylr1f1",
+"t": 1797372607,
+"topics": []
+},
+{
+"id": "t3_1ylrlye",
+"t": 1797372607,
+"topics": []
+},
+{
+"id": "t3_1ylrkuy",
+"t": 1797372607,
+"topics": []
+},
+{
+"id": "t3_1ylph3e",
+"t": 1797372609,
+"topics": []
+},
+{
+"id": "t3_1ylrftd",
+"t": 1797372609,
+"topics": []
+},
+{
+"id": "t3_1ylrlfj",
+"t": 1797372609,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ylph3e",
+"title": "Charcuterie shops in the area? - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ylph3e/charcuterie_shops_in_the_area/",
+"t": 1797372609,
+"author": "",
+"lists": [],
+"snippet": "Looking to get some good charcuterie items for a christmas gift. Spreads, jams, butters, meats, olives, etc\u2026 Is there any good places in\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylrftd",
+"title": "Amazon Delivery - What Lobby is This?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ylrftd/amazon_delivery_what_lobby_is_this/",
+"t": 1797372609,
+"author": "",
+"lists": [],
+"snippet": "This happens with all of the Amazon deliveries that are routed through Hoboken Barbershop (you'll notice they all have the same sticker on them).",
+"why": ""
+},
+{
+"id": "t3_1ylrlfj",
+"title": "Tipping at sole practitioner salon? - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ylrlfj/tipping_at_sole_practitioner_salon/",
+"t": 1797372609,
+"author": "",
+"lists": [],
+"snippet": "A bit embarrassing to ask this, but I'm considering booking a haircut at a single owner/sole practitioner salon in the area, and have no idea ...",
+"why": ""
+},
+{
+"id": "t3_1ylqzf1",
+"title": "Moving near Princeton",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylqzf1/moving_near_princeton/",
+"t": 1797372607,
+"author": "",
+"lists": [],
+"snippet": "Hello! I just got a job in Princeton, NJ and am looking to move to a lively neighborhood nearby (not more than a 30 minute drive away).",
+"why": ""
+},
+{
+"id": "t3_1ylr1f1",
+"title": "Nj EMT is Bringing hypospadias advocacy out of the dark with Charlize Theron's ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylr1f1/nj_emt_is_bringing_hypospadias_advocacy_out_of/",
+"t": 1797372607,
+"author": "",
+"lists": [],
+"snippet": "You GUYS ARE KILLIN IT !!!!! Just had an interview with John Mooney from tap-into media. Thank you all for supporting and don't forget you can go\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylrlye",
+"title": "Looking for a kind soul near IKEA [Elizabeth, NJ] to mail a tiny $5 cookie tin (prepaid order ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylrlye/looking_for_a_kind_soul_near_ikea_elizabeth_nj_to/",
+"t": 1797372607,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm trying to get a small seasonal IKEA cookie tin (VINTERFINT, 9\"x5\", weighs less than 1 lb) that is completely sold out in my ...",
+"why": ""
+},
+{
+"id": "t3_1ylrkuy",
+"title": "I miss Golden Corral",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylrkuy/i_miss_golden_corral/",
+"t": 1797372607,
+"author": "",
+"lists": [],
+"snippet": "I used to love going to Freehold Golden Corral. On my way back from college I would go to the Golden Corral at least 4 times a week.",
+"why": ""
+},
 {
 "id": "t3_1ylqafo",
 "title": "Rent Stabilized Apt Greenwich Village",
@@ -13173,92 +13252,8 @@
 "lists": [],
 "snippet": "Yk what, I'm a lifelong Penguins fan, but as a lifelong New Jerseyan, I could never hate the Devils. This is awesome as the only true NJ team.",
 "why": ""
-},
-{
-"id": "t3_1yjgqch",
-"title": "Wonder delivery is a joke",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjgqch/wonder_delivery_is_a_joke/",
-"t": 1797132179,
-"author": "",
-"lists": [],
-"snippet": "\u200bOrder #1: The driver didn't even get out of the vehicle\u2014they just took a photo holding the bag inside their car and marked it as delivered. \u200bOrder #2 ...",
-"why": ""
-},
-{
-"id": "https://www.winsipedia.com/cbb/james-madison/vs/kentucky",
-"title": "James Madison vs Kentucky Basketball Series Record - Winsipedia",
-"sub": "",
-"where": "winsipedia.com",
-"url": "https://www.winsipedia.com/cbb/james-madison/vs/kentucky",
-"t": 1797132095,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Kentucky Basketball: Series Record & History \u00b7 HEAD-TO-HEAD RESULTS \u00b7 RECORD (WINNING %).",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/madison-boys-ice-hockey-doubles-up-montville-in-divisional-clash.html",
-"title": "Madison boys ice hockey doubles up Montville in divisional clash - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/madison-boys-ice-hockey-doubles-up-montville-in-divisional-clash.html",
-"t": 1797129733,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 12, 2026, 9:35 p.m.. Boys Ice Hockey: Madison vs. West Morris, January 14, 2025 Lucas Gero (13) of Madison looks to score on Mark ...",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=nVf6ETrjA-c",
-"title": "Football: James Madison vs South County | Class 6 Championship Highlights - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=nVf6ETrjA-c",
-"t": 1797129008,
-"author": "",
-"lists": [],
-"snippet": "Football: James Madison vs South County | Class 6 Championship Highlights | Dec. 12, 2026. @NASAthleticZone 1 like 11 views 28 min ago. more.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-temple-city/12-12-2026/?c=e3d835dc-6e44-4062-8bcd-fc3597cc3e30",
-"title": "Temple City vs Montclair | Basketball | 12/12/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-temple-city/12-12-2026/?c=e3d835dc-6e44-4062-8bcd-fc3597cc3e30",
-"t": 1797125632,
-"author": "",
-"lists": [],
-"snippet": "On 12/12, the Temple City varsity basketball team won their away non-conference game against Montclair (CA) by a score of 56-49.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/jurupa-hills-fontana-vs-summit-fontana/freshman/12-12-2026/?c=78b8c338-573e-4e7a-b588-d4cbaa142e60",
-"title": "Summit Boys Freshman Basketball @ Jurupa Hills - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/jurupa-hills-fontana-vs-summit-fontana/freshman/12-12-2026/?c=78b8c338-573e-4e7a-b588-d4cbaa142e60",
-"t": 1797124694,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Summit (Fontana, CA) vs Jurupa Hills (Fontana, CA) Conference Basketball Game on Sat, ...",
-"why": ""
-},
-{
-"id": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-georgia-state/312696",
-"title": "Predictions for James Madison vs Georgia State - 17/12/2026 - Forebet",
-"sub": "",
-"where": "forebet.com",
-"url": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-georgia-state/312696",
-"t": 1797124618,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Georgia State. 12/16/2026 5:00 PM. WLLWWW. 1. United States NCAA. LWLLWL. Home team. Away team.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 160
+"checked_today": 165
 }
