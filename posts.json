@@ -1,5 +1,5 @@
 {
-"checked": 1797319884,
+"checked": 1797320896,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1924,11 +1924,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhas9y",
-"t": 1796890561,
-"topics": []
-},
 {
 "id": "t3_1ygqh49",
 "t": 1796890561,
@@ -6162,9 +6157,26 @@
 "id": "t3_1yl85kn",
 "t": 1797318937,
 "topics": []
+},
+{
+"id": "t3_1yl41kq",
+"t": 1797320857,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yl41kq",
+"title": "Seeking a roommate to apartment hunt with: 2BR, UES-ish, March 1, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl41kq/seeking_a_roommate_to_apartment_hunt_with_2br/",
+"t": 1797320857,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking for someone to search for and split a 2-bedroom in Manhattan with. About me: 29, software engineer, working hybrid in the city.",
+"why": ""
+},
 {
 "id": "t3_1yl8s2b",
 "title": "Oriana (420 E 54th) vs The Buchanan (160 E 48th)",
@@ -13352,20 +13364,8 @@
 "lists": [],
 "snippet": "MOVE IN IMMEDIATELY !! MASTER Furnished Room - Dec 19 \u2013 May 20 - Open to shorter | $1650/mo | ALL UTILITIES INCLUDED - No credit check. Sunny\u2026",
 "why": ""
-},
-{
-"id": "t3_1yigp2u",
-"title": "Two Bedrooms Available in Amazing Astoria Apartment \u2013 January 1st!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yigp2u/two_bedrooms_available_in_amazing_astoria/",
-"t": 1797085252,
-"author": "",
-"lists": [],
-"snippet": "Huge Room \u2013 $1175 | Cozy Room \u2013 $975 Looking for great new roommates to join our beautiful 3-bedroom apartment in the heart of Astoria!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 179
+"checked_today": 178
 }
