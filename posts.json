@@ -1,5 +1,5 @@
 {
-"checked": 1797363639,
+"checked": 1797364540,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1851,26 +1851,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yho3kr",
-"t": 1796926881,
-"topics": []
-},
-{
-"id": "t3_1yho2xb",
-"t": 1796926881,
-"topics": []
-},
-{
-"id": "t3_1yhpb8c",
-"t": 1796928672,
-"topics": []
-},
-{
-"id": "t3_1yhp0c2",
-"t": 1796928672,
-"topics": []
-},
 {
 "id": "t3_1yhp5mq",
 "t": 1796928676,
@@ -6101,9 +6081,77 @@
 "id": "t3_1ylliwx",
 "t": 1797363629,
 "topics": []
+},
+{
+"id": "t3_1ylo6ec",
+"t": 1797364495,
+"topics": []
+},
+{
+"id": "t3_1ylnp3h",
+"t": 1797364495,
+"topics": []
+},
+{
+"id": "t3_1ylo0wo",
+"t": 1797364495,
+"topics": []
+},
+{
+"id": "https://www.goerie.com/embed/video/92904879007/",
+"t": 1797309675,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ylo6ec",
+"title": "COPD- Looking for new pulmonologist in JC (hudson county",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylo6ec/copd_looking_for_new_pulmonologist_in_jc_hudson/",
+"t": 1797364495,
+"author": "",
+"lists": [],
+"snippet": "In Jersey City, looking to change pulmonologist. Need a doctor who will take the time to explain COPD and its stages to me to help me navigate ...",
+"why": ""
+},
+{
+"id": "t3_1ylnp3h",
+"title": "Rutgers Psychology Clinic Accepting Community Clients \u2013 Sliding-Scale Fees",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylnp3h/rutgers_psychology_clinic_accepting_community/",
+"t": 1797364495,
+"author": "",
+"lists": [],
+"snippet": "We offer CBT (Cognitive Behavioral Therapy) and Psychodynamic Therapy, among other approaches. We also have several specialized clinics, including ...",
+"why": ""
+},
+{
+"id": "t3_1ylo0wo",
+"title": "Jersey City, Hudson County Officials Threaten to Pull Public Deposits From BCB Bank Over ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylo0wo/jersey_city_hudson_county_officials_threaten_to/",
+"t": 1797364495,
+"author": "",
+"lists": [],
+"snippet": "Jersey City officials threaten to pull $32M in public deposits from BCB Bank if it evicts a Hindu temple without granting a 90-day delay.",
+"why": ""
+},
+{
+"id": "https://www.natchezdemocrat.com/sports/college-football-nfl-tv-schedule-dec-15-21-2026-1a855032/",
+"title": "College football, NFL TV schedule: Dec. 15-21, 2026 - The Natchez Democrat",
+"sub": "",
+"where": "natchezdemocrat.com",
+"url": "https://www.natchezdemocrat.com/sports/college-football-nfl-tv-schedule-dec-15-21-2026-1a855032/",
+"t": 1797363649,
+"author": "",
+"lists": [],
+"snippet": "1 p.m. ESPN - Fenway Bowl, James Madison vs. Pittsburgh. 2:30 p.m. ABC - Duke's Mayo Bowl, Illinois vs. North Carolina. 4:30 p.m. ESPN - 68 Venture ...",
+"why": ""
+},
 {
 "id": "t3_1ylliwx",
 "title": "Moving near Princeton",
@@ -6765,6 +6813,18 @@
 "why": ""
 },
 {
+"id": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gamb01d6c668f",
+"title": "Madison vs Yorktown - Boys Varsity Soccer 04/08/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gamb01d6c668f",
+"t": 1797347858,
+"author": "",
+"lists": [],
+"snippet": "Madison vs Yorktown - Boys Varsity Soccer 04/08/2027 | Watch Live & On Demand. Yorktown High School vs. Madison High School. Apr 8, 2027 | 4:15 PM ...",
+"why": ""
+},
+{
 "id": "https://www.maxpreps.com/ca/soccer/match/rialto-vs-summit-fontana/12-16-2026/?c=76f72be1-ade0-443b-aea0-1cabe487b301",
 "title": "Summit vs Rialto | Soccer | 12/16/2026 - MaxPreps",
 "sub": "",
@@ -7338,6 +7398,18 @@
 "author": "",
 "lists": [],
 "snippet": "Scores and updates from the North Summit vs. Enterprise Girls Basketball game in Utah.",
+"why": ""
+},
+{
+"id": "https://www.goerie.com/embed/video/92904879007/",
+"title": "Maplewood vs. Tri-Valley in Saturday's PIAA Class 2A girls volleyball final",
+"sub": "",
+"where": "goerie.com",
+"url": "https://www.goerie.com/embed/video/92904879007/",
+"t": 1797309675,
+"author": "",
+"lists": [],
+"snippet": "The Maplewood Tigers not only sought an eighth PIAA girls volleyball championship on Saturday, but consecutive state crowns for the first time in ...",
 "why": ""
 },
 {
@@ -13231,80 +13303,8 @@
 "lists": [],
 "snippet": "Hi! My partner and I are moving and looking for someone to sublet our entire rent-stabilized 2-bedroom, 1-bath apartment in South Harlem.",
 "why": ""
-},
-{
-"id": "t3_1yjdg1d",
-"title": "Interview to rent an apartment?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjdg1d/interview_to_rent_an_apartment/",
-"t": 1797118746,
-"author": "",
-"lists": [],
-"snippet": "Hi! New to Reddit and new to NY. I just applied for an apartment and after submitting all the requisite financials and paperwork the leasing\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjdchl",
-"title": "1b-1bath apartment in northwestern queens. Need to get to hells kitchen in under 45 min.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjdchl/looking_for_a_studio_1b1bath_apartment_in/",
-"t": 1797118746,
-"author": "",
-"lists": [],
-"snippet": "Teacher from from LI. I am trying to move closer to my job so I'm not waking up at 5am every day anymore! Teaching is exhausting enough lol. I am\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjfuk6",
-"title": "Finally! Colorado, 405k, 3.99% ARM",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjfuk6/finally_colorado_405k_399_arm/",
-"t": 1797118744,
-"author": "",
-"lists": [],
-"snippet": "53 votes, 17 comments. I think pizza will come tomorrow. Moving by yourself isn't for the weak.",
-"why": ""
-},
-{
-"id": "t3_1yjewgu",
-"title": "Builders agents suck. They start out nice and when you negotiate they become full of themselves.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjewgu/builders_agents_suck_they_start_out_nice_and_when/",
-"t": 1797118744,
-"author": "",
-"lists": [],
-"snippet": "Recently, a townhome that has been on the market since april dropped from 375k to 350k and the builders site advertises a 7% flexible incentive.",
-"why": ""
-},
-{
-"id": "t3_1yjeqew",
-"title": "Found our Dream Home Richmond, VA $375k 7.0%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjeqew/found_our_dream_home_richmond_va_375k_70/",
-"t": 1797118744,
-"author": "",
-"lists": [],
-"snippet": "We're especially obsessed with all the woodwork. Grateful every day that the previous owners didn't paint everything some variation of grayscale.",
-"why": ""
-},
-{
-"id": "t3_1yjevii",
-"title": "We did it! Cambridge MA - 1.6M @6.75%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjevii/we_did_it_cambridge_ma_16m_675/",
-"t": 1797118744,
-"author": "",
-"lists": [],
-"snippet": "45 votes, 18 comments. We closed a couple weeks ago. Old victorian 2300 sqft home WITH PARKING! It needs work and we were able to negotiate down\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 165
+"checked_today": 169
 }
