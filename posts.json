@@ -1,5 +1,5 @@
 {
-"checked": 1797307224,
+"checked": 1797308590,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1792,11 +1792,11 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
-"count": 35
+"key": "commute",
+"count": 34
 },
 {
-"key": "commute",
+"key": "afford",
 "count": 33
 },
 {
@@ -1825,50 +1825,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yg85ki",
-"t": 1796820850,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yh583x",
-"t": 1796869032,
-"topics": []
-},
-{
-"id": "t3_1yh5pik",
-"t": 1796869032,
-"topics": []
-},
-{
-"id": "t3_1yh61hu",
-"t": 1796869039,
-"topics": [
-"afford"
-]
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/game-winner-with-32-seconds-left-lifts-no-3-princeton-day-over-no-1-immaculate-heart.html",
-"t": 1796865046,
-"topics": []
-},
-{
-"id": "t3_1yh6dg3",
-"t": 1796869939,
-"topics": []
-},
-{
-"id": "t3_1yh7cyd",
-"t": 1796869939,
-"topics": []
-},
-{
-"id": "t3_1yh6zvt",
-"t": 1796873750,
-"topics": []
-},
 {
 "id": "t3_1yh73q4",
 "t": 1796873750,
@@ -6066,9 +6022,147 @@
 "id": "t3_1yl3z8w",
 "t": 1797307176,
 "topics": []
+},
+{
+"id": "t3_1yl4y37",
+"t": 1797308539,
+"topics": []
+},
+{
+"id": "t3_1yl4xn2",
+"t": 1797308539,
+"topics": []
+},
+{
+"id": "t3_1yl62m3",
+"t": 1797308539,
+"topics": []
+},
+{
+"id": "t3_1yl5mi0",
+"t": 1797308539,
+"topics": []
+},
+{
+"id": "t3_1yl6ndh",
+"t": 1797308539,
+"topics": []
+},
+{
+"id": "t3_1yl6fh0",
+"t": 1797308539,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yksp49",
+"t": 1797308539,
+"topics": []
+},
+{
+"id": "t3_1yl2njh",
+"t": 1797308545,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yl2njh",
+"title": "Realistic Ways to Stay?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yl2njh/realistic_ways_to_stay/",
+"t": 1797308545,
+"author": "",
+"lists": [],
+"snippet": "I study cognitive science but have had a really mixed array of internships and work experience from NGOs to think tanks to customer service. Is there ...",
+"why": ""
+},
+{
+"id": "t3_1yl4y37",
+"title": "How's the weather by you?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl4y37/hows_the_weather_by_you/",
+"t": 1797308539,
+"author": "",
+"lists": [],
+"snippet": "21 votes, 35 comments. The wind is crazy right now!! Hope everyone is staying comfy indoors.",
+"why": ""
+},
+{
+"id": "t3_1yl4xn2",
+"title": "NJ21st Questions Summit Officials Over Proposed $1.1M+ Surveillance Camera Expansion",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl4xn2/nj21st_questions_summit_officials_over_proposed/",
+"t": 1797308539,
+"author": "",
+"lists": [],
+"snippet": "On 12/11, NJ21st sent the letter below to Summit officials raising concerns about the Police Department's proposed expansion of its surveillance\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl62m3",
+"title": "A NJ woman vanishes on a holiday trip. Police say her fianc\u00e9 used a suitcase to conceal her body.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl62m3/a_nj_woman_vanishes_on_a_holiday_trip_police_say/",
+"t": 1797308539,
+"author": "",
+"lists": [],
+"snippet": "After Laura Costa, a 22-year-old soldier from New Jersey disappeared during a holiday vacation in Hollywood, her fianc\u00e9 Luis Akay said she'd ...",
+"why": ""
+},
+{
+"id": "t3_1yl5mi0",
+"title": "BCB Bank holds $32M+ of our Jersey City tax money. Tomorrow at 11 AM, they're evicting ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl5mi0/bcb_bank_holds_32m_of_our_jersey_city_tax_money/",
+"t": 1797308539,
+"author": "",
+"lists": [],
+"snippet": "The Shri Hanuman Temple at 781 Newark Ave serves thousands of families in India Square. They aren't refusing compliance they are ready to finish ...",
+"why": ""
+},
+{
+"id": "t3_1yl6ndh",
+"title": "Ravelo (2009) - The Hardest Fight Is Outside The Ring",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl6ndh/ravelo_2009_the_hardest_fight_is_outside_the_ring/",
+"t": 1797308539,
+"author": "",
+"lists": [],
+"snippet": "https://youtu.be/R_IYDx3xqaY?is=0xAei2k3vgPRs-fe RAVELO is the true story of professional boxer Jerson Ravelo. A National Golden Gloves champion ...",
+"why": ""
+},
+{
+"id": "t3_1yl6fh0",
+"title": "r/newjersey - Where is the stop button on the NJ transit BUS?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl6fh0/where_is_the_stop_button_on_the_nj_transit_bus/",
+"t": 1797308539,
+"author": "",
+"lists": [],
+"snippet": "HEY! STOP THE BUS!\u201d",
+"why": ""
+},
+{
+"id": "t3_1yksp49",
+"title": "EZ-pass question",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yksp49/ezpass_question/",
+"t": 1797308539,
+"author": "",
+"lists": [],
+"snippet": "Not sure what to do here but I recently moved out of my apartment over a month ago. I visited NJ for a few days and passed through EZ pass lane\u2026",
+"why": ""
+},
 {
 "id": "t3_1yl6f38",
 "title": "Where is the stop button on the NJ transit BUS?",
@@ -13172,104 +13266,8 @@
 "lists": [],
 "snippet": "The North Summit varsity basketball team has an away non-conference game @ Manti (UT) on Friday, December 18 @ 7:30p.",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/tx/basketball/game/nimitz-houston-vs-westfield-houston/freshman/12-18-2026/?c=a00efb5c-76a8-499b-bd10-2d22dc987f5c",
-"title": "Westfield vs Nimitz | Basketball | 12/18/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tx/basketball/game/nimitz-houston-vs-westfield-houston/freshman/12-18-2026/?c=a00efb5c-76a8-499b-bd10-2d22dc987f5c",
-"t": 1797063005,
-"author": "",
-"lists": [],
-"snippet": "The Westfield freshman basketball team has an away conference game @ Nimitz (Houston, TX) on Friday, December 18 @ 1p.",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/75bdd09c-5f79-4dd1-8274-072f57d47a8f/",
-"title": "South Dakota vs Tarleton State: First Quarter Total Points College Football Prediction Market",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/75bdd09c-5f79-4dd1-8274-072f57d47a8f/",
-"t": 1797062839,
-"author": "",
-"lists": [],
-"snippet": "December 26 James Madison vs Pittsburgh College Football game \u00b7 December 18 Connecticut vs Florida Atlantic College Football game \u00b7 Navy vs Army ...",
-"why": ""
-},
-{
-"id": "t3_1yix3ir",
-"title": "Birds caused deadly 2025 Hudson River helicopter crash, NTSB finds",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yix3ir/birds_caused_deadly_2025_hudson_river_helicopter/",
-"t": 1797061779,
-"author": "",
-"lists": [],
-"snippet": "Man, that one guy that keeps posting that the helicopters are coming to end us all is really not going to like this news.",
-"why": ""
-},
-{
-"id": "t3_1yirzs8",
-"title": "Hundreds of seagulls posted up",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yirzs8/hundreds_of_seagulls_posted_up/",
-"t": 1797061779,
-"author": "",
-"lists": [],
-"snippet": "It begins\u2026..",
-"why": ""
-},
-{
-"id": "https://chsaanow.com/sports/ice-hockey/games/2026/12/12/summit-at-telluride",
-"title": "Summit vs. Telluride: Colorado High School Ice Hockey, Dec. 12, 2026 | CHSAANow.com",
-"sub": "",
-"where": "chsaanow.com",
-"url": "https://chsaanow.com/sports/ice-hockey/games/2026/12/12/summit-at-telluride",
-"t": 1797060312,
-"author": "",
-"lists": [],
-"snippet": "Summit vs. Telluride, Colorado high school ice hockey, Dec. 12, 2026. Advertisement. Game information. Saturday, Dec. 12, 2026; 1:30 PM MT. 4A. 4A ...",
-"why": ""
-},
-{
-"id": "t3_1yixn19",
-"title": "Starter Homes",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yixn19/starter_homes/",
-"t": 1797059982,
-"author": "",
-"lists": [],
-"snippet": "Small, durable, affordable single-family homes. Standardized floor plans to reduce construction costs. Private yards and garages. No HOA. Minimal ...",
-"why": ""
-},
-{
-"id": "t3_1yiwrhw",
-"title": "Wahoo! Basement . $0k 0.00%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiwrhw/wahoo_basement_0k_000/",
-"t": 1797059982,
-"author": "",
-"lists": [],
-"snippet": "you are... squatting in a basement or parents?",
-"why": ""
-},
-{
-"id": "t3_1yiw9gv",
-"title": "Asbestos in potential house",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiw9gv/asbestos_in_potential_house/",
-"t": 1797059982,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm 6 months pregnant with a 1.5 year old and 2.5 year old my partner and I found a great house at a great point but are 90% sure it has ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 173
+"checked_today": 180
 }
