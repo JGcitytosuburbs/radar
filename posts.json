@@ -1,5 +1,5 @@
 {
-"checked": 1797373563,
+"checked": 1797374468,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1792,12 +1792,12 @@
 "count": 8
 },
 {
-"key": "family",
+"key": "towns",
 "count": 7
 },
 {
-"key": "towns",
-"count": 7
+"key": "family",
+"count": 6
 },
 {
 "key": "coop",
@@ -1809,18 +1809,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhnhsm",
-"t": 1796934092,
-"topics": []
-},
-{
-"id": "t3_1yhr5m9",
-"t": 1796934094,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1yhr4w1",
 "t": 1796934096,
@@ -6050,9 +6038,43 @@
 "id": "t3_1ylrlfj",
 "t": 1797372609,
 "topics": []
+},
+{
+"id": "t3_1ylr4qq",
+"t": 1797374425,
+"topics": []
+},
+{
+"id": "t3_1ylrxtu",
+"t": 1797374425,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ylr4qq",
+"title": "My roommate wants to cut down a tree on the line of another property",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylr4qq/my_roommate_wants_to_cut_down_a_tree_on_the_line/",
+"t": 1797374425,
+"author": "",
+"lists": [],
+"snippet": "My roommate wants to pay arborists to cut down a tree that I believe is a border tree, being on the line of our building's backyard and our\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylrxtu",
+"title": "Anyone else had the Kelvin \"The Cozy\" radiator systems installed in NYC apartments?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylrxtu/anyone_else_had_the_kelvin_the_cozy_radiator/",
+"t": 1797374425,
+"author": "",
+"lists": [],
+"snippet": "Our building has signed up for these but they require being hooked up to an electrical outlet and have a pretty loud fan running all the time.",
+"why": ""
+},
 {
 "id": "t3_1yls04i",
 "title": "I Did it!!! DT Toronto, 470k, 4.25%",
@@ -13228,32 +13250,8 @@
 "lists": [],
 "snippet": "Stay away from light rail\u2026 just took it from Hoboken to Port Imperial and it is filled with homeless people. Unfortunate but a fact it smells So ...",
 "why": ""
-},
-{
-"id": "t3_1yjj1zx",
-"title": "Legal help needed for suing moving company",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjj1zx/legal_help_needed_for_suing_moving_company/",
-"t": 1797132179,
-"author": "",
-"lists": [],
-"snippet": "I am looking for a lawyer who can help me sue a moving company. I am happy to pay a share of it to my lawyer. My move was for $2000 but due to ...",
-"why": ""
-},
-{
-"id": "t3_1yjh5ab",
-"title": "in Bridgeton - Sat 12/12 AM",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjh5ab/in_bridgeton_sat_1212_am/",
-"t": 1797132179,
-"author": "",
-"lists": [],
-"snippet": "in 28 min. 12/12 Unmarked ICE SUV Catches Air Speeding Through Bridgeton, NJ Neighborhood Convoy Caught Driving Wrong Way Down One-Way Street.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 165
+"checked_today": 167
 }
