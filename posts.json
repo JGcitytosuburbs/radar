@@ -1,8 +1,37 @@
 {
-"checked": 1797293394,
+"checked": 1797294292,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yl0goz",
+"title": "Struggling w/ Apartment Search on StreetEasy",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yl0goz/struggling_w_apartment_search_on_streeteasy/",
+"t": 1797294246,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I am looking to relocate to Manhattan. I have been looking for a 1BR in East Village for <$4K for several weeks now. I find a couple of promising\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl1oem",
+"title": "Advice on where to move in NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl1oem/advice_on_where_to_move_in_nj/",
+"t": 1797294239,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "Hello, This is gonna be rough lol. I am looking for suggestions on areas I should consider moving to in NJ, and I think I might be asking for to ...",
+"why": "Moving to New Jersey"
+},
 {
 "id": "t3_1yl15jg",
 "title": "I built an apartment search tool that factors in your commute to Manhattan",
@@ -1726,7 +1755,7 @@
 },
 {
 "key": "commute",
-"count": 32
+"count": 31
 },
 {
 "key": "schools",
@@ -1746,7 +1775,7 @@
 },
 {
 "key": "towns",
-"count": 5
+"count": 6
 },
 {
 "key": "taxes",
@@ -1754,48 +1783,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yh0rca",
-"t": 1796851406,
-"topics": []
-},
-{
-"id": "t3_1yh07ug",
-"t": 1796851406,
-"topics": []
-},
-{
-"id": "t3_1yh0snb",
-"t": 1796851406,
-"topics": []
-},
-{
-"id": "t3_1yh0ur9",
-"t": 1796851406,
-"topics": []
-},
-{
-"id": "t3_1yh15tb",
-"t": 1796855009,
-"topics": []
-},
-{
-"id": "t3_1yh0zo1",
-"t": 1796855009,
-"topics": []
-},
-{
-"id": "t3_1yh1sep",
-"t": 1796855011,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ygyny2",
-"t": 1796855011,
-"topics": []
-},
 {
 "id": "t3_1yh1dhj",
 "t": 1796855013,
@@ -5989,9 +5976,123 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1yl0d2j",
+"t": 1797294239,
+"topics": []
+},
+{
+"id": "t3_1yl0vaj",
+"t": 1797294239,
+"topics": []
+},
+{
+"id": "t3_1yl0tm1",
+"t": 1797294239,
+"topics": []
+},
+{
+"id": "t3_1yl1oem",
+"t": 1797294239,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1yl2aor",
+"t": 1797294246,
+"topics": []
+},
+{
+"id": "t3_1yl0d0c",
+"t": 1797294246,
+"topics": []
+},
+{
+"id": "t3_1yl0goz",
+"t": 1797294246,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/baseball/game/chatham-vs-morris-hills-rockaway/5-10-2027/?c=c838a80a-c42c-4fa8-9556-9f185b586286",
+"t": 1797235039,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yl2aor",
+"title": "I want to move to New York cold turkey",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yl2aor/i_want_to_move_to_new_york_cold_turkey/",
+"t": 1797294246,
+"author": "",
+"lists": [],
+"snippet": "So I worked at target seasonally and I hated it (I hate working regular jobs but that's a story for another time) after this month is over I lose\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl0d0c",
+"title": "Looking for help!",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yl0d0c/looking_for_help/",
+"t": 1797294246,
+"author": "",
+"lists": [],
+"snippet": "If anyone is from NYC or has moved there and would like to offer me advice or help guide me that would be great. If anyone has access to or knows of ...",
+"why": ""
+},
+{
+"id": "t3_1ykq2ip",
+"title": "Deciding Factors",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ykq2ip/deciding_factors/",
+"t": 1797294246,
+"author": "",
+"lists": [],
+"snippet": "23m, in relationship, abt 100k before taxes in tech, college grad, immigrant, lived in chi/phx/philly before. currently in pittsburgh. i was looking ...",
+"why": ""
+},
+{
+"id": "t3_1yl0d2j",
+"title": "Anyone looking for housing in Mercer county? Ewing Township",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl0d2j/anyone_looking_for_housing_in_mercer_county_ewing/",
+"t": 1797294239,
+"author": "",
+"lists": [],
+"snippet": "We have a roommate moving out in \u201c2-4 months\u201d and are looking for someone to replace them. Rent is 900 plus utilities that are shared evenly, ...",
+"why": ""
+},
+{
+"id": "t3_1yl0vaj",
+"title": "Christian's Steak & Grille, Garfield",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl0vaj/christians_steak_grille_garfield/",
+"t": 1797294239,
+"author": "",
+"lists": [],
+"snippet": "Years ago, I found a great casual steak and salad grill in Garfield, New Jersey. The owner/chef was very nice and the food was great.",
+"why": ""
+},
+{
+"id": "t3_1yl0tm1",
+"title": "65F, heavy rains, nearly mid december 2026.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl0tm1/65f_heavy_rains_nearly_mid_december_2026/",
+"t": 1797294239,
+"author": "",
+"lists": [],
+"snippet": "294 votes, 19 comments. Warmest November on record. By a lot I'm super psyched that the runaway climate change and AI apocalypse are happening at ...",
+"why": ""
+},
 {
 "id": "t3_1ykuuo6",
 "title": "1BR/1BA w/ balcony in Battery Park City by Owner",
@@ -7586,6 +7687,18 @@
 "author": "",
 "lists": [],
 "snippet": "TLDR: Does anyone know the frequency of the parking authority checking for zone permits in downtown Jersey City? I have lived in downtown Jersey ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/baseball/game/chatham-vs-morris-hills-rockaway/5-10-2027/?c=c838a80a-c42c-4fa8-9556-9f185b586286",
+"title": "Chatham vs Morris Hills | Baseball | 05/10/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/baseball/game/chatham-vs-morris-hills-rockaway/5-10-2027/?c=c838a80a-c42c-4fa8-9556-9f185b586286",
+"t": 1797235039,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Chatham (NJ) vs Morris Hills (Rockaway, NJ) Conference Baseball Game on Mon, 05/10/2027.",
 "why": ""
 },
 {
@@ -13107,92 +13220,8 @@
 "lists": [],
 "snippet": "281 votes, 27 comments. I'm in Wisconsin and I got exactly the same interest rate, pretty soon to close as well. Nervous and excited!",
 "why": ""
-},
-{
-"id": "t3_1yitcxy",
-"title": "Learning experience, wisdom needed",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yitcxy/learning_experience_wisdom_needed/",
-"t": 1797044642,
-"author": "",
-"lists": [],
-"snippet": "I was recently under contract for a house and the inspection noted that the main electrical box was within 6 feet of a water source (a sink on ...",
-"why": ""
-},
-{
-"id": "https://www.facebook.com/ClaxonSports/videos/latham-lays-3-in-with-430-left-in-the-game-ridgewood-37-malvern-61/1219439877312890/",
-"title": "Latham lays 3 in with 4:30 left in the game! Ridgewood: 37 Malvern: 61 | Claxon Sports",
-"sub": "",
-"where": "facebook.com",
-"url": "https://www.facebook.com/ClaxonSports/videos/latham-lays-3-in-with-430-left-in-the-game-ridgewood-37-malvern-61/1219439877312890/",
-"t": 1797043696,
-"author": "",
-"lists": [],
-"snippet": "Wyatt Marlatt takes it in from 13 yards out for the Touchdo... Oct 23, 2026 \u00b7 3.9K views. Wyatt Marlatt 13-Yard TD Ties Ridgewood vs Garaway 21-21.",
-"why": ""
-},
-{
-"id": "t3_1yistdz",
-"title": "Hoboken",
-"sub": "UberEatsDrivers",
-"where": "r/UberEatsDrivers",
-"url": "https://www.reddit.com/r/UberEatsDrivers/comments/1yistdz/hoboken/",
-"t": 1797043648,
-"author": "",
-"lists": [],
-"snippet": "Comments Section ; Old Hoboken \u00b7 149. 14 ; DONT USE GPS IN NYC \u00b7 0. 153 ; What are the realities of moving to Hoboken from Brooklyn? 6. 66 ; Old Hoboken \u00b7 73.",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/video/16582085-replay-home-2026-st-marys-vs-brantford-dec-11-6-pm",
-"title": "Replay: Home - 2026 St. Marys vs Brantford | Dec 11 @ 6 PM - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/video/16582085-replay-home-2026-st-marys-vs-brantford-dec-11-6-pm",
-"t": 1797043370,
-"author": "",
-"lists": [],
-"snippet": "Replay: Home - 2026 Chatham vs LaSalle | Dec 9 @ 6 PM. 3:02:30. Replay: Home - 2026 Chatham vs LaSalle | Dec 9 @ 6 PM \u00b7 Customer SupportCareersFAQ ...",
-"why": ""
-},
-{
-"id": "t3_1yirk83",
-"title": "Williamsburg Sublet | Alcove Studio with XL Terrace | mid-Jan to mid-May",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yirk83/williamsburg_sublet_alcove_studio_with_xl_terrace/",
-"t": 1797042839,
-"author": "",
-"lists": [],
-"snippet": "Sublease for mid-January to mid-May 2027 (flexible) 325 Kent Ave, Williamsburg, Brooklyn $4400/month. Includes utilities, amenity access ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/ice-hockey/girls/game/chatham-vs-oak-knoll-summit/12-13-2026/?c=f1ad9aeb-1721-488d-aff8-2cb6f5a57ea1",
-"title": "Oak Knoll vs Chatham | Ice Hockey | 12/13/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/ice-hockey/girls/game/chatham-vs-oak-knoll-summit/12-13-2026/?c=f1ad9aeb-1721-488d-aff8-2cb6f5a57ea1",
-"t": 1797042339,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Oak Knoll (Summit, NJ) vs Chatham (NJ) Non-Conference Ice Hockey Game on Sun, 12/13/2026.",
-"why": ""
-},
-{
-"id": "t3_1yinz89",
-"title": "What to do when your roommate stops paying rent?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yinz89/what_to_do_when_your_roommate_stops_paying_rent/",
-"t": 1797041931,
-"author": "",
-"lists": [],
-"snippet": "My partner and I live in a three-bedroom apartment with a third roommate. Over the past couple of months, we have received multiple emails from ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 163
 }
