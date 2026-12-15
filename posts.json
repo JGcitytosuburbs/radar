@@ -1,5 +1,5 @@
 {
-"checked": 1797375368,
+"checked": 1797376274,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1777,11 +1777,11 @@
 "topics": [
 {
 "key": "afford",
-"count": 35
+"count": 34
 },
 {
 "key": "commute",
-"count": 34
+"count": 33
 },
 {
 "key": "schools",
@@ -1809,24 +1809,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhr4w1",
-"t": 1796934096,
-"topics": []
-},
-{
-"id": "t3_1yhqmfk",
-"t": 1796934096,
-"topics": [
-"commute",
-"afford"
-]
-},
-{
-"id": "t3_1yhqhzz",
-"t": 1796934103,
-"topics": []
-},
 {
 "id": "t3_1yhquvw",
 "t": 1796934103,
@@ -6048,9 +6030,60 @@
 "id": "t3_1ylrxtu",
 "t": 1797374425,
 "topics": []
+},
+{
+"id": "t3_1yls21c",
+"t": 1797376221,
+"topics": []
+},
+{
+"id": "t3_1ylt7xe",
+"t": 1797376221,
+"topics": []
+},
+{
+"id": "t3_1ylrtsh",
+"t": 1797376224,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ylrtsh",
+"title": "Hoboken Comedy Show!! Comedy show this Thursday, December 17th (8pm) 64 Newark ...",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ylrtsh/hoboken_comedy_show_comedy_show_this_thursday/",
+"t": 1797376224,
+"author": "",
+"lists": [],
+"snippet": "This Thursday, December 17th (8pm) at The Green Room Hoboken (64 Newark Street) join us for a BYOB comedy show. We have sold out over 30 shows in\u2026",
+"why": ""
+},
+{
+"id": "t3_1yls21c",
+"title": "Top 40+ New Jersey weekend events for December 18\u201320, 2026. Add more to the comments",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yls21c/top_40_new_jersey_weekend_events_for_december/",
+"t": 1797376221,
+"author": "",
+"lists": [],
+"snippet": "NJIB's Guide to 40+ New Jersey Events December 18 \u2013 20, 2026. The countdown to Christmas is on and there's plenty to do.",
+"why": ""
+},
+{
+"id": "t3_1ylt7xe",
+"title": "Radar detector and Dash cam installation in NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylt7xe/radar_detector_and_dash_cam_installation_in_nj/",
+"t": 1797376221,
+"author": "",
+"lists": [],
+"snippet": "Looking to have a uniden r8w and a viofo dash cam professionally installed in 2 of my cars in central new jersey.",
+"why": ""
+},
 {
 "id": "t3_1ylr4qq",
 "title": "My roommate wants to cut down a tree on the line of another property",
@@ -13214,44 +13247,8 @@
 "lists": [],
 "snippet": "I was just going north, passing the airport. Anybody know why I passed (not exaggerating) about 40 troopers speeding down turnpike Pike South ...",
 "why": ""
-},
-{
-"id": "t3_1yjipos",
-"title": "Lasik recommendations for central NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjipos/lasik_recommendations_for_central_nj/",
-"t": 1797132179,
-"author": "",
-"lists": [],
-"snippet": "I'm sick of needing my glasses to find my glasses. My Xmas gift to myself this year is the gift of sight! Can anyone here give recommendations or\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjidbf",
-"title": "My visit to American Dream Mall during Christmas time",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjidbf/my_visit_to_american_dream_mall_during_christmas/",
-"t": 1797132179,
-"author": "",
-"lists": [],
-"snippet": "57 votes, 19 comments. Couldn't figure out how many levels there are to this place but my best guess is 34.",
-"why": ""
-},
-{
-"id": "t3_1yjhq2q",
-"title": "NJ Transit Light rail",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjhq2q/nj_transit_light_rail/",
-"t": 1797132179,
-"author": "",
-"lists": [],
-"snippet": "Stay away from light rail\u2026 just took it from Hoboken to Port Imperial and it is filled with homeless people. Unfortunate but a fact it smells So ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 167
+"checked_today": 169
 }
