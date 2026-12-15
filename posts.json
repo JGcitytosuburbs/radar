@@ -1,8 +1,36 @@
 {
-"checked": 1797332109,
+"checked": 1797335381,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yl7pxv",
+"title": "Looking for 1BR in BK, Jan Move-In",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl7pxv/looking_for_1br_in_bk_jan_movein/",
+"t": 1797335341,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi! I'm 33 years old and I'm looking to move into a 1BR apt ideally in Fort Greene, Clinton Hill, or Greenpoint, with a max budget of $3200. My\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl4qns",
+"title": "Queens Native Looking for Long Term Apartment in Forrest Hills/ Briarwood/ Rego Park Areas",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl4qns/queens_native_looking_for_long_term_apartment_in/",
+"t": 1797335341,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hey everyone! I'm helping my sister find an apartment in Forest Hills or Rego Park. We're both born and raised in Queens, and she's hoping to ...",
+"why": ""
+},
 {
 "id": "t3_1ylbx6j",
 "title": "Where to rent on a 2k max budget as a 24yr old moving in March",
@@ -1770,64 +1798,6 @@
 ],
 "snippet": "Hi everyone! Posting because me and two friends are moving to nyc this January. We're looking to take over a 3bdr or find an apartment for a ...",
 "why": ""
-},
-{
-"id": "t3_1y8p77d",
-"title": "Best neighborhoods outside Manhattan for a single 30M with an under $4k rent?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8p77d/best_neighborhoods_outside_manhattan_for_a_single/video/",
-"t": 1796124316,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "I'm planning to move to NYC in 2027 and am exploring neighborhoods outside Manhattan where I can get more for my money without sacrificing the ...",
-"why": ""
-},
-{
-"id": "t3_1y8y0pz",
-"title": "Do you drink the tapwater in your building?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8y0pz/do_you_drink_the_tapwater_in_your_building/",
-"t": 1796124316,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "11 votes, 129 comments. I'm moving my daughter into an apartment that was converted from an office space two years ago, but the building was built ...",
-"why": ""
-},
-{
-"id": "t3_1y8ubhn",
-"title": "Best NYC Neighbourhoods to Raise A Child?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1y8ubhn/best_nyc_neighbourhoods_to_raise_a_child/",
-"t": 1796124316,
-"author": "",
-"lists": [
-"best",
-"nyc"
-],
-"snippet": "Hi, We are planning to move to NYC from Canada with our child and would love your recommendation. I know everyone is going to jump on our ...",
-"why": "Family choosing a town"
-},
-{
-"id": "t3_1y9d9r9",
-"title": "Why buy in Manhattan?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1y9d9r9/why_buy_in_manhattan/",
-"t": 1796122513,
-"author": "",
-"lists": [
-"best",
-"nyc"
-],
-"snippet": "54 votes, 148 comments. Money has done better in the market for the last 15 years. Apartments in Manhattan haven't appreciated for at least 10 ...",
-"why": "Buying"
 }
 ],
 "moves": [
@@ -1910,7 +1880,7 @@
 },
 {
 "key": "afford",
-"count": 33
+"count": 34
 },
 {
 "key": "schools",
@@ -1938,41 +1908,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yh8eyb",
-"t": 1796890561,
-"topics": []
-},
-{
-"id": "t3_1yh6u1p",
-"t": 1796890561,
-"topics": []
-},
-{
-"id": "t3_1yh7xa2",
-"t": 1796890561,
-"topics": []
-},
-{
-"id": "t3_1yh7xbk",
-"t": 1796890565,
-"topics": []
-},
-{
-"id": "t3_1yhb9zn",
-"t": 1796894536,
-"topics": []
-},
-{
-"id": "t3_1yhd5dg",
-"t": 1796894542,
-"topics": []
-},
-{
-"id": "t3_1yh95yf",
-"t": 1796894542,
-"topics": []
-},
 {
 "id": "t3_1yh12nu",
 "t": 1796894542,
@@ -6180,9 +6115,106 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yl4sck",
+"t": 1797335341,
+"topics": []
+},
+{
+"id": "t3_1yl5kex",
+"t": 1797335341,
+"topics": []
+},
+{
+"id": "t3_1yl7pxv",
+"t": 1797335341,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yl6p4x",
+"t": 1797335341,
+"topics": []
+},
+{
+"id": "t3_1yl4qns",
+"t": 1797335341,
+"topics": []
+},
+{
+"id": "t3_1yl8d9t",
+"t": 1797335341,
+"topics": []
+},
+{
+"id": "t3_1ykwrdb",
+"t": 1797335341,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yl4sck",
+"title": "LES 1 Bed (Laundry in Building) $3365",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl4sck/les_1_bed_laundry_in_building_3365/",
+"t": 1797335341,
+"author": "",
+"lists": [],
+"snippet": "Hi! Looking for someone to take over my lease in the Lower East Side! About a 5 min walk to Delancey Essex 3rd floor walk up and laundry in ...",
+"why": ""
+},
+{
+"id": "t3_1yl5kex",
+"title": "Looking for 1 bedroom in Brooklyn, max 2600",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl5kex/looking_for_1_bedroom_in_brooklyn_max_2600/",
+"t": 1797335341,
+"author": "",
+"lists": [],
+"snippet": "Basically anywhere accessible by the N, R or D lines. Preferred neighborhoods are Gowanus, Sunset Park, Greenwood, South Slope, Crown Heights\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl6p4x",
+"title": "r/NYCapartments on Reddit: 2-Bedroom in Rego Park | All Utilities Inc",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl6p4x/2bedroom_in_rego_park_all_utilities_inc_3200month/",
+"t": 1797335341,
+"author": "",
+"lists": [],
+"snippet": "This 950-square-foot, southeast-facing corner apartment gets plenty of natural sunlight throughout the day. An interior staircase leads up to a\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl8d9t",
+"title": "UES Studio sublet available Dec 21st-Jan 9th",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl8d9t/ues_studio_sublet_available_dec_21stjan_9th/",
+"t": 1797335341,
+"author": "",
+"lists": [],
+"snippet": "Subletting my fully furnished studio in the Upper East Side over the holidays (December 22nd \u2013 January 9th) Details: -$2500 for the full stay (or\u2026",
+"why": ""
+},
+{
+"id": "t3_1ykwrdb",
+"title": "TF Cornerstone (TFC) Referral \u2013 Get $1000 Cash When You Sign a Lease",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykwrdb/tf_cornerstone_tfc_referral_get_1000_cash_when/",
+"t": 1797335341,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! If you're planning to move into any TF Cornerstone (TFC) apartment in NYC, I'm offering to split the current $2000 resident ...",
+"why": ""
+},
 {
 "id": "t3_1ylabus",
 "title": "Which neighborhood should I move to?",
@@ -13322,68 +13354,8 @@
 "lists": [],
 "snippet": "Born in Orange; East Orange HS grad (class of '59); ranks among the 40 biggest hit makers between 1955 and 1999; 56 of her singles landed on the ...",
 "why": ""
-},
-{
-"id": "t3_1yj2dye",
-"title": "Restaurants in or around Newark",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yj2dye/restaurants_in_or_around_newark/",
-"t": 1797091553,
-"author": "",
-"lists": [],
-"snippet": "Tonight we're going to a concert at the Performing arts center in Newark and the show doesn't start till 8. Any recommendations on good eats in ...",
-"why": ""
-},
-{
-"id": "t3_1yifuk2",
-"title": "Anything fun to do lindenwold area?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yifuk2/anything_fun_to_do_lindenwold_area/",
-"t": 1797091553,
-"author": "",
-"lists": [],
-"snippet": "The new Edelman Fossil Museum is pretty cool!",
-"why": ""
-},
-{
-"id": "t3_1yj5m1y",
-"title": "NNJ - sixtel kegs anywhere?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yj5m1y/nnj_sixtel_kegs_anywhere/",
-"t": 1797091553,
-"author": "",
-"lists": [],
-"snippet": "Hey - anywhere in West Orange, Montclair, Livingston that will order sixtel kegs for an at-home kegerator? Stouts and other dark beers preferred\u2026",
-"why": ""
-},
-{
-"id": "t3_1yj42qh",
-"title": "Affordable basketball coach or indoor court",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yj42qh/affordable_basketball_coach_or_indoor_court/",
-"t": 1797091553,
-"author": "",
-"lists": [],
-"snippet": "Looking for an affordable indoor basketball court or trainer with an indoor court for my kids in Union or Middlesex County.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/news/3M5twXtWMkKi-81G3Skajw/soccer-recap-montclair-blanks-bonita--how-to-watch.htm",
-"title": "Soccer Recap: Montclair Blanks Bonita + How To Watch - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/news/3M5twXtWMkKi-81G3Skajw/soccer-recap-montclair-blanks-bonita--how-to-watch.htm",
-"t": 1797090113,
-"author": "",
-"lists": [],
-"snippet": "MaxPreps News - Soccer Recap: Montclair vs. Bonita.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 168
+"checked_today": 174
 }
