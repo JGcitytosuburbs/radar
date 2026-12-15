@@ -1,5 +1,5 @@
 {
-"checked": 1797344495,
+"checked": 1797345818,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1880,7 +1880,7 @@
 },
 {
 "key": "afford",
-"count": 34
+"count": 33
 },
 {
 "key": "schools",
@@ -1908,23 +1908,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yh12nu",
-"t": 1796894542,
-"topics": []
-},
-{
-"id": "t3_1yhbnku",
-"t": 1796894542,
-"topics": []
-},
-{
-"id": "t3_1yhajn2",
-"t": 1796894542,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yh7nrk",
 "t": 1796894542,
@@ -6152,9 +6135,60 @@
 "id": "t3_1ykwrdb",
 "t": 1797335341,
 "topics": []
+},
+{
+"id": "t3_1ylgel3",
+"t": 1797345768,
+"topics": []
+},
+{
+"id": "t3_1ykz480",
+"t": 1797345768,
+"topics": []
+},
+{
+"id": "t3_1ylf5k5",
+"t": 1797345768,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ylgel3",
+"title": "Some NJ road line paint invisible when it rains?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylgel3/some_nj_road_line_paint_invisible_when_it_rains/",
+"t": 1797345768,
+"author": "",
+"lists": [],
+"snippet": "It's the newer headlights. I could see fine when I was in my old truck. If it's raining and I'm in my new car my lights and the oncoming lights delete ...",
+"why": ""
+},
+{
+"id": "t3_1ykz480",
+"title": "Releasing 1 Doomsday ticket Dec 17 4:45 at AMC Hackensack",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ykz480/releasing_1_doomsday_ticket_dec_17_445_at_amc/",
+"t": 1797345768,
+"author": "",
+"lists": [],
+"snippet": "AMC dine in shops at riverside 9.. 4:45 pm show on Thursday Dec 17. Wanted to post just in case someone really wanted to see the movie on release\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylf5k5",
+"title": "FBI shows up to interrogate a U.S. citizen at his house-for writing an anti-ICE social media ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylf5k5/fbi_shows_up_to_interrogate_a_us_citizen_at_his/",
+"t": 1797345768,
+"author": "",
+"lists": [],
+"snippet": "This is an old video and where's the sound and what does this have to do with NJ.",
+"why": ""
+},
 {
 "id": "t3_1yl4sck",
 "title": "LES 1 Bed (Laundry in Building) $3365",
@@ -13318,44 +13352,8 @@
 "lists": [],
 "snippet": "How do the grocery stores in Jersey City rank, in your opinion? Price, quality, size, etc.",
 "why": ""
-},
-{
-"id": "t3_1yj53o3",
-"title": "Liberty state park off leash dog",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yj53o3/liberty_state_park_off_leash_dog/",
-"t": 1797091557,
-"author": "",
-"lists": [],
-"snippet": "I was just at the park walking my dog taking pictures in the grass when this guy saw us and let his dog charged at us. His dog wasn't super big ...",
-"why": ""
-},
-{
-"id": "t3_1ygofhe",
-"title": "dating in jc",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ygofhe/dating_in_jc/video/",
-"t": 1797091557,
-"author": "",
-"lists": [],
-"snippet": "27 votes, 47 comments. 25F, just moved here. how do you recommend going about dating? i wanna have real conversations and the apps feel like a ...",
-"why": ""
-},
-{
-"id": "t3_1yj23vz",
-"title": "Happy birthday to singer, actress, television host, New Jersey Hall of Famer, and Essex ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yj23vz/happy_birthday_to_singer_actress_television_host/",
-"t": 1797091553,
-"author": "",
-"lists": [],
-"snippet": "Born in Orange; East Orange HS grad (class of '59); ranks among the 40 biggest hit makers between 1955 and 1999; 56 of her singles landed on the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 164
+"checked_today": 167
 }
