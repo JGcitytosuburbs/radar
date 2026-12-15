@@ -1,5 +1,5 @@
 {
-"checked": 1797300484,
+"checked": 1797301385,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1787,7 +1787,7 @@
 },
 {
 "key": "schools",
-"count": 25
+"count": 26
 },
 {
 "key": "family",
@@ -1811,53 +1811,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yh3ioh",
-"t": 1796859533,
-"topics": []
-},
-{
-"id": "t3_1yh2equ",
-"t": 1796859533,
-"topics": []
-},
-{
-"id": "t3_1yh3e8g",
-"t": 1796859533,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yh3w66",
-"t": 1796863833,
-"topics": []
-},
-{
-"id": "t3_1yh465u",
-"t": 1796863833,
-"topics": []
-},
-{
-"id": "t3_1yh2ip5",
-"t": 1796863833,
-"topics": []
-},
-{
-"id": "t3_1ygx15s",
-"t": 1796863833,
-"topics": []
-},
-{
-"id": "t3_1yh2obv",
-"t": 1796863833,
-"topics": []
-},
-{
-"id": "t3_1yh3v7a",
-"t": 1796863836,
-"topics": []
-},
 {
 "id": "t3_1yh29ry",
 "t": 1796863836,
@@ -6046,9 +5999,142 @@
 "id": "t3_1yktw7z",
 "t": 1797297863,
 "topics": []
+},
+{
+"id": "t3_1yl409v",
+"t": 1797301332,
+"topics": []
+},
+{
+"id": "t3_1yl1xtm",
+"t": 1797301332,
+"topics": []
+},
+{
+"id": "t3_1yl1n9o",
+"t": 1797301332,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yl43g3",
+"t": 1797301332,
+"topics": []
+},
+{
+"id": "t3_1yl1w5d",
+"t": 1797301332,
+"topics": []
+},
+{
+"id": "t3_1yl2a5l",
+"t": 1797301332,
+"topics": []
+},
+{
+"id": "t3_1yl1jwy",
+"t": 1797301343,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/in/basketball/game/morristown-vs-oldenburg-academy/freshman/12-14-2026/?c=194fe3be-ed0f-4c98-b9f4-19c0da1eb76b",
+"t": 1797290216,
+"topics": []
+},
+{
+"id": "https://www.youtube.com/watch?v=BTi1k0a0bIQ",
+"t": 1797262987,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yl1jwy",
+"title": "Studio Sublet at Roosevelt Island, NYC. Immediate Move-in preferred! Below Market rate!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl1jwy/studio_sublet_at_roosevelt_island_nyc_immediate/",
+"t": 1797301343,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm looking for someone to take over my studio apartment at The Octagon on Roosevelt Island due to a change in personal ...",
+"why": ""
+},
+{
+"id": "t3_1yl409v",
+"title": "South Jersey bi/lesbian community",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl409v/south_jersey_bilesbian_community/",
+"t": 1797301332,
+"author": "",
+"lists": [],
+"snippet": "As the text reads. I'm a 32 year old Black, bi, and ethically non-monogamous. My hobbies include reading, cross stitch, gaming (I'm an introvert ...",
+"why": ""
+},
+{
+"id": "t3_1yl1xtm",
+"title": "New Jersey's 17 best steakhouses, ranked, for 2026",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl1xtm/new_jerseys_17_best_steakhouses_ranked_for_2026/",
+"t": 1797301332,
+"author": "",
+"lists": [],
+"snippet": "I've been to three on that list. Toscano, ChopHouse, and Steak 38. I think they got the relative ranking of those three correct.",
+"why": ""
+},
+{
+"id": "t3_1yl1n9o",
+"title": "Vintage ad for the Famous Conquistador Restaurant in East Windsor (August 1985)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl1n9o/vintage_ad_for_the_famous_conquistador_restaurant/",
+"t": 1797301332,
+"author": "",
+"lists": [],
+"snippet": "Actually, that sounds pretty cool. But I doubt I can afford it.",
+"why": ""
+},
+{
+"id": "t3_1yl43g3",
+"title": "Women's Flag Football League",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl43g3/womens_flag_football_league/",
+"t": 1797301332,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking for a women's flag football league for women in their mid to late 20's in central NJ. Open to north Jersey as well. Thanks :)",
+"why": ""
+},
+{
+"id": "t3_1yl1w5d",
+"title": "an Era of Elegance\u201d \u2013 An advertisement announcing the opening of the Woodbridge Hilton ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl1w5d/return_to_an_era_of_elegance_an_advertisement/",
+"t": 1797301332,
+"author": "",
+"lists": [],
+"snippet": "What exactly is \"the heart of Metro Park\"? Considering Metropark is actually in the town of Iselin... AI slop.",
+"why": ""
+},
+{
+"id": "t3_1yl2a5l",
+"title": "Environmental cleanup opportunities in North NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl2a5l/environmental_cleanup_opportunities_in_north_nj/",
+"t": 1797301332,
+"author": "",
+"lists": [],
+"snippet": "Essentially, I'm looking for any spots (streams, rivers, lakes, sections of woods/state parks, etc.) that you've noticed are excessively littered and ...",
+"why": ""
+},
 {
 "id": "t3_1ykvtye",
 "title": "Bright, rent-stabilized penthouse studio on the LIC waterfront - no fee, available Dec 30",
@@ -6143,6 +6229,18 @@
 "author": "",
 "lists": [],
 "snippet": "1 bed /bath at 425 Rockaway Pkwy, # Basement, Brooklyn, NY 11212. Exclusive listing. Rent: $1200/month net effective (flat), 12-month lease with\u2026",
+"why": ""
+},
+{
+"id": "https://accuratepredict.com/james-madison-vs-coppin-state-prediction-528121",
+"title": "James Madison vs Coppin State Prediction, Tips & Odds | AccuratePredict",
+"sub": "",
+"where": "accuratepredict.com",
+"url": "https://accuratepredict.com/james-madison-vs-coppin-state-prediction-528121",
+"t": 1797297789,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Coppin State prediction with win probability on all three outcomes, form, head to head and odds. Free and settled publicly.",
 "why": ""
 },
 {
@@ -6455,6 +6553,18 @@
 "author": "",
 "lists": [],
 "snippet": "Mid-30s NJ resident here with a strange but totally serious request. I posted here a while back and the response was more positive than I ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/in/basketball/game/morristown-vs-oldenburg-academy/freshman/12-14-2026/?c=194fe3be-ed0f-4c98-b9f4-19c0da1eb76b",
+"title": "Morristown vs Oldenburg Academy | Basketball | 12/14/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/in/basketball/game/morristown-vs-oldenburg-academy/freshman/12-14-2026/?c=194fe3be-ed0f-4c98-b9f4-19c0da1eb76b",
+"t": 1797290216,
+"author": "",
+"lists": [],
+"snippet": "The Morristown freshman basketball team is at their away non-conference game @ Oldenburg Academy (Oldenburg, IN).",
 "why": ""
 },
 {
@@ -7367,6 +7477,18 @@
 "author": "",
 "lists": [],
 "snippet": "We live close to JSQ and I can hear the train running, but the words 'temporary fix' and 'doing our best' (particularly since I know what their ...",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=BTi1k0a0bIQ",
+"title": "Summit vs Livingston | High School Boys Ice Hockey - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=BTi1k0a0bIQ",
+"t": 1797262987,
+"author": "",
+"lists": [],
+"snippet": "Summit vs Livingston | High School Boys Ice Hockey Watch : Click Link In Live Chat Pin Date : Monday 12/14/2026 \u23f0 Time : 4pm Location ...",
 "why": ""
 },
 {
@@ -13128,128 +13250,8 @@
 "lists": [],
 "snippet": "Similar events. Florida vs : Second Half \u00b7 James Madison vs Georgia State: Second Half \u00b7 Total points in the December 12 Men's College Basketball Old ...",
 "why": ""
-},
-{
-"id": "t3_1yiv2se",
-"title": "Bayonne vs. Jersey City for a young single professional \u2013 Bay 151 or 3 Acres?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yiv2se/bayonne_vs_jersey_city_for_a_young_single/",
-"t": 1797053661,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm a young female working professional considering moving into a 2-bed/2-bath apartment with a roommate. I'm currently deciding\u2026",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/tx/basketball/game/madison-san-antonio-vs-richland-prosper/12-12-2026/?c=c58dd3c6-534f-4482-b1a3-8edef44ea1c1",
-"title": "Madison vs Richland | Basketball | 12/12/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tx/basketball/game/madison-san-antonio-vs-richland-prosper/12-12-2026/?c=c58dd3c6-534f-4482-b1a3-8edef44ea1c1",
-"t": 1797053576,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has a neutral tournament game vs. Richland (Prosper, TX) today @ 8:30a. Scorekeeper.",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/31aa7343-40e3-4629-8183-ac3f30054c0c/",
-"title": "Texas Tech vs Miami Florida: First Half Spread College Football Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/31aa7343-40e3-4629-8183-ac3f30054c0c/",
-"t": 1797052540,
-"author": "",
-"lists": [],
-"snippet": "December 26 James Madison vs Pittsburgh College Football game \u00b7 December 19 Texas Tech vs Miami (FL) College Football game \u00b7 Point difference in the ...",
-"why": ""
-},
-{
-"id": "t3_1yir0r5",
-"title": "Who would you say is the most beloved New Jerseyian of all time?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yir0r5/who_would_you_say_is_the_most_beloved_new/",
-"t": 1797050949,
-"author": "",
-"lists": [],
-"snippet": "38 votes, 187 comments. I'm sure that is not Jack Hughes from NJ Devils.",
-"why": ""
-},
-{
-"id": "t3_1yis2ej",
-"title": "Tractor Santa \u2022 Gillette, NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yis2ej/tractor_santa_gillette_nj/",
-"t": 1797050949,
-"author": "",
-"lists": [],
-"snippet": "You dont deliver coal in a magic sleigh.",
-"why": ""
-},
-{
-"id": "t3_1yirwc2",
-"title": "NJ lawmakers take step to require age verification on explicit sites",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yirwc2/nj_lawmakers_take_step_to_require_age/",
-"t": 1797050949,
-"author": "",
-"lists": [],
-"snippet": "77 votes, 54 comments. NJ state Sen. John McKeon describes a proposed board that would study gambling in New Jersey and recommend ways to protect\u2026",
-"why": ""
-},
-{
-"id": "t3_1yium22",
-"title": "Agnes tags in Monmouth County",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yium22/agnes_tags_in_monmouth_county/",
-"t": 1797050949,
-"author": "",
-"lists": [],
-"snippet": "Been seeing this writer's tags all over Monmouth County, started collecting flicks whenever I come across one. Anyone else spotting AGNES around\u2026",
-"why": ""
-},
-{
-"id": "t3_1yit0ql",
-"title": "Do any of y'all remember Q and A NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yit0ql/do_any_of_yall_remember_q_and_a_nj/",
-"t": 1797050949,
-"author": "",
-"lists": [],
-"snippet": "Between 2001 and 2011, New Jersey had a free, 24-hour online chat service where you could ask questions conversationally and have real librarians find ...",
-"why": ""
-},
-{
-"id": "t3_1yihuzt",
-"title": "r/newjersey on Reddit: Masked ICE Agents Ram Car, Blast Pepper Spray at U.S. Citizens ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yihuzt/masked_ice_agents_ram_car_blast_pepper_spray_at/",
-"t": 1797050949,
-"author": "",
-"lists": [],
-"snippet": "339 votes, 32 comments. Isn't there a group of dickheads who previously couldn't shut up about their fears of the government turning violently\u2026",
-"why": ""
-},
-{
-"id": "t3_1yinfym",
-"title": "Classic shit drivers",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yinfym/classic_shit_drivers/",
-"t": 1797049148,
-"author": "",
-"lists": [],
-"snippet": "Crossing on a pedestrian crossing, the driver doesn't slow or give way. Yells abuse at me. Fuk these arseholes. It's dangerous BS and we need\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 164
+"checked_today": 173
 }
