@@ -1,8 +1,79 @@
 {
-"checked": 1797308590,
+"checked": 1797312598,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ykxjw3",
+"title": "Moving for work in Lyons",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ykxjw3/moving_for_work_in_lyons/",
+"t": 1797312588,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Of the Plainfields, I prefer South Plainfield and there's a few apartment complexes in town near 287. Somerville has a great downtown area, as does ...",
+"why": ""
+},
+{
+"id": "t3_1yl4qnd",
+"title": "Room Available in Jersey City",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yl4qnd/room_available_in_jersey_city/",
+"t": 1797312588,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Private / Shared Spot Available in a Renovate Apartment | Jersey City Heights Location: 152 Sherman Ave, Jersey City, NJ 07307 \ud83d\uddd3\ufe0f Available\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl41g9",
+"title": "Where to live single mid 30's, grandma hobbies + access to NYC",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yl41g9/where_to_live_single_mid_30s_grandma_hobbies/",
+"t": 1797312588,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "I recently received an offer for a job in Hudson Yards (2x/week) and will need to travel via Amtrak to Central PA 1-2 times/ month.",
+"why": ""
+},
+{
+"id": "t3_1yl5v0u",
+"title": "NYC \u2192 Jersey City, self-employed family of 3: which Get Covered NJ plans are actually good",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yl5v0u/nyc_jersey_city_selfemployed_family_of_3_which/",
+"t": 1797312588,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "We're moving from NYC to Jersey City at the end of December (my husband, me, and our child). We're both self-employed, so we need a 2027 Get ...",
+"why": "Leaving the city"
+},
+{
+"id": "t3_1yl60w3",
+"title": "BE CAREFUL WITH THIS PERSON",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl60w3/be_careful_with_this_person/",
+"t": 1797312558,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "14 votes, 20 comments. She's looking for a place to live. She went into my room and tried to steal shit until she saw a camera Camera footage.",
+"why": ""
+},
 {
 "id": "t3_1yl165r",
 "title": "I built an apartment search tool that factors in your commute to Manhattan",
@@ -1793,15 +1864,15 @@
 "topics": [
 {
 "key": "commute",
-"count": 34
-},
-{
-"key": "afford",
 "count": 33
 },
 {
+"key": "afford",
+"count": 32
+},
+{
 "key": "schools",
-"count": 26
+"count": 25
 },
 {
 "key": "family",
@@ -1812,11 +1883,11 @@
 "count": 8
 },
 {
-"key": "coop",
-"count": 6
+"key": "towns",
+"count": 7
 },
 {
-"key": "towns",
+"key": "coop",
 "count": 6
 },
 {
@@ -1825,61 +1896,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yh73q4",
-"t": 1796873750,
-"topics": []
-},
-{
-"id": "t3_1yh7vlm",
-"t": 1796873750,
-"topics": []
-},
-{
-"id": "t3_1yh7285",
-"t": 1796873756,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yh6iak",
-"t": 1796873756,
-"topics": [
-"commute",
-"schools"
-]
-},
-{
-"id": "t3_1yh7sxp",
-"t": 1796873756,
-"topics": []
-},
-{
-"id": "t3_1yh4t55",
-"t": 1796881127,
-"topics": []
-},
-{
-"id": "t3_1yh5qkh",
-"t": 1796881127,
-"topics": []
-},
-{
-"id": "t3_1yhaax9",
-"t": 1796881127,
-"topics": []
-},
-{
-"id": "t3_1yh7xd6",
-"t": 1796881127,
-"topics": []
-},
-{
-"id": "t3_1yha1pt",
-"t": 1796881129,
-"topics": []
-},
 {
 "id": "t3_1yh70ed",
 "t": 1796881129,
@@ -6064,9 +6080,217 @@
 "id": "t3_1yl2njh",
 "t": 1797308545,
 "topics": []
+},
+{
+"id": "t3_1yl0d6z",
+"t": 1797289540,
+"topics": []
+},
+{
+"id": "t3_1yl70io",
+"t": 1797312547,
+"topics": []
+},
+{
+"id": "t3_1yl782o",
+"t": 1797312547,
+"topics": []
+},
+{
+"id": "t3_1yl6890",
+"t": 1797312558,
+"topics": []
+},
+{
+"id": "t3_1yl60w3",
+"t": 1797312558,
+"topics": []
+},
+{
+"id": "t3_1yl6d2z",
+"t": 1797312558,
+"topics": []
+},
+{
+"id": "t3_1ykxjw3",
+"t": 1797312588,
+"topics": []
+},
+{
+"id": "t3_1yl4qnd",
+"t": 1797312588,
+"topics": []
+},
+{
+"id": "t3_1yl41g9",
+"t": 1797312588,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1yl5v0u",
+"t": 1797312588,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yl65xb",
+"title": "Couldn't a rogue mortgage broker offer like 5% 30 year fixed?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yl65xb/couldnt_a_rogue_mortgage_broker_offer_like_5_30/",
+"t": 1797312560,
+"author": "",
+"lists": [],
+"snippet": "I wont pretend to understand mortgage rates and how they work, i just know they aren't directly tied to what the Fed is doing. right now we are in ...",
+"why": ""
+},
+{
+"id": "t3_1yl6890",
+"title": "$1,979.50/mo Furnished Flex Room in Morningside Heights, Manhattan | Near Columbia",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl6890/197950mo_furnished_flex_room_in_morningside/",
+"t": 1797312558,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm looking for someone to take over my fully furnished flex room at Enclave at the Cathedral in Morningside Heights, Manhattan\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl6d2z",
+"title": "[Lease Takeover] Sunny Bed-Stuy studio, $2645, June free, option to renew",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl6d2z/lease_takeover_sunny_bedstuy_studio_2645_june/",
+"t": 1797312558,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for someone to take over my studio in a 5-unit townhouse on Madison St between Franklin and Bedford Ave in Bed-Stuy/Clinton Hill. I'm\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl68xu",
+"title": "We got the keys! Corinth, TX; $360k; 6.75%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl68xu/we_got_the_keys_corinth_tx_360k_675/",
+"t": 1797312556,
+"author": "",
+"lists": [],
+"snippet": "Congratulations! Did you buy down your interest rate? If so, from what rate to what, and how much did it cost you?",
+"why": ""
+},
+{
+"id": "t3_1yl1qnr",
+"title": "Thank you sweet Jesus! Nova Scotia - Canada , $140k , 4.84%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl1qnr/thank_you_sweet_jesus_nova_scotia_canada_140k_484/",
+"t": 1797312556,
+"author": "",
+"lists": [],
+"snippet": "417 votes, 58 comments. Congratulations OP! I hope these reasonable prices come to the GTA too.",
+"why": ""
+},
+{
+"id": "t3_1yl4kzp",
+"title": "National Bank of Omaha Professionals loan?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl4kzp/national_bank_of_omaha_professionals_loan/",
+"t": 1797312556,
+"author": "",
+"lists": [],
+"snippet": "I understand this may be a niche topic that garners few responses. I was wondering if anyone has utilized First National Bank of Omahas\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl2zdi",
+"title": "Should I buy an $859K townhouse in Metro Vancouver with a $150K income?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl2zdi/should_i_buy_an_859k_townhouse_in_metro_vancouver/",
+"t": 1797312556,
+"author": "",
+"lists": [],
+"snippet": "Looking for some honest advice. I'm earning around $150K gross annually, have $100K saved for a down payment, and am considering buying an $859 ...",
+"why": ""
+},
+{
+"id": "t3_1yl5fjm",
+"title": "Angry",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl5fjm/angry/",
+"t": 1797312556,
+"author": "",
+"lists": [],
+"snippet": "10 votes, 88 comments. I am so angry I've been complaining to my agent that the seller has not responded to our signed counter-offer agreement ...",
+"why": ""
+},
+{
+"id": "t3_1yl3inp",
+"title": "Want to make offer but windows need replacement",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl3inp/want_to_make_offer_but_windows_need_replacement/",
+"t": 1797312556,
+"author": "",
+"lists": [],
+"snippet": "We went to a house we like and noticed that all the windows are missing their locks and some have condensation between the glass in the window.",
+"why": ""
+},
+{
+"id": "t3_1yl74ya",
+"title": "Loan Estimate Advice",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl74ya/loan_estimate_advice/",
+"t": 1797312556,
+"author": "",
+"lists": [],
+"snippet": "Hello! I feel like I am being racked over the coals in closing costs. I am trying to fight with the lender about some of these fees.",
+"why": ""
+},
+{
+"id": "t3_1yl4xzw",
+"title": "Posted this a few weeks ago and about ready to close what do yall think?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl4xzw/posted_this_a_few_weeks_ago_and_about_ready_to/",
+"t": 1797312556,
+"author": "",
+"lists": [],
+"snippet": "Home had a good inspection and the seller fixed all the minor issues including the replacement of the water heater! All appliances included so we ...",
+"why": ""
+},
+{
+"id": "t3_1yl70io",
+"title": "What to do on Christmas Day?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl70io/what_to_do_on_christmas_day/",
+"t": 1797312547,
+"author": "",
+"lists": [],
+"snippet": "26 votes, 29 comments. Hey NJ...this is the first Christmas my mom and I will be spending without my grandma. It's just us now.",
+"why": ""
+},
+{
+"id": "t3_1yl782o",
+"title": "Today's high was 64\u00b0.. This was last year, after the first snowstorm of the season..",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yl782o/todays_high_was_64_this_was_last_year_after_the/",
+"t": 1797312547,
+"author": "",
+"lists": [],
+"snippet": "146 votes, 18 comments. I read months ago that El Ni\u00f1o was going to make our winter stormier, wetter, and warmer. So far, that's all been true.",
+"why": ""
+},
 {
 "id": "t3_1yl2njh",
 "title": "Realistic Ways to Stay?",
@@ -6869,6 +7093,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Morristown freshman basketball team is at their away non-conference game @ Oldenburg Academy (Oldenburg, IN).",
+"why": ""
+},
+{
+"id": "t3_1yl0d6z",
+"title": "Anyone looking for housing in Mercer county? Ewing Township",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yl0d6z/anyone_looking_for_housing_in_mercer_county_ewing/",
+"t": 1797289540,
+"author": "",
+"lists": [],
+"snippet": "We have a roommate moving out in \u201c2-4 months\u201d and are looking for someone to replace them. Rent is 900 plus utilities that are shared evenly, ...",
 "why": ""
 },
 {
@@ -13098,176 +13334,8 @@
 "lists": [],
 "snippet": "I do have VA Assumable 4.5% Fixed loan) houses are selling Around me but people can't seem to comprehend this is a good deal.",
 "why": ""
-},
-{
-"id": "t3_1yiqwcs",
-"title": "Coffee / Tea Items For Sale!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yiqwcs/coffee_tea_items_for_sale/",
-"t": 1797073507,
-"author": "",
-"lists": [],
-"snippet": "Barely used (I mean this when I say it) OXO Gooseneck Kettle and Maestri scale for sale. I recently bought these items which work great, ...",
-"why": ""
-},
-{
-"id": "t3_1yis8so",
-"title": "Smells Like Plastic Burning",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yis8so/smells_like_plastic_burning/",
-"t": 1797073507,
-"author": "",
-"lists": [],
-"snippet": "Has anyone else in the Greenville area noticed a strong smell of burning plastic lately? This seems to be happening again, and the odor is\u2026",
-"why": ""
-},
-{
-"id": "t3_1yixrdv",
-"title": "A bit lonely in the big city/Jersey City",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yixrdv/a_bit_lonely_in_the_big_cityjersey_city/",
-"t": 1797073507,
-"author": "",
-"lists": [],
-"snippet": "I was going to post this in the jc Facebook group but couldn't do it anonymously. Knowing how cruel people can be on the internet, ...",
-"why": ""
-},
-{
-"id": "t3_1yix4tk",
-"title": "The Song of Roland, as translated by Dorothy L. Sayers -- Introductory Remarks & Sz. 1-8",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yix4tk/the_song_of_roland_as_translated_by_dorothy_l/",
-"t": 1797073507,
-"author": "",
-"lists": [],
-"snippet": "In this first class, which began slightly late & was interrupted by various things and then ended abruptly due to a lack of drive space (though ...",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/a1789d3b-c23f-46be-8650-32d522b7b71e",
-"title": "Watch James Madison vs High Point - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/a1789d3b-c23f-46be-8650-32d522b7b71e",
-"t": 1797069291,
-"author": "",
-"lists": [],
-"snippet": "Watch the James Madison vs High Point game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks.",
-"why": ""
-},
-{
-"id": "t3_1yixi9l",
-"title": "A bit lonely in the Mile square City. - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yixi9l/a_bit_lonely_in_the_mile_square_city/",
-"t": 1797068093,
-"author": "",
-"lists": [],
-"snippet": "I was going to post this in the Hoboken Facebook group but couldn't do it anonymously. Knowing how cruel people can be on the internet, ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/ice-hockey/game/madison-vs-summit/12-18-2026/?c=d73b84e1-c5e2-4679-8f14-1396d9f446b0",
-"title": "Summit vs Madison | Ice Hockey | 12/18/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/ice-hockey/game/madison-vs-summit/12-18-2026/?c=d73b84e1-c5e2-4679-8f14-1396d9f446b0",
-"t": 1797066686,
-"author": "",
-"lists": [],
-"snippet": "The Summit varsity ice hockey team has an away non-conference game @ Madison (NJ) on Friday, December 18 @ 8:30p.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/game/blue-river-valley-mt-summit-vs-cowan-muncie/12-12-2026/?c=630691d1-026a-4895-b284-68b0c563b42c",
-"title": "Blue River Valley vs Cowan | Basketball | 12/12/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/in/basketball/game/blue-river-valley-mt-summit-vs-cowan-muncie/12-12-2026/?c=630691d1-026a-4895-b284-68b0c563b42c",
-"t": 1797066611,
-"author": "",
-"lists": [],
-"snippet": "The Blue River Valley varsity basketball team has an away conference game @ Cowan (Muncie, IN) today @ 7:30p.",
-"why": ""
-},
-{
-"id": "t3_1yiuico",
-"title": "[Lease Takeover / No Fee] Upper East Side Studio (E 88th St)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yiuico/lease_takeover_no_fee_upper_east_side_studio_e/",
-"t": 1797063591,
-"author": "",
-"lists": [],
-"snippet": "Looking for a qualified replacement tenant to sign a new 1-year lease directly with building management for a sunny studio on the Upper East Side\u2026",
-"why": ""
-},
-{
-"id": "t3_1yixj3z",
-"title": "No Fee! Bright 2 Bedroom and 1 bedroom in Prime Bedstuy Brooklyn apartments",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yixj3z/no_fee_bright_2_bedroom_and_1_bedroom_in_prime/",
-"t": 1797063591,
-"author": "",
-"lists": [],
-"snippet": "No Fee! Bright 2 Bedroom abd 1 bedroom abailsbke apartments seperate building apt in same area with Kitchen near the G Train | 584 Lafayette Ave\u2026",
-"why": ""
-},
-{
-"id": "t3_1yivbdb",
-"title": "ISO",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yivbdb/iso/",
-"t": 1797063591,
-"author": "",
-"lists": [],
-"snippet": "Hey I'm 24 and am looking to rent a room starting January 1st or earlier in the Bushwick/Ridgewood area\u2026.Budget is around or under $950.",
-"why": ""
-},
-{
-"id": "t3_1yisy08",
-"title": "Like new ACs",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yisy08/like_new_acs/",
-"t": 1797063591,
-"author": "",
-"lists": [],
-"snippet": "Hi! Wanted to ask if someone knows where i could potentially sell my two ACs I have that I used only for a few months? Looking to sell for quite\u2026",
-"why": ""
-},
-{
-"id": "t3_1yiuevg",
-"title": "Bushwick Houses has 4,834 repairs waiting, 8% more than a year ago",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yiuevg/bushwick_houses_has_4834_repairs_waiting_8_more/",
-"t": 1797063591,
-"author": "",
-"lists": [],
-"snippet": "So Mamdani is beating on landlords worse than ever but the city is just slacking even more than before with upkeep on their own buildings? How is\u2026",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ut/basketball/game/manti-vs-north-summit-coalville/12-18-2026/?c=b236706c-32c7-4978-a394-03b1af8ccc15",
-"title": "North Summit vs Manti | Basketball | 12/18/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ut/basketball/game/manti-vs-north-summit-coalville/12-18-2026/?c=b236706c-32c7-4978-a394-03b1af8ccc15",
-"t": 1797063485,
-"author": "",
-"lists": [],
-"snippet": "The North Summit varsity basketball team has an away non-conference game @ Manti (UT) on Friday, December 18 @ 7:30p.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 180
+"checked_today": 173
 }
