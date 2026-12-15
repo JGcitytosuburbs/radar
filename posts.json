@@ -1,5 +1,5 @@
 {
-"checked": 1797369955,
+"checked": 1797370852,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1809,21 +1809,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhpmod",
-"t": 1796930493,
-"topics": []
-},
-{
-"id": "t3_1yhq9lq",
-"t": 1796931382,
-"topics": []
-},
-{
-"id": "t3_1yhh02j",
-"t": 1796931382,
-"topics": []
-},
 {
 "id": "t3_1yhqhr4",
 "t": 1796931382,
@@ -6055,9 +6040,60 @@
 "id": "t3_1ylkokm",
 "t": 1797368997,
 "topics": []
+},
+{
+"id": "t3_1ylqafo",
+"t": 1797370813,
+"topics": []
+},
+{
+"id": "t3_1ylp06q",
+"t": 1797370813,
+"topics": []
+},
+{
+"id": "t3_1ylmbwz",
+"t": 1797370813,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ylqafo",
+"title": "Rent Stabilized Apt Greenwich Village",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylqafo/rent_stabilized_apt_greenwich_village/",
+"t": 1797370813,
+"author": "",
+"lists": [],
+"snippet": "My parents have a rent-stabilized 1-Bedroom apartment in Greenwich Village. We rent for around $1200 a month. How difficult would it be for me to\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylp06q",
+"title": "[UPDATE] Massive Nomad 1BR/1BA Now $4800 per month starting Jan 1 to Apr 30.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylp06q/update_massive_nomad_1br1ba_now_4800_per_month/",
+"t": 1797370813,
+"author": "",
+"lists": [],
+"snippet": "Original Post: https://www.reddit.com/r/NYCapartments/s/z9gpufYWaV See comments of original post for pictures! We're looking for a lease break on ...",
+"why": ""
+},
+{
+"id": "t3_1ylmbwz",
+"title": "Moving to The Rocklyn in Fort Greene? I can refer you for $1000 credit",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylmbwz/moving_to_the_rocklyn_in_fort_greene_i_can_refer/",
+"t": 1797370813,
+"author": "",
+"lists": [],
+"snippet": "Hey all! I live at The Rocklyn and just renewed after a year here, I really love it. If you are looking at a place there, message me for a ...",
+"why": ""
+},
 {
 "id": "t3_1ylq8nx",
 "title": "Cracks across multiple tiles, is this overly concerning given some previous foundation work",
@@ -13221,44 +13257,8 @@
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Mansfield Summit vs Cypress Ranch Texas game on Dec 11, 2026.",
 "why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/EP062700993719",
-"title": "Watch James Madison at Pittsburgh - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/EP062700993719",
-"t": 1797121844,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Coastal Carolina. The intense athletic competition continues with the best afternoon games each and every week. Read more + ...",
-"why": ""
-},
-{
-"id": "https://www.versussportssimulator.com/CBB/D3/simulations/FDU%20Madison-vs-DeSales-Neutral-Location",
-"title": "D3 College Basketball Game Prediction: FDU Madison vs DeSales - Versus Sports Simulator",
-"sub": "",
-"where": "versussportssimulator.com",
-"url": "https://www.versussportssimulator.com/CBB/D3/simulations/FDU%20Madison-vs-DeSales-Neutral-Location",
-"t": 1797119274,
-"author": "",
-"lists": [],
-"snippet": "FDU Madison vs DeSales prediction from our D3 College Basketball simulation model. View projected spread, win probability, and total, ...",
-"why": ""
-},
-{
-"id": "https://www.flamboroughtoday.com/classifieds/events/community-events/2199414",
-"title": "James Madison vs. South County Live Updates: Virginia HS Football Class 6 State ...",
-"sub": "",
-"where": "flamboroughtoday.com",
-"url": "https://www.flamboroughtoday.com/classifieds/events/community-events/2199414",
-"t": 1797118898,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. South County Live Updates: Virginia HS Football Class 6 State Championship Game. Sunday, December 13, 2026 5:39 AM - Monday ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 157
+"checked_today": 160
 }
