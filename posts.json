@@ -1,8 +1,36 @@
 {
-"checked": 1797312598,
+"checked": 1797318979,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yl7edh",
+"title": "Is it worth waiting till peak season for an apartment?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yl7edh/is_it_worth_waiting_till_peak_season_for_an/",
+"t": 1797318933,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hello everyone! I posted in this subreddit asking about neighborhoods in queens since I'll be flying in NYC pretty soon and looking for a place ...",
+"why": ""
+},
+{
+"id": "t3_1yl8918",
+"title": "22F | Looking for affordable housing",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yl8918/22f_looking_for_affordable_housing/",
+"t": 1797318924,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hi everyone! I'm a 22F transferring to a university in New York I'm trying to figure out the most affordable housing options for students on a ...",
+"why": ""
+},
 {
 "id": "t3_1ykxjw3",
 "title": "Moving for work in Lyons",
@@ -1864,7 +1892,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 33
+"count": 34
 },
 {
 "key": "afford",
@@ -1896,43 +1924,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yh70ed",
-"t": 1796881129,
-"topics": []
-},
-{
-"id": "t3_1yh7vli",
-"t": 1796881129,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yh8lm4",
-"t": 1796881129,
-"topics": []
-},
-{
-"id": "t3_1yhaqcq",
-"t": 1796890561,
-"topics": []
-},
-{
-"id": "t3_1yh6xut",
-"t": 1796890561,
-"topics": []
-},
-{
-"id": "t3_1yh953b",
-"t": 1796890561,
-"topics": []
-},
-{
-"id": "t3_1yhbc82",
-"t": 1796890561,
-"topics": []
-},
 {
 "id": "t3_1yhas9y",
 "t": 1796890561,
@@ -6132,9 +6123,132 @@
 "id": "t3_1yl5v0u",
 "t": 1797312588,
 "topics": []
+},
+{
+"id": "t3_1yl8918",
+"t": 1797318924,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yl5wur",
+"t": 1797318928,
+"topics": []
+},
+{
+"id": "t3_1yl45gn",
+"t": 1797318928,
+"topics": []
+},
+{
+"id": "t3_1yl7edh",
+"t": 1797318933,
+"topics": []
+},
+{
+"id": "t3_1yl8s2b",
+"t": 1797318937,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yl46hp",
+"t": 1797318937,
+"topics": []
+},
+{
+"id": "t3_1yl85kn",
+"t": 1797318937,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yl8s2b",
+"title": "Oriana (420 E 54th) vs The Buchanan (160 E 48th)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl8s2b/oriana_420_e_54th_vs_the_buchanan_160_e_48th/",
+"t": 1797318937,
+"author": "",
+"lists": [],
+"snippet": "Narrowed my Midtown East / Turtle Bay apartment search down to two places and could really use a gut check from anyone who has lived in either\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl46hp",
+"title": "78th St Upper East Side Studio Apartment - $2850/mo Available Mid Jan",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl46hp/78th_st_upper_east_side_studio_apartment_2850mo/",
+"t": 1797318937,
+"author": "",
+"lists": [],
+"snippet": "Hello! I am moving out of my upper east side studio to live with my partner. Management is offering a lease break (my lease ends and yours starts\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl85kn",
+"title": "Thinking of Moving to an Apt. with Open Bedbug Violations",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl85kn/thinking_of_moving_to_an_apt_with_open_bedbug/",
+"t": 1797318937,
+"author": "",
+"lists": [],
+"snippet": "However, it has around 60 units and the price is good. If I take pains to arrange an out-of-pocket inspection and pay contractors to seal all the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl8g37",
+"title": "Lost our first bidding war. We went 36% over asking, and it sold for 42% over",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl8g37/lost_our_first_bidding_war_we_went_36_over_asking/",
+"t": 1797318935,
+"author": "",
+"lists": [],
+"snippet": "First-time buyers in a major Canadian city. The house was listed low and had one killer feature: a big, bright sunroom that everyone fell in love\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl79rf",
+"title": "US Housing Recession",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl79rf/us_housing_recession/",
+"t": 1797318935,
+"author": "",
+"lists": [],
+"snippet": "hi all! first time homebuyers here. my husband and I are in our late twenties, and we make ~ 420k a year. We recently bought a condo in a VHCOL ...",
+"why": ""
+},
+{
+"id": "t3_1yl5wur",
+"title": "ISO Foldable Chairs / Floor Cushions - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yl5wur/iso_foldable_chairs_floor_cushions/",
+"t": 1797318928,
+"author": "",
+"lists": [],
+"snippet": "Is anyone able to lend me any sort of extra seating? Hosting during Christmas, I might have underestimated seating needs!! Please!",
+"why": ""
+},
+{
+"id": "t3_1yl45gn",
+"title": "Contractor Recommendations",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yl45gn/contractor_recommendations/",
+"t": 1797318928,
+"author": "",
+"lists": [],
+"snippet": "Hey all! I'm looking for recommendations for a contractor to help with some stucco repairs and exterior door/window installation at my building.",
+"why": ""
+},
 {
 "id": "t3_1yl65xb",
 "title": "Couldn't a rogue mortgage broker offer like 5% 30 year fixed?",
@@ -6289,6 +6403,18 @@
 "author": "",
 "lists": [],
 "snippet": "146 votes, 18 comments. I read months ago that El Ni\u00f1o was going to make our winter stormier, wetter, and warmer. So far, that's all been true.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/summit-high-school-frisco-co/gam383d1f41ea",
+"title": "Summit vs Rifle - Girls Varsity Basketball 12/15/2026 | Live & On Demand - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/summit-high-school-frisco-co/gam383d1f41ea",
+"t": 1797308814,
+"author": "",
+"lists": [],
+"snippet": "Summit vs Rifle - Girls Varsity Basketball 12/15/2026 | Watch Live & On Demand. Away vs. Summit High School. Dec 15, 2026 | 3:00 PM PST Frisco, CO ...",
 "why": ""
 },
 {
@@ -7477,6 +7603,18 @@
 "author": "",
 "lists": [],
 "snippet": "Does anyone have any more information or details on when any of the businesses might be able to open in this new building (coffee, gym, groceries\u2026",
+"why": ""
+},
+{
+"id": "https://mysuitetickets.com/8360338/lovb-madison-vs-lovb-miami-tickets",
+"title": "LOVB Madison vs. LOVB Miami Suites Madison on Thu, Jan 14, 2027 7:00 pm at Veterans ...",
+"sub": "",
+"where": "mysuitetickets.com",
+"url": "https://mysuitetickets.com/8360338/lovb-madison-vs-lovb-miami-tickets",
+"t": 1797275523,
+"author": "",
+"lists": [],
+"snippet": "Buy LOVB Madison vs. LOVB Miami suite Madison on Thu, Jan 14, 2027 7:00 pm at Veterans Memorial Coliseum At Alliant Energy Center.",
 "why": ""
 },
 {
@@ -13226,116 +13364,8 @@
 "lists": [],
 "snippet": "Huge Room \u2013 $1175 | Cozy Room \u2013 $975 Looking for great new roommates to join our beautiful 3-bedroom apartment in the heart of Astoria!",
 "why": ""
-},
-{
-"id": "t3_1yj3jch",
-"title": "What will the NYC arts sector look like in 10 years?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yj3jch/what_will_the_nyc_arts_sector_look_like_in_10/",
-"t": 1797085252,
-"author": "",
-"lists": [],
-"snippet": "What is the current state of the arts sector? Do people feel optimistic about its future?",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/tx/basketball/game/haltom-haltom-city-vs-westfield-houston/12-12-2026/?c=649e0f9a-0f25-48fa-80c2-3877f360cbf7",
-"title": "Westfield vs Haltom | Basketball | 12/12/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tx/basketball/game/haltom-haltom-city-vs-westfield-houston/12-12-2026/?c=649e0f9a-0f25-48fa-80c2-3877f360cbf7",
-"t": 1797083917,
-"author": "",
-"lists": [],
-"snippet": "The Westfield varsity basketball team has a neutral tournament game vs. Haltom (Haltom City, TX) today @ 1:30p.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/va/basketball/game/washington-liberty-arlington-vs-westfield-chantilly/12-12-2026/?c=060a3271-9716-433f-b081-e65087185a3c",
-"title": "Westfield vs Washington-Liberty | Basketball | 12/12/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/va/basketball/game/washington-liberty-arlington-vs-westfield-chantilly/12-12-2026/?c=060a3271-9716-433f-b081-e65087185a3c",
-"t": 1797083654,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Westfield (Chantilly, VA) vs Washington-Liberty (Arlington, VA) Non-Conference Basketball ...",
-"why": ""
-},
-{
-"id": "t3_1yixnf9",
-"title": "First time buyer. Won auction on 14th Nov. Checks are being carried out now, but seller ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yixnf9/first_time_buyer_won_auction_on_14th_nov_checks/",
-"t": 1797083436,
-"author": "",
-"lists": [],
-"snippet": "I knew she was eager to get out to be with her family for Christmas, but she wants the completion date set for NEXT WEEK - the date most ...",
-"why": ""
-},
-{
-"id": "t3_1yj2r8e",
-"title": "In escrow- house has no power",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yj2r8e/in_escrow_house_has_no_power/",
-"t": 1797083436,
-"author": "",
-"lists": [],
-"snippet": "I just went to the PG&E website and it says 2027 contracts/work might be delayed 1-6 months. We're in California, and this is likely the nicest place/ ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/me/basketball/game/hall-dale-farmingdale-vs-madison/jv/12-18-2026/?c=1f71f235-ddc5-4866-b0b9-cc07d5f75ae2",
-"title": "Madison vs Hall-Dale | Basketball | 12/18/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/me/basketball/game/hall-dale-farmingdale-vs-madison/jv/12-18-2026/?c=1f71f235-ddc5-4866-b0b9-cc07d5f75ae2",
-"t": 1797080588,
-"author": "",
-"lists": [],
-"snippet": "The Madison JV basketball team has an away non-conference game @ Hall-Dale (Farmingdale, ME) on Friday, December 18 @ 5p.",
-"why": ""
-},
-{
-"id": "t3_1yj1jgd",
-"title": "r/newjersey on Reddit: A man attempting to illegally hitchhike across the New Jersey ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yj1jgd/a_man_attempting_to_illegally_hitchhike_across/",
-"t": 1797078014,
-"author": "",
-"lists": [],
-"snippet": "It's illegal to hitchhike? I had no idea. I know it's not really safe but illegal?",
-"why": ""
-},
-{
-"id": "t3_1yizr21",
-"title": "I'm having doubts about buying a house because it's in my hometown",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yizr21/im_having_doubts_about_buying_a_house_because_its/",
-"t": 1797075315,
-"author": "",
-"lists": [],
-"snippet": "I know I might be in my head, but I went into buying a house and am now in escrow with the mentality that owning a house has been a goal of mine\u2026",
-"why": ""
-},
-{
-"id": "t3_1yiyqjn",
-"title": "My home is on market in Desert Hot Springs CA near palm springs cant find a buyer ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yiyqjn/my_home_is_on_market_in_desert_hot_springs_ca/",
-"t": 1797075315,
-"author": "",
-"lists": [],
-"snippet": "I do have VA Assumable 4.5% Fixed loan) houses are selling Around me but people can't seem to comprehend this is a good deal.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 173
+"checked_today": 179
 }
