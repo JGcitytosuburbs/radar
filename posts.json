@@ -1,8 +1,22 @@
 {
-"checked": 1797377172,
+"checked": 1797378079,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ylmqbl",
+"title": "1 bdr/1bath for rent in Bushwick (close to Ridgewood border), 5 min walk to L - Whole Apartment",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylmqbl/1_bdr1bath_for_rent_in_bushwick_close_to/",
+"t": 1797378040,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Welcome home to a fully renovated, garden level apartment in a classic two-family townhouse in Bushwick. Listed by owner (no fees).",
+"why": ""
+},
 {
 "id": "t3_1ylmtah",
 "title": "searching for apartment in bk",
@@ -1809,28 +1823,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhquvw",
-"t": 1796934103,
-"topics": []
-},
-{
-"id": "t3_1yhrybi",
-"t": 1796934103,
-"topics": []
-},
-{
-"id": "t3_1yhs9g8",
-"t": 1796938066,
-"topics": []
-},
-{
-"id": "t3_1yhth3u",
-"t": 1796938066,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1yhtck5",
 "t": 1796938066,
@@ -6045,9 +6037,67 @@
 "id": "t3_1ylrtsh",
 "t": 1797376224,
 "topics": []
+},
+{
+"id": "t3_1ylmqbl",
+"t": 1797378040,
+"topics": []
+},
+{
+"id": "t3_1ylt57b",
+"t": 1797378040,
+"topics": []
+},
+{
+"id": "t3_1ylsz1g",
+"t": 1797378040,
+"topics": []
+},
+{
+"id": "t3_1ylth3r",
+"t": 1797378040,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ylt57b",
+"title": "How is this area? Park Slope/Gowanus",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylt57b/how_is_this_area_park_slopegowanus/",
+"t": 1797378040,
+"author": "",
+"lists": [],
+"snippet": "18th street, between 6th and 7th ave. Anything to be wary of? (highway, safety, noise, etc.) Have lived in NYC for 3 years so fairly familiar with the ...",
+"why": ""
+},
+{
+"id": "t3_1ylsz1g",
+"title": "2b/2ba Apartment in Mott Haven & 2 gyms! WHOLE APT",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylsz1g/2b2ba_apartment_in_mott_haven_2_gyms_whole_apt/",
+"t": 1797378040,
+"author": "",
+"lists": [],
+"snippet": "Flexible on move in date lease until 8/2027 Great price $3300 Same rules apply 40x They will make you use the guarantors if your credit is under ...",
+"why": ""
+},
+{
+"id": "t3_1ylth3r",
+"title": "Couple (and dogs) seeking Manhattan Sublet for jan to March",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylth3r/couple_and_dogs_seeking_manhattan_sublet_for_jan/",
+"t": 1797378040,
+"author": "",
+"lists": [],
+"snippet": "Hi all, my wife and I are in the process of relocating from LA to NYC and are looking for a short term home while we search for the right school ...",
+"why": ""
+},
 {
 "id": "t3_1ylrtsh",
 "title": "Hoboken Comedy Show!! Comedy show this Thursday, December 17th (8pm) 64 Newark ...",
@@ -13211,44 +13261,8 @@
 "lists": [],
 "snippet": "With my phone dying I can't even figure what the NJT detour might be.",
 "why": ""
-},
-{
-"id": "t3_1yjgxm6",
-"title": "JC fertility meetup tmr (ladies)",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjgxm6/jc_fertility_meetup_tmr_ladies/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "Cascading for anyone who may be interested. DM for invite! Upvote 2. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
-"why": ""
-},
-{
-"id": "t3_1yjgyrp",
-"title": "Does the path run on NYE",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjgyrp/does_the_path_run_on_nye/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "I just moved to Jersey city (journal square) from NYC. I have convinced my family who is traveling here from Florida that we can go out in NYC for ...",
-"why": ""
-},
-{
-"id": "t3_1yjfai1",
-"title": "All lights out on Hoboken walkway?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yjfai1/all_lights_out_on_hoboken_walkway/",
-"t": 1797132181,
-"author": "",
-"lists": [],
-"snippet": "All the lights around Hoboken Pt condo out as well as all the lights on the walkway bridge??",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 160
 }
