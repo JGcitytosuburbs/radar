@@ -1,5 +1,5 @@
 {
-"checked": 1797367243,
+"checked": 1797368146,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1699,62 +1699,6 @@
 ],
 "snippet": "hi! looking for a new roomie to join me in my apartment 2/1. follow me on insta @brinestor if you're interested! $1375 each ridgewood/bushwick ...",
 "why": ""
-},
-{
-"id": "t3_1yabrib",
-"title": "Looking for a 1BR in Greenpoint or Williamsburg Budget <$3,500 :)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yabrib/looking_for_a_1br_in_greenpoint_or_williamsburg/",
-"t": 1796157924,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi everyone! I'm looking for a one-bedroom apartment in Greenpoint or Williamsburg. A little about me: Just one person (no roommates) Budget: ...",
-"why": ""
-},
-{
-"id": "t3_1yabv0l",
-"title": "Seeking One Bedroom UES, Jan/Feb move-in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yabv0l/seeking_one_bedroom_ues_janfeb_movein/",
-"t": 1796157924,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi, I am looking for a one-bedroom apartment in UES. Mid Jan to Feb 1 move-in date. $4200 budget. Needs to have dishwasher Close to subway Laundry ...",
-"why": ""
-},
-{
-"id": "t3_1yaaubc",
-"title": "Looking for a 1BR with budget of $2100/mo",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yaaubc/looking_for_a_1br_with_budget_of_2100mo/",
-"t": 1796157924,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi, looking for a 1BR in the Inwood, Riverdale, or Wakefield areas with a max budget of $2100/mo. Move in date January 1st to the 5th.",
-"why": ""
-},
-{
-"id": "t3_1yaau3t",
-"title": "Seeking NYC UES Apartment Jan/Feb Move-in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yaau3t/seeking_nyc_ues_apartment_janfeb_movein/",
-"t": 1796157924,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi! I'm looking for a room in an apartment (flexible on the move-in date) preferably in Yorkville in UES with a budget of $1900. I'm 23M, I enjoy\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1844,12 +1788,12 @@
 "count": 26
 },
 {
-"key": "family",
+"key": "selling",
 "count": 8
 },
 {
-"key": "selling",
-"count": 8
+"key": "family",
+"count": 7
 },
 {
 "key": "towns",
@@ -1865,13 +1809,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhkjpm",
-"t": 1796928714,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1yhqpnn",
 "t": 1796930493,
@@ -6113,9 +6050,26 @@
 "id": "t3_1yljzt9",
 "t": 1797367202,
 "topics": []
+},
+{
+"id": "t3_1ylmpd9",
+"t": 1797368098,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ylmpd9",
+"title": "Workout buddy",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylmpd9/workout_buddy/",
+"t": 1797368098,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone - I'm a 34M living in Jersey City, and I usually work out at Crunch Fitness in FiDi, mostly late afternoon/early evening.",
+"why": ""
+},
 {
 "id": "t3_1yljolj",
 "title": "Searching for sublease (month to month)",
@@ -6837,6 +6791,30 @@
 "why": ""
 },
 {
+"id": "https://espndeportes.espn.com/espnplus/player/_/eventCalendarId/401912077",
+"title": "James Madison vs. UL Monroe 19/12/26 - Mira Juego en vivo - ESPN Deportes",
+"sub": "",
+"where": "espndeportes.espn.com",
+"url": "https://espndeportes.espn.com/espnplus/player/_/eventCalendarId/401912077",
+"t": 1797360559,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. UL Monroe ... GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8- ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/mansfield-summit-high-school-arlington-tx/gam507166fa5b?maxpreps=maxpreps&utm_campaign=team-schedule-list&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
+"title": "M'field Summit vs Burleson - Girls Varsity Soccer 02/09/2027 | Live & On Demand - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/mansfield-summit-high-school-arlington-tx/gam507166fa5b?maxpreps=maxpreps&utm_campaign=team-schedule-list&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
+"t": 1797359634,
+"author": "",
+"lists": [],
+"snippet": "Watch the M'field Summit vs Burleson - Girls Varsity Soccer 02/09/2027 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
 "id": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-players-to-watch-in-the-union-county-conference-2026-27.html",
 "title": "Girls Basketball players to watch in the Union County Conference, 2026-27 - nj.com",
 "sub": "",
@@ -6858,6 +6836,18 @@
 "author": "",
 "lists": [],
 "snippet": "SLL 2026 Winter QF Day 1: Khan vs Doil's Team and Summit vs Bull's team. Unrelated to Caedrel emoji:NPC:.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gambdbd4fbf3d",
+"title": "Madison vs Oakton - Girls Junior Varsity Lacrosse 05/07/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gambdbd4fbf3d",
+"t": 1797348077,
+"author": "",
+"lists": [],
+"snippet": "Watch the Madison vs Oakton - Girls Junior Varsity Lacrosse 05/07/2027 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -7098,6 +7088,18 @@
 "author": "",
 "lists": [],
 "snippet": "Must have normal vision OR able to wear vision-correcting glasses/contacts on the day(s) of the experiment. Must have no history of epilepsy, seizures ...",
+"why": ""
+},
+{
+"id": "https://www.ncaa.com/game/6666290",
+"title": "Chatham vs Saint Francis DIII Basketball Women Game Summary - January 13, 2027",
+"sub": "",
+"where": "ncaa.com",
+"url": "https://www.ncaa.com/game/6666290",
+"t": 1797325439,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs Saint Francis DIII Basketball Women Game Summary - January 13, 2027 | NCAA.com. DIII Women's Basketball.",
 "why": ""
 },
 {
@@ -13255,68 +13257,8 @@
 "lists": [],
 "snippet": "I'm located in Wisconsin. Financially I am going to have to represent myself. My plan is to contest whether the mortgage company holds the note\u2026",
 "why": ""
-},
-{
-"id": "t3_1yjbthz",
-"title": "Sublet Room & Privat Bathroom in 3 Bed with super nice roommates",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjbthz/sublet_room_privat_bathroom_in_3_bed_with_super/",
-"t": 1797118746,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for someone to sublet my room from late December to mid/late January. The apartment has 3 bedrooms, 2 bathrooms and a\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjc8r0",
-"title": "Fort Greene 1 Bed / 1 Bath - 5000$ per month, Jan - Dec 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjc8r0/fort_greene_1_bed_1_bath_5000_per_month_jan_dec/",
-"t": 1797118746,
-"author": "",
-"lists": [],
-"snippet": "I'm subletting my apartment at The Rocklyn, a luxury building at 20 Rockwell Place with incredible amenities and easy access to everything ...",
-"why": ""
-},
-{
-"id": "t3_1yje9d7",
-"title": "Thoughts on Carroll Gardens?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yje9d7/thoughts_on_carroll_gardens/",
-"t": 1797118746,
-"author": "",
-"lists": [],
-"snippet": "Considering moving to the neighborhood, wanted to hear other's opinions on how it is to live there. Thanks!",
-"why": ""
-},
-{
-"id": "t3_1yj8o5d",
-"title": "Cozy room in LIC + very cool backyard $1250/month all included, available early January ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yj8o5d/cozy_room_in_lic_very_cool_backyard_1250month_all/",
-"t": 1797118746,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for a roommate to take over a room in my apartment from late December / early January, since my current roommate is ...",
-"why": ""
-},
-{
-"id": "t3_1yjdsul",
-"title": "ENTIRE 2 BEDROOM APARTMENT Jan 1st - Gramercy/Manhattan/$3440",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjdsul/entire_2_bedroom_apartment_jan_1st/",
-"t": 1797118746,
-"author": "",
-"lists": [],
-"snippet": "Hi all! My roommate and I are trying to find two people for a complete lease takeover. This is a two bedroom \"wing\" apartment, meaning there is ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 161
+"checked_today": 162
 }
