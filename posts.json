@@ -1,8 +1,36 @@
 {
-"checked": 1797296996,
+"checked": 1797297902,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yl0yh0",
+"title": "Lease reassignment: Spacious 2BR/1BA Apt Steps from Central Park in Amenities Building, Jan 1",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl0yh0/lease_reassignment_spacious_2br1ba_apt_steps_from/",
+"t": 1797297863,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hello! My husband and I are looking for someone to take over our spacious 2BR/1BA apartment in South Harlem. We have a baby on the way and are ...",
+"why": ""
+},
+{
+"id": "t3_1yksgfi",
+"title": "Looking for apartment",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yksgfi/looking_for_apartment/",
+"t": 1797297863,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi all- I'm going to be looking for a lease takeover in March or April if anyone knows of anything that will be coming up.",
+"why": ""
+},
 {
 "id": "t3_1yl0goz",
 "title": "Struggling w/ Apartment Search on StreetEasy",
@@ -1751,7 +1779,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 36
+"count": 35
 },
 {
 "key": "commute",
@@ -1762,12 +1790,12 @@
 "count": 25
 },
 {
-"key": "selling",
+"key": "family",
 "count": 8
 },
 {
-"key": "family",
-"count": 7
+"key": "selling",
+"count": 8
 },
 {
 "key": "coop",
@@ -1783,58 +1811,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yh1dhj",
-"t": 1796855013,
-"topics": []
-},
-{
-"id": "t3_1yh11nv",
-"t": 1796856826,
-"topics": []
-},
-{
-"id": "t3_1yh16ez",
-"t": 1796856826,
-"topics": []
-},
-{
-"id": "t3_1yh1f7l",
-"t": 1796856826,
-"topics": []
-},
-{
-"id": "t3_1yh35u8",
-"t": 1796858623,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yh14x9",
-"t": 1796858623,
-"topics": []
-},
-{
-"id": "t3_1yh1vki",
-"t": 1796858625,
-"topics": []
-},
-{
-"id": "t3_1yh3l9q",
-"t": 1796859533,
-"topics": []
-},
-{
-"id": "t3_1ygwbfc",
-"t": 1796859533,
-"topics": []
-},
-{
-"id": "t3_1yh2jf3",
-"t": 1796859533,
-"topics": []
-},
 {
 "id": "t3_1yh3ioh",
 "t": 1796859533,
@@ -6018,9 +5994,157 @@
 "id": "https://www.maxpreps.com/nj/baseball/game/chatham-vs-morris-hills-rockaway/5-10-2027/?c=c838a80a-c42c-4fa8-9556-9f185b586286",
 "t": 1797235039,
 "topics": []
+},
+{
+"id": "t3_1ykvtye",
+"t": 1797297863,
+"topics": []
+},
+{
+"id": "t3_1ykypmv",
+"t": 1797297863,
+"topics": []
+},
+{
+"id": "t3_1yl1ruy",
+"t": 1797297863,
+"topics": []
+},
+{
+"id": "t3_1ykzff9",
+"t": 1797297863,
+"topics": []
+},
+{
+"id": "t3_1ykv6av",
+"t": 1797297863,
+"topics": []
+},
+{
+"id": "t3_1yl0yh0",
+"t": 1797297863,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yku29u",
+"t": 1797297863,
+"topics": []
+},
+{
+"id": "t3_1yksgfi",
+"t": 1797297863,
+"topics": []
+},
+{
+"id": "t3_1ykuiud",
+"t": 1797297863,
+"topics": []
+},
+{
+"id": "t3_1yktw7z",
+"t": 1797297863,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ykvtye",
+"title": "Bright, rent-stabilized penthouse studio on the LIC waterfront - no fee, available Dec 30",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykvtye/bright_rentstabilized_penthouse_studio_on_the_lic/",
+"t": 1797297863,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to take over the lease of my rent-stabilized LIC studio starting December 30, though flexible with a January move-in given ...",
+"why": ""
+},
+{
+"id": "t3_1ykypmv",
+"title": "r/NYCapartments on Reddit: [Looking For] Room / Roommates near Columbia or West Harlem",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykypmv/looking_for_room_roommates_near_columbia_or_west/",
+"t": 1797297863,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm Sami, a first-year graduate student at Columbia Engineering studying artificial intelligence. I'm looking for a room in an\u2026",
+"why": ""
+},
+{
+"id": "t3_1yl1ruy",
+"title": "UWS LEASE TAKEOVER - MID JAN MOVE DATE",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yl1ruy/uws_lease_takeover_mid_jan_move_date/",
+"t": 1797297863,
+"author": "",
+"lists": [],
+"snippet": "REPOSTING AS NEXT TENANT HAD UNEXPECTED CHANGE IN CIRCUMSTANCES AND HAS PULLED OUT. Viewings must be this week. Looking for someone to take over ...",
+"why": ""
+},
+{
+"id": "t3_1ykzff9",
+"title": "Furnished Flex Room in Morningside Heights \u2013 $2,279.5/mo \u2013 Available Now through July ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykzff9/furnished_flex_room_in_morningside_heights/",
+"t": 1797297863,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm looking for someone to take over my furnished flex room at Enclave at the Cathedral in Morningside Heights, Manhattan. Apartment\u2026",
+"why": ""
+},
+{
+"id": "t3_1ykv6av",
+"title": "1 room in a 2BR lease takeover Feb/March - Jun 2027, Bushwick, $1500/mo +utilites",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykv6av/1_room_in_a_2br_lease_takeover_febmarch_jun_2027/",
+"t": 1797297863,
+"author": "",
+"lists": [],
+"snippet": "mo + utilities in Bushwick on the border with Bed-Stuy 1 min to Chauncey J, 7 min to Bushwick-Aberdeen L 4th-floor walkup Move-in flexible\u2026",
+"why": ""
+},
+{
+"id": "t3_1yku29u",
+"title": "Private Room for Rent in Astoria/Ditmars - $1250 a month",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yku29u/private_room_for_rent_in_astoriaditmars_1250_a/",
+"t": 1797297863,
+"author": "",
+"lists": [],
+"snippet": "Cozy private bedroom available in a 4-bedroom shared apartment in the heart of Astoria! The room features a built-in sliding-door closet with a\u2026",
+"why": ""
+},
+{
+"id": "t3_1ykuiud",
+"title": "[LOOKING] 3BR/2BA Lease Takeover in Manhattan | January 1 Move-In",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykuiud/looking_3br2ba_lease_takeover_in_manhattan_7500/",
+"t": 1797297863,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! My two roommates and I are looking to take over a lease in Manhattan around January 1st. What we're looking for: 3 bedrooms,\u2026",
+"why": ""
+},
+{
+"id": "t3_1yktw7z",
+"title": "Well-Maintained 1BR / 1BA Rent-Stabilized Home \u2014 Bright, Spacious & Move-In Ready.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yktw7z/wellmaintained_1br_1ba_rentstabilized_home_bright/",
+"t": 1797297863,
+"author": "",
+"lists": [],
+"snippet": "1 bed /bath at 425 Rockaway Pkwy, # Basement, Brooklyn, NY 11212. Exclusive listing. Rent: $1200/month net effective (flat), 12-month lease with\u2026",
+"why": ""
+},
 {
 "id": "t3_1yl18t4",
 "title": "Seller hired a moving company that isn't moving their stuff, delaying closing",
@@ -13124,104 +13248,8 @@
 "lists": [],
 "snippet": "Crossing on a pedestrian crossing, the driver doesn't slow or give way. Yells abuse at me. Fuk these arseholes. It's dangerous BS and we need\u2026",
 "why": ""
-},
-{
-"id": "t3_1yipchr",
-"title": "Zuppa's vote for the Glenwood garden was always there",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yipchr/zuppas_vote_for_the_glenwood_garden_was_always/",
-"t": 1797049148,
-"author": "",
-"lists": [],
-"snippet": "from May 2025 before he was a councilman, it could've been 5M and he would have supported it. i'm not saying supporting community groups is wrong ...",
-"why": ""
-},
-{
-"id": "t3_1yiqye5",
-"title": "Same Onle Casey Jones ounce is $150 in Jersey City and $200 in Elizabeth",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yiqye5/same_onle_casey_jones_ounce_is_150_in_jersey_city/",
-"t": 1797049148,
-"author": "",
-"lists": [],
-"snippet": "Same Onle Casey Jones 28g. Hamm & Chaz in Jersey City has it for $150, Urge in Elizabeth has it for $200. Regular price at both, both in stock.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamc568a1c502",
-"title": "Montclair vs El Segundo - Boys Freshman Soccer 12/12/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gamc568a1c502",
-"t": 1797047085,
-"author": "",
-"lists": [],
-"snippet": "Watch the Montclair vs El Segundo - Boys Freshman Soccer 12/12/2026 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "t3_1yirzeg",
-"title": "Hundreds of seagulls posted up",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yirzeg/hundreds_of_seagulls_posted_up/",
-"t": 1797046444,
-"author": "",
-"lists": [],
-"snippet": "I thought of these guys when I was in San Francisco at the pier this past summer watching the sea lions. Like if cats, dogs and people have ...",
-"why": ""
-},
-{
-"id": "t3_1yis93m",
-"title": "At least 4 feral cats, who to contact for help",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yis93m/at_least_4_feral_cats_who_to_contact_for_help/",
-"t": 1797046444,
-"author": "",
-"lists": [],
-"snippet": "Staying at the Holliday inn jersey city/north Hoboken for work when I came across these cats in the back of the hotel.",
-"why": ""
-},
-{
-"id": "t3_1yisxza",
-"title": "Lost keys.. somewhere in Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yisxza/lost_keys_somewhere_in_hoboken/",
-"t": 1797046444,
-"author": "",
-"lists": [],
-"snippet": "I didn't notice until I got to my door and noticed they were no longer on me. They just have fell out of the pocket. It's a few keys and one of ...",
-"why": ""
-},
-{
-"id": "t3_1yis4ot",
-"title": "We did it! Central FL, $326k, 7.5%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yis4ot/we_did_it_central_fl_326k_75/",
-"t": 1797044642,
-"author": "",
-"lists": [],
-"snippet": "79 votes, 18 comments. Celebrating with a lil Peaky Blinders in the kitchen while we eat!",
-"why": ""
-},
-{
-"id": "t3_1yirc0r",
-"title": "How long to shop lenders?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yirc0r/how_long_to_shop_lenders/",
-"t": 1797044642,
-"author": "",
-"lists": [],
-"snippet": "So I put an offer in on a house, I currently have 2 lenders ive been working with for a couple weeks, and were in the process of going back and ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 158
+"checked_today": 168
 }
