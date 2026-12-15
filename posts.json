@@ -1,8 +1,22 @@
 {
-"checked": 1797366351,
+"checked": 1797367243,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ylmtah",
+"title": "searching for apartment in bk",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylmtah/searching_for_apartment_in_bk/",
+"t": 1797367202,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "a 6m lease for January - end of May - one bedroom or studio - Downtown Brooklyn, Prospect Heights, Park Slope, etc. - cats allowed - unfurnished\u2026",
+"why": ""
+},
 {
 "id": "t3_1yln9pk",
 "title": "Looking for Apartment/ Advice",
@@ -1827,7 +1841,7 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 26
 },
 {
 "key": "family",
@@ -1851,28 +1865,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhp5mq",
-"t": 1796928676,
-"topics": []
-},
-{
-"id": "t3_1yhkwjn",
-"t": 1796928676,
-"topics": []
-},
-{
-"id": "t3_1yhmddg",
-"t": 1796928714,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yhitj2",
-"t": 1796928714,
-"topics": []
-},
 {
 "id": "t3_1yhkjpm",
 "t": 1796928714,
@@ -6101,9 +6093,65 @@
 "id": "https://www.goerie.com/embed/video/92904879007/",
 "t": 1797309675,
 "topics": []
+},
+{
+"id": "t3_1yljolj",
+"t": 1797367202,
+"topics": []
+},
+{
+"id": "t3_1ylomjz",
+"t": 1797367202,
+"topics": []
+},
+{
+"id": "t3_1ylmtah",
+"t": 1797367202,
+"topics": []
+},
+{
+"id": "t3_1yljzt9",
+"t": 1797367202,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yljolj",
+"title": "Searching for sublease (month to month)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yljolj/searching_for_sublease_month_to_month/",
+"t": 1797367202,
+"author": "",
+"lists": [],
+"snippet": "Hello NYC! 36M currently looking for a sublet, really anywhere in NYC, and potentially NJ. I can pay up to $3k per month, but am hoping for ...",
+"why": ""
+},
+{
+"id": "t3_1ylomjz",
+"title": "NYC 2BR apartment in east village or near",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylomjz/nyc_2br_apartment_in_east_village_or_near/",
+"t": 1797367202,
+"author": "",
+"lists": [],
+"snippet": "My roommate and I are looking to rent a 2 br apartment in or near the east village. We have been searching on street easy and other rental sites ...",
+"why": ""
+},
+{
+"id": "t3_1yljzt9",
+"title": "Tipping by job title: special case",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yljzt9/tipping_by_job_title_special_case/",
+"t": 1797367202,
+"author": "",
+"lists": [],
+"snippet": "I live in a big building with a large staff, and for holiday gifts have always given the same amount to people with the same job title (for ...",
+"why": ""
+},
 {
 "id": "t3_1ylo6ec",
 "title": "COPD- Looking for new pulmonologist in JC (hudson county",
@@ -13267,44 +13315,8 @@
 "lists": [],
 "snippet": "Hi all! My roommate and I are trying to find two people for a complete lease takeover. This is a two bedroom \"wing\" apartment, meaning there is ...",
 "why": ""
-},
-{
-"id": "t3_1yj9h2j",
-"title": "1 BR 1 BA with large private balcony, $3343/mo in Brooklyn, lease take over or new lease",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yj9h2j/1_br_1_ba_with_large_private_balcony_3343mo_in/",
-"t": 1797118746,
-"author": "",
-"lists": [],
-"snippet": "https://www.leasebreak.com/short-term-rental-details/408771/3009-avenue-i?ak=00b524de682149271cb8ac06db2e5512 Beautiful 1-bedroom with a HUGE ...",
-"why": ""
-},
-{
-"id": "t3_1yjehgn",
-"title": "landlords compete with, not for, tenants",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjehgn/landlords_compete_with_not_for_tenants/",
-"t": 1797118746,
-"author": "",
-"lists": [],
-"snippet": "Imagine a self-financed builder acquired an empty lot and built housing on it. Our builder is an architectural savant and has achieved the lowest ...",
-"why": ""
-},
-{
-"id": "t3_1yj7xlp",
-"title": "[Sublet] South Harlem 2BR/1BA | Dec 30\u2013Feb 28 | Optional longer term lease",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yj7xlp/sublet_south_harlem_2br1ba_dec_30feb_28_3599month/",
-"t": 1797118746,
-"author": "",
-"lists": [],
-"snippet": "Hi! My partner and I are moving and looking for someone to sublet our entire rent-stabilized 2-bedroom, 1-bath apartment in South Harlem.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 159
+"checked_today": 161
 }
