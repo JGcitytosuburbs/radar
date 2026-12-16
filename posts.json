@@ -1,5 +1,5 @@
 {
-"checked": 1797443707,
+"checked": 1797444608,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1841,7 +1841,7 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 28
 },
 {
 "key": "towns",
@@ -1865,26 +1865,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yibq8n",
-"t": 1797006678,
-"topics": []
-},
-{
-"id": "t3_1yieao7",
-"t": 1797006685,
-"topics": []
-},
-{
-"id": "t3_1yiep0b",
-"t": 1797006685,
-"topics": []
-},
-{
-"id": "t3_1yif0ln",
-"t": 1797009409,
-"topics": []
-},
 {
 "id": "t3_1yifed7",
 "t": 1797009409,
@@ -6103,6 +6083,28 @@
 "id": "t3_1ymd7ck",
 "t": 1797443660,
 "topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7292797-westfield-vs-plainfield",
+"t": 1797435131,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/jv/12-22-2026/?c=c97ec04d-b347-4bd0-abed-172ff6b542e5",
+"t": 1797434153,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-westfield/12-20-2026/?c=9f97ffc7-814d-4dc2-b84b-1b13400cf426",
+"t": 1797418393,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gama53e414673?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-06-10aaa0j",
+"t": 1797407114,
+"topics": []
 }
 ],
 "held": [
@@ -6551,6 +6553,18 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7292797-westfield-vs-plainfield",
+"title": "Westfield vs Plainfield Boys Basketball - Dec 17, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7292797-westfield-vs-plainfield",
+"t": 1797435131,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Westfield vs Plainfield New Jersey game on Dec 17, 2026.",
+"why": ""
+},
+{
 "id": "https://knup.com/sports/cbb/predictions/james-madison-vs-georgia-state-prediction-betting-tips-12-16-2026/",
 "title": "James Madison vs Georgia State Prediction on 12/16/2026 - CBB Betting Tips & Pick | Knup",
 "sub": "",
@@ -6560,6 +6574,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Georgia State prediction, free tips & betting odds for CBB on 12/16/2026. Knup has all your CBB predictions.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/jv/12-22-2026/?c=c97ec04d-b347-4bd0-abed-172ff6b542e5",
+"title": "Morristown vs Madison | Basketball | 12/22/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/jv/12-22-2026/?c=c97ec04d-b347-4bd0-abed-172ff6b542e5",
+"t": 1797434153,
+"author": "",
+"lists": [],
+"snippet": "The Morristown JV basketball team has an away non-conference game @ Madison (NJ) on Tuesday, December 22 @ 5:30p.",
 "why": ""
 },
 {
@@ -6632,6 +6658,18 @@
 "author": "",
 "lists": [],
 "snippet": "I'm convinced the 3 officials that officiated the Lee Summit vs Blue Spring South boys game last night have never officiated a 3rd grade rec game ...",
+"why": ""
+},
+{
+"id": "https://www.philadelphiaunion.com/news/vote-now-2026-primepoint-assist-of-the-year",
+"title": "Vote Now | 2026 Primepoint Assist of the Year - Philadelphia Union",
+"sub": "",
+"where": "philadelphiaunion.com",
+"url": "https://www.philadelphiaunion.com/news/vote-now-2026-primepoint-assist-of-the-year",
+"t": 1797430232,
+"author": "",
+"lists": [],
+"snippet": "Frankie Westfield vs. Seattle Sounders FC. Westfield showcased his vision and passing range, delivering a ball over the Seattle defense that ...",
 "why": ""
 },
 {
@@ -6743,6 +6781,18 @@
 "why": ""
 },
 {
+"id": "https://wtop.com/college-sports/2026/12/college-football-bowl-glance-2/",
+"title": "College Football Bowl Glance \u2013 WTOP News",
+"sub": "",
+"where": "wtop.com",
+"url": "https://wtop.com/college-sports/2026/12/college-football-bowl-glance-2/",
+"t": 1797423922,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh, 2 p.m. (ESPN). Marshall vs. Cent. Michigan, 5:30 p.m. (ESPN). East Carolina vs. South Carolina, 2 p.m. (ESPN).",
+"why": ""
+},
+{
 "id": "t3_1ym4moe",
 "title": "Got the Keys! Liberty, MO , $220k, 0%",
 "sub": "FirstTimeHomeBuyer",
@@ -6752,6 +6802,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hey folks! I an 24, single business owner. I have done very well in business, I started at 18 and have grown it to be one of the biggest in the\u2026",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-westfield/12-20-2026/?c=9f97ffc7-814d-4dc2-b84b-1b13400cf426",
+"title": "Westfield vs Chatham | Basketball | 12/20/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-westfield/12-20-2026/?c=9f97ffc7-814d-4dc2-b84b-1b13400cf426",
+"t": 1797418393,
+"author": "",
+"lists": [],
+"snippet": "The Westfield varsity basketball team has an away non-conference game @ Chatham (NJ) on Sunday, December 20 @ 3:45p.",
 "why": ""
 },
 {
@@ -6836,6 +6898,18 @@
 "author": "",
 "lists": [],
 "snippet": "Get real-time NWSL coverage and scores as the Denver Summit take on the Orlando Pride at 7:00pm EDT on August 22, 2027.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gama53e414673?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-06-10aaa0j",
+"title": "Montclair vs Chino - Girls Junior Varsity Basketball 01/22/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gama53e414673?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-06-10aaa0j",
+"t": 1797407114,
+"author": "",
+"lists": [],
+"snippet": "Watch the Montclair vs Chino - Girls Junior Varsity Basketball 01/22/2027 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -13233,80 +13307,8 @@
 "lists": [],
 "snippet": "I don't know where else to put this lol. I enjoy the Holiday season as much as the next guy, but the hours of sirens wailing while the Santa ...",
 "why": ""
-},
-{
-"id": "t3_1yjz1a6",
-"title": "Holiday Banding Concert in Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yjz1a6/holiday_banding_concert_in_hoboken/",
-"t": 1797188613,
-"author": "",
-"lists": [],
-"snippet": "Moving to Hoboken, looking for apartments that fit my needs. 0. 23. 12 ... What are the realities of moving to Hoboken from Brooklyn? 6. 66. Is ...",
-"why": ""
-},
-{
-"id": "t3_1yjhgw7",
-"title": "Trying to fix Banging radiator - is this 2 pipe or 1 pipe?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjhgw7/trying_to_fix_banging_radiator_is_this_2_pipe_or/",
-"t": 1797187410,
-"author": "",
-"lists": [],
-"snippet": "Right side pics 1-3 Left side pics 4-5 Which way is it supposed to tilt ?",
-"why": ""
-},
-{
-"id": "t3_1yk06xp",
-"title": "Gift Ideas for In-Laws helping SUBSTANTIALLY with downpayment for first home",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk06xp/gift_ideas_for_inlaws_helping_substantially_with/",
-"t": 1797186505,
-"author": "",
-"lists": [],
-"snippet": "Hi all! My mother/father in law and my sister/brother in-laws are both helping us substantially with a down payment for a house (over 50%). Home\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjyi3x",
-"title": "Tell the Port Authority what you think of their 2027 Budget!!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjyi3x/tell_the_port_authority_what_you_think_of_their/",
-"t": 1797186501,
-"author": "",
-"lists": [],
-"snippet": "The PA's structure means they have shockingly little public accountability, but this is one of the few chances PATH riders have to make ourselves\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjxeej",
-"title": "UFOS",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yjxeej/ufos/",
-"t": 1797186499,
-"author": "",
-"lists": [],
-"snippet": "Genuinely curious if any Hoboken natives ever experienced seeing a ufo in Hoboken? I lived in Hoboken for about 24 years before I moved and I\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjx061",
-"title": "Selling Santacon Ticket",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yjx061/selling_santacon_ticket/",
-"t": 1797186499,
-"author": "",
-"lists": [],
-"snippet": "Selling 1 Hoboken SantaCon ticket for Saturday, December 19! 10am Texas Arizona check-in. Paid $42, asking $30! DM me if interested!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 179
+"checked_today": 183
 }
