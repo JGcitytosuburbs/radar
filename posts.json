@@ -1,8 +1,22 @@
 {
-"checked": 1797434414,
+"checked": 1797435326,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ym8s12",
+"title": "Looking for BK broker to help find an off market 1 br gem (Prospect South/ Flatbush/ PLG)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ym8s12/looking_for_bk_broker_to_help_find_an_off_market/",
+"t": 1797435286,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Combined income over for two people over 100k, move-in date flexible now- Jan 31st, willing to pay a broker's fee on something under 2k a month ...",
+"why": ""
+},
 {
 "id": "t3_1ym5hhu",
 "title": "Starting from scratch on a NYC move\u2014how much should I realistically budget and where ...",
@@ -1726,20 +1740,6 @@
 ],
 "snippet": "Hi! I'm looking for a studio or 1 bedroom no more than 2k maybe 2.2k. Would love lower Manhattan or Williamsburg, East Williamsburg, or Bushwick\u2026",
 "why": ""
-},
-{
-"id": "t3_1yb0b4w",
-"title": "Moving out of NYC",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yb0b4w/moving_out_of_nyc/",
-"t": 1796225616,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Cheapest way is to rent a U-Haul and drive yourself. Load it with the help of some buddies or Craigslist/Taskrabbit helpers.",
-"why": ""
 }
 ],
 "moves": [
@@ -1817,12 +1817,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
+"key": "commute",
 "count": 34
 },
 {
-"key": "commute",
-"count": 34
+"key": "afford",
+"count": 33
 },
 {
 "key": "schools",
@@ -1850,18 +1850,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yi0obo",
-"t": 1796981403,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yi0cnx",
-"t": 1796981403,
-"topics": []
-},
 {
 "id": "t3_1yheect",
 "t": 1796981414,
@@ -6095,9 +6083,43 @@
 "id": "t3_1ymabje",
 "t": 1797433464,
 "topics": []
+},
+{
+"id": "t3_1ym8s12",
+"t": 1797435286,
+"topics": []
+},
+{
+"id": "t3_1ym8564",
+"t": 1797435286,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ym8564",
+"title": "Lease takeover, $3.6k per month - Dumbo, Brooklyn",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ym8564/lease_takeover_36k_per_month_dumbo_brooklyn/",
+"t": 1797435286,
+"author": "",
+"lists": [],
+"snippet": "Open to viewings and move in ASAP. Lease takeover, ends Oct 2027 with ability to renew. Luxury studio apartment located in Dumbo.",
+"why": ""
+},
+{
+"id": "t3_1ym86a4",
+"title": "Cape Code Style with Two Young Kids?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ym86a4/cape_code_style_with_two_young_kids/",
+"t": 1797435284,
+"author": "",
+"lists": [],
+"snippet": "We just looked at a house in an amazing school district that checks many of our boxes, however, I'm very nervous about a cape code style with two\u2026",
+"why": ""
+},
 {
 "id": "t3_1ym8bs2",
 "title": "New cinema in Jersey City offers another option for moviegoers",
@@ -13273,32 +13295,8 @@
 "lists": [],
 "snippet": "I have to take this bridge from point pleasant to Brielle for my news jobs commute. I realized the bridge was up at 8:15am prime commuting time!",
 "why": ""
-},
-{
-"id": "t3_1yjv0j1",
-"title": "What's the worst moving day you've ever had in NYC?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yjv0j1/whats_the_worst_moving_day_youve_ever_had_in_nyc/",
-"t": 1797175678,
-"author": "",
-"lists": [],
-"snippet": "Couch stuck in a stairwell, truck getting a ticket, elevator dying on the 5th floor, movers not showing up, whatever. I've seen a couple of crazy\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjhfsq",
-"title": "Rooms in crown heights asap move in please text directly to 9297985956 for Fastest response",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yjhfsq/rooms_in_crown_heights_asap_move_in_please_text/",
-"t": 1797175678,
-"author": "",
-"lists": [],
-"snippet": "True Four Queen-sized Bedrooms with a full sized closets and a huge windows in each and every room. Includes Two Full bathrooms and washer dryer in ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 144
+"checked_today": 146
 }
