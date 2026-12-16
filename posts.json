@@ -1,5 +1,5 @@
 {
-"checked": 1797423398,
+"checked": 1797424303,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1831,12 +1831,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
+"key": "commute",
 "count": 35
 },
 {
-"key": "commute",
-"count": 35
+"key": "afford",
+"count": 34
 },
 {
 "key": "schools",
@@ -1864,33 +1864,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yi1sj5",
-"t": 1796981403,
-"topics": []
-},
-{
-"id": "t3_1yi3mt2",
-"t": 1796981403,
-"topics": []
-},
-{
-"id": "t3_1yi1yl6",
-"t": 1796981403,
-"topics": []
-},
-{
-"id": "t3_1yi4gam",
-"t": 1796981403,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yhtvv0",
-"t": 1796981403,
-"topics": []
-},
 {
 "id": "t3_1yi48kd",
 "t": 1796981403,
@@ -6115,9 +6088,94 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ym4s95",
+"t": 1797424262,
+"topics": []
+},
+{
+"id": "t3_1ym5dlv",
+"t": 1797424262,
+"topics": []
+},
+{
+"id": "t3_1ylu62q",
+"t": 1797424262,
+"topics": []
+},
+{
+"id": "t3_1ylz6r3",
+"t": 1797424262,
+"topics": []
+},
+{
+"id": "t3_1ylxtyn",
+"t": 1797424262,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ym4s95",
+"title": "Spacious bedroom in Bushwick available for long-term sublet 1/1 $950/month",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ym4s95/spacious_bedroom_in_bushwick_available_for/",
+"t": 1797424262,
+"author": "",
+"lists": [],
+"snippet": "Large bedroom available in a quiet, shared apartment building in Bushwick! The room is super spacious and can comfortably fit a queen-sized bed\u2026",
+"why": ""
+},
+{
+"id": "t3_1ym5dlv",
+"title": "Brooklyn Bed-Stuy/Crown Heights 1 Bed + Loft 2 Bath Apartment Lease Takeover",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ym5dlv/brooklyn_bedstuycrown_heights_1_bed_loft_2_bath/",
+"t": 1797424262,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! We're reopening applications for our Crown Heights apartment with an updated move-in date of February 7, 2027 (we'd prorate the ...",
+"why": ""
+},
+{
+"id": "t3_1ylu62q",
+"title": "Uptown Manhattan Lease Takeover $3500",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylu62q/uptown_manhattan_lease_takeover_3500/",
+"t": 1797424262,
+"author": "",
+"lists": [],
+"snippet": "located at 207th Street. 1bd 1bth. 100ft from the 1 train and 3 blocks from the A train. Brand new building with 2 floor gym, beautiful roof\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylz6r3",
+"title": "[SUBLET] 1BR Apartment in Downtown Brooklyn \u2013 Available Through January 31 \u2013 Flexible Dates",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylz6r3/sublet_1br_apartment_in_downtown_brooklyn/",
+"t": 1797424262,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm subletting my one-bedroom apartment in Downtown Brooklyn through the end of January 2027. Apartment & building amenities: Entire\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylxtyn",
+"title": "Duplex Upper East Side $3,450",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ylxtyn/duplex_upper_east_side_3450/",
+"t": 1797424262,
+"author": "",
+"lists": [],
+"snippet": "1661 York Avenue Elevator and laundry $3450.",
+"why": ""
+},
 {
 "id": "t3_1ym4moe",
 "title": "Got the Keys! Liberty, MO , $220k, 0%",
@@ -13257,68 +13315,8 @@
 "lists": [],
 "snippet": "100 votes, 31 comments. Saw this on Instagram and thought I'd make sure the r/Newjersey community new the tickets were free.",
 "why": ""
-},
-{
-"id": "t3_1yjrbqe",
-"title": "\"Ask him if he remembers paying me for sex.\"",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjrbqe/ask_him_if_he_remembers_paying_me_for_sex/",
-"t": 1797174767,
-"author": "",
-"lists": [],
-"snippet": "The wonderful ability of government to provide employment for those not able to obtain it by other means is something often unappreciated. Let me\u2026",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/madison-vs-wallkill-valley-hamburg/12-18-2026/?c=4682c4d1-f713-4dca-9cf3-ac03a7ca9278",
-"title": "Madison vs Wallkill Valley | Basketball | 12/18/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/madison-vs-wallkill-valley-hamburg/12-18-2026/?c=4682c4d1-f713-4dca-9cf3-ac03a7ca9278",
-"t": 1797174092,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has an away non-conference game @ Wallkill Valley (Hamburg, NJ) on Friday, December 18 @ 7p.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/carter-rialto-vs-summit-fontana/jv/12-18-2026/?c=9e0d883c-2887-4c3a-9529-75c16e780da6",
-"title": "Summit vs Carter | Basketball | 12/18/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/carter-rialto-vs-summit-fontana/jv/12-18-2026/?c=9e0d883c-2887-4c3a-9529-75c16e780da6",
-"t": 1797174075,
-"author": "",
-"lists": [],
-"snippet": "The Summit JV basketball team has an away non-conference game @ Carter (Rialto, CA) on Friday, December 18 @ 5:30p.",
-"why": ""
-},
-{
-"id": "t3_1yh78ve",
-"title": "Everyone saying we don't *have* to do final walkthrough?!",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yh78ve/everyone_saying_we_dont_have_to_do_final/video/",
-"t": 1797172971,
-"author": "",
-"lists": [],
-"snippet": "76 votes, 314 comments. Update: thanks everyone!! Just wanted confirmation that doing a final walkthrough was a reasonable request.",
-"why": ""
-},
-{
-"id": "t3_1yjip6r",
-"title": "Italiani in JC",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjip6r/italiani_in_jc/",
-"t": 1797172967,
-"author": "",
-"lists": [],
-"snippet": "Mi sono appena trasferito in downtown JC, mi piacerebbe incontrare altri italiani nella zona. Io ho 30 anni maschio. Se siete italiani e volete\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 140
+"checked_today": 145
 }
