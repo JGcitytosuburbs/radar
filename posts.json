@@ -1,8 +1,22 @@
 {
-"checked": 1797459938,
+"checked": 1797460493,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ymli05",
+"title": "Looking for an apartment URGENTLY",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymli05/looking_for_an_apartment_urgently/",
+"t": 1797460451,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hey!! I'm 26 (F) hoping to throw some feelers out regarding a studio or 1-bd apartment. Urgently need to leave my current living situation with\u2026",
+"why": ""
+},
 {
 "id": "t3_1ymiusa",
 "title": "Looking for an affordable cat-friendly apartment in Northern NJ",
@@ -1910,16 +1924,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yik3u9",
-"t": 1797031068,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/girls-ice-hockey-stars-of-the-week-nov-30-dec-9.html",
-"t": 1797030032,
-"topics": []
-},
 {
 "id": "t3_1yio3r9",
 "t": 1797031973,
@@ -6154,9 +6158,31 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1ymm6zg",
+"t": 1797460451,
+"topics": []
+},
+{
+"id": "t3_1ymli05",
+"t": 1797460451,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymm6zg",
+"title": "ISO a room/sublet in Chelsea or West Village \u2013 March 1st move-in",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymm6zg/iso_a_roomsublet_in_chelsea_or_west_village_march/",
+"t": 1797460451,
+"author": "",
+"lists": [],
+"snippet": "I'm moving to New York on March 1 and am ideally looking for a furnished room in an existing apartment, but I'm also open to lease takeovers. What I'm ...",
+"why": ""
+},
 {
 "id": "t3_1ymku4f",
 "title": "Should we buy for our future family or start small and upgrade later?",
@@ -13344,20 +13370,8 @@
 "lists": [],
 "snippet": "I know i didn't imagine it. did anyone else see that SS lookin' mthrfckr at the holiday market on newark\u2026 \u2026 i think he was heading into the ...",
 "why": ""
-},
-{
-"id": "https://www.fubo.tv/news/womens-college-basketball/high-point-vs-james-madison-womens-basketball-where-to-watch-december-13-2026/",
-"title": "High Point vs. James Madison Women's Basketball: Where to Watch, TV Channel and Time (Dec. 13)",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/news/womens-college-basketball/high-point-vs-james-madison-womens-basketball-where-to-watch-december-13-2026/",
-"t": 1797213831,
-"author": "",
-"lists": [],
-"snippet": "You can watch James Madison vs High Point without cable by streaming on Fubo. The game airs on ESPN+, which is included with a Fubo subscription.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 171
 }
