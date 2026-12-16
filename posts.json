@@ -1,5 +1,5 @@
 {
-"checked": 1797448223,
+"checked": 1797449218,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1844,15 +1844,15 @@
 "count": 30
 },
 {
-"key": "towns",
-"count": 7
-},
-{
 "key": "selling",
 "count": 7
 },
 {
 "key": "coop",
+"count": 6
+},
+{
+"key": "towns",
 "count": 6
 },
 {
@@ -1865,18 +1865,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yi2ms2",
-"t": 1797013915,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1yi3b3d",
-"t": 1797013915,
-"topics": []
-},
 {
 "id": "t3_1yigv9o",
 "t": 1797013917,
@@ -6108,9 +6096,79 @@
 "id": "t3_1ymexxe",
 "t": 1797448177,
 "topics": []
+},
+{
+"id": "t3_1ymgsk9",
+"t": 1797449176,
+"topics": []
+},
+{
+"id": "t3_1ymefe8",
+"t": 1797449176,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymgsk9",
+"title": "Entire 1-bed apt in Bushwick for $3,050 one block from L train",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymgsk9/entire_1bed_apt_in_bushwick_for_3050_one_block/",
+"t": 1797449176,
+"author": "",
+"lists": [],
+"snippet": "Available 12/24, end date is flexible (but 2 months minimum)** Entire furnished 1-bedroom apartment in Bushwick/Ridgewood border for $3050 ...",
+"why": ""
+},
+{
+"id": "t3_1ymefe8",
+"title": "Urgent Looking for renting a room 1st January",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymefe8/urgent_looking_for_renting_a_room_1st_january/",
+"t": 1797449176,
+"author": "",
+"lists": [],
+"snippet": "Hi my name is Geovanni, I am looking for new home. I originally from Spain I have been living in New York for 2 years. I was living before with my ...",
+"why": ""
+},
+{
+"id": "t3_1ymgacm",
+"title": "Pretty settled in now. Outside Stockholm 380k @2.6%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymgacm/pretty_settled_in_now_outside_stockholm_380k_26/",
+"t": 1797449174,
+"author": "",
+"lists": [],
+"snippet": "Got the keys recently, downstairs starting to look okay, still chaos upstairs. Me (27) my wife(28), one kid (1) and 2 cats. House is 140 m2, two\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymgbx5",
+"title": "Our apparently once-in-a-lifetime attempt to buy a house",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymgbx5/our_apparently_onceinalifetime_attempt_to_buy_a/",
+"t": 1797449174,
+"author": "",
+"lists": [],
+"snippet": "Hello! My spouse and I currently live in the house that we inherited from his grandmother. It's a lovely home but the location is terribly\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymgyh1",
+"title": "We did it!! North Carolina, 295K 6.75%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymgyh1/we_did_it_north_carolina_295k_675/",
+"t": 1797449174,
+"author": "",
+"lists": [],
+"snippet": "NC! The best state to grow a family, and for business.",
+"why": ""
+},
 {
 "id": "t3_1ymexxe",
 "title": "NYC Doable for Me?",
@@ -13250,68 +13308,8 @@
 "lists": [],
 "snippet": "Legally they can't blame the chargeback as a reason for delay since I did the chargeback after the 30 business days so they violated their contract ...",
 "why": ""
-},
-{
-"id": "t3_1yk2hkx",
-"title": "Best workout classes in JC/NYC?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yk2hkx/best_workout_classes_in_jcnyc/",
-"t": 1797193720,
-"author": "",
-"lists": [],
-"snippet": "I think I'm not motivated enough to go to the gym by myself. So classes that combine cardio and weights would be nice. (I'm thinking Orangetheory ...",
-"why": ""
-},
-{
-"id": "t3_1yk1vkd",
-"title": "PATH",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yk1vkd/path/",
-"t": 1797193720,
-"author": "",
-"lists": [],
-"snippet": "No what we need is even less enforcement for fare evasion because reducing available funds for the system will only make a bad situation even better ...",
-"why": ""
-},
-{
-"id": "t3_1yk0a2p",
-"title": "Bulletin boards around town?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yk0a2p/bulletin_boards_around_town/",
-"t": 1797193718,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'd love to put up flyers around Hoboken for my book that's coming out in April. Does anyone know of shops/areas with bulletin boards (like ...",
-"why": ""
-},
-{
-"id": "t3_1yk3r19",
-"title": "Hoboken Dog Training Tips",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yk3r19/hoboken_dog_training_tips/",
-"t": 1797193718,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! We just got a dog 2 months ago and he has become very hard to walk on a leash\u2026 whenever he sees other dogs he barks, lunges, pulls.",
-"why": ""
-},
-{
-"id": "t3_1yjyc7o",
-"title": "Rumbling - Sun AM",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yjyc7o/rumbling_sun_am/",
-"t": 1797193718,
-"author": "",
-"lists": [],
-"snippet": "Anyone hearing rumblings around 11 am this morning? Weird.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 192
+"checked_today": 194
 }
