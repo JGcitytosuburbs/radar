@@ -1,5 +1,5 @@
 {
-"checked": 1797380980,
+"checked": 1797381886,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1837,11 +1837,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yht0p2",
-"t": 1796938077,
-"topics": []
-},
 {
 "id": "t3_1yhteem",
 "t": 1796941670,
@@ -6073,9 +6068,50 @@
 "id": "t3_1yltt5z",
 "t": 1797380936,
 "topics": []
+},
+{
+"id": "t3_1yluin3",
+"t": 1797381844,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yluin3",
+"title": "Urgent Lease takeover\u2600\ufe0f Sunny Waterfront Studio in LIC | January\u2013September 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yluin3/urgent_lease_takeover_sunny_waterfront_studio_in/",
+"t": 1797381844,
+"author": "",
+"lists": [],
+"snippet": "I'm moving out of New York for work and looking for someone to take over the lease on my studio at Gotham Point. This is my fourth year in NYC, ...",
+"why": ""
+},
+{
+"id": "t3_1ylvdsb",
+"title": "We got the keys!! \u2764\ufe0f Pennsylvania, 320k, no mortgage",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ylvdsb/we_got_the_keys_pennsylvania_320k_no_mortgage/",
+"t": 1797381842,
+"author": "",
+"lists": [],
+"snippet": "180 votes, 29 comments. My birthday is tomorrow and Christmas is right around the corner, we're so blessed to have gotten this house when we did!\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylv6gx",
+"title": "I did it! Montreal, 435k, 4.22%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ylv6gx/i_did_it_montreal_435k_422/",
+"t": 1797381842,
+"author": "",
+"lists": [],
+"snippet": "Got the offer accepted Nov 24th, had to accelerate all the process to get the keys Dec 11th else I would have lost that rate.",
+"why": ""
+},
 {
 "id": "t3_1yluik5",
 "title": "Amazon Delivery - What Lobby is this?",
@@ -13239,44 +13275,8 @@
 "lists": [],
 "snippet": "Some streets are quiet and residential with beautiful brownstones, while others felt a little sketchy. Then a block or two away you'd find a park with ...",
 "why": ""
-},
-{
-"id": "t3_1yjgghy",
-"title": "Affordable Moving Pods/Shipping",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yjgghy/affordable_moving_podsshipping/",
-"t": 1797132186,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! Planning my move to Brooklyn at the end of January/beginning of February from Los Angeles. Over the 5 years I've lived here, I've\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjiuba",
-"title": "Path closed and Uber back to JC is $113 Ferry it is",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjiuba/path_closed_and_uber_back_to_jc_is_113_ferry_it_is/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "64 votes, 27 comments. FYI if you wanna beat the crowd New Jersey Transit is running extra 126 buses to Hoboken and 125 buses to Journal Square ...",
-"why": ""
-},
-{
-"id": "t3_1yjh2r0",
-"title": "$3.25.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjh2r0/325/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "123 votes, 84 comments. Entire PATH network is shutdown, by the way. They just booted us all off. Apparently they're cross-honoring at buses and ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 157
 }
