@@ -1,8 +1,23 @@
 {
-"checked": 1797458683,
+"checked": 1797459596,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ymiusa",
+"title": "Looking for an affordable cat-friendly apartment in Northern NJ",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ymiusa/looking_for_an_affordable_catfriendly_apartment/",
+"t": 1797459586,
+"author": "",
+"lists": [
+"nj",
+"rent"
+],
+"snippet": "I'm looking to relocate within Northern NJ and would love some leads on affordable apartments, particularly those rented directly by private\u2026",
+"why": ""
+},
 {
 "id": "t3_1ymivpm",
 "title": "Looking for an affordable cat-friendly apartment in Northern NJ",
@@ -1867,11 +1882,11 @@
 },
 {
 "key": "afford",
-"count": 34
+"count": 35
 },
 {
 "key": "schools",
-"count": 32
+"count": 30
 },
 {
 "key": "selling",
@@ -1895,40 +1910,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yijvcg",
-"t": 1797027656,
-"topics": []
-},
-{
-"id": "t3_1yii6ac",
-"t": 1797027656,
-"topics": []
-},
-{
-"id": "t3_1yin8fi",
-"t": 1797027662,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yimyai",
-"t": 1797027662,
-"topics": []
-},
-{
-"id": "https://www.si.com/high-school/stats/california/water-polo/games/6929175-montclair-vs-chino",
-"t": 1797019606,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yinqd9",
-"t": 1797031068,
-"topics": []
-},
 {
 "id": "t3_1yik3u9",
 "t": 1797031068,
@@ -6141,9 +6122,101 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ymkryj",
+"t": 1797459547,
+"topics": []
+},
+{
+"id": "t3_1yml2ht",
+"t": 1797459547,
+"topics": []
+},
+{
+"id": "t3_1yml1y2",
+"t": 1797459547,
+"topics": []
+},
+{
+"id": "t3_1ymlebm",
+"t": 1797459553,
+"topics": []
+},
+{
+"id": "https://www.youtube.com/watch?v=EWFbEy9yUu8",
+"t": 1797456210,
+"topics": []
+},
+{
+"id": "t3_1ymiusa",
+"t": 1797459586,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ymkevd",
+"title": "moving from canada, trying to decide what neighbourhood",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymkevd/moving_from_canada_trying_to_decide_what/",
+"t": 1797459553,
+"author": "",
+"lists": [],
+"snippet": "i'm in my 30s, he's in his 40s and we are artsy people who like to go out to film festivals, museums, galleries, readings, music shows, lounges, bars, ...",
+"why": ""
+},
+{
+"id": "t3_1ymlebm",
+"title": "Despite NYC's density, pace, and size do you eventually find a routine and it feels like ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymlebm/despite_nycs_density_pace_and_size_do_you/",
+"t": 1797459553,
+"author": "",
+"lists": [],
+"snippet": "Many places just seem too slow or too\u2026.not mixed for me after spending my whole life in NYC. It's all relative to where you are used to but we as ...",
+"why": ""
+},
+{
+"id": "t3_1ymkryj",
+"title": "Plant based eats near American Dream mall",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymkryj/plant_based_eats_near_american_dream_mall/",
+"t": 1797459547,
+"author": "",
+"lists": [],
+"snippet": "Hello, I'll be traveling near the American dream mall soon. What recommendations for plant based or vegan restaurants are there?",
+"why": ""
+},
+{
+"id": "t3_1yml2ht",
+"title": "A little magic at New Jersey's last Mongolian grill",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yml2ht/a_little_magic_at_new_jerseys_last_mongolian_grill/",
+"t": 1797459547,
+"author": "",
+"lists": [],
+"snippet": "I love the Magic Grill\u2026 it is exactly as it was, and it's still amazing. I tell everyone, if you don't like it, it's your own fault. You made it.",
+"why": ""
+},
+{
+"id": "t3_1yml1y2",
+"title": "Looking for Hyundai sales contact recommendation",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yml1y2/looking_for_hyundai_sales_contact_recommendation/",
+"t": 1797459547,
+"author": "",
+"lists": [],
+"snippet": "Hello, I am in the market for TWO certified pre-owned Hyundais and am looking for both a dealer recommendation and sales contact recommendation\u2026",
+"why": ""
+},
 {
 "id": "t3_1ymkdlk",
 "title": "Paying NYC's non-primary residence surcharge in full by Jan 4",
@@ -6502,6 +6575,18 @@
 "author": "",
 "lists": [],
 "snippet": "At Notre Dame, Brandon Hoyte blossomed into an All-American and defensive captain, while double-majoring in psychology and business management ...",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=EWFbEy9yUu8",
+"title": "Today at 7:00 PM: Maplewood vs Franklin Live Wrestling - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=EWFbEy9yUu8",
+"t": 1797456210,
+"author": "",
+"lists": [],
+"snippet": "... the passion and dedication of these amazing players. Today at 7:00 PM: Maplewood vs Franklin Live Wrestling. @vRXePjQnrR77 No likes 1 waiting. more.",
 "why": ""
 },
 {
@@ -13271,80 +13356,8 @@
 "lists": [],
 "snippet": "UPDATE (December 13): One of the three prospective roommates we (me + 26M) were originally planning to apartment hunt with has dropped out, ...",
 "why": ""
-},
-{
-"id": "t3_1yk09ln",
-"title": "r/NYCapartments on Reddit: [Lease Takeover / Sublet] 1BR Duplex in Bushwick",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yk09ln/lease_takeover_sublet_1br_duplex_in_bushwick_2900/",
-"t": 1797213213,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! My wife and I are looking for someone to take over our apartment at 15 Jefferson Street in Brooklyn, right on the Bushwick\u2026",
-"why": ""
-},
-{
-"id": "t3_1yk93uy",
-"title": "Husband and I are divided! Advice appreciated",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk93uy/husband_and_i_are_divided_advice_appreciated/",
-"t": 1797213211,
-"author": "",
-"lists": [],
-"snippet": "We both currently have student loan debts, but both are under $10K remaining, which means monthly payments are low. We also just got a new car, but ...",
-"why": ""
-},
-{
-"id": "t3_1yk8anm",
-"title": "Where are you all buying your furniture and what is your budget??",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk8anm/where_are_you_all_buying_your_furniture_and_what/",
-"t": 1797213211,
-"author": "",
-"lists": [],
-"snippet": "Almost 2 years into my home and I hate it & I think part of the reason is our furniture is a mess. What we had in our apartment didn't fit in our\u2026",
-"why": ""
-},
-{
-"id": "t3_1yk98ta",
-"title": "Temporarily leaving NYC",
-"sub": "AskNYC",
-"where": "r/AskNYC",
-"url": "https://www.reddit.com/r/AskNYC/comments/1yk98ta/temporarily_leaving_nyc/",
-"t": 1797208816,
-"author": "",
-"lists": [],
-"snippet": "I will be leaving NYC (and NY state) for approximately 6 weeks with no permanent address. After that I'll be returning for good.",
-"why": ""
-},
-{
-"id": "t3_1yk23vq",
-"title": "TMJ Specialist in Jersey City",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yk23vq/tmj_specialist_in_jersey_city/",
-"t": 1797208362,
-"author": "",
-"lists": [],
-"snippet": "Hi, does anyone have recs for a TMJ specialist (dentist, doctor, or anything else)? I just started having one sided TMJ pain about 4 months ago.",
-"why": ""
-},
-{
-"id": "t3_1yk8br3",
-"title": "I didn't want to get home today anyway",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yk8br3/i_didnt_want_to_get_home_today_anyway/",
-"t": 1797208362,
-"author": "",
-"lists": [],
-"snippet": "Joking with my friend that it was down again\u2026 What a time to check.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 170
+"checked_today": 169
 }
