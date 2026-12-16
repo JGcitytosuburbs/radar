@@ -1,8 +1,22 @@
 {
-"checked": 1797412570,
+"checked": 1797413466,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yly4af",
+"title": "Looking for a 1br/studio to move to in the next month (budget $2800-$3500)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yly4af/looking_for_a_1brstudio_to_move_to_in_the_next/",
+"t": 1797413427,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I am also open to additional deposits/upfront rent payments or any specific lease terms that make this easier, I do not have a guarantor. I'm looking ...",
+"why": ""
+},
 {
 "id": "t3_1yltman",
 "title": "Luxury 1BR/1BA with Large Private Terrace | Downtown Jersey City | Feb 1",
@@ -1819,15 +1833,15 @@
 "topics": [
 {
 "key": "commute",
-"count": 34
+"count": 35
 },
 {
 "key": "afford",
-"count": 33
+"count": 34
 },
 {
 "key": "schools",
-"count": 28
+"count": 27
 },
 {
 "key": "selling",
@@ -1851,23 +1865,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt93f2247d2e",
-"t": 1796954741,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yhwfh6",
-"t": 1796979600,
-"topics": []
-},
-{
-"id": "t3_1yi3nxi",
-"t": 1796979600,
-"topics": []
-},
 {
 "id": "t3_1yhwulk",
 "t": 1796979600,
@@ -6094,9 +6091,52 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ym1aqt",
+"t": 1797413427,
+"topics": []
+},
+{
+"id": "t3_1yly4af",
+"t": 1797413427,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ym0kcn",
+"t": 1797413427,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ym1aqt",
+"title": "Master room in 3b/2b in a high rise in Financial District",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ym1aqt/master_room_in_3b2b_in_a_high_rise_in_financial/",
+"t": 1797413427,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to move in to our 3b/2b taking over the master room from the existing person moving out. the room has an attached bathroom, ...",
+"why": ""
+},
+{
+"id": "t3_1ym0kcn",
+"title": "Luxury 1BR/1BA | Midtown West / Hells Kitchen | Jan 15",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ym0kcn/lease_takeover_4500mo_luxury_1br1ba_midtown_west/",
+"t": 1797413427,
+"author": "",
+"lists": [],
+"snippet": "Spacious, renovated 700 sq. ft. 1-br apartment available Jan 15. Floor-to-ceiling windows with natural light, an open layout, granite countertops\u2026",
+"why": ""
+},
 {
 "id": "t3_1ylrzff",
 "title": "Furnished 1BR / 1.5BA Duplex + Private Backyard in Crown Heights - For Rent by Owner (me)",
@@ -6911,6 +6951,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi all, my wife and I are in the process of relocating from LA to NYC and are looking for a short term home while we search for the right school ...",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=a5uOgq575-E",
+"title": "LIVE Madison vs Northeast | High School Basketball - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=a5uOgq575-E",
+"t": 1797378008,
+"author": "",
+"lists": [],
+"snippet": "Northeast vs Madison Madison vs Northeast - 2026 Missouri High School Basketball The Madison varsity basketball team has an away conference game ...",
 "why": ""
 },
 {
@@ -13260,44 +13312,8 @@
 "lists": [],
 "snippet": "What's the most efficient way to know if the path started back up? Is there any estimate anywhere on how long it'll take?",
 "why": ""
-},
-{
-"id": "t3_1yjl3nz",
-"title": "Nightmare",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjl3nz/nightmare/",
-"t": 1797172967,
-"author": "",
-"lists": [],
-"snippet": "I got in a $100 uber at 7:30 from 23rd street path station. I just got home. I live off grove.",
-"why": ""
-},
-{
-"id": "t3_1yjllt9",
-"title": "Garage spot open for lease in Journal Square",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjllt9/garage_spot_open_for_lease_in_journal_square/",
-"t": 1797172967,
-"author": "",
-"lists": [],
-"snippet": "I have a garage spot but don't own a car. Guy I had renting from me paid monthly and said he doesn't need it anymore.",
-"why": ""
-},
-{
-"id": "t3_1yjk9go",
-"title": "Is this normal now?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjk9go/is_this_normal_now/",
-"t": 1797172967,
-"author": "",
-"lists": [],
-"snippet": "I moved to the US with my family a few months ago for work. I'm reasonably well paid and stay in downtown Jersey City. So far, the US has been very ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 144
 }
