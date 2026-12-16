@@ -1,5 +1,5 @@
 {
-"checked": 1797432616,
+"checked": 1797433510,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1817,16 +1817,16 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "commute",
-"count": 35
-},
-{
 "key": "afford",
 "count": 34
 },
 {
+"key": "commute",
+"count": 34
+},
+{
 "key": "schools",
-"count": 29
+"count": 28
 },
 {
 "key": "selling",
@@ -1850,25 +1850,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yi48kd",
-"t": 1796981403,
-"topics": []
-},
-{
-"id": "t3_1yi0to8",
-"t": 1796981403,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yi1q9w",
-"t": 1796981403,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1yi0obo",
 "t": 1796981403,
@@ -6099,9 +6080,60 @@
 "id": "t3_1ylxtyn",
 "t": 1797424262,
 "topics": []
+},
+{
+"id": "t3_1ym8bs2",
+"t": 1797433464,
+"topics": []
+},
+{
+"id": "t3_1ymaa3e",
+"t": 1797433464,
+"topics": []
+},
+{
+"id": "t3_1ymabje",
+"t": 1797433464,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ym8bs2",
+"title": "New cinema in Jersey City offers another option for moviegoers",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ym8bs2/new_cinema_in_jersey_city_offers_another_option/",
+"t": 1797433464,
+"author": "",
+"lists": [],
+"snippet": "There is a paywall on this link...",
+"why": ""
+},
+{
+"id": "t3_1ymaa3e",
+"title": "Firetrucks around Marin and Grand?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ymaa3e/firetrucks_around_marin_and_grand/",
+"t": 1797433464,
+"author": "",
+"lists": [],
+"snippet": "Anyone know what this is about? Upvote 8. Downvote 2 Go to comments. Share. Comments Section. itgtg313. Cake icon \u2022.",
+"why": ""
+},
+{
+"id": "t3_1ymabje",
+"title": "Brake replacement suggestions in JC/nearby?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ymabje/brake_replacement_suggestions_in_jcnearby/",
+"t": 1797433464,
+"author": "",
+"lists": [],
+"snippet": "Hi all, the brake pads on my Subaru Crosstrek need to be replaced soon or I will have no method of travel for the holidays.",
+"why": ""
+},
 {
 "id": "t3_1ym4s95",
 "title": "Spacious bedroom in Bushwick available for long-term sublet 1/1 $950/month",
@@ -13265,44 +13297,8 @@
 "lists": [],
 "snippet": "Saudi Force One.",
 "why": ""
-},
-{
-"id": "t3_1yjfi7b",
-"title": "Apartment break-in in Fort Lee \u2013 something residents should be aware of",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjfi7b/apartment_breakin_in_fort_lee_something_residents/",
-"t": 1797174767,
-"author": "",
-"lists": [],
-"snippet": "What shocked me the most was being told that there aren't any security cameras in the hallways on the residential floors. I honestly had no idea until ...",
-"why": ""
-},
-{
-"id": "t3_1yjlgms",
-"title": "100-pound dog rescued from freezing water by police officer",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjlgms/100pound_dog_rescued_from_freezing_water_by/",
-"t": 1797174767,
-"author": "",
-"lists": [],
-"snippet": "Officer Charles Grainger jumped into freezing water to rescue Marty, a 100-pound Bernese Mountain Dog, after the dog had been submerged for over ...",
-"why": ""
-},
-{
-"id": "t3_1yjwc65",
-"title": "Men's Mullet Barber Rec",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjwc65/mens_mullet_barber_rec/",
-"t": 1797174767,
-"author": "",
-"lists": [],
-"snippet": "Looking for a barber or anyone that does men's mullets/shag. More of a \u201ctrendy\u201d type cut in Northern NJ, preferably around Morris County.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 144
 }
