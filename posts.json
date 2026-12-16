@@ -1,5 +1,5 @@
 {
-"checked": 1797436224,
+"checked": 1797437125,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1850,16 +1850,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yheect",
-"t": 1796981414,
-"topics": []
-},
-{
-"id": "t3_1yi1aag",
-"t": 1796984152,
-"topics": []
-},
 {
 "id": "t3_1yi3xxr",
 "t": 1796984152,
@@ -6093,9 +6083,43 @@
 "id": "t3_1ym8564",
 "t": 1797435286,
 "topics": []
+},
+{
+"id": "t3_1yltore",
+"t": 1797437080,
+"topics": []
+},
+{
+"id": "t3_1ymalp5",
+"t": 1797437080,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yltore",
+"title": "Luxury 1BR/1BA with Large Private Terrace | Downtown Jersey City | Feb 1",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yltore/lease_takeover_3750mo_luxury_1br1ba_with_large/",
+"t": 1797437080,
+"author": "",
+"lists": [],
+"snippet": "It is baffling how anyone actually manages to live in these north-facing units at the Oakman, which directly face another building. The lack of\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymalp5",
+"title": "Wait, so now we can't park during the entire street cleaning window, even after the sweeper passes?!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ymalp5/wait_so_now_we_cant_park_during_the_entire_street/",
+"t": 1797437080,
+"author": "",
+"lists": [],
+"snippet": "10 votes, 16 comments. Looks like Jersey City passed a new street cleaning ordinance on November 24. Apparently, we can no longer stop or park ...",
+"why": ""
+},
 {
 "id": "t3_1ym8564",
 "title": "Lease takeover, $3.6k per month - Dumbo, Brooklyn",
@@ -13271,32 +13295,8 @@
 "lists": [],
 "snippet": "Need some advice on tipping building staff! I moved into a new building less than 3 months ago, and it's time to tip the staff for the holidays.",
 "why": ""
-},
-{
-"id": "t3_1yjwttw",
-"title": "6 days without heat in a rent-stabilized Brooklyn apartment. Landlord barely responding and ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjwttw/6_days_without_heat_in_a_rentstabilized_brooklyn/",
-"t": 1797178385,
-"author": "",
-"lists": [],
-"snippet": "15 votes, 36 comments. I've been without heat since Tuesday evening (12/8), and it's now Sunday (12/13). For context, I live in a rent-stabilized\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjwvmh",
-"title": "Schedule for route 35 bridge?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjwvmh/schedule_for_route_35_bridge/",
-"t": 1797178375,
-"author": "",
-"lists": [],
-"snippet": "I have to take this bridge from point pleasant to Brielle for my news jobs commute. I realized the bridge was up at 8:15am prime commuting time!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 148
 }
