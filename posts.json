@@ -1,5 +1,5 @@
 {
-"checked": 1797446416,
+"checked": 1797447316,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1833,7 +1833,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 34
+"count": 33
 },
 {
 "key": "commute",
@@ -1841,7 +1841,7 @@
 },
 {
 "key": "schools",
-"count": 28
+"count": 30
 },
 {
 "key": "towns",
@@ -1861,38 +1861,10 @@
 },
 {
 "key": "taxes",
-"count": 4
+"count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1yig2ur",
-"t": 1797010310,
-"topics": []
-},
-{
-"id": "t3_1yif5b0",
-"t": 1797010315,
-"topics": [
-"taxes",
-"afford"
-]
-},
-{
-"id": "t3_1yie9h6",
-"t": 1797010317,
-"topics": []
-},
-{
-"id": "t3_1yif80d",
-"t": 1797012122,
-"topics": []
-},
-{
-"id": "t3_1yihq1i",
-"t": 1797013915,
-"topics": []
-},
 {
 "id": "t3_1yii3ko",
 "t": 1797013915,
@@ -6107,9 +6079,86 @@
 "id": "t3_1ymen90",
 "t": 1797446375,
 "topics": []
+},
+{
+"id": "t3_1ymfv4q",
+"t": 1797447265,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1ymg31a",
+"t": 1797447265,
+"topics": []
+},
+{
+"id": "t3_1ymfqp3",
+"t": 1797447265,
+"topics": []
+},
+{
+"id": "t3_1ymfzdi",
+"t": 1797447267,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/nj-girls-hockey-senior-stats-leaders-for-dec-16.html",
+"t": 1797444370,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymfzdi",
+"title": "Dental cleaning",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ymfzdi/dental_cleaning/",
+"t": 1797447267,
+"author": "",
+"lists": [],
+"snippet": "Hi my name is Antonia and I'm currently in dental hygiene school looking for all types of patients. The cleaning is $25, and the x-rays/ exam ...",
+"why": ""
+},
+{
+"id": "t3_1ymfv4q",
+"title": "Dental cleaning",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymfv4q/dental_cleaning/",
+"t": 1797447265,
+"author": "",
+"lists": [],
+"snippet": "Hi my name is Antonia and I'm currently in dental hygiene school looking for all types of patients. The cleaning is $25, and the x-rays/ exam ...",
+"why": ""
+},
+{
+"id": "t3_1ymg31a",
+"title": "What's this illness going around?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymg31a/whats_this_illness_going_around/",
+"t": 1797447265,
+"author": "",
+"lists": [],
+"snippet": "Started out Sunday with just a flat taste in my mouth and aches/pains. Monday more of the same but with sore throat and some postnasal drip\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymfqp3",
+"title": "\u201cSkip the Stuff\u201d law hurts fast food employees",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymfqp3/skip_the_stuff_law_hurts_fast_food_employees/",
+"t": 1797447265,
+"author": "",
+"lists": [],
+"snippet": "My daughter is a worker at a fast food establishment and she has come home almost every day since the law went into effect saying that she got\u2026",
+"why": ""
+},
 {
 "id": "t3_1ym852r",
 "title": "Seeking Dog-Loving Roommate FEB 1 2027 RENT STABILIZED, amazing location on UES ...",
@@ -6156,6 +6205,18 @@
 "author": "",
 "lists": [],
 "snippet": "Just moved into a 1943 home! We are smelling cigarette smoke coming and going, didn't smell at all on first viewing, inspection, or for the last\u2026",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/nj-girls-hockey-senior-stats-leaders-for-dec-16.html",
+"title": "N.J. girls hockey senior stats leaders for Dec. 16 - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/nj-girls-hockey-senior-stats-leaders-for-dec-16.html",
+"t": 1797444370,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 16, 2026, 12:52 p.m.. Girls Ice Hockey: Glen Rock/Ridgewood vs. Princeton Day, December 2, Sammy Dandy (6) of Princeton Day takes a ...",
 "why": ""
 },
 {
@@ -6924,6 +6985,18 @@
 "author": "",
 "lists": [],
 "snippet": "Where to Watch James Madison vs. Georgia State. The Dukes and Panthers will hit the court at Atlantic Union Bank Center for this matchup on Dec. 16, ...",
+"why": ""
+},
+{
+"id": "https://www.nytimes.com/athletic/football/game/denver-summit-vs-north-carolina-courage/gch8A8MmWpKocjgX/",
+"title": "Denver Summit vs North Carolina Courage Box Score - February 13, 2027 - The Athletic",
+"sub": "",
+"where": "nytimes.com",
+"url": "https://www.nytimes.com/athletic/football/game/denver-summit-vs-north-carolina-courage/gch8A8MmWpKocjgX/",
+"t": 1797409739,
+"author": "",
+"lists": [],
+"snippet": "Get real-time NWSL coverage and scores as the Denver Summit take on the North Carolina Courage at 3:00pm EST on February 13, 2027.",
 "why": ""
 },
 {
@@ -13237,80 +13310,8 @@
 "lists": [],
 "snippet": "The AI was the last nail in the coffin for me. Upvote 11. Downvote 5 Go to comments. Share. Comments Section.",
 "why": ""
-},
-{
-"id": "t3_1yk3if0",
-"title": "Sherrill on if she bumps into Hegseth what she would say: \"Resign\"",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yk3if0/sherrill_on_if_she_bumps_into_hegseth_what_she/",
-"t": 1797192814,
-"author": "",
-"lists": [],
-"snippet": "Governor Sherrill has more courage and patriotism in her little toe than Kegsbreath has in his entire testosterone supplemented body!",
-"why": ""
-},
-{
-"id": "t3_1yjhuyj",
-"title": "Best spas, breweries for gift cards?",
-"sub": "Maplewood",
-"where": "r/Maplewood",
-"url": "https://www.reddit.com/r/Maplewood/comments/1yjhuyj/best_spas_breweries_for_gift_cards/",
-"t": 1797191028,
-"author": "",
-"lists": [],
-"snippet": "Hi, I'm not in town but looking for good places to purchase gift cards for family who are in the area. I'm curious about the best spots for ...",
-"why": ""
-},
-{
-"id": "t3_1yk2267",
-"title": "Regrets",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk2267/regrets/",
-"t": 1797190116,
-"author": "",
-"lists": [],
-"snippet": "We bought a 2800 sq foot house for $680k in PA Philly burbs in August. Had the waive inspection to get it. The house next to us just sold and it was ...",
-"why": ""
-},
-{
-"id": "t3_1yk2bhy",
-"title": "Had a quick question about a seller credit on my loan estimate.. I didn't ask for any",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk2bhy/had_a_quick_question_about_a_seller_credit_on_my/",
-"t": 1797190116,
-"author": "",
-"lists": [],
-"snippet": "So I figured out that it's basically my agent fee and the transfer taxes that equals exactly the seller credits amount toward my closing cost\u2026",
-"why": ""
-},
-{
-"id": "t3_1yk224l",
-"title": "I did it! Turkey Istanbul, $69K, 2.89%.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk224l/i_did_it_turkey_istanbul_69k_289/",
-"t": 1797190116,
-"author": "",
-"lists": [],
-"snippet": "Congratulations, now please make sure the lighting temperature in both rooms matches. The warmer one is the way to go btw.",
-"why": ""
-},
-{
-"id": "t3_1yk0n5j",
-"title": "Plan to move in January",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yk0n5j/plan_to_move_in_january/",
-"t": 1797190114,
-"author": "",
-"lists": [],
-"snippet": "As title says ive been planning to move for about a year. This sub has been helpful to me so figured id ask a few questions. I plan on subletting.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 186
+"checked_today": 191
 }
