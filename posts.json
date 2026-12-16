@@ -1,5 +1,5 @@
 {
-"checked": 1797408959,
+"checked": 1797409857,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1827,7 +1827,7 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 28
 },
 {
 "key": "selling",
@@ -1851,11 +1851,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yi4ut9",
-"t": 1796974192,
-"topics": []
-},
 {
 "id": "https://www.nfhsnetwork.com/highlights/hlt93f2247d2e",
 "t": 1796954741,
@@ -6092,6 +6087,13 @@
 "id": "t3_1ylt8l4",
 "t": 1797406209,
 "topics": []
+},
+{
+"id": "https://fan.hudl.com/usa/pa/guys-mills/organization/63690/maplewoodschoo-high-school/team/34765/boys-varsity-football/video",
+"t": 1797363851,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -6864,6 +6866,18 @@
 "why": ""
 },
 {
+"id": "https://masshshockey.com/games/72980",
+"title": "Westfield vs Bourne 4-2, Feb 22, 2008 - Mass High School Hockey",
+"sub": "",
+"where": "masshshockey.com",
+"url": "https://masshshockey.com/games/72980",
+"t": 1797378376,
+"author": "",
+"lists": [],
+"snippet": "All-time series ... Westfield leads 6-2 in 8 meetings since 2002-03. ... Something wrong? A wrong score, date, time or rink: tell us and we will check it.",
+"why": ""
+},
+{
 "id": "t3_1ylt57b",
 "title": "How is this area? Park Slope/Gowanus",
 "sub": "NYCapartments",
@@ -7281,6 +7295,18 @@
 "author": "",
 "lists": [],
 "snippet": "Back. James Madison vs. Old Dominion. 1/20 6:30 PM. Key Plays. James Madison vs. Old Dominion. ESPN+ \u2022 NCAA Women's Basketball. Live. Live ...",
+"why": ""
+},
+{
+"id": "https://fan.hudl.com/usa/pa/guys-mills/organization/63690/maplewoodschoo-high-school/team/34765/boys-varsity-football/video",
+"title": "Boys Varsity Football | Maplewood High School | Video - Hudl - Fan",
+"sub": "",
+"where": "fan.hudl.com",
+"url": "https://fan.hudl.com/usa/pa/guys-mills/organization/63690/maplewoodschoo-high-school/team/34765/boys-varsity-football/video",
+"t": 1797363851,
+"author": "",
+"lists": [],
+"snippet": "Maplewood vs Mercyhurst Prep \u2022 Game Recap \u2022 Nov 14, 2026. 83 Views. Thumbnail Image. Nov 7. 1:47. Maplewood vs Cambridge Springs \u2022 Game Recap \u2022 Nov 7, ...",
 "why": ""
 },
 {
@@ -7956,6 +7982,18 @@
 "why": ""
 },
 {
+"id": "https://www.winsipedia.com/cbb/james-madison/vs/e-kentucky",
+"title": "James Madison vs Eastern Kentucky Basketball Series Record - Winsipedia",
+"sub": "",
+"where": "winsipedia.com",
+"url": "https://www.winsipedia.com/cbb/james-madison/vs/e-kentucky",
+"t": 1797356953,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Eastern Kentucky Basketball: Series Record & History \u00b7 HEAD-TO-HEAD RESULTS \u00b7 RECORD (WINNING %).",
+"why": ""
+},
+{
 "id": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-players-to-watch-in-the-union-county-conference-2026-27.html",
 "title": "Girls Basketball players to watch in the Union County Conference, 2026-27 - nj.com",
 "sub": "",
@@ -7965,6 +8003,18 @@
 "author": "",
 "lists": [],
 "snippet": "| Published: Dec. 15, 2026, 5:40 a.m.. Girls Basketball: Summit vs. Johnson, January 27, 2026 Emma Ryan (14) of Summit looks to shoot during the ...",
+"why": ""
+},
+{
+"id": "https://fan.hudl.com/usa/il/madison/organization/82526/madison--high-school/team/285518/boys-varsity-football/video",
+"title": "Varsity Football | Madison High School | Video - Hudl - Fan",
+"sub": "",
+"where": "fan.hudl.com",
+"url": "https://fan.hudl.com/usa/il/madison/organization/82526/madison--high-school/team/285518/boys-varsity-football/video",
+"t": 1797351163,
+"author": "",
+"lists": [],
+"snippet": "Highlights ; Oct 28, 2025. 2:12. Recap: Madison vs. Trenton Wesclin 2025. 429 Views ; Oct 27, 2025. 1:17. Recap: Madison vs. University City 2025. 30 ...",
 "why": ""
 },
 {
@@ -13246,56 +13296,8 @@
 "lists": [],
 "snippet": "I moved to the US with my family a few months ago for work. I'm reasonably well paid and stay in downtown Jersey City. So far, the US has been very ...",
 "why": ""
-},
-{
-"id": "t3_1yjjrzs",
-"title": "finally got on 119 bus to get back to jc",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjjrzs/finally_got_on_119_bus_to_get_back_to_jc/",
-"t": 1797172967,
-"author": "",
-"lists": [],
-"snippet": "You're a trooper! Glad you made it home safely. We waited for 2 hours trying to get to NYC but ended up scrapping our plans.",
-"why": ""
-},
-{
-"id": "t3_1yjki58",
-"title": "Why is the Orange Line Such an Absolute Mess While the Red Line Relatively Rarely Os",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjki58/feels_like_a_relevant_time_to_ask_a_question_ive/",
-"t": 1797172967,
-"author": "",
-"lists": [],
-"snippet": "Title says it. Have lived in JC a short 3 yrs but in that time I have noticed that delays are either in the entire PATH system or (much more ...",
-"why": ""
-},
-{
-"id": "t3_1yjj2vn",
-"title": "Indoor basketball in winter",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjj2vn/indoor_basketball_in_winter/",
-"t": 1797172967,
-"author": "",
-"lists": [],
-"snippet": "Is there a place nearby for indoor basketball in the winter that (even if paid) is convenient for someone with a car?",
-"why": ""
-},
-{
-"id": "t3_1yjljg7",
-"title": "To the people cutting lines for the bus today when the PATH was out",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjljg7/to_the_people_cutting_lines_for_the_bus_today/",
-"t": 1797172967,
-"author": "",
-"lists": [],
-"snippet": "We all are trying to get home. I wish the community would gang up on these people and push them to the back. I said twice that these 4 large men ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 147
 }
