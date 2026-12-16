@@ -1,5 +1,5 @@
 {
-"checked": 1797395421,
+"checked": 1797396328,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1805,7 +1805,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 37
+"count": 36
 },
 {
 "key": "commute",
@@ -1837,33 +1837,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhqph0",
-"t": 1796949807,
-"topics": []
-},
-{
-"id": "t3_1yhq9jj",
-"t": 1796954323,
-"topics": []
-},
-{
-"id": "t3_1yhxl0i",
-"t": 1796954323,
-"topics": []
-},
-{
-"id": "t3_1yhxfhf",
-"t": 1796954323,
-"topics": []
-},
-{
-"id": "t3_1yhxvvu",
-"t": 1796955224,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yhumyh",
 "t": 1796955224,
@@ -6087,9 +6060,94 @@
 "id": "t3_1ylups7",
 "t": 1797392669,
 "topics": []
+},
+{
+"id": "t3_1yly49c",
+"t": 1797396276,
+"topics": []
+},
+{
+"id": "t3_1ylxzj6",
+"t": 1797396276,
+"topics": []
+},
+{
+"id": "t3_1ylysfv",
+"t": 1797396276,
+"topics": []
+},
+{
+"id": "t3_1ylxc1v",
+"t": 1797396276,
+"topics": []
+},
+{
+"id": "t3_1ylztls",
+"t": 1797396276,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yly49c",
+"title": "Rheumatologist recommendations needed",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yly49c/rheumatologist_recommendations_needed/",
+"t": 1797396276,
+"author": "",
+"lists": [],
+"snippet": "Dr. Delguidice at Penn Medicine Princeton Rheumatology in Lawrenceville is fantastic. Very supportive, great bedside manner, knows her stuff. DM me if ...",
+"why": ""
+},
+{
+"id": "t3_1ylxzj6",
+"title": "NJ FamilyCare Application \u2013 Policy Number Field Not Clickable",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylxzj6/nj_familycare_application_policy_number_field_not/",
+"t": 1797396276,
+"author": "",
+"lists": [],
+"snippet": "I'm completing an NJ FamilyCare application. I selected \"Yes\" for currently enrolled in NJ FamilyCare. The application asks me to enter my NJ\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylysfv",
+"title": "N.J. is moving ahead with its $125M Nvidia supercomputer \u2014 even as spy scandal rocks the ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylysfv/nj_is_moving_ahead_with_its_125m_nvidia/",
+"t": 1797396276,
+"author": "",
+"lists": [],
+"snippet": "State officials say security measures are being added to the high-profile computing initiative.",
+"why": ""
+},
+{
+"id": "t3_1ylxc1v",
+"title": "Who has the Best Crumb Cake?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylxc1v/who_has_the_best_crumb_cake/",
+"t": 1797396276,
+"author": "",
+"lists": [],
+"snippet": "Admittedly, I haven't tried every one yet and still have what seem to be top contenders (Styretown, B&W, and Packanack) on my list. I'm a south Jersey ...",
+"why": ""
+},
+{
+"id": "t3_1ylztls",
+"title": "[Belleville, NJ] Landlord locked me out after ex-fianc\u00e9 suddenly terminated lease. Police ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylztls/belleville_nj_landlord_locked_me_out_after/",
+"t": 1797396276,
+"author": "",
+"lists": [],
+"snippet": "I've lived in a rental apartment in Belleville, NJ (Essex County), for over two years with my former fianc\u00e9. He is the named tenant, but I am an\u2026",
+"why": ""
+},
 {
 "id": "t3_1ylul9d",
 "title": "Feedback needed : Bay Grove Arms",
@@ -13229,68 +13287,8 @@
 "lists": [],
 "snippet": "Hello all! A friend of mine decided she'd like to get a little dressed up and go out for New Year's Eve this year. We're looking for some options\u2026",
 "why": ""
-},
-{
-"id": "t3_1yjo1f7",
-"title": "Advice for first time renters or finding roomates?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjo1f7/advice_for_first_time_renters_or_finding_roomates/",
-"t": 1797155021,
-"author": "",
-"lists": [],
-"snippet": "Moving to New Jersey soon from Wisconsin but don't know where to look for rent.. I have atleast 15k saved up and want to leave the midwest.. how ...",
-"why": ""
-},
-{
-"id": "t3_1yjlhmq",
-"title": "What was with all the NYS troopers hanging out with lights flashing near the Montvale rest area?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjlhmq/what_was_with_all_the_nys_troopers_hanging_out/",
-"t": 1797155021,
-"author": "",
-"lists": [],
-"snippet": "About 8:15ish. About eight cars, maybe more, hanging out on the northbound side. There were another two cars further up near the Park Ridge exit.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/il/basketball/girls/game/argo-summit-vs-riverside-brookfield/jv/12-19-2026/?c=8cad14b7-e214-4a63-8037-e2be2df7fcb4",
-"title": "Riverside-Brookfield vs Argo | Basketball | 12/19/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/il/basketball/girls/game/argo-summit-vs-riverside-brookfield/jv/12-19-2026/?c=8cad14b7-e214-4a63-8037-e2be2df7fcb4",
-"t": 1797153692,
-"author": "",
-"lists": [],
-"snippet": "The Riverside-Brookfield JV basketball team has an away non-conference game @ Argo (Summit, IL) on Saturday, December 19 @ 10a.",
-"why": ""
-},
-{
-"id": "https://statz.ai/college-football/games/james-madison-vs-pittsburgh-prediction-2026-12-26/projections",
-"title": "James Madison vs Pittsburgh Projections: Score & Player Stats - Statz AI",
-"sub": "",
-"where": "statz.ai",
-"url": "https://statz.ai/college-football/games/james-madison-vs-pittsburgh-prediction-2026-12-26/projections",
-"t": 1797153205,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh projections: our predicted score, win chance, spread and total beside the market's, each side's form and FBS ranks, ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt0937712186",
-"title": "Team Highlights: Varsity Boys Basketball Montclair High School vs. John F Kennedy High School",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlt0937712186",
-"t": 1797152616,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs. JFK. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 12, 2026 | 3:30 PM PST | Paterson, NJ. Explore More. Mounties Basketball Montclair ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 139
+"checked_today": 143
 }
