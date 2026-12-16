@@ -1,5 +1,5 @@
 {
-"checked": 1797384594,
+"checked": 1797385497,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1713,20 +1713,6 @@
 ],
 "snippet": "Hey everyone, I have never lived in my own and know nothing really about renting. I have about $17k saved up but I'm not currently employed, job\u2026",
 "why": ""
-},
-{
-"id": "t3_1yahh67",
-"title": "super girly cute apartment, 29 years old",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yahh67/super_girly_cute_apartment_29_years_old/",
-"t": 1796175697,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "hi! looking for a new roomie to join me in my apartment 2/1. follow me on insta @brinestor if you're interested! $1375 each ridgewood/bushwick ...",
-"why": ""
 }
 ],
 "moves": [
@@ -1805,15 +1791,15 @@
 "topics": [
 {
 "key": "afford",
-"count": 34
+"count": 35
 },
 {
 "key": "commute",
-"count": 33
+"count": 35
 },
 {
 "key": "schools",
-"count": 25
+"count": 27
 },
 {
 "key": "selling",
@@ -1821,15 +1807,15 @@
 },
 {
 "key": "towns",
-"count": 7
-},
-{
-"key": "family",
-"count": 6
+"count": 8
 },
 {
 "key": "coop",
 "count": 6
+},
+{
+"key": "family",
+"count": 5
 },
 {
 "key": "taxes",
@@ -1837,80 +1823,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhteem",
-"t": 1796941670,
-"topics": []
-},
-{
-"id": "t3_1yhtr29",
-"t": 1796941670,
-"topics": []
-},
-{
-"id": "t3_1yho8y2",
-"t": 1796941670,
-"topics": []
-},
-{
-"id": "t3_1yht6ip",
-"t": 1796941670,
-"topics": []
-},
-{
-"id": "t3_1yhp7up",
-"t": 1796941672,
-"topics": []
-},
-{
-"id": "t3_1yhsyeq",
-"t": 1796941672,
-"topics": []
-},
-{
-"id": "t3_1yhu2qw",
-"t": 1796941674,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yhotnt",
-"t": 1796941681,
-"topics": []
-},
-{
-"id": "t3_1yhri5n",
-"t": 1796941681,
-"topics": []
-},
-{
-"id": "t3_1yhuivq",
-"t": 1796941681,
-"topics": []
-},
-{
-"id": "t3_1yhtq4r",
-"t": 1796941681,
-"topics": []
-},
-{
-"id": "t3_1yh7bba",
-"t": 1796916674,
-"topics": []
-},
-{
-"id": "t3_1yhw85q",
-"t": 1796945295,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yhvj01",
-"t": 1796945295,
-"topics": []
-},
 {
 "id": "t3_1yhrewx",
 "t": 1796945295,
@@ -6073,9 +5985,259 @@
 "id": "t3_1yluin3",
 "t": 1797381844,
 "topics": []
+},
+{
+"id": "t3_1ylvu6e",
+"t": 1797385449,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ylsbj7",
+"t": 1797385451,
+"topics": []
+},
+{
+"id": "t3_1ylstt7",
+"t": 1797385451,
+"topics": []
+},
+{
+"id": "t3_1ylvpns",
+"t": 1797385451,
+"topics": []
+},
+{
+"id": "t3_1ylubci",
+"t": 1797385451,
+"topics": []
+},
+{
+"id": "t3_1ylt4mp",
+"t": 1797385451,
+"topics": []
+},
+{
+"id": "t3_1ylwx9d",
+"t": 1797385451,
+"topics": []
+},
+{
+"id": "t3_1ylwu3m",
+"t": 1797385451,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yls1sk",
+"t": 1797385451,
+"topics": [
+"towns",
+"afford"
+]
+},
+{
+"id": "t3_1ylvtjs",
+"t": 1797385451,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ylw13l",
+"t": 1797385451,
+"topics": []
+},
+{
+"id": "t3_1yluh4q",
+"t": 1797385451,
+"topics": []
+},
+{
+"id": "t3_1yluji2",
+"t": 1797385451,
+"topics": [
+"schools",
+"family"
+]
+},
+{
+"id": "t3_1ylqkee",
+"t": 1797385451,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ylsbj7",
+"title": "Lost Black Shoe",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylsbj7/lost_black_shoe/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "I lost a shoe that fell out of my stroller on Friday night. It was a slingback low heel, black w sequin. It was dropped somewhere on Grand Street ...",
+"why": ""
+},
+{
+"id": "t3_1ylstt7",
+"title": "Any mobile desktop repair companies?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylstt7/any_mobile_desktop_repair_companies/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "On a related note, are there any JC businesses that people would recommend for fixing desktop computers as well?",
+"why": ""
+},
+{
+"id": "t3_1ylvpns",
+"title": "Weekly JC Dine-In/Dine-Out thread",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylvpns/weekly_jc_dineindineout_thread/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "Hey JC, shout out in the comments any and all dining-related experiences, delivery/pickup, indoor/outdoor etc. that you've had in JC within the ...",
+"why": ""
+},
+{
+"id": "t3_1ylubci",
+"title": "Question about new parking cameras",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylubci/question_about_new_parking_cameras/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "If someone double parks with flashers on Christopher Columbus, will the new parking cameras give them a ticket?",
+"why": ""
+},
+{
+"id": "t3_1ylt4mp",
+"title": "Crafty hours, making lanterns, linocut stamps and more.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylt4mp/crafty_hours_making_lanterns_linocut_stamps_and/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "Gather around a table, make something beautiful and enjoy the simple pleasure of creating together. Check out the space: www.underthetreeworks.com ...",
+"why": ""
+},
+{
+"id": "t3_1ylwx9d",
+"title": "Anyone in 413 summit ave apartment?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylwx9d/anyone_in_413_summit_ave_apartment/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns.",
+"why": ""
+},
+{
+"id": "t3_1ylwu3m",
+"title": "Craig Guy & a Mobster's Daughter as Principal @ Bayonne HCST",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylwu3m/craig_guy_a_mobsters_daughter_as_principal/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "In her latest Hudson County Cookbook video, Melissa Mathews (former Bayonne BA) alleges potential political patronage in the Hudson County Schools ...",
+"why": ""
+},
+{
+"id": "t3_1yls1sk",
+"title": "Anyone have part time (2 days/ week) daycare recommendation for 6 month old? Max ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yls1sk/anyone_have_part_time_2_days_week_daycare/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "what neighborhood? hudson sprouts will be in this budget for part time infant care but they're in mcginley square so you may want a different ...",
+"why": ""
+},
+{
+"id": "t3_1ylvtjs",
+"title": "PATH Train Fares Are Increasing Again in January 2027",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylvtjs/path_train_fares_are_increasing_again_in_january/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "22 votes, 13 comments. NewsPATH fares will increase on January 3rd, 2027, as part of the Port Authority's 2026-2035 Capital Plan.",
+"why": ""
+},
+{
+"id": "t3_1ylw13l",
+"title": "Wegmans & ShopRite Recall 11 Different Breads After Metal Fragments Discovered In Loaves",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylw13l/wegmans_shoprite_recall_11_different_breads_after/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "Nature's Own and Dave's Killer Bread products are being recalled after aluminum fragments were found in select loaves sold at Wegmans and ...",
+"why": ""
+},
+{
+"id": "t3_1yluh4q",
+"title": "Riddle me this: why are there always dozens of car lined up outside Cordero at dismissal ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yluh4q/riddle_me_this_why_are_there_always_dozens_of_car/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "10 votes, 10 comments. Erie is always clogged with double parked cars starting at least by 2:30 or earlier. The furthest you could possibly be is ...",
+"why": ""
+},
+{
+"id": "t3_1yluji2",
+"title": "r/jerseycity on Reddit: For families with young kids that live in JC and do not want to move to ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yluji2/for_families_with_young_kids_that_live_in_jc_and/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "For families with young kids that live in JC and do not want to move to the surbs, which schools do you suggest for elementary? Open to private\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylqkee",
+"title": "Does anyone want free succulent plants? (echeverias)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ylqkee/does_anyone_want_free_succulent_plants_echeverias/",
+"t": 1797385451,
+"author": "",
+"lists": [],
+"snippet": "They are too big and I do not want them anymore, but don't want to just throw them away. They are pretty happy and large echeverias, does anyone ...",
+"why": ""
+},
+{
+"id": "t3_1ylvu6e",
+"title": "PATH Train Fares Are Increasing Again in January 2027",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ylvu6e/path_train_fares_are_increasing_again_in_january/",
+"t": 1797385449,
+"author": "",
+"lists": [],
+"snippet": "NewsPATH fares will increase on January 3rd, 2027, as part of the Port Authority's 2026-2035 Capital Plan. Single-ride fares will increase by\u2026",
+"why": ""
+},
 {
 "id": "t3_1yluin3",
 "title": "Urgent Lease takeover\u2600\ufe0f Sunny Waterfront Studio in LIC | January\u2013September 2027",
@@ -13107,176 +13269,8 @@
 "lists": [],
 "snippet": "Mark Kelly for President . Born and raised in the Garden State He's got everything needed now and two years from now . Intelligence, integrity, a\u2026",
 "why": ""
-},
-{
-"id": "https://wiathlete.com/basketball/games/5fb54091-974e-44c0-8bf1-04bb1874f503",
-"title": "Milwaukee Madison at Milwaukee South 53-80 \u2014 Boys Basketball Result - WI Athlete",
-"sub": "",
-"where": "wiathlete.com",
-"url": "https://wiathlete.com/basketball/games/5fb54091-974e-44c0-8bf1-04bb1874f503",
-"t": 1797134063,
-"author": "",
-"lists": [],
-"snippet": "Milwaukee Madison vs Milwaukee South Wisconsin high school boys basketball, Dec 12, 2026 \u2014 final 53-80. Result, match detail and both team pages.",
-"why": ""
-},
-{
-"id": "t3_1yji71t",
-"title": "26M Looking for room near Madison Square Park (Flatiron / NoMad / Gramercy / Kips Bay)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yji71t/26m_looking_for_room_near_madison_square_park/",
-"t": 1797132190,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm a 26-year-old guy moving to NYC and looking for a room within walking distance of Madison Square Park starting January 1, 2027\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjh61v",
-"title": "Will soon be homeless by the end of the week",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjh61v/will_soon_be_homeless_by_the_end_of_the_week/",
-"t": 1797132190,
-"author": "",
-"lists": [],
-"snippet": "14 votes, 21 comments. Hello! I'm a 19 year old transplant who just moved to NYC in nov to get away from my emotionally abusive family.",
-"why": ""
-},
-{
-"id": "t3_1yjgg6v",
-"title": "Brooklyn Room Sublet | January\u2013April 2027 | $1,100/month",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjgg6v/brooklyn_room_sublet_januaryapril_2027_1100month/",
-"t": 1797132190,
-"author": "",
-"lists": [],
-"snippet": "249K subscribers in the NYCapartments community. All things NYC (and surrounding areas) Housing and Real Estate Related!",
-"why": ""
-},
-{
-"id": "t3_1yjf5ma",
-"title": "Ocean Hill/Bedstuy room available 1/1/27; $1250/mo",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjf5ma/ocean_hillbedstuy_room_available_1127_1250mo/",
-"t": 1797132190,
-"author": "",
-"lists": [],
-"snippet": "Hello! I am looking for someone to take over my lease on Jan 1st and re-sign on February 1st. It is a 2br/1ba railroad apartment. My roommate is\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjgzap",
-"title": "Staten Island Apartment Hunting: Am I asking for too much or Just looking in the wrong places???",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjgzap/staten_island_apartment_hunting_am_i_asking_for/",
-"t": 1797132190,
-"author": "",
-"lists": [],
-"snippet": "Is it possible to find a reasonably priced 1-bedroom apartment in Staten Island that isn't a basement apartment in someone's home?",
-"why": ""
-},
-{
-"id": "t3_1yjgn74",
-"title": "Looking for Roommate Feb/March 1 Move-In, Brooklyn Off the L Train",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjgn74/looking_for_roommate_febmarch_1_movein_brooklyn/",
-"t": 1797132190,
-"author": "",
-"lists": [],
-"snippet": "Hey all, Im looking for a roommate who wants to apartment hunt for a Feb 1 or March 1 move in date. Im looking for someone to find a 2bd and ...",
-"why": ""
-},
-{
-"id": "t3_1yjbl20",
-"title": "Crown Heights Lease Takeover | 1 Bedroom with in unit W/D | Jan 1st through November | $3775/mo",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjbl20/crown_heights_lease_takeover_1_bedroom_with_in/",
-"t": 1797132190,
-"author": "",
-"lists": [],
-"snippet": "Lease takeover for January-November 54 Crown Street, Crown Heights, Brooklyn $3775/mo Includes utilities except electricity (usage based) and ...",
-"why": ""
-},
-{
-"id": "t3_1yjdhfc",
-"title": "r/NYCapartments on Reddit: [Room for Rent] Private Furnished Room in Manhattan",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjdhfc/room_for_rent_private_furnished_room_in_manhattan/",
-"t": 1797132190,
-"author": "",
-"lists": [],
-"snippet": "[HOT DEAL] Furnished Private Room in Manhattan \u2013 Near Columbia University \u2013 $1740/month Looking for an affordable furnished room in Manhattan? We\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjikdj",
-"title": "Wife loves this 1967 brick house, but I'm worried about these cracks. Red flag, or am I overthinking it?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjikdj/wife_loves_this_1967_brick_house_but_im_worried/",
-"t": 1797132188,
-"author": "",
-"lists": [],
-"snippet": "We're looking at buying a 1967 brick split-level in central Arkansas. It's part crawl space and part slab. My wife loves the place.",
-"why": ""
-},
-{
-"id": "t3_1yjilsc",
-"title": "Out of state buyer",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjilsc/out_of_state_buyer/",
-"t": 1797132188,
-"author": "",
-"lists": [],
-"snippet": "Would you make an offer and if you don't like the property, use the inspection to get out of contract and eat the cost? Would you fly in on weekends ...",
-"why": ""
-},
-{
-"id": "t3_1yjgltd",
-"title": "We made it! Barcelona, Spain 175k, 2.35%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjgltd/we_made_it_barcelona_spain_175k_235/",
-"t": 1797132188,
-"author": "",
-"lists": [],
-"snippet": "We finally made it, for 175k, at a 2,35% interest rate, in Terrassa (near Barcelona).",
-"why": ""
-},
-{
-"id": "t3_1yjh3ep",
-"title": "Need advice for 23yr old",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjh3ep/need_advice_for_23yr_old/",
-"t": 1797132188,
-"author": "",
-"lists": [],
-"snippet": "I have about 8k in savings and 145k -165k invested depending on the day. Would it be better to buy a house for 200k that is in ok condition or a ...",
-"why": ""
-},
-{
-"id": "t3_1yjhleo",
-"title": "What's it like living in Hamilton Heights?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yjhleo/whats_it_like_living_in_hamilton_heights/",
-"t": 1797132186,
-"author": "",
-"lists": [],
-"snippet": "Some streets are quiet and residential with beautiful brownstones, while others felt a little sketchy. Then a block or two away you'd find a park with ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 161
 }
