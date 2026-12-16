@@ -1,8 +1,22 @@
 {
-"checked": 1797380083,
+"checked": 1797380980,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yltt5z",
+"title": "moving to NYC, apartment + neighborhood advice",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yltt5z/moving_to_nyc_apartment_neighborhood_advice/",
+"t": 1797380936,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "hi everyone! so I'm moving to NYC mid-January / early February ish, all the way from California. I've been to the city before and really loved ...",
+"why": ""
+},
 {
 "id": "t3_1ylmqbl",
 "title": "1 bdr/1bath for rent in Bushwick (close to Ridgewood border), 5 min walk to L - Whole Apartment",
@@ -1823,11 +1837,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhpegv",
-"t": 1796938077,
-"topics": []
-},
 {
 "id": "t3_1yht0p2",
 "t": 1796938077,
@@ -6059,6 +6068,11 @@
 "id": "t3_1ylu0e8",
 "t": 1797380032,
 "topics": []
+},
+{
+"id": "t3_1yltt5z",
+"t": 1797380936,
+"topics": []
 }
 ],
 "held": [
@@ -6120,6 +6134,18 @@
 "author": "",
 "lists": [],
 "snippet": "My auto light for some reason don't trigger when it rains, but I'm aware of this and make sure to manually turn my lights on.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/game07f9ec390",
+"title": "Morris Knolls High School vs. Chatham High School - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/game07f9ec390",
+"t": 1797379319,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs Morris Knolls - Girls Junior Varsity Basketball 12/15/2026 | Watch Live & On Demand. Morris Knolls High School vs. Chatham High School.",
 "why": ""
 },
 {
@@ -6192,6 +6218,18 @@
 "author": "",
 "lists": [],
 "snippet": "Looking to have a uniden r8w and a viofo dash cam professionally installed in 2 of my cars in central new jersey.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/westfield-high-school-chantilly-va/flag%20football/video/on-demand",
+"title": "Flag Football On Demand Games - Westfield High School - Chantilly, VA - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/westfield-high-school-chantilly-va/flag%20football/video/on-demand",
+"t": 1797376109,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Westfield. Oct 27, 2026 | 4:00 PM PDT. Chantilly, VA \u00b7 Varsity ... Westfield vs. South Lakes. Oct 21, 2026 | 4:20 PM PDT. Falls Church ...",
 "why": ""
 },
 {
@@ -7344,6 +7382,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hey everyone! If you're planning to move into any TF Cornerstone (TFC) apartment in NYC, I'm offering to split the current $2000 resident ...",
+"why": ""
+},
+{
+"id": "https://www.flocollege.com/video/15798077",
+"title": "66 lbs Round Of 16 - Lucas Krause, Fair Lawn vs Tristan Morgan, Springfield - FloCollege",
+"sub": "",
+"where": "flocollege.com",
+"url": "https://www.flocollege.com/video/15798077",
+"t": 1797333367,
+"author": "",
+"lists": [],
+"snippet": "Round 2 - Tristan Morgan, Lee`s Summit vs Ben. 11:00. 157 lbs Champ. Round 2 - Tristan Morgan, Lee`s Summit vs Ben Gallagher, Waukee Northwest. 157 ...",
 "why": ""
 },
 {
@@ -13225,44 +13275,8 @@
 "lists": [],
 "snippet": "123 votes, 84 comments. Entire PATH network is shutdown, by the way. They just booted us all off. Apparently they're cross-honoring at buses and ...",
 "why": ""
-},
-{
-"id": "t3_1yjhau3",
-"title": "lol and yall swear jc beats the city",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjhau3/lol_and_yall_swear_jc_beats_the_city/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "NYC has great transit access and cultural variety. JC has affordability and is low-key, by comparison. The individual has to ask themself, what they ...",
-"why": ""
-},
-{
-"id": "t3_1yjh3kz",
-"title": "Everton Jersey City",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjh3kz/everton_jersey_city/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "Anyone currently living in the Everton that can share feedback on how it's been since the opening? The pros, the cons, the general vibe living ...",
-"why": ""
-},
-{
-"id": "t3_1yjevon",
-"title": "r/jerseycity on Reddit: Downtown JC across from PATH $3300/Month: Private Master ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjevon/downtown_jc_across_from_path_3300month_private/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "Is this looking for a roommate? Private Master Bedroom had me confused, 1Br apartment?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 162
+"checked_today": 156
 }
