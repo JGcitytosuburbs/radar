@@ -1,8 +1,23 @@
 {
-"checked": 1797440998,
+"checked": 1797441900,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ymcg8f",
+"title": "Moving from London to NYC - 30s",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymcg8f/moving_from_london_to_nyc_30s/",
+"t": 1797441856,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "Hi all my husband and I (30 and 31) are really keen on the idea of moving our lives to NYC. My husband was born and raised in NJ, left to attend\u2026",
+"why": "Leaving the city"
+},
 {
 "id": "t3_1ym8s12",
 "title": "Looking for BK broker to help find an off market 1 br gem (Prospect South/ Flatbush/ PLG)",
@@ -1817,11 +1832,11 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "commute",
-"count": 34
+"key": "afford",
+"count": 33
 },
 {
-"key": "afford",
+"key": "commute",
 "count": 33
 },
 {
@@ -1830,7 +1845,7 @@
 },
 {
 "key": "towns",
-"count": 8
+"count": 7
 },
 {
 "key": "selling",
@@ -1850,19 +1865,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yi3osg",
-"t": 1796988629,
-"topics": [
-"commute",
-"towns"
-]
-},
-{
-"id": "t3_1yhpyg5",
-"t": 1796988629,
-"topics": []
-},
 {
 "id": "t3_1yi326k",
 "t": 1796988629,
@@ -6091,9 +6093,55 @@
 "id": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=3e0da61e-1fc1-4565-88af-3b7045eee7b4",
 "t": 1797427083,
 "topics": []
+},
+{
+"id": "t3_1ymcg8f",
+"t": 1797441856,
+"topics": []
+},
+{
+"id": "t3_1ymc3bv",
+"t": 1797441856,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymdpib",
+"title": "What to negotiate?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymdpib/what_to_negotiate/",
+"t": 1797441858,
+"author": "",
+"lists": [],
+"snippet": "Under contract on a four-sided brick home built in 1997 for $699k (list price) + $12.5k in closing costs. Due diligence ends Friday.",
+"why": ""
+},
+{
+"id": "t3_1ymcvhk",
+"title": "I did it!!! Budapest, 201k \u20ac, 2.89%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymcvhk/i_did_it_budapest_201k_289/",
+"t": 1797441858,
+"author": "",
+"lists": [],
+"snippet": "106 votes, 10 comments. Gratul\u00e1lok. Lehet tudni melyik ker\u00fclet?",
+"why": ""
+},
+{
+"id": "t3_1ymc3bv",
+"title": "Is subleting as a couple a good idea?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymc3bv/is_subleting_as_a_couple_a_good_idea/",
+"t": 1797441856,
+"author": "",
+"lists": [],
+"snippet": "I am working towards my goal of moving to NYC and I am doing my research on subletting while finding a place to live. The catch is I am married ...",
+"why": ""
+},
 {
 "id": "t3_1ymc8e5",
 "title": "Newport Mall and it's lack of variety in the food court.",
@@ -13257,44 +13305,8 @@
 "lists": [],
 "snippet": "So much talk right now everywhere about how the buyers are in control since it's such a bad market, high prices, high rates, lowest purchase ...",
 "why": ""
-},
-{
-"id": "t3_1yju6sq",
-"title": "Achat maison 26 ans",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yju6sq/achat_maison_26_ans/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "Nous avons encore quelques dettes \u00e0 rembourser avant de nous sentir r\u00e9ellement pr\u00eats \u00e0 faire le grand saut. Rationnellement, je sais que nous avons ...",
-"why": ""
-},
-{
-"id": "t3_1yjvf85",
-"title": "Buying a starter home isn't a good decision",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjvf85/buying_a_starter_home_isnt_a_good_decision/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "69 votes, 124 comments. Buying a starter home was probably the worst decision I've made. Everyone was saying as long as you get into the property\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjy6ek",
-"title": "We did it! Germany 310.000\u20ac 4,69%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjy6ek/we_did_it_germany_310000_469/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "1974 Blockhouse, 84 m2 + 70 m2 finished basement (makeover needed). 950 m2 parcel.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 154
+"checked_today": 156
 }
