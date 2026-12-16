@@ -1,5 +1,5 @@
 {
-"checked": 1797441900,
+"checked": 1797442803,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1833,7 +1833,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 33
+"count": 34
 },
 {
 "key": "commute",
@@ -1841,7 +1841,7 @@
 },
 {
 "key": "schools",
-"count": 28
+"count": 27
 },
 {
 "key": "towns",
@@ -1865,23 +1865,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yi326k",
-"t": 1796988629,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/nj-hockeys-conference-by-conference-stars-of-the-week-for-dec-11.html",
-"t": 1796988469,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yi556q",
-"t": 1796992236,
-"topics": []
-},
 {
 "id": "t3_1yi905h",
 "t": 1796992247,
@@ -6103,9 +6086,62 @@
 "id": "t3_1ymc3bv",
 "t": 1797441856,
 "topics": []
+},
+{
+"id": "t3_1ymc1iu",
+"t": 1797442764,
+"topics": []
+},
+{
+"id": "t3_1ymcy40",
+"t": 1797442764,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ymavyb",
+"t": 1797442764,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymc1iu",
+"title": "Spacious Unfurnished Room Available Jan 1 in Harlem",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymc1iu/spacious_unfurnished_room_available_jan_1_in/",
+"t": 1797442764,
+"author": "",
+"lists": [],
+"snippet": "month Female Only | Utilities Included Available January 1 or Mid-December A spacious, beautiful bedroom with plenty of storage in a\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymcy40",
+"title": "Heya! Looking for a room (sublet cos im a student) around jamaica, queens",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymcy40/heya_looking_for_a_room_sublet_cos_im_a_student/",
+"t": 1797442764,
+"author": "",
+"lists": [],
+"snippet": "I'm open to all and my budget is $1000, utilities incl. Hope to hear from you guys :) [I'm trying Facebook, roomies, snag, let me know if there's\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymavyb",
+"title": "[Sublet / Lease Takeover] 1BR Apartment in Downtown Brooklyn \u2013 Available Through January 31",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymavyb/sublet_lease_takeover_1br_apartment_in_downtown/",
+"t": 1797442764,
+"author": "",
+"lists": [],
+"snippet": "12 votes, 11 comments. Hi everyone! I'm subletting my one-bedroom apartment in Downtown Brooklyn through end of January. It's honestly the most\u2026",
+"why": ""
+},
 {
 "id": "t3_1ymdpib",
 "title": "What to negotiate?",
@@ -13269,44 +13305,8 @@
 "lists": [],
 "snippet": "My apt will be available during the holidays. Located at the North-East corner of the top floor of an elevator building. Although it's already a\u2026",
 "why": ""
-},
-{
-"id": "t3_1yjxwbf",
-"title": "Looking for Lease takeover Feb 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjxwbf/looking_for_lease_takeover_feb_2027/",
-"t": 1797181100,
-"author": "",
-"lists": [],
-"snippet": "If anyone has a lease they need to break, I'm looking for a February 2027 move in lease takeover. 1 or 2 bed full apartment, budget $5k.",
-"why": ""
-},
-{
-"id": "t3_1yjwqj0",
-"title": "We did it! SE Florida, 340k, 6.5%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjwqj0/we_did_it_se_florida_340k_65/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "86 votes, 11 comments. Reposted with edited title. Husband and I just bought our first home on a single income. Moved from a 1 bedroom apartment ...",
-"why": ""
-},
-{
-"id": "t3_1yjuv2m",
-"title": "Can't help but feel like my offer was way to generous in this market right now......",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjuv2m/cant_help_but_feel_like_my_offer_was_way_to/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "So much talk right now everywhere about how the buyers are in control since it's such a bad market, high prices, high rates, lowest purchase ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 159
 }
