@@ -1,5 +1,5 @@
 {
-"checked": 1797389106,
+"checked": 1797390009,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1823,16 +1823,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhv4ov",
-"t": 1796945306,
-"topics": []
-},
-{
-"id": "https://fan.hudl.com/usa/oh/west-lafayette/organization/17930/ridgewood-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjE5ZDE5YWJiNzhhYzg4MzJkZmEwNmM%3D&ot=TEAM&oi=361414",
-"t": 1796889627,
-"topics": []
-},
 {
 "id": "t3_1yhprd7",
 "t": 1796948909,
@@ -6071,6 +6061,16 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1ylqlyr",
+"t": 1797367328,
+"topics": []
+},
+{
+"id": "t3_1yl2k2n",
+"t": 1797294087,
+"topics": []
 }
 ],
 "held": [
@@ -6732,6 +6732,18 @@
 "author": "",
 "lists": [],
 "snippet": "MI) today @ 7p. Madison vs Blissfield High School Boys Basketball Madison ... Madison vs Blissfield Boys Basketball - Live Michigan High School.",
+"why": ""
+},
+{
+"id": "t3_1ylqlyr",
+"title": "NYC realtors\u2026as for joining a team? How am i reaching out? Just email? I was told by the ...",
+"sub": "realtors",
+"where": "r/realtors",
+"url": "https://www.reddit.com/r/realtors/comments/1ylqlyr/nyc_realtorsas_for_joining_a_team_how_am_i/",
+"t": 1797367328,
+"author": "",
+"lists": [],
+"snippet": "I went through literally two- three interviews. One of the biggest in NYC..attached my resume ect. So i was vetted before being told to reach out ...",
 "why": ""
 },
 {
@@ -8784,6 +8796,18 @@
 "author": "",
 "lists": [],
 "snippet": "294 votes, 19 comments. Warmest November on record. By a lot I'm super psyched that the runaway climate change and AI apocalypse are happening at ...",
+"why": ""
+},
+{
+"id": "t3_1yl2k2n",
+"title": "If you had to pick one firm to work for..Corcoran Or Serhant? NYC",
+"sub": "realtors",
+"where": "r/realtors",
+"url": "https://www.reddit.com/r/realtors/comments/1yl2k2n/if_you_had_to_pick_one_firm_to_work_forcorcoran/",
+"t": 1797294087,
+"author": "",
+"lists": [],
+"snippet": "If you had to pick one firm to work for..Corcoran Or Serhant? NYC. Discussion. Upvote 1. Downvote 0 Go to comments",
 "why": ""
 },
 {
@@ -13249,32 +13273,8 @@
 "lists": [],
 "snippet": "Is it normal for my agent to not want to show me properties until I get numbers from his lender? I already have multiple pre-approvals, ...",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/game/christian-academy-new-albany-vs-madison/12-28-2026/?c=a6724b20-5554-497b-8599-2635321773d5",
-"title": "Madison vs Christian Academy | Basketball | 12/28/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/in/basketball/game/christian-academy-new-albany-vs-madison/12-28-2026/?c=a6724b20-5554-497b-8599-2635321773d5",
-"t": 1797141402,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has an away non-conference game @ Christian Academy (New Albany, IN) on Monday, December 28 @ 11:50a.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gam97f76346cf",
-"title": "Madison vs Westminster - Girls Varsity Basketball 12/17/2026 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gam97f76346cf",
-"t": 1797136699,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Westminster - Girls Varsity Basketball 12/17/2026 | Watch Live & On Demand. Westminster Christian School vs. Madison High School. Dec 17 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 158
+"checked_today": 159
 }
