@@ -1,8 +1,22 @@
 {
-"checked": 1797385497,
+"checked": 1797386399,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ylvwmx",
+"title": "how much to save before moving out",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ylvwmx/how_much_to_save_before_moving_out/",
+"t": 1797386388,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hi I'm 20 almost 21 F I have one year to save up and move to New Jersey especially to get near to nyc and still be able to afforded luxury ...",
+"why": ""
+},
 {
 "id": "t3_1yltt5z",
 "title": "moving to NYC, apartment + neighborhood advice",
@@ -1791,7 +1805,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 35
+"count": 36
 },
 {
 "key": "commute",
@@ -1815,7 +1829,7 @@
 },
 {
 "key": "family",
-"count": 5
+"count": 6
 },
 {
 "key": "taxes",
@@ -1823,26 +1837,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhrewx",
-"t": 1796945295,
-"topics": []
-},
-{
-"id": "t3_1yhvi6z",
-"t": 1796945295,
-"topics": []
-},
-{
-"id": "t3_1yhsxm2",
-"t": 1796945299,
-"topics": []
-},
-{
-"id": "t3_1yhuek4",
-"t": 1796945306,
-"topics": []
-},
 {
 "id": "t3_1yhv4ov",
 "t": 1796945306,
@@ -6067,9 +6061,69 @@
 "id": "t3_1ylqkee",
 "t": 1797385451,
 "topics": []
+},
+{
+"id": "t3_1yll6cj",
+"t": 1797386348,
+"topics": []
+},
+{
+"id": "t3_1ylvezq",
+"t": 1797386348,
+"topics": []
+},
+{
+"id": "t3_1ylnm6o",
+"t": 1797386388,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ylvwmx",
+"t": 1797386388,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ylnm6o",
+"title": "Rutgers Psychology Clinic Accepting Community Clients \u2013 Sliding-Scale Fees",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ylnm6o/rutgers_psychology_clinic_accepting_community/",
+"t": 1797386388,
+"author": "",
+"lists": [],
+"snippet": "We also have several specialized clinics, including Anxiety/PTSD/OCD, Children and Families Healing After Trauma, Dialectical Behavior Therapy (DBT), ...",
+"why": ""
+},
+{
+"id": "t3_1yll6cj",
+"title": "Missed connection",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yll6cj/missed_connection/",
+"t": 1797386348,
+"author": "",
+"lists": [],
+"snippet": "This is a long shot but I am looking for the Springfield (Union County) EMT who was at the Millburn Wendy's on Morris Avenue about 11:15 this\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylvezq",
+"title": "Scotti's Record Shop -- t-shirts???",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylvezq/scottis_record_shop_tshirts/",
+"t": 1797386348,
+"author": "",
+"lists": [],
+"snippet": "I found a Rickel's T-shirt for my dad for Christmas so now I'm determined to get 80's/90's-era NJ shirts for my whole family.",
+"why": ""
+},
 {
 "id": "t3_1ylsbj7",
 "title": "Lost Black Shoe",
@@ -13233,44 +13287,8 @@
 "lists": [],
 "snippet": "26 votes, 34 comments. It started with a sore throat, cough, losing voice, yellow thick mucous... much of it has died down but my sore throat ...",
 "why": ""
-},
-{
-"id": "t3_1yjk2bd",
-"title": "Massive police response on 206 in Peapack NJ. Avoid the area.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjk2bd/massive_police_response_on_206_in_peapack_nj/",
-"t": 1797135353,
-"author": "",
-"lists": [],
-"snippet": "On 206, in Peapack NJ, just moments ago, were 20+ local cop cars surrounding a crashed car. Guns were being drawn as we got into the intersection, we ...",
-"why": ""
-},
-{
-"id": "t3_1yjj2ci",
-"title": "Can anyone confirm Verizon Fios outage in Central Jersey?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjj2ci/can_anyone_confirm_verizon_fios_outage_in_central/",
-"t": 1797135353,
-"author": "",
-"lists": [],
-"snippet": "i do not know if there is a bigger outage, but i am in north jersey and have been having intermittent connection issues with fios the past few ...",
-"why": ""
-},
-{
-"id": "t3_1yjklog",
-"title": "Our next President could be someone from NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjklog/our_next_president_could_be_someone_from_nj/",
-"t": 1797135353,
-"author": "",
-"lists": [],
-"snippet": "Mark Kelly for President . Born and raised in the Garden State He's got everything needed now and two years from now . Intelligence, integrity, a\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 161
+"checked_today": 165
 }
