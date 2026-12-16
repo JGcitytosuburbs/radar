@@ -1,5 +1,5 @@
 {
-"checked": 1797461401,
+"checked": 1797462299,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1924,11 +1924,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yio3r9",
-"t": 1797031973,
-"topics": []
-},
 {
 "id": "t3_1yioc32",
 "t": 1797031973,
@@ -6168,9 +6163,26 @@
 "id": "t3_1ymli05",
 "t": 1797460451,
 "topics": []
+},
+{
+"id": "t3_1ymm6lk",
+"t": 1797462252,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymm6lk",
+"title": "Any bakeries that sell sourdough starter same-day?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ymm6lk/any_bakeries_that_sell_sourdough_starter_sameday/",
+"t": 1797462252,
+"author": "",
+"lists": [],
+"snippet": "I bake sourdough and sadly fear I have killed my starter. I need starter desperately (really tonight, but could make tomorrow morning work). I've\u2026",
+"why": ""
+},
 {
 "id": "t3_1ymm6zg",
 "title": "ISO a room/sublet in Chelsea or West Village \u2013 March 1st move-in",
@@ -13358,20 +13370,8 @@
 "lists": [],
 "snippet": "Hamilton park, Harsimus Cove- there are dog runs, and close to both Grove and Newport path stations. The Van Vorst park area is also great for dogs ...",
 "why": ""
-},
-{
-"id": "t3_1yk3h51",
-"title": "big 'ol iron cross on dude's jacket downtown",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yk3h51/big_ol_iron_cross_on_dudes_jacket_downtown/",
-"t": 1797215785,
-"author": "",
-"lists": [],
-"snippet": "I know i didn't imagine it. did anyone else see that SS lookin' mthrfckr at the holiday market on newark\u2026 \u2026 i think he was heading into the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 170
 }
