@@ -1,5 +1,5 @@
 {
-"checked": 1797398131,
+"checked": 1797399031,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1837,11 +1837,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhumyh",
-"t": 1796955224,
-"topics": []
-},
 {
 "id": "t3_1yhgf71",
 "t": 1796956137,
@@ -6085,9 +6080,62 @@
 "id": "t3_1ylztls",
 "t": 1797396276,
 "topics": []
+},
+{
+"id": "t3_1ym023l",
+"t": 1797398983,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ylw386",
+"title": "A good gift for a real estate agent?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1ylw386/a_good_gift_for_a_real_estate_agent/",
+"t": 1797398993,
+"author": "",
+"lists": [],
+"snippet": "Car vaccuum, mini leaf blower. Nice leather pad folio and pen. Trunk organizer stocked. From a fellow female Realtor.",
+"why": ""
+},
+{
+"id": "t3_1ym03q7",
+"title": "Repair requests advice needed :)",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ym03q7/repair_requests_advice_needed/",
+"t": 1797398989,
+"author": "",
+"lists": [],
+"snippet": "We're currently under contract on a new construction house and recently had our inspection completed. Overall, it went pretty well, ...",
+"why": ""
+},
+{
+"id": "t3_1ym06a6",
+"title": "I did it! Madison WI 'burbs, $294k, 6.875%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ym06a6/i_did_it_madison_wi_burbs_294k_6875/",
+"t": 1797398989,
+"author": "",
+"lists": [],
+"snippet": "40% down, putting my inheritance to good use.",
+"why": ""
+},
+{
+"id": "t3_1ym023l",
+"title": "Taxi quality?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ym023l/taxi_quality/",
+"t": 1797398983,
+"author": "",
+"lists": [],
+"snippet": "Am I naive to now only be learning that yellow taxis are complete crap? I wanted to ride with yellow taxis to support their business (I'd rather\u2026",
+"why": ""
+},
 {
 "id": "t3_1yly49c",
 "title": "Rheumatologist recommendations needed",
@@ -13239,56 +13287,8 @@
 "lists": [],
 "snippet": "For anyone looking to move into a new apartment \u2014 DM me if you want a $1000 rent credit for moving in, plus the full honest run-down of living at\u2026",
 "why": ""
-},
-{
-"id": "t3_1yjn3ka",
-"title": "Do we actually believe housing costs could ever go down?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjn3ka/do_we_actually_believe_housing_costs_could_ever/",
-"t": 1797155031,
-"author": "",
-"lists": [],
-"snippet": "Everyone says nyc is a bubble that's about to pop (they've been saying that for decades now lol). But now with Mandami and his plan to ...",
-"why": ""
-},
-{
-"id": "t3_1yjfwy3",
-"title": "East Village 1 bed / 1 bath - $3,500/month",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjfwy3/east_village_1_bed_1_bath_3500month/",
-"t": 1797155031,
-"author": "",
-"lists": [],
-"snippet": "This is for an entire 1 bedroom apartment, nothing will be shared. Open to long term or short term lease, DM with info about yourself. Thanks!",
-"why": ""
-},
-{
-"id": "t3_1yjk25s",
-"title": "Rent-Stabilized East Harlem Border/Upper East Side Studio Lease Takeover | In-Unit W/D",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjk25s/rentstabilized_east_harlem_borderupper_east_side/",
-"t": 1797155031,
-"author": "",
-"lists": [],
-"snippet": "Looking for someone to take over my lease for a studio apartment in Manhattan! Great location, convenient transportation, and a rare find at this\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjmnyh",
-"title": "Looking for apt/roommate for March 2027 | $1,500 budget",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjmnyh/looking_for_aptroommate_for_march_2027_1500_budget/",
-"t": 1797155031,
-"author": "",
-"lists": [],
-"snippet": "Hi hello! I wanted to reach out and see if anyone has a apartment opening up in March, or would be interested in joining me in an apartment ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 143
+"checked_today": 135
 }
