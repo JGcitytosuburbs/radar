@@ -1,5 +1,5 @@
 {
-"checked": 1797463208,
+"checked": 1797464109,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1916,7 +1916,7 @@
 },
 {
 "key": "coop",
-"count": 4
+"count": 5
 },
 {
 "key": "taxes",
@@ -1924,16 +1924,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yinoav",
-"t": 1797031984,
-"topics": []
-},
-{
-"id": "t3_1yikini",
-"t": 1797031984,
-"topics": []
-},
 {
 "id": "t3_1yifeny",
 "t": 1797036512,
@@ -6168,9 +6158,45 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/nj-girls-hockey-sophomore-stats-leaders-for-dec-16.html",
 "t": 1797451965,
 "topics": []
+},
+{
+"id": "t3_1ymmci7",
+"t": 1797464070,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1ymjadj",
+"t": 1797464070,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymmci7",
+"title": "Home inspection required for buying a co-op?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymmci7/home_inspection_required_for_buying_a_coop/",
+"t": 1797464070,
+"author": "",
+"lists": [],
+"snippet": "We are looking into buying our first apartment and trying to decide if hiring an inspector is necessary/recommended for moving into a co-op\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymjadj",
+"title": "NYC Room Sublet March 1st",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymjadj/nyc_room_sublet_march_1st/",
+"t": 1797464070,
+"author": "",
+"lists": [],
+"snippet": "I currently live in Woodlawn, Yonkers but for the last 6 months of my visa I want to experience living in NYC. I move out of Woodlawn on March ...",
+"why": ""
+},
 {
 "id": "t3_1ymluk1",
 "title": "In need of a great elbow surgeon",
@@ -13346,32 +13372,8 @@
 "lists": [],
 "snippet": "Hi everyone! I am looking for a room near the F train in Midtown Manhattan. Budget: up to $1800 per month Girls only household A friendly, ...",
 "why": ""
-},
-{
-"id": "t3_1yk9qnz",
-"title": "Possible eviction in Queens despite having the full rent available \u2013 desperately need advice",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yk9qnz/possible_eviction_in_queens_despite_having_the/",
-"t": 1797215791,
-"author": "",
-"lists": [],
-"snippet": "My wife and I are facing possible eviction. I entered into a payment stipulation in July and have paid $27100 since then. Unfortunately, my final\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykabk5",
-"title": "When to put 20% down?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykabk5/when_to_put_20_down/",
-"t": 1797215789,
-"author": "",
-"lists": [],
-"snippet": "For my region, we're looking at a $400k house which is $2750 (using current rates) incl taxes, ins, HOA, and 20%. If we dropped it to 10%, it's $3150 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 171
+"checked_today": 173
 }
