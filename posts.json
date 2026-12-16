@@ -1,5 +1,5 @@
 {
-"checked": 1797439176,
+"checked": 1797440998,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1850,31 +1850,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yi79cr",
-"t": 1796985019,
-"topics": []
-},
-{
-"id": "t3_1yi2ckm",
-"t": 1796985030,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/skyland-conference-hockey-stars-of-the-week-nov-30-dec-9.html",
-"t": 1796986823,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/12-17-2026/?c=b1260aac-953f-493a-baac-09bc94a060d1",
-"t": 1796970940,
-"topics": []
-},
-{
-"id": "t3_1yi85l5",
-"t": 1796988623,
-"topics": []
-},
 {
 "id": "t3_1yi3osg",
 "t": 1796988629,
@@ -6091,9 +6066,46 @@
 "id": "t3_1ymcjpe",
 "t": 1797439134,
 "topics": []
+},
+{
+"id": "t3_1ymc8e5",
+"t": 1797440953,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/50-nj-girls-swimmers-to-watch-for-the-2026-27-season.html",
+"t": 1797436865,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/12-22-2026/?c=dbb5cde8-848d-436d-b148-849e04ea5b57",
+"t": 1797434150,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=08417261-cf57-449b-9be7-0d23b47c9a8d",
+"t": 1797427083,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=3e0da61e-1fc1-4565-88af-3b7045eee7b4",
+"t": 1797427083,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymc8e5",
+"title": "Newport Mall and it's lack of variety in the food court.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ymc8e5/newport_mall_and_its_lack_of_variety_in_the_food/",
+"t": 1797440953,
+"author": "",
+"lists": [],
+"snippet": "In recent years, most of the food court are just asian food spots with the same orange chicken and broccoli, I really miss Charlie's, the Taco ...",
+"why": ""
+},
 {
 "id": "t3_1ymcjpe",
 "title": "Rent-Stabilized Apartment but I'm Being Overcharged",
@@ -6155,6 +6167,30 @@
 "why": ""
 },
 {
+"id": "https://www.nj.com/highschoolsports/2026/12/50-nj-girls-swimmers-to-watch-for-the-2026-27-season.html",
+"title": "50 N.J. girls swimmers to watch for the 2026-27 season",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/50-nj-girls-swimmers-to-watch-for-the-2026-27-season.html",
+"t": 1797436865,
+"author": "",
+"lists": [],
+"snippet": "Swimming: Chatham vs Morristown, Jan 6, 2026. Mariah Quad of Morristown gets set to compete in the 200 yard medley relay against Chatham in the ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/missouri/basketball/games/7295466-rockwood-summit-vs-marquette",
+"title": "Rockwood Summit vs Marquette Boys Basketball - Dec 17, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/missouri/basketball/games/7295466-rockwood-summit-vs-marquette",
+"t": 1797435502,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Rockwood Summit vs Marquette Missouri game on Dec 17, 2026.",
+"why": ""
+},
+{
 "id": "t3_1ym8564",
 "title": "Lease takeover, $3.6k per month - Dumbo, Brooklyn",
 "sub": "NYCapartments",
@@ -6176,6 +6212,30 @@
 "author": "",
 "lists": [],
 "snippet": "We just looked at a house in an amazing school district that checks many of our boxes, however, I'm very nervous about a cape code style with two\u2026",
+"why": ""
+},
+{
+"id": "https://knup.com/sports/cbb/predictions/james-madison-vs-georgia-state-prediction-betting-tips-12-16-2026/",
+"title": "James Madison vs Georgia State Prediction on 12/16/2026 - CBB Betting Tips & Pick | Knup",
+"sub": "",
+"where": "knup.com",
+"url": "https://knup.com/sports/cbb/predictions/james-madison-vs-georgia-state-prediction-betting-tips-12-16-2026/",
+"t": 1797434505,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Georgia State prediction, free tips & betting odds for CBB on 12/16/2026. Knup has all your CBB predictions.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/12-22-2026/?c=dbb5cde8-848d-436d-b148-849e04ea5b57",
+"title": "Morristown vs Madison | Basketball | 12/22/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/12-22-2026/?c=dbb5cde8-848d-436d-b148-849e04ea5b57",
+"t": 1797434150,
+"author": "",
+"lists": [],
+"snippet": "The Morristown varsity basketball team has an away non-conference game @ Madison (NJ) on Tuesday, December 22 @ 4p.",
 "why": ""
 },
 {
@@ -6215,6 +6275,18 @@
 "why": ""
 },
 {
+"id": "https://www.ncaa.com/game/6649453",
+"title": "James Madison vs Coastal Carolina Basketball Women Game Summary - January 13, 2027",
+"sub": "",
+"where": "ncaa.com",
+"url": "https://www.ncaa.com/game/6649453",
+"t": 1797431607,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Coastal Carolina Basketball Women Game Summary - January 13, 2027 | NCAA.com. DI Women's Basketball.",
+"why": ""
+},
+{
 "id": "https://x.com/vicwilli/status/2133112845328073185",
 "title": "\"I'm convinced the 3 officials that officiated the Lee Summit vs Blue Spring South boys game ...",
 "sub": "",
@@ -6236,6 +6308,42 @@
 "author": "",
 "lists": [],
 "snippet": "The Panthers are 7.5-point underdogs in the game. The matchup has an over/under of 148.5. James Madison vs. Georgia State Odds. James Madison ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=08417261-cf57-449b-9be7-0d23b47c9a8d",
+"title": "Montclair vs Global Studies | Basketball | 12/21/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=08417261-cf57-449b-9be7-0d23b47c9a8d",
+"t": 1797427083,
+"author": "",
+"lists": [],
+"snippet": "The Montclair varsity basketball team has an away non-conference game @ Global Studies (Newark, NJ) on Monday, December 21 @ 7p.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=3e0da61e-1fc1-4565-88af-3b7045eee7b4",
+"title": "Montclair vs Global Studies | Basketball | 12/21/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=3e0da61e-1fc1-4565-88af-3b7045eee7b4",
+"t": 1797427083,
+"author": "",
+"lists": [],
+"snippet": "The Montclair varsity basketball team has an away non-conference game @ Global Studies (Newark, NJ) on Monday, December 21 @ 4p.",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/news/ncaam/georgia-state-vs-james-madison-where-to-watch-december-16-2026/",
+"title": "Georgia State vs. James Madison: Where to Watch, TV Channel and Time (Dec. 16) - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/news/ncaam/georgia-state-vs-james-madison-where-to-watch-december-16-2026/",
+"t": 1797425106,
+"author": "",
+"lists": [],
+"snippet": "You can watch James Madison vs Georgia State without cable by streaming on Fubo. The game airs on ESPN+, which is included with a Fubo subscription.",
 "why": ""
 },
 {
@@ -13185,116 +13293,8 @@
 "lists": [],
 "snippet": "1974 Blockhouse, 84 m2 + 70 m2 finished basement (makeover needed). 950 m2 parcel.",
 "why": ""
-},
-{
-"id": "t3_1yjqz7n",
-"title": "20 years old making $80k a year, hopefully plan to buy in 1.5-2 years. Is it a smart move or not?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjqz7n/20_years_old_making_80k_a_year_hopefully_plan_to/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "Title kind of says it all, but I am currently 20 years old and make $37.54 an hour at a union cement plant job. (Equals out to well over $80k with ...",
-"why": ""
-},
-{
-"id": "t3_1yjvjos",
-"title": "We did it! Novi Sad, 113k 4.8",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjvjos/we_did_it_novi_sad_113k_48/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "And why you say we and hold keys with both hands. Man this is creepy.",
-"why": ""
-},
-{
-"id": "t3_1yjxio1",
-"title": "Savings Advice: HYSA or Invest?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjxio1/savings_advice_hysa_or_invest/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "I need money! I have 160k saved, no debt, a credit score of 824, and I'm saving 1750 per month. I made as many cuts as I can, and I'm living a ...",
-"why": ""
-},
-{
-"id": "t3_1yjwt54",
-"title": "I did it! Dublin, \u20ac440k, 3.6%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjwt54/i_did_it_dublin_440k_36/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "157 votes, 21 comments. Never want to speak to a solicitor, broker or estate agent again.",
-"why": ""
-},
-{
-"id": "t3_1yjuyw0",
-"title": "Got the keys! Halifax NS $440k @4.2%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjuyw0/got_the_keys_halifax_ns_440k_42/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "180 votes, 17 comments. 105 year old beauty on the Peninsula. Major updates and renovations finally completed and we are in.",
-"why": ""
-},
-{
-"id": "t3_1yjw27d",
-"title": "Not really sure what to title this",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjw27d/not_really_sure_what_to_title_this/",
-"t": 1797179293,
-"author": "",
-"lists": [],
-"snippet": "I dont so much need advice, as im just looking to speak into the void I guess lol. My wife and I are buying our first house (we found one a ...",
-"why": ""
-},
-{
-"id": "t3_1yjwpij",
-"title": "Light rail",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjwpij/light_rail/",
-"t": 1797179289,
-"author": "",
-"lists": [],
-"snippet": "To add insult to injury for this horrific transit weekend, the light rail has been suspended since about 9 am.",
-"why": ""
-},
-{
-"id": "t3_1yjwm43",
-"title": "Coffee / Tea Items For Sale!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjwm43/coffee_tea_items_for_sale/",
-"t": 1797179289,
-"author": "",
-"lists": [],
-"snippet": "Barely used (I mean it when I say it) OXO Gooseneck Kettle and Maestri scale fir sale. I recently bought these items which work great, ...",
-"why": ""
-},
-{
-"id": "t3_1yju6ca",
-"title": "Lost Dog",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yju6ca/lost_dog/",
-"t": 1797179287,
-"author": "",
-"lists": [],
-"snippet": "UPDATE: Dog Found Posting for a friend who lives in 1025 Maxwell\u2026..\u201dlost dog. Freddie, who is a shih tsu ran away somewhere on the waterfront. If\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 150
+"checked_today": 154
 }
