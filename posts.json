@@ -1,5 +1,5 @@
 {
-"checked": 1797399031,
+"checked": 1797399934,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1837,11 +1837,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhgf71",
-"t": 1796956137,
-"topics": []
-},
 {
 "id": "t3_1yhxpyg",
 "t": 1796956137,
@@ -6085,9 +6080,26 @@
 "id": "t3_1ym023l",
 "t": 1797398983,
 "topics": []
+},
+{
+"id": "t3_1ym132f",
+"t": 1797399884,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ym132f",
+"title": "Looking to do a 1 night trip for 5 around $150 in January, any recommendations?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ym132f/looking_to_do_a_1_night_trip_for_5_around_150_in/",
+"t": 1797399884,
+"author": "",
+"lists": [],
+"snippet": "We enjoyed Peddler's Village, nobodies really a big drinker or gambler so Atlantic City isn't an option unfortunately, despite how much it pains me to ...",
+"why": ""
+},
 {
 "id": "t3_1ylw386",
 "title": "A good gift for a real estate agent?",
@@ -13275,20 +13287,8 @@
 "lists": [],
 "snippet": "True Top Floor Living in DT Private Master Bedroom + WIC with a Large Balcony with quick, easy 10 min access to NYC/JC/NWK! (ONE PRICE - ALL\u2026",
 "why": ""
-},
-{
-"id": "t3_1yjjju5",
-"title": "$1,000 rent credit referral for The Rocklyn (20 Rockwell Pl)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjjju5/1000_rent_credit_referral_for_the_rocklyn_20/",
-"t": 1797155031,
-"author": "",
-"lists": [],
-"snippet": "For anyone looking to move into a new apartment \u2014 DM me if you want a $1000 rent credit for moving in, plus the full honest run-down of living at\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 136
 }
