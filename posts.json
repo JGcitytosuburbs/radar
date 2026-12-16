@@ -1,5 +1,5 @@
 {
-"checked": 1797438024,
+"checked": 1797439176,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1829,12 +1829,12 @@
 "count": 28
 },
 {
-"key": "selling",
+"key": "towns",
 "count": 8
 },
 {
-"key": "towns",
-"count": 8
+"key": "selling",
+"count": 7
 },
 {
 "key": "coop",
@@ -1850,13 +1850,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yi6h6t",
-"t": 1796985019,
-"topics": [
-"selling"
-]
-},
 {
 "id": "t3_1yi79cr",
 "t": 1796985019,
@@ -6093,9 +6086,38 @@
 "id": "t3_1ymc9pt",
 "t": 1797437975,
 "topics": []
+},
+{
+"id": "t3_1ymcjpe",
+"t": 1797439134,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymcjpe",
+"title": "Rent-Stabilized Apartment but I'm Being Overcharged",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymcjpe/rentstabilized_apartment_but_im_being_overcharged/",
+"t": 1797439134,
+"author": "",
+"lists": [],
+"snippet": "Hello! First time posting on Reddit. THE INFO: I have the rental history for my unit and it was listed as RS until 2009, then \"REG NOT FOUND\" ...",
+"why": ""
+},
+{
+"id": "t3_1ymbyeb",
+"title": "First house dream house, 367k 4,64%, Qu\u00e9bec",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymbyeb/first_house_dream_house_367k_464_qu%C3%A9bec/",
+"t": 1797439132,
+"author": "",
+"lists": [],
+"snippet": "103 votes, 17 comments. My gf and I were incredibly lucky and had 40k stacked away for a down payment. We jumped on a sale that was too good to ...",
+"why": ""
+},
 {
 "id": "t3_1ymc9pt",
 "title": "Hoboken Mayor and Council Remove Key Protected Bike Lane, Putting Double-Parking Over Safety",
@@ -13271,32 +13293,8 @@
 "lists": [],
 "snippet": "UPDATE: Dog Found Posting for a friend who lives in 1025 Maxwell\u2026..\u201dlost dog. Freddie, who is a shih tsu ran away somewhere on the waterfront. If\u2026",
 "why": ""
-},
-{
-"id": "t3_1yjw5so",
-"title": "Does anyone have contact information for 1100 Adams",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yjw5so/does_anyone_have_contact_information_for_1100/",
-"t": 1797179287,
-"author": "",
-"lists": [],
-"snippet": "I had an important package delivered there by mistake and unfortunately the company it's from no longer has what I purchased in stock to replace ...",
-"why": ""
-},
-{
-"id": "https://www.threads.com/@allysonmagda/post/Dg5NiYGkZ_V/as-wed-guess-a-predominantly-pale-lineup-but-a-madison-vs-gg-moment-would-be/",
-"title": "as to be expected, a predominantly pale lineup but a madison vs gg moment would be one ...",
-"sub": "",
-"where": "threads.com",
-"url": "https://www.threads.com/@allysonmagda/post/Dg5NiYGkZ_V/as-wed-guess-a-predominantly-pale-lineup-but-a-madison-vs-gg-moment-would-be/",
-"t": 1797179092,
-"author": "",
-"lists": [],
-"snippet": "as to be expected, a predominantly pale lineup but a madison vs gg moment would be one for the books \u2014 Allyson (@allysonmagda). 5 Replies.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 150
 }
