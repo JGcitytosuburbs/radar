@@ -1,8 +1,22 @@
 {
-"checked": 1797390912,
+"checked": 1797391815,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ylz3ke",
+"title": "Looking for Advice on How to Affordably Move Out of My Parents Place as a Native New Yorker?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ylz3ke/looking_for_advice_on_how_to_affordably_move_out/",
+"t": 1797391769,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Where are the best places to find an affordable apartment in NYC for someone like me? Are there any resources or anything I should know about before ...",
+"why": ""
+},
 {
 "id": "t3_1ylvwmx",
 "title": "how much to save before moving out",
@@ -1791,7 +1805,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 36
+"count": 37
 },
 {
 "key": "commute",
@@ -1823,11 +1837,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhprd7",
-"t": 1796948909,
-"topics": []
-},
 {
 "id": "t3_1yhv2xu",
 "t": 1796948909,
@@ -6071,9 +6080,52 @@
 "id": "t3_1yl2k2n",
 "t": 1797294087,
 "topics": []
+},
+{
+"id": "t3_1ylz3ke",
+"t": 1797391769,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ylyz7u",
+"title": "North Carolina 286k 6.375%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ylyz7u/north_carolina_286k_6375/",
+"t": 1797391771,
+"author": "",
+"lists": [],
+"snippet": "Congrats! Where in NC? How'd you get that rate?",
+"why": ""
+},
+{
+"id": "t3_1ylyg9t",
+"title": "Is this mortgage irresponsible?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ylyg9t/is_this_mortgage_irresponsible/",
+"t": 1797391771,
+"author": "",
+"lists": [],
+"snippet": "Edit: mostly seeking advice from people in high cost areas similar to NY if possible (as it seems that going over the 35% income ratio is demanded ...",
+"why": ""
+},
+{
+"id": "t3_1ylxak4",
+"title": "Which house placement would you choose on this pie-shaped lot?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ylxak4/which_house_placement_would_you_choose_on_this/",
+"t": 1797391771,
+"author": "",
+"lists": [],
+"snippet": "11 votes, 31 comments. Option 1 is the builder's original plan. Option 2 is builder's revised plan, rotates the house about 21 degrees for better\u2026",
+"why": ""
+},
 {
 "id": "t3_1ylwo2t",
 "title": "We did it! Burien, WA @ 449k, 7.125%",
@@ -13237,44 +13289,8 @@
 "lists": [],
 "snippet": "Jesus, wtf do you do for a living to be able to afford a multi million dollar home? I bought a condo in August in San Diego that was half a milli ...",
 "why": ""
-},
-{
-"id": "t3_1yjmumq",
-"title": "How long is it normal for a seller to sit on an offer?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjmumq/how_long_is_it_normal_for_a_seller_to_sit_on_an/",
-"t": 1797145386,
-"author": "",
-"lists": [],
-"snippet": "Put in an offer last week at full price, but did ask for closing concessions (so I realize that it is not really full price). Seller's agent\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjjccv",
-"title": "We did it! - Seacoast NH 855k 7.25%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjjccv/we_did_it_seacoast_nh_855k_725/",
-"t": 1797145386,
-"author": "",
-"lists": [],
-"snippet": "426 votes, 61 comments. Was set to close December 22 but underwriting went super smooth. Went from a small apartment to 3300 sq ft.",
-"why": ""
-},
-{
-"id": "t3_1yjkmds",
-"title": "Agent issues?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yjkmds/agent_issues/",
-"t": 1797145386,
-"author": "",
-"lists": [],
-"snippet": "Is it normal for my agent to not want to show me properties until I get numbers from his lender? I already have multiple pre-approvals, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 153
+"checked_today": 154
 }
