@@ -1,5 +1,5 @@
 {
-"checked": 1797378079,
+"checked": 1797380083,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1823,31 +1823,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhtck5",
-"t": 1796938066,
-"topics": []
-},
-{
-"id": "t3_1yhsnv9",
-"t": 1796938066,
-"topics": []
-},
-{
-"id": "t3_1yhsbvs",
-"t": 1796938066,
-"topics": []
-},
-{
-"id": "t3_1yhriqz",
-"t": 1796938070,
-"topics": []
-},
-{
-"id": "t3_1yhs1b6",
-"t": 1796938070,
-"topics": []
-},
 {
 "id": "t3_1yhpegv",
 "t": 1796938077,
@@ -6059,9 +6034,94 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ylu8my",
+"t": 1797380030,
+"topics": []
+},
+{
+"id": "t3_1ylukdv",
+"t": 1797380030,
+"topics": []
+},
+{
+"id": "t3_1ylukpu",
+"t": 1797380030,
+"topics": []
+},
+{
+"id": "t3_1yluik5",
+"t": 1797380032,
+"topics": []
+},
+{
+"id": "t3_1ylu0e8",
+"t": 1797380032,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yluik5",
+"title": "Amazon Delivery - What Lobby is this?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yluik5/amazon_delivery_what_lobby_is_this/",
+"t": 1797380032,
+"author": "",
+"lists": [],
+"snippet": "I think that's the rest of my wife's order. Only had 20 boxes outside our door today.",
+"why": ""
+},
+{
+"id": "t3_1ylu0e8",
+"title": "Why is Ravi Bhalla posting bitchy gripes about Vision Zero?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ylu0e8/why_is_ravi_bhalla_posting_bitchy_gripes_about/",
+"t": 1797380032,
+"author": "",
+"lists": [],
+"snippet": "He's a former Mayer, failed politician, and he's trying to undermine his successor. Does he hope that maybe one day he can rise again to be mayor ...",
+"why": ""
+},
+{
+"id": "t3_1ylu8my",
+"title": "News 12 NJ ask Mayor Sayegh of Paterson",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylu8my/news_12_nj_ask_mayor_sayegh_of_paterson/",
+"t": 1797380030,
+"author": "",
+"lists": [],
+"snippet": "The mayor is scheduled to answer residents' questions live this evening. Call in to ask your question: (1-888-NEWS12NJ) Potential questions to ...",
+"why": ""
+},
+{
+"id": "t3_1ylukdv",
+"title": "Update: Anyone interested in creating an all woman friend group? (20s-30s)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylukdv/update_anyone_interested_in_creating_an_all_woman/",
+"t": 1797380030,
+"author": "",
+"lists": [],
+"snippet": "Hi ladies! So I posted about 2 weeks ago and now that we have a solid group on discord and we're looking for more people to join. Anyone who\u2026",
+"why": ""
+},
+{
+"id": "t3_1ylukpu",
+"title": "The amount of headlights not on while it's dark and rainy is too damn high",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylukpu/the_amount_of_headlights_not_on_while_its_dark/",
+"t": 1797380030,
+"author": "",
+"lists": [],
+"snippet": "My auto light for some reason don't trigger when it rains, but I'm aware of this and make sure to manually turn my lights on.",
+"why": ""
+},
 {
 "id": "t3_1ylt57b",
 "title": "How is this area? Park Slope/Gowanus",
@@ -13201,68 +13261,8 @@
 "lists": [],
 "snippet": "Is this looking for a roommate? Private Master Bedroom had me confused, 1Br apartment?",
 "why": ""
-},
-{
-"id": "t3_1yjj39c",
-"title": "As of 8:18pm this is the latest path update",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjj39c/as_of_818pm_this_is_the_latest_path_update/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "Like the old timely sounding conductor on my morning Newark train says they have their best minds working on the problem.",
-"why": ""
-},
-{
-"id": "t3_1yjixtb",
-"title": "Line for Ferry to NYC is Insane",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjixtb/line_for_ferry_to_nyc_is_insane/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "I'm out here in my couch, scrolling, watching people stranded at the stations and ferry ports. What happened tonight??",
-"why": ""
-},
-{
-"id": "t3_1yjfqub",
-"title": "What's going on with Rosie's (formerly Frankie's)?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjfqub/whats_going_on_with_rosies_formerly_frankies/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "They seem to be permanently closed. Last I heard, the owner of Dagna moved into the property without the landlord's permission, and after it was ...",
-"why": ""
-},
-{
-"id": "t3_1yjgczy",
-"title": "PATH suspended in all directions?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjgczy/path_suspended_in_all_directions/video/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "70 votes, 183 comments. I just checked the PATH app and departure times are like 400 min both ways. Anyone have more information from the stations ...",
-"why": ""
-},
-{
-"id": "t3_1yjgdgf",
-"title": "lol PATH be paralyzed for an hour niw",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjgdgf/lol_path_be_paralyzed_for_an_hour_niw/",
-"t": 1797132184,
-"author": "",
-"lists": [],
-"snippet": "With my phone dying I can't even figure what the NJT detour might be.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 160
+"checked_today": 162
 }
