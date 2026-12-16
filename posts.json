@@ -1,5 +1,5 @@
 {
-"checked": 1797447316,
+"checked": 1797448223,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1865,11 +1865,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yii3ko",
-"t": 1797013915,
-"topics": []
-},
 {
 "id": "t3_1yi2ms2",
 "t": 1797013915,
@@ -6108,9 +6103,26 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/nj-girls-hockey-senior-stats-leaders-for-dec-16.html",
 "t": 1797444370,
 "topics": []
+},
+{
+"id": "t3_1ymexxe",
+"t": 1797448177,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymexxe",
+"title": "NYC Doable for Me?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymexxe/nyc_doable_for_me/",
+"t": 1797448177,
+"author": "",
+"lists": [],
+"snippet": "I [27M] work remotely from Utah and have always dreamed of living in a big city like NYC or Chicago. I have more friends in NYC (and don't know\u2026",
+"why": ""
+},
 {
 "id": "t3_1ymfzdi",
 "title": "Dental cleaning",
@@ -13298,20 +13310,8 @@
 "lists": [],
 "snippet": "Anyone hearing rumblings around 11 am this morning? Weird.",
 "why": ""
-},
-{
-"id": "t3_1yk2u27",
-"title": "Horseman of the apocalypse (Oakland Bagel & Pastry)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yk2u27/horseman_of_the_apocalypse_oakland_bagel_pastry/",
-"t": 1797192814,
-"author": "",
-"lists": [],
-"snippet": "The AI was the last nail in the coffin for me. Upvote 11. Downvote 5 Go to comments. Share. Comments Section.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 191
+"checked_today": 192
 }
