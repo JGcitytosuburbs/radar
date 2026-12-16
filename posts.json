@@ -1,8 +1,22 @@
 {
-"checked": 1797413466,
+"checked": 1797414374,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ym5hhu",
+"title": "Starting from scratch on a NYC move\u2014how much should I realistically budget and where ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ym5hhu/starting_from_scratch_on_a_nyc_movehow_much/",
+"t": 1797414327,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I'm trying to get a realistic sense of what a decent monthly budget looks like right now (for a studio, 1BR, or even roommates) and which areas make ...",
+"why": ""
+},
 {
 "id": "t3_1yly4af",
 "title": "Looking for a 1br/studio to move to in the next month (budget $2800-$3500)",
@@ -1832,12 +1846,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "commute",
+"key": "afford",
 "count": 35
 },
 {
-"key": "afford",
-"count": 34
+"key": "commute",
+"count": 35
 },
 {
 "key": "schools",
@@ -1865,16 +1879,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yhwulk",
-"t": 1796979600,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/news/ikBUWkRKe0uoZh4oAx6cyw/soccer-recap-montclair-plays-to-a-tie--how-to-watch.htm",
-"t": 1796970940,
-"topics": []
-},
 {
 "id": "t3_1yi1rdx",
 "t": 1796981403,
@@ -6110,9 +6114,33 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1yly1mf",
+"t": 1797414327,
+"topics": []
+},
+{
+"id": "t3_1ym5hhu",
+"t": 1797414327,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yly1mf",
+"title": "Tips For Realtors Emailing you back?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yly1mf/tips_for_realtors_emailing_you_back/",
+"t": 1797414327,
+"author": "",
+"lists": [],
+"snippet": "It feels like I'm dumping it into the ether going through a streeteasy portal. Emails seem to have better luck but any tips for getting responses\u2026",
+"why": ""
+},
 {
 "id": "t3_1ym1aqt",
 "title": "Master room in 3b/2b in a high rise in Financial District",
@@ -13300,20 +13328,8 @@
 "lists": [],
 "snippet": "Was planning on a city adventure\u2026 what's up with PATH? Am I cooked?",
 "why": ""
-},
-{
-"id": "t3_1yjjaqv",
-"title": "How to know if path started back up?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yjjaqv/how_to_know_if_path_started_back_up/",
-"t": 1797172967,
-"author": "",
-"lists": [],
-"snippet": "What's the most efficient way to know if the path started back up? Is there any estimate anywhere on how long it'll take?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 144
+"checked_today": 146
 }
