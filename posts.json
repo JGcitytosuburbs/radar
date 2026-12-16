@@ -1,5 +1,5 @@
 {
-"checked": 1797445512,
+"checked": 1797446416,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1861,25 +1861,10 @@
 },
 {
 "key": "taxes",
-"count": 3
+"count": 4
 }
 ],
 "seen": [
-{
-"id": "t3_1yifed7",
-"t": 1797009409,
-"topics": []
-},
-{
-"id": "t3_1yig07n",
-"t": 1797009409,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-11.html",
-"t": 1797002427,
-"topics": []
-},
 {
 "id": "t3_1yig2ur",
 "t": 1797010310,
@@ -6105,9 +6090,62 @@
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gama53e414673?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-06-10aaa0j",
 "t": 1797407114,
 "topics": []
+},
+{
+"id": "t3_1ym852r",
+"t": 1797446375,
+"topics": []
+},
+{
+"id": "t3_1ymfmbf",
+"t": 1797446375,
+"topics": [
+"taxes"
+]
+},
+{
+"id": "t3_1ymen90",
+"t": 1797446375,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ym852r",
+"title": "Seeking Dog-Loving Roommate FEB 1 2027 RENT STABILIZED, amazing location on UES ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ym852r/seeking_dogloving_roommate_feb_1_2027_rent/",
+"t": 1797446375,
+"author": "",
+"lists": [],
+"snippet": "Landlord will run a credit report and will require recent pay stubs for proof of income* 32 y/o F (and extremely lovable canine best friend\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymfmbf",
+"title": "Questions about low income renting/3rd party guarantors",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymfmbf/questions_about_low_income_renting3rd_party/",
+"t": 1797446375,
+"author": "",
+"lists": [],
+"snippet": "I'm a self-employed individual who started my business in June of this year. On my 2026 taxes, my AGI (after write-offs) will be about 20k. I'm\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymen90",
+"title": "Apartment: Fully furnished 1BR on 113rd st, great for couples too!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymen90/apartment_fully_furnished_1br_on_113rd_st_great/",
+"t": 1797446375,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm looking to sublet my fully furnished 1-bedroom apartment on 113rd St! If you're looking for a cute quiet spot - this is the ...",
+"why": ""
+},
 {
 "id": "t3_1ymejm1",
 "title": "New smoke smell in home",
@@ -13271,44 +13309,8 @@
 "lists": [],
 "snippet": "As title says ive been planning to move for about a year. This sub has been helpful to me so figured id ask a few questions. I plan on subletting.",
 "why": ""
-},
-{
-"id": "t3_1yk1smf",
-"title": "All PATH resuming with delays. 1:28 PM",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yk1smf/all_path_resuming_with_delays_128_pm/",
-"t": 1797190111,
-"author": "",
-"lists": [],
-"snippet": "I'm not sure I'm willing to trust that it won't go down again while I'm in the city.",
-"why": ""
-},
-{
-"id": "t3_1yk2f8n",
-"title": "Taking an uber from North Bergen to Manhattan at 4 am",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yk2f8n/taking_an_uber_from_north_bergen_to_manhattan_at/",
-"t": 1797190111,
-"author": "",
-"lists": [],
-"snippet": "So basically, my roommate and I are going to NYC for a little vacation and we are worried about how to get to the train station from New Jersey ...",
-"why": ""
-},
-{
-"id": "https://www.mma-core.com/videos/Ryan_Westfield_vs_Charlie_Broadbent_MTGP_Nov_8th/10699701",
-"title": "Ryan Westfield vs Charlie Broadbent // MTGP Nov 8th // - MMA-Core",
-"sub": "",
-"where": "mma-core.com",
-"url": "https://www.mma-core.com/videos/Ryan_Westfield_vs_Charlie_Broadbent_MTGP_Nov_8th/10699701",
-"t": 1797190017,
-"author": "",
-"lists": [],
-"snippet": "Ryan Westfield vs Charlie Broadbent // MTGP Nov 8th //. Posted by Thiago on Dec 13, 2026; 0 views. Tap to unmute. An error occurred. Try watching this ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 183
+"checked_today": 186
 }
