@@ -1,5 +1,5 @@
 {
-"checked": 1797529632,
+"checked": 1797530613,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2008,21 +2008,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yj9dch",
-"t": 1797104078,
-"topics": []
-},
-{
-"id": "t3_1yjaoco",
-"t": 1797104083,
-"topics": []
-},
-{
-"id": "t3_1yj9jfu",
-"t": 1797104087,
-"topics": []
-},
 {
 "id": "t3_1yj60l9",
 "t": 1797105921,
@@ -6246,9 +6231,60 @@
 "id": "t3_1yn60ag",
 "t": 1797528592,
 "topics": []
+},
+{
+"id": "t3_1yn70ol",
+"t": 1797530562,
+"topics": []
+},
+{
+"id": "t3_1yn86yo",
+"t": 1797530567,
+"topics": []
+},
+{
+"id": "t3_1yn7dam",
+"t": 1797530567,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn86yo",
+"title": "Lost Instacart Order",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn86yo/lost_instacart_order/",
+"t": 1797530567,
+"author": "",
+"lists": [],
+"snippet": "It's a long shot but anyone recognize this building? My Instacart order got lost and they delivered to the wrong address.",
+"why": ""
+},
+{
+"id": "t3_1yn7dam",
+"title": "Violets From Jamaica (truly) With Love",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn7dam/violets_from_jamaica_truly_with_love/",
+"t": 1797530567,
+"author": "",
+"lists": [],
+"snippet": "I'm a first gen Jamaican without access to my mother so I miss our food the most around holidays. Ordered from Violets today and while they don't\u2026",
+"why": ""
+},
+{
+"id": "t3_1yn70ol",
+"title": "Criticism of the Governor",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn70ol/criticism_of_the_governor/",
+"t": 1797530562,
+"author": "",
+"lists": [],
+"snippet": "I find it incredibly hilarious and hypocritical that there has not been one post or mention of this Governor skipping Officer Evan Sands funeral\u2026",
+"why": ""
+},
 {
 "id": "t3_1yn6j33",
 "title": "Anyone have any luck using gift income when applying for an apartment?",
@@ -13412,44 +13448,8 @@
 "lists": [],
 "snippet": "Interested in what people are currently paying for their utilities. Primarily in studio apartments, but also 1-bedroom apartments.",
 "why": ""
-},
-{
-"id": "t3_1yksc5v",
-"title": "JANUARY\u2013AUGUST LEASE TAKEOVER | COLUMBUS CIRCLE",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yksc5v/januaryaugust_lease_takeover_columbus_circle/",
-"t": 1797271175,
-"author": "",
-"lists": [],
-"snippet": "Private, unfurnished bedroom. Fully furnished common areas. Modern kitchen with stainless steel appliances, gas stove and dishwasher. Hardwood floors ...",
-"why": ""
-},
-{
-"id": "t3_1yks2ef",
-"title": "Route 17 aggression increased!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yks2ef/route_17_aggression_increased/",
-"t": 1797270258,
-"author": "",
-"lists": [],
-"snippet": "I'm on Route 17 A LOT. recently I've been closer to NY on 17 North in the evenings and MY GOD. I'll be above the speed limit center lane BEHIND\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykskm0",
-"title": "Wedding dress alterations",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykskm0/wedding_dress_alterations/",
-"t": 1797270258,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have any recommendations / good experiences in the morris county area to get wedding dress alterations? TIA.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 173
+"checked_today": 156
 }
