@@ -1,5 +1,5 @@
 {
-"checked": 1797547504,
+"checked": 1797550523,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2005,7 +2005,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 34
+"count": 33
 },
 {
 "key": "afford",
@@ -2013,7 +2013,7 @@
 },
 {
 "key": "schools",
-"count": 30
+"count": 31
 },
 {
 "key": "coop",
@@ -2037,38 +2037,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjidbf",
-"t": 1797132179,
-"topics": []
-},
-{
-"id": "t3_1yjhq2q",
-"t": 1797132179,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yjj1zx",
-"t": 1797132179,
-"topics": []
-},
-{
-"id": "t3_1yjh5ab",
-"t": 1797132179,
-"topics": []
-},
-{
-"id": "t3_1yjgxs4",
-"t": 1797132179,
-"topics": []
-},
-{
-"id": "t3_1yjgqch",
-"t": 1797132179,
-"topics": []
-},
 {
 "id": "t3_1yjfai1",
 "t": 1797132181,
@@ -6278,9 +6246,113 @@
 "id": "t3_1ynel05",
 "t": 1797546557,
 "topics": []
+},
+{
+"id": "t3_1ynez9k",
+"t": 1797550474,
+"topics": []
+},
+{
+"id": "t3_1ynffyl",
+"t": 1797550474,
+"topics": []
+},
+{
+"id": "t3_1ynfirt",
+"t": 1797550478,
+"topics": []
+},
+{
+"id": "t3_1ync8a8",
+"t": 1797550478,
+"topics": []
+},
+{
+"id": "t3_1yndwp6",
+"t": 1797550478,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam211bf376b1?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
+"t": 1797494530,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ynfjkk",
+"title": "I did it! IL $190k 6.8%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ynfjkk/i_did_it_il_190k_68/",
+"t": 1797550482,
+"author": "",
+"lists": [],
+"snippet": "184 votes, 29 comments. Bought my first home at 24. No financial help from anyone, we grew up really poor. But i worked hard and with some luck ...",
+"why": ""
+},
+{
+"id": "t3_1ynfirt",
+"title": "Port Authority Police looking a lot like ICE today (12/17/26, Exchange Place)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ynfirt/port_authority_police_looking_a_lot_like_ice/",
+"t": 1797550478,
+"author": "",
+"lists": [],
+"snippet": "Port Authority PD was standing outside the Port Authority board meeting this afternoon and a few officers really looked like ICE.",
+"why": ""
+},
+{
+"id": "t3_1ync8a8",
+"title": "someone stole a chair outside my shop :c",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ync8a8/someone_stole_a_chair_outside_my_shop_c/",
+"t": 1797550478,
+"author": "",
+"lists": [],
+"snippet": "Thanks for reposting a post made on Jersey City to Jersey City.",
+"why": ""
+},
+{
+"id": "t3_1yndwp6",
+"title": "Anyone wants to meet for a drink?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yndwp6/anyone_wants_to_meet_for_a_drink/",
+"t": 1797550478,
+"author": "",
+"lists": [],
+"snippet": "Just feeling like going out for a drink and meeting someone new. Anyone interested now? Newport/grove area please. 34m here.",
+"why": ""
+},
+{
+"id": "t3_1ynez9k",
+"title": "Job Market is Pitiful.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynez9k/job_market_is_pitiful/",
+"t": 1797550474,
+"author": "",
+"lists": [],
+"snippet": "I have been looking for a job for months. I used to be a hub supervisor at a company contracted to clean airplanes. that ended when a new company\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynffyl",
+"title": "Late 90's punk band Sector 12",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynffyl/late_90s_punk_band_sector_12/",
+"t": 1797550474,
+"author": "",
+"lists": [],
+"snippet": "Does anyone here remember the late-'90s Belleville punk band Sector 12 (used to play bills with Stick Figure Suicide around '98\u2013'99)?",
+"why": ""
+},
 {
 "id": "t3_1yn747r",
 "title": "Wh do people wish housing market crash?",
@@ -6315,6 +6387,18 @@
 "author": "",
 "lists": [],
 "snippet": "A car seems more chaotic regardless but I've never lived in place where on foot and subway is more convenient. I've never taken my laundry to a\u2026",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/events/16636444/information",
+"title": "Madison vs. Century - Information - FloWrestling",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/events/16636444/information",
+"t": 1797546403,
+"author": "",
+"lists": [],
+"snippet": "Results \u00b7 Statistics. Information. Madison vs. Century. Boys Junior Varsity. Dec. 17. Start date. Thu, Dec 17, 2026. 1:19 pm PST.",
 "why": ""
 },
 {
@@ -7623,6 +7707,30 @@
 "author": "",
 "lists": [],
 "snippet": "Get real-time NWSL coverage and scores as the Denver Summit take on the Racing Louisville at 8:45pm EDT on May 08, 2027.",
+"why": ""
+},
+{
+"id": "https://www.insidelacrosse.com/ncaa/game/7bb2e6d1-cb3c-454e-a4c1-11e222be73c0",
+"title": "Chatham vs. Westminster (Pa.), Women's Lacrosse, Mar 24, 2027",
+"sub": "",
+"where": "insidelacrosse.com",
+"url": "https://www.insidelacrosse.com/ncaa/game/7bb2e6d1-cb3c-454e-a4c1-11e222be73c0",
+"t": 1797496111,
+"author": "",
+"lists": [],
+"snippet": "Box score and stats for Chatham vs. Westminster (Pa.), women's college lacrosse, Mar 24, 2027.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam211bf376b1?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
+"title": "Montclair vs School of Globa - Girls Varsity Basketball 12/21/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam211bf376b1?maxpreps=maxpreps&utm_campaign=schema&utm_medium=referral&utm_source=maxpreps",
+"t": 1797494530,
+"author": "",
+"lists": [],
+"snippet": "Watch the Montclair vs School of Globa - Girls Varsity Basketball 12/21/2026 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -13371,114 +13479,6 @@
 "author": "",
 "lists": [],
 "snippet": "Hey everyone! My two roommates and I are looking to take over a lease in Manhattan around January 1st. What we're looking for: 3 bedrooms,\u2026",
-"why": ""
-},
-{
-"id": "t3_1yktw7z",
-"title": "Well-Maintained 1BR / 1BA Rent-Stabilized Home \u2014 Bright, Spacious & Move-In Ready.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yktw7z/wellmaintained_1br_1ba_rentstabilized_home_bright/",
-"t": 1797297863,
-"author": "",
-"lists": [],
-"snippet": "1 bed /bath at 425 Rockaway Pkwy, # Basement, Brooklyn, NY 11212. Exclusive listing. Rent: $1200/month net effective (flat), 12-month lease with\u2026",
-"why": ""
-},
-{
-"id": "https://accuratepredict.com/james-madison-vs-coppin-state-prediction-528121",
-"title": "James Madison vs Coppin State Prediction, Tips & Odds | AccuratePredict",
-"sub": "",
-"where": "accuratepredict.com",
-"url": "https://accuratepredict.com/james-madison-vs-coppin-state-prediction-528121",
-"t": 1797297789,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Coppin State prediction with win probability on all three outcomes, form, head to head and odds. Free and settled publicly.",
-"why": ""
-},
-{
-"id": "t3_1yl18t4",
-"title": "Seller hired a moving company that isn't moving their stuff, delaying closing",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl18t4/seller_hired_a_moving_company_that_isnt_moving/",
-"t": 1797296051,
-"author": "",
-"lists": [],
-"snippet": "17 votes, 18 comments. I was set to close tomorrow morning. Everything I own is packed in a box, buried under more boxes.",
-"why": ""
-},
-{
-"id": "t3_1ykz6l3",
-"title": "Clear To Close",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykz6l3/clear_to_close/",
-"t": 1797296051,
-"author": "",
-"lists": [],
-"snippet": "Just got news that we're clear to close after undergoing underwriting hell cause the inspection report got into the hands of the underwriter and ...",
-"why": ""
-},
-{
-"id": "t3_1yl2aor",
-"title": "I want to move to New York cold turkey",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yl2aor/i_want_to_move_to_new_york_cold_turkey/",
-"t": 1797294246,
-"author": "",
-"lists": [],
-"snippet": "So I worked at target seasonally and I hated it (I hate working regular jobs but that's a story for another time) after this month is over I lose\u2026",
-"why": ""
-},
-{
-"id": "t3_1yl0d0c",
-"title": "Looking for help!",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yl0d0c/looking_for_help/",
-"t": 1797294246,
-"author": "",
-"lists": [],
-"snippet": "If anyone is from NYC or has moved there and would like to offer me advice or help guide me that would be great. If anyone has access to or knows of ...",
-"why": ""
-},
-{
-"id": "t3_1ykq2ip",
-"title": "Deciding Factors",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ykq2ip/deciding_factors/",
-"t": 1797294246,
-"author": "",
-"lists": [],
-"snippet": "23m, in relationship, abt 100k before taxes in tech, college grad, immigrant, lived in chi/phx/philly before. currently in pittsburgh. i was looking ...",
-"why": ""
-},
-{
-"id": "t3_1yl0d2j",
-"title": "Anyone looking for housing in Mercer county? Ewing Township",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yl0d2j/anyone_looking_for_housing_in_mercer_county_ewing/",
-"t": 1797294239,
-"author": "",
-"lists": [],
-"snippet": "We have a roommate moving out in \u201c2-4 months\u201d and are looking for someone to replace them. Rent is 900 plus utilities that are shared evenly, ...",
-"why": ""
-},
-{
-"id": "t3_1yl0vaj",
-"title": "Christian's Steak & Grille, Garfield",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yl0vaj/christians_steak_grille_garfield/",
-"t": 1797294239,
-"author": "",
-"lists": [],
-"snippet": "Years ago, I found a great casual steak and salad grill in Garfield, New Jersey. The owner/chef was very nice and the food was great.",
 "why": ""
 }
 ],
