@@ -1,5 +1,5 @@
 {
-"checked": 1797527746,
+"checked": 1797528634,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1976,7 +1976,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 35
+"count": 34
 },
 {
 "key": "commute",
@@ -2008,23 +2008,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yj965u",
-"t": 1797103191,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yj9v51",
-"t": 1797104078,
-"topics": []
-},
-{
-"id": "t3_1yj9sbn",
-"t": 1797104078,
-"topics": []
-},
 {
 "id": "t3_1yj9dch",
 "t": 1797104078,
@@ -6248,9 +6231,60 @@
 "id": "t3_1ymtdai",
 "t": 1797527693,
 "topics": []
+},
+{
+"id": "t3_1yn6j33",
+"t": 1797528592,
+"topics": []
+},
+{
+"id": "t3_1yn2718",
+"t": 1797528592,
+"topics": []
+},
+{
+"id": "t3_1yn60ag",
+"t": 1797528592,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn6j33",
+"title": "Anyone have any luck using gift income when applying for an apartment?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yn6j33/anyone_have_any_luck_using_gift_income_when/",
+"t": 1797528592,
+"author": "",
+"lists": [],
+"snippet": "Looking at the perfect place that's $3250/month and my partner's salary is only covering $2300/month with the 40x rule.",
+"why": ""
+},
+{
+"id": "t3_1yn2718",
+"title": "Looking for Third Roommate in 3b1.5b in BedStuy [$1300] Feb 1, 2027 Move In",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yn2718/looking_for_third_roommate_in_3b15b_in_bedstuy/",
+"t": 1797528592,
+"author": "",
+"lists": [],
+"snippet": "Two laidback 28 year old men looking for new 3rd roommate as our previous is moving in with their partner. -13 month lease to be signed, with 40x\u2026",
+"why": ""
+},
+{
+"id": "t3_1yn60ag",
+"title": "Bushwick bedroom available",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yn60ag/bushwick_bedroom_available/",
+"t": 1797528592,
+"author": "",
+"lists": [],
+"snippet": "Hi : ) Please read before responding. I have a very large, unfurnished room available for rent starting Jan 1st (can wait until the 15th as well ...",
+"why": ""
+},
 {
 "id": "t3_1yn6dle",
 "title": "Security deposit Return Urgent",
@@ -13413,42 +13447,6 @@
 "author": "",
 "lists": [],
 "snippet": "Does anyone have any recommendations / good experiences in the morris county area to get wedding dress alterations? TIA.",
-"why": ""
-},
-{
-"id": "t3_1yks9xa",
-"title": "Cyber scammers stole more than $3M from a town \u2013 and now taxpayers are on the hook",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yks9xa/cyber_scammers_stole_more_than_3m_from_a_town_and/",
-"t": 1797270258,
-"author": "",
-"lists": [],
-"snippet": "Residents of Spotswood, New Jersey, could be forced to pay an additional $150 a year in property tax for the next seven years after thieves\u2026",
-"why": ""
-},
-{
-"id": "t3_1yko112",
-"title": "Holiday tipping (super and misc staff)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yko112/holiday_tipping_super_and_misc_staff/",
-"t": 1797269309,
-"author": "",
-"lists": [],
-"snippet": "Hi all! It's my first holiday season in a new building and I'm looking for advice on tipping. I'm in a building (more than 50 and fewer than 10\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykrdkc",
-"title": "So if your working a normal job are you just SOL in this city now?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykrdkc/so_if_your_working_a_normal_job_are_you_just_sol/",
-"t": 1797269309,
-"author": "",
-"lists": [],
-"snippet": "I work security, I just got this job. They aren't paying me the big bucks by any means I'm making a little over 25k right now as I just started, ...",
 "why": ""
 }
 ],
