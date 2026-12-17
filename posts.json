@@ -1,5 +1,5 @@
 {
-"checked": 1797534225,
+"checked": 1797535133,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2008,21 +2008,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjc3em",
-"t": 1797109793,
-"topics": []
-},
-{
-"id": "t3_1yjbehv",
-"t": 1797109799,
-"topics": []
-},
-{
-"id": "t3_1yj20no",
-"t": 1797118735,
-"topics": []
-},
 {
 "id": "t3_1yje4qe",
 "t": 1797118735,
@@ -6243,9 +6228,48 @@
 "id": "t3_1yn9yad",
 "t": 1797534180,
 "topics": []
+},
+{
+"id": "t3_1yn5beq",
+"t": 1797535082,
+"topics": []
+},
+{
+"id": "t3_1yn8i5h",
+"t": 1797535082,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam4ee3e94854",
+"t": 1797492343,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn5beq",
+"title": "Right before my eyes",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yn5beq/right_before_my_eyes/",
+"t": 1797535082,
+"author": "",
+"lists": [],
+"snippet": "Just saw this driver open his door and dump his old Starbucks cup on the ground. He is double parked in front of the uptown Starbucks with no ...",
+"why": ""
+},
+{
+"id": "t3_1yn8i5h",
+"title": "HVAC plumbing and heating service - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yn8i5h/hvac_plumbing_and_heating_service/",
+"t": 1797535082,
+"author": "",
+"lists": [],
+"snippet": "HVAC, Heating & Plumbing Maintenance \u2013 Jersey City, Bayonne & Hoboken. Experienced maintenance mechanic. Emergency NO-HEAT & BOILER calls welcome!",
+"why": ""
+},
 {
 "id": "t3_1yn88vj",
 "title": "Liberty Towers",
@@ -6304,6 +6328,18 @@
 "author": "",
 "lists": [],
 "snippet": "La vida para los latinos inmigrantes en el estado de New York no es de temer por eso debes crecer y apoyarnos unos con los otros ...",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-southern-miss-totals-dec-19-2026/",
+"title": "James Madison vs Southern Miss Totals College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-southern-miss-totals-dec-19-2026/",
+"t": 1797531565,
+"author": "",
+"lists": [],
+"snippet": "What will be the Total points in the December 19 Men's College Basketball James Madison vs Southern Miss game? Get paid $1 per contract when your ...",
 "why": ""
 },
 {
@@ -6679,6 +6715,18 @@
 "why": ""
 },
 {
+"id": "https://www.insidelacrosse.com/ncaa/game/cc22ffec-a300-432f-94cd-ff8c18f6ecf5",
+"title": "James Madison vs. Georgetown, Women's Lacrosse, Apr 14, 2027",
+"sub": "",
+"where": "insidelacrosse.com",
+"url": "https://www.insidelacrosse.com/ncaa/game/cc22ffec-a300-432f-94cd-ff8c18f6ecf5",
+"t": 1797517045,
+"author": "",
+"lists": [],
+"snippet": "Box score and stats for James Madison vs. Georgetown, women's college lacrosse, Apr 14, 2027.",
+"why": ""
+},
+{
 "id": "t3_1yn1hap",
 "title": "Just arrived had to share!",
 "sub": "jerseycity",
@@ -6739,6 +6787,18 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/tennessee/basketball/games/7290839-summit-vs-columbia-academy/preview",
+"title": "Summit vs Columbia Academy Boys Basketball - Dec 17, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/tennessee/basketball/games/7290839-summit-vs-columbia-academy/preview",
+"t": 1797515218,
+"author": "",
+"lists": [],
+"snippet": "View the preview from the Summit vs Columbia Academy Tennessee game on Dec 17, 2026.",
+"why": ""
+},
+{
 "id": "t3_1yn0tqx",
 "title": "UWS Sold",
 "sub": "NYCapartments",
@@ -6784,6 +6844,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi! I just found out I'll probably be moving to NYC in July 2027 for a job right after graduation. I was wondering what the best piece of advice ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/tennessee/basketball/games/7305430-summit-vs-northeast",
+"title": "Summit vs Northeast Boys Basketball - Dec 18, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/tennessee/basketball/games/7305430-summit-vs-northeast",
+"t": 1797511665,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Summit vs Northeast Tennessee game on Dec 18, 2026.",
 "why": ""
 },
 {
@@ -6979,6 +7051,30 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/louisiana/girls-basketball/games/7225109-madison-vs-tensas",
+"title": "Madison vs Tensas Girls Basketball - Dec 11, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/louisiana/girls-basketball/games/7225109-madison-vs-tensas",
+"t": 1797501651,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Tensas Louisiana game on Dec 11, 2026.",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/welcome/matches/405f7876-da4e-4ad5-9fd5-223d85b6ec6d",
+"title": "Watch Charleston Southern vs Piedmont - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/welcome/matches/405f7876-da4e-4ad5-9fd5-223d85b6ec6d",
+"t": 1797499877,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Charleston Southern. Catch college basketball's top regional rivalries and conference matchups. Read more +. East Tennessee State vs ...",
+"why": ""
+},
+{
 "id": "https://www.news-herald.com/2026/12/16/madison-vs-geneva-boys-basketball-blue-streaks-cage-eagles-71-27-in-cvc-lake-battle/",
 "title": "Madison vs. Geneva boys basketball: Blue Streaks cage Eagles, 71-27, in CVC Lake battle",
 "sub": "",
@@ -7048,6 +7144,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Westfield vs Middletown North New Jersey game on Dec 16, 2026.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam4ee3e94854",
+"title": "Chatham vs Summit - Boys And Girls Varsity Basketball 12/18/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam4ee3e94854",
+"t": 1797492343,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs Summit - Boys And Girls Varsity Basketball 12/18/2026 ... Summit vs. Morris Knolls. Feb 14, 2026 | 8:00 AM PST. Rockaway, NJ \u00b7 null ...",
 "why": ""
 },
 {
@@ -7411,6 +7519,18 @@
 "why": ""
 },
 {
+"id": "https://www.nfhsnetwork.com/schools/f8cc368f85/lacrosse/video/live-and-upcoming",
+"title": "Lacrosse Live and Upcoming Games - Madison High School - Vienna, VA - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/f8cc368f85/lacrosse/video/live-and-upcoming",
+"t": 1797487870,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Freeman. Feb 27, 2027 | 7:00 AM PST. Richmond, VA \u00b7 Junior ... Westfield vs. Madison. Apr 26, 2027 | 2:45 PM PDT. Vienna, VA \u00b7 Varsity ...",
+"why": ""
+},
+{
 "id": "t3_1ymgs0i",
 "title": "Moving to the area from out of the country. Can you please share on the public school ...",
 "sub": "Montclairnj",
@@ -7420,6 +7540,18 @@
 "author": "",
 "lists": [],
 "snippet": "Is it worth it trying montclair kimberley academy or montclair coop or one of the catholic options lacordaire or st cassians?",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/mhsaa-mi/gama39bcf17d2",
+"title": "Adrian Madison vs Clinton - Boys Junior Varsity Basketball 02/16/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/mhsaa-mi/gama39bcf17d2",
+"t": 1797487163,
+"author": "",
+"lists": [],
+"snippet": "Watch the Adrian Madison vs Clinton - Boys Junior Varsity Basketball 02/16/2027 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -13313,140 +13445,8 @@
 "lists": [],
 "snippet": "For such a small state, New Jersey is home to a surprising number of natural and manmade lakes. Looking out from the shorelines of these lakes ...",
 "why": ""
-},
-{
-"id": "t3_1ykvr2g",
-"title": "Call this number to demand Governor Sherill to reject Trump's offers of school privatization ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykvr2g/call_this_number_to_demand_governor_sherill_to/",
-"t": 1797279286,
-"author": "",
-"lists": [],
-"snippet": "Just so people know, this tax credit is for mainly religious schools. A religious/private school can make a charitable foundation, and parents can \" ...",
-"why": ""
-},
-{
-"id": "t3_1ykrblz",
-"title": "[Short-term Sublet] Fully Furnished Brooklyn Heights Studio (Late Jan-March 2027) Flexible Dates",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykrblz/shortterm_sublet_fully_furnished_brooklyn_heights/",
-"t": 1797278393,
-"author": "",
-"lists": [],
-"snippet": "Availability: Move in as early as January 28th Move out by March 31st Slightly flexible on both ends The Apartment: $3800 per month 2nd floor walk ...",
-"why": ""
-},
-{
-"id": "t3_1ykur4h",
-"title": "Should I let my roommate sublet during Christmas?!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykur4h/should_i_let_my_roommate_sublet_during_christmas/video/",
-"t": 1797278393,
-"author": "",
-"lists": [],
-"snippet": "38 votes, 73 comments. I'm relatively new to NYC and not sure what the norms are around this. My roommate is going to her parents for two weeks ...",
-"why": ""
-},
-{
-"id": "t3_1ykrv50",
-"title": "Entire Apartment lease transfer! 2 bed 1 bath Washington Heights March 1st -Aug 14th",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykrv50/entire_apartment_lease_transfer_2_bed_1_bath/",
-"t": 1797278393,
-"author": "",
-"lists": [],
-"snippet": "a month plus $2800 refundable deposit \ud83d\udecf\ufe0fBoth rooms can fit queen size beds \ud83d\udecb\ufe0fLarge living room Laundry in building Lots of closet space ...",
-"why": ""
-},
-{
-"id": "https://www.tiktok.com/discover/westfield-vs-longview-marching-band-songs",
-"title": "Westfield Vs Longview Marching Band Songs | TikTok",
-"sub": "",
-"where": "tiktok.com",
-"url": "https://www.tiktok.com/discover/westfield-vs-longview-marching-band-songs",
-"t": 1797278333,
-"author": "",
-"lists": [],
-"snippet": "121.9K posts. Discover videos related to Westfield Vs Longview Marching Band Songs on TikTok. See more videos about Longview Vs Westfield Marching ...",
-"why": ""
-},
-{
-"id": "t3_1yik09u",
-"title": "Builder put upgrades in wrong townhome",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yik09u/builder_put_upgrades_in_wrong_townhome/video/",
-"t": 1797277496,
-"author": "",
-"lists": [],
-"snippet": "313 votes, 73 comments. We purchased a townhome precon from a very well known builder a few months ago. They rushed through the build and are ...",
-"why": ""
-},
-{
-"id": "t3_1ykskgz",
-"title": "Should I Be Concerned?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykskgz/should_i_be_concerned/",
-"t": 1797276585,
-"author": "",
-"lists": [],
-"snippet": "Looking to offer on a house that has had two foundation cracks which have just been repaired. Apparently those cracks were present when the ...",
-"why": ""
-},
-{
-"id": "t3_1yku9zt",
-"title": "Closing this week- what should our realtor be doing to help guide us and make it smooth?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yku9zt/closing_this_week_what_should_our_realtor_be/",
-"t": 1797276585,
-"author": "",
-"lists": [],
-"snippet": "Our realtor is a nice guy, but he seems to not consider that even if we weren't first time home buyers, people don't buy houses every day and ...",
-"why": ""
-},
-{
-"id": "t3_1ykrfe7",
-"title": "Recommendations",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykrfe7/recommendations/",
-"t": 1797276581,
-"author": "",
-"lists": [],
-"snippet": "Hi! Does anyone know of a place that sells wedding dresses like this in Queens, Brooklyn, or New Jersey?",
-"why": ""
-},
-{
-"id": "t3_1ykv73t",
-"title": "Lauryn Hill and Wyclef Jean perform Fugees classics on porch in East Orange, N.J.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykv73t/lauryn_hill_and_wyclef_jean_perform_fugees/",
-"t": 1797276577,
-"author": "",
-"lists": [],
-"snippet": "A trip down memory lane! Lauryn Hill and Wyclef Jean performed Fugees classics \u201cHow Many Mics\u201d and \u201cZealots\u201d on a porch in East Orange, N.J.\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykdbgv",
-"title": "Robbery",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ykdbgv/robbery/",
-"t": 1797275679,
-"author": "",
-"lists": [],
-"snippet": "Apparently robbery on the street occurred on 7th and Madison. People on bikes.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 152
+"checked_today": 154
 }
