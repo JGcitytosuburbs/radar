@@ -1,5 +1,5 @@
 {
-"checked": 1797536037,
+"checked": 1797537270,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2008,26 +2008,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjdh22",
-"t": 1797118735,
-"topics": []
-},
-{
-"id": "t3_1yjcvfw",
-"t": 1797118738,
-"topics": []
-},
-{
-"id": "t3_1yjf16c",
-"t": 1797118740,
-"topics": []
-},
-{
-"id": "t3_1yj8z0e",
-"t": 1797118740,
-"topics": []
-},
 {
 "id": "t3_1yjf9vd",
 "t": 1797118740,
@@ -6243,9 +6223,89 @@
 "id": "t3_1yn9ttk",
 "t": 1797535995,
 "topics": []
+},
+{
+"id": "t3_1ymonre",
+"t": 1797537220,
+"topics": []
+},
+{
+"id": "t3_1ymv2rt",
+"t": 1797537220,
+"topics": []
+},
+{
+"id": "t3_1yn1wdd",
+"t": 1797537220,
+"topics": []
+},
+{
+"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamfd9608a32f",
+"t": 1797490365,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ynad06",
+"title": "Property line and existing fence",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ynad06/property_line_and_existing_fence/",
+"t": 1797537229,
+"author": "",
+"lists": [],
+"snippet": "Bought this house about two and a half years ago. All surrounding neighbors have fences, we do not. When we bought the house a survey was done ...",
+"why": ""
+},
+{
+"id": "t3_1yn9xqp",
+"title": "Better to buy our first home together or under just one spouse's name?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yn9xqp/better_to_buy_our_first_home_together_or_under/",
+"t": 1797537229,
+"author": "",
+"lists": [],
+"snippet": "Ex: The CalHFA programs account for your spouse owning property when you try to use their programs. They closed the loophole you are referring to a ...",
+"why": ""
+},
+{
+"id": "t3_1ymonre",
+"title": "Marlboro homeowners: I compared recent home sales to their assessments, and the same ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymonre/marlboro_homeowners_i_compared_recent_home_sales/",
+"t": 1797537220,
+"author": "",
+"lists": [],
+"snippet": "Marlboro's appeal deadline is January 15, 2027, and Marlboro is one of the Monmouth County towns that does not reassess every year.",
+"why": ""
+},
+{
+"id": "t3_1ymv2rt",
+"title": "The Jersey Shore in the off season, recreated in Unreal Engine 5 (Asbury Park, short horror film)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymv2rt/the_jersey_shore_in_the_off_season_recreated_in/",
+"t": 1797537220,
+"author": "",
+"lists": [],
+"snippet": "I've been rebuilding Asbury Park in Unreal Engine 5 for the last few years as an ongoing side project. I wanted to share my latest film from the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yn1wdd",
+"title": "Watching Parkway tolls go up before your eyes",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn1wdd/watching_parkway_tolls_go_up_before_your_eyes/",
+"t": 1797537220,
+"author": "",
+"lists": [],
+"snippet": "This video cannot be played. ... A toll booth worker in a yellow vest is seen interacting with a driver, with a sign in the foreground reminding drivers ...",
+"why": ""
+},
 {
 "id": "t3_1yn70lk",
 "title": "private 1BR in a 3BR/2BA on Roosevelt Island, Jan to end of May, $1850/mo",
@@ -7195,6 +7255,18 @@
 "why": ""
 },
 {
+"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamfd9608a32f",
+"title": "Montclair vs Montgomery - Girls Junior Varsity Lacrosse 04/03/2027 | Live & On Demand",
+"sub": "",
+"where": "get.nfhsnetwork.com",
+"url": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamfd9608a32f",
+"t": 1797490365,
+"author": "",
+"lists": [],
+"snippet": "Watch the Montclair vs Montgomery - Girls Junior Varsity Lacrosse 04/03/2027 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
 "id": "t3_1ymrbxp",
 "title": "[Looking for Roommate] Luxury 2BR in LIC / NYC | January 1 Move-in",
 "sub": "NYCapartments",
@@ -7555,6 +7627,18 @@
 "why": ""
 },
 {
+"id": "https://x.com/NHPreps/status/2133409216492908682",
+"title": "Madison vs. Geneva boys basketball: Blue Streaks cage Eagles, 71-27, in CVC Lake battle - X",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/NHPreps/status/2133409216492908682",
+"t": 1797488482,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Geneva boys basketball: Blue Streaks cage Eagles, 71-27, in CVC Lake battle https://t.co/QIJXnb9Kkp.",
+"why": ""
+},
+{
 "id": "https://www.nfhsnetwork.com/schools/f8cc368f85/lacrosse/video/live-and-upcoming",
 "title": "Lacrosse Live and Upcoming Games - Madison High School - Vienna, VA - NFHS Network",
 "sub": "",
@@ -7588,6 +7672,18 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the Adrian Madison vs Clinton - Boys Junior Varsity Basketball 02/16/2027 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
+"id": "https://www.athletic.net/TrackAndField/meet/528786/info",
+"title": "Madison vs Onsted MS 2024 - Meet Info - Track & Field Meet - Athletic.net",
+"sub": "",
+"where": "athletic.net",
+"url": "https://www.athletic.net/TrackAndField/meet/528786/info",
+"t": 1797482602,
+"author": "",
+"lists": [],
+"snippet": "Madison vs Onsted MS 2024 track & field meet on May 14, 2024 at Adrian Madison MS/HS, Adrian, MI. Results, team scores, entries and meet info on ...",
 "why": ""
 },
 {
@@ -13349,104 +13445,8 @@
 "lists": [],
 "snippet": "What's up JC! Back with another weekly roundup! We're trying something new this week. Over the past few months, we've been building YourScene\u2026",
 "why": ""
-},
-{
-"id": "t3_1ykwsa0",
-"title": "Njmvc giving me the runaround",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykwsa0/njmvc_giving_me_the_runaround/",
-"t": 1797282896,
-"author": "",
-"lists": [],
-"snippet": "Hi all, a few months ago I received a letter from the NJMVC stating I had a dishonored check for around $1500 and if I did not pay the amount ...",
-"why": ""
-},
-{
-"id": "t3_1ykx67f",
-"title": "TF Cornerstone (TFC) Referral $2,000 Bonus",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykx67f/tf_cornerstone_tfc_referral_2000_bonus/",
-"t": 1797282003,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! Just wondering if anyone here is planning to move into a TF Cornerstone (TFC) apartment in Manhattan, Brooklyn, or LIC.",
-"why": ""
-},
-{
-"id": "t3_1ykvo6y",
-"title": "Looking for a Long-Term Room in NYC (Astoria / LIC / Manhattan)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykvo6y/looking_for_a_longterm_room_in_nyc_astoria_lic/",
-"t": 1797282003,
-"author": "",
-"lists": [],
-"snippet": "A private room, preferably furnished. Full kitchen access, including the ability to cook my own meals. Clean and well-maintained shared spaces. A ...",
-"why": ""
-},
-{
-"id": "https://www.expertpicks.com/en-za/ncaaf/james-madison-vs-pittsburgh-fenway-bowl-predictions-picks-20261214-0011/",
-"title": "James Madison vs Pittsburgh Predictions & Picks \u2013 Dukes Tipped For Fenway Bowl Success",
-"sub": "",
-"where": "expertpicks.com",
-"url": "https://www.expertpicks.com/en-za/ncaaf/james-madison-vs-pittsburgh-fenway-bowl-predictions-picks-20261214-0011/",
-"t": 1797280826,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh Predictions & Picks. James Madison are tipped to cover the spread as they win the Fenway Bowl. The Dukes have enjoyed ...",
-"why": ""
-},
-{
-"id": "t3_1ykvct1",
-"title": "Wearable Tech study (Penn Station) (175 3hrs no experience needed)",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykvct1/wearable_tech_study_penn_station_175_3hrs_no/",
-"t": 1797280191,
-"author": "",
-"lists": [],
-"snippet": "Looking for people to participate in a Wearable Tech Study (175 for 3hrs, no experience needed). Sessions are weekdays (9am & 1:30pm). The study\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykuxh6",
-"title": "What will happen with the next tax reval?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykuxh6/what_will_happen_with_the_next_tax_reval/",
-"t": 1797280191,
-"author": "",
-"lists": [],
-"snippet": "Jersey City's next tax revaluation could cut downtown bills 11% while raising south-side taxes 18%, analysis finds.",
-"why": ""
-},
-{
-"id": "t3_1ykvtpz",
-"title": "Looking for a Long-Term Room in NYC (Astoria / LIC / Manhattan)",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ykvtpz/looking_for_a_longterm_room_in_nyc_astoria_lic/",
-"t": 1797279292,
-"author": "",
-"lists": [],
-"snippet": "A private room, preferably furnished. Full kitchen access, including the ability to cook my own meals. Clean and well-maintained shared spaces. A ...",
-"why": ""
-},
-{
-"id": "t3_1ykw51c",
-"title": "Moving to NYC from Europe. Possible?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ykw51c/moving_to_nyc_from_europe_possible/",
-"t": 1797279292,
-"author": "",
-"lists": [],
-"snippet": "Is $90k a year enough to live comfortably alone in NYC? Moving from Europe Hi everyone! I need some honest opinions from people who actually live ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 154
+"checked_today": 158
 }
