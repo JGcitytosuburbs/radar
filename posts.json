@@ -1,5 +1,5 @@
 {
-"checked": 1797489441,
+"checked": 1797497880,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1928,7 +1928,7 @@
 },
 {
 "key": "schools",
-"count": 30
+"count": 31
 },
 {
 "key": "family",
@@ -1940,7 +1940,7 @@
 },
 {
 "key": "coop",
-"count": 5
+"count": 6
 },
 {
 "key": "towns",
@@ -1952,16 +1952,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yj1jgd",
-"t": 1797078014,
-"topics": []
-},
-{
-"id": "t3_1yivk70",
-"t": 1797083425,
-"topics": []
-},
 {
 "id": "t3_1yigp2u",
 "t": 1797085252,
@@ -6198,9 +6188,46 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/montclair-boys-ice-hockey-holds-off-thee-nutleycolumbiabloomfield-tri-op-for-first-win.html",
 "t": 1797476571,
 "topics": []
+},
+{
+"id": "t3_1ymgs0i",
+"t": 1797487815,
+"topics": [
+"schools",
+"coop"
+]
+},
+{
+"id": "t3_1ymxcw5",
+"t": 1797497828,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymw34f",
+"title": "Can someone tell me the best price to buy a 2bhk flat in Hyderabad (near IT hub)?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymw34f/can_someone_tell_me_the_best_price_to_buy_a_2bhk/",
+"t": 1797497836,
+"author": "",
+"lists": [],
+"snippet": "Are there any projects or builders worth considering? Is it better to go for a ready-to-move-in flat or an under-construction property? Would really ...",
+"why": ""
+},
+{
+"id": "t3_1ymxcw5",
+"title": "The most underrated bit Jersey vocabulary, in my opinion",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymxcw5/the_most_underrated_bit_jersey_vocabulary_in_my/",
+"t": 1797497828,
+"author": "",
+"lists": [],
+"snippet": "Maybe this isn't specific to NJ, but I never hear it from anyone else: the use of \"the fuck?\" As a sentence ender for when someone asks a stupid ...",
+"why": ""
+},
 {
 "id": "t3_1ymrbxp",
 "title": "[Looking for Roommate] Luxury 2BR in LIC / NYC | January 1 Move-in",
@@ -6559,6 +6586,18 @@
 "author": "",
 "lists": [],
 "snippet": "I think the state has some major technology woes at the moment. DEP, taxation, UE and now TDI and FLI. Someone f'ed uo and we're not being told ...",
+"why": ""
+},
+{
+"id": "t3_1ymgs0i",
+"title": "Moving to the area from out of the country. Can you please share on the public school ...",
+"sub": "Montclairnj",
+"where": "r/Montclairnj",
+"url": "https://www.reddit.com/r/Montclairnj/comments/1ymgs0i/moving_to_the_area_from_out_of_the_country_can/",
+"t": 1797487815,
+"author": "",
+"lists": [],
+"snippet": "Is it worth it trying montclair kimberley academy or montclair coop or one of the catholic options lacordaire or st cassians?",
 "why": ""
 },
 {
@@ -13364,44 +13403,8 @@
 "lists": [],
 "snippet": "Hi all! British gal Moving to journal square. I'll be a few blocks from the vroom and Bergen area, solo female in their late 30s.",
 "why": ""
-},
-{
-"id": "t3_1ykc4pe",
-"title": "Where do you work out?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykc4pe/where_do_you_work_out/",
-"t": 1797244327,
-"author": "",
-"lists": [],
-"snippet": "I want to explore more gym classes. Let me know what I should try.",
-"why": ""
-},
-{
-"id": "t3_1ykaqms",
-"title": "Home cleaner",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykaqms/home_cleaner/",
-"t": 1797244327,
-"author": "",
-"lists": [],
-"snippet": "Hi there! Looking for a reliable decently priced home cleaner. Any recommendations? Upvote 2. Downvote 0 Go to comments",
-"why": ""
-},
-{
-"id": "t3_1ykaa5j",
-"title": "Photographer",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykaa5j/photographer/",
-"t": 1797244327,
-"author": "",
-"lists": [],
-"snippet": "Hey! I'm based in JC, so no PATH-related plot twists, lol. Feel free to check out my works/rates at yakovphoto.com and if they resonate - happy to ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 180
+"checked_today": 163
 }
