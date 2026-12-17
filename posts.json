@@ -1,5 +1,5 @@
 {
-"checked": 1797523216,
+"checked": 1797524119,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1948,11 +1948,11 @@
 "topics": [
 {
 "key": "afford",
-"count": 36
+"count": 35
 },
 {
 "key": "commute",
-"count": 34
+"count": 33
 },
 {
 "key": "schools",
@@ -1980,30 +1980,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yioucg",
-"t": 1797099757,
-"topics": []
-},
-{
-"id": "t3_1yj882z",
-"t": 1797099759,
-"topics": []
-},
-{
-"id": "t3_1yj7kf8",
-"t": 1797099763,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yj67lg",
-"t": 1797099763,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1yj8zd0",
 "t": 1797100656,
@@ -6226,9 +6202,77 @@
 "id": "t3_1yn571l",
 "t": 1797523168,
 "topics": []
+},
+{
+"id": "t3_1yn5d64",
+"t": 1797524066,
+"topics": []
+},
+{
+"id": "t3_1yn4ce4",
+"t": 1797524066,
+"topics": []
+},
+{
+"id": "t3_1yn4g8p",
+"t": 1797524066,
+"topics": []
+},
+{
+"id": "t3_1yn56cy",
+"t": 1797524066,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn5d64",
+"title": "4.5 month old sisters ready for adoption",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn5d64/45_month_old_sisters_ready_for_adoption/",
+"t": 1797524066,
+"author": "",
+"lists": [],
+"snippet": "Sisters Cashew and Chia need a forever home!! I've fostered them for a month and I'd like to see them settle in to a new home before the end of ...",
+"why": ""
+},
+{
+"id": "t3_1yn4ce4",
+"title": "NJ mcdirect now requires an account to search for [lost] ticket?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn4ce4/nj_mcdirect_now_requires_an_account_to_search_for/",
+"t": 1797524066,
+"author": "",
+"lists": [],
+"snippet": "Sometimes our drivers receive parking tickets .. and lose them. Previously, I was able to search for tickets using the name or license plate ...",
+"why": ""
+},
+{
+"id": "t3_1yn4g8p",
+"title": "How much of a pay premium is being remote worth vs Working on site in NYC?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn4g8p/how_much_of_a_pay_premium_is_being_remote_worth/",
+"t": 1797524066,
+"author": "",
+"lists": [],
+"snippet": "I've been thinking of my career (CPG Sales) and have the opportunity for a job in NYC on site 3 days a week. It is a big pay bump but I'm ...",
+"why": ""
+},
+{
+"id": "t3_1yn56cy",
+"title": "MLS soccer at any NJ bars or pubs?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn56cy/mls_soccer_at_any_nj_bars_or_pubs/",
+"t": 1797524066,
+"author": "",
+"lists": [],
+"snippet": "Any reliable places that show MLS soccer in NJ? I realize it's a long shot with MLS showing only on Apple TV plus the final of the season is Fri\u2026",
+"why": ""
+},
 {
 "id": "t3_1yn1bj5",
 "title": "Closing day is scheduled for tomorrow...we still don't have our final disclosures.",
@@ -13380,56 +13424,8 @@
 "lists": [],
 "snippet": "Hey everyone! I'm a grad student at Stevens and really want to play GTA 6, but buying a console plus the game just for this isn't worth it for me ...",
 "why": ""
-},
-{
-"id": "t3_1ykpmg8",
-"title": "Path Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ykpmg8/path_hoboken/",
-"t": 1797269300,
-"author": "",
-"lists": [],
-"snippet": "No news is good news, which means if people aren't chattering about it here it's operational. Hoboken path not running.",
-"why": ""
-},
-{
-"id": "t3_1ykq1gm",
-"title": "Will pay: looking to borrow a PS5 or Xbox Series X/S with GTA 6 for about a week",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ykq1gm/will_pay_looking_to_borrow_a_ps5_or_xbox_series/",
-"t": 1797269300,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm a grad student at Stevens and really want to play GTA 6, but buying a console plus the game just for this isn't worth it for me ...",
-"why": ""
-},
-{
-"id": "t3_1ykcht6",
-"title": "Asphalt repair post oil tank removal",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykcht6/asphalt_repair_post_oil_tank_removal/",
-"t": 1797269298,
-"author": "",
-"lists": [],
-"snippet": "Closing on a home pending finalizing repairs as a result of oil tank removal. Seller waited till few days before close date to remove the tank\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykr9nw",
-"title": "Jersey Pickle hot pickled tomatoes",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykr9nw/jersey_pickle_hot_pickled_tomatoes/",
-"t": 1797269298,
-"author": "",
-"lists": [],
-"snippet": "Does anyone know a retail location to get these? Preferably not too far from Jersey City? Their site says ShopRite carries the brand, but can't\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 171
+"checked_today": 172
 }
