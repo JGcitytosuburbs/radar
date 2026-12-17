@@ -1,8 +1,22 @@
 {
-"checked": 1797525922,
+"checked": 1797526823,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yn5xtx",
+"title": "Looking for 1BR apartment in Jersey City- Journal Square/Downtown",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn5xtx/looking_for_1br_apartment_in_jersey_city_journal/",
+"t": 1797526777,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi everyone! I'm looking for a clean, well-maintained 1-bedroom apartment in JC, preferably in Journal Square or downtown, with a move in date by ...",
+"why": ""
+},
 {
 "id": "t3_1ymoegp",
 "title": "Potential red flags with moving in with someone unemployed (but actively looking for work)?",
@@ -1970,7 +1984,7 @@
 },
 {
 "key": "schools",
-"count": 31
+"count": 30
 },
 {
 "key": "coop",
@@ -1985,37 +1999,15 @@
 "count": 5
 },
 {
-"key": "towns",
+"key": "taxes",
 "count": 5
 },
 {
-"key": "taxes",
-"count": 4
+"key": "towns",
+"count": 5
 }
 ],
 "seen": [
-{
-"id": "t3_1yj97hn",
-"t": 1797102276,
-"topics": []
-},
-{
-"id": "t3_1yj750b",
-"t": 1797102278,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hltdf94f6014d",
-"t": 1797089834,
-"topics": [
-"schools"
-]
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/girls/match/montclair-vs-upland/jv/12-17-2026/?c=3a962826-00f5-4494-839e-45e8d123a846",
-"t": 1797089812,
-"topics": []
-},
 {
 "id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-the-webb-school-gauls-claremont/freshman/12-17-2026/?c=34427945-69b5-45c9-9b9e-edc2949b0f72",
 "t": 1797089811,
@@ -6236,9 +6228,67 @@
 "id": "t3_1ymoegp",
 "t": 1797524981,
 "topics": []
+},
+{
+"id": "t3_1yn5ypg",
+"t": 1797526777,
+"topics": [
+"taxes"
+]
+},
+{
+"id": "t3_1yn6cfa",
+"t": 1797526777,
+"topics": []
+},
+{
+"id": "t3_1yn4vsj",
+"t": 1797526777,
+"topics": []
+},
+{
+"id": "t3_1yn5xtx",
+"t": 1797526777,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn5ypg",
+"title": "Our taxes might actually go down!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn5ypg/our_taxes_might_actually_go_down/",
+"t": 1797526777,
+"author": "",
+"lists": [],
+"snippet": "hudsoncountyview.com. Jersey City has filed a case in the Tax Court of NJ seeking to lower their portion of Hudson County taxes & get more state ...",
+"why": ""
+},
+{
+"id": "t3_1yn6cfa",
+"title": "The portside towers bros are weaponizing civil platforms",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn6cfa/the_portside_towers_bros_are_weaponizing_civil/",
+"t": 1797526777,
+"author": "",
+"lists": [],
+"snippet": "they raise like 10 see click fix tickets a day with their trivial ahh issues (they are high income earners who live in a highrise steps from\u2026",
+"why": ""
+},
+{
+"id": "t3_1yn4vsj",
+"title": "Average car in JC these days",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn4vsj/average_car_in_jc_these_days/",
+"t": 1797526777,
+"author": "",
+"lists": [],
+"snippet": "11 votes, 12 comments. Or they have some hazy smoked plastic plate over the license. These should be the easiest thing in the world to ticket.",
+"why": ""
+},
 {
 "id": "t3_1yn1sno",
 "title": "I don't think I want to move here anymore",
@@ -13402,44 +13452,8 @@
 "lists": [],
 "snippet": "Apparently the pressure/backflow preventer was replaced and pex was seen there but all other pipes are listed as Polybutylene. It's 30 years old at ...",
 "why": ""
-},
-{
-"id": "t3_1ykq6ek",
-"title": "The Gotham, Paulus Hook 1BR (17th fl), $3,400 locked thru Aug 2028, 6 min to PATH",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykq6ek/the_gotham_paulus_hook_1br_17th_fl_3400_locked/",
-"t": 1797269302,
-"author": "",
-"lists": [],
-"snippet": "I've loved living here, and I'm moving, so I'm looking for someone to take over the lease, properly through the building, and hopefully love this\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykqhzo",
-"title": "Hoboken Resist wants to De-ICE Port Authority",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykqhzo/hoboken_resist_wants_to_deice_port_authority/",
-"t": 1797269302,
-"author": "",
-"lists": [],
-"snippet": "When: Thursday, 12/17 Time: 11 AM Where: 2 Montgomery Street, Exchange Place, Jersey City in front of the Port Authority office building Register\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykpvb3",
-"title": "Jersey City Animal Shelter Volunteer Program",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykpvb3/jersey_city_animal_shelter_volunteer_program/",
-"t": 1797269302,
-"author": "",
-"lists": [],
-"snippet": "Does anyone know if there is a program where volunteers can walk dogs? I used to do that when it was Liberty Humane Society but haven't heard\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 172
+"checked_today": 176
 }
