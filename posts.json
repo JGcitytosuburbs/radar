@@ -1,5 +1,5 @@
 {
-"checked": 1797467720,
+"checked": 1797468619,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1920,40 +1920,10 @@
 },
 {
 "key": "taxes",
-"count": 3
+"count": 4
 }
 ],
 "seen": [
-{
-"id": "t3_1yiq1bd",
-"t": 1797037421,
-"topics": []
-},
-{
-"id": "t3_1yioasf",
-"t": 1797041032,
-"topics": []
-},
-{
-"id": "t3_1yinz89",
-"t": 1797041931,
-"topics": []
-},
-{
-"id": "t3_1yirk83",
-"t": 1797042839,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/hat-trick-lifts-west-morris-regional-boys-ice-hockey-to-victory-over-kjs-united.html",
-"t": 1797040917,
-"topics": []
-},
-{
-"id": "t3_1yirzeg",
-"t": 1797046444,
-"topics": []
-},
 {
 "id": "t3_1yis93m",
 "t": 1797046444,
@@ -6168,9 +6138,113 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/nj-boys-hockey-njiihl-stats-leaders-for-dec-16.html",
 "t": 1797461693,
 "topics": []
+},
+{
+"id": "t3_1ymnqvu",
+"t": 1797468568,
+"topics": [
+"taxes"
+]
+},
+{
+"id": "t3_1ymocel",
+"t": 1797468568,
+"topics": []
+},
+{
+"id": "t3_1ymnsrl",
+"t": 1797468580,
+"topics": []
+},
+{
+"id": "t3_1ymirw2",
+"t": 1797468580,
+"topics": []
+},
+{
+"id": "t3_1ymo31v",
+"t": 1797468580,
+"topics": []
+},
+{
+"id": "t3_1ymnlhe",
+"t": 1797468580,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymnsrl",
+"title": "Need advice- living across the street from Alloy Block Construction in Brooklyn?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymnsrl/need_advice_living_across_the_street_from_alloy/",
+"t": 1797468580,
+"author": "",
+"lists": [],
+"snippet": "I'm moving from out of state and was considering an apartment close to a new skyscraper being constructed at intersection of state, Flatbush, and\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymirw2",
+"title": "Upper West Side Prewar 1BR / 1BA \u2014 Elevator, Laundry & Pets Allowed \u2014 NO FEE",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymirw2/4100mo_upper_west_side_prewar_1br_1ba_elevator/",
+"t": 1797468580,
+"author": "",
+"lists": [],
+"snippet": "Rare value one block from Central Park and the American Museum of Natural History, and steps from the B, C, and 1 trains.",
+"why": ""
+},
+{
+"id": "t3_1ymo31v",
+"title": "January 1 lease takeover in Bed-Stuy",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymo31v/january_1_lease_takeover_in_bedstuy/",
+"t": 1797468580,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for someone to take over my lease for a room in a 2 bed/1 bath apartment in Bed-Stuy, Brooklyn beginning January 1, 2027.",
+"why": ""
+},
+{
+"id": "t3_1ymnlhe",
+"title": "Fully Furnished 1BD/1BA Apartment in NoLita/SoHo for ASAP\u2013March Sublease (Very ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymnlhe/fully_furnished_1bd1ba_apartment_in_nolitasoho/",
+"t": 1797468580,
+"author": "",
+"lists": [],
+"snippet": "Full furnished with laundry in building. Very flexible start and end dates. Message me if interested.",
+"why": ""
+},
+{
+"id": "t3_1ymnqvu",
+"title": "If you own a home in Monmouth, Burlington, or Gloucester County, your property tax appeal ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymnqvu/if_you_own_a_home_in_monmouth_burlington_or/",
+"t": 1797468568,
+"author": "",
+"lists": [],
+"snippet": "Posting this because it catches people every year. Most of New Jersey has until April 1, 2027 to appeal a property tax assessment. Monmouth\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymocel",
+"title": "Route 3 car accident with a flipped over car and 5 other cars involved?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymocel/route_3_car_accident_with_a_flipped_over_car_and/",
+"t": 1797468568,
+"author": "",
+"lists": [],
+"snippet": "There is a massive police sirens all over Bloomfield Ave. I hope everyone is okay.",
+"why": ""
+},
 {
 "id": "t3_1ymjln4",
 "title": "Permit parking only tix in meter? - Hoboken",
@@ -13298,80 +13372,8 @@
 "lists": [],
 "snippet": "MLB Hall of Famer and Passaic County legend Larry Doby was born on this date in 1923. Paterson Eastside HS grad (class of '42); three-sport all-state ...",
 "why": ""
-},
-{
-"id": "t3_1ykao54",
-"title": "Just watched the movie Wildwood - here's my honest review",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykao54/just_watched_the_movie_wildwood_heres_my_honest/",
-"t": 1797218083,
-"author": "",
-"lists": [],
-"snippet": "This movie is a lie. They didn't go to the boardwalk, there were no curly fries with vinegar, no salt water taffy, no beach that seems to go on ...",
-"why": ""
-},
-{
-"id": "t3_1yk87bp",
-"title": "Exact change toll booths",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yk87bp/exact_change_toll_booths/",
-"t": 1797218083,
-"author": "",
-"lists": [],
-"snippet": "As a former toll collector on the Parkway, it's a pretty well-known fact that you should have change if you don't have an E-ZPass.",
-"why": ""
-},
-{
-"id": "t3_1yk8esh",
-"title": "The Elizabeth train station has these metal art pieces that are incorporated into the railing ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yk8esh/the_elizabeth_train_station_has_these_metal_art/",
-"t": 1797218083,
-"author": "",
-"lists": [],
-"snippet": "The Elizabeth train station has these metal art pieces that are incorporated into the railing and I absolutely love them! Are there any other stations ...",
-"why": ""
-},
-{
-"id": "t3_1ykc4ml",
-"title": "College Football",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykc4ml/college_football/",
-"t": 1797218083,
-"author": "",
-"lists": [],
-"snippet": "If you do not or didn't go to a New Jersey college or university, what college football team do you like (what school you went to)? I am someone\u2026",
-"why": ""
-},
-{
-"id": "t3_1yk9ktd",
-"title": "Moms 4 Liberty running AI program to scan School Board agendas every 12 hrs",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yk9ktd/moms_4_liberty_running_ai_program_to_scan_school/",
-"t": 1797218083,
-"author": "",
-"lists": [],
-"snippet": "Heads up - M4L amping up school board actions nationwide with AI monitoring The Bergen county head has 4 separate towns targeted just Mon & Tues.",
-"why": ""
-},
-{
-"id": "t3_1ykbkha",
-"title": "Wanted to check out Regency at West Windsor ,looking for a better school district and a ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykbkha/wanted_to_check_out_regency_at_west_windsor/",
-"t": 1797218083,
-"author": "",
-"lists": [],
-"snippet": "Wanted to check out Regency at West Windsor ,looking for a better school district and a good price,any thoughts/suggestions, anyone living there ?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 168
+"checked_today": 173
 }
