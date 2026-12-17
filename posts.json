@@ -1,5 +1,5 @@
 {
-"checked": 1797545702,
+"checked": 1797546600,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2037,11 +2037,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjipos",
-"t": 1797132179,
-"topics": []
-},
 {
 "id": "t3_1yjidbf",
 "t": 1797132179,
@@ -6278,9 +6273,50 @@
 "id": "t3_1yndlil",
 "t": 1797545651,
 "topics": []
+},
+{
+"id": "t3_1ynel05",
+"t": 1797546557,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn747r",
+"title": "Wh do people wish housing market crash?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yn747r/wh_do_people_wish_housing_market_crash/",
+"t": 1797546563,
+"author": "",
+"lists": [],
+"snippet": "Under every real estate video on YT, people say houses are too expensive and they have to be cheaper like half as much and they want 200k family\u2026",
+"why": ""
+},
+{
+"id": "t3_1yneyk5",
+"title": "Buying my first home with cash-based side income",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yneyk5/buying_my_first_home_with_cashbased_side_income/",
+"t": 1797546559,
+"author": "",
+"lists": [],
+"snippet": "I'm planning to purchase my first home in 2028. I have a regular W-2 job but also work as an exotic dancer on the side.",
+"why": ""
+},
+{
+"id": "t3_1ynel05",
+"title": "Is grocery shopping or running errands easier or more difficult in NY especially if you're just ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynel05/is_grocery_shopping_or_running_errands_easier_or/",
+"t": 1797546557,
+"author": "",
+"lists": [],
+"snippet": "A car seems more chaotic regardless but I've never lived in place where on foot and subway is more convenient. I've never taken my laundry to a\u2026",
+"why": ""
+},
 {
 "id": "t3_1ync472",
 "title": "Shirts from PD or FD?",
@@ -6975,6 +7011,18 @@
 "author": "",
 "lists": [],
 "snippet": "Any reliable places that show MLS soccer in NJ? I realize it's a long shot with MLS showing only on Apple TV plus the final of the season is Fri\u2026",
+"why": ""
+},
+{
+"id": "https://laurenhewittrealtor.com/blog/carmel-westfield-or-fishers-for-families-key-tradeoffs",
+"title": "Carmel, Westfield Or Fishers For Families? Key Tradeoffs - Lauren Hewitt",
+"sub": "",
+"where": "laurenhewittrealtor.com",
+"url": "https://laurenhewittrealtor.com/blog/carmel-westfield-or-fishers-for-families-key-tradeoffs",
+"t": 1797523819,
+"author": "",
+"lists": [],
+"snippet": "Comparing Carmel, Westfield, and Fishers for your family? See the key tradeoffs in schools, home prices, taxes, amenities, and growth. Read now.",
 "why": ""
 },
 {
@@ -13432,56 +13480,8 @@
 "lists": [],
 "snippet": "Years ago, I found a great casual steak and salad grill in Garfield, New Jersey. The owner/chef was very nice and the food was great.",
 "why": ""
-},
-{
-"id": "t3_1yl0tm1",
-"title": "65F, heavy rains, nearly mid december 2026.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yl0tm1/65f_heavy_rains_nearly_mid_december_2026/",
-"t": 1797294239,
-"author": "",
-"lists": [],
-"snippet": "294 votes, 19 comments. Warmest November on record. By a lot I'm super psyched that the runaway climate change and AI apocalypse are happening at ...",
-"why": ""
-},
-{
-"id": "t3_1yl2k2n",
-"title": "If you had to pick one firm to work for..Corcoran Or Serhant? NYC",
-"sub": "realtors",
-"where": "r/realtors",
-"url": "https://www.reddit.com/r/realtors/comments/1yl2k2n/if_you_had_to_pick_one_firm_to_work_forcorcoran/",
-"t": 1797294087,
-"author": "",
-"lists": [],
-"snippet": "If you had to pick one firm to work for..Corcoran Or Serhant? NYC. Discussion. Upvote 1. Downvote 0 Go to comments",
-"why": ""
-},
-{
-"id": "t3_1ykuuo6",
-"title": "1BR/1BA w/ balcony in Battery Park City by Owner",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykuuo6/1br1ba_w_balcony_in_battery_park_city_by_owner/",
-"t": 1797292443,
-"author": "",
-"lists": [],
-"snippet": "Listing my sunny, spacious 1BR/1BA in BPC for rent, available Jan 1, furnished or unfurnished. Kitchen, bathroom, and floors have been recently\u2026",
-"why": ""
-},
-{
-"id": "t3_1yl0c23",
-"title": "Looking for room",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yl0c23/looking_for_room/",
-"t": 1797292443,
-"author": "",
-"lists": [],
-"snippet": "Hello everyone! Shot in the dark, im looking for an available room or sublet starting Jan 4th 2027. My budget is $1400 for rent and 20-150 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 144
 }
