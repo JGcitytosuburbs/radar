@@ -1,8 +1,22 @@
 {
-"checked": 1797511005,
+"checked": 1797512381,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ymoeu3",
+"title": "Potential red flags with moving in with someone unemployed (but actively looking for work)?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymoeu3/potential_red_flags_with_moving_in_with_someone/",
+"t": 1797512337,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I am apartment hunting and looking for prospective roommates. I met a dude who graduates from college this month but doesn't have a job lined up.",
+"why": ""
+},
 {
 "id": "t3_1yms0cr",
 "title": "Spacious Bushwick Studio $2,600 | Near J/M/Z",
@@ -1945,15 +1959,15 @@
 "count": 32
 },
 {
-"key": "family",
-"count": 7
-},
-{
 "key": "selling",
 "count": 6
 },
 {
 "key": "coop",
+"count": 6
+},
+{
+"key": "family",
 "count": 6
 },
 {
@@ -1966,18 +1980,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yj435m",
-"t": 1797093357,
-"topics": []
-},
-{
-"id": "t3_1yj60fa",
-"t": 1797093357,
-"topics": [
-"family"
-]
-},
 {
 "id": "https://www.facebook.com/alenakornievich/videos/james-madison-vs-new-utrecht-danial-126-lbs-every-match-is-another-opportunity-t/1609866467612405/",
 "t": 1797091960,
@@ -6216,9 +6218,31 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ymoeu3",
+"t": 1797512337,
+"topics": []
+},
+{
+"id": "t3_1ymy412",
+"t": 1797512337,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymy412",
+"title": "Advice for new grad moving to NYC for first job?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymy412/advice_for_new_grad_moving_to_nyc_for_first_job/",
+"t": 1797512337,
+"author": "",
+"lists": [],
+"snippet": "Hi! I just found out I'll probably be moving to NYC in July 2027 for a job right after graduation. I was wondering what the best piece of advice ...",
+"why": ""
+},
 {
 "id": "t3_1ymp72n",
 "title": "At what point do you tell a prospective buyer to \u201cget f*cked\u201d (respectfully)",
@@ -13406,20 +13430,8 @@
 "lists": [],
 "snippet": "Summit vs Livingston | High School Boys Ice Hockey Watch : Click Link In Live Chat Pin Date : Monday 12/14/2026 \u23f0 Time : 4pm Location ...",
 "why": ""
-},
-{
-"id": "t3_1ykjue7",
-"title": "Anyone pay more for a shorter commute and actually regret it?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykjue7/anyone_pay_more_for_a_shorter_commute_and/",
-"t": 1797260583,
-"author": "",
-"lists": [],
-"snippet": "did the extra rent feel worth it after a few months, or did you end up wishing you'd kept the cheaper place?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 167
+"checked_today": 169
 }
