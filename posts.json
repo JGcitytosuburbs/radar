@@ -1,5 +1,5 @@
 {
-"checked": 1797468619,
+"checked": 1797475259,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1891,11 +1891,11 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "commute",
-"count": 35
+"key": "afford",
+"count": 37
 },
 {
-"key": "afford",
+"key": "commute",
 "count": 35
 },
 {
@@ -1924,66 +1924,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yis93m",
-"t": 1797046444,
-"topics": []
-},
-{
-"id": "t3_1yisxza",
-"t": 1797046444,
-"topics": []
-},
-{
-"id": "t3_1yinfym",
-"t": 1797049148,
-"topics": []
-},
-{
-"id": "t3_1yipchr",
-"t": 1797049148,
-"topics": []
-},
-{
-"id": "t3_1yiqye5",
-"t": 1797049148,
-"topics": []
-},
-{
-"id": "t3_1yir0r5",
-"t": 1797050949,
-"topics": []
-},
-{
-"id": "t3_1yis2ej",
-"t": 1797050949,
-"topics": []
-},
-{
-"id": "t3_1yirwc2",
-"t": 1797050949,
-"topics": []
-},
-{
-"id": "t3_1yium22",
-"t": 1797050949,
-"topics": []
-},
-{
-"id": "t3_1yit0ql",
-"t": 1797050949,
-"topics": []
-},
-{
-"id": "t3_1yihuzt",
-"t": 1797050949,
-"topics": []
-},
-{
-"id": "t3_1yistdz",
-"t": 1797043648,
-"topics": []
-},
 {
 "id": "t3_1yifp5s",
 "t": 1797033252,
@@ -6170,9 +6110,217 @@
 "id": "t3_1ymnlhe",
 "t": 1797468580,
 "topics": []
+},
+{
+"id": "t3_1ymph1b",
+"t": 1797475211,
+"topics": []
+},
+{
+"id": "t3_1ympqwz",
+"t": 1797475211,
+"topics": []
+},
+{
+"id": "t3_1ymoru0",
+"t": 1797475211,
+"topics": []
+},
+{
+"id": "t3_1ympfvd",
+"t": 1797475213,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ymmr4f",
+"t": 1797475213,
+"topics": []
+},
+{
+"id": "t3_1ymiwb1",
+"t": 1797475219,
+"topics": []
+},
+{
+"id": "t3_1ymhb0j",
+"t": 1797475219,
+"topics": []
+},
+{
+"id": "t3_1ympck4",
+"t": 1797475219,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ymowyh",
+"t": 1797475219,
+"topics": []
+},
+{
+"id": "t3_1ymp4hy",
+"t": 1797475219,
+"topics": []
+},
+{
+"id": "t3_1ymj9i6",
+"t": 1797475219,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam5421f94057",
+"t": 1797455402,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymiwb1",
+"title": "WALL STREET PENTHOUSE STUDIO FOR LEASE! $3,450/mo. Unfurnished or Furnished ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymiwb1/wall_street_penthouse_studio_for_lease_3450mo/",
+"t": 1797475219,
+"author": "",
+"lists": [],
+"snippet": "3450/month \u00b7 Available February 1, 2027 or earlier Live on the top floor of one of Manhattan's most iconic buildings. Penthouse 08 is a bright\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymhb0j",
+"title": "Massive Union Square Sublet \u2014 Feb 2 to Mar 29. $2900/month",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymhb0j/massive_union_square_sublet_feb_2_to_mar_29/",
+"t": 1797475219,
+"author": "",
+"lists": [],
+"snippet": "Subletting 1 bedroom in a spacious Union Square apartment: February & March (2/2\u20133/29) \u2013 $2900 per month Looking for someone to take my room for ...",
+"why": ""
+},
+{
+"id": "t3_1ympck4",
+"title": "Did i make a mistake buying a house this expensive?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ympck4/did_i_make_a_mistake_buying_a_house_this_expensive/",
+"t": 1797475219,
+"author": "",
+"lists": [],
+"snippet": "Mortgage is 6700. 15 percent down and paying pmi but its under 100 a month. but I get 2550 from my tenant each month. Water is 200 a month and\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymowyh",
+"title": "NYC First-Rent Shield: 2026 Lease Audit, Fee Caps & Email Scripts",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymowyh/nyc_firstrent_shield_2026_lease_audit_fee_caps/",
+"t": 1797475219,
+"author": "",
+"lists": [],
+"snippet": "Sharing a few legal caps and checks I wish I knew before signing my first lease here: \u2022 Application fee is capped at $20 per applicant by law. \u2022\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymp4hy",
+"title": "Luxury Apartment Roach Infestiation Early Lease Termination.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymp4hy/luxury_apartment_roach_infestiation_early_lease/",
+"t": 1797475219,
+"author": "",
+"lists": [],
+"snippet": "Lease I am mentally and physically struggling with roaches, ants, flies infestation at a NYC \"luxury\" aparatment rental. I lived here for 19days\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymj9i6",
+"title": "Bushwick Sublet Room Available NOW!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymj9i6/bushwick_sublet_room_available_now/",
+"t": 1797475219,
+"author": "",
+"lists": [],
+"snippet": "Hello! I am subletting my room from January until July 31st in a duplex, 4bed 2bath apartment. You would be living with three, queer folx and a ...",
+"why": ""
+},
+{
+"id": "t3_1ympal5",
+"title": "Bought a condo less than a year ago and regret it. Sell at a loss or wait?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ympal5/bought_a_condo_less_than_a_year_ago_and_regret_it/",
+"t": 1797475217,
+"author": "",
+"lists": [],
+"snippet": "I bought a condo in San Diego earlier this year for just over $600K, with a rate of 5.625% for 30 years. HOA is about $450/month, which includes ...",
+"why": ""
+},
+{
+"id": "t3_1ympfvd",
+"title": "Party Decor",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ympfvd/party_decor/",
+"t": 1797475213,
+"author": "",
+"lists": [],
+"snippet": "Hey guys! Any recommendations for a place which sells party decor stuff? I'm looking for affordable stuff around the city. Its for a bday. Please\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymmr4f",
+"title": "88 Morgan street",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ymmr4f/88_morgan_street/",
+"t": 1797475213,
+"author": "",
+"lists": [],
+"snippet": "Great building for families. Elevator troubles but beyond that an amazing staff. They have at least 30 employees and three ppl on the door at all ...",
+"why": ""
+},
+{
+"id": "t3_1ymph1b",
+"title": "What kind of car do you drive and where do you park?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ymph1b/what_kind_of_car_do_you_drive_and_where_do_you/",
+"t": 1797475211,
+"author": "",
+"lists": [],
+"snippet": "BMW M440i and park in a private garage. Price is ridiculous but one idiot hitting my car would negate most of the savings of street parking.",
+"why": ""
+},
+{
+"id": "t3_1ympqwz",
+"title": "So cold by the water it's just me and the runners - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ympqwz/so_cold_by_the_water_its_just_me_and_the_runners/",
+"t": 1797475211,
+"author": "",
+"lists": [],
+"snippet": "Hoboken truly be the town that people take the worst weather days and still jog.",
+"why": ""
+},
+{
+"id": "t3_1ymoru0",
+"title": "I'm looking for a new primary doctor",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ymoru0/im_looking_for_a_new_primary_doctor/",
+"t": 1797475211,
+"author": "",
+"lists": [],
+"snippet": "Any advice on a good primary doctor in Hoboken? I'm not looking for someone specific. but I just want a doctor that listens to what you tell him ...",
+"why": ""
+},
 {
 "id": "t3_1ymnsrl",
 "title": "Need advice- living across the street from Alloy Block Construction in Brooklyn?",
@@ -6846,6 +6994,18 @@
 "why": ""
 },
 {
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam5421f94057",
+"title": "Montclair vs East Side - Boys Varsity Wrestling 01/08/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam5421f94057",
+"t": 1797455402,
+"author": "",
+"lists": [],
+"snippet": "Watch the Montclair vs East Side - Boys Varsity Wrestling 01/08/2027 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
 "id": "t3_1ym47uc",
 "title": "Nano gpt leaving NYC.",
 "sub": "SillyTavernAI",
@@ -7431,6 +7591,18 @@
 "author": "",
 "lists": [],
 "snippet": "Leaving NYC Metro / Long Island for Arizona. Has anyone left the NYC ... Moving from NYC. 33. 28. Moving from NJ-Massachusetts \u00b7 r/relocating. \u2022 3mo ...",
+"why": ""
+},
+{
+"id": "https://parking.com/boston/events/10549010/fenway-bowl-james-madison-vs-pittsburgh-12-26",
+"title": "Event (Fenway Bowl: James Madison vs Pittsburgh - December 26th, 2026 02:00PM) - Parking.com",
+"sub": "",
+"where": "parking.com",
+"url": "https://parking.com/boston/events/10549010/fenway-bowl-james-madison-vs-pittsburgh-12-26",
+"t": 1797441575,
+"author": "",
+"lists": [],
+"snippet": "Fenway Bowl: James Madison vs Pittsburgh. 02:00PM - 05:00PM. See all Events at Boston Red Sox. Distance. DistancePrice. 2 Products. Select Vehicle ...",
 "why": ""
 },
 {
@@ -13204,176 +13376,8 @@
 "lists": [],
 "snippet": "Trying to make sure I ask all the right questions.",
 "why": ""
-},
-{
-"id": "t3_1ykc595",
-"title": "AITA: roommate is away for 2 months and her friend is staying in her room",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykc595/aita_roommate_is_away_for_2_months_and_her_friend/",
-"t": 1797222605,
-"author": "",
-"lists": [],
-"snippet": "Then her parents are absolutely not staying in the apt. You tell your roommate that if the friend brings her parents into the apartment, you're ...",
-"why": ""
-},
-{
-"id": "t3_1ykb2g4",
-"title": "HUGE furnished master bedroom in LIC - $1.8K(slightly negotiable) - ROOMMATE NEEDED ASAP",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykb2g4/huge_furnished_master_bedroom_in_lic_18kslightly/",
-"t": 1797222605,
-"author": "",
-"lists": [],
-"snippet": "Looking for a roommate to sublet a furnished room in a 2BR in Long Island City, right next to Court Sq (7, E, M, G). The room: Comes furnished ...",
-"why": ""
-},
-{
-"id": "t3_1ykbddj",
-"title": "Pearl & Pine",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykbddj/pearl_pine/",
-"t": 1797222605,
-"author": "",
-"lists": [],
-"snippet": "Hi All, Does anyone currently live at pearl & pine in Fidi? Opinions? I've heard mixed reviews but seems like the amenities are completed at this\u2026",
-"why": ""
-},
-{
-"id": "t3_1yk9luk",
-"title": "[Sublet] Jan 4 \u2013 Apr 30 | 3333 Broadway (137th St) | Furnished, Doorman Building",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yk9luk/sublet_jan_4_apr_30_3333_broadway_137th_st_2250mo/",
-"t": 1797222605,
-"author": "",
-"lists": [],
-"snippet": "January 4 \u2013 April 30 Location: 3333 Broadway at 137th St. The 1 train station is right outside, and Columbia and CCNY are both within walking\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykbgek",
-"title": "What should a buyer's agent actually be doing beyond scheduling showings and drafting offers?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykbgek/what_should_a_buyers_agent_actually_be_doing/",
-"t": 1797222603,
-"author": "",
-"lists": [],
-"snippet": "First-time homebuyers here. We've been working with our realtor for a few weeks, but I'm starting to question what value they're actually adding.",
-"why": ""
-},
-{
-"id": "t3_1ykd27h",
-"title": "Woohoo! First home, we did it!! Got the keys. Flower Mound, TX, $556k, 6.875%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykd27h/woohoo_first_home_we_did_it_got_the_keys_flower/",
-"t": 1797222603,
-"author": "",
-"lists": [],
-"snippet": "122 votes, 14 comments. Well thats wild. I grew up in flower mound and live in lantana now. Congrats!",
-"why": ""
-},
-{
-"id": "t3_1ykbzsi",
-"title": "Made it! Port Moody BC | $1.3m CAD | 3.8% 5yr var",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykbzsi/made_it_port_moody_bc_13m_cad_38_5yr_var/",
-"t": 1797222603,
-"author": "",
-"lists": [],
-"snippet": "53 votes, 11 comments. Took possession of our presale townhome in early December. Managed just 15% down so we're excited for our $6k / month ...",
-"why": ""
-},
-{
-"id": "t3_1ykcuou",
-"title": "Disappointed after home inspection",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykcuou/disappointed_after_home_inspection/",
-"t": 1797222603,
-"author": "",
-"lists": [],
-"snippet": "Please don't respond just walk away. We're under contract on a home and we want to make this work for us within reason. What are your thoughts on\u2026",
-"why": ""
-},
-{
-"id": "t3_1yk9g8k",
-"title": "Need a solid advice.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yk9g8k/need_a_solid_advice/",
-"t": 1797222603,
-"author": "",
-"lists": [],
-"snippet": "Good day, I am planning to buy my new home, however I would like to know your suggestions in which areas in where to buy, I would like to know an\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykcjej",
-"title": "We are buying new build and our independent inspector found these bowed walls. How ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykcjej/we_are_buying_new_build_and_our_independent/",
-"t": 1797222603,
-"author": "",
-"lists": [],
-"snippet": "Agent here. Short answer: probably not a structural problem, but it's a real builder fix, so don't let it slide. On a new build, ...",
-"why": ""
-},
-{
-"id": "t3_1ykc8uv",
-"title": "self-employed income, bank statement loans, and building a home. Are we out of options?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykc8uv/firsttime_homebuyers_selfemployed_income_bank/",
-"t": 1797222603,
-"author": "",
-"lists": [],
-"snippet": "I have a W-2 job in healthcare and have been in the same career field for several years. However, I am considering changing employers, and my income ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/cranford-vs-westfield/12-19-2026/?c=fe4c55e3-b3f7-4beb-b445-ce5103200982",
-"title": "Westfield vs Cranford | Basketball | 12/19/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/girls/game/cranford-vs-westfield/12-19-2026/?c=fe4c55e3-b3f7-4beb-b445-ce5103200982",
-"t": 1797221503,
-"author": "",
-"lists": [],
-"snippet": "The Westfield varsity basketball team has an away non-conference game @ Cranford (NJ) on Saturday, December 19 @ 10:30a.",
-"why": ""
-},
-{
-"id": "t3_1ykcp4o",
-"title": "MTN Summit vs. MTN Pure",
-"sub": "Backcountry",
-"where": "r/Backcountry",
-"url": "https://www.reddit.com/r/Backcountry/comments/1ykcp4o/mtn_summit_vs_mtn_pure/",
-"t": 1797218372,
-"author": "",
-"lists": [],
-"snippet": "MTN Summit vs. MTN Pure. I'm looking for a pin binding for my QST Echos. I'm interested in the Summit and Pure. I used to have G3ion and another ...",
-"why": ""
-},
-{
-"id": "t3_1yjunxk",
-"title": "r/newjersey on Reddit: MLB Hall of Famer and Passaic County legend Larry Doby was born ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yjunxk/mlb_hall_of_famer_and_passaic_county_legend_larry/",
-"t": 1797218083,
-"author": "",
-"lists": [],
-"snippet": "MLB Hall of Famer and Passaic County legend Larry Doby was born on this date in 1923. Paterson Eastside HS grad (class of '42); three-sport all-state ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 173
+"checked_today": 166
 }
