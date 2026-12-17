@@ -1,5 +1,5 @@
 {
-"checked": 1797519606,
+"checked": 1797520505,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1952,7 +1952,7 @@
 },
 {
 "key": "commute",
-"count": 33
+"count": 34
 },
 {
 "key": "schools",
@@ -1980,26 +1980,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.maxpreps.com/news/3M5twXtWMkKi-81G3Skajw/soccer-recap-montclair-blanks-bonita--how-to-watch.htm",
-"t": 1797090113,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-upland/jv/12-17-2026/?c=ce3b6308-383a-47ac-97b9-da148ea51239",
-"t": 1797089811,
-"topics": []
-},
-{
-"id": "t3_1yj7k02",
-"t": 1797096068,
-"topics": []
-},
-{
-"id": "t3_1yj7jsp",
-"t": 1797096068,
-"topics": []
-},
 {
 "id": "t3_1yj215e",
 "t": 1797097864,
@@ -6224,9 +6204,79 @@
 "id": "t3_1yn1r1s",
 "t": 1797516849,
 "topics": []
+},
+{
+"id": "t3_1yn28nh",
+"t": 1797520455,
+"topics": []
+},
+{
+"id": "t3_1yn2qmq",
+"t": 1797520455,
+"topics": []
+},
+{
+"id": "t3_1yn3yl1",
+"t": 1797520455,
+"topics": []
+},
+{
+"id": "t3_1yn2s1g",
+"t": 1797520457,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yn2s1g",
+"title": "path 33rd",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yn2s1g/path_33rd/",
+"t": 1797520457,
+"author": "",
+"lists": [],
+"snippet": "can hoboken plz have more trains running to 33rd during commuting hours? a lot of companies have been requiring more in person days so the foot\u2026",
+"why": ""
+},
+{
+"id": "t3_1yn28nh",
+"title": "Mikie Sherrill judicial nominee once said, 'Straight white Men should be done in our ranks'",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn28nh/mikie_sherrill_judicial_nominee_once_said/",
+"t": 1797520455,
+"author": "",
+"lists": [],
+"snippet": "yeah, a random facebook comment reacting to trump getting elected isnt something im going to get upset about. less than nothing.",
+"why": ""
+},
+{
+"id": "t3_1yn2qmq",
+"title": "Happy Thursday-broke my one egg yolk-enjoyed it anyway",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn2qmq/happy_thursdaybroke_my_one_egg_yolkenjoyed_it/",
+"t": 1797520455,
+"author": "",
+"lists": [],
+"snippet": "In public I hate when this happens but in private I fuckin love a sloppy egg yolky croissant.",
+"why": ""
+},
+{
+"id": "t3_1yn3yl1",
+"title": "New Jersey Prison Rejected NFL Star From Holding Daughter Before She Died of Cancer",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn3yl1/new_jersey_prison_rejected_nfl_star_from_holding/",
+"t": 1797520455,
+"author": "",
+"lists": [],
+"snippet": "Former Philadelphia Eagles RB Wendell Smallwood spoke of his fight to hold his cancer-battling daughter for the last time.",
+"why": ""
+},
 {
 "id": "t3_1yn1hap",
 "title": "Just arrived had to share!",
@@ -13378,56 +13428,8 @@
 "lists": [],
 "snippet": "When the protestors were cleaning up to go home, the church staff called the cops on them. Literally did this once both the protest and the nativity ...",
 "why": ""
-},
-{
-"id": "t3_1ykmdqu",
-"title": "Happy birthday to model/actress and Bergen County legend Barbara Ferreira. Raised in ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykmdqu/happy_birthday_to_modelactress_and_bergen_county/",
-"t": 1797269298,
-"author": "",
-"lists": [],
-"snippet": "Raised in Maywood; 2014 Hackensack HS grad; best known for her role as Kat Hernandez in the HBO series Euphoria; made her film debut in the 2020 film ...",
-"why": ""
-},
-{
-"id": "t3_1yk2w8u",
-"title": "Mother Leeds and Child painting is done! (With close up)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yk2w8u/mother_leeds_and_child_painting_is_done_with/",
-"t": 1797269298,
-"author": "",
-"lists": [],
-"snippet": "Its that pointillism? I love it!!!",
-"why": ""
-},
-{
-"id": "t3_1ykm1dv",
-"title": "Middlesex County looks like a New Jersey that got smushed in the mail",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykm1dv/middlesex_county_looks_like_a_new_jersey_that_got/",
-"t": 1797269298,
-"author": "",
-"lists": [],
-"snippet": "323 votes, 23 comments. Its funny too if you think about it middlesex has tiny parts of all of new jersey, its got the rural bits, the shoreline.",
-"why": ""
-},
-{
-"id": "https://cfbtrack.com/games/matchup/2026/401874418",
-"title": "James Madison vs Pittsburgh Matchup Preview | CFBTrack",
-"sub": "",
-"where": "cfbtrack.com",
-"url": "https://cfbtrack.com/games/matchup/2026/401874418",
-"t": 1797268532,
-"author": "",
-"lists": [],
-"snippet": "Preview James Madison vs Pittsburgh with kickoff, TV, venue, matchup history, betting line, and team context.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 173
+"checked_today": 174
 }
