@@ -1,5 +1,5 @@
 {
-"checked": 1797526823,
+"checked": 1797527746,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1987,12 +1987,12 @@
 "count": 30
 },
 {
-"key": "coop",
+"key": "family",
 "count": 6
 },
 {
-"key": "family",
-"count": 6
+"key": "coop",
+"count": 5
 },
 {
 "key": "selling",
@@ -2008,18 +2008,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-the-webb-school-gauls-claremont/freshman/12-17-2026/?c=34427945-69b5-45c9-9b9e-edc2949b0f72",
-"t": 1797089811,
-"topics": []
-},
-{
-"id": "t3_1yjanoj",
-"t": 1797103191,
-"topics": [
-"coop"
-]
-},
 {
 "id": "t3_1yj965u",
 "t": 1797103191,
@@ -6250,9 +6238,55 @@
 "id": "t3_1yn5xtx",
 "t": 1797526777,
 "topics": []
+},
+{
+"id": "t3_1yn6dle",
+"t": 1797527693,
+"topics": []
+},
+{
+"id": "t3_1ymtdai",
+"t": 1797527693,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn6dle",
+"title": "Security deposit Return Urgent",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn6dle/security_deposit_return_urgent/",
+"t": 1797527693,
+"author": "",
+"lists": [],
+"snippet": "I never moved into the unit or signed a lease. Landlord is now claiming the security deposit is non refundable. I t was never a holding fee and no ...",
+"why": ""
+},
+{
+"id": "t3_1yn3e7x",
+"title": "ISO Christmas Decked out Bar/Restaurant",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn3e7x/iso_christmas_decked_out_barrestaurant/",
+"t": 1797527693,
+"author": "",
+"lists": [],
+"snippet": "Preferably in Burlington county (that's NOT Philly) but also curious to know what's out there in general.",
+"why": ""
+},
+{
+"id": "t3_1ymtdai",
+"title": "Best fence and retaining wall company in Bergen County?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymtdai/best_fence_and_retaining_wall_company_in_bergen/",
+"t": 1797527693,
+"author": "",
+"lists": [],
+"snippet": "It's been 2 years since I moved in my home in Cliffside Park. The home was built in 2023 but the retaining wall and fence already failed with the\u2026",
+"why": ""
+},
 {
 "id": "t3_1yn5ypg",
 "title": "Our taxes might actually go down!",
@@ -13416,44 +13450,8 @@
 "lists": [],
 "snippet": "I work security, I just got this job. They aren't paying me the big bucks by any means I'm making a little over 25k right now as I just started, ...",
 "why": ""
-},
-{
-"id": "t3_1yksamb",
-"title": "Condos in Calgary",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yksamb/condos_in_calgary/",
-"t": 1797269307,
-"author": "",
-"lists": [],
-"snippet": "Hey, I'm thinking about moving from Regina to Calgary and buying a condo or townhouse for around $300K. Just wanted to get your opinion on ...",
-"why": ""
-},
-{
-"id": "t3_1ykr0tg",
-"title": "NACA Review for First Time Homebuyer",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykr0tg/naca_review_for_first_time_homebuyer/",
-"t": 1797269307,
-"author": "",
-"lists": [],
-"snippet": "Your counselor will help you understand your savings pattern month to month to give you a solid picture of what kind of house you can afford. It only ...",
-"why": ""
-},
-{
-"id": "t3_1ykqm01",
-"title": "Polybutylene Pipes",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykqm01/polybutylene_pipes/",
-"t": 1797269307,
-"author": "",
-"lists": [],
-"snippet": "Apparently the pressure/backflow preventer was replaced and pex was seen there but all other pipes are listed as Polybutylene. It's 30 years old at ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 176
+"checked_today": 177
 }
