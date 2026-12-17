@@ -1,5 +1,5 @@
 {
-"checked": 1797512381,
+"checked": 1797513294,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1980,21 +1980,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.facebook.com/alenakornievich/videos/james-madison-vs-new-utrecht-danial-126-lbs-every-match-is-another-opportunity-t/1609866467612405/",
-"t": 1797091960,
-"topics": []
-},
-{
-"id": "t3_1yj7qvo",
-"t": 1797094260,
-"topics": []
-},
-{
-"id": "t3_1yj5bkb",
-"t": 1797095159,
-"topics": []
-},
 {
 "id": "t3_1yj5ojg",
 "t": 1797095159,
@@ -6228,9 +6213,60 @@
 "id": "t3_1ymy412",
 "t": 1797512337,
 "topics": []
+},
+{
+"id": "t3_1yn0t1w",
+"t": 1797513240,
+"topics": []
+},
+{
+"id": "t3_1yn0giv",
+"t": 1797513240,
+"topics": []
+},
+{
+"id": "t3_1yn0tqx",
+"t": 1797513251,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn0tqx",
+"title": "UWS Sold",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yn0tqx/uws_sold/",
+"t": 1797513251,
+"author": "",
+"lists": [],
+"snippet": "Just wanted to show example of what you get for your money in prime West 70s. This is a three bed, two bath, shy of 1400 square foot apartment.",
+"why": ""
+},
+{
+"id": "t3_1yn0t1w",
+"title": "Happy birthday to actress and Hunterdon County legend Emma Bell. Born in Weehawken ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn0t1w/happy_birthday_to_actress_and_hunterdon_county/",
+"t": 1797513240,
+"author": "",
+"lists": [],
+"snippet": "Born in Weehawken; raised in Flemington/Readington; alumni of Hunterdon Central Regional HS; best known for Frozen, Final Destination 5, The Walking ...",
+"why": ""
+},
+{
+"id": "t3_1yn0giv",
+"title": "The Peterpank Diner opened on this date in 1957 on Route 9 in Sayreville. It would close on ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn0giv/the_peterpank_diner_opened_on_this_date_in_1957/",
+"t": 1797513240,
+"author": "",
+"lists": [],
+"snippet": "I stopped by there once when I first moved to Jersey, I think it's now either the Starbucks or a Verizon store and a clinic. Don't remember which\u2026",
+"why": ""
+},
 {
 "id": "t3_1ymy412",
 "title": "Advice for new grad moving to NYC for first job?",
@@ -13394,44 +13430,8 @@
 "lists": [],
 "snippet": "I've loved living here, and I'm moving, so I'm looking for someone to take over the lease, properly through the building, and hopefully love this\u2026",
 "why": ""
-},
-{
-"id": "https://www.winsipedia.com/games/james-madison/vs/mars-hill",
-"title": "James Madison vs. Mars Hill Game-by-Game Results & Scores | Winsipedia",
-"sub": "",
-"where": "winsipedia.com",
-"url": "https://www.winsipedia.com/games/james-madison/vs/mars-hill",
-"t": 1797263604,
-"author": "",
-"lists": [],
-"snippet": "Complete game-by-game results for the James Madison vs. Mars Hill football series. View dates, scores, and bowl game matchups between these ...",
-"why": ""
-},
-{
-"id": "t3_1ykn1yc",
-"title": "\u201cJesus, take the wheel\u201d would've saved characters, PANYNJ",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykn1yc/jesus_take_the_wheel_wouldve_saved_characters/",
-"t": 1797263281,
-"author": "",
-"lists": [],
-"snippet": "We live close to JSQ and I can hear the train running, but the words 'temporary fix' and 'doing our best' (particularly since I know what their ...",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=BTi1k0a0bIQ",
-"title": "Summit vs Livingston | High School Boys Ice Hockey - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=BTi1k0a0bIQ",
-"t": 1797262987,
-"author": "",
-"lists": [],
-"snippet": "Summit vs Livingston | High School Boys Ice Hockey Watch : Click Link In Live Chat Pin Date : Monday 12/14/2026 \u23f0 Time : 4pm Location ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 171
 }
