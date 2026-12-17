@@ -1,5 +1,5 @@
 {
-"checked": 1797535133,
+"checked": 1797536037,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2008,16 +2008,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yje4qe",
-"t": 1797118735,
-"topics": []
-},
-{
-"id": "t3_1yjed38",
-"t": 1797118735,
-"topics": []
-},
 {
 "id": "t3_1yjdh22",
 "t": 1797118735,
@@ -6243,9 +6233,55 @@
 "id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam4ee3e94854",
 "t": 1797492343,
 "topics": []
+},
+{
+"id": "t3_1yn70lk",
+"t": 1797535995,
+"topics": []
+},
+{
+"id": "t3_1yn9ttk",
+"t": 1797535995,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn70lk",
+"title": "private 1BR in a 3BR/2BA on Roosevelt Island, Jan to end of May, $1850/mo",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yn70lk/sublease_female_roommate_wanted_private_1br_in_a/",
+"t": 1797535995,
+"author": "",
+"lists": [],
+"snippet": "Hi all! I'm looking for a female subleaser to take over my room from January through the end of May. The room and apartment \u2022 \u2060Private bedroom in ...",
+"why": ""
+},
+{
+"id": "t3_1yn9ttk",
+"title": "My spouse and I make 70x rent for our gross income and have ~800 credit scores ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yn9ttk/my_spouse_and_i_make_70x_rent_for_our_gross/",
+"t": 1797535995,
+"author": "",
+"lists": [],
+"snippet": "We're only a bit below because we both dump 25% of our paychecks into our Roth 401(k)s and an ESPP. We also have very stable careers, a decent\u2026",
+"why": ""
+},
+{
+"id": "t3_1ykur4h",
+"title": "Should I let my roommate sublet during Christmas?!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ykur4h/should_i_let_my_roommate_sublet_during_christmas/video/",
+"t": 1797535995,
+"author": "",
+"lists": [],
+"snippet": "38 votes, 73 comments. I'm relatively new to NYC and not sure what the norms are around this. My roommate is going to her parents for two weeks ...",
+"why": ""
+},
 {
 "id": "t3_1yn5beq",
 "title": "Right before my eyes",
@@ -13408,42 +13444,6 @@
 "author": "",
 "lists": [],
 "snippet": "Is $90k a year enough to live comfortably alone in NYC? Moving from Europe Hi everyone! I need some honest opinions from people who actually live ...",
-"why": ""
-},
-{
-"id": "t3_1ykumwi",
-"title": "Moving to NYC in 2027, looking for career advice, side gigs, etc.",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ykumwi/moving_to_nyc_in_2027_looking_for_career_advice/",
-"t": 1797279292,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm in my mid-20s, currently living in Charlotte, NC, and hoping to move to NYC sometime in mid to late 2027.",
-"why": ""
-},
-{
-"id": "t3_1ykw4l8",
-"title": "Bierman autism centers - feedback for parents?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykw4l8/bierman_autism_centers_feedback_for_parents/",
-"t": 1797279286,
-"author": "",
-"lists": [],
-"snippet": "I am evaluating the Bierman centers near my town for my 2.5yo son who has recently been diagnosed to be on the spectrum.",
-"why": ""
-},
-{
-"id": "t3_1ykvfxy",
-"title": "Some of the Many Lakes & Reservoirs of North Jersey (on Slide Film)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykvfxy/some_of_the_many_lakes_reservoirs_of_north_jersey/",
-"t": 1797279286,
-"author": "",
-"lists": [],
-"snippet": "For such a small state, New Jersey is home to a surprising number of natural and manmade lakes. Looking out from the shorelines of these lakes ...",
 "why": ""
 }
 ],
