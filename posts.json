@@ -1,8 +1,22 @@
 {
-"checked": 1797538171,
+"checked": 1797539314,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yna0e6",
+"title": "Rent Stabilized housing",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yna0e6/rent_stabilized_housing/",
+"t": 1797539270,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Can you guys recommend any tips on finding rent stable apartments/housing. My max budget is 2200.",
+"why": ""
+},
 {
 "id": "t3_1yn5xtx",
 "title": "Looking for 1BR apartment in Jersey City- Journal Square/Downtown",
@@ -1975,11 +1989,11 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
+"key": "commute",
 "count": 33
 },
 {
-"key": "commute",
+"key": "afford",
 "count": 32
 },
 {
@@ -2008,45 +2022,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjanxm",
-"t": 1797118740,
-"topics": []
-},
-{
-"id": "t3_1yje6y6",
-"t": 1797118740,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yjaogf",
-"t": 1797118740,
-"topics": []
-},
-{
-"id": "t3_1yjcjq2",
-"t": 1797118740,
-"topics": []
-},
-{
-"id": "t3_1yjdh6q",
-"t": 1797118740,
-"topics": []
-},
-{
-"id": "t3_1yje703",
-"t": 1797118742,
-"topics": []
-},
-{
-"id": "t3_1yjdh9h",
-"t": 1797118742,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yjg6fp",
 "t": 1797118742,
@@ -6243,9 +6218,132 @@
 "id": "t3_1yn89yh",
 "t": 1797538121,
 "topics": []
+},
+{
+"id": "t3_1ymsb0a",
+"t": 1797539264,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yn4i8k",
+"t": 1797539264,
+"topics": []
+},
+{
+"id": "t3_1yn6vxc",
+"t": 1797539264,
+"topics": []
+},
+{
+"id": "t3_1yn5phj",
+"t": 1797539264,
+"topics": []
+},
+{
+"id": "t3_1yna0e6",
+"t": 1797539270,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ync7zy",
+"t": 1797539275,
+"topics": []
+},
+{
+"id": "t3_1yn8jex",
+"t": 1797539275,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ync7zy",
+"title": "I have a friend who wants to take over my apt / lease and willing to go through application ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ync7zy/i_have_a_friend_who_wants_to_take_over_my_apt/",
+"t": 1797539275,
+"author": "",
+"lists": [],
+"snippet": "The apartment building rejects it without providing any reason. But gave two options: one month extra rent to surrender / release. Or vacate FIRST and ...",
+"why": ""
+},
+{
+"id": "t3_1yn8jex",
+"title": "[$2500] East Village Room Listing",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yn8jex/2500_east_village_room_listing/",
+"t": 1797539275,
+"author": "",
+"lists": [],
+"snippet": "The room: $2500 a month. Street-facing massive window. Unfurnished. Heat and water are included. Electricity and wifi are split with the roommates.",
+"why": ""
+},
+{
+"id": "t3_1ynbeyo",
+"title": "How's my loan estimate looking?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ynbeyo/hows_my_loan_estimate_looking/",
+"t": 1797539272,
+"author": "",
+"lists": [],
+"snippet": "I've attached both the original interest rate estimate (7.25%) along with a second estimate of us purchasing 1 point down (6.875%). 30 year\u2026",
+"why": ""
+},
+{
+"id": "t3_1ymsb0a",
+"title": "TIL in 1892, New Jersey had a bicycle monorail where commuters pedaled special bikes ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymsb0a/til_in_1892_new_jersey_had_a_bicycle_monorail/",
+"t": 1797539264,
+"author": "",
+"lists": [],
+"snippet": "Important to remember that many roads in this era were dirt, and biking on them was slow going. Fast things went on steel rails (and still do).",
+"why": ""
+},
+{
+"id": "t3_1yn4i8k",
+"title": "Notorious hit man Richard \"the Iceman\" Kuklinski was arrested on this date in 1986 after ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn4i8k/notorious_hit_man_richard_the_iceman_kuklinski/",
+"t": 1797539264,
+"author": "",
+"lists": [],
+"snippet": "Dude was a scumbag AND a liar. Claims to have killed over 200+ people. Dudes a fucking loser that wanted attention and he got it until he died as ...",
+"why": ""
+},
+{
+"id": "t3_1yn6vxc",
+"title": "Kim: \"I'm glad that you're throwing your career staff under the bus\"",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn6vxc/kim_im_glad_that_youre_throwing_your_career_staff/",
+"t": 1797539264,
+"author": "",
+"lists": [],
+"snippet": "417 votes, 42 comments. Leaders are responsible for the work their department/agency/employees. We shouldn't accept \u201cI don't know/ I'm not aware/ ...",
+"why": ""
+},
+{
+"id": "t3_1yn5phj",
+"title": "Help me find this location!!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn5phj/help_me_find_this_location/",
+"t": 1797539264,
+"author": "",
+"lists": [],
+"snippet": "This video cannot be played. ... A person rides a horse in a sandy arena, practicing equestrian skills. Apparently this is somewhere in North ...",
+"why": ""
+},
 {
 "id": "t3_1yn89yh",
 "title": "Below SRO closed?",
@@ -6904,6 +7002,18 @@
 "author": "",
 "lists": [],
 "snippet": "Arson Investigators can arrest people. They go through both a fire academy and a police academy. Sound_Machine_JC.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/me/basketball/game/madison-vs-telstar-bethel/12-23-2026/?c=82abaf97-a67f-4cb1-83b7-fb97aaedfae3",
+"title": "Madison vs Telstar | Basketball | 12/23/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/me/basketball/game/madison-vs-telstar-bethel/12-23-2026/?c=82abaf97-a67f-4cb1-83b7-fb97aaedfae3",
+"t": 1797516331,
+"author": "",
+"lists": [],
+"snippet": "The Madison varsity basketball team has an away conference game @ Telstar (Bethel, ME) on Wednesday, December 23 @ 5:30p.",
 "why": ""
 },
 {
@@ -13349,104 +13459,8 @@
 "lists": [],
 "snippet": "Conductor has your bag and turned it into lost and found at Hoboken. Upvote 4. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
 "why": ""
-},
-{
-"id": "t3_1yks09q",
-"title": "Seeking Stool Donor For FMT In Bergen County",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yks09q/seeking_stool_donor_for_fmt_in_bergen_county/",
-"t": 1797290657,
-"author": "",
-"lists": [],
-"snippet": "Mid-30s NJ resident here with a strange but totally serious request. I posted here a while back and the response was more positive than I ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/game/morristown-vs-oldenburg-academy/freshman/12-14-2026/?c=194fe3be-ed0f-4c98-b9f4-19c0da1eb76b",
-"title": "Morristown vs Oldenburg Academy | Basketball | 12/14/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/in/basketball/game/morristown-vs-oldenburg-academy/freshman/12-14-2026/?c=194fe3be-ed0f-4c98-b9f4-19c0da1eb76b",
-"t": 1797290216,
-"author": "",
-"lists": [],
-"snippet": "The Morristown freshman basketball team is at their away non-conference game @ Oldenburg Academy (Oldenburg, IN).",
-"why": ""
-},
-{
-"id": "t3_1yl0d6z",
-"title": "Anyone looking for housing in Mercer county? Ewing Township",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yl0d6z/anyone_looking_for_housing_in_mercer_county_ewing/",
-"t": 1797289540,
-"author": "",
-"lists": [],
-"snippet": "We have a roommate moving out in \u201c2-4 months\u201d and are looking for someone to replace them. Rent is 900 plus utilities that are shared evenly, ...",
-"why": ""
-},
-{
-"id": "https://www.chathamstartribune.com/sports/article_4f2d1274-4afe-419f-8554-b8f58686a560.html",
-"title": "Chatham girls hoops takes four of five | Sports | chathamstartribune.com",
-"sub": "",
-"where": "chathamstartribune.com",
-"url": "https://www.chathamstartribune.com/sports/article_4f2d1274-4afe-419f-8554-b8f58686a560.html",
-"t": 1797286282,
-"author": "",
-"lists": [],
-"snippet": "Here's a recap of each game. Chatham vs. Halifax County. Both teams entered the fourth quarter locked into a 29-29 tie. However, Chatham (2-2) ...",
-"why": ""
-},
-{
-"id": "t3_1ykwzww",
-"title": "Tipping building staff?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykwzww/tipping_building_staff/",
-"t": 1797285612,
-"author": "",
-"lists": [],
-"snippet": "I live in a big building with A LOT of doormen, concierge, maintenence, and other staff. This is my first time living in an apartment building in ...",
-"why": ""
-},
-{
-"id": "t3_1ykt0ma",
-"title": "$6500 Gorgeous corner 1 bed with den with high move incentives (E39th st)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykt0ma/6500_gorgeous_corner_1_bed_with_den_with_high/",
-"t": 1797285612,
-"author": "",
-"lists": [],
-"snippet": "Welcome to PH2B at 255 East 39th Street, where luxury living meets urban charm. This Penthouse 1 bedroom with mini office den, has corner exposure ...",
-"why": ""
-},
-{
-"id": "t3_1ykwg2p",
-"title": "Just did inspection and need more honest advice",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykwg2p/just_did_inspection_and_need_more_honest_advice/",
-"t": 1797283810,
-"author": "",
-"lists": [],
-"snippet": "Hello! I posted a week or so ago about making an offer on a 499K home in New England. Thanks for all your advice on that post!",
-"why": ""
-},
-{
-"id": "t3_1ykvwtc",
-"title": "Help w/Seller Ask",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykvwtc/help_wseller_ask/",
-"t": 1797283810,
-"author": "",
-"lists": [],
-"snippet": "My realtor just reached out with an ask/offer from the seller. Looking for some additional thoughts/advice here. Currently we are set to close 1/5 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 161
+"checked_today": 166
 }
