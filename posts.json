@@ -1,8 +1,22 @@
 {
-"checked": 1797524119,
+"checked": 1797525023,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ymoegp",
+"title": "Potential red flags with moving in with someone unemployed (but actively looking for work)?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ymoegp/potential_red_flags_with_moving_in_with_someone/",
+"t": 1797524981,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I am apartment hunting and looking for prospective roommates. I met a dude who graduates from college this month but doesn't have a job lined up.",
+"why": ""
+},
 {
 "id": "t3_1ymoeu3",
 "title": "Potential red flags with moving in with someone unemployed (but actively looking for work)?",
@@ -1980,16 +1994,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yj8zd0",
-"t": 1797100656,
-"topics": []
-},
-{
-"id": "t3_1yj8zy4",
-"t": 1797100656,
-"topics": []
-},
 {
 "id": "t3_1yj97hn",
 "t": 1797102276,
@@ -6222,9 +6226,31 @@
 "id": "t3_1yn56cy",
 "t": 1797524066,
 "topics": []
+},
+{
+"id": "t3_1yn1sno",
+"t": 1797524977,
+"topics": []
+},
+{
+"id": "t3_1ymoegp",
+"t": 1797524981,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn1sno",
+"title": "I don't think I want to move here anymore",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yn1sno/i_dont_think_i_want_to_move_here_anymore/",
+"t": 1797524977,
+"author": "",
+"lists": [],
+"snippet": "My husband got a new job in the city and we planned to relocate for his work. I've always loved coming here but haven't been back since 2023.",
+"why": ""
+},
 {
 "id": "t3_1yn5d64",
 "title": "4.5 month old sisters ready for adoption",
@@ -13412,20 +13438,8 @@
 "lists": [],
 "snippet": "Does anyone know if there is a program where volunteers can walk dogs? I used to do that when it was Liberty Humane Society but haven't heard\u2026",
 "why": ""
-},
-{
-"id": "t3_1ykq1ua",
-"title": "Will pay: looking to borrow a PS5 or Xbox Series X/S with GTA 6 for about a week",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykq1ua/will_pay_looking_to_borrow_a_ps5_or_xbox_series/",
-"t": 1797269302,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm a grad student at Stevens and really want to play GTA 6, but buying a console plus the game just for this isn't worth it for me ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 172
+"checked_today": 173
 }
