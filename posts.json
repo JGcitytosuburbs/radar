@@ -1,5 +1,5 @@
 {
-"checked": 1797544475,
+"checked": 1797545702,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2009,7 +2009,7 @@
 },
 {
 "key": "afford",
-"count": 32
+"count": 33
 },
 {
 "key": "schools",
@@ -2037,31 +2037,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yj7xlp",
-"t": 1797118746,
-"topics": []
-},
-{
-"id": "t3_1yjc7j0",
-"t": 1797118746,
-"topics": []
-},
-{
-"id": "t3_1yjdg1d",
-"t": 1797118746,
-"topics": []
-},
-{
-"id": "t3_1yjdchl",
-"t": 1797118746,
-"topics": []
-},
-{
-"id": "t3_1yjiqoq",
-"t": 1797132179,
-"topics": []
-},
 {
 "id": "t3_1yjipos",
 "t": 1797132179,
@@ -6276,9 +6251,96 @@
 "id": "t3_1yn80y7",
 "t": 1797543334,
 "topics": []
+},
+{
+"id": "t3_1yndcss",
+"t": 1797545649,
+"topics": []
+},
+{
+"id": "t3_1yncz0c",
+"t": 1797545649,
+"topics": []
+},
+{
+"id": "t3_1yncuv1",
+"t": 1797545649,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ync472",
+"t": 1797545651,
+"topics": []
+},
+{
+"id": "t3_1yndlil",
+"t": 1797545651,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ync472",
+"title": "Shirts from PD or FD?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ync472/shirts_from_pd_or_fd/",
+"t": 1797545651,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know if the police department or fire department have shirts to buy? I know some places to but I wasn't sure how I could go about it ...",
+"why": ""
+},
+{
+"id": "t3_1yndlil",
+"title": "Dog walker Jersey City Heights",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yndlil/dog_walker_jersey_city_heights/",
+"t": 1797545651,
+"author": "",
+"lists": [],
+"snippet": "anyone have good recommendations for a dog walker located in the heights? I'm going away for a week in January and my bf needs help with a few ...",
+"why": ""
+},
+{
+"id": "t3_1yndcss",
+"title": "NYE recs? road trip",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yndcss/nye_recs_road_trip/",
+"t": 1797545649,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, I am looking for recommendations for somewhere to go with my husband new years eve and for the weekend? Driving distance from Ocean\u2026",
+"why": ""
+},
+{
+"id": "t3_1yncz0c",
+"title": "What's Happening In NJ This Weekend | 12/18-12/20 | Broken out by county",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yncz0c/whats_happening_in_nj_this_weekend_12181220/",
+"t": 1797545649,
+"author": "",
+"lists": [],
+"snippet": "New Jersey Event Atlas from Raccoon Media Network: county map, tradition guides, verified dates, and official-source provenance for festivals ...",
+"why": ""
+},
+{
+"id": "t3_1yncuv1",
+"title": "Recommendations? Affordable Wedding Photographer + Videographer \u2013 Mid October 2027",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yncuv1/recommendations_affordable_wedding_photographer/",
+"t": 1797545649,
+"author": "",
+"lists": [],
+"snippet": "Hi all, My fianc\u00e9e and I are getting married on Saturday, October 16, 2027, and we're looking for a photographer and a videographer.",
+"why": ""
+},
 {
 "id": "t3_1yne15j",
 "title": "Am I stupid or do mortgage lenders make their rates confusing on purpose?",
@@ -13418,68 +13480,8 @@
 "lists": [],
 "snippet": "Hello everyone! Shot in the dark, im looking for an available room or sublet starting Jan 4th 2027. My budget is $1400 for rent and 20-150 ...",
 "why": ""
-},
-{
-"id": "t3_1yl0mir",
-"title": "I bought a house with a fireplace",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl0mir/i_bought_a_house_with_a_fireplace/",
-"t": 1797292441,
-"author": "",
-"lists": [],
-"snippet": "And it's the worst decision I could have made. I signed a document at closing that says I would get a fireplace inspection to make sure it's in ...",
-"why": ""
-},
-{
-"id": "t3_1yl07i3",
-"title": "I DID IT! PA, 325k @5.75%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl07i3/i_did_it_pa_325k_575/",
-"t": 1797292441,
-"author": "",
-"lists": [],
-"snippet": "New build but short sale. My lowball offer went through and got a decent rate. Inspections came back with a basically flawless bill of health.",
-"why": ""
-},
-{
-"id": "t3_1ykz6co",
-"title": "Water damage but no moisture detected, how serious is this?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykz6co/water_damage_but_no_moisture_detected_how_serious/",
-"t": 1797292441,
-"author": "",
-"lists": [],
-"snippet": "No moisture was detected. Floor framing sill plate and rim joists appear solid. Suspected prior leakage at the roof sidewall flashing (kickoff is ...",
-"why": ""
-},
-{
-"id": "t3_1ykzlen",
-"title": "House that rejected our offer at $720k just sold for $660k",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ykzlen/house_that_rejected_our_offer_at_720k_just_sold/",
-"t": 1797292441,
-"author": "",
-"lists": [],
-"snippet": "275 votes, 62 comments. There was house that I really liked. It was listed at $760k in March but only comped at $660k.",
-"why": ""
-},
-{
-"id": "t3_1ykzwvw",
-"title": "Looking for 1-2 Roommates to move into a 2-3 bed apartment in January",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykzwvw/looking_for_12_roommates_to_move_into_a_23_bed/",
-"t": 1797290668,
-"author": "",
-"lists": [],
-"snippet": "I have seen alot of decent options in Queens and Brooklyn. I am looking for people who have stable income and decent credit. I hate moving at the end ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 170
+"checked_today": 148
 }
