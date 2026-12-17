@@ -1,5 +1,5 @@
 {
-"checked": 1797516010,
+"checked": 1797516895,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1956,11 +1956,7 @@
 },
 {
 "key": "schools",
-"count": 32
-},
-{
-"key": "selling",
-"count": 6
+"count": 31
 },
 {
 "key": "coop",
@@ -1969,6 +1965,10 @@
 {
 "key": "family",
 "count": 6
+},
+{
+"key": "selling",
+"count": 5
 },
 {
 "key": "towns",
@@ -1980,30 +1980,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yj5ojg",
-"t": 1797095159,
-"topics": [
-"selling"
-]
-},
-{
-"id": "t3_1yj30t5",
-"t": 1797095159,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yj4xek",
-"t": 1797095159,
-"topics": []
-},
-{
-"id": "t3_1yj4bh0",
-"t": 1797095159,
-"topics": []
-},
 {
 "id": "https://www.maxpreps.com/news/3M5twXtWMkKi-81G3Skajw/soccer-recap-montclair-blanks-bonita--how-to-watch.htm",
 "t": 1797090113,
@@ -6228,9 +6204,77 @@
 "id": "t3_1yn0tqx",
 "t": 1797513251,
 "topics": []
+},
+{
+"id": "t3_1yn1hap",
+"t": 1797516849,
+"topics": []
+},
+{
+"id": "t3_1yn11qy",
+"t": 1797516849,
+"topics": []
+},
+{
+"id": "t3_1yn24f7",
+"t": 1797516849,
+"topics": []
+},
+{
+"id": "t3_1yn1r1s",
+"t": 1797516849,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn1hap",
+"title": "Just arrived had to share!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn1hap/just_arrived_had_to_share/",
+"t": 1797516849,
+"author": "",
+"lists": [],
+"snippet": "ah yes , the dumb BIRDS OF ______ bot post that gets posted every quarter.",
+"why": ""
+},
+{
+"id": "t3_1yn11qy",
+"title": "Hi all, can anyone recommend a good hand wash or detailer for my car in Jersey City? No ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn11qy/hi_all_can_anyone_recommend_a_good_hand_wash_or/",
+"t": 1797516849,
+"author": "",
+"lists": [],
+"snippet": "Steambach in the Newport mall garage is great if you're looking for a proper detailing with attention to detail. It's owned by a husband and wife and ...",
+"why": ""
+},
+{
+"id": "t3_1yn24f7",
+"title": "No Water Fountains Working @ Hamilton Park Fitness",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn24f7/no_water_fountains_working_hamilton_park_fitness/",
+"t": 1797516849,
+"author": "",
+"lists": [],
+"snippet": "since Monday. PSA: BYO\u2026 water.",
+"why": ""
+},
+{
+"id": "t3_1yn1r1s",
+"title": "3rd Alarm Last Night on Union St",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn1r1s/3rd_alarm_last_night_on_union_st/",
+"t": 1797516849,
+"author": "",
+"lists": [],
+"snippet": "Arson Investigators can arrest people. They go through both a fire academy and a police academy. Sound_Machine_JC.",
+"why": ""
+},
 {
 "id": "t3_1yn0tqx",
 "title": "UWS Sold",
@@ -13382,56 +13426,8 @@
 "lists": [],
 "snippet": "Preview James Madison vs Pittsburgh with kickoff, TV, venue, matchup history, betting line, and team context.",
 "why": ""
-},
-{
-"id": "https://www.winsipedia.com/cbb/james-madison/vs/penn-st",
-"title": "James Madison vs Penn State Basketball Series Record - Winsipedia",
-"sub": "",
-"where": "winsipedia.com",
-"url": "https://www.winsipedia.com/cbb/james-madison/vs/penn-st",
-"t": 1797267156,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Penn State Basketball: Series Record & History ... Record covers the games in our database, starting in 1991-92. Games before 1985 are ...",
-"why": ""
-},
-{
-"id": "t3_1yko0d2",
-"title": "Moving to NYC - Seeking Advice!",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yko0d2/moving_to_nyc_seeking_advice/",
-"t": 1797265088,
-"author": "",
-"lists": [],
-"snippet": "Hi! My husband (32) & I (31) currently live in downtown Chicago (West Loop, if any of you are familiar with the area) in a 3 bed/3 bath condo that ...",
-"why": ""
-},
-{
-"id": "t3_1ykqj6g",
-"title": "Hoboken Resist wants to De-ICE Port Authority",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ykqj6g/hoboken_resist_wants_to_deice_port_authority/",
-"t": 1797264598,
-"author": "",
-"lists": [],
-"snippet": "Yeah, no.",
-"why": ""
-},
-{
-"id": "t3_1ykq144",
-"title": "The Gotham, Paulus Hook 1BR (17th fl), $3400 locked thru Aug 2028, 6 min to PATH",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykq144/the_gotham_paulus_hook_1br_17th_fl_3400_locked/",
-"t": 1797264193,
-"author": "",
-"lists": [],
-"snippet": "I've loved living here, and I'm moving, so I'm looking for someone to take over the lease, properly through the building, and hopefully love this\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 173
 }
