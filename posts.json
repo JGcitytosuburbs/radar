@@ -1,5 +1,5 @@
 {
-"checked": 1797465910,
+"checked": 1797466821,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1800,20 +1800,6 @@
 ],
 "snippet": "I'm looking for a new apt. and posted on a classifieds section through my church. It is not unknown for scammers to respond to ads. Someone has\u2026",
 "why": ""
-},
-{
-"id": "t3_1ybd5sv",
-"title": "26F Artist/Dancer Looking for Studio/One Bedroom in Manhattan",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ybd5sv/26f_artistdancer_looking_for_studioone_bedroom_in/",
-"t": 1796256358,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi, I have been searching for over a month now for a new apartment. I previously had a one-bedroom in Hell's Kitchen with a dishwasher, so I was\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1924,11 +1910,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yin1sl",
-"t": 1797037411,
-"topics": []
-},
 {
 "id": "t3_1yiq0a0",
 "t": 1797037411,
@@ -6170,9 +6151,26 @@
 "id": "t3_1ymmj92",
 "t": 1797465865,
 "topics": []
+},
+{
+"id": "t3_1ymjln4",
+"t": 1797466774,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymjln4",
+"title": "Permit parking only tix in meter? - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ymjln4/permit_parking_only_tix_in_meter/",
+"t": 1797466774,
+"author": "",
+"lists": [],
+"snippet": "Also, sometimes it's expired meter and sometimes it's a permit parking only ticket. So it's up to the officers discretion? We didn't get anywhere ...",
+"why": ""
+},
 {
 "id": "t3_1ymmj92",
 "title": "Lease takeover for 3BR/2BA house near Hamilton Park - will pay broker fee",
@@ -8654,7 +8652,7 @@
 "t": 1797380032,
 "author": "",
 "lists": [],
-"snippet": "I think that's the rest of my wife's order. Only had 20 boxes outside our door today.",
+"snippet": "r/Hoboken. \u2022 9mo ago. Paying for 126 bus ride from nyc. 13. 21. Moving to Hoboken Looking for Daycare \u00b7 r/Hoboken. \u2022 4mo ago. Moving to Hoboken ...",
 "why": ""
 },
 {
@@ -13360,20 +13358,8 @@
 "lists": [],
 "snippet": "Saturday morning we woke up to what seemed to be a sewage backup in our bathtub. The super said it wasn't an emergency and he won't come till ...",
 "why": ""
-},
-{
-"id": "t3_1yk8hqn",
-"title": "Advertisements",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yk8hqn/advertisements/",
-"t": 1797215791,
-"author": "",
-"lists": [],
-"snippet": "Why is the average post a couple of angles of the room and then no details for the amenities or shared spaces. I found my place to live in NY, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 170
+"checked_today": 166
 }
