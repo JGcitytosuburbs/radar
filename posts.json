@@ -1,5 +1,5 @@
 {
-"checked": 1797542362,
+"checked": 1797543375,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2037,11 +2037,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjehgn",
-"t": 1797118746,
-"topics": []
-},
 {
 "id": "t3_1yj7xlp",
 "t": 1797118746,
@@ -6276,9 +6271,26 @@
 "id": "t3_1yn5y8w",
 "t": 1797542351,
 "topics": []
+},
+{
+"id": "t3_1yn80y7",
+"t": 1797543334,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn80y7",
+"title": "Room on LES $1600",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yn80y7/room_on_les_1600/",
+"t": 1797543334,
+"author": "",
+"lists": [],
+"snippet": "Hello! My roommate and I are looking for 1 more person to apply with us for a 3 bed/1 bath apartment on the Lower East Side. The apartment is on\u2026",
+"why": ""
+},
 {
 "id": "t3_1yn8gqb",
 "title": "Asbury park - 3rd Ave between Langford and memorial. What's the vibe? Is it safe?",
@@ -13466,20 +13478,8 @@
 "lists": [],
 "snippet": "Ideal for Columbia students or anyone looking for housing in Morningside Heights for Spring 2027. Hi everyone! I'm looking for someone to take ...",
 "why": ""
-},
-{
-"id": "t3_1ykx3te",
-"title": "Where do black professionals live in NYC?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ykx3te/where_do_black_professionals_live_in_nyc/",
-"t": 1797290663,
-"author": "",
-"lists": [],
-"snippet": "15 votes, 91 comments. Hello All, I'm a black Canadian moving to NYC next May. I'm 26F and work as an engineer so I'll earn enough to live an ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 171
+"checked_today": 170
 }
