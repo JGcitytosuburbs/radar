@@ -1,8 +1,23 @@
 {
-"checked": 1797540276,
+"checked": 1797542362,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yn5y8w",
+"title": "Looking for 1BR apartment in Jersey City- Journal Square/Downtown",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yn5y8w/looking_for_1br_apartment_in_jersey_city_journal/",
+"t": 1797542351,
+"author": "",
+"lists": [
+"nj",
+"rent"
+],
+"snippet": "Hi everyone! I'm looking for a clean, well-maintained 1-bedroom apartment in JC, preferably in Journal Square or downtown, with a move in date by ...",
+"why": ""
+},
 {
 "id": "t3_1yna0e6",
 "title": "Rent Stabilized housing",
@@ -1990,7 +2005,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 33
+"count": 34
 },
 {
 "key": "afford",
@@ -2001,12 +2016,12 @@
 "count": 30
 },
 {
-"key": "family",
+"key": "coop",
 "count": 6
 },
 {
-"key": "coop",
-"count": 5
+"key": "family",
+"count": 6
 },
 {
 "key": "selling",
@@ -2022,41 +2037,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjg6fp",
-"t": 1797118742,
-"topics": []
-},
-{
-"id": "t3_1yjbthz",
-"t": 1797118746,
-"topics": []
-},
-{
-"id": "t3_1yjc8r0",
-"t": 1797118746,
-"topics": []
-},
-{
-"id": "t3_1yje9d7",
-"t": 1797118746,
-"topics": []
-},
-{
-"id": "t3_1yj8o5d",
-"t": 1797118746,
-"topics": []
-},
-{
-"id": "t3_1yjdsul",
-"t": 1797118746,
-"topics": []
-},
-{
-"id": "t3_1yj9h2j",
-"t": 1797118746,
-"topics": []
-},
 {
 "id": "t3_1yjehgn",
 "t": 1797118746,
@@ -6257,9 +6237,120 @@
 "id": "t3_1yn8jex",
 "t": 1797539275,
 "topics": []
+},
+{
+"id": "t3_1ync5zr",
+"t": 1797542309,
+"topics": []
+},
+{
+"id": "t3_1ync7t4",
+"t": 1797542309,
+"topics": []
+},
+{
+"id": "t3_1yn2w8w",
+"t": 1797542309,
+"topics": []
+},
+{
+"id": "t3_1ynbykj",
+"t": 1797542314,
+"topics": []
+},
+{
+"id": "t3_1yncj4t",
+"t": 1797542314,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yn8gqb",
+"t": 1797542351,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1yn5y8w",
+"t": 1797542351,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn8gqb",
+"title": "Asbury park - 3rd Ave between Langford and memorial. What's the vibe? Is it safe?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yn8gqb/asbury_park_3rd_ave_between_langford_and_memorial/",
+"t": 1797542351,
+"author": "",
+"lists": [],
+"snippet": "Hi all, I'm looking at a rental in that area. I'm also looking at condos on 2nd and Langford. What's the vibe? Is it safe? There's not much there.",
+"why": ""
+},
+{
+"id": "t3_1ynbykj",
+"title": "Is Jersey Pizza Shop on Bergen Ave the best all around slice joint in JC?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ynbykj/is_jersey_pizza_shop_on_bergen_ave_the_best_all/",
+"t": 1797542314,
+"author": "",
+"lists": [],
+"snippet": "Plain NYC slice - 9/10 Mushroom white slice - 9/10 Margarita - 8.8/10 Grandma - 8.5/10 Detroit - 8.3/10 Garlic Knots - 9.5/10 What a hidden gem ...",
+"why": ""
+},
+{
+"id": "t3_1yncj4t",
+"title": "Glad to know NJ Transit security is watching my building.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yncj4t/glad_to_know_nj_transit_security_is_watching_my/",
+"t": 1797542314,
+"author": "",
+"lists": [],
+"snippet": "Every night, I notice that the security vehicle is parked for hours facing the apartment complex across from the parking lot.",
+"why": ""
+},
+{
+"id": "t3_1ync5zr",
+"title": "Hundreds of cancer cases reported near a former NJ landfill. Residents want answers.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ync5zr/hundreds_of_cancer_cases_reported_near_a_former/",
+"t": 1797542309,
+"author": "",
+"lists": [],
+"snippet": "For decades, residents near a shuttered landfill in Keyport have worried about possible contamination in their neighborhoods. Now, more than 50\u2026",
+"why": ""
+},
+{
+"id": "t3_1ync7t4",
+"title": "The increase from $2.50 an ounce to $5, known as the social equity excise fee, is levied ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ync7t4/cannabis_regulators_increased_a_state_cannabis/",
+"t": 1797542309,
+"author": "",
+"lists": [],
+"snippet": "Cannabis regulators increased a state cannabis tax by 100% last week in a move that proved unpopular on both sides of the issue: The increase from ...",
+"why": ""
+},
+{
+"id": "t3_1yn2w8w",
+"title": "Louis Gomez was just kidnapped from the streets of Newark",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yn2w8w/louis_gomez_was_just_kidnapped_from_the_streets/",
+"t": 1797542309,
+"author": "",
+"lists": [],
+"snippet": "Wasnt kidnapped. He was detained for being in the country illegally. Funny how that is forgotten.",
+"why": ""
+},
 {
 "id": "t3_1ync7zy",
 "title": "I have a friend who wants to take over my apt / lease and willing to go through application ...",
@@ -13387,80 +13478,8 @@
 "lists": [],
 "snippet": "15 votes, 91 comments. Hello All, I'm a black Canadian moving to NYC next May. I'm 26F and work as an engineer so I'll earn enough to live an ...",
 "why": ""
-},
-{
-"id": "t3_1ykzn5v",
-"title": "Hit-and-Run Near 50 Mercer St \u2013 Looking for Footage",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykzn5v/hitandrun_near_50_mercer_st_looking_for_footage/",
-"t": 1797290661,
-"author": "",
-"lists": [],
-"snippet": "Hi neighbors! My red Tesla Model 3 was hit while parked near 50 Mercer St, Jersey City. I discovered the damage today (Dec 14), and the driver ...",
-"why": ""
-},
-{
-"id": "t3_1ykxv9z",
-"title": "Jersey City Council Rejects $1.4 Million Contract for 257 Police Tasers",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykxv9z/jersey_city_council_rejects_14_million_contract/",
-"t": 1797290661,
-"author": "",
-"lists": [],
-"snippet": "Jersey City Council rejects a $1.4M Axon contract for 257 TASER 10s, citing concerns over cost, effectiveness and the company's ICE ties.",
-"why": ""
-},
-{
-"id": "t3_1ykux2b",
-"title": "Christmas weekend solo people travel plans?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykux2b/christmas_weekend_solo_people_travel_plans/",
-"t": 1797290661,
-"author": "",
-"lists": [],
-"snippet": "Hi there. Looking to see if there is some group where there is some trip to go some place for a day or two or even a one day trip.",
-"why": ""
-},
-{
-"id": "t3_1ykpep3",
-"title": "Family Farm vs Development",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykpep3/family_farm_vs_development/",
-"t": 1797290657,
-"author": "",
-"lists": [],
-"snippet": "Bob Muth has started a Go Fund Me to help with the expenses (legal, etc.) of getting the farm to be permanently preserved farmland. Please help!",
-"why": ""
-},
-{
-"id": "t3_1ykzdi7",
-"title": "Raise the age of consent in New Jersey to 18",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykzdi7/raise_the_age_of_consent_in_new_jersey_to_18/",
-"t": 1797290657,
-"author": "",
-"lists": [],
-"snippet": "Unsure what this means. Do you mean there shouldnt be Romeo and Juliet laws? What is \"their kwn age bracket\"?",
-"why": ""
-},
-{
-"id": "t3_1ykzrx1",
-"title": "If you left your white Guess handbag on the PVL this morning...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykzrx1/if_you_left_your_white_guess_handbag_on_the_pvl/",
-"t": 1797290657,
-"author": "",
-"lists": [],
-"snippet": "Conductor has your bag and turned it into lost and found at Hoboken. Upvote 4. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 165
+"checked_today": 171
 }
