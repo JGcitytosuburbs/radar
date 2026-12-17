@@ -1,5 +1,5 @@
 {
-"checked": 1797465007,
+"checked": 1797465910,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1924,11 +1924,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yifeny",
-"t": 1797036512,
-"topics": []
-},
 {
 "id": "t3_1yin1sl",
 "t": 1797037411,
@@ -6170,9 +6165,26 @@
 "id": "t3_1ymjadj",
 "t": 1797464070,
 "topics": []
+},
+{
+"id": "t3_1ymmj92",
+"t": 1797465865,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymmj92",
+"title": "Lease takeover for 3BR/2BA house near Hamilton Park - will pay broker fee",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ymmj92/lease_takeover_for_3br2ba_house_near_hamilton/",
+"t": 1797465865,
+"author": "",
+"lists": [],
+"snippet": "My family is moving out of the country for a new job and are breaking our lease. We will cover the broker fee for anyone moving in relatively ...",
+"why": ""
+},
 {
 "id": "t3_1ymmci7",
 "title": "Home inspection required for buying a co-op?",
@@ -13360,20 +13372,8 @@
 "lists": [],
 "snippet": "Why is the average post a couple of angles of the room and then no details for the amenities or shared spaces. I found my place to live in NY, ...",
 "why": ""
-},
-{
-"id": "t3_1yk0ss7",
-"title": "Looking for a room in Midtown Manhattan (26 F)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yk0ss7/looking_for_a_room_in_midtown_manhattan_26_f/",
-"t": 1797215791,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I am looking for a room near the F train in Midtown Manhattan. Budget: up to $1800 per month Girls only household A friendly, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 170
 }
