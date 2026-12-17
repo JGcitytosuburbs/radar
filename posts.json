@@ -1,5 +1,5 @@
 {
-"checked": 1797537270,
+"checked": 1797537855,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2008,16 +2008,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjf9vd",
-"t": 1797118740,
-"topics": []
-},
-{
-"id": "t3_1yj8pd9",
-"t": 1797118740,
-"topics": []
-},
 {
 "id": "t3_1yjbp26",
 "t": 1797118740,
@@ -6243,9 +6233,43 @@
 "id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamfd9608a32f",
 "t": 1797490365,
 "topics": []
+},
+{
+"id": "t3_1yn9nt8",
+"t": 1797537807,
+"topics": []
+},
+{
+"id": "t3_1yn9wcd",
+"t": 1797537807,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yn9nt8",
+"title": "HBLR Fare Enforcement",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn9nt8/hblr_fare_enforcement/",
+"t": 1797537807,
+"author": "",
+"lists": [],
+"snippet": "Heads up if you ride the light rail: have your ticket ready before you board. Fare enforcement has been actively writing citations for riders ...",
+"why": ""
+},
+{
+"id": "t3_1yn9wcd",
+"title": "Looking to start a book club in downtown area for literary fiction, memoir, and creative ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yn9wcd/looking_to_start_a_book_club_in_downtown_area_for/",
+"t": 1797537807,
+"author": "",
+"lists": [],
+"snippet": "Looking for folks who are interested in reading and dissecting literary fiction, memoirs, and personal essay collections. Some examples of books I've ...",
+"why": ""
+},
 {
 "id": "t3_1ynad06",
 "title": "Property line and existing fence",
@@ -13421,32 +13445,8 @@
 "lists": [],
 "snippet": "On top of that, when the inspector checked the gas appliances, there was a strong gas smell and leaks along the straight pipe, not just the joints.",
 "why": ""
-},
-{
-"id": "t3_1ykvtka",
-"title": "Library Names First Jersey City Youth Poet Laureate",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykvtka/library_names_first_jersey_city_youth_poet/",
-"t": 1797282900,
-"author": "",
-"lists": [],
-"snippet": "A Jersey City teen made history Friday when a panel of decorated poets named her the city's first youth poet laureate.",
-"why": ""
-},
-{
-"id": "t3_1ykw51k",
-"title": "Things to do in Jersey City this week | December 14\u201320, 2026",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykw51k/things_to_do_in_jersey_city_this_week_december/",
-"t": 1797282900,
-"author": "",
-"lists": [],
-"snippet": "What's up JC! Back with another weekly roundup! We're trying something new this week. Over the past few months, we've been building YourScene\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 158
+"checked_today": 160
 }
