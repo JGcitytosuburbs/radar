@@ -1,8 +1,22 @@
 {
-"checked": 1797619157,
+"checked": 1797620057,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yo1jcu",
+"title": "Best NYC apartment hunting apps for finding legit listings in Queens?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yo1jcu/best_nyc_apartment_hunting_apps_for_finding_legit/",
+"t": 1797620013,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I am moving to Queens soon for work and trying to figure out which apps actually have real, up to date listings. I keep seeing Zillow and random\u2026",
+"why": ""
+},
 {
 "id": "t3_1yo00a0",
 "title": "Openstoop.com & pre-war buildings",
@@ -2010,11 +2024,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjwlwx",
-"t": 1797182892,
-"topics": []
-},
 {
 "id": "t3_1yjxu1x",
 "t": 1797182892,
@@ -6262,6 +6271,11 @@
 {
 "id": "t3_1yo1ni4",
 "t": 1797619109,
+"topics": []
+},
+{
+"id": "t3_1yo1jcu",
+"t": 1797620013,
 "topics": []
 }
 ],
@@ -13468,5 +13482,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 151
+"checked_today": 152
 }
