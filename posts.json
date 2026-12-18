@@ -1,8 +1,22 @@
 {
-"checked": 1797612838,
+"checked": 1797613745,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yo00a0",
+"title": "Openstoop.com & pre-war buildings",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yo00a0/openstoopcom_prewar_buildings/",
+"t": 1797613699,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hello, My husband and I are looking for a 1br in a [relatively] quiet neighborhood 30-40min from midtown and <2.5hrs from Northwestern CT, where\u2026",
+"why": ""
+},
 {
 "id": "t3_1ynutyz",
 "title": "Exchange student moving to Brooklyn in January",
@@ -2000,11 +2014,11 @@
 },
 {
 "key": "commute",
-"count": 26
+"count": 27
 },
 {
 "key": "family",
-"count": 6
+"count": 7
 },
 {
 "key": "coop",
@@ -2024,26 +2038,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yju6ca",
-"t": 1797179287,
-"topics": []
-},
-{
-"id": "t3_1yjw5so",
-"t": 1797179287,
-"topics": []
-},
-{
-"id": "t3_1yjwpij",
-"t": 1797179289,
-"topics": []
-},
-{
-"id": "t3_1yjwm43",
-"t": 1797179289,
-"topics": []
-},
 {
 "id": "t3_1yjunz5",
 "t": 1797181100,
@@ -6273,9 +6267,105 @@
 "id": "t3_1ynykpk",
 "t": 1797612789,
 "topics": []
+},
+{
+"id": "t3_1ynyklj",
+"t": 1797613692,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yny2je",
+"t": 1797613692,
+"topics": []
+},
+{
+"id": "t3_1yo00a0",
+"t": 1797613699,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ynz8sd",
+"t": 1797613699,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ynp0fo",
+"title": "Why use opendoor to sell if they charge 5%",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1ynp0fo/why_use_opendoor_to_sell_if_they_charge_5/",
+"t": 1797613705,
+"author": "",
+"lists": [],
+"snippet": "I was contemplating selling my house to opendoor to avoid agent fees but saw that they charge 5% anyway. Since they pay between 85% to 95% of the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yno085",
+"title": "Should I get a structural engineer to check out a house's foundation based on a rumor?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yno085/should_i_get_a_structural_engineer_to_check_out_a/",
+"t": 1797613705,
+"author": "",
+"lists": [],
+"snippet": "20 votes, 29 comments. I am under contract for a house. We had an inspection which brought up minor issues we negotiated with the sellers. The\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynx8k5",
+"title": "Resubmitting an offer with a higher price.",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1ynx8k5/resubmitting_an_offer_with_a_higher_price/",
+"t": 1797613705,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have experience with having an offer rejected without a counteroffer and resubmitting with a higher price and/or better terms?",
+"why": ""
+},
+{
+"id": "t3_1ynz8sd",
+"title": "J1 Hospitality - Bartending too aspirational?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynz8sd/j1_hospitality_bartending_too_aspirational/",
+"t": 1797613699,
+"author": "",
+"lists": [],
+"snippet": "I'm graduating this May and want to do a summer J1 in NYC before I head off for the 40 year office grind. As far as I can tell, bartending in the ...",
+"why": ""
+},
+{
+"id": "t3_1ynyklj",
+"title": "New Years Activities for little kids",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynyklj/new_years_activities_for_little_kids/",
+"t": 1797613692,
+"author": "",
+"lists": [],
+"snippet": "Hi, for New Years Eve, are there any little kid activities that allows the kids to do things like the countdown or something of the like?",
+"why": ""
+},
+{
+"id": "t3_1yny2je",
+"title": "Anyone having issues with SpeedX deliveries or packages stuck in Linden, NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yny2je/anyone_having_issues_with_speedx_deliveries_or/",
+"t": 1797613692,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! NJ.com is looking into complaints about SpeedX shipping delays, including packages reportedly sitting in Linden, NJ, ...",
+"why": ""
+},
 {
 "id": "t3_1ynyw1a",
 "title": "FYI. Non-emergency contact upgrade in the works\u2026",
@@ -13402,78 +13492,6 @@
 "author": "",
 "lists": [],
 "snippet": "Saw the post with love Letters and the vast opinions. As a seller of my childhood home: my siblings and I definitely wanted to see the ...",
-"why": ""
-},
-{
-"id": "t3_1ylj73i",
-"title": "How's my loan estimate looking?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ylj73i/hows_my_loan_estimate_looking/",
-"t": 1797363598,
-"author": "",
-"lists": [],
-"snippet": "For context, I have a $32k down payment assistance loan (interest free and forgiven after 5 years) so that's why the cash at closing looks the way ...",
-"why": ""
-},
-{
-"id": "t3_1ylhjpi",
-"title": "Seller is out of the country",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ylhjpi/seller_is_out_of_the_country/",
-"t": 1797363598,
-"author": "",
-"lists": [],
-"snippet": "We have foreign sellers a lot, and our Underwriters allow RON Notaries with KBA (knowledge based authentication). It's secure, and very common here.",
-"why": ""
-},
-{
-"id": "t3_1ylgmq7",
-"title": "Am I making a mistake not getting a lawyer",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ylgmq7/am_i_making_a_mistake_not_getting_a_lawyer/",
-"t": 1797363598,
-"author": "",
-"lists": [],
-"snippet": "I am 22 and I am buying a house that is for sale by owner. I am getting it for very cheap. Some people have told me I need a lawyer but I wrote ...",
-"why": ""
-},
-{
-"id": "t3_1ylmcg8",
-"title": "Potentially moving to NYC in Late Jan/Early Feb",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ylmcg8/potentially_moving_to_nyc_in_late_janearly_feb/",
-"t": 1797363596,
-"author": "",
-"lists": [],
-"snippet": "Hello, I'm progressing to the final stages for a role that is based in NYC. The office is in the Union Square area. My wife, myself and two young\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylm1zz",
-"title": "Never seen this before!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylm1zz/never_seen_this_before/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "I live on the top of the hill in Union City, sometimes the fog/mist obscures everything beyond the tree in the backyard.",
-"why": ""
-},
-{
-"id": "t3_1ylmo40",
-"title": "Jersey City Approves 40-Unit Fully Affordable Development in Bergen-Lafayette",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylmo40/jersey_city_approves_40unit_fully_affordable/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "The greenlight has finally been given to revitalize a parking lot into a 100% affordable housing project in a growing neighborhood in Jersey City.",
 "why": ""
 }
 ],
