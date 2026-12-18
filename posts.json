@@ -1,8 +1,51 @@
 {
-"checked": 1797607421,
+"checked": 1797608343,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ynutyz",
+"title": "Exchange student moving to Brooklyn in January",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynutyz/exchange_student_moving_to_brooklyn_in_january/",
+"t": 1797608300,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi, as mentioned I'm an exchange student moving for Brooklyn college in Mid January for just a semester. I've been looking for a place to live\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynfxff",
+"title": "Co-op rentals",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynfxff/coop_rentals/",
+"t": 1797608300,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "I got approved for a beautiful co-op rental in Clinton hill! Great apartment, but I worry about the whole co-op thing. Rent is one year lease, ...",
+"why": ""
+},
+{
+"id": "t3_1ynxj75",
+"title": "Thinking of moving from Winston-Salem, NC to NYC/NJ. Is it worth it for community?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynxj75/thinking_of_moving_from_winstonsalem_nc_to_nycnj/",
+"t": 1797608300,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "Hello jee! Going through a dilemma and would love some perspective. My wife (27F) and I (29M) live in Winston-Salem, NC. I have a really good\u2026",
+"why": "Leaving the city"
+},
 {
 "id": "t3_1ynfmxu",
 "title": "Should I aim to keep rent below 1/40 of salary?",
@@ -1952,15 +1995,19 @@
 "count": 42
 },
 {
-"key": "commute",
-"count": 31
-},
-{
 "key": "afford",
 "count": 31
 },
 {
+"key": "commute",
+"count": 30
+},
+{
 "key": "family",
+"count": 6
+},
+{
+"key": "coop",
 "count": 6
 },
 {
@@ -1968,43 +2015,15 @@
 "count": 6
 },
 {
-"key": "selling",
-"count": 5
-},
-{
-"key": "coop",
-"count": 5
-},
-{
 "key": "towns",
 "count": 5
+},
+{
+"key": "selling",
+"count": 4
 }
 ],
 "seen": [
-{
-"id": "t3_1yjkpum",
-"t": 1797172967,
-"topics": [
-"selling"
-]
-},
-{
-"id": "t3_1yjjrxi",
-"t": 1797172967,
-"topics": []
-},
-{
-"id": "t3_1yjkfes",
-"t": 1797172967,
-"topics": []
-},
-{
-"id": "t3_1yjlxc7",
-"t": 1797172967,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1yjn30e",
 "t": 1797172967,
@@ -6235,9 +6254,43 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ynok8d",
+"t": 1797608300,
+"topics": []
+},
+{
+"id": "t3_1ynutyz",
+"t": 1797608300,
+"topics": []
+},
+{
+"id": "t3_1ynfxff",
+"t": 1797608300,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1ynxj75",
+"t": 1797608300,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ynok8d",
+"title": "r/movingtoNYC on Reddit: Is it easier to stay out late without it effecting sleep/work since NY ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynok8d/is_it_easier_to_stay_out_late_without_it/",
+"t": 1797608300,
+"author": "",
+"lists": [],
+"snippet": "30 votes, 24 comments. As a visitor it was easy to be up past midnight but I certainly wouldn't push it that far but maybe on occasion if I lived\u2026",
+"why": ""
+},
 {
 "id": "t3_1ynvs41",
 "title": "Lenders",
@@ -13425,20 +13478,8 @@
 "lists": [],
 "snippet": "James Madison vs Ga. Southern Basketball Women Game Summary - February 13, 2027 | NCAA.com. DI Women's Basketball.",
 "why": ""
-},
-{
-"id": "https://www.winsipedia.com/cbb/james-madison/vs/e-kentucky",
-"title": "James Madison vs Eastern Kentucky Basketball Series Record - Winsipedia",
-"sub": "",
-"where": "winsipedia.com",
-"url": "https://www.winsipedia.com/cbb/james-madison/vs/e-kentucky",
-"t": 1797356953,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Eastern Kentucky Basketball: Series Record & History \u00b7 HEAD-TO-HEAD RESULTS \u00b7 RECORD (WINNING %).",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 124
+"checked_today": 128
 }
