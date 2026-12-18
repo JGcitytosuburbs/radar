@@ -1,5 +1,5 @@
 {
-"checked": 1797584095,
+"checked": 1797589762,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1949,15 +1949,15 @@
 "topics": [
 {
 "key": "schools",
-"count": 36
-},
-{
-"key": "afford",
-"count": 32
+"count": 39
 },
 {
 "key": "commute",
 "count": 32
+},
+{
+"key": "afford",
+"count": 31
 },
 {
 "key": "family",
@@ -1981,23 +1981,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjmnyh",
-"t": 1797155031,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yjq0pc",
-"t": 1797172962,
-"topics": []
-},
-{
-"id": "t3_1yji4fk",
-"t": 1797172965,
-"topics": []
-},
 {
 "id": "t3_1yjlw89",
 "t": 1797172965,
@@ -6227,9 +6210,42 @@
 "id": "https://www.nfhsnetwork.com/events/maplewood-baptist-academy-kinross-mi/gama2b9d79351",
 "t": 1797524205,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/buzzer-beater-lifts-bergen-county-boys-basketball-team-to-opening-night-victory.html",
+"t": 1797580096,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.si.com/high-school/stats/tennessee/basketball/games/7305523-maplewood-vs-stratford/preview",
+"t": 1797559818,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.youtube.com/watch?v=JIf1uVcxhwQ",
+"t": 1797555523,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yl5fjm",
+"title": "Angry",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl5fjm/angry/video/",
+"t": 1797589721,
+"author": "",
+"lists": [],
+"snippet": "31 votes, 206 comments. **UPDATE**** I GOT THE PLACE!! Thank you to everyone who gave me good advice and empathized with me on this journey. I\u2026",
+"why": ""
+},
 {
 "id": "t3_1ynj3hu",
 "title": "Roommate in master bedroom wants partner and I to start paying majority of rent since we're ...",
@@ -6492,6 +6508,42 @@
 "author": "",
 "lists": [],
 "snippet": "160 votes, 28 comments. Ngl before reading the title and understanding what I was looking at, I thought this was a zoomed in map of NJ with some ...",
+"why": ""
+},
+{
+"id": "https://www.arkansasonline.com/news/2026/dec/18/college-football-schedules/",
+"title": "College football schedules | The Arkansas Democrat-Gazette",
+"sub": "",
+"where": "arkansasonline.com",
+"url": "https://www.arkansasonline.com/news/2026/dec/18/college-football-schedules/",
+"t": 1797583571,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh, 1 p.m. (ESPN). Duke's Mayo Bowl. at Charlotte, N.C.. Illinois vs. North Carolina, 2:30 p.m. (ABC). 68 Ventures Bowl at ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/buzzer-beater-lifts-bergen-county-boys-basketball-team-to-opening-night-victory.html",
+"title": "Buzzer beater lifts Bergen County boys basketball team to opening night victory - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/buzzer-beater-lifts-bergen-county-boys-basketball-team-to-opening-night-victory.html",
+"t": 1797580096,
+"author": "",
+"lists": [],
+"snippet": "Ridgewood vs Teaneck boys basketball game at Ridgewood High School in Ridgewood, NJ on Thursday, December 17, 2026. Set as Google Preferred Source.",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-southern-miss-spreads-dec-19-2026/",
+"title": "James Madison vs Southern Miss Spreads College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-southern-miss-spreads-dec-19-2026/",
+"t": 1797566497,
+"author": "",
+"lists": [],
+"snippet": "What will be the Point difference in the December 19 Men's College Basketball James Madison vs Southern Miss game? Get paid $1 per contract when ...",
 "why": ""
 },
 {
@@ -6855,6 +6907,18 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/tennessee/basketball/games/7305523-maplewood-vs-stratford/preview",
+"title": "Preview - Maplewood vs Stratford Boys Basketball - Dec 18, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/tennessee/basketball/games/7305523-maplewood-vs-stratford/preview",
+"t": 1797559818,
+"author": "",
+"lists": [],
+"snippet": "View the preview from the Maplewood vs Stratford Tennessee game on Dec 18, 2026.",
+"why": ""
+},
+{
 "id": "https://www.nfhsnetwork.com/schools/rim-of-the-world-high-school-lake-arrowhead-ca/basketball/video/live-and-upcoming?gender=boys&level=varsity",
 "title": "Rim of the World High School Boys Varsity Basketball Live and Upcoming Games",
 "sub": "",
@@ -6900,6 +6964,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Summit vs Columbia Academy Tennessee game on Dec 17, 2026.",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=JIf1uVcxhwQ",
+"title": "LIVE Waterville-Elysian-Morristown vs Central Varsity Basketball - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=JIf1uVcxhwQ",
+"t": 1797555523,
+"author": "",
+"lists": [],
+"snippet": "Waterville-Elysian-Morristown vs Central - 2026 Minnesota High School Basketball Live Stream : Waterville-Elysian-Morristown Buccaneers High ...",
 "why": ""
 },
 {
@@ -7560,6 +7636,18 @@
 "author": "",
 "lists": [],
 "snippet": "Bench warrants trigger \"unnecessary collateral consequences\" for defendants who miss court because of ICE involvement, NJ's top court ruled.",
+"why": ""
+},
+{
+"id": "https://fan.hudl.com/usa/ma/westfield/organization/20986/westfield-high-school/team/272937/boys-varsity-volleyball/video",
+"title": "Boys' Varsity Volleyball | Westfield High School | Video - Hudl - Fan",
+"sub": "",
+"where": "fan.hudl.com",
+"url": "https://fan.hudl.com/usa/ma/westfield/organization/20986/westfield-high-school/team/272937/boys-varsity-volleyball/video",
+"t": 1797533831,
+"author": "",
+"lists": [],
+"snippet": "Westfield vs Wakefield Memorial \u2022 Game Recap \u2022 May 30, 2026. 197 Views. Thumbnail Image. May 21. 2:02. Westfield vs Agawam \u2022 Game Recap \u2022 May 21, 2026.",
 "why": ""
 },
 {
@@ -13345,92 +13433,8 @@
 "lists": [],
 "snippet": "Market Research: Date Nights and Quality Time (NJ & NYC Couples, 18+) I'm conducting independent market research to understand how couples in the ...",
 "why": ""
-},
-{
-"id": "t3_1ykv0en",
-"title": "Wearable Tech Study (Penn station) (175 3hrs no experience needed)",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ykv0en/wearable_tech_study_penn_station_175_3hrs_no/",
-"t": 1797326642,
-"author": "",
-"lists": [],
-"snippet": "Must have normal vision OR able to wear vision-correcting glasses/contacts on the day(s) of the experiment. Must have no history of epilepsy, seizures ...",
-"why": ""
-},
-{
-"id": "https://www.ncaa.com/game/6666290",
-"title": "Chatham vs Saint Francis DIII Basketball Women Game Summary - January 13, 2027",
-"sub": "",
-"where": "ncaa.com",
-"url": "https://www.ncaa.com/game/6666290",
-"t": 1797325439,
-"author": "",
-"lists": [],
-"snippet": "Chatham vs Saint Francis DIII Basketball Women Game Summary - January 13, 2027 | NCAA.com. DIII Women's Basketball.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/tn/basketball/girls/game/giles-county-pulaski-vs-maplewood-nashville/12-21-2026/?c=5f71008a-262a-448b-83ac-1f963b1e0da8",
-"title": "Maplewood vs Giles County | Basketball | 12/21/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tn/basketball/girls/game/giles-county-pulaski-vs-maplewood-nashville/12-21-2026/?c=5f71008a-262a-448b-83ac-1f963b1e0da8",
-"t": 1797323958,
-"author": "",
-"lists": [],
-"snippet": "The Maplewood varsity basketball team has a neutral non-conference game vs. Giles County (Pulaski, TN) on Monday, December 21 @ 1p.",
-"why": ""
-},
-{
-"id": "t3_1yl41kq",
-"title": "Seeking a roommate to apartment hunt with: 2BR, UES-ish, March 1, 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yl41kq/seeking_a_roommate_to_apartment_hunt_with_2br/",
-"t": 1797320857,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm looking for someone to search for and split a 2-bedroom in Manhattan with. About me: 29, software engineer, working hybrid in the city.",
-"why": ""
-},
-{
-"id": "https://www.koobit.com/james-madison-vs-notre-dame-md-e257134",
-"title": "James Madison Dukes Men's Basketball vs Notre Dame (Md) Gators Men's Basketball 28 Dec 2026",
-"sub": "",
-"where": "koobit.com",
-"url": "https://www.koobit.com/james-madison-vs-notre-dame-md-e257134",
-"t": 1797320379,
-"author": "",
-"lists": [],
-"snippet": "The Men's College Basketball action promises to be intense on Monday, 28 December 2026. James Madison vs Notre Dame (Md) Tickets. Sales Open ( ...",
-"why": ""
-},
-{
-"id": "https://x.com/e4mtweets/status/2132732225808724475",
-"title": "exchange4media group on X: \"Madison vs CCI: Delhi HC defers hearing to Feb 25",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/e4mtweets/status/2132732225808724475",
-"t": 1797320271,
-"author": "",
-"lists": [],
-"snippet": "Madison vs CCI: Delhi HC defers hearing to Feb 25; interim protection continues. Madison also questioned the differential treatment of advertisers ...",
-"why": ""
-},
-{
-"id": "t3_1yl8s2b",
-"title": "Oriana (420 E 54th) vs The Buchanan (160 E 48th)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yl8s2b/oriana_420_e_54th_vs_the_buchanan_160_e_48th/",
-"t": 1797318937,
-"author": "",
-"lists": [],
-"snippet": "Narrowed my Midtown East / Turtle Bay apartment search down to two places and could really use a gut check from anyone who has lived in either\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 142
 }
