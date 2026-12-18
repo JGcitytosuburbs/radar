@@ -1,5 +1,5 @@
 {
-"checked": 1797563102,
+"checked": 1797565596,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2033,7 +2033,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 33
+"count": 36
 },
 {
 "key": "afford",
@@ -2048,6 +2048,10 @@
 "count": 6
 },
 {
+"key": "taxes",
+"count": 6
+},
+{
 "key": "selling",
 "count": 5
 },
@@ -2056,67 +2060,11 @@
 "count": 5
 },
 {
-"key": "taxes",
-"count": 5
-},
-{
 "key": "towns",
 "count": 5
 }
 ],
 "seen": [
-{
-"id": "t3_1yjdhfc",
-"t": 1797132190,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yjeovv",
-"t": 1797135353,
-"topics": []
-},
-{
-"id": "t3_1yjkycz",
-"t": 1797135353,
-"topics": []
-},
-{
-"id": "t3_1yjkr8x",
-"t": 1797135353,
-"topics": []
-},
-{
-"id": "t3_1yjjpde",
-"t": 1797135353,
-"topics": []
-},
-{
-"id": "t3_1yjk2bd",
-"t": 1797135353,
-"topics": []
-},
-{
-"id": "t3_1yjj2ci",
-"t": 1797135353,
-"topics": []
-},
-{
-"id": "t3_1yjklog",
-"t": 1797135353,
-"topics": []
-},
-{
-"id": "t3_1yjjoe7",
-"t": 1797135392,
-"topics": []
-},
-{
-"id": "t3_1yjhrzq",
-"t": 1797135392,
-"topics": []
-},
 {
 "id": "t3_1yjih0e",
 "t": 1797135392,
@@ -6304,9 +6252,152 @@
 "id": "t3_1ynjydj",
 "t": 1797563052,
 "topics": []
+},
+{
+"id": "t3_1ynla9q",
+"t": 1797565555,
+"topics": []
+},
+{
+"id": "t3_1ynbc45",
+"t": 1797565555,
+"topics": []
+},
+{
+"id": "t3_1ynkmr1",
+"t": 1797565555,
+"topics": []
+},
+{
+"id": "t3_1ynavv3",
+"t": 1797565555,
+"topics": [
+"taxes",
+"afford"
+]
+},
+{
+"id": "t3_1yngmn0",
+"t": 1797565555,
+"topics": []
+},
+{
+"id": "t3_1yng4nh",
+"t": 1797565555,
+"topics": []
+},
+{
+"id": "t3_1ynifyn",
+"t": 1797565555,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-results-recaps-for-thursday-dec-17.html",
+"t": 1797562676,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/rim-of-the-world-high-school-lake-arrowhead-ca/basketball/video/live-and-upcoming?gender=boys&level=varsity",
+"t": 1797559247,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/4a3e04a30f/basketball/video/live-and-upcoming",
+"t": 1797528048,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ynla9q",
+"title": "Seeking FiDi Building Advice - 2 Gold Street and 63/67 Wall Street",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ynla9q/seeking_fidi_building_advice_2_gold_street_and/",
+"t": 1797565555,
+"author": "",
+"lists": [],
+"snippet": "Hi all, my move to FiDi has come down to two buildings: 2 Gold Street and 63/67 Wall Street. Although the units each have their own pros/cons, ...",
+"why": ""
+},
+{
+"id": "t3_1ynbc45",
+"title": "West New York, NJ | Port Imperial 1BR lease takeover | Jan 10\u2013Jun 26, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ynbc45/west_new_york_nj_port_imperial_1br_lease_takeover/",
+"t": 1797565555,
+"author": "",
+"lists": [],
+"snippet": "Base rent is $3031/month. My one-time $1500 move-in credit brings the average cost to about $2758/month over the remaining 5.5 months. Hi\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynkmr1",
+"title": "Broker Recs \u2014 BK 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ynkmr1/broker_recs_bk_2027/",
+"t": 1797565555,
+"author": "",
+"lists": [],
+"snippet": "Wound up with a horrid apartment this year and not looking to replicate that in 2027. I'll be stopping in-person at some real estate offices (per\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynavv3",
+"title": "Is this a dumb idea",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ynavv3/is_this_a_dumb_idea/",
+"t": 1797565555,
+"author": "",
+"lists": [],
+"snippet": "Hi guys, based on my salary I could afford 2875 maximum for rent but that's before taxes. I don't want to be rent poor but is it a dumb idea to ...",
+"why": ""
+},
+{
+"id": "t3_1yngmn0",
+"title": "Bushwick 2 Bedroom Lease Takeover | Feb 1st (Flexible) [$4350]",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yngmn0/bushwick_2_bedroom_lease_takeover_feb_1st/",
+"t": 1797565555,
+"author": "",
+"lists": [],
+"snippet": "Great apartment in a brand new building steps from the DeKalb Ave L, available because I'm leaving due to a change in work. The unit has in-unit\u2026",
+"why": ""
+},
+{
+"id": "t3_1yng4nh",
+"title": "Battery Park City 1BR/1BA lease takeover, Jan 12 (flexible)\u2013May 19, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yng4nh/5310mo_battery_park_city_1br1ba_lease_takeover/",
+"t": 1797565555,
+"author": "",
+"lists": [],
+"snippet": "Lease takeover (assignment) \u2014 entire apartment, posted by the current tenant. Location: 375 South End Avenue, Battery Park City, Manhattan (6th\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynifyn",
+"title": "Management conducting inspections of every apt as part of \u201cannual compliance\u201d",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ynifyn/management_conducting_inspections_of_every_apt_as/",
+"t": 1797565555,
+"author": "",
+"lists": [],
+"snippet": "i lived in a rental yrs ago - the landlord notified everyone that apartments would get inspected. when i contacted him to ask if mine would, he said ...",
+"why": ""
+},
 {
 "id": "t3_1ynjydj",
 "title": "Bad Moms of Monmouth County",
@@ -6317,6 +6408,18 @@
 "author": "",
 "lists": [],
 "snippet": "Bad Moms of Monmouth County is finally on Instagram! Local small businesses, things to do, relatable humor, trends, family stuff and a little ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-results-recaps-for-thursday-dec-17.html",
+"title": "Girls basketball: Results, recaps & photos for Thursday, Dec. 17 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-results-recaps-for-thursday-dec-17.html",
+"t": 1797562676,
+"author": "",
+"lists": [],
+"snippet": "Madison vs. Newark Tech, 7. Details. TOP 20 SCOREBOARD. No. 1 Paul VI 63 ... Ridgewood vs. Teaneck at Teaneck High School, Teaneck, NJ, 4:30pm.",
 "why": ""
 },
 {
@@ -6557,6 +6660,42 @@
 "author": "",
 "lists": [],
 "snippet": "I have an upcoming interview with NJDOT's Bureau of Safety Improvement Programs (BSIP) for an Engineer Trainee Transportation position.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/rim-of-the-world-high-school-lake-arrowhead-ca/basketball/video/live-and-upcoming?gender=boys&level=varsity",
+"title": "Rim of the World High School Boys Varsity Basketball Live and Upcoming Games",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/rim-of-the-world-high-school-lake-arrowhead-ca/basketball/video/live-and-upcoming?gender=boys&level=varsity",
+"t": 1797559247,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs. RHS. Dec 18, 2026 | 6:30 PM PST. Lake Arrowhead, CA \u00b7 Varsity Boys Basketball. Rim of the World High School logo Hesperia Christian High ...",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-southern-miss-dec-19-2026-21f65f41/",
+"title": "James Madison vs Southern Miss College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-southern-miss-dec-19-2026-21f65f41/",
+"t": 1797557948,
+"author": "",
+"lists": [],
+"snippet": "Who will win the December 19 James Madison vs Southern Miss Men's College Basketball game? Get paid $1 per contract when your prediction is ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/tennessee/girls-basketball/games/7294074-summit-vs-columbia-academy",
+"title": "Summit vs Columbia Academy Girls Basketball - Dec 17, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/tennessee/girls-basketball/games/7294074-summit-vs-columbia-academy",
+"t": 1797557634,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Summit vs Columbia Academy Tennessee game on Dec 17, 2026.",
 "why": ""
 },
 {
@@ -7304,6 +7443,18 @@
 "why": ""
 },
 {
+"id": "https://www.nfhsnetwork.com/schools/4a3e04a30f/basketball/video/live-and-upcoming",
+"title": "Basketball Live and Upcoming Games - Brown County High School - Nashville, IN",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/4a3e04a30f/basketball/video/live-and-upcoming",
+"t": 1797528048,
+"author": "",
+"lists": [],
+"snippet": "Morristown vs. Brown County. Dec 30, 2026 | 2:30 PM PST. Nashville, IN \u00b7 Varsity Girls Basketball. Morristown High School logo Brown County High ...",
+"why": ""
+},
+{
 "id": "t3_1yn6dle",
 "title": "Security deposit Return Urgent",
 "sub": "newjersey",
@@ -7949,6 +8100,18 @@
 "author": "",
 "lists": [],
 "snippet": "I have been wondering. I've had relatives come over when i was younger (from costa rica and uruguay). Having grown up in jersey i always have had\u2026",
+"why": ""
+},
+{
+"id": "https://espndeportes.espn.com/espnplus/player/_/eventCalendarId/401911986",
+"title": "James Madison vs. Georgia Southern 13/1/27 - Mira Juego en vivo - ESPN Deportes",
+"sub": "",
+"where": "espndeportes.espn.com",
+"url": "https://espndeportes.espn.com/espnplus/player/_/eventCalendarId/401911986",
+"t": 1797506663,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Georgia Southern ... GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call ...",
 "why": ""
 },
 {
@@ -13350,164 +13513,8 @@
 "lists": [],
 "snippet": "On 12/11, NJ21st sent the letter below to Summit officials raising concerns about the Police Department's proposed expansion of its surveillance\u2026",
 "why": ""
-},
-{
-"id": "t3_1yl62m3",
-"title": "A NJ woman vanishes on a holiday trip. Police say her fianc\u00e9 used a suitcase to conceal her body.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yl62m3/a_nj_woman_vanishes_on_a_holiday_trip_police_say/",
-"t": 1797308539,
-"author": "",
-"lists": [],
-"snippet": "After Laura Costa, a 22-year-old soldier from New Jersey disappeared during a holiday vacation in Hollywood, her fianc\u00e9 Luis Akay said she'd ...",
-"why": ""
-},
-{
-"id": "t3_1yl5mi0",
-"title": "BCB Bank holds $32M+ of our Jersey City tax money. Tomorrow at 11 AM, they're evicting ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yl5mi0/bcb_bank_holds_32m_of_our_jersey_city_tax_money/",
-"t": 1797308539,
-"author": "",
-"lists": [],
-"snippet": "The Shri Hanuman Temple at 781 Newark Ave serves thousands of families in India Square. They aren't refusing compliance they are ready to finish ...",
-"why": ""
-},
-{
-"id": "t3_1yl6ndh",
-"title": "Ravelo (2009) - The Hardest Fight Is Outside The Ring",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yl6ndh/ravelo_2009_the_hardest_fight_is_outside_the_ring/",
-"t": 1797308539,
-"author": "",
-"lists": [],
-"snippet": "https://youtu.be/R_IYDx3xqaY?is=0xAei2k3vgPRs-fe RAVELO is the true story of professional boxer Jerson Ravelo. A National Golden Gloves champion ...",
-"why": ""
-},
-{
-"id": "t3_1yl6fh0",
-"title": "r/newjersey - Where is the stop button on the NJ transit BUS?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yl6fh0/where_is_the_stop_button_on_the_nj_transit_bus/",
-"t": 1797308539,
-"author": "",
-"lists": [],
-"snippet": "HEY! STOP THE BUS!\u201d",
-"why": ""
-},
-{
-"id": "t3_1yksp49",
-"title": "EZ-pass question",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yksp49/ezpass_question/",
-"t": 1797308539,
-"author": "",
-"lists": [],
-"snippet": "Not sure what to do here but I recently moved out of my apartment over a month ago. I visited NJ for a few days and passed through EZ pass lane\u2026",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt19e7f2197a",
-"title": "Team Highlights: Varsity Boys Basketball Madison High School vs. Yorktown High School",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlt19e7f2197a",
-"t": 1797308454,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. Yorktown. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 14, 2026 | 4:30 PM PST | Arlington, VA. Explore More. Warhawks Basketball Madison ...",
-"why": ""
-},
-{
-"id": "t3_1yl6f38",
-"title": "Where is the stop button on the NJ transit BUS?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yl6f38/where_is_the_stop_button_on_the_nj_transit_bus/",
-"t": 1797307176,
-"author": "",
-"lists": [],
-"snippet": "I didn't take this photo I found it online. Does anyone know where the tape is on this bus? It's not the yellow tape between windows or the ...",
-"why": ""
-},
-{
-"id": "t3_1yl2zse",
-"title": "To the white man in Christmas lights that assaulted the Asian man",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yl2zse/to_the_white_man_in_christmas_lights_that/",
-"t": 1797307176,
-"author": "",
-"lists": [],
-"snippet": "The victim thankfully stood up for himself by yelling at him and chasing him. Another individual and I tried to keep up. With you both but because of ...",
-"why": ""
-},
-{
-"id": "t3_1yl388q",
-"title": "Glass falling in JSQ",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yl388q/glass_falling_in_jsq/",
-"t": 1797307176,
-"author": "",
-"lists": [],
-"snippet": "Be careful around the base of the journal, between target entrance and the old Wendy's spot and the bus lanes. Idk exactly what was happening but\u2026",
-"why": ""
-},
-{
-"id": "t3_1yl5w7l",
-"title": "ISO Foldable Chairs/Floor Cushions",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yl5w7l/iso_foldable_chairsfloor_cushions/",
-"t": 1797307176,
-"author": "",
-"lists": [],
-"snippet": "Is anyone able to lend me any sort of extra seating? Hosting during Christmas, I might have underestimated seating needs!! Please!",
-"why": ""
-},
-{
-"id": "t3_1yl5qur",
-"title": "Heads Nearly Roll in JC As Glass Panels Fly Around JSQ Target -- Windbreak \"URGENTLY ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yl5qur/heads_nearly_roll_in_jc_as_glass_panels_fly/",
-"t": 1797307176,
-"author": "",
-"lists": [],
-"snippet": "ITS ON THE CITY COUNCIL! YOU KNOW WHO YOU FUCKING ARE! FIX IT FOR FUCK'S SAKE! STOP THE WIND! IT CAN BE DONE AND IT'S NOT EVEN FUCKING HARD!",
-"why": ""
-},
-{
-"id": "t3_1yl4bte",
-"title": "r/jerseycity on Reddit: NEVER BUY FROM METRO HONDA. Held me and my friend hostage ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yl4bte/never_buy_from_metro_honda_held_me_and_my_friend/",
-"t": 1797307176,
-"author": "",
-"lists": [],
-"snippet": "75 votes, 36 comments. Never buy from metro Honda. The worst place ever , scams the fuck out of you in fees and holds you hostage .",
-"why": ""
-},
-{
-"id": "t3_1yl3ym6",
-"title": "Your third space in Jersey City",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yl3ym6/your_third_space_in_jersey_city/",
-"t": 1797307176,
-"author": "",
-"lists": [],
-"snippet": "I'm in my 30s and I've lived here for a couple years, but I don't have a community. I usually go into the city to see friends, but I'm looking to\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 145
+"checked_today": 155
 }
