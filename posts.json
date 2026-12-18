@@ -1,5 +1,5 @@
 {
-"checked": 1797618264,
+"checked": 1797619157,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1990,7 +1990,7 @@
 },
 {
 "key": "family",
-"count": 7
+"count": 8
 },
 {
 "key": "coop",
@@ -2010,21 +2010,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjx65n",
-"t": 1797182892,
-"topics": []
-},
-{
-"id": "t3_1yjygrf",
-"t": 1797182892,
-"topics": []
-},
-{
-"id": "t3_1yjyzpt",
-"t": 1797182892,
-"topics": []
-},
 {
 "id": "t3_1yjwlwx",
 "t": 1797182892,
@@ -6261,9 +6246,62 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-results-recaps-for-friday-dec-18.html",
 "t": 1797602689,
 "topics": []
+},
+{
+"id": "t3_1yo1xy7",
+"t": 1797619109,
+"topics": []
+},
+{
+"id": "t3_1yo2750",
+"t": 1797619109,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yo1ni4",
+"t": 1797619109,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yo1xy7",
+"title": "Cat found near 10th and Willow. - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yo1xy7/cat_found_near_10th_and_willow/",
+"t": 1797619109,
+"author": "",
+"lists": [],
+"snippet": "On Wednesday 12/16,I found a young female cat in our apartment building's mailroom. We've posted signs throughout our building but haven't heard\u2026",
+"why": ""
+},
+{
+"id": "t3_1yo2750",
+"title": "126 Bus Driver Abuse - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yo2750/126_bus_driver_abuse/",
+"t": 1797619109,
+"author": "",
+"lists": [],
+"snippet": "Are there any laws of protection for someone to stand up for a bus driver? The 11:40AM 126 Washington bus today some loudmouth kid dressed up like ...",
+"why": ""
+},
+{
+"id": "t3_1yo1ni4",
+"title": "Used AI to generate a picture of \"Hoboken Church Towers Redesign\" (more in comments)",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yo1ni4/used_ai_to_generate_a_picture_of_hoboken_church/",
+"t": 1797619109,
+"author": "",
+"lists": [],
+"snippet": "This was my original post: https://www.reddit.com/r/Hoboken/comments/1j8fn0b/simcity_hoboken_church_towers_redesign_more_in/ Used AI to generate ...",
+"why": ""
+},
 {
 "id": "t3_1ynx187",
 "title": "3,500/mo 1 Bed w/Balcony 67th Beach A-train stop *Hidden Gem*",
@@ -13427,44 +13465,8 @@
 "lists": [],
 "snippet": "Hello! I just got a job in Princeton, NJ and am looking to move to a lively neighborhood nearby (not more than a 30 minute drive away).",
 "why": ""
-},
-{
-"id": "t3_1ylo373",
-"title": "Why are there so many bad building managers in NYC?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylo373/why_are_there_so_many_bad_building_managers_in_nyc/",
-"t": 1797363600,
-"author": "",
-"lists": [],
-"snippet": "I used to manage two 4 story apartment buildings. I answered every request/ complaint within 24 hours. My tenants appreciated that.",
-"why": ""
-},
-{
-"id": "t3_1ylggys",
-"title": "Looking for 1Bedroom in West/South Brooklyn or in or around Chelsea",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylggys/looking_for_1bedroom_in_westsouth_brooklyn_or_in/",
-"t": 1797363600,
-"author": "",
-"lists": [],
-"snippet": "I'm a 26 year old male Software Engineer from Canada moving to NYC for a new job opportunity. Looking for roommates possibly to save a bit of ...",
-"why": ""
-},
-{
-"id": "t3_1ylfy6t",
-"title": "Looking for a Room in NYC",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylfy6t/looking_for_a_room_in_nyc/",
-"t": 1797363600,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm looking for a room to rent in NYC, preferably with a March move-in date. My budget is up to $1200/month. I'm open to different\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 151
 }
