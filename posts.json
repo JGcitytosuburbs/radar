@@ -1,5 +1,5 @@
 {
-"checked": 1797604344,
+"checked": 1797605244,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1949,7 +1949,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 39
+"count": 40
 },
 {
 "key": "commute",
@@ -1981,26 +1981,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjjc2n",
-"t": 1797172965,
-"topics": []
-},
-{
-"id": "t3_1yjju07",
-"t": 1797172965,
-"topics": []
-},
-{
-"id": "t3_1yjfo31",
-"t": 1797172965,
-"topics": []
-},
-{
-"id": "t3_1yjip6r",
-"t": 1797172967,
-"topics": []
-},
 {
 "id": "t3_1yjk088",
 "t": 1797172967,
@@ -6231,9 +6211,79 @@
 "id": "t3_1ynds3a",
 "t": 1797547320,
 "topics": []
+},
+{
+"id": "t3_1ynoswm",
+"t": 1797605202,
+"topics": []
+},
+{
+"id": "t3_1ynlg3z",
+"t": 1797605202,
+"topics": []
+},
+{
+"id": "t3_1ynte1t",
+"t": 1797605202,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yntaap",
+"t": 1797605202,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ynoswm",
+"title": "Room in Hell's Kitchen Move In Jan 1 (Must take over new lease which starts Feb 1)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ynoswm/room_in_hells_kitchen_move_in_jan_1_must_take/",
+"t": 1797605202,
+"author": "",
+"lists": [],
+"snippet": "Walkthrough: https://youtube.com/shorts/q3huAFLvdF4?is=GycTQkurQwI37OLC Rent: $1675 for January + $1675 deposit New rent for Feb 1 $1747 (i think ...",
+"why": ""
+},
+{
+"id": "t3_1ynlg3z",
+"title": "Spacious 1-bedroom apartment available right now in Newport, Jersey City, just steps from ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ynlg3z/spacious_1bedroom_apartment_available_right_now/",
+"t": 1797605202,
+"author": "",
+"lists": [],
+"snippet": "Spacious 1-bedroom apartment available right now in Newport, Jersey City, just steps from the Newport PATH station, making it ideal for anyone\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynte1t",
+"title": "Seeking potential roommate in 30s or 40s",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ynte1t/seeking_potential_roommate_in_30s_or_40s/",
+"t": 1797605202,
+"author": "",
+"lists": [],
+"snippet": "I'm open on location \u2014 ideally Manhattan or Brooklyn. I'm a journalist, working a part time job, and planning on going back to school in the city.",
+"why": ""
+},
+{
+"id": "t3_1yntaap",
+"title": "NYC landlord deducted $350 from my security deposit for cleaning. What should I do?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yntaap/nyc_landlord_deducted_350_from_my_security/",
+"t": 1797605202,
+"author": "",
+"lists": [],
+"snippet": "I moved out of my Brooklyn apartment on November 30. My landlord returned my security deposit on December 14, deducting $350 for cleaning.",
+"why": ""
+},
 {
 "id": "t3_1ynu2sh",
 "title": "Where is everyone getting these interest rates less than 7%??",
@@ -13385,56 +13435,8 @@
 "lists": [],
 "snippet": "It's the newer headlights. I could see fine when I was in my old truck. If it's raining and I'm in my new car my lights and the oncoming lights delete ...",
 "why": ""
-},
-{
-"id": "t3_1ykz480",
-"title": "Releasing 1 Doomsday ticket Dec 17 4:45 at AMC Hackensack",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ykz480/releasing_1_doomsday_ticket_dec_17_445_at_amc/",
-"t": 1797345768,
-"author": "",
-"lists": [],
-"snippet": "AMC dine in shops at riverside 9.. 4:45 pm show on Thursday Dec 17. Wanted to post just in case someone really wanted to see the movie on release\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylf5k5",
-"title": "FBI shows up to interrogate a U.S. citizen at his house-for writing an anti-ICE social media ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylf5k5/fbi_shows_up_to_interrogate_a_us_citizen_at_his/",
-"t": 1797345768,
-"author": "",
-"lists": [],
-"snippet": "This is an old video and where's the sound and what does this have to do with NJ.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/game/conneaut-vs-maplewood-cortland/12-21-2026/?c=49b75de9-1d02-497f-9ff0-2649fac95f1f",
-"title": "Maplewood vs Conneaut | Basketball | 12/21/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/oh/basketball/game/conneaut-vs-maplewood-cortland/12-21-2026/?c=49b75de9-1d02-497f-9ff0-2649fac95f1f",
-"t": 1797343266,
-"author": "",
-"lists": [],
-"snippet": "The Maplewood varsity basketball team has an away non-conference game @ Conneaut (OH) on Monday, December 21 @ 7p.",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=JKpuY5h0jXg",
-"title": "Kansas City youth basketball program helps children build confidence beyond the court",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=JKpuY5h0jXg",
-"t": 1797339573,
-"author": "",
-"lists": [],
-"snippet": "... Sports Kansas City \u00b7 Lee's Summit vs Lee's Summit North 01 10 2025. Spectrum Sports Kansas City\u20222K views \u00b7 8:35 \u00b7 Go to channel First Coast News ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 121
+"checked_today": 125
 }
