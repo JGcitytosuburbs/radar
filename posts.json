@@ -1,5 +1,5 @@
 {
-"checked": 1797550523,
+"checked": 1797553932,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2004,20 +2004,16 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "commute",
-"count": 33
-},
-{
 "key": "afford",
 "count": 33
 },
 {
-"key": "schools",
-"count": 31
+"key": "commute",
+"count": 32
 },
 {
-"key": "coop",
-"count": 6
+"key": "schools",
+"count": 32
 },
 {
 "key": "family",
@@ -2025,6 +2021,10 @@
 },
 {
 "key": "selling",
+"count": 5
+},
+{
+"key": "coop",
 "count": 5
 },
 {
@@ -2037,30 +2037,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjfai1",
-"t": 1797132181,
-"topics": [
-"coop"
-]
-},
-{
-"id": "t3_1yjhrm0",
-"t": 1797132181,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yjiuba",
-"t": 1797132184,
-"topics": []
-},
-{
-"id": "t3_1yjh2r0",
-"t": 1797132184,
-"topics": []
-},
 {
 "id": "t3_1yjhau3",
 "t": 1797132184,
@@ -6278,9 +6254,79 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ynf2d4",
+"t": 1797553878,
+"topics": []
+},
+{
+"id": "t3_1ynggvv",
+"t": 1797553878,
+"topics": []
+},
+{
+"id": "t3_1yngbar",
+"t": 1797553882,
+"topics": []
+},
+{
+"id": "https://www.nj.com/galleries/FBTA4C6TAFGZFLIZKLZSJT4WUY/",
+"t": 1797551147,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yngbar",
+"title": "Looking for an IT opportunity",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yngbar/looking_for_an_it_opportunity/",
+"t": 1797553882,
+"author": "",
+"lists": [],
+"snippet": "I'm a Data engineer with 4 years of experience on F1 STEM OPT right now. Graduated 2025 Dec - Masters in Comp Science, NJ.",
+"why": ""
+},
+{
+"id": "t3_1ynf2d4",
+"title": "Public Access show from the 80's & 90's",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynf2d4/public_access_show_from_the_80s_90s/",
+"t": 1797553878,
+"author": "",
+"lists": [],
+"snippet": "Does anyone remember the name of a NJ public access tv show hosted by a guy that drove a hearse? I remember he wore all black, maybe a trench ...",
+"why": ""
+},
+{
+"id": "t3_1ynggvv",
+"title": "Driving around NJ lately is like\u2026",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynggvv/driving_around_nj_lately_is_like/",
+"t": 1797553878,
+"author": "",
+"lists": [],
+"snippet": "10% of us: \"I'm driving past these cones anyway. I bet its bullshit\"",
+"why": ""
+},
+{
+"id": "https://www.nj.com/galleries/FBTA4C6TAFGZFLIZKLZSJT4WUY/",
+"title": "Boys Basketball: Ridgewood vs Teaneck, December 17, 2026 - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/galleries/FBTA4C6TAFGZFLIZKLZSJT4WUY/",
+"t": 1797551147,
+"author": "",
+"lists": [],
+"snippet": "Ridgewood vs Teaneck boys basketball game at Ridgewood High School in Ridgewood, NJ on Thursday, December 17, 2026.",
+"why": ""
+},
 {
 "id": "t3_1ynfjkk",
 "title": "I did it! IL $190k 6.8%",
@@ -13432,56 +13478,8 @@
 "lists": [],
 "snippet": "REPOSTING AS NEXT TENANT HAD UNEXPECTED CHANGE IN CIRCUMSTANCES AND HAS PULLED OUT. Viewings must be this week. Looking for someone to take over ...",
 "why": ""
-},
-{
-"id": "t3_1ykzff9",
-"title": "Furnished Flex Room in Morningside Heights \u2013 $2,279.5/mo \u2013 Available Now through July ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykzff9/furnished_flex_room_in_morningside_heights/",
-"t": 1797297863,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for someone to take over my furnished flex room at Enclave at the Cathedral in Morningside Heights, Manhattan. Apartment\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykv6av",
-"title": "1 room in a 2BR lease takeover Feb/March - Jun 2027, Bushwick, $1500/mo +utilites",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykv6av/1_room_in_a_2br_lease_takeover_febmarch_jun_2027/",
-"t": 1797297863,
-"author": "",
-"lists": [],
-"snippet": "mo + utilities in Bushwick on the border with Bed-Stuy 1 min to Chauncey J, 7 min to Bushwick-Aberdeen L 4th-floor walkup Move-in flexible\u2026",
-"why": ""
-},
-{
-"id": "t3_1yku29u",
-"title": "Private Room for Rent in Astoria/Ditmars - $1250 a month",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yku29u/private_room_for_rent_in_astoriaditmars_1250_a/",
-"t": 1797297863,
-"author": "",
-"lists": [],
-"snippet": "Cozy private bedroom available in a 4-bedroom shared apartment in the heart of Astoria! The room features a built-in sliding-door closet with a\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykuiud",
-"title": "[LOOKING] 3BR/2BA Lease Takeover in Manhattan | January 1 Move-In",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykuiud/looking_3br2ba_lease_takeover_in_manhattan_7500/",
-"t": 1797297863,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! My two roommates and I are looking to take over a lease in Manhattan around January 1st. What we're looking for: 3 bedrooms,\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 143
 }
