@@ -1,5 +1,5 @@
 {
-"checked": 1797562202,
+"checked": 1797563102,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2065,11 +2065,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjbl20",
-"t": 1797132190,
-"topics": []
-},
 {
 "id": "t3_1yjdhfc",
 "t": 1797132190,
@@ -6304,9 +6299,26 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ynjydj",
+"t": 1797563052,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ynjydj",
+"title": "Bad Moms of Monmouth County",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynjydj/bad_moms_of_monmouth_county/",
+"t": 1797563052,
+"author": "",
+"lists": [],
+"snippet": "Bad Moms of Monmouth County is finally on Instagram! Local small businesses, things to do, relatable humor, trends, family stuff and a little ...",
+"why": ""
+},
 {
 "id": "t3_1ynheb6",
 "title": "Is this normal in NYC apartment buildings, or was my super out of line?",
@@ -13493,18 +13505,6 @@
 "author": "",
 "lists": [],
 "snippet": "I'm in my 30s and I've lived here for a couple years, but I don't have a community. I usually go into the city to see friends, but I'm looking to\u2026",
-"why": ""
-},
-{
-"id": "t3_1yl5mc9",
-"title": "BCB Bank holds $32M+ of our Jersey City tax money. Tomorrow at 11 AM, they're evicting ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yl5mc9/bcb_bank_holds_32m_of_our_jersey_city_tax_money/",
-"t": 1797307176,
-"author": "",
-"lists": [],
-"snippet": "The Shri Hanuman Temple at 781 Newark Ave serves thousands of families in India Square. They aren't refusing compliance they are ready to finish ...",
 "why": ""
 }
 ],
