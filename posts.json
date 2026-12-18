@@ -1,5 +1,5 @@
 {
-"checked": 1797630093,
+"checked": 1797631000,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2067,16 +2067,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nj.com/galleries/OM5KJBWL6BC6HBKTSE7RMDZXAA/",
-"t": 1797195636,
-"topics": []
-},
-{
-"id": "t3_1yjz1a6",
-"t": 1797188613,
-"topics": []
-},
 {
 "id": "t3_1yk548c",
 "t": 1797197329,
@@ -6321,9 +6311,43 @@
 "id": "t3_1yo6352",
 "t": 1797629152,
 "topics": []
+},
+{
+"id": "t3_1yo5dvo",
+"t": 1797630952,
+"topics": []
+},
+{
+"id": "t3_1yo678u",
+"t": 1797630952,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yo5dvo",
+"title": "Clothing Embroidery",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo5dvo/clothing_embroidery/",
+"t": 1797630952,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have recommendations where I can get some clothing embroidered or someone here offer that service?",
+"why": ""
+},
+{
+"id": "t3_1yo678u",
+"title": "Package Thief - Jersey Avenue",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo678u/package_thief_jersey_avenue/",
+"t": 1797630952,
+"author": "",
+"lists": [],
+"snippet": "Keep an eye out for package thief around Hamilton Park. UPS marked my package delivered and within one hour it was gone.",
+"why": ""
+},
 {
 "id": "t3_1yo6352",
 "title": "Why that TikTok rental listing with a super low rent is probably fake",
@@ -13499,32 +13523,8 @@
 "lists": [],
 "snippet": "Madison vs. Westfield. Oct 27, 2026 | 4:00 PM PDT. Chantilly, VA \u00b7 Varsity ... Westfield vs. South Lakes. Oct 21, 2026 | 4:20 PM PDT. Falls Church ...",
 "why": ""
-},
-{
-"id": "https://www.winsipedia.com/cbb/duke/vs/james-madison",
-"title": "James Madison vs Duke Basketball Series Record | Winsipedia",
-"sub": "",
-"where": "winsipedia.com",
-"url": "https://www.winsipedia.com/cbb/duke/vs/james-madison",
-"t": 1797375597,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Duke Basketball: Series Record & History ... Record covers the games in our database, starting in 2023-24. Games before 1985 are still ...",
-"why": ""
-},
-{
-"id": "https://get.nfhsnetwork.com/events/westfield-high-school-chantilly-va/gam33ef5af284",
-"title": "Westfield vs Madison - Boys Junior Varsity Wrestling 12/22/2026 | Live & On Demand",
-"sub": "",
-"where": "get.nfhsnetwork.com",
-"url": "https://get.nfhsnetwork.com/events/westfield-high-school-chantilly-va/gam33ef5af284",
-"t": 1797375497,
-"author": "",
-"lists": [],
-"snippet": "Westfield vs Madison - Boys Junior Varsity Wrestling 12/22/2026 ... Madison vs. Westfield \u00b7 Dec 22, 2026 \u00b7 8:00 AM PST. Google \u00b7 Outlook. More.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 152
+"checked_today": 154
 }
