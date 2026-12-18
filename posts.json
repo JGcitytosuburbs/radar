@@ -1,5 +1,5 @@
 {
-"checked": 1797611935,
+"checked": 1797612838,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2024,16 +2024,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjwttw",
-"t": 1797178385,
-"topics": []
-},
-{
-"id": "t3_1yjuhd4",
-"t": 1797179287,
-"topics": []
-},
 {
 "id": "t3_1yju6ca",
 "t": 1797179287,
@@ -6273,9 +6263,43 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ynyw1a",
+"t": 1797612789,
+"topics": []
+},
+{
+"id": "t3_1ynykpk",
+"t": 1797612789,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ynyw1a",
+"title": "FYI. Non-emergency contact upgrade in the works\u2026",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ynyw1a/fyi_nonemergency_contact_upgrade_in_the_works/",
+"t": 1797612789,
+"author": "",
+"lists": [],
+"snippet": "The person processing your report.",
+"why": ""
+},
+{
+"id": "t3_1ynykpk",
+"title": "NY Waterway: Jersey City's Porte Liberte ferry service will end December 31",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ynykpk/ny_waterway_jersey_citys_porte_liberte_ferry/",
+"t": 1797612789,
+"author": "",
+"lists": [],
+"snippet": "23 votes, 17 comments. In a letter sent today, NY Waterway Senior VP Don Liloia told Jersey City officials that ferry service at Port Liberte ...",
+"why": ""
+},
 {
 "id": "t3_1ynwttk",
 "title": "Does anyone know this house?",
@@ -12473,11 +12497,11 @@
 "title": "Riddle me this: why are there always dozens of car lined up outside Cordero at dismissal ...",
 "sub": "jerseycity",
 "where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yluh4q/riddle_me_this_why_are_there_always_dozens_of_car/",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yluh4q/riddle_me_this_why_are_there_always_dozens_of_car/video/",
 "t": 1797385451,
 "author": "",
 "lists": [],
-"snippet": "10 votes, 10 comments. Erie is always clogged with double parked cars starting at least by 2:30 or earlier. The furthest you could possibly be is ...",
+"snippet": "23 votes, 27 comments. Erie is always clogged with double parked cars starting at least by 2:30 or earlier. The furthest you could possibly be is ...",
 "why": ""
 },
 {
@@ -13451,32 +13475,8 @@
 "lists": [],
 "snippet": "The greenlight has finally been given to revitalize a parking lot into a 100% affordable housing project in a growing neighborhood in Jersey City.",
 "why": ""
-},
-{
-"id": "t3_1yln808",
-"title": "Obligatory Trader Joe's karma post",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yln808/obligatory_trader_joes_karma_post/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "First time I've been by here in awhile and was admittedly surprised at how far along it's looking. Puts the Whole Foods build to shame.",
-"why": ""
-},
-{
-"id": "t3_1ylijd0",
-"title": "Ongoing rooftop humming noise from 95 Greene St in Paulus Hook",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylijd0/ongoing_rooftop_humming_noise_from_95_greene_st/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "There is an ongoing and chronic humming noise issue coming from the rooftop of 95 Greene Street, and last night was especially brutal. Despite\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 148
 }
