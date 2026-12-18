@@ -1,5 +1,5 @@
 {
-"checked": 1797634271,
+"checked": 1797635179,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2029,7 +2029,7 @@
 },
 {
 "key": "commute",
-"count": 28
+"count": 29
 },
 {
 "key": "family",
@@ -2053,16 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yk4tkh",
-"t": 1797200979,
-"topics": []
-},
-{
-"id": "t3_1yk3khe",
-"t": 1797200979,
-"topics": []
-},
 {
 "id": "t3_1yk5mvc",
 "t": 1797200979,
@@ -6307,9 +6297,69 @@
 "id": "t3_1yo6ic0",
 "t": 1797633328,
 "topics": []
+},
+{
+"id": "t3_1yo8nl5",
+"t": 1797635128,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yo7z6p",
+"t": 1797635130,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yo7oci",
+"title": "Buyer broker contract to view house",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yo7oci/buyer_broker_contract_to_view_house/",
+"t": 1797635134,
+"author": "",
+"lists": [],
+"snippet": "TLDR: a buyer broker reached out to me after I submitted a tour request on Zillow. They sent me a non-exclusive buy broker contract to sign that\u2026",
+"why": ""
+},
+{
+"id": "t3_1yo83bj",
+"title": "I Did It! Rochester NY, 290k @ 6.15%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yo83bj/i_did_it_rochester_ny_290k_615/",
+"t": 1797635134,
+"author": "",
+"lists": [],
+"snippet": "15-Year fixed, 1.9pt buy down. Four bedroom, two bath, 1300sqft ranch built in the '50s. I still have my lease around the corner for another\u2026",
+"why": ""
+},
+{
+"id": "t3_1yo7z6p",
+"title": "Tros Greek Street Food - Permanently Closed",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo7z6p/tros_greek_street_food_permanently_closed/",
+"t": 1797635130,
+"author": "",
+"lists": [],
+"snippet": "So not a giant loss, but it's a big prominent space on Bergen Ave. I hope we get something great! I still miss Carvao BBQ. This neighborhood needs ...",
+"why": ""
+},
+{
+"id": "t3_1yo8nl5",
+"title": "Do bus drivers follow different laws or what? - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yo8nl5/do_bus_drivers_follow_different_laws_or_what/",
+"t": 1797635128,
+"author": "",
+"lists": [],
+"snippet": "I commute daily so i see plenty of nj transit buses going in and out of the city from Hoboken and to parts of northern nj. They would rather smash a ...",
+"why": ""
+},
 {
 "id": "t3_1yo6ic0",
 "title": "harlem USPS not delivering mail or packages. What are my options?",
@@ -13461,56 +13511,8 @@
 "lists": [],
 "snippet": "Hi ladies! So I posted about 2 weeks ago and now that we have a solid group on discord and we're looking for more people to join. Anyone who\u2026",
 "why": ""
-},
-{
-"id": "t3_1ylukpu",
-"title": "The amount of headlights not on while it's dark and rainy is too damn high",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylukpu/the_amount_of_headlights_not_on_while_its_dark/video/",
-"t": 1797380030,
-"author": "",
-"lists": [],
-"snippet": "277 votes, 50 comments. Either turn them on or fix them.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/game07f9ec390",
-"title": "Morris Knolls High School vs. Chatham High School - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/game07f9ec390",
-"t": 1797379319,
-"author": "",
-"lists": [],
-"snippet": "Chatham vs Morris Knolls - Girls Junior Varsity Basketball 12/15/2026 | Watch Live & On Demand. Morris Knolls High School vs. Chatham High School.",
-"why": ""
-},
-{
-"id": "https://masshshockey.com/games/72980",
-"title": "Westfield vs Bourne 4-2, Feb 22, 2008 - Mass High School Hockey",
-"sub": "",
-"where": "masshshockey.com",
-"url": "https://masshshockey.com/games/72980",
-"t": 1797378376,
-"author": "",
-"lists": [],
-"snippet": "All-time series ... Westfield leads 6-2 in 8 meetings since 2002-03. ... Something wrong? A wrong score, date, time or rink: tell us and we will check it.",
-"why": ""
-},
-{
-"id": "t3_1ylt57b",
-"title": "How is this area? Park Slope/Gowanus",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylt57b/how_is_this_area_park_slopegowanus/",
-"t": 1797378040,
-"author": "",
-"lists": [],
-"snippet": "18th street, between 6th and 7th ave. Anything to be wary of? (highway, safety, noise, etc.) Have lived in NYC for 3 years so fairly familiar with the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 154
+"checked_today": 156
 }
