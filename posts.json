@@ -1,5 +1,5 @@
 {
-"checked": 1797623665,
+"checked": 1797624628,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2024,41 +2024,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yk2f8n",
-"t": 1797190111,
-"topics": []
-},
-{
-"id": "t3_1yk0n5j",
-"t": 1797190114,
-"topics": []
-},
-{
-"id": "t3_1yjhuyj",
-"t": 1797191028,
-"topics": []
-},
-{
-"id": "t3_1yk2u27",
-"t": 1797192814,
-"topics": []
-},
-{
-"id": "t3_1yk3if0",
-"t": 1797192814,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/kennedy-paterson-vs-ridgewood/12-19-2026/?c=5fc4b5a8-9740-44e5-9f56-81987af7157a",
-"t": 1797160288,
-"topics": []
-},
-{
-"id": "t3_1yk0a2p",
-"t": 1797193718,
-"topics": []
-},
 {
 "id": "t3_1yk3r19",
 "t": 1797193718,
@@ -6275,9 +6240,140 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yo4muq",
+"t": 1797624578,
+"topics": []
+},
+{
+"id": "t3_1yo30a3",
+"t": 1797624578,
+"topics": []
+},
+{
+"id": "t3_1yo3c1e",
+"t": 1797624578,
+"topics": []
+},
+{
+"id": "t3_1yo2z0a",
+"t": 1797624578,
+"topics": []
+},
+{
+"id": "t3_1yo0ev5",
+"t": 1797624582,
+"topics": []
+},
+{
+"id": "t3_1yo2v53",
+"t": 1797624582,
+"topics": []
+},
+{
+"id": "t3_1yo2xhu",
+"t": 1797624582,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yo38pt",
+"title": "Buying a home where someone committed suicide",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yo38pt/buying_a_home_where_someone_committed_suicide/",
+"t": 1797624586,
+"author": "",
+"lists": [],
+"snippet": "12 votes, 23 comments. In 2019 I was shown a home in SoCal at a great price of $325k. The inside was mid. But the outside was nice and it even had ...",
+"why": ""
+},
+{
+"id": "t3_1yo0ev5",
+"title": "Anyone down for karaoke this weekend",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo0ev5/anyone_down_for_karaoke_this_weekend/",
+"t": 1797624582,
+"author": "",
+"lists": [],
+"snippet": "i could be down, what day and where? Grove station does it every night. PATHetic regresses to their old weekend schedule, because the new one was ...",
+"why": ""
+},
+{
+"id": "t3_1yo2v53",
+"title": "Early-30s guy in JC Heights \u2013 Anyone around for the holidays?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo2v53/early30s_guy_in_jc_heights_anyone_around_for_the/",
+"t": 1797624582,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! With Christmas getting closer and holiday plans starting to settle, I thought I'd give this another try. I'm an early-30s guy in ...",
+"why": ""
+},
+{
+"id": "t3_1yo2xhu",
+"title": "Liquor stores in the area with \u201cchug jug kits\u201d/premade party packs",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo2xhu/liquor_stores_in_the_area_with_chug_jug/",
+"t": 1797624582,
+"author": "",
+"lists": [],
+"snippet": "Saw some videos online of liquor stores with clear plastic jugs with a bunch of liquor bottles/mixer inside to make a big cocktail jug.",
+"why": ""
+},
+{
+"id": "t3_1yo4muq",
+"title": "My son is at peak Santa and fire truck age so I may have gotten a little carried away with ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yo4muq/my_son_is_at_peak_santa_and_fire_truck_age_so_i/",
+"t": 1797624578,
+"author": "",
+"lists": [],
+"snippet": "Montclair is having its first Santa Parade this Sunday at 1pm so I made an interactive map for my son. You can ride along with Santa and if your\u2026",
+"why": ""
+},
+{
+"id": "t3_1yo30a3",
+"title": "TDI runs out in 2 weeks!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yo30a3/tdi_runs_out_in_2_weeks/",
+"t": 1797624578,
+"author": "",
+"lists": [],
+"snippet": "Ive been on NJ TDI since August for my medical condition that is gonna keep me out of work for the foreseeable future. TDI runs out in a week or ...",
+"why": ""
+},
+{
+"id": "t3_1yo3c1e",
+"title": "Gottheimer gets stock trade of week award on NJ Day",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yo3c1e/gottheimer_gets_stock_trade_of_week_award_on_nj/",
+"t": 1797624578,
+"author": "",
+"lists": [],
+"snippet": "We continue to elect people to essentially win the lottery. Whether it be bribes, payouts or this bullshit. The PELOSI and HONEST act will never ...",
+"why": ""
+},
+{
+"id": "t3_1yo2z0a",
+"title": "So\u2026.is the Family leave insurance site ever going to get fixed or no?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yo2z0a/sois_the_family_leave_insurance_site_ever_going/",
+"t": 1797624578,
+"author": "",
+"lists": [],
+"snippet": "Just received benefits today. If you had a Money Network account in the past, check your account. If not, your best bet is to call tomorrow at ...",
+"why": ""
+},
 {
 "id": "t3_1yo2pij",
 "title": "Have I been priced out of NYC or is market just really shitty right now?",
@@ -13159,11 +13255,11 @@
 "title": "The amount of headlights not on while it's dark and rainy is too damn high",
 "sub": "newjersey",
 "where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylukpu/the_amount_of_headlights_not_on_while_its_dark/",
+"url": "https://www.reddit.com/r/newjersey/comments/1ylukpu/the_amount_of_headlights_not_on_while_its_dark/video/",
 "t": 1797380030,
 "author": "",
 "lists": [],
-"snippet": "My auto light for some reason don't trigger when it rains, but I'm aware of this and make sure to manually turn my lights on.",
+"snippet": "277 votes, 50 comments. Either turn them on or fix them.",
 "why": ""
 },
 {
@@ -13381,104 +13477,8 @@
 "lists": [],
 "snippet": "This happens with all of the Amazon deliveries that are routed through Hoboken Barbershop (you'll notice they all have the same sticker on them).",
 "why": ""
-},
-{
-"id": "t3_1ylrlfj",
-"title": "Tipping at sole practitioner salon? - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ylrlfj/tipping_at_sole_practitioner_salon/",
-"t": 1797372609,
-"author": "",
-"lists": [],
-"snippet": "A bit embarrassing to ask this, but I'm considering booking a haircut at a single owner/sole practitioner salon in the area, and have no idea ...",
-"why": ""
-},
-{
-"id": "t3_1ylqzf1",
-"title": "Moving near Princeton",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylqzf1/moving_near_princeton/",
-"t": 1797372607,
-"author": "",
-"lists": [],
-"snippet": "Hello! I just got a job in Princeton, NJ and am looking to move to a lively neighborhood nearby (not more than a 30 minute drive away).",
-"why": ""
-},
-{
-"id": "t3_1ylr1f1",
-"title": "Nj EMT is Bringing hypospadias advocacy out of the dark with Charlize Theron's ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylr1f1/nj_emt_is_bringing_hypospadias_advocacy_out_of/",
-"t": 1797372607,
-"author": "",
-"lists": [],
-"snippet": "You GUYS ARE KILLIN IT !!!!! Just had an interview with John Mooney from tap-into media. Thank you all for supporting and don't forget you can go\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylrlye",
-"title": "Looking for a kind soul near IKEA [Elizabeth, NJ] to mail a tiny $5 cookie tin (prepaid order ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylrlye/looking_for_a_kind_soul_near_ikea_elizabeth_nj_to/",
-"t": 1797372607,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm trying to get a small seasonal IKEA cookie tin (VINTERFINT, 9\"x5\", weighs less than 1 lb) that is completely sold out in my ...",
-"why": ""
-},
-{
-"id": "t3_1ylrkuy",
-"title": "I miss Golden Corral",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylrkuy/i_miss_golden_corral/",
-"t": 1797372607,
-"author": "",
-"lists": [],
-"snippet": "I used to love going to Freehold Golden Corral. On my way back from college I would go to the Golden Corral at least 4 times a week.",
-"why": ""
-},
-{
-"id": "t3_1ylqafo",
-"title": "Rent Stabilized Apt Greenwich Village",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylqafo/rent_stabilized_apt_greenwich_village/",
-"t": 1797370813,
-"author": "",
-"lists": [],
-"snippet": "My parents have a rent-stabilized 1-Bedroom apartment in Greenwich Village. We rent for around $1200 a month. How difficult would it be for me to\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylp06q",
-"title": "[UPDATE] Massive Nomad 1BR/1BA Now $4800 per month starting Jan 1 to Apr 30.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylp06q/update_massive_nomad_1br1ba_now_4800_per_month/",
-"t": 1797370813,
-"author": "",
-"lists": [],
-"snippet": "Original Post: https://www.reddit.com/r/NYCapartments/s/z9gpufYWaV See comments of original post for pictures! We're looking for a lease break on ...",
-"why": ""
-},
-{
-"id": "t3_1ylmbwz",
-"title": "Moving to The Rocklyn in Fort Greene? I can refer you for $1000 credit",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylmbwz/moving_to_the_rocklyn_in_fort_greene_i_can_refer/",
-"t": 1797370813,
-"author": "",
-"lists": [],
-"snippet": "Hey all! I live at The Rocklyn and just renewed after a year here, I really love it. If you are looking at a place there, message me for a ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 155
+"checked_today": 159
 }
