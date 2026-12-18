@@ -1,5 +1,5 @@
 {
-"checked": 1797620057,
+"checked": 1797620964,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1992,7 +1992,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 45
+"count": 44
 },
 {
 "key": "afford",
@@ -2000,7 +2000,7 @@
 },
 {
 "key": "commute",
-"count": 26
+"count": 27
 },
 {
 "key": "family",
@@ -2020,59 +2020,10 @@
 },
 {
 "key": "selling",
-"count": 4
+"count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1yjxu1x",
-"t": 1797182892,
-"topics": []
-},
-{
-"id": "t3_1yjyxaf",
-"t": 1797182892,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt0937712186",
-"t": 1797152616,
-"topics": [
-"schools"
-]
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-temple-city/12-12-2026/?c=e3d835dc-6e44-4062-8bcd-fc3597cc3e30",
-"t": 1797125632,
-"topics": []
-},
-{
-"id": "t3_1yjz89y",
-"t": 1797185596,
-"topics": []
-},
-{
-"id": "t3_1yjxeej",
-"t": 1797186499,
-"topics": []
-},
-{
-"id": "t3_1yjx061",
-"t": 1797186499,
-"topics": [
-"selling"
-]
-},
-{
-"id": "t3_1yjzgbm",
-"t": 1797186499,
-"topics": []
-},
-{
-"id": "t3_1yjy6oz",
-"t": 1797186499,
-"topics": []
-},
 {
 "id": "t3_1yjyi3x",
 "t": 1797186501,
@@ -6277,9 +6228,176 @@
 "id": "t3_1yo1jcu",
 "t": 1797620013,
 "topics": []
+},
+{
+"id": "t3_1ynypcj",
+"t": 1797620912,
+"topics": []
+},
+{
+"id": "t3_1yo250t",
+"t": 1797620912,
+"topics": []
+},
+{
+"id": "t3_1ynupv2",
+"t": 1797620912,
+"topics": []
+},
+{
+"id": "t3_1yo2t53",
+"t": 1797620912,
+"topics": []
+},
+{
+"id": "t3_1yo1nvm",
+"t": 1797620916,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yo1v4f",
+"t": 1797620916,
+"topics": []
+},
+{
+"id": "t3_1yo29rm",
+"t": 1797620916,
+"topics": []
+},
+{
+"id": "t3_1ynz1cn",
+"t": 1797620916,
+"topics": []
+},
+{
+"id": "t3_1yo27mm",
+"t": 1797620916,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yo223i",
+"title": "Found a house on facebook",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yo223i/found_a_house_on_facebook/",
+"t": 1797620921,
+"author": "",
+"lists": [],
+"snippet": "The seller was planning to sell in the Spring as private sale by owner. They have been kind and communicative. We already have a buyers agent which we ...",
+"why": ""
+},
+{
+"id": "t3_1yo1nvm",
+"title": "Path outage again",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo1nvm/path_outage_again/",
+"t": 1797620916,
+"author": "",
+"lists": [],
+"snippet": "At journal square waiting for signal, train time departures have disappeared. Been waiting on the train to 33rd for 20+ minutes now.",
+"why": ""
+},
+{
+"id": "t3_1yo1v4f",
+"title": "PATHetic",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo1v4f/pathetic/",
+"t": 1797620916,
+"author": "",
+"lists": [],
+"snippet": "PATH and its signal problems are BEYOND me!!",
+"why": ""
+},
+{
+"id": "t3_1yo29rm",
+"title": "Marvel just told Newport Mall to get your money up",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo29rm/marvel_just_told_newport_mall_to_get_your_money_up/",
+"t": 1797620916,
+"author": "",
+"lists": [],
+"snippet": "PSA, everyone who is seeing Marvel's Doomsday at Newport Mall, I just saw the 10:00 a.m. showing. To my complete dismay, ...",
+"why": ""
+},
+{
+"id": "t3_1ynz1cn",
+"title": "JSQ Police Activity",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ynz1cn/jsq_police_activity/",
+"t": 1797620916,
+"author": "",
+"lists": [],
+"snippet": "Anyone know what the police presence was about in JSQ this morning(9am ish)? Near the Loews theater.",
+"why": ""
+},
+{
+"id": "t3_1yo27mm",
+"title": "Why doesn't The Heights have a Starbucks yet?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo27mm/why_doesnt_the_heights_have_a_starbucks_yet/",
+"t": 1797620916,
+"author": "",
+"lists": [],
+"snippet": "With all the newer, more modern apartment buildings going up, I feel like The Heights is really making progress. It would be nice to see the\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynypcj",
+"title": "TD Bank ( Milltown ) - Bad Experience.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynypcj/td_bank_milltown_bad_experience/",
+"t": 1797620912,
+"author": "",
+"lists": [],
+"snippet": "I went to TD bank at Ryders lane. Tellers do not have basic sense of acknowledging the customers. I waited in the line . Teller said \"Sir .",
+"why": ""
+},
+{
+"id": "t3_1yo250t",
+"title": "Horizon Omina Get Covered NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yo250t/horizon_omina_get_covered_nj/",
+"t": 1797620912,
+"author": "",
+"lists": [],
+"snippet": "I'm not sure if anyone else noticed this. I enrolled in a horizon plan for 2027 and was supposed to get a $100 NJ health plan savings.",
+"why": ""
+},
+{
+"id": "t3_1ynupv2",
+"title": "Actor and Essex/Union County legend Ray Liotta was born in Newark on this date in 1954 ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynupv2/actor_and_essexunion_county_legend_ray_liotta_was/",
+"t": 1797620912,
+"author": "",
+"lists": [],
+"snippet": "goodfellas still holds up every single time. as far back as i can remember lol.",
+"why": ""
+},
+{
+"id": "t3_1yo2t53",
+"title": "PSA: Yield Signs",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yo2t53/psa_yield_signs/",
+"t": 1797620912,
+"author": "",
+"lists": [],
+"snippet": "A yield sign is kind of like a cross between a stop sign and slow-down sign. When there are cars coming, you must stop. Unlike a stop sign, ...",
+"why": ""
+},
 {
 "id": "t3_1yo1xy7",
 "title": "Cat found near 10th and Willow. - Hoboken",
@@ -13359,128 +13477,8 @@
 "lists": [],
 "snippet": "I went through literally two- three interviews. One of the biggest in NYC..attached my resume ect. So i was vetted before being told to reach out ...",
 "why": ""
-},
-{
-"id": "t3_1yljolj",
-"title": "Searching for sublease (month to month)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yljolj/searching_for_sublease_month_to_month/",
-"t": 1797367202,
-"author": "",
-"lists": [],
-"snippet": "Hello NYC! 36M currently looking for a sublet, really anywhere in NYC, and potentially NJ. I can pay up to $3k per month, but am hoping for ...",
-"why": ""
-},
-{
-"id": "t3_1ylomjz",
-"title": "NYC 2BR apartment in east village or near",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylomjz/nyc_2br_apartment_in_east_village_or_near/",
-"t": 1797367202,
-"author": "",
-"lists": [],
-"snippet": "My roommate and I are looking to rent a 2 br apartment in or near the east village. We have been searching on street easy and other rental sites ...",
-"why": ""
-},
-{
-"id": "t3_1yljzt9",
-"title": "Tipping by job title: special case",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yljzt9/tipping_by_job_title_special_case/",
-"t": 1797367202,
-"author": "",
-"lists": [],
-"snippet": "I live in a big building with a large staff, and for holiday gifts have always given the same amount to people with the same job title (for ...",
-"why": ""
-},
-{
-"id": "t3_1ylo6ec",
-"title": "COPD- Looking for new pulmonologist in JC (hudson county",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylo6ec/copd_looking_for_new_pulmonologist_in_jc_hudson/",
-"t": 1797364495,
-"author": "",
-"lists": [],
-"snippet": "In Jersey City, looking to change pulmonologist. Need a doctor who will take the time to explain COPD and its stages to me to help me navigate ...",
-"why": ""
-},
-{
-"id": "t3_1ylnp3h",
-"title": "Rutgers Psychology Clinic Accepting Community Clients \u2013 Sliding-Scale Fees",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylnp3h/rutgers_psychology_clinic_accepting_community/",
-"t": 1797364495,
-"author": "",
-"lists": [],
-"snippet": "We offer CBT (Cognitive Behavioral Therapy) and Psychodynamic Therapy, among other approaches. We also have several specialized clinics, including ...",
-"why": ""
-},
-{
-"id": "t3_1ylo0wo",
-"title": "Jersey City, Hudson County Officials Threaten to Pull Public Deposits From BCB Bank Over ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylo0wo/jersey_city_hudson_county_officials_threaten_to/",
-"t": 1797364495,
-"author": "",
-"lists": [],
-"snippet": "Jersey City officials threaten to pull $32M in public deposits from BCB Bank if it evicts a Hindu temple without granting a 90-day delay.",
-"why": ""
-},
-{
-"id": "https://www.espn.com/espnplus/player/_/eventCalendarId/401912124",
-"title": "James Madison vs. Old Dominion 1/20/27 - Stream the Game Live - Watch ESPN",
-"sub": "",
-"where": "espn.com",
-"url": "https://www.espn.com/espnplus/player/_/eventCalendarId/401912124",
-"t": 1797363989,
-"author": "",
-"lists": [],
-"snippet": "Back. James Madison vs. Old Dominion. 1/20 6:30 PM. Key Plays. James Madison vs. Old Dominion. ESPN+ \u2022 NCAA Women's Basketball. Live. Live ...",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/pa/guys-mills/organization/63690/maplewoodschoo-high-school/team/34765/boys-varsity-football/video",
-"title": "Boys Varsity Football | Maplewood High School | Video - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/pa/guys-mills/organization/63690/maplewoodschoo-high-school/team/34765/boys-varsity-football/video",
-"t": 1797363851,
-"author": "",
-"lists": [],
-"snippet": "Maplewood vs Mercyhurst Prep \u2022 Game Recap \u2022 Nov 14, 2026. 83 Views. Thumbnail Image. Nov 7. 1:47. Maplewood vs Cambridge Springs \u2022 Game Recap \u2022 Nov 7, ...",
-"why": ""
-},
-{
-"id": "https://www.natchezdemocrat.com/sports/college-football-nfl-tv-schedule-dec-15-21-2026-1a855032/",
-"title": "College football, NFL TV schedule: Dec. 15-21, 2026 - The Natchez Democrat",
-"sub": "",
-"where": "natchezdemocrat.com",
-"url": "https://www.natchezdemocrat.com/sports/college-football-nfl-tv-schedule-dec-15-21-2026-1a855032/",
-"t": 1797363649,
-"author": "",
-"lists": [],
-"snippet": "1 p.m. ESPN - Fenway Bowl, James Madison vs. Pittsburgh. 2:30 p.m. ABC - Duke's Mayo Bowl, Illinois vs. North Carolina. 4:30 p.m. ESPN - 68 Venture ...",
-"why": ""
-},
-{
-"id": "t3_1ylliwx",
-"title": "Moving near Princeton",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ylliwx/moving_near_princeton/",
-"t": 1797363629,
-"author": "",
-"lists": [],
-"snippet": "Hello! I just got a job in Princeton, NJ and am looking to move to a lively neighborhood nearby (not more than a 30 minute drive away).",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 152
+"checked_today": 157
 }
