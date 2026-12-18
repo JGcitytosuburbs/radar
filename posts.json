@@ -1,8 +1,36 @@
 {
-"checked": 1797628288,
+"checked": 1797629194,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ynye25",
+"title": "Struggling to find a place in Montclair/Millburn with pets",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ynye25/struggling_to_find_a_place_in_montclairmillburn/",
+"t": 1797629139,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "We are currently living in Brooklyn and trying to move to Montclair, Maplewood, Millburn, Summit. We have 3 pets- 2 cats and a medium dog.",
+"why": ""
+},
+{
+"id": "t3_1yo0u65",
+"title": "Help with Finding Carriage House or Cottage Rental near Somerset Hills",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yo0u65/help_with_finding_carriage_house_or_cottage/",
+"t": 1797629139,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Bit of a different post than what is usually posted here, but I've been smitten with the idea of living in a carriage house since I saw one listed ...",
+"why": ""
+},
 {
 "id": "t3_1yo09a1",
 "title": "Relocating to NJ",
@@ -15,7 +43,7 @@
 "best",
 "nj"
 ],
-"snippet": "Moving to NJ and commuting near WTC 4 days a week. I have 2 kids in ... Moving to New Jersey - areas to live for a 5-day commute to Midtown ...",
+"snippet": "Moving to NJ and commuting near WTC 4 days a week. I have 2 kids in elementary school (decent school ratings are a must) and a car I need to keep\u2026",
 "why": "Moving to New Jersey"
 },
 {
@@ -2039,21 +2067,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yk1vkd",
-"t": 1797193720,
-"topics": []
-},
-{
-"id": "t3_1yk3ygu",
-"t": 1797196424,
-"topics": []
-},
-{
-"id": "t3_1yk3kmu",
-"t": 1797196424,
-"topics": []
-},
 {
 "id": "https://www.nj.com/galleries/OM5KJBWL6BC6HBKTSE7RMDZXAA/",
 "t": 1797195636,
@@ -6293,9 +6306,36 @@
 "id": "t3_1yo4g9v",
 "t": 1797627343,
 "topics": []
+},
+{
+"id": "t3_1ynye25",
+"t": 1797629139,
+"topics": []
+},
+{
+"id": "t3_1yo0u65",
+"t": 1797629139,
+"topics": []
+},
+{
+"id": "t3_1yo6352",
+"t": 1797629152,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yo6352",
+"title": "Why that TikTok rental listing with a super low rent is probably fake",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yo6352/why_that_tiktok_rental_listing_with_a_super_low/",
+"t": 1797629152,
+"author": "",
+"lists": [],
+"snippet": "Study found 79 percent of New York TikTok rental ads are suspicious Young adults are at higher risk of rental scams, according to the FTC We did ...",
+"why": ""
+},
 {
 "id": "t3_1yo2oxi",
 "title": "Historic Kennedy Building's Transformer Damageed, Block Blighted by \"Bozos\" On HCCC ...",
@@ -6426,6 +6466,18 @@
 "author": "",
 "lists": [],
 "snippet": "Just received benefits today. If you had a Money Network account in the past, check your account. If not, your best bet is to call tomorrow at ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/news/HR_Et5ITSkGB0UtYfpdTfw/soccer-recap-madison-notches-its-first-win-of-the-season--how-to-watch.htm",
+"title": "Soccer Recap: Madison Notches Its First Win of the Season + How To Watch - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/news/HR_Et5ITSkGB0UtYfpdTfw/soccer-recap-madison-notches-its-first-win-of-the-season--how-to-watch.htm",
+"t": 1797624356,
+"author": "",
+"lists": [],
+"snippet": "MaxPreps News - Soccer Recap: Madison vs. Clairemont.",
 "why": ""
 },
 {
@@ -13471,32 +13523,8 @@
 "lists": [],
 "snippet": "Westfield vs Madison - Boys Junior Varsity Wrestling 12/22/2026 ... Madison vs. Westfield \u00b7 Dec 22, 2026 \u00b7 8:00 AM PST. Google \u00b7 Outlook. More.",
 "why": ""
-},
-{
-"id": "t3_1ylr4qq",
-"title": "My roommate wants to cut down a tree on the line of another property",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylr4qq/my_roommate_wants_to_cut_down_a_tree_on_the_line/",
-"t": 1797374425,
-"author": "",
-"lists": [],
-"snippet": "My roommate wants to pay arborists to cut down a tree that I believe is a border tree, being on the line of our building's backyard and our\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylrxtu",
-"title": "Anyone else had the Kelvin \"The Cozy\" radiator systems installed in NYC apartments?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylrxtu/anyone_else_had_the_kelvin_the_cozy_radiator/",
-"t": 1797374425,
-"author": "",
-"lists": [],
-"snippet": "Our building has signed up for these but they require being hooked up to an electrical outlet and have a pretty loud fan running all the time.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 157
+"checked_today": 153
 }
