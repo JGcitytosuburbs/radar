@@ -1,5 +1,5 @@
 {
-"checked": 1797610133,
+"checked": 1797611031,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1992,7 +1992,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 43
+"count": 44
 },
 {
 "key": "afford",
@@ -2024,11 +2024,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjwmia",
-"t": 1797178385,
-"topics": []
-},
 {
 "id": "t3_1yjwttw",
 "t": 1797178385,
@@ -6271,6 +6266,13 @@
 "id": "t3_1ynuu5d",
 "t": 1797610084,
 "topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/maplewood-baptist-academy-kinross-mi/gamed9c1e3377",
+"t": 1797598216,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -6731,6 +6733,18 @@
 "why": ""
 },
 {
+"id": "https://www.nfhsnetwork.com/events/maplewood-baptist-academy-kinross-mi/gamed9c1e3377",
+"title": "Maplewood vs Engadine - Boys Varsity Basketball 01/11/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/maplewood-baptist-academy-kinross-mi/gamed9c1e3377",
+"t": 1797598216,
+"author": "",
+"lists": [],
+"snippet": "Maplewood vs Engadine - Boys Varsity Basketball 01/11/2027 | Watch Live & On Demand. Engadine High School vs. Maplewood Baptist Academy. Jan 11 ...",
+"why": ""
+},
+{
 "id": "t3_1yl5fjm",
 "title": "Angry",
 "sub": "FirstTimeHomeBuyer",
@@ -7076,6 +7090,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. Pittsburgh NCAA College Football In-Game Live Gameday. NEW. \u2022. Special. \u2022. TV-PG.",
+"why": ""
+},
+{
+"id": "https://basketballquant.com/game/401912062",
+"title": "James Madison vs. App State Prediction & Preview (Feb 26, 2027) | Basketball Quant",
+"sub": "",
+"where": "basketballquant.com",
+"url": "https://basketballquant.com/game/401912062",
+"t": 1797580136,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. App State prediction. Projected score: App State 70, James Madison 68. App State by 1.5, 56% to win. Projected total 138.",
 "why": ""
 },
 {
@@ -13449,32 +13475,8 @@
 "lists": [],
 "snippet": "There is an ongoing and chronic humming noise issue coming from the rooftop of 95 Greene Street, and last night was especially brutal. Despite\u2026",
 "why": ""
-},
-{
-"id": "t3_1ylk1k4",
-"title": "Cat sitting Services in Jersey City area!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylk1k4/cat_sitting_services_in_jersey_city_area/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "Hey cat lovers from JC! I'm a cat sitter located in downtown Jersey City available for taking care of your kittens! DM me or comment in this post ...",
-"why": ""
-},
-{
-"id": "t3_1ylj706",
-"title": "88 Regent / Liberty Harbor - Another Trespassing / Break-In",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylj706/88_regent_liberty_harbor_another_trespassing/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "That's one hell of a walk of shame \u200d",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 152
+"checked_today": 148
 }
