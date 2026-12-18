@@ -1,5 +1,5 @@
 {
-"checked": 1797616448,
+"checked": 1797617349,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1982,7 +1982,7 @@
 },
 {
 "key": "afford",
-"count": 32
+"count": 31
 },
 {
 "key": "commute",
@@ -2010,23 +2010,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjav56",
-"t": 1797181100,
-"topics": []
-},
-{
-"id": "t3_1yjxwbf",
-"t": 1797181100,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yjyukr",
-"t": 1797181986,
-"topics": []
-},
 {
 "id": "t3_1yjyin0",
 "t": 1797181986,
@@ -6265,9 +6248,72 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yo0n4k",
+"t": 1797617299,
+"topics": []
+},
+{
+"id": "t3_1yo059q",
+"t": 1797617299,
+"topics": []
+},
+{
+"id": "t3_1ynx12e",
+"t": 1797617299,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yo0c6j",
+"title": "We did it!! Kildare, Ireland, 380k, 3.5%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yo0c6j/we_did_it_kildare_ireland_380k_35/",
+"t": 1797617308,
+"author": "",
+"lists": [],
+"snippet": "100 votes, 10 comments. All I know is I wanna try pizza dog now from the motherland.",
+"why": ""
+},
+{
+"id": "t3_1yo0n4k",
+"title": "Happy Birthday, New Jersey!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yo0n4k/happy_birthday_new_jersey/",
+"t": 1797617299,
+"author": "",
+"lists": [],
+"snippet": "193 votes, 18 comments. Happy Birthday to our wonderful state with the best pizza, diners, and bagels in the country.",
+"why": ""
+},
+{
+"id": "t3_1yo059q",
+"title": "Sooy launches State Senate bid in 23rd district",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yo059q/sooy_launches_state_senate_bid_in_23rd_district/",
+"t": 1797617299,
+"author": "",
+"lists": [],
+"snippet": "Somerset County Commissioner Sara Sooy announced today that she will seek the Democratic nomination for State Senate in the 23rd legislative ...",
+"why": ""
+},
+{
+"id": "t3_1ynx12e",
+"title": "Rant about Ez Pass",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynx12e/rant_about_ez_pass/",
+"t": 1797617299,
+"author": "",
+"lists": [],
+"snippet": "Welcome to Ez Pass where A charge to cross a bridge for 2.50 Is not enough it's not enough But you know what would be nifty?",
+"why": ""
+},
 {
 "id": "t3_1ynyhui",
 "title": "ISO room for 1400 in UWS/UES or brooklyn",
@@ -13418,54 +13464,6 @@
 "author": "",
 "lists": [],
 "snippet": "ISO one replacement to apply to 4 BR 2 BA in Bedstuy. ASAP (like before 12pm). Had a roommate with bad credit so need a replacement (1200/ea)\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylgz4x",
-"title": "Looking for a Broker",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylgz4x/looking_for_a_broker/",
-"t": 1797363600,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for a pet friendly (or at least cat friendly) studio/1 bedroom apartment in the Brooklyn or Manhattan areas, I work in Downtown Brooklyn, ...",
-"why": ""
-},
-{
-"id": "t3_1ykvlii",
-"title": "Well-Maintained 1BR / 1BA Rent-Stabilized Home \u2014 Bright, Spacious & Move-In Ready.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykvlii/wellmaintained_1br_1ba_rentstabilized_home_bright/",
-"t": 1797363600,
-"author": "",
-"lists": [],
-"snippet": "1 bed /bath at 11803 Rockaway Beach Blvd, APT 1, Rockaway Park, NY 11694. Exclusive listing. Rent: $1550/month net effective (flat), ...",
-"why": ""
-},
-{
-"id": "t3_1ylhed1",
-"title": "Queens rent-stabilized tenant: months of repeated wall banging, unresolved complaints, and ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylhed1/queens_rentstabilized_tenant_months_of_repeated/",
-"t": 1797363600,
-"author": "",
-"lists": [],
-"snippet": "I rent a stabilized apartment in Queens and have dealt with repeated banging on a shared wall since moving in this April.",
-"why": ""
-},
-{
-"id": "t3_1ylngx4",
-"title": "I did it! Budapest, 175k \u20ac, 2.89%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ylngx4/i_did_it_budapest_175k_289/",
-"t": 1797363598,
-"author": "",
-"lists": [],
-"snippet": "Sure! 14th district (closer to mid city centre), 58 sqm (4 sqm balcony), 63.5million HUF - renovated only a year ago, basically just have to bring ...",
 "why": ""
 }
 ],
