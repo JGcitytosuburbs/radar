@@ -1,8 +1,23 @@
 {
-"checked": 1797626484,
+"checked": 1797627389,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yo09a1",
+"title": "Relocating to NJ",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yo09a1/relocating_to_nj/",
+"t": 1797621557,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "Moving to NJ and commuting near WTC 4 days a week. I have 2 kids in ... Moving to New Jersey - areas to live for a 5-day commute to Midtown ...",
+"why": "Moving to New Jersey"
+},
 {
 "id": "t3_1yo1jcu",
 "title": "Best NYC apartment hunting apps for finding legit listings in Queens?",
@@ -2000,11 +2015,11 @@
 },
 {
 "key": "commute",
-"count": 27
+"count": 28
 },
 {
 "key": "family",
-"count": 8
+"count": 9
 },
 {
 "key": "coop",
@@ -2024,26 +2039,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjyc7o",
-"t": 1797193718,
-"topics": []
-},
-{
-"id": "t3_1yk0zhq",
-"t": 1797193720,
-"topics": []
-},
-{
-"id": "t3_1yjj26g",
-"t": 1797193720,
-"topics": []
-},
-{
-"id": "t3_1yk2hkx",
-"t": 1797193720,
-"topics": []
-},
 {
 "id": "t3_1yk1vkd",
 "t": 1797193720,
@@ -6275,9 +6270,56 @@
 "id": "t3_1yo3r87",
 "t": 1797625546,
 "topics": []
+},
+{
+"id": "t3_1yo09a1",
+"t": 1797621557,
+"topics": [
+"commute",
+"family"
+]
+},
+{
+"id": "t3_1yo089r",
+"t": 1797619336,
+"topics": []
+},
+{
+"id": "t3_1yo2oxi",
+"t": 1797627343,
+"topics": []
+},
+{
+"id": "t3_1yo4g9v",
+"t": 1797627343,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yo2oxi",
+"title": "Historic Kennedy Building's Transformer Damageed, Block Blighted by \"Bozos\" On HCCC ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo2oxi/historic_kennedy_buildings_transformer_damageed/",
+"t": 1797627343,
+"author": "",
+"lists": [],
+"snippet": "THE HISTORIC Kennedy Buidling stabds at 100 Newkirk Street -- once, before the three towers went up, it was one of just a few prominent bumps in ...",
+"why": ""
+},
+{
+"id": "t3_1yo4g9v",
+"title": "Cozy/chill weekend breakfast at place with holiday decor",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo4g9v/cozychill_weekend_breakfast_at_place_with_holiday/",
+"t": 1797627343,
+"author": "",
+"lists": [],
+"snippet": "A friend visiting this weekend and I want to do brunch or breakfast at a place in JC or nearby with nice holiday decor but with a more chill/cozy\u2026",
+"why": ""
+},
 {
 "id": "t3_1yo3r87",
 "title": "Greenpoint 1br with private backyard for $3800",
@@ -6564,6 +6606,18 @@
 "author": "",
 "lists": [],
 "snippet": "A yield sign is kind of like a cross between a stop sign and slow-down sign. When there are cars coming, you must stop. Unlike a stop sign, ...",
+"why": ""
+},
+{
+"id": "t3_1yo089r",
+"title": "Leben CS300 - moving from NYC to Paris",
+"sub": "audiophile",
+"where": "r/audiophile",
+"url": "https://www.reddit.com/r/audiophile/comments/1yo089r/leben_cs300_moving_from_nyc_to_paris/",
+"t": 1797619336,
+"author": "",
+"lists": [],
+"snippet": "Leben CS300 - moving from NYC to Paris. Science & Tech. Hey everyone,. I have a prized Leben CS300, and I am planning a move to France. Short of ...",
 "why": ""
 },
 {
@@ -13441,44 +13495,8 @@
 "lists": [],
 "snippet": "Our building has signed up for these but they require being hooked up to an electrical outlet and have a pretty loud fan running all the time.",
 "why": ""
-},
-{
-"id": "t3_1yls04i",
-"title": "I Did it!!! DT Toronto, 470k, 4.25%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yls04i/i_did_it_dt_toronto_470k_425/",
-"t": 1797373519,
-"author": "",
-"lists": [],
-"snippet": "94 votes, 14 comments. Finally bought in after months of waiting! Once i found the right place we were rushing to have it close before christmas ...",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-louisiana-monroe-dec-19-2026/",
-"title": "James Madison vs Louisiana-Monroe Women's College Basketball Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-louisiana-monroe-dec-19-2026/",
-"t": 1797373167,
-"author": "",
-"lists": [],
-"snippet": "Who will win the James Madison vs Louisiana-Monroe women's college basketball game originally scheduled for Dec 19, 2026?",
-"why": ""
-},
-{
-"id": "t3_1ylph3e",
-"title": "Charcuterie shops in the area? - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ylph3e/charcuterie_shops_in_the_area/",
-"t": 1797372609,
-"author": "",
-"lists": [],
-"snippet": "Looking to get some good charcuterie items for a christmas gift. Spreads, jams, butters, meats, olives, etc\u2026 Is there any good places in\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 153
+"checked_today": 157
 }
