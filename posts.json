@@ -1,5 +1,5 @@
 {
-"checked": 1797606149,
+"checked": 1797607421,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1949,11 +1949,11 @@
 "topics": [
 {
 "key": "schools",
-"count": 40
+"count": 42
 },
 {
 "key": "commute",
-"count": 32
+"count": 31
 },
 {
 "key": "afford",
@@ -1981,23 +1981,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjk088",
-"t": 1797172967,
-"topics": []
-},
-{
-"id": "t3_1yjj5a6",
-"t": 1797172967,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yj3jrh",
-"t": 1797172967,
-"topics": []
-},
 {
 "id": "t3_1yjkpum",
 "t": 1797172967,
@@ -6233,6 +6216,25 @@
 "id": "t3_1yntaap",
 "t": 1797605202,
 "topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/california/basketball/games/6261844-montclair-vs-roosevelt",
+"t": 1797598751,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.maxpreps.com/nj/ice-hockey/girls/game/summit-vs-westfield/12-22-2026/?c=8e6aa61f-cc13-4574-97e9-e272ec087332",
+"t": 1797588683,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hltbf44257397",
+"t": 1797572204,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -6357,6 +6359,18 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/california/basketball/games/6261844-montclair-vs-roosevelt",
+"title": "Montclair vs Roosevelt Boys Basketball - Dec 29, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/california/basketball/games/6261844-montclair-vs-roosevelt",
+"t": 1797598751,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Montclair vs Roosevelt California game on Dec 29, 2026.",
+"why": ""
+},
+{
 "id": "t3_1yl5fjm",
 "title": "Angry",
 "sub": "FirstTimeHomeBuyer",
@@ -6381,6 +6395,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/nj/ice-hockey/girls/game/summit-vs-westfield/12-22-2026/?c=8e6aa61f-cc13-4574-97e9-e272ec087332",
+"title": "Westfield vs Summit | Ice Hockey | 12/22/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/ice-hockey/girls/game/summit-vs-westfield/12-22-2026/?c=8e6aa61f-cc13-4574-97e9-e272ec087332",
+"t": 1797588683,
+"author": "",
+"lists": [],
+"snippet": "The Westfield varsity ice hockey team has an away non-conference game @ Summit (NJ) on Tuesday, December 22 @ 4:45p.",
+"why": ""
+},
+{
 "id": "https://www.fubo.tv/welcome/matches/2c55efc6-5c04-4ff4-8579-892266805f4f",
 "title": "Watch Longwood vs Morgan State - Fubo",
 "sub": "",
@@ -6390,6 +6416,18 @@
 "author": "",
 "lists": [],
 "snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs Longwood. On Demand. Aired Sun Dec ...",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/welcome/matches/090013da-2dbe-40bb-91f2-3d9020146927",
+"title": "Watch Southern Mississippi vs James Madison - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/welcome/matches/090013da-2dbe-40bb-91f2-3d9020146927",
+"t": 1797587463,
+"author": "",
+"lists": [],
+"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs Charleston Southern. On Demand. Aired Tue ...",
 "why": ""
 },
 {
@@ -6693,6 +6731,30 @@
 "why": ""
 },
 {
+"id": "https://www.tfrrs.org/athletes/8376618",
+"title": "Ty Ellis \u2013 Track and Field Results & Statistics - TFRRS",
+"sub": "",
+"where": "tfrrs.org",
+"url": "https://www.tfrrs.org/athletes/8376618",
+"t": 1797577978,
+"author": "",
+"lists": [],
+"snippet": "Westfield vs Hamilton Southeastern (Boys) Mar 25, 2024. 400, 1:05.77, 30th (F). 800, 2:47.98, 28th (F). Westfield vs Fishers-Boys Apr 25, 2023. 1600 ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hltbf44257397",
+"title": "Game Recap: Varsity Girls Basketball Morristown High School vs. Pope John XXIII ... - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hltbf44257397",
+"t": 1797572204,
+"author": "",
+"lists": [],
+"snippet": "Morristown vs. Pope John xxIII. GAME RECAP. Varsity Girls Basketball. Dec 17, 2026 | 2:30 PM PST | Sparta, NJ. Explore More. Colonials Basketball ...",
+"why": ""
+},
+{
 "id": "https://www.indeed.com/companies/compare/Thirty-Madison-vs-Teladoc-Health-c4bf39c4ac58e429-cbcaac65e460876f",
 "title": "Compare working at Thirty Madison vs Teladoc Health | Indeed.com",
 "sub": "",
@@ -6702,6 +6764,18 @@
 "author": "",
 "lists": [],
 "snippet": "Get a comparison of working at Thirty Madison vs Teladoc Health. Compare ratings, reviews, salaries and work-life balance to make the right ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/idaho/girls-basketball/games/7301435-madison-vs-skyline/preview",
+"title": "Preview - Madison vs Skyline Girls Basketball - Dec 18, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/idaho/girls-basketball/games/7301435-madison-vs-skyline/preview",
+"t": 1797566883,
+"author": "",
+"lists": [],
+"snippet": "View the preview from the Madison vs Skyline Idaho game on Dec 18, 2026.",
 "why": ""
 },
 {
@@ -13363,80 +13437,8 @@
 "lists": [],
 "snippet": "James Madison vs. Eastern Kentucky Basketball: Series Record & History \u00b7 HEAD-TO-HEAD RESULTS \u00b7 RECORD (WINNING %).",
 "why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-players-to-watch-in-the-union-county-conference-2026-27.html",
-"title": "Girls Basketball players to watch in the Union County Conference, 2026-27 - nj.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-players-to-watch-in-the-union-county-conference-2026-27.html",
-"t": 1797352848,
-"author": "",
-"lists": [],
-"snippet": "| Published: Dec. 15, 2026, 5:40 a.m.. Girls Basketball: Summit vs. Johnson, January 27, 2026 Emma Ryan (14) of Summit looks to shoot during the ...",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/il/madison/organization/82526/madison--high-school/team/285518/boys-varsity-football/video",
-"title": "Varsity Football | Madison High School | Video - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/il/madison/organization/82526/madison--high-school/team/285518/boys-varsity-football/video",
-"t": 1797351163,
-"author": "",
-"lists": [],
-"snippet": "Highlights ; Oct 28, 2025. 2:12. Recap: Madison vs. Trenton Wesclin 2025. 429 Views ; Oct 27, 2025. 1:17. Recap: Madison vs. University City 2025. 30 ...",
-"why": ""
-},
-{
-"id": "t3_1ylc24b",
-"title": "SLL 2026 Winter QF Day 1: Khan vs Doil's Team and Summit vs Bull's team",
-"sub": "PedroPeepos",
-"where": "r/PedroPeepos",
-"url": "https://www.reddit.com/r/PedroPeepos/comments/1ylc24b/sll_2026_winter_qf_day_1_khan_vs_doils_team_and/",
-"t": 1797348589,
-"author": "",
-"lists": [],
-"snippet": "SLL 2026 Winter QF Day 1: Khan vs Doil's Team and Summit vs Bull's team. Unrelated to Caedrel emoji:NPC:.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gambdbd4fbf3d",
-"title": "Madison vs Oakton - Girls Junior Varsity Lacrosse 05/07/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gambdbd4fbf3d",
-"t": 1797348077,
-"author": "",
-"lists": [],
-"snippet": "Watch the Madison vs Oakton - Girls Junior Varsity Lacrosse 05/07/2027 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gamb01d6c668f",
-"title": "Madison vs Yorktown - Boys Varsity Soccer 04/08/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/james-madison-high-school-vienna-va/gamb01d6c668f",
-"t": 1797347858,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Yorktown - Boys Varsity Soccer 04/08/2027 | Watch Live & On Demand. Yorktown High School vs. Madison High School. Apr 8, 2027 | 4:15 PM ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/match/rialto-vs-summit-fontana/12-16-2026/?c=76f72be1-ade0-443b-aea0-1cabe487b301",
-"title": "Summit vs Rialto | Soccer | 12/16/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/soccer/match/rialto-vs-summit-fontana/12-16-2026/?c=76f72be1-ade0-443b-aea0-1cabe487b301",
-"t": 1797347315,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Summit (Fontana, CA) vs Rialto (CA) Conference Soccer Match on Wed, 12/16/2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 125
+"checked_today": 124
 }
