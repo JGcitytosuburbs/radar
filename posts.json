@@ -1,5 +1,5 @@
 {
-"checked": 1797609249,
+"checked": 1797610133,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1992,15 +1992,15 @@
 "topics": [
 {
 "key": "schools",
-"count": 42
+"count": 43
 },
 {
 "key": "afford",
-"count": 31
+"count": 32
 },
 {
 "key": "commute",
-"count": 27
+"count": 26
 },
 {
 "key": "family",
@@ -2024,90 +2024,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjj2vn",
-"t": 1797172967,
-"topics": []
-},
-{
-"id": "t3_1yjljg7",
-"t": 1797172967,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yjfi7b",
-"t": 1797174767,
-"topics": []
-},
-{
-"id": "t3_1yjlgms",
-"t": 1797174767,
-"topics": []
-},
-{
-"id": "t3_1yjwc65",
-"t": 1797174767,
-"topics": []
-},
-{
-"id": "t3_1yjvsv6",
-"t": 1797174767,
-"topics": []
-},
-{
-"id": "t3_1yjrbqe",
-"t": 1797174767,
-"topics": []
-},
-{
-"id": "t3_1yjuurt",
-"t": 1797175676,
-"topics": []
-},
-{
-"id": "t3_1yju6zz",
-"t": 1797175676,
-"topics": []
-},
-{
-"id": "t3_1yjjw34",
-"t": 1797175676,
-"topics": []
-},
-{
-"id": "t3_1yjv0j1",
-"t": 1797175678,
-"topics": []
-},
-{
-"id": "t3_1yjhfsq",
-"t": 1797175678,
-"topics": []
-},
-{
-"id": "t3_1yjwvmh",
-"t": 1797178375,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yjtnxj",
-"t": 1797178385,
-"topics": []
-},
-{
-"id": "t3_1yjumzl",
-"t": 1797178385,
-"topics": []
-},
-{
-"id": "t3_1yjwzf7",
-"t": 1797178385,
-"topics": []
-},
 {
 "id": "t3_1yjwmia",
 "t": 1797178385,
@@ -6270,9 +6186,286 @@
 "id": "t3_1ynlf1l",
 "t": 1797609203,
 "topics": []
+},
+{
+"id": "t3_1ynusbb",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynxm67",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynwrg4",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynt29w",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynu4no",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynwnm9",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynae9h",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynwrf2",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynwpxg",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynwa89",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynvui3",
+"t": 1797610082,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1ynctbs",
+"t": 1797610082,
+"topics": [
+"commute",
+"afford"
+]
+},
+{
+"id": "t3_1ynv5ml",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynx8p4",
+"t": 1797610082,
+"topics": []
+},
+{
+"id": "t3_1ynwttk",
+"t": 1797610084,
+"topics": []
+},
+{
+"id": "t3_1ynuu5d",
+"t": 1797610084,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ynwttk",
+"title": "Does anyone know this house?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ynwttk/does_anyone_know_this_house/",
+"t": 1797610084,
+"author": "",
+"lists": [],
+"snippet": "Got a package delivered at the wrong place, no available support. Upvote 2. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
+"why": ""
+},
+{
+"id": "t3_1ynuu5d",
+"title": "Bravo Hoboken Police",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ynuu5d/bravo_hoboken_police/",
+"t": 1797610084,
+"author": "",
+"lists": [],
+"snippet": "Enjoyed my morning coffee to this https://fb.watch/LAVEDuxY5v/?fs=e.",
+"why": ""
+},
+{
+"id": "t3_1ynusbb",
+"title": "States are given two senators in the US Senate thanks to William Patterson's New Jersey ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynusbb/on_this_date_in_1787_the_great_state_of_new/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "153 votes, 20 comments. For those talking shit on Patterson, remember that the House of Reps was designed to expand based on new states and\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynxm67",
+"title": "Banned from New Jersey liquor stores, THC drinks can be found at cannabis dispensaries",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynxm67/banned_from_new_jersey_liquor_stores_thc_drinks/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "58 votes, 31 comments. A new law took effect on Dec. 11 that requires intoxicating drinks to be sold only in cannabis dispensaries.",
+"why": ""
+},
+{
+"id": "t3_1ynwrg4",
+"title": "NJ Board of Nursing Licensure Issue",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynwrg4/nj_board_of_nursing_licensure_issue/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "How does this serve the purpose of protecting the public or evaluating someone's fitness to practice nursing today? I understand the importance of ...",
+"why": ""
+},
+{
+"id": "t3_1ynt29w",
+"title": "car crash on parkway north near 145 exit newark",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynt29w/car_crash_on_parkway_north_near_145_exit_newark/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "Several cars were totaled, and one entire car flipped over. I hope everyone is okay.",
+"why": ""
+},
+{
+"id": "t3_1ynu4no",
+"title": "Indian breakfast options on 25th Dec?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynu4no/indian_breakfast_options_on_25th_dec/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "We will make a stop in NJ on Dec 25th and plan to do breakfast. Any restaurant or food joints that will be open for breakfast for 20+ people?",
+"why": ""
+},
+{
+"id": "t3_1ynwnm9",
+"title": "Happy National New Jersey Day!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynwnm9/happy_national_new_jersey_day/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "Happy National New Jersey Day! What's your favorite \"Jersey moment\" you experienced at a concert? I know I should say seeing Bruce Springsteen at ...",
+"why": ""
+},
+{
+"id": "t3_1ynae9h",
+"title": "fulton bank sucks",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynae9h/fulton_bank_sucks/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "when i signed up for my checking account, i did it with the $400 bonus incentive. i met the qualifications to receive the bonus months ago, ...",
+"why": ""
+},
+{
+"id": "t3_1ynwrf2",
+"title": "Should N.J. bar owners be able to sue teens with fake IDs? Union County lawmaker says yes",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynwrf2/should_nj_bar_owners_be_able_to_sue_teens_with/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "57 votes, 26 comments. Using a fake ID in N.J. could already cost you $500. This bill would make it much more expensive.",
+"why": ""
+},
+{
+"id": "t3_1ynwpxg",
+"title": "hope I don't forget my rash",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynwpxg/hope_i_dont_forget_my_rash/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "The most sanitary trains in the world (note: the sign on the train was modified, not the image of it)",
+"why": ""
+},
+{
+"id": "t3_1ynwa89",
+"title": "Grateful to see local press finally talking openly about hypospadias and medical trauma",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynwa89/grateful_to_see_local_press_finally_talking/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "I wanted to take a moment to express some genuine gratitude today. My local paper (TAPinto Raritan Bay) just published a feature on my\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynvui3",
+"title": "Edison Board Approves $10,000 Preschool Tuition",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynvui3/edison_board_approves_10000_preschool_tuition/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "Isnt this literally the opposite of the new law coming into effect? I thought the state is rolling out a statewide universal prek for 3 year olds.",
+"why": ""
+},
+{
+"id": "t3_1ynctbs",
+"title": "Port Authority unveils $10.3 billion budget with big plans for New Jersey: The Garden State's ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynctbs/port_authority_unveils_103_billion_budget_with/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "82 votes, 21 comments. Improvements at Newark Airport, PATH train service upgrades, and a new Port Authority Bus Terminal are all funded under ...",
+"why": ""
+},
+{
+"id": "t3_1ynv5ml",
+"title": "Prepared meal companies close to Ocean County",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynv5ml/prepared_meal_companies_close_to_ocean_county/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for a local prepared meal company for my parents. There was a post from about a year ago with some options - eatcleanbro, coronatos\u2026",
+"why": ""
+},
+{
+"id": "t3_1ynx8p4",
+"title": "Sayreville's Bill Bozza Is Competing in the Unstoppable Project \u2014 and Wants to Give the ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ynx8p4/sayrevilles_bill_bozza_is_competing_in_the/",
+"t": 1797610082,
+"author": "",
+"lists": [],
+"snippet": "My local paper (TAPinto Raritan Bay) just published a feature on my journey\u2014covering 11 reconstructive surgeries for hypospadias, surviving a line-of- ...",
+"why": ""
+},
 {
 "id": "t3_1ynu8is",
 "title": "Seeking referral for Warren at York by Windsor",
@@ -13280,200 +13473,8 @@
 "lists": [],
 "snippet": "That's one hell of a walk of shame \u200d",
 "why": ""
-},
-{
-"id": "t3_1ylihfh",
-"title": "Curb Extension at Grove St. PATH",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylihfh/curb_extension_at_grove_st_path/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "Im really glad the city is starting to build these out, we have so many planned and outlined that have car ticklers that drivers ignore.",
-"why": ""
-},
-{
-"id": "t3_1yli2lx",
-"title": "City killed the Holiday Spirit",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yli2lx/city_killed_the_holiday_spirit/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "So the city just decided to forget about Christmas this year, I guess. Maybe it's because it's too \u201cexpensive\u201d for the budget or maybe because\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylimzm",
-"title": "Dem Lawmakers Advance Hospital Oversight Bill Prompted by Heights Hospital Debacle",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylimzm/dem_lawmakers_advance_hospital_oversight_bill/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "Lawmakers are pushing to tighten state scrutiny of hospitals in response to a battle between regulators and a Hudson County hospital system.",
-"why": ""
-},
-{
-"id": "t3_1ylh99a",
-"title": "Jersey City Announces New Social Services Office, Expanded Ruby Bus Program",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylh99a/jersey_city_announces_new_social_services_office/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "Jersey City plans a new social services office, more Ruby Bus outreach and referral tracking to better connect residents with help.",
-"why": ""
-},
-{
-"id": "t3_1ylh8ot",
-"title": "Light rail delayed due to disabled train at LSP...no notice from NJ Transit but onboard a ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylh8ot/light_rail_delayed_due_to_disabled_train_at_lspno/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "Pay your fare though!",
-"why": ""
-},
-{
-"id": "t3_1ylglgs",
-"title": "Has anyone been to Hemp Social?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ylglgs/has_anyone_been_to_hemp_social/",
-"t": 1797363594,
-"author": "",
-"lists": [],
-"snippet": "Or literally just know about disposable vape weed pens? I need help finding a specific one that was bought from there. Idk the brand.",
-"why": ""
-},
-{
-"id": "t3_1ylnpgs",
-"title": "Rutgers Psychology Clinic Accepting Community Clients \u2013 Sliding-Scale Fees",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ylnpgs/rutgers_psychology_clinic_accepting_community/",
-"t": 1797363592,
-"author": "",
-"lists": [],
-"snippet": "The Graduate School of Applied and Professional Psychology (GSAPP) at Rutgers has a therapy clinic, and I really encourage people in the community ...",
-"why": ""
-},
-{
-"id": "t3_1yllx8r",
-"title": "Any remodelers/general contractor referrals? - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yllx8r/any_remodelersgeneral_contractor_referrals/",
-"t": 1797363592,
-"author": "",
-"lists": [],
-"snippet": "I'd prefer someone who has done some work locally so they know how to navigate the parking situation.",
-"why": ""
-},
-{
-"id": "t3_1ylj7av",
-"title": "How would you handle a roof assessment in a prenup if only one of you owns the condo?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ylj7av/how_would_you_handle_a_roof_assessment_in_a/",
-"t": 1797363592,
-"author": "",
-"lists": [],
-"snippet": "I want to buy a condo -- share your best condo-buying advice with me! ... Realtor/landlord/property manager. 9. 34. Anyone sold their condo after a ...",
-"why": ""
-},
-{
-"id": "t3_1ylhe8k",
-"title": "Curb your Dogs",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ylhe8k/curb_your_dogs/",
-"t": 1797363592,
-"author": "",
-"lists": [],
-"snippet": "So I was walking south on Park and a guy had his two small dogs in the middle of the sidewalk getting ready to poop in the middle of the sidewalk\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylo1zi",
-"title": "Loose ram spotted near N.J. Turnpike in Middlesex County",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylo1zi/loose_ram_spotted_near_nj_turnpike_in_middlesex/",
-"t": 1797363589,
-"author": "",
-"lists": [],
-"snippet": "A loose ram is still on the run in Middlesex County! The animal was caught on video near Exit 8A of the New Jersey Turnpike on Friday and ...",
-"why": ""
-},
-{
-"id": "t3_1yln0hl",
-"title": "Rutgers Psychology Clinic Accepting Community Clients \u2013 Sliding-Scale Fees",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yln0hl/rutgers_psychology_clinic_accepting_community/",
-"t": 1797363589,
-"author": "",
-"lists": [],
-"snippet": "The Graduate School of Applied and Professional Psychology (GSAPP) at Rutgers has a therapy clinic, and I really encourage people in the community ...",
-"why": ""
-},
-{
-"id": "t3_1yln8lu",
-"title": "Throw out immediately: Bread recalled for containing aluminum pieces",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yln8lu/throw_out_immediately_bread_recalled_for/",
-"t": 1797363589,
-"author": "",
-"lists": [],
-"snippet": "60 votes, 13 comments. Dave's Killer Bread Good Seed (27 oz): UPC 01376402703 Dave's Killer Bread 21 Whole Grain (27 oz): UPC 01376402705 Dave's\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylmpuu",
-"title": "Rising seas could cause a mass exodus from New Jersey's coast",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylmpuu/rising_seas_could_cause_a_mass_exodus_from_new/",
-"t": 1797363589,
-"author": "",
-"lists": [],
-"snippet": "69 votes, 20 comments. Flooding is set to become an almost daily problem along portions of the New Jersey coast, driving down property values and\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylmkc4",
-"title": "Tech/Climate events & actions this week",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylmkc4/techclimate_events_actions_this_week/",
-"t": 1797363589,
-"author": "",
-"lists": [],
-"snippet": "Sharing events Tonight Tues - virtual webinar https://www.climaterevolutionnj.org/event/not-in-our-town Wed - big Kenilworth vote\u2026",
-"why": ""
-},
-{
-"id": "t3_1yllg2b",
-"title": "If the NBA brought back a team to New Jersey, should they play at CAA in Rutherford or ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yllg2b/if_the_nba_brought_back_a_team_to_new_jersey/",
-"t": 1797363589,
-"author": "",
-"lists": [],
-"snippet": "26 votes, 47 comments. Obviously this is wishful thinking. The former NBA team we had was purposely sabotaged by the owners to move from the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 138
+"checked_today": 152
 }
