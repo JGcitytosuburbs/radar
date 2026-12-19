@@ -1,5 +1,5 @@
 {
-"checked": 1797707772,
+"checked": 1797708678,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1942,21 +1942,6 @@
 ],
 "snippet": "ISO a room in apartment in the Prospect Heights/Clinton Hill/Bed-Stuy area for a Feb 1 move in. I'm 30F with a full time in-office job in\u2026",
 "why": ""
-},
-{
-"id": "t3_1ydmqgu",
-"title": "Moving to Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ydmqgu/moving_to_hoboken/",
-"t": 1796498327,
-"author": "",
-"lists": [
-"nj",
-"rent"
-],
-"snippet": "Hi everybody, I am a student here in NYC and I'm currently looking for an apartment. I've been out to Hoboken to view some apartments and have ...",
-"why": ""
 }
 ],
 "moves": [
@@ -2039,7 +2024,7 @@
 },
 {
 "key": "afford",
-"count": 31
+"count": 32
 },
 {
 "key": "commute",
@@ -2067,21 +2052,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykd922",
-"t": 1797269298,
-"topics": []
-},
-{
-"id": "t3_1yke82i",
-"t": 1797269298,
-"topics": []
-},
-{
-"id": "t3_1yknf3i",
-"t": 1797269298,
-"topics": []
-},
 {
 "id": "t3_1ykmuna",
 "t": 1797269298,
@@ -6310,9 +6280,62 @@
 "id": "t3_1yotwr0",
 "t": 1797707724,
 "topics": []
+},
+{
+"id": "t3_1youuso",
+"t": 1797708638,
+"topics": []
+},
+{
+"id": "t3_1yovayg",
+"t": 1797708638,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1youqss",
+"t": 1797708638,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1youuso",
+"title": "[Apartment Listing / Lease Takeover] Huge Alcove Studio | Gym, 24/7 Doorman, Unbeatable Transit",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1youuso/apartment_listing_lease_takeover_huge_alcove/",
+"t": 1797708638,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm looking for someone to take over my lease for a spacious alcove studio near 34th St & 6th Ave in Herald Square.",
+"why": ""
+},
+{
+"id": "t3_1yovayg",
+"title": "Where to look for a room for rent?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yovayg/where_to_look_for_a_room_for_rent/",
+"t": 1797708638,
+"author": "",
+"lists": [],
+"snippet": "My budget is 1300 is that a reasonable budget? Looking to rent a room in Manhattan queens brooklyn, I work in Times Square and SoHo so anything ...",
+"why": ""
+},
+{
+"id": "t3_1youqss",
+"title": "What's the oddly specific thing you check on an NYC apartment tour because you got burned once?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1youqss/whats_the_oddly_specific_thing_you_check_on_an/",
+"t": 1797708638,
+"author": "",
+"lists": [],
+"snippet": "I'd start with \u201cwhere does the pizza box go?\u201d You walk in with a large pie. The dish rack is by the sink, the coffee maker's plugged in, and\u2026",
+"why": ""
+},
 {
 "id": "t3_1yotulv",
 "title": "Buying a house at 20 One year update",
@@ -13476,44 +13499,8 @@
 "lists": [],
 "snippet": "Started out Sunday with just a flat taste in my mouth and aches/pains. Monday more of the same but with sore throat and some postnasal drip\u2026",
 "why": ""
-},
-{
-"id": "t3_1ymfqp3",
-"title": "\u201cSkip the Stuff\u201d law hurts fast food employees",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymfqp3/skip_the_stuff_law_hurts_fast_food_employees/video/",
-"t": 1797447265,
-"author": "",
-"lists": [],
-"snippet": "103 votes, 61 comments. My daughter is a worker at a fast food establishment and she has come home almost every day since the law went into ...",
-"why": ""
-},
-{
-"id": "t3_1ym852r",
-"title": "Seeking Dog-Loving Roommate FEB 1 2027 RENT STABILIZED, amazing location on UES ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ym852r/seeking_dogloving_roommate_feb_1_2027_rent/",
-"t": 1797446375,
-"author": "",
-"lists": [],
-"snippet": "Landlord will run a credit report and will require recent pay stubs for proof of income* 32 y/o F (and extremely lovable canine best friend\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymfmbf",
-"title": "Questions about low income renting/3rd party guarantors",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymfmbf/questions_about_low_income_renting3rd_party/",
-"t": 1797446375,
-"author": "",
-"lists": [],
-"snippet": "I'm a self-employed individual who started my business in June of this year. On my 2026 taxes, my AGI (after write-offs) will be about 20k. I'm\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 125
+"checked_today": 122
 }
