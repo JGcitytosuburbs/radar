@@ -1,5 +1,5 @@
 {
-"checked": 1797709578,
+"checked": 1797710485,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2052,11 +2052,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykmuna",
-"t": 1797269298,
-"topics": []
-},
 {
 "id": "t3_1ykc3et",
 "t": 1797269298,
@@ -6297,9 +6292,38 @@
 "id": "t3_1youqss",
 "t": 1797708638,
 "topics": []
+},
+{
+"id": "t3_1yourvh",
+"t": 1797710435,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yov69p",
+"title": "Risk of Buying a Home Approximately 300 feet from powerlines, and 700 feet from a ...",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yov69p/risk_of_buying_a_home_approximately_300_feet_from/",
+"t": 1797710441,
+"author": "",
+"lists": [],
+"snippet": "About 700 feet away is a transmission tower that's visible from the corner of the front yard from a distance. The backyard is a mountain and no towers ...",
+"why": ""
+},
+{
+"id": "t3_1yourvh",
+"title": "ShopRite question",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yourvh/shoprite_question/",
+"t": 1797710435,
+"author": "",
+"lists": [],
+"snippet": "No recent news on that. Normally the developer will wait until the new building is fully leased and refinanced. For a building that size with its ...",
+"why": ""
+},
 {
 "id": "t3_1ymfqp3",
 "title": "\u201cSkip the Stuff\u201d law hurts fast food employees",
@@ -13475,32 +13499,8 @@
 "lists": [],
 "snippet": "I [27M] work remotely from Utah and have always dreamed of living in a big city like NYC or Chicago. I have more friends in NYC (and don't know\u2026",
 "why": ""
-},
-{
-"id": "t3_1ymfzdi",
-"title": "Dental cleaning",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ymfzdi/dental_cleaning/",
-"t": 1797447267,
-"author": "",
-"lists": [],
-"snippet": "Hi my name is Antonia and I'm currently in dental hygiene school looking for all types of patients. The cleaning is $25, and the x-rays/ exam ...",
-"why": ""
-},
-{
-"id": "t3_1ymfv4q",
-"title": "Dental cleaning",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymfv4q/dental_cleaning/",
-"t": 1797447265,
-"author": "",
-"lists": [],
-"snippet": "Hi my name is Antonia and I'm currently in dental hygiene school looking for all types of patients. The cleaning is $25, and the x-rays/ exam ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 122
+"checked_today": 123
 }
