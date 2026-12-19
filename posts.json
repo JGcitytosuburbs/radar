@@ -1,5 +1,5 @@
 {
-"checked": 1797691668,
+"checked": 1797692716,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2053,7 +2053,7 @@
 },
 {
 "key": "commute",
-"count": 32
+"count": 31
 },
 {
 "key": "afford",
@@ -2081,13 +2081,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykfgep",
-"t": 1797233504,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1ykf28u",
 "t": 1797237105,
@@ -6333,9 +6326,26 @@
 "id": "t3_1yoo9ei",
 "t": 1797690717,
 "topics": []
+},
+{
+"id": "t3_1yoodyg",
+"t": 1797692671,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yoodyg",
+"title": "sip ave free parking?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yoodyg/sip_ave_free_parking/",
+"t": 1797692671,
+"author": "",
+"lists": [],
+"snippet": "near hudson community college/lds church very confused abt this. there are signs posted about when you can park. but the meters seem broken? and ...",
+"why": ""
+},
 {
 "id": "t3_1yoo9ei",
 "title": "Free Obama Library T-shirt",
@@ -13523,20 +13533,8 @@
 "lists": [],
 "snippet": "The Morristown varsity basketball team has an away non-conference game @ Madison (NJ) on Tuesday, December 22 @ 4p.",
 "why": ""
-},
-{
-"id": "t3_1ym8bs2",
-"title": "New cinema in Jersey City offers another option for moviegoers",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ym8bs2/new_cinema_in_jersey_city_offers_another_option/",
-"t": 1797433464,
-"author": "",
-"lists": [],
-"snippet": "There is a paywall on this link...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 147
 }
