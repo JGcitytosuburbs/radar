@@ -1,5 +1,5 @@
 {
-"checked": 1797692716,
+"checked": 1797693619,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2081,21 +2081,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykf28u",
-"t": 1797237105,
-"topics": []
-},
-{
-"id": "t3_1ykc46m",
-"t": 1797237105,
-"topics": []
-},
-{
-"id": "t3_1ykh3u5",
-"t": 1797237105,
-"topics": []
-},
 {
 "id": "t3_1yk9y65",
 "t": 1797237105,
@@ -6331,9 +6316,60 @@
 "id": "t3_1yoodyg",
 "t": 1797692671,
 "topics": []
+},
+{
+"id": "t3_1yonvsa",
+"t": 1797693569,
+"topics": []
+},
+{
+"id": "t3_1yon0dx",
+"t": 1797693569,
+"topics": []
+},
+{
+"id": "t3_1yoos95",
+"t": 1797693569,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yonvsa",
+"title": "Ice spotting",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yonvsa/ice_spotting/",
+"t": 1797693569,
+"author": "",
+"lists": [],
+"snippet": "Will be reporting to all the appropriate channels but reporting here as well. Right before mile marker 8.6 (around exit 8A) on 1-280W.",
+"why": ""
+},
+{
+"id": "t3_1yon0dx",
+"title": "NJ hospital system that closed Christ Hospital ranks among nation's worst for patient satisfaction",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yon0dx/nj_hospital_system_that_closed_christ_hospital/",
+"t": 1797693569,
+"author": "",
+"lists": [],
+"snippet": "Bottom 2% nationally, yet they're the primary hospital operator for Hudson County. Time to get these clowns out of NJ.",
+"why": ""
+},
+{
+"id": "t3_1yoos95",
+"title": "Ez pass unit return postage?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yoos95/ez_pass_unit_return_postage/",
+"t": 1797693569,
+"author": "",
+"lists": [],
+"snippet": "Had an issue with my old NJ ez pass unit. Reached out to them via website and got my replacement unit. The package also came with a foil bag but ...",
+"why": ""
+},
 {
 "id": "t3_1yoodyg",
 "title": "sip ave free parking?",
@@ -13497,44 +13533,8 @@
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Westfield vs Plainfield New Jersey game on Dec 17, 2026.",
 "why": ""
-},
-{
-"id": "https://knup.com/sports/cbb/predictions/james-madison-vs-georgia-state-prediction-betting-tips-12-16-2026/",
-"title": "James Madison vs Georgia State Prediction on 12/16/2026 - CBB Betting Tips & Pick | Knup",
-"sub": "",
-"where": "knup.com",
-"url": "https://knup.com/sports/cbb/predictions/james-madison-vs-georgia-state-prediction-betting-tips-12-16-2026/",
-"t": 1797434505,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Georgia State prediction, free tips & betting odds for CBB on 12/16/2026. Knup has all your CBB predictions.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/jv/12-22-2026/?c=c97ec04d-b347-4bd0-abed-172ff6b542e5",
-"title": "Morristown vs Madison | Basketball | 12/22/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/jv/12-22-2026/?c=c97ec04d-b347-4bd0-abed-172ff6b542e5",
-"t": 1797434153,
-"author": "",
-"lists": [],
-"snippet": "The Morristown JV basketball team has an away non-conference game @ Madison (NJ) on Tuesday, December 22 @ 5:30p.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/12-22-2026/?c=dbb5cde8-848d-436d-b148-849e04ea5b57",
-"title": "Morristown vs Madison | Basketball | 12/22/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/12-22-2026/?c=dbb5cde8-848d-436d-b148-849e04ea5b57",
-"t": 1797434150,
-"author": "",
-"lists": [],
-"snippet": "The Morristown varsity basketball team has an away non-conference game @ Madison (NJ) on Tuesday, December 22 @ 4p.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 150
 }
