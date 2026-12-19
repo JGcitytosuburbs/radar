@@ -1,5 +1,5 @@
 {
-"checked": 1797665879,
+"checked": 1797669811,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2095,21 +2095,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykb2g4",
-"t": 1797222605,
-"topics": []
-},
-{
-"id": "t3_1ykbddj",
-"t": 1797222605,
-"topics": []
-},
-{
-"id": "t3_1yk9luk",
-"t": 1797222605,
-"topics": []
-},
 {
 "id": "t3_1ykbl0f",
 "t": 1797223505,
@@ -6348,9 +6333,60 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-18.html",
 "t": 1797647874,
 "topics": []
+},
+{
+"id": "t3_1yoidyv",
+"t": 1797669762,
+"topics": []
+},
+{
+"id": "t3_1yoi6ai",
+"t": 1797669762,
+"topics": []
+},
+{
+"id": "t3_1yohna2",
+"t": 1797669762,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yoidyv",
+"title": "Looking for a jeweler to fix an engagement ring",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yoidyv/looking_for_a_jeweler_to_fix_an_engagement_ring/",
+"t": 1797669762,
+"author": "",
+"lists": [],
+"snippet": "Looking for recommendations for a reputable jeweler in the NJ who specializes in fine jewelry and custom work. My engagement ring had to be ...",
+"why": ""
+},
+{
+"id": "t3_1yoi6ai",
+"title": "Which New Jersey moment would you most like to step into?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yoi6ai/which_new_jersey_moment_would_you_most_like_to/",
+"t": 1797669762,
+"author": "",
+"lists": [],
+"snippet": "I'm putting together a map in HistoryGuesser, a history guessing game. Which moment from New Jersey's past would be most interesting to explore, ...",
+"why": ""
+},
+{
+"id": "t3_1yohna2",
+"title": "Barqs Zero sugar root beer",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yohna2/barqs_zero_sugar_root_beer/",
+"t": 1797669762,
+"author": "",
+"lists": [],
+"snippet": "Has anyone found Barqs zero sugar root beer anywhere in NJ? I am in central Jersey and haven't found it in ages. I look every time in in the ...",
+"why": ""
+},
 {
 "id": "t3_1yoczns",
 "title": "HUGE furnished room in 2B1B in East Village | $2,700/mo all-in",
@@ -13514,44 +13550,8 @@
 "lists": [],
 "snippet": "Hi everyone! I'm subletting my one-bedroom apartment in Downtown Brooklyn through the end of January 2027. Apartment & building amenities: Entire\u2026",
 "why": ""
-},
-{
-"id": "t3_1ylxtyn",
-"title": "Duplex Upper East Side $3,450",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylxtyn/duplex_upper_east_side_3450/",
-"t": 1797424262,
-"author": "",
-"lists": [],
-"snippet": "1661 York Avenue Elevator and laundry $3450.",
-"why": ""
-},
-{
-"id": "https://wtop.com/college-sports/2026/12/college-football-bowl-glance-2/",
-"title": "College Football Bowl Glance \u2013 WTOP News",
-"sub": "",
-"where": "wtop.com",
-"url": "https://wtop.com/college-sports/2026/12/college-football-bowl-glance-2/",
-"t": 1797423922,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh, 2 p.m. (ESPN). Marshall vs. Cent. Michigan, 5:30 p.m. (ESPN). East Carolina vs. South Carolina, 2 p.m. (ESPN).",
-"why": ""
-},
-{
-"id": "t3_1ym4moe",
-"title": "Got the Keys! Liberty, MO , $220k, 0%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ym4moe/got_the_keys_liberty_mo_220k_0/",
-"t": 1797423354,
-"author": "",
-"lists": [],
-"snippet": "Hey folks! I an 24, single business owner. I have done very well in business, I started at 18 and have grown it to be one of the biggest in the\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 155
+"checked_today": 157
 }
