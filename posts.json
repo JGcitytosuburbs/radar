@@ -1,5 +1,5 @@
 {
-"checked": 1797710485,
+"checked": 1797711385,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2020,7 +2020,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 39
+"count": 38
 },
 {
 "key": "afford",
@@ -2052,28 +2052,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykc3et",
-"t": 1797269298,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ykptit",
-"t": 1797269298,
-"topics": []
-},
-{
-"id": "t3_1ykeero",
-"t": 1797269298,
-"topics": []
-},
-{
-"id": "t3_1yk1ubv",
-"t": 1797269298,
-"topics": []
-},
 {
 "id": "t3_1ykmdqu",
 "t": 1797269298,
@@ -6297,9 +6275,77 @@
 "id": "t3_1yourvh",
 "t": 1797710435,
 "topics": []
+},
+{
+"id": "t3_1yov3li",
+"t": 1797711331,
+"topics": []
+},
+{
+"id": "t3_1yovnkc",
+"t": 1797711331,
+"topics": []
+},
+{
+"id": "t3_1yovgbg",
+"t": 1797711331,
+"topics": []
+},
+{
+"id": "t3_1yov8st",
+"t": 1797711331,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yov3li",
+"title": "Who are South Jersey's most recognizable internet personalities?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yov3li/who_are_south_jerseys_most_recognizable_internet/",
+"t": 1797711331,
+"author": "",
+"lists": [],
+"snippet": "We have a lot of really interesting content creators here in South Jersey. Some are the OGs who have been doing this for over a decade, ...",
+"why": ""
+},
+{
+"id": "t3_1yovnkc",
+"title": "r/newjersey on Reddit: NJ Christmas Eve Storm: Early weather forecast, travel impacts from ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yovnkc/nj_christmas_eve_storm_early_weather_forecast/",
+"t": 1797711331,
+"author": "",
+"lists": [],
+"snippet": "If you're flying out of New Jersey on Christmas Eve and you can change your flight, I'd move it to Tuesday or early Wednesday.",
+"why": ""
+},
+{
+"id": "t3_1yovgbg",
+"title": "What are the things that make someone a \"true\" New Jerseyan?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yovgbg/what_are_the_things_that_make_someone_a_true_new/",
+"t": 1797711331,
+"author": "",
+"lists": [],
+"snippet": "(Although both my folks are NJ born and raised and neither of them gives a flying toss what it's called.) The ability to talk at great length about ...",
+"why": ""
+},
+{
+"id": "t3_1yov8st",
+"title": "Edison Valley Playhouse in Edison",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yov8st/edison_valley_playhouse_in_edison/",
+"t": 1797711331,
+"author": "",
+"lists": [],
+"snippet": "The Edison Valley Playhouse was first established in 1895, and is a red building with historic architecture. It has served as a venue for live\u2026",
+"why": ""
+},
 {
 "id": "t3_1yov69p",
 "title": "Risk of Buying a Home Approximately 300 feet from powerlines, and 700 feet from a ...",
@@ -6490,6 +6536,18 @@
 "author": "",
 "lists": [],
 "snippet": "For example, I noticed there's an \"Investigator Trainee\" position open and it has 15 vacancies - That seems like a lot of vacancies which makes me ...",
+"why": ""
+},
+{
+"id": "https://sports.deseret.com/high-school/boys-basketball/game/2026-12-19/north-summit-boys-basketball-vs-hurricane-boys-basketball/277521",
+"title": "North Summit vs. Hurricane - Boys Basketball Game - Sports - Deseret",
+"sub": "",
+"where": "sports.deseret.com",
+"url": "https://sports.deseret.com/high-school/boys-basketball/game/2026-12-19/north-summit-boys-basketball-vs-hurricane-boys-basketball/277521",
+"t": 1797703789,
+"author": "",
+"lists": [],
+"snippet": "Scores and updates from the North Summit vs. Hurricane Boys Basketball game in Utah.",
 "why": ""
 },
 {
@@ -7090,6 +7148,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Montclair vs TBA California game on Sep 2, 2027.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hltacf351ef32",
+"title": "Team Highlights: Varsity Girls Basketball Summit High School vs. St. Mary's High School",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hltacf351ef32",
+"t": 1797685147,
+"author": "",
+"lists": [],
+"snippet": "Summit vs. St. Mary's. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 18, 2026 | 6:00 PM PST | Colorado Springs, CO. Explore More. Pirates Basketball ...",
 "why": ""
 },
 {
@@ -13427,80 +13497,8 @@
 "lists": [],
 "snippet": "Westfield vs Roselle Catholic. Details. Date, Time, League, Season. December 19, 2026, 1:00 pm, Boys Basketball, 2026-27. Venue ...",
 "why": ""
-},
-{
-"id": "t3_1ymgsk9",
-"title": "Entire 1-bed apt in Bushwick for $3,050 one block from L train",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymgsk9/entire_1bed_apt_in_bushwick_for_3050_one_block/",
-"t": 1797449176,
-"author": "",
-"lists": [],
-"snippet": "Available 12/24, end date is flexible (but 2 months minimum)** Entire furnished 1-bedroom apartment in Bushwick/Ridgewood border for $3050 ...",
-"why": ""
-},
-{
-"id": "t3_1ymefe8",
-"title": "Urgent Looking for renting a room 1st January",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymefe8/urgent_looking_for_renting_a_room_1st_january/",
-"t": 1797449176,
-"author": "",
-"lists": [],
-"snippet": "Hi my name is Geovanni, I am looking for new home. I originally from Spain I have been living in New York for 2 years. I was living before with my ...",
-"why": ""
-},
-{
-"id": "t3_1ymgacm",
-"title": "Pretty settled in now. Outside Stockholm 380k @2.6%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymgacm/pretty_settled_in_now_outside_stockholm_380k_26/",
-"t": 1797449174,
-"author": "",
-"lists": [],
-"snippet": "Got the keys recently, downstairs starting to look okay, still chaos upstairs. Me (27) my wife(28), one kid (1) and 2 cats. House is 140 m2, two\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymgbx5",
-"title": "Our apparently once-in-a-lifetime attempt to buy a house",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymgbx5/our_apparently_onceinalifetime_attempt_to_buy_a/",
-"t": 1797449174,
-"author": "",
-"lists": [],
-"snippet": "Hello! My spouse and I currently live in the house that we inherited from his grandmother. It's a lovely home but the location is terribly\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymgyh1",
-"title": "We did it!! North Carolina, 295K 6.75%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymgyh1/we_did_it_north_carolina_295k_675/",
-"t": 1797449174,
-"author": "",
-"lists": [],
-"snippet": "NC! The best state to grow a family, and for business.",
-"why": ""
-},
-{
-"id": "t3_1ymexxe",
-"title": "NYC Doable for Me?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymexxe/nyc_doable_for_me/",
-"t": 1797448177,
-"author": "",
-"lists": [],
-"snippet": "I [27M] work remotely from Utah and have always dreamed of living in a big city like NYC or Chicago. I have more friends in NYC (and don't know\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 123
+"checked_today": 120
 }
