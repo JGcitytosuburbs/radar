@@ -1,5 +1,5 @@
 {
-"checked": 1797716797,
+"checked": 1797717698,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1956,20 +1956,6 @@
 ],
 "snippet": "Hey all, I'm looking to move to Jersey City around [move-in month] and would love some recommendations from people who actually live here.",
 "why": ""
-},
-{
-"id": "t3_1ydjscs",
-"title": "Looking for an Apartment!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ydjscs/looking_for_an_apartment/",
-"t": 1796507269,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "ISO a room in apartment in the Prospect Heights/Clinton Hill/Bed-Stuy area for a Feb 1 move in. I'm 30F with a full time in-office job in\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -2060,11 +2046,7 @@
 },
 {
 "key": "family",
-"count": 9
-},
-{
-"key": "taxes",
-"count": 6
+"count": 10
 },
 {
 "key": "coop",
@@ -2075,40 +2057,15 @@
 "count": 5
 },
 {
+"key": "taxes",
+"count": 5
+},
+{
 "key": "selling",
-"count": 1
+"count": 2
 }
 ],
 "seen": [
-{
-"id": "t3_1yks2ef",
-"t": 1797270258,
-"topics": []
-},
-{
-"id": "t3_1ykskm0",
-"t": 1797270258,
-"topics": []
-},
-{
-"id": "t3_1yks9xa",
-"t": 1797270258,
-"topics": [
-"taxes"
-]
-},
-{
-"id": "t3_1ykqj6g",
-"t": 1797264598,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ykr3zm",
-"t": 1797271175,
-"topics": []
-},
 {
 "id": "t3_1yksc5v",
 "t": 1797271175,
@@ -6325,9 +6282,124 @@
 "id": "t3_1yoqbe2",
 "t": 1797715859,
 "topics": []
+},
+{
+"id": "t3_1yoxjd8",
+"t": 1797717651,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yowrqb",
+"t": 1797717651,
+"topics": [
+"selling"
+]
+},
+{
+"id": "t3_1yowbk8",
+"t": 1797717651,
+"topics": []
+},
+{
+"id": "https://varsity.startribune.com/sports/girls-basketball/game/46115913",
+"t": 1797714205,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlted8a8104ed",
+"t": 1797685932,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yoxkju",
+"title": "I did it!!410K 2 bed/2bth Sac, CA@7.1%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoxkju/i_did_it410k_2_bed2bth_sac_ca71/",
+"t": 1797717656,
+"author": "",
+"lists": [],
+"snippet": "106 votes, 13 comments. After following everyone on here and clapping for everyone, my time has come\u263a\ufe0f Took 25 years, but im here.",
+"why": ""
+},
+{
+"id": "t3_1yoxgaz",
+"title": "Got the keys!",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoxgaz/got_the_keys/",
+"t": 1797717656,
+"author": "",
+"lists": [],
+"snippet": "Congrats! Merry Christmas! This post is missing a picture of the housekeys being held up with the house or living room in the back, and a pizza!",
+"why": ""
+},
+{
+"id": "t3_1yoxqv1",
+"title": "Asking sellers to remove part of drywall to see extent of structural damage and estimate",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoxqv1/asking_sellers_to_remove_part_of_drywall_to_see/",
+"t": 1797717656,
+"author": "",
+"lists": [],
+"snippet": "Is it unreasonable ask? Contractor can't get an estimate of required work otherwise. There is water damage that affected structural integrity of ...",
+"why": ""
+},
+{
+"id": "t3_1yoxjd8",
+"title": "What's happening in Loews's Theater right now?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yoxjd8/whats_happening_in_loewss_theater_right_now/",
+"t": 1797717651,
+"author": "",
+"lists": [],
+"snippet": "There's a long queue outside with people along with their kids and I've been living in journal square area for 3 years and never seen this.",
+"why": ""
+},
+{
+"id": "t3_1yowrqb",
+"title": "Used Uplift V2 Uplift standing desk with original parts and assembly instructions - $350",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yowrqb/used_uplift_v2_uplift_standing_desk_with_original/",
+"t": 1797717651,
+"author": "",
+"lists": [],
+"snippet": "Hello! I'm selling a used Uplift V2 desk bought new in 2022. Comes partially disassembled with all parts, screws, extras (like privacy panel, ...",
+"why": ""
+},
+{
+"id": "t3_1yowbk8",
+"title": "The Well-Stocked Icebox \u2014 Jersey City Grocery Bargains, December 18, 2026",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yowbk8/the_wellstocked_icebox_jersey_city_grocery/",
+"t": 1797717651,
+"author": "",
+"lists": [],
+"snippet": "By Herbert \u201cHerb\u201d Butterworth, The Frugal Gourmand Friday edition, updated Saturday with additional circulars. We do our best, but please\u2026",
+"why": ""
+},
+{
+"id": "https://accsports.com/news/florida-state-fundraising-glenn-schumann/",
+"title": "Florida State boosters raise $33.4 million as renewals surge after Schumann hire",
+"sub": "",
+"where": "accsports.com",
+"url": "https://accsports.com/news/florida-state-fundraising-glenn-schumann/",
+"t": 1797716582,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh: Wasabi Fenway Bowl prediction and preview Dec 18 \u00b7 Who is Zoe Brooks? Five things to know about NC State's star Dec 18.",
+"why": ""
+},
 {
 "id": "t3_1yoqbe2",
 "title": "I recreated South Orange as it looked in 1924, and you can explore it in 3D",
@@ -6425,6 +6497,18 @@
 "why": ""
 },
 {
+"id": "https://varsity.startribune.com/sports/girls-basketball/game/46115913",
+"title": "Waterville-Elysian-Morristown vs Le Sueur-Henderson Girls Basketball | December 19, 2026",
+"sub": "",
+"where": "varsity.startribune.com",
+"url": "https://varsity.startribune.com/sports/girls-basketball/game/46115913",
+"t": 1797714205,
+"author": "",
+"lists": [],
+"snippet": "Check the pregame, live and post-game details from the Waterville-Elysian-Morristown vs Le Sueur-Henderson Minnesota game on December 19, 2026.",
+"why": ""
+},
+{
 "id": "t3_1yoxcvm",
 "title": "It's scary how many people here think buying a house is a good financial decision (in the US)",
 "sub": "FirstTimeHomeBuyer",
@@ -6509,6 +6593,18 @@
 "why": ""
 },
 {
+"id": "https://www.espn.com/watch/player?bucketId=6200&id=1b983928-4481-43a4-abc8-f4d621a63fcf&appName=NFLMobile",
+"title": "WatchESPN: Live Sports, Game Replays, Video Highlights",
+"sub": "",
+"where": "espn.com",
+"url": "https://www.espn.com/watch/player?bucketId=6200&id=1b983928-4481-43a4-abc8-f4d621a63fcf&appName=NFLMobile",
+"t": 1797710654,
+"author": "",
+"lists": [],
+"snippet": "To stream this event on your phone, you need the ESPN App. James Madison vs. Southern Miss. ESPN+ \u2022 NCAA Men's Basketball. Download the ESPN App.",
+"why": ""
+},
+{
 "id": "https://www.on3.com/college/basketball/scoreboard/22975/",
 "title": "College Basketball - James Madison vs Georgia Southern - On3",
 "sub": "",
@@ -6554,6 +6650,18 @@
 "author": "",
 "lists": [],
 "snippet": "103 votes, 61 comments. My daughter is a worker at a fast food establishment and she has come home almost every day since the law went into ...",
+"why": ""
+},
+{
+"id": "https://espndeportes.espn.com/watch/player/_/id/9f574f18-0698-4dab-94f6-46e45c23b61b",
+"title": "James Madison vs. UL Monroe 19/12/26 - Mira Juego en vivo - ESPN Deportes",
+"sub": "",
+"where": "espndeportes.espn.com",
+"url": "https://espndeportes.espn.com/watch/player/_/id/9f574f18-0698-4dab-94f6-46e45c23b61b",
+"t": 1797708717,
+"author": "",
+"lists": [],
+"snippet": "Mira James Madison vs. UL Monroe Juego NCAA Women's Basketball en vivo en ESPN+ ESPN Deportes. Transmisi\u00f3n en vivo S\u00e1bado, Diciembre 19, 2026.",
 "why": ""
 },
 {
@@ -6686,6 +6794,18 @@
 "author": "",
 "lists": [],
 "snippet": "Available 12/24, end date is flexible** Entire furnished 1-bedroom apartment in Bushwick/Ridgewood border for $3050 Located directly on the L\u2026",
+"why": ""
+},
+{
+"id": "https://www.dimers.com/cbb/news/james-madison-vs-southern-miss-prediction-12-19-2026-ac",
+"title": "James Madison vs. Southern Miss prediction favors Dukes on Dec. 19, 2026 - Dimers",
+"sub": "",
+"where": "dimers.com",
+"url": "https://www.dimers.com/cbb/news/james-madison-vs-southern-miss-prediction-12-19-2026-ac",
+"t": 1797705625,
+"author": "",
+"lists": [],
+"snippet": "The Dukes have a 61.7% win probability, and the best value is on the under at 152.5. James Madison vs. Southern Miss Prediction.",
 "why": ""
 },
 {
@@ -7133,6 +7253,18 @@
 "why": ""
 },
 {
+"id": "https://sports.betmgm.com/en/blog/ncaab/james-madison-southern-miss-prediction-odds-picks-dec-19-college-basketball-jaa/",
+"title": "James Madison vs Southern Miss Prediction, Odds & Best Bets Today - NCAAB, Dec. 19",
+"sub": "",
+"where": "sports.betmgm.com",
+"url": "https://sports.betmgm.com/en/blog/ncaab/james-madison-southern-miss-prediction-odds-picks-dec-19-college-basketball-jaa/",
+"t": 1797691929,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Southern Miss Prediction for Today: The winning team model predicts James Madison will win this college basketball game with 59.8% ...",
+"why": ""
+},
+{
 "id": "t3_1yoji9j",
 "title": "UW-Madison vs. OSU PharmD",
 "sub": "PrePharmacy",
@@ -7334,6 +7466,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Montclair vs TBA California game on Sep 2, 2027.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlted8a8104ed",
+"title": "Team Highlights: Varsity Boys Basketball Montclair High School vs. Rim of the ... - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlted8a8104ed",
+"t": 1797685932,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs. RHS. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 18, 2026 | 6:30 PM PST | Lake Arrowhead, CA. Explore More. Cavaliers Basketball ...",
 "why": ""
 },
 {
@@ -13371,164 +13515,8 @@
 "lists": [],
 "snippet": "Got the keys about 2 months ago. It's a small townhouse but it's mine!",
 "why": ""
-},
-{
-"id": "t3_1ymhs6x",
-"title": "Bought my first house, been there 5 months and I want to leave",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymhs6x/bought_my_first_house_been_there_5_months_and_i/video/",
-"t": 1797458641,
-"author": "",
-"lists": [],
-"snippet": "50 votes, 38 comments. Hi guys. my partner and I bought our first home 5 months ago. Supposed to be great, it's a semi detached new ish build, ...",
-"why": ""
-},
-{
-"id": "t3_1ymi1kg",
-"title": "New owner, is this water coming out of wall normal?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymi1kg/new_owner_is_this_water_coming_out_of_wall_normal/",
-"t": 1797458641,
-"author": "",
-"lists": [],
-"snippet": "I have an hvac system that had an opening where it goes into the garage. I had a rodent inspection a few months ago and they closed up this hole\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymhdn6",
-"title": "Location Decision",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymhdn6/location_decision/",
-"t": 1797458641,
-"author": "",
-"lists": [],
-"snippet": "Some of my family has already moved down south and myself and my family are planning to move in the summer. We are planning on building a home ...",
-"why": ""
-},
-{
-"id": "t3_1ymhry3",
-"title": "Is spectrum mobile any good here? UWS area",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymhry3/is_spectrum_mobile_any_good_here_uws_area/",
-"t": 1797458639,
-"author": "",
-"lists": [],
-"snippet": "Moving to upper west side in a couple months. I currently have spectrum unlimited and was thinking about keeping it/upgrading to premium plus as ...",
-"why": ""
-},
-{
-"id": "t3_1ymhbme",
-"title": "Tips for life ny",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymhbme/tips_for_life_ny/",
-"t": 1797458639,
-"author": "",
-"lists": [],
-"snippet": "Be clear and succinct when you're asking strangers for help so they know exactly what you want and how to answer your question without a bunch of ...",
-"why": ""
-},
-{
-"id": "t3_1ymhnnx",
-"title": "Where do people go to the gym in East Williamsburg/Bushwick?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymhnnx/where_do_people_go_to_the_gym_in_east/",
-"t": 1797458639,
-"author": "",
-"lists": [],
-"snippet": "My boyfriend and I currently live in Greenpoint Brooklyn, and we're moving soon to another neighborhood TBD. One of the spots we're looking at is\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymktbm",
-"title": "How to Deal With a Genuine Slumlord",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymktbm/how_to_deal_with_a_genuine_slumlord/",
-"t": 1797458637,
-"author": "",
-"lists": [],
-"snippet": "Hello fellow Jersey people! Please help a newbie My friend and I are dealing with a genuine awful situation with the landlord.",
-"why": ""
-},
-{
-"id": "t3_1ymiipb",
-"title": "Hudson County Sheriff / \"Missed Federal Jury Duty\" phone scam going around",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymiipb/heads_up_hudson_county_sheriff_missed_federal/",
-"t": 1797458637,
-"author": "",
-"lists": [],
-"snippet": "Just a quick heads up for anyone in Jersey City / Hudson County getting weird calls today. I just got a call from someone claiming to be \"Jordan\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymhvvj",
-"title": "someone stole a chair outside my shop :c",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymhvvj/someone_stole_a_chair_outside_my_shop_c/",
-"t": 1797458637,
-"author": "",
-"lists": [],
-"snippet": "hey there fwends im so sad i came into the shop (cranky angel downtown jc 304 Newark ave) today to discover one of my lime green bistro chairs ...",
-"why": ""
-},
-{
-"id": "t3_1ymgbpj",
-"title": "Where to find Malort",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymgbpj/where_to_find_malort/",
-"t": 1797458637,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have a lead on what liquor stores here in JC or in NYC sell Malort? Ran out of the one bottle I bought in Chicago and, regrettably, ...",
-"why": ""
-},
-{
-"id": "t3_1ymftx0",
-"title": "Dental cleaning",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymftx0/dental_cleaning/",
-"t": 1797458637,
-"author": "",
-"lists": [],
-"snippet": "Hi my name is Antonia and I'm currently in dental hygiene school looking for all types of patients. The cleaning is $25, and the x-rays/ exam ...",
-"why": ""
-},
-{
-"id": "t3_1ymhozv",
-"title": "Looking for a dog transportation business - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ymhozv/looking_for_a_dog_transportation_business/",
-"t": 1797458635,
-"author": "",
-"lists": [],
-"snippet": "I'm going away for Christmas and my parents are looking after my dogs, but I don't have a car and my mom doesn't like driving on highways. I'm\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymgegj",
-"title": "Interior designer rec",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ymgegj/interior_designer_rec/",
-"t": 1797458635,
-"author": "",
-"lists": [],
-"snippet": "We would like to redo a fireplace wall and have some custom-built-ins/cabinetry done. I've reached out to a few local people and most have ignored my ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 125
+"checked_today": 128
 }
