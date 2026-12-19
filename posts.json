@@ -1,5 +1,5 @@
 {
-"checked": 1797699589,
+"checked": 1797700489,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2035,7 +2035,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 38
+"count": 40
 },
 {
 "key": "afford",
@@ -2063,47 +2063,10 @@
 },
 {
 "key": "selling",
-"count": 2
+"count": 1
 }
 ],
 "seen": [
-{
-"id": "t3_1ykgmkh",
-"t": 1797251556,
-"topics": []
-},
-{
-"id": "t3_1ykkzd2",
-"t": 1797253354,
-"topics": []
-},
-{
-"id": "t3_1ykkyyz",
-"t": 1797253354,
-"topics": []
-},
-{
-"id": "t3_1yk8qof",
-"t": 1797255157,
-"topics": []
-},
-{
-"id": "t3_1ykctgp",
-"t": 1797255157,
-"topics": []
-},
-{
-"id": "t3_1yk997x",
-"t": 1797255157,
-"topics": []
-},
-{
-"id": "t3_1ykadq3",
-"t": 1797255157,
-"topics": [
-"selling"
-]
-},
 {
 "id": "t3_1yk2ju7",
 "t": 1797256970,
@@ -6315,9 +6278,120 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yor1e1",
+"t": 1797700439,
+"topics": []
+},
+{
+"id": "t3_1yos71x",
+"t": 1797700441,
+"topics": []
+},
+{
+"id": "t3_1yos2ml",
+"t": 1797700441,
+"topics": []
+},
+{
+"id": "t3_1yos8wq",
+"t": 1797700441,
+"topics": []
+},
+{
+"id": "t3_1yory86",
+"t": 1797700441,
+"topics": []
+},
+{
+"id": "t3_1yor37v",
+"t": 1797700441,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/53304aaaf8/basketball/video/on-demand",
+"t": 1797654255,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yos71x",
+"title": "Snowmen",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yos71x/snowmen/",
+"t": 1797700441,
+"author": "",
+"lists": [],
+"snippet": "Is there some kind of Waving Snowmen Mafia on Garden Street? If you don't have a snowman are you still accepted to the street community?",
+"why": ""
+},
+{
+"id": "t3_1yos2ml",
+"title": "!THIS IS NOT A DRILL!",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yos2ml/this_is_not_a_drill/",
+"t": 1797700441,
+"author": "",
+"lists": [],
+"snippet": "THIS IS NOT A DRILL! Local Event. CODENAME: SANTSCON REPEAT - CODENAME: SANTACON. Upvote 2. Downvote 1 Go to comments",
+"why": ""
+},
+{
+"id": "t3_1yos8wq",
+"title": "Hair Color Recs?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yos8wq/hair_color_recs/",
+"t": 1797700441,
+"author": "",
+"lists": [],
+"snippet": "Hi all, my hair stylist is moving so I'm looking for any recommendations here in Hoboken or JC. I recently went red (aiming for ginger look) and ...",
+"why": ""
+},
+{
+"id": "t3_1yory86",
+"title": "Is today Hoboken Santa-con?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yory86/is_today_hoboken_santacon/",
+"t": 1797700441,
+"author": "",
+"lists": [],
+"snippet": "Seeing some folks in hats and such. Is there something today?",
+"why": ""
+},
+{
+"id": "t3_1yor37v",
+"title": "PreK in Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yor37v/prek_in_hoboken/",
+"t": 1797700441,
+"author": "",
+"lists": [],
+"snippet": "I'm especially interested in HOPES CAP Jubilee Center at 601 Jackson Street. Does anyone have firsthand experience with it? I'd really appreciate ...",
+"why": ""
+},
+{
+"id": "t3_1yor1e1",
+"title": "why you should never shave a double-coated dog for shedding season (and what actually helps)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yor1e1/nj_dog_owners_why_you_should_never_shave_a/",
+"t": 1797700439,
+"author": "",
+"lists": [],
+"snippet": "The coat has two layers with different jobs. The soft undercoat insulates and is what sheds out in spring. The longer guard hairs on top protect ...",
+"why": ""
+},
 {
 "id": "t3_1yoqoul",
 "title": "House poor or OK?",
@@ -7264,6 +7338,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. Pittsburgh: Wasabi Fenway Bowl prediction and preview Dec 18 \u00b7 Who is Zoe Brooks? Five things to know about NC State's star Dec 18 ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/schools/53304aaaf8/basketball/video/on-demand",
+"title": "James Caldwell High School Basketball On Demand Games - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/53304aaaf8/basketball/video/on-demand",
+"t": 1797654255,
+"author": "",
+"lists": [],
+"snippet": "2026 NJSIAA Girls Basketball Final. Madison vs. James Caldwell. Mar 6 ... Westfield vs. James Caldwell. Dec 11, 2025 | 1:30 PM PST. West Caldwell ...",
 "why": ""
 },
 {
@@ -13433,92 +13519,8 @@
 "lists": [],
 "snippet": "NJ Turnpike Authority Executive Director Kris Kolluri was reappointed and outlines 2027 goals including starting constriction of a $6.8 billion\u2026",
 "why": ""
-},
-{
-"id": "t3_1ylnen2",
-"title": "Job opportunity in Camden",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylnen2/job_opportunity_in_camden/",
-"t": 1797443656,
-"author": "",
-"lists": [],
-"snippet": "Ujamaa Caf\u00e9\u2122 Program Assistant (Part-Time) Location: Camden, NJ (Local candidates only) Schedule: Mondays & Wednesdays (with occasional ...",
-"why": ""
-},
-{
-"id": "t3_1ymderv",
-"title": "The US Supreme Court agreed on Wednesday to weigh the legality of \u200ca New Jersey law ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymderv/the_us_supreme_court_agreed_on_wednesday_to_weigh/",
-"t": 1797443656,
-"author": "",
-"lists": [],
-"snippet": "47 votes, 25 comments. Not a gun owner, can someone ELI5 seriously. In what word do you need an extended magazine for use with your semi ...",
-"why": ""
-},
-{
-"id": "t3_1ymctx0",
-"title": "N.J. officials demand answers after ICE detains a U.S. citizen in a chaotic incident in Cinnaminson",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymctx0/nj_officials_demand_answers_after_ice_detains_a/",
-"t": 1797443656,
-"author": "",
-"lists": [],
-"snippet": "I'm not especially political, but: What are these ICE officers thinking?? It was just announced that the ICE officer who killed the Minnesota ICU ...",
-"why": ""
-},
-{
-"id": "t3_1ymbvby",
-"title": "A year after a man died in ICE custody, his family is still fighting for answers",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymbvby/a_year_after_a_man_died_in_ice_custody_his_family/",
-"t": 1797443656,
-"author": "",
-"lists": [],
-"snippet": "Jean Wilson Brutus, a Haitian asylum seeker, died hours after he was taken to Delaney Hall. His family has spent the year fighting \u2013 but remains ...",
-"why": ""
-},
-{
-"id": "t3_1ylngol",
-"title": "Job opening in Camden",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylngol/job_opening_in_camden/",
-"t": 1797443656,
-"author": "",
-"lists": [],
-"snippet": "Job opening south jersey Ujamaa Caf\u00e9\u2122 Program Assistant (Part-Time) Location: Camden, NJ (Local candidates only) Schedule: Mondays & Wednesdays ...",
-"why": ""
-},
-{
-"id": "t3_1ymdqr9",
-"title": "I hate our school calendar!!!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymdqr9/i_hate_our_school_calendar/",
-"t": 1797443656,
-"author": "",
-"lists": [],
-"snippet": "It seems to me like other states and countries have more breaks during the year and a shorter summer. But here in NJ, we have very few breaks and ...",
-"why": ""
-},
-{
-"id": "t3_1ymd061",
-"title": "Part Time Tech guys in Roxbury NJ area.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymd061/part_time_tech_guys_in_roxbury_nj_area/",
-"t": 1797443656,
-"author": "",
-"lists": [],
-"snippet": "GPU Servers and High-Performance Computing. Computer Hardware and Server Infrastructure. Networking and Cybersecurity. Windows and Linux Operating ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 131
+"checked_today": 134
 }
