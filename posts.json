@@ -1,5 +1,5 @@
 {
-"checked": 1797669811,
+"checked": 1797688677,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1971,20 +1971,6 @@
 ],
 "snippet": "Budget around $3,800/month, moving late December / early January. Ideally somewhere quiet with good sound insulation between apartments. Open to lease ...",
 "why": ""
-},
-{
-"id": "t3_1yd7zhk",
-"title": "Looking to move back to my home state!",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yd7zhk/looking_to_move_back_to_my_home_state/",
-"t": 1796471090,
-"author": "",
-"lists": [
-"nj"
-],
-"snippet": "Hello! I'm looking to move back to NJ. My family and I moved out west over 20 years ago and I have wanted to move back east for a several years ...",
-"why": ""
 }
 ],
 "moves": [
@@ -2063,11 +2049,11 @@
 "topics": [
 {
 "key": "schools",
-"count": 41
+"count": 39
 },
 {
 "key": "commute",
-"count": 31
+"count": 32
 },
 {
 "key": "afford",
@@ -2075,7 +2061,7 @@
 },
 {
 "key": "family",
-"count": 8
+"count": 9
 },
 {
 "key": "coop",
@@ -2095,70 +2081,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykbl0f",
-"t": 1797223505,
-"topics": []
-},
-{
-"id": "t3_1ykb6m7",
-"t": 1797224406,
-"topics": []
-},
-{
-"id": "t3_1yjm94n",
-"t": 1797224406,
-"topics": []
-},
-{
-"id": "t3_1ykc5uo",
-"t": 1797224406,
-"topics": []
-},
-{
-"id": "t3_1yka9mm",
-"t": 1797224406,
-"topics": []
-},
-{
-"id": "t3_1ykaqpf",
-"t": 1797224406,
-"topics": []
-},
-{
-"id": "t3_1ykckld",
-"t": 1797224406,
-"topics": []
-},
-{
-"id": "t3_1yjyx8l",
-"t": 1797224406,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ykb7gv",
-"t": 1797224406,
-"topics": []
-},
-{
-"id": "t3_1ykcbfq",
-"t": 1797224406,
-"topics": []
-},
-{
-"id": "t3_1yjxn3m",
-"t": 1797224406,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/dual-hat-tricks-power-undefeated-johnsondaytonroselle-park-boys-ice-hockey.html",
-"t": 1797222725,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1ykdn9y",
 "t": 1797233504,
@@ -6348,9 +6270,228 @@
 "id": "t3_1yohna2",
 "t": 1797669762,
 "topics": []
+},
+{
+"id": "t3_1yon7ib",
+"t": 1797688624,
+"topics": []
+},
+{
+"id": "t3_1yomrmv",
+"t": 1797688624,
+"topics": []
+},
+{
+"id": "t3_1yolz2o",
+"t": 1797688624,
+"topics": []
+},
+{
+"id": "t3_1yom7as",
+"t": 1797688624,
+"topics": []
+},
+{
+"id": "t3_1yoli6k",
+"t": 1797688624,
+"topics": []
+},
+{
+"id": "t3_1yoiwgw",
+"t": 1797688624,
+"topics": []
+},
+{
+"id": "t3_1yomzor",
+"t": 1797688628,
+"topics": []
+},
+{
+"id": "t3_1yo69hz",
+"t": 1797688628,
+"topics": [
+"commute",
+"family"
+]
+},
+{
+"id": "t3_1yohwim",
+"t": 1797688628,
+"topics": []
+},
+{
+"id": "t3_1yoh2pz",
+"t": 1797688628,
+"topics": []
+},
+{
+"id": "t3_1yogwsb",
+"t": 1797688628,
+"topics": []
+},
+{
+"id": "t3_1yok0dv",
+"t": 1797688630,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yo4np3",
+"title": "Changing jobs right after closing and post-audit concerns",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yo4np3/changing_jobs_right_after_closing_and_postaudit/",
+"t": 1797688637,
+"author": "",
+"lists": [],
+"snippet": "Husband received a better job offer (moved to new state) right after closing. A bit nervous considering our agent mentioned post-closing audits\u2026",
+"why": ""
+},
+{
+"id": "t3_1yok0dv",
+"title": "The Reality of Studying in New York City as an Indian Student \u2013 Is It Really Worth It?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yok0dv/the_reality_of_studying_in_new_york_city_as_an/",
+"t": 1797688630,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm a 20-year-old student from India, currently in my final year of B.Sc. Information Technology. I'm considering moving to New ...",
+"why": ""
+},
+{
+"id": "t3_1yomzor",
+"title": "NJ hospital system that closed Christ Hospital ranks among nation's worst for patient satisfaction",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yomzor/nj_hospital_system_that_closed_christ_hospital/",
+"t": 1797688628,
+"author": "",
+"lists": [],
+"snippet": "HRH ranks in the bottom 2% nationally \u2026. We need to get them tf out of Hudson County.",
+"why": ""
+},
+{
+"id": "t3_1yo69hz",
+"title": "To the kid watching JoJo's Bizarre Adventure on the 33rd Street PATH train",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yo69hz/to_the_kid_watching_jojos_bizarre_adventure_on/",
+"t": 1797688628,
+"author": "",
+"lists": [],
+"snippet": "I've seen you a few times in the mornings, watching the show on your phone, and all I want to say is, kid, you've got good taste, I approve .",
+"why": ""
+},
+{
+"id": "t3_1yohwim",
+"title": "Traffic lights on Hudson St at Light rail crossing- all green at the same time",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yohwim/traffic_lights_on_hudson_st_at_light_rail/",
+"t": 1797688628,
+"author": "",
+"lists": [],
+"snippet": "This feels like an accident waiting to happen, but when the traffic light on Hudson st is green (including the walk signal to cross Light Rail\u2026",
+"why": ""
+},
+{
+"id": "t3_1yoh2pz",
+"title": "I have a lot of plants to give away",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yoh2pz/i_have_a_lot_of_plants_to_give_away/",
+"t": 1797688628,
+"author": "",
+"lists": [],
+"snippet": "Have a lot of plants to give away, they're all in good condition along with cacti / succulents. Anyone interested?",
+"why": ""
+},
+{
+"id": "t3_1yogwsb",
+"title": "st peter cemetry party??",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yogwsb/st_peter_cemetry_party/",
+"t": 1797688628,
+"author": "",
+"lists": [],
+"snippet": "bro it's brick af outside what party they got blasting out over there near the heights.",
+"why": ""
+},
+{
+"id": "t3_1yon7ib",
+"title": "Christmas Lights in Ocean County",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yon7ib/christmas_lights_in_ocean_county/",
+"t": 1797688624,
+"author": "",
+"lists": [],
+"snippet": "Hi, Does anyone know of any streets or neighborhoods with lots of Christmas lights? Unfortunately, our whole family is sick, and we had to change ...",
+"why": ""
+},
+{
+"id": "t3_1yomrmv",
+"title": "For those that frequent the Pine Barrens, what a good spot to part and complete a short hike ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yomrmv/for_those_that_frequent_the_pine_barrens_what_a/",
+"t": 1797688624,
+"author": "",
+"lists": [],
+"snippet": "Double Trouble State Park is great in combining pine barrens trails, cranberry bogs, and a historic abandoned village all in a leisurely loop.",
+"why": ""
+},
+{
+"id": "t3_1yolz2o",
+"title": "Free New Jersey Weekend Events from 12/18/26 to 12/20/26",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yolz2o/free_new_jersey_weekend_events_from_121826_to/",
+"t": 1797688624,
+"author": "",
+"lists": [],
+"snippet": "These are free weekend events from December 18th to the 20th in New Jersey! Head out for a fun Christmas outing.",
+"why": ""
+},
+{
+"id": "t3_1yom7as",
+"title": "Does anybody have any idea what this flying object could be? This was recorded near ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yom7as/does_anybody_have_any_idea_what_this_flying/",
+"t": 1797688624,
+"author": "",
+"lists": [],
+"snippet": "39 votes, 27 comments. Space X rocket launch. EDIT: yup, they launched at 6:18 so you would have seen that 6:20-6:25 ish.",
+"why": ""
+},
+{
+"id": "t3_1yoli6k",
+"title": "Need a job until march",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yoli6k/need_a_job_until_march/",
+"t": 1797688624,
+"author": "",
+"lists": [],
+"snippet": "Is there anyone in central Jersey that needs extra hands? Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
+"why": ""
+},
+{
+"id": "t3_1yoiwgw",
+"title": "Avenel/Woodbridge 2:42am",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yoiwgw/avenelwoodbridge_242am/",
+"t": 1797688624,
+"author": "",
+"lists": [],
+"snippet": "Did anyone see those loud bangs and flashes around 07001? It was 6 bangs with flashes, but I couldn't get my camera in time to capture it. It was\u2026",
+"why": ""
+},
 {
 "id": "t3_1yoidyv",
 "title": "Looking for a jeweler to fix an engagement ring",
@@ -12704,11 +12845,11 @@
 "title": "\u201cSkip the Stuff\u201d law hurts fast food employees",
 "sub": "newjersey",
 "where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymfqp3/skip_the_stuff_law_hurts_fast_food_employees/",
+"url": "https://www.reddit.com/r/newjersey/comments/1ymfqp3/skip_the_stuff_law_hurts_fast_food_employees/video/",
 "t": 1797447265,
 "author": "",
 "lists": [],
-"snippet": "My daughter is a worker at a fast food establishment and she has come home almost every day since the law went into effect saying that she got\u2026",
+"snippet": "103 votes, 61 comments. My daughter is a worker at a fast food establishment and she has come home almost every day since the law went into ...",
 "why": ""
 },
 {
@@ -13394,164 +13535,8 @@
 "lists": [],
 "snippet": "Anyone know what this is about? Upvote 8. Downvote 2 Go to comments. Share. Comments Section. itgtg313. Cake icon \u2022.",
 "why": ""
-},
-{
-"id": "t3_1ymabje",
-"title": "Brake replacement suggestions in JC/nearby?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymabje/brake_replacement_suggestions_in_jcnearby/",
-"t": 1797433464,
-"author": "",
-"lists": [],
-"snippet": "Hi all, the brake pads on my Subaru Crosstrek need to be replaced soon or I will have no method of travel for the holidays.",
-"why": ""
-},
-{
-"id": "https://www.ncaa.com/game/6649453",
-"title": "James Madison vs Coastal Carolina Basketball Women Game Summary - January 13, 2027",
-"sub": "",
-"where": "ncaa.com",
-"url": "https://www.ncaa.com/game/6649453",
-"t": 1797431607,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Coastal Carolina Basketball Women Game Summary - January 13, 2027 | NCAA.com. DI Women's Basketball.",
-"why": ""
-},
-{
-"id": "https://x.com/vicwilli/status/2133112845328073185",
-"title": "\"I'm convinced the 3 officials that officiated the Lee Summit vs Blue Spring South boys game ...",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/vicwilli/status/2133112845328073185",
-"t": 1797430978,
-"author": "",
-"lists": [],
-"snippet": "I'm convinced the 3 officials that officiated the Lee Summit vs Blue Spring South boys game last night have never officiated a 3rd grade rec game ...",
-"why": ""
-},
-{
-"id": "https://www.philadelphiaunion.com/news/vote-now-2026-primepoint-assist-of-the-year",
-"title": "Vote Now | 2026 Primepoint Assist of the Year - Philadelphia Union",
-"sub": "",
-"where": "philadelphiaunion.com",
-"url": "https://www.philadelphiaunion.com/news/vote-now-2026-primepoint-assist-of-the-year",
-"t": 1797430232,
-"author": "",
-"lists": [],
-"snippet": "Frankie Westfield vs. Seattle Sounders FC. Westfield showcased his vision and passing range, delivering a ball over the Seattle defense that ...",
-"why": ""
-},
-{
-"id": "https://www.bleachernation.com/picks/2026/12/16/james-madison-vs-georgia-state-prediction-expert-picks-odds-stats-and-best-bets-wednesday-december-16-2026/",
-"title": "James Madison vs. Georgia State Prediction: Expert Picks, Odds, Stats and Best Bets",
-"sub": "",
-"where": "bleachernation.com",
-"url": "https://www.bleachernation.com/picks/2026/12/16/james-madison-vs-georgia-state-prediction-expert-picks-odds-stats-and-best-bets-wednesday-december-16-2026/",
-"t": 1797429709,
-"author": "",
-"lists": [],
-"snippet": "The Panthers are 7.5-point underdogs in the game. The matchup has an over/under of 148.5. James Madison vs. Georgia State Odds. James Madison ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=08417261-cf57-449b-9be7-0d23b47c9a8d",
-"title": "Montclair vs Global Studies | Basketball | 12/21/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=08417261-cf57-449b-9be7-0d23b47c9a8d",
-"t": 1797427083,
-"author": "",
-"lists": [],
-"snippet": "The Montclair varsity basketball team has an away non-conference game @ Global Studies (Newark, NJ) on Monday, December 21 @ 7p.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=3e0da61e-1fc1-4565-88af-3b7045eee7b4",
-"title": "Montclair vs Global Studies | Basketball | 12/21/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=3e0da61e-1fc1-4565-88af-3b7045eee7b4",
-"t": 1797427083,
-"author": "",
-"lists": [],
-"snippet": "The Montclair varsity basketball team has an away non-conference game @ Global Studies (Newark, NJ) on Monday, December 21 @ 4p.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/brown-county-high-school-nashville-in/basketball/video/live-and-upcoming?gender=boys&level=varsity",
-"title": "Basketball Live and Upcoming Games - Brown County High School - Nashville, IN",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/brown-county-high-school-nashville-in/basketball/video/live-and-upcoming?gender=boys&level=varsity",
-"t": 1797426251,
-"author": "",
-"lists": [],
-"snippet": "Morristown vs. Brown County. Dec 30, 2026 | 2:30 PM PST. Nashville, IN \u00b7 Varsity Boys Basketball. Shoals High School logo Brown County High School ...",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/news/ncaam/georgia-state-vs-james-madison-where-to-watch-december-16-2026/",
-"title": "Georgia State vs. James Madison: Where to Watch, TV Channel and Time (Dec. 16) - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/news/ncaam/georgia-state-vs-james-madison-where-to-watch-december-16-2026/",
-"t": 1797425106,
-"author": "",
-"lists": [],
-"snippet": "You can watch James Madison vs Georgia State without cable by streaming on Fubo. The game airs on ESPN+, which is included with a Fubo subscription.",
-"why": ""
-},
-{
-"id": "t3_1ym4s95",
-"title": "Spacious bedroom in Bushwick available for long-term sublet 1/1 $950/month",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ym4s95/spacious_bedroom_in_bushwick_available_for/",
-"t": 1797424262,
-"author": "",
-"lists": [],
-"snippet": "Large bedroom available in a quiet, shared apartment building in Bushwick! The room is super spacious and can comfortably fit a queen-sized bed\u2026",
-"why": ""
-},
-{
-"id": "t3_1ym5dlv",
-"title": "Brooklyn Bed-Stuy/Crown Heights 1 Bed + Loft 2 Bath Apartment Lease Takeover",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ym5dlv/brooklyn_bedstuycrown_heights_1_bed_loft_2_bath/",
-"t": 1797424262,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! We're reopening applications for our Crown Heights apartment with an updated move-in date of February 7, 2027 (we'd prorate the ...",
-"why": ""
-},
-{
-"id": "t3_1ylu62q",
-"title": "Uptown Manhattan Lease Takeover $3500",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylu62q/uptown_manhattan_lease_takeover_3500/",
-"t": 1797424262,
-"author": "",
-"lists": [],
-"snippet": "located at 207th Street. 1bd 1bth. 100ft from the 1 train and 3 blocks from the A train. Brand new building with 2 floor gym, beautiful roof\u2026",
-"why": ""
-},
-{
-"id": "t3_1ylz6r3",
-"title": "[SUBLET] 1BR Apartment in Downtown Brooklyn \u2013 Available Through January 31 \u2013 Flexible Dates",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylz6r3/sublet_1br_apartment_in_downtown_brooklyn/",
-"t": 1797424262,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm subletting my one-bedroom apartment in Downtown Brooklyn through the end of January 2027. Apartment & building amenities: Entire\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 157
+"checked_today": 150
 }
