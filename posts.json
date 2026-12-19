@@ -1,5 +1,5 @@
 {
-"checked": 1797706876,
+"checked": 1797707772,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2067,11 +2067,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykh44s",
-"t": 1797269298,
-"topics": []
-},
 {
 "id": "t3_1ykd922",
 "t": 1797269298,
@@ -6310,9 +6305,50 @@
 "id": "t3_1yotan5",
 "t": 1797706545,
 "topics": []
+},
+{
+"id": "t3_1yotwr0",
+"t": 1797707724,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yotulv",
+"title": "Buying a house at 20 One year update",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yotulv/buying_a_house_at_20_one_year_update/",
+"t": 1797707730,
+"author": "",
+"lists": [],
+"snippet": "I went under contract on my first house around this time last year. I was 20 years old at the time (now 21) this was the 4th house I made an offer ...",
+"why": ""
+},
+{
+"id": "t3_1yoth82",
+"title": "Looking For Advice From Condo Owners",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoth82/looking_for_advice_from_condo_owners/",
+"t": 1797707730,
+"author": "",
+"lists": [],
+"snippet": "The fees are lower at around $350 but I imagine that's due to the owner being responsible for exterior maintenance of the units including the roof, ...",
+"why": ""
+},
+{
+"id": "t3_1yotwr0",
+"title": "Large Room for Rent in Weehawken Township with walk in closet.",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yotwr0/large_room_for_rent_in_weehawken_township_with/",
+"t": 1797707724,
+"author": "",
+"lists": [],
+"snippet": "What's the asking price? And we're about in Weehawken?",
+"why": ""
+},
 {
 "id": "t3_1yorzlr",
 "title": "Anyone interested in Journal Squared APT?",
@@ -13476,44 +13512,8 @@
 "lists": [],
 "snippet": "I'm a self-employed individual who started my business in June of this year. On my 2026 taxes, my AGI (after write-offs) will be about 20k. I'm\u2026",
 "why": ""
-},
-{
-"id": "t3_1ymen90",
-"title": "Apartment: Fully furnished 1BR on 113rd st, great for couples too!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymen90/apartment_fully_furnished_1br_on_113rd_st_great/",
-"t": 1797446375,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking to sublet my fully furnished 1-bedroom apartment on 113rd St! If you're looking for a cute quiet spot - this is the ...",
-"why": ""
-},
-{
-"id": "https://statz.ai/college-football/games/james-madison-vs-marshall-prediction-2025-11-08",
-"title": "James Madison vs Marshall Prediction & Stats: Nov 8, 2025",
-"sub": "",
-"where": "statz.ai",
-"url": "https://statz.ai/college-football/games/james-madison-vs-marshall-prediction-2025-11-08",
-"t": 1797445590,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Marshall prediction for Nov 8: predicted score, win chance, spread and total, plus odds, team stats and the head to head.",
-"why": ""
-},
-{
-"id": "t3_1ymejm1",
-"title": "New smoke smell in home",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymejm1/new_smoke_smell_in_home/",
-"t": 1797445470,
-"author": "",
-"lists": [],
-"snippet": "Just moved into a 1943 home! We are smelling cigarette smoke coming and going, didn't smell at all on first viewing, inspection, or for the last\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 125
 }
