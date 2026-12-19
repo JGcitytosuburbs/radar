@@ -1,8 +1,22 @@
 {
-"checked": 1797646629,
+"checked": 1797648325,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yo6tpn",
+"title": "St Albans inquiry",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yo6tpn/st_albans_inquiry/",
+"t": 1797648279,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I have a friend who's thinking about moving into Queens and wanted to know what the St Albans area is like cause he found a good deal for a apt\u2026",
+"why": ""
+},
 {
 "id": "t3_1yo983b",
 "title": "Toured an apartment. What's on the floor?",
@@ -2081,16 +2095,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/madison-vs-wallkill-valley-hamburg/12-18-2026/?c=4682c4d1-f713-4dca-9cf3-ac03a7ca9278",
-"t": 1797174092,
-"topics": []
-},
-{
-"id": "t3_1yk0470",
-"t": 1797213213,
-"topics": []
-},
 {
 "id": "t3_1yk5opa",
 "t": 1797213213,
@@ -6343,9 +6347,31 @@
 "id": "t3_1yo92uw",
 "t": 1797646590,
 "topics": []
+},
+{
+"id": "t3_1yo6tpn",
+"t": 1797648279,
+"topics": []
+},
+{
+"id": "t3_1yoc824",
+"t": 1797648284,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yoc824",
+"title": "Renting a place with no lease?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yoc824/renting_a_place_with_no_lease/",
+"t": 1797648284,
+"author": "",
+"lists": [],
+"snippet": "So I toured a beautiful Brooklyn place. Guy who lives there and I could be a good match. He and I got along really well.",
+"why": ""
+},
 {
 "id": "t3_1yo9eiy",
 "title": "Single mom looking to share rent",
@@ -13533,20 +13559,8 @@
 "lists": [],
 "snippet": "Montclair vs. JFK. Dec 12, 2026 | 3:30 PM PST. Paterson, NJ \u00b7 Varsity Boys Basketball. Montclair High School logo John F Kennedy High School logo. ON ...",
 "why": ""
-},
-{
-"id": "t3_1ylwo2t",
-"title": "We did it! Burien, WA @ 449k, 7.125%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ylwo2t/we_did_it_burien_wa_449k_7125/",
-"t": 1797387260,
-"author": "",
-"lists": [],
-"snippet": "Bought a 4(3) bed 1 bath fixer upper, with $15 k closing costs paid and about $10k paid towards contractors to fix issues. How'd we do?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 159
+"checked_today": 142
 }
