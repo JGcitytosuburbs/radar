@@ -1,5 +1,5 @@
 {
-"checked": 1797696884,
+"checked": 1797697800,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2049,14 +2049,14 @@
 "topics": [
 {
 "key": "schools",
-"count": 39
-},
-{
-"key": "commute",
-"count": 31
+"count": 38
 },
 {
 "key": "afford",
+"count": 32
+},
+{
+"key": "commute",
 "count": 31
 },
 {
@@ -2081,48 +2081,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.maxpreps.com/nj/ice-hockey/girls/game/hoboken-vs-the-pingry-school-martinsville/12-14-2026/?c=263291e0-a63e-451e-be3f-512ae6aab984",
-"t": 1797230708,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ykafjy",
-"t": 1797244327,
-"topics": []
-},
-{
-"id": "t3_1ykb1je",
-"t": 1797244327,
-"topics": []
-},
-{
-"id": "t3_1ykc4pe",
-"t": 1797244327,
-"topics": []
-},
-{
-"id": "t3_1ykaqms",
-"t": 1797244327,
-"topics": []
-},
-{
-"id": "t3_1ykaa5j",
-"t": 1797244327,
-"topics": []
-},
-{
-"id": "t3_1yk66u5",
-"t": 1797245240,
-"topics": []
-},
-{
-"id": "t3_1yjy71c",
-"t": 1797251556,
-"topics": []
-},
 {
 "id": "t3_1ykgmkh",
 "t": 1797251556,
@@ -6329,9 +6287,147 @@
 "id": "https://www.flohockey.tv/signup?redirect=%2Flive%2F76306-2023-montclair-blues-u15-aa-vs-new-jersey-bandits-15u-aa&feature=Live",
 "t": 1797663262,
 "topics": []
+},
+{
+"id": "t3_1yohk2u",
+"t": 1797697760,
+"topics": []
+},
+{
+"id": "t3_1yoqu0h",
+"t": 1797697760,
+"topics": []
+},
+{
+"id": "t3_1yopwkm",
+"t": 1797697760,
+"topics": []
+},
+{
+"id": "t3_1yoktn5",
+"t": 1797697760,
+"topics": []
+},
+{
+"id": "t3_1yoninn",
+"t": 1797697760,
+"topics": []
+},
+{
+"id": "t3_1yoqaaz",
+"t": 1797697760,
+"topics": []
+},
+{
+"id": "t3_1yodk01",
+"t": 1797697760,
+"topics": []
+},
+{
+"id": "t3_1yohnjr",
+"t": 1797697760,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yohk2u",
+"title": "Subletting Private Room/Bathroom on 64th & Amsterdam, $1600 rent",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yohk2u/subletting_private_roombathroom_on_64th_amsterdam/",
+"t": 1797697760,
+"author": "",
+"lists": [],
+"snippet": "Hi all! I'm looking to sublet my apartment Dec. 20 - Jan. 11 (3 weeks). Apartment is shared with 3 roommates (4 residents in all).",
+"why": ""
+},
+{
+"id": "t3_1yoqu0h",
+"title": "Using investment trading 1099 to qualify for apartments in nyc",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yoqu0h/using_investment_trading_1099_to_qualify_for/",
+"t": 1797697760,
+"author": "",
+"lists": [],
+"snippet": "You're going to need to show 2-3 years of demonstrable income via your tax returns as well as significant liquid assets. How big is your portfolio ...",
+"why": ""
+},
+{
+"id": "t3_1yopwkm",
+"title": "rent stabilized apartment interview?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yopwkm/rent_stabilized_apartment_interview/",
+"t": 1797697760,
+"author": "",
+"lists": [],
+"snippet": "hi all! applied for a rent stabilized unit, and now have a virtual interview. what is typically asked in the interview, and what comes next after\u2026",
+"why": ""
+},
+{
+"id": "t3_1yoktn5",
+"title": "What justifies these rents in NYC?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yoktn5/what_justifies_these_rents_in_nyc/",
+"t": 1797697760,
+"author": "",
+"lists": [],
+"snippet": "I know NYC has historically always been more expensive. Is it the high concentration of wealthy people and jobs? Limited space?",
+"why": ""
+},
+{
+"id": "t3_1yoninn",
+"title": "Roommate Needed, January 1st Move In",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yoninn/roommate_needed_january_1st_move_in/",
+"t": 1797697760,
+"author": "",
+"lists": [],
+"snippet": "Hi, I am looking for a new roommate to move into my old roommate's room and take over the rest of the lease. The lease ends August 31, 2027.",
+"why": ""
+},
+{
+"id": "t3_1yoqaaz",
+"title": "Anyone living at Hoyt & Horn (45 Hoyt St) in Downtown Brooklyn? How bad is the sound insulation?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yoqaaz/anyone_living_at_hoyt_horn_45_hoyt_st_in_downtown/",
+"t": 1797697760,
+"author": "",
+"lists": [],
+"snippet": "I'm considering moving into Hoyt & Horn and really liked the apartment and building when I toured it. However, a surprisingly large number of ...",
+"why": ""
+},
+{
+"id": "t3_1yodk01",
+"title": "Lease take over: 1 bed in forest hills $1950 thru April",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yodk01/lease_take_over_1_bed_in_forest_hills_1950_thru/",
+"t": 1797697760,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to take over my lease for Jan 1 or sooner Rent paid thru end of Dec but happy to hand over keys sooner if the landlord agrees ...",
+"why": ""
+},
+{
+"id": "t3_1yohnjr",
+"title": "Move-in Ready Studio in Chinatown, $2800 Rent",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yohnjr/movein_ready_studio_in_chinatown_2800_rent/",
+"t": 1797697760,
+"author": "",
+"lists": [],
+"snippet": "1 Super convenient location: transportation, food, and daily life There are bubble tea shops, affordable breakfast spots, and bakeries right\u2026",
+"why": ""
+},
 {
 "id": "t3_1yoplbj",
 "title": "Anyone recognize where my package got delivered?",
@@ -13435,104 +13531,8 @@
 "lists": [],
 "snippet": "There are still holiday wishes to grant via @onesimplewish.org. Top notch non-profit. 4-star rated on charity navigator. You can pick gender, age, ...",
 "why": ""
-},
-{
-"id": "t3_1ymc1iu",
-"title": "Spacious Unfurnished Room Available Jan 1 in Harlem",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymc1iu/spacious_unfurnished_room_available_jan_1_in/",
-"t": 1797442764,
-"author": "",
-"lists": [],
-"snippet": "month Female Only | Utilities Included Available January 1 or Mid-December A spacious, beautiful bedroom with plenty of storage in a\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymcy40",
-"title": "Heya! Looking for a room (sublet cos im a student) around jamaica, queens",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymcy40/heya_looking_for_a_room_sublet_cos_im_a_student/",
-"t": 1797442764,
-"author": "",
-"lists": [],
-"snippet": "I'm open to all and my budget is $1000, utilities incl. Hope to hear from you guys :) [I'm trying Facebook, roomies, snag, let me know if there's\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymavyb",
-"title": "[Sublet / Lease Takeover] 1BR Apartment in Downtown Brooklyn \u2013 Available Through January 31",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymavyb/sublet_lease_takeover_1br_apartment_in_downtown/",
-"t": 1797442764,
-"author": "",
-"lists": [],
-"snippet": "12 votes, 11 comments. Hi everyone! I'm subletting my one-bedroom apartment in Downtown Brooklyn through end of January. It's honestly the most\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymdpib",
-"title": "What to negotiate?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymdpib/what_to_negotiate/",
-"t": 1797441858,
-"author": "",
-"lists": [],
-"snippet": "Under contract on a four-sided brick home built in 1997 for $699k (list price) + $12.5k in closing costs. Due diligence ends Friday.",
-"why": ""
-},
-{
-"id": "t3_1ymcvhk",
-"title": "I did it!!! Budapest, 201k \u20ac, 2.89%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymcvhk/i_did_it_budapest_201k_289/",
-"t": 1797441858,
-"author": "",
-"lists": [],
-"snippet": "106 votes, 10 comments. Gratul\u00e1lok. Lehet tudni melyik ker\u00fclet?",
-"why": ""
-},
-{
-"id": "t3_1ymc3bv",
-"title": "Is subleting as a couple a good idea?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymc3bv/is_subleting_as_a_couple_a_good_idea/",
-"t": 1797441856,
-"author": "",
-"lists": [],
-"snippet": "I am working towards my goal of moving to NYC and I am doing my research on subletting while finding a place to live. The catch is I am married ...",
-"why": ""
-},
-{
-"id": "t3_1ylz63n",
-"title": "Leaving NYC Metro / Long Island for Arizona",
-"sub": "relocating",
-"where": "r/relocating",
-"url": "https://www.reddit.com/r/relocating/comments/1ylz63n/leaving_nyc_metro_long_island_for_arizona/",
-"t": 1797441793,
-"author": "",
-"lists": [],
-"snippet": "Leaving NYC Metro / Long Island for Arizona. Has anyone left the NYC ... Moving from NYC. 33. 28. Moving from NJ-Massachusetts \u00b7 r/relocating. \u2022 3mo ...",
-"why": ""
-},
-{
-"id": "https://parking.com/boston/events/10549010/fenway-bowl-james-madison-vs-pittsburgh-12-26",
-"title": "Event (Fenway Bowl: James Madison vs Pittsburgh - December 26th, 2026 02:00PM) - Parking.com",
-"sub": "",
-"where": "parking.com",
-"url": "https://parking.com/boston/events/10549010/fenway-bowl-james-madison-vs-pittsburgh-12-26",
-"t": 1797441575,
-"author": "",
-"lists": [],
-"snippet": "Fenway Bowl: James Madison vs Pittsburgh. 02:00PM - 05:00PM. See all Events at Boston Red Sox. Distance. DistancePrice. 2 Products. Select Vehicle ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 125
+"checked_today": 133
 }
