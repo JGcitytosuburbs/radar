@@ -1,5 +1,5 @@
 {
-"checked": 1797720404,
+"checked": 1797721307,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2066,11 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yku4ry",
-"t": 1797274781,
-"topics": []
-},
 {
 "id": "t3_1ykubqc",
 "t": 1797274781,
@@ -6315,9 +6310,38 @@
 "id": "t3_1yow39f",
 "t": 1797719460,
 "topics": []
+},
+{
+"id": "t3_1yox2xg",
+"t": 1797721261,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yozkio",
+"title": "To pay some principal down early or not?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yozkio/to_pay_some_principal_down_early_or_not/",
+"t": 1797721265,
+"author": "",
+"lists": [],
+"snippet": "So, I am purchasing a duplex as a first time homebuyer that I intend to live in for at least 5 years. I am early 30s and just starting on this\u2026",
+"why": ""
+},
+{
+"id": "t3_1yox2xg",
+"title": "looking for someone to kick a ball around with",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yox2xg/looking_for_someone_to_kick_a_ball_around_with/",
+"t": 1797721261,
+"author": "",
+"lists": [],
+"snippet": "hi i really miss playing football (soccer) but i'm too out of shape to play an actual game. does anyone around hamilton park wanna pass a ball\u2026",
+"why": ""
+},
 {
 "id": "https://espndeportes.espn.com/espnplus/player/_/eventCalendarId/401911954",
 "title": "James Madison vs. Southern Miss 19/12/26 - Mira Juego en vivo - ESPN Deportes",
@@ -13493,32 +13517,8 @@
 "lists": [],
 "snippet": "They have had to come down 60K from their original listing price. We agreed to offer current asking. Just got our home inspection which had concerns.",
 "why": ""
-},
-{
-"id": "t3_1ymlksm",
-"title": "Need your advice guys, please!",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymlksm/need_your_advice_guys_please/",
-"t": 1797459896,
-"author": "",
-"lists": [],
-"snippet": "Buying new home in East Texas, it's comparatively affordable here. How Is the loan estimate, it's 4 bed 3 bath 2 storied new home by DR Horton, ...",
-"why": ""
-},
-{
-"id": "t3_1ymkevd",
-"title": "moving from canada, trying to decide what neighbourhood",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ymkevd/moving_from_canada_trying_to_decide_what/",
-"t": 1797459553,
-"author": "",
-"lists": [],
-"snippet": "i'm in my 30s, he's in his 40s and we are artsy people who like to go out to film festivals, museums, galleries, readings, music shows, lounges, bars, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 127
+"checked_today": 128
 }
