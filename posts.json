@@ -1,5 +1,5 @@
 {
-"checked": 1797718602,
+"checked": 1797719500,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2038,7 +2038,7 @@
 },
 {
 "key": "afford",
-"count": 32
+"count": 34
 },
 {
 "key": "commute",
@@ -2066,26 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yjgmp2",
-"t": 1797241745,
-"topics": []
-},
-{
-"id": "t3_1yku15x",
-"t": 1797273874,
-"topics": []
-},
-{
-"id": "t3_1ykscb4",
-"t": 1797273874,
-"topics": []
-},
-{
-"id": "t3_1ykt6u8",
-"t": 1797273874,
-"topics": []
-},
 {
 "id": "t3_1yku4ry",
 "t": 1797274781,
@@ -6311,9 +6291,117 @@
 "id": "t3_1yoxu01",
 "t": 1797718552,
 "topics": []
+},
+{
+"id": "t3_1yowcjb",
+"t": 1797719456,
+"topics": []
+},
+{
+"id": "t3_1yoz7l1",
+"t": 1797719460,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yox88g",
+"t": 1797719460,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yow39f",
+"t": 1797719460,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yovqbq",
+"title": "Tiered commission?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yovqbq/tiered_commission/",
+"t": 1797719462,
+"author": "",
+"lists": [],
+"snippet": "Looking at potentially selling my home in the spring/summer. This would be so to job relocation. I obviously don't know how much the house will ...",
+"why": ""
+},
+{
+"id": "t3_1yotlji",
+"title": "How unappealing is it to have rooms with bold colors?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yotlji/how_unappealing_is_it_to_have_rooms_with_bold/",
+"t": 1797719462,
+"author": "",
+"lists": [],
+"snippet": "21 votes, 142 comments. My listing agent kindly advised that we mute the colors around our house before listing. I've looked at other houses on\u2026",
+"why": ""
+},
+{
+"id": "t3_1yoz7l1",
+"title": "Luxury apartment building recommendations in Manhattan \u2013 $4\u20135k budget",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yoz7l1/luxury_apartment_building_recommendations_in/",
+"t": 1797719460,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm a 26F looking to move to Manhattan in January and will be living alone. I'm starting a new job around a 10 minute walk Penn ...",
+"why": ""
+},
+{
+"id": "t3_1yox88g",
+"title": "Looking for a Furnished Private Room in NYC | $800\u2013$1,000",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yox88g/looking_for_a_furnished_private_room_in_nyc/",
+"t": 1797719460,
+"author": "",
+"lists": [],
+"snippet": "Honestly, apartments with parties, drug use, couples, pets, or a constantly busy social scene sound a little too luxurious for my budget! They all ...",
+"why": ""
+},
+{
+"id": "t3_1yow39f",
+"title": "APARTMENT FOR RENT - BAY RIDGE, BROOKLYN - 77th St. & 6th Ave.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yow39f/apartment_for_rent_bay_ridge_brooklyn_77th_st_6th/",
+"t": 1797719460,
+"author": "",
+"lists": [],
+"snippet": "Bay Ridge Apartment for Rent! 1 Bedroom / 1 Bathroom / Eat-in-Kitchen / Living Room, Office Room & Backyard included! Storage is additional!",
+"why": ""
+},
+{
+"id": "t3_1ymjohm",
+"title": "Signed a purchase agreement on a new build townhouse in July 2026 when interest rates were 6.5%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymjohm/signed_a_purchase_agreement_on_a_new_build/video/",
+"t": 1797719458,
+"author": "",
+"lists": [],
+"snippet": "We signed a purchase agreement on a new build townhouse in July when interest rates were 6.5%. I put 15K earnest money down and another 5K ...",
+"why": ""
+},
+{
+"id": "t3_1yowcjb",
+"title": "\u201cDon't move without a job lined up\u201d - but also, \u201crecruiters don't hire out of staters.\u201d So, uh ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yowcjb/dont_move_without_a_job_lined_up_but_also/",
+"t": 1797719456,
+"author": "",
+"lists": [],
+"snippet": "14 votes, 24 comments. I need a job offer to move. Got it. Don't plan on moving without one. But I'm also hearing that recruiters won't hire ...",
+"why": ""
+},
 {
 "id": "t3_1ymhs6x",
 "title": "Bought my first house, been there 5 months and I want to leave",
@@ -13429,92 +13517,8 @@
 "lists": [],
 "snippet": "Hello, I'll be traveling near the American dream mall soon. What recommendations for plant based or vegan restaurants are there?",
 "why": ""
-},
-{
-"id": "t3_1yml2ht",
-"title": "A little magic at New Jersey's last Mongolian grill",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yml2ht/a_little_magic_at_new_jerseys_last_mongolian_grill/",
-"t": 1797459547,
-"author": "",
-"lists": [],
-"snippet": "I love the Magic Grill\u2026 it is exactly as it was, and it's still amazing. I tell everyone, if you don't like it, it's your own fault. You made it.",
-"why": ""
-},
-{
-"id": "t3_1yml1y2",
-"title": "Looking for Hyundai sales contact recommendation",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yml1y2/looking_for_hyundai_sales_contact_recommendation/",
-"t": 1797459547,
-"author": "",
-"lists": [],
-"snippet": "Hello, I am in the market for TWO certified pre-owned Hyundais and am looking for both a dealer recommendation and sales contact recommendation\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymkdlk",
-"title": "Paying NYC's non-primary residence surcharge in full by Jan 4",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymkdlk/paying_nycs_nonprimary_residence_surcharge_in/",
-"t": 1797458644,
-"author": "",
-"lists": [],
-"snippet": "My bill for NYC's non-primary residence / pied-\u00e0-terre surcharge is due January 4. I'm planning to pay in full rather than take a payment plan ...",
-"why": ""
-},
-{
-"id": "t3_1ymjqh0",
-"title": "[M24] Looking for a room or roommate in Sunnyside / Woodside / LIC",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymjqh0/m24_looking_for_a_room_or_roommate_in_sunnyside/",
-"t": 1797458644,
-"author": "",
-"lists": [],
-"snippet": "Hey! I just graduated and I'll be working with the Mets, so I'm looking for a place along the 7. Open to a room in a share or teaming up on a 2BR\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymjqcg",
-"title": "Wrey Apartment Building NYC",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymjqcg/wrey_apartment_building_nyc/",
-"t": 1797458644,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have experience with the Wrey building? The leasing agent is trying to get me to look at a 1200sq apt (yay) but the bedrooms (or\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymjfjb",
-"title": "Lease Takeover",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymjfjb/lease_takeover/",
-"t": 1797458644,
-"author": "",
-"lists": [],
-"snippet": "Looking for someone to take over my portion of the lease in a stylish, industrial-style two-bedroom apartment in the heart of Midtown Manhattan!\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymen40",
-"title": "800ft2 - Huge, top floor apartment on quiet, tree lined block - H&HW included (Borough park ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymen40/2500_2br_800ft2_huge_top_floor_apartment_on_quiet/",
-"t": 1797458644,
-"author": "",
-"lists": [],
-"snippet": "Available now. 1 year lease. Huge, sun-filled, top floor apartment in a private, 2 family house in Kensington. Heat and hot water included.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 130
+"checked_today": 134
 }
