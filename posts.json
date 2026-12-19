@@ -1,8 +1,22 @@
 {
-"checked": 1797714994,
+"checked": 1797715896,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yovpfo",
+"title": "Film Students Looking for Spring Semester Stay",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yovpfo/film_students_looking_for_spring_semester_stay/",
+"t": 1797715855,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "My name is Kevin and I'm a film student looking for a 2 bedroom apartment in Brooklyn or Manhattan (but also open to anywhere in NYC!)",
+"why": ""
+},
 {
 "id": "t3_1yosbwl",
 "title": "Is this area safe to live in?",
@@ -2053,11 +2067,11 @@
 "count": 6
 },
 {
-"key": "towns",
-"count": 5
+"key": "coop",
+"count": 6
 },
 {
-"key": "coop",
+"key": "towns",
 "count": 5
 },
 {
@@ -2066,21 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykq1ua",
-"t": 1797269302,
-"topics": []
-},
-{
-"id": "t3_1yko112",
-"t": 1797269309,
-"topics": []
-},
-{
-"id": "t3_1ykrdkc",
-"t": 1797269309,
-"topics": []
-},
 {
 "id": "t3_1yks2ef",
 "t": 1797270258,
@@ -6309,9 +6308,50 @@
 "id": "t3_1yowrp0",
 "t": 1797714944,
 "topics": []
+},
+{
+"id": "t3_1yovpfo",
+"t": 1797715855,
+"topics": []
+},
+{
+"id": "t3_1youed1",
+"t": 1797715855,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1yoqbe2",
+"t": 1797715859,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yoqbe2",
+"title": "I recreated South Orange as it looked in 1924, and you can explore it in 3D",
+"sub": "Maplewood",
+"where": "r/Maplewood",
+"url": "https://www.reddit.com/r/Maplewood/comments/1yoqbe2/i_recreated_south_orange_as_it_looked_in_1924_and/",
+"t": 1797715859,
+"author": "",
+"lists": [],
+"snippet": "- Climb the stairs at the train station, board the Hoboken train and blow the whistle. - Hop into a 1920s automobile and drive around town. - Visit ...",
+"why": ""
+},
+{
+"id": "t3_1youed1",
+"title": "JUST LISTED!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1youed1/just_listed/",
+"t": 1797715855,
+"author": "",
+"lists": [],
+"snippet": "JUST LISTED! 255 79th Street, Unit #B2, Brooklyn, NY 11209 Asking $325000 or Lease for $2500 monthly This is a 1 Bedroom 1 Bathroom co-op\u2026",
+"why": ""
+},
 {
 "id": "t3_1yowuv0",
 "title": "Hoboken Shooting",
@@ -7321,6 +7361,18 @@
 "why": ""
 },
 {
+"id": "https://cfbroot.com/bowls/fenway-bowl/",
+"title": "Fenway Bowl - James Madison vs Pittsburgh - CFB Rooting Guide",
+"sub": "",
+"where": "cfbroot.com",
+"url": "https://cfbroot.com/bowls/fenway-bowl/",
+"t": 1797683416,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Pittsburgh. Sat, Dec 26, 2:00 PM ET, ESPN. Updated December 19. James Madison plays Pittsburgh in the Fenway Bowl on Saturday ...",
+"why": ""
+},
+{
 "id": "https://fan.hudl.com/usa/in/westfield/organization/4996/westfield-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2M2FjNmRiNjY1ODg1YzNhYWJmMDU%3D&ot=TEAM&oi=13341",
 "title": "Highlight - Watch - Westfield vs Noblesville \u2022 Game Recap \u2022 Dec 18, 2026 - Hudl - Fan",
 "sub": "",
@@ -7342,6 +7394,18 @@
 "author": "",
 "lists": [],
 "snippet": "Scores and updates from the North Summit vs. TBD Boys Basketball game in Utah.",
+"why": ""
+},
+{
+"id": "https://basketballquant.com/game/401911954",
+"title": "James Madison vs. Southern Miss Prediction & Preview (Dec 19, 2026) | Basketball Quant",
+"sub": "",
+"where": "basketballquant.com",
+"url": "https://basketballquant.com/game/401911954",
+"t": 1797671463,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Southern Miss prediction. Projected score: James Madison 79, Southern Miss 75. James Madison by 4.5, 65% to win.",
 "why": ""
 },
 {
@@ -13462,54 +13526,6 @@
 "author": "",
 "lists": [],
 "snippet": "We would like to redo a fireplace wall and have some custom-built-ins/cabinetry done. I've reached out to a few local people and most have ignored my ...",
-"why": ""
-},
-{
-"id": "t3_1ymgoz8",
-"title": "Sometimes, all it takes to invalidate years of data and research is one angry resident ability ...",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ymgoz8/sometimes_all_it_takes_to_invalidate_years_of/",
-"t": 1797458635,
-"author": "",
-"lists": [],
-"snippet": "This is Hoboken, USA and its our god given right to double park and if that means some bicyclists are going to get smushed so be it.",
-"why": ""
-},
-{
-"id": "t3_1ymka2u",
-"title": "early morning study",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymka2u/early_morning_study/",
-"t": 1797458633,
-"author": "",
-"lists": [],
-"snippet": "is there any places that are not a coffee shop and u have to spend money at to comfortably stay for long hours. libraries usually open at 10 am\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymjrdd",
-"title": "\u00dcniversty",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymjrdd/%C3%BCniversty/",
-"t": 1797458633,
-"author": "",
-"lists": [],
-"snippet": "Hello, I plan to transfer from Bergen Community College and study Cybersecurity or Information Technology. My goals are to keep my education\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymk9y5",
-"title": "We're a commercial/residential cleaning company looking to subcontract",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymk9y5/were_a_commercialresidential_cleaning_company/",
-"t": 1797458633,
-"author": "",
-"lists": [],
-"snippet": "Any of you guys know where and how we can subcontract? It's been hard for us lately and any help would be very much appreciated.",
 "why": ""
 }
 ],
