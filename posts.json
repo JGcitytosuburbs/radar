@@ -1,5 +1,5 @@
 {
-"checked": 1797695978,
+"checked": 1797696884,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2077,39 +2077,10 @@
 },
 {
 "key": "selling",
-"count": 3
+"count": 2
 }
 ],
 "seen": [
-{
-"id": "t3_1yk9y65",
-"t": 1797237105,
-"topics": []
-},
-{
-"id": "t3_1ykbs06",
-"t": 1797237111,
-"topics": [
-"selling"
-]
-},
-{
-"id": "t3_1yke158",
-"t": 1797237111,
-"topics": []
-},
-{
-"id": "t3_1yk3r36",
-"t": 1797237111,
-"topics": []
-},
-{
-"id": "https://www.si.com/high-school/stats/pennsylvania/basketball/games/7273870-maplewood-vs-cochranton",
-"t": 1797237293,
-"topics": [
-"schools"
-]
-},
 {
 "id": "https://www.maxpreps.com/nj/ice-hockey/girls/game/hoboken-vs-the-pingry-school-martinsville/12-14-2026/?c=263291e0-a63e-451e-be3f-512ae6aab984",
 "t": 1797230708,
@@ -6331,9 +6302,96 @@
 "id": "t3_1yoos95",
 "t": 1797693569,
 "topics": []
+},
+{
+"id": "t3_1yopzjy",
+"t": 1797696831,
+"topics": []
+},
+{
+"id": "t3_1yoplbj",
+"t": 1797696833,
+"topics": []
+},
+{
+"id": "t3_1yoqc62",
+"t": 1797696833,
+"topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/girls-cross-country/games/6933221-montclair-vs-tba",
+"t": 1797687921,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.flohockey.tv/signup?redirect=%2Flive%2F76306-2023-montclair-blues-u15-aa-vs-new-jersey-bandits-15u-aa&feature=Live",
+"t": 1797663262,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yoplbj",
+"title": "Anyone recognize where my package got delivered?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yoplbj/anyone_recognize_where_my_package_got_delivered/",
+"t": 1797696833,
+"author": "",
+"lists": [],
+"snippet": "23 votes, 10 comments. Ugghhhh. The app says delivered but this isn't my building. Anyone recognize the spot?",
+"why": ""
+},
+{
+"id": "t3_1yoqc62",
+"title": "Christmas gift misdelivered, anyone know this house?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yoqc62/christmas_gift_misdelivered_anyone_know_this_house/",
+"t": 1797696833,
+"author": "",
+"lists": [],
+"snippet": "Hey all, looking for some help here, if anyone knows this place or the broad area, please DM.",
+"why": ""
+},
+{
+"id": "t3_1yopzjy",
+"title": "Good Pokemon prices?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yopzjy/good_pokemon_prices/",
+"t": 1797696831,
+"author": "",
+"lists": [],
+"snippet": "Disclaimers: 1. photo is from a machine I found in NYC, but it was still cheaper after paying tolls and gas than what I am seeing in NJ (vending\u2026",
+"why": ""
+},
+{
+"id": "https://blog.rallyfuel.com/las-vegas-bowl-2026-usc-vs-ole-miss-preview/",
+"title": "Las Vegas Bowl 2026: No. 12 USC vs. No. 21 Ole Miss Preview - RallyFuel",
+"sub": "",
+"where": "blog.rallyfuel.com",
+"url": "https://blog.rallyfuel.com/las-vegas-bowl-2026-usc-vs-ole-miss-preview/",
+"t": 1797696497,
+"author": "",
+"lists": [],
+"snippet": "Fenway Bowl 2026: James Madison vs. Pitt Preview, Time and TV ... James Madison (9-3) and Pitt (6-6) meet in the 2026 Fenway Bowl on Dec. 26 at 2 p.m. ...",
+"why": ""
+},
+{
+"id": "https://blog.rallyfuel.com/reliaquest-bowl-2026-florida-vs-nebraska-preview/",
+"title": "ReliaQuest Bowl 2026: No. 19 Florida vs. Nebraska Preview",
+"sub": "",
+"where": "blog.rallyfuel.com",
+"url": "https://blog.rallyfuel.com/reliaquest-bowl-2026-florida-vs-nebraska-preview/",
+"t": 1797696497,
+"author": "",
+"lists": [],
+"snippet": "Fenway Bowl 2026: James Madison vs. Pitt Preview, Time and TV. James Madison (9-3) ...",
+"why": ""
+},
 {
 "id": "t3_1yonvsa",
 "title": "Ice spotting",
@@ -6380,6 +6438,18 @@
 "author": "",
 "lists": [],
 "snippet": "near hudson community college/lds church very confused abt this. there are signs posted about when you can park. but the meters seem broken? and ...",
+"why": ""
+},
+{
+"id": "t3_1yoji9j",
+"title": "UW-Madison vs. OSU PharmD",
+"sub": "PrePharmacy",
+"where": "r/PrePharmacy",
+"url": "https://www.reddit.com/r/PrePharmacy/comments/1yoji9j/uwmadison_vs_osu_pharmd/",
+"t": 1797691155,
+"author": "",
+"lists": [],
+"snippet": "UW-Madison vs. OSU PharmD. Hi everyone! I am an international student who got accepted to both programs this cycle. I received a scholarship from ...",
 "why": ""
 },
 {
@@ -6551,6 +6621,54 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/girls-cross-country/games/6933221-montclair-vs-tba",
+"title": "Montclair vs TBA Girls Cross Country - Sep 2, 2027 - High School On SI - Sports Illustrated",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/girls-cross-country/games/6933221-montclair-vs-tba",
+"t": 1797687921,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Montclair vs TBA California game on Sep 2, 2027.",
+"why": ""
+},
+{
+"id": "https://fan.hudl.com/usa/in/westfield/organization/4996/westfield-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2M2FjNmRiNjY1ODg1YzNhYWJmMDU%3D&ot=TEAM&oi=13341",
+"title": "Highlight - Watch - Westfield vs Noblesville \u2022 Game Recap \u2022 Dec 18, 2026 - Hudl - Fan",
+"sub": "",
+"where": "fan.hudl.com",
+"url": "https://fan.hudl.com/usa/in/westfield/organization/4996/westfield-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2M2FjNmRiNjY1ODg1YzNhYWJmMDU%3D&ot=TEAM&oi=13341",
+"t": 1797681871,
+"author": "",
+"lists": [],
+"snippet": "Watch - Westfield vs Noblesville \u2022 Game Recap \u2022 Dec 18, 2026 on - Fri, Dec 18, 2026 @ 4:30 PM. Located in Westfield, IN.",
+"why": ""
+},
+{
+"id": "https://sports.deseret.com/high-school/boys-basketball/game/2026-12-18/north-summit-boys-basketball-vs-tbd-boys-basketball/277521",
+"title": "North Summit vs. TBD - Boys Basketball Game - Sports - Deseret",
+"sub": "",
+"where": "sports.deseret.com",
+"url": "https://sports.deseret.com/high-school/boys-basketball/game/2026-12-18/north-summit-boys-basketball-vs-tbd-boys-basketball/277521",
+"t": 1797680954,
+"author": "",
+"lists": [],
+"snippet": "Scores and updates from the North Summit vs. TBD Boys Basketball game in Utah.",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/people/0DNGdH4JvOt0uKGf3-conner-uredi/videos",
+"title": "Conner Uredi - FloWrestling",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/people/0DNGdH4JvOt0uKGf3-conner-uredi/videos",
+"t": 1797670779,
+"author": "",
+"lists": [],
+"snippet": "Dec 5, 2026. 126 lbs Prelim - Conner Uredi, Lee`s Summit vs Finn McDermott, Joliet (Catholic Academy) \u00b7 126 lbs Prelim - Conner Uredi, ...",
+"why": ""
+},
+{
 "id": "t3_1yoidyv",
 "title": "Looking for a jeweler to fix an engagement ring",
 "sub": "newjersey",
@@ -6584,6 +6702,30 @@
 "author": "",
 "lists": [],
 "snippet": "Has anyone found Barqs zero sugar root beer anywhere in NJ? I am in central Jersey and haven't found it in ages. I look every time in in the ...",
+"why": ""
+},
+{
+"id": "https://www.dimers.com/cbb/predictions/2026_49_usm_jmu",
+"title": "James Madison vs. Southern Miss Prediction, Picks & Odds [12/19/2026] - Dimers",
+"sub": "",
+"where": "dimers.com",
+"url": "https://www.dimers.com/cbb/predictions/2026_49_usm_jmu",
+"t": 1797668239,
+"author": "",
+"lists": [],
+"snippet": "Our expert computer model has simulated the result of James Madison vs. Southern Miss 10000 times, offering the most up-to-date predictions, ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/va/basketball/game/cave-spring-roanoke-vs-chatham/12-29-2026/?c=2d48af6e-fc20-4483-96a0-225c2a39f275",
+"title": "Chatham vs Cave Spring | Basketball | 12/29/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/va/basketball/game/cave-spring-roanoke-vs-chatham/12-29-2026/?c=2d48af6e-fc20-4483-96a0-225c2a39f275",
+"t": 1797667054,
+"author": "",
+"lists": [],
+"snippet": "The Chatham varsity basketball team has an away non-conference game @ Cave Spring (Roanoke, VA) on Tuesday, December 29 @ 7p.",
 "why": ""
 },
 {
@@ -6896,6 +7038,30 @@
 "author": "",
 "lists": [],
 "snippet": "287 has become the least policed highway in all of New Jersey likely due to the NJSP no longer serving in a functioning capacity.",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/leagues/10826743-united-states-hockey-league-ushl/teams",
+"title": "United States Hockey League (USHL) - Teams - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/leagues/10826743-united-states-hockey-league-ushl/teams",
+"t": 1797663276,
+"author": "",
+"lists": [],
+"snippet": "Madison vs Omaha \u00b7 Tomorrow \u00b7 4:05 PM PST. Des Moines vs Lincoln \u00b7 Tomorrow \u00b7 4:05 PM PST. Waterloo vs Sioux Falls \u00b7 Tomorrow \u00b7 4:05 PM PST. Muskegon ...",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/signup?redirect=%2Flive%2F76306-2023-montclair-blues-u15-aa-vs-new-jersey-bandits-15u-aa&feature=Live",
+"title": "Stream Montclair vs NJ Bandits 15U - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/signup?redirect=%2Flive%2F76306-2023-montclair-blues-u15-aa-vs-new-jersey-bandits-15u-aa&feature=Live",
+"t": 1797663262,
+"author": "",
+"lists": [],
+"snippet": "Log In Sign Up. Stream Montclair vs NJ Bandits 15U. Watch AHL, ECHL, and more. Live or on-demand. Sign Up. Up Next On FloHockey. LiveFloHockey 24/7 ...",
 "why": ""
 },
 {
@@ -13365,176 +13531,8 @@
 "lists": [],
 "snippet": "Fenway Bowl: James Madison vs Pittsburgh. 02:00PM - 05:00PM. See all Events at Boston Red Sox. Distance. DistancePrice. 2 Products. Select Vehicle ...",
 "why": ""
-},
-{
-"id": "t3_1ymc8e5",
-"title": "Newport Mall and it's lack of variety in the food court.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymc8e5/newport_mall_and_its_lack_of_variety_in_the_food/",
-"t": 1797440953,
-"author": "",
-"lists": [],
-"snippet": "In recent years, most of the food court are just asian food spots with the same orange chicken and broccoli, I really miss Charlie's, the Taco ...",
-"why": ""
-},
-{
-"id": "t3_1ymcjpe",
-"title": "Rent-Stabilized Apartment but I'm Being Overcharged",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymcjpe/rentstabilized_apartment_but_im_being_overcharged/",
-"t": 1797439134,
-"author": "",
-"lists": [],
-"snippet": "Hello! First time posting on Reddit. THE INFO: I have the rental history for my unit and it was listed as RS until 2009, then \"REG NOT FOUND\" ...",
-"why": ""
-},
-{
-"id": "t3_1ymbyeb",
-"title": "First house dream house, 367k 4,64%, Qu\u00e9bec",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymbyeb/first_house_dream_house_367k_464_qu%C3%A9bec/",
-"t": 1797439132,
-"author": "",
-"lists": [],
-"snippet": "103 votes, 17 comments. My gf and I were incredibly lucky and had 40k stacked away for a down payment. We jumped on a sale that was too good to ...",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/ne/madison/organization/638/madison-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjIyOTgwYjhkMDQwYWNiMDhkNGJmZGM%3D&ot=TEAM&oi=1851",
-"title": "MHS - Highlight - Watch - Madison vs Plainview \u2022 Game Recap \u2022 Dec 15, 2026 - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/ne/madison/organization/638/madison-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjIyOTgwYjhkMDQwYWNiMDhkNGJmZGM%3D&ot=TEAM&oi=1851",
-"t": 1797438472,
-"author": "",
-"lists": [],
-"snippet": "Watch - Madison vs Plainview \u2022 Game Recap \u2022 Dec 15, 2026 on - Tue, Dec 15, 2026 @ 3:50 PM. Located in Madison, NE.",
-"why": ""
-},
-{
-"id": "t3_1ymc9pt",
-"title": "Hoboken Mayor and Council Remove Key Protected Bike Lane, Putting Double-Parking Over Safety",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ymc9pt/hoboken_mayor_and_council_remove_key_protected/",
-"t": 1797437975,
-"author": "",
-"lists": [],
-"snippet": "Hoboken, a one-time national model for street safety, caved to parking-first revanchism and made a key bike route less safe.",
-"why": ""
-},
-{
-"id": "t3_1yltore",
-"title": "Luxury 1BR/1BA with Large Private Terrace | Downtown Jersey City | Feb 1",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yltore/lease_takeover_3750mo_luxury_1br1ba_with_large/",
-"t": 1797437080,
-"author": "",
-"lists": [],
-"snippet": "It is baffling how anyone actually manages to live in these north-facing units at the Oakman, which directly face another building. The lack of\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymalp5",
-"title": "Wait, so now we can't park during the entire street cleaning window, even after the sweeper passes?!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymalp5/wait_so_now_we_cant_park_during_the_entire_street/",
-"t": 1797437080,
-"author": "",
-"lists": [],
-"snippet": "10 votes, 16 comments. Looks like Jersey City passed a new street cleaning ordinance on November 24. Apparently, we can no longer stop or park ...",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/50-nj-girls-swimmers-to-watch-for-the-2026-27-season.html",
-"title": "50 N.J. girls swimmers to watch for the 2026-27 season",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/50-nj-girls-swimmers-to-watch-for-the-2026-27-season.html",
-"t": 1797436865,
-"author": "",
-"lists": [],
-"snippet": "Swimming: Chatham vs Morristown, Jan 6, 2026. Mariah Quad of Morristown gets set to compete in the 200 yard medley relay against Chatham in the ...",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/or/bend/organization/10335/summit-high-school/team/587065/boys-varsity-soccer/video",
-"title": "Mens Varsity Soccer | Summit High School | Video - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/or/bend/organization/10335/summit-high-school/team/587065/boys-varsity-soccer/video",
-"t": 1797436219,
-"author": "",
-"lists": [],
-"snippet": "Highlights ; Nov 3, 2025. 1:39. Summit vs Redmond Game Highlights - Oct. 28, 2025. 907 Views ; Mar 10, 2025. 0:26. Centennial High School. 268 Views.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/d08cddd5f5/basketball/video/on-demand",
-"title": "Basketball On Demand Games - Madison High School - Rexburg, ID - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/d08cddd5f5/basketball/video/on-demand",
-"t": 1797436089,
-"author": "",
-"lists": [],
-"snippet": "... Madison vs. Thunder Ridge. Dec 10, 2026 | 5:00 PM PST. Idaho Falls, ID \u00b7 Junior Varsity Girls Basketball. Pocatello High School logo Madison High ...",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/missouri/basketball/games/7295466-rockwood-summit-vs-marquette",
-"title": "Rockwood Summit vs Marquette Boys Basketball - Dec 17, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/missouri/basketball/games/7295466-rockwood-summit-vs-marquette",
-"t": 1797435502,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Rockwood Summit vs Marquette Missouri game on Dec 17, 2026.",
-"why": ""
-},
-{
-"id": "t3_1ym8564",
-"title": "Lease takeover, $3.6k per month - Dumbo, Brooklyn",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ym8564/lease_takeover_36k_per_month_dumbo_brooklyn/",
-"t": 1797435286,
-"author": "",
-"lists": [],
-"snippet": "Open to viewings and move in ASAP. Lease takeover, ends Oct 2027 with ability to renew. Luxury studio apartment located in Dumbo.",
-"why": ""
-},
-{
-"id": "t3_1ym86a4",
-"title": "Cape Code Style with Two Young Kids?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ym86a4/cape_code_style_with_two_young_kids/",
-"t": 1797435284,
-"author": "",
-"lists": [],
-"snippet": "We just looked at a house in an amazing school district that checks many of our boxes, however, I'm very nervous about a cape code style with two\u2026",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7292797-westfield-vs-plainfield",
-"title": "Westfield vs Plainfield Boys Basketball - Dec 17, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7292797-westfield-vs-plainfield",
-"t": 1797435131,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Westfield vs Plainfield New Jersey game on Dec 17, 2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 136
+"checked_today": 125
 }
