@@ -1,5 +1,5 @@
 {
-"checked": 1797723116,
+"checked": 1797724026,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2066,11 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykdbgv",
-"t": 1797275679,
-"topics": []
-},
 {
 "id": "t3_1ykq1ov",
 "t": 1797275679,
@@ -6315,6 +6310,11 @@
 "id": "t3_1yoyv5h",
 "t": 1797722158,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/caldwell-boys-basketball-shakes-off-cold-start-downs-montclair.html",
+"t": 1797721685,
+"topics": []
 }
 ],
 "held": [
@@ -6340,6 +6340,18 @@
 "author": "",
 "lists": [],
 "snippet": "Flemington has become the eleventh New Jersey municipality to call on the legislature to authorize ranked-choice voting in local elections, ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/caldwell-boys-basketball-shakes-off-cold-start-downs-montclair.html",
+"title": "Caldwell boys basketball shakes off cold start, downs Montclair - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/caldwell-boys-basketball-shakes-off-cold-start-downs-montclair.html",
+"t": 1797721685,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 19, 2026, 6:04 p.m.. Montclair vs Caldwell boys basketball Joey Diorio, 2, Caldwell shoots during an earlier game.Ed Murray| For NJ ...",
 "why": ""
 },
 {
@@ -6703,6 +6715,18 @@
 "why": ""
 },
 {
+"id": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911954",
+"title": "James Madison vs. Southern Miss (Dec 19, 2026) Live Score - ESPN",
+"sub": "",
+"where": "espn.com",
+"url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401911954",
+"t": 1797714112,
+"author": "",
+"lists": [],
+"snippet": "Live coverage of the James Madison Dukes vs. Southern Miss Golden Eagles NCAAM game on ESPN, including live score, highlights and updated stats.",
+"why": ""
+},
+{
 "id": "t3_1yoxcvm",
 "title": "It's scary how many people here think buying a house is a good financial decision (in the US)",
 "sub": "FirstTimeHomeBuyer",
@@ -6724,6 +6748,18 @@
 "author": "",
 "lists": [],
 "snippet": "I miss the time when people talked about anything else.",
+"why": ""
+},
+{
+"id": "http://www.espn.com/watch/player/_/id/50829444",
+"title": "Pat McAfee catches Tennessee's missed FG - Stream the Video - Watch ESPN",
+"sub": "",
+"where": "espn.com",
+"url": "http://www.espn.com/watch/player/_/id/50829444",
+"t": 1797712960,
+"author": "",
+"lists": [],
+"snippet": "... Basketball. Live. James Madison vs. Southern Miss. ESPN+ \u2022 NCAA Men's Basketball. Live. Jackson State vs. UAB. ESPN+ \u2022 NCAA Women's Basketball. Live ...",
 "why": ""
 },
 {
@@ -13481,44 +13517,8 @@
 "lists": [],
 "snippet": "I bake sourdough and sadly fear I have killed my starter. I need starter desperately (really tonight, but could make tomorrow morning work). I've\u2026",
 "why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/nj-boys-hockey-njiihl-stats-leaders-for-dec-16.html",
-"title": "N.J. boys hockey NJIIHL stats leaders for Dec. 16",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/nj-boys-hockey-njiihl-stats-leaders-for-dec-16.html",
-"t": 1797461693,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 16, 2026, 11:52 a.m.. Boys Hockey: Westfield vs Governor Livingston-New Providence on January 14, 2026 Chris Smok (37) of Westfield ...",
-"why": ""
-},
-{
-"id": "https://watch.sling.com/1/program/6da61fc5a234d30d9fff633b9d3afb63/browse",
-"title": "Wasabi Fenway Bowl: James Madison vs. Pittsburgh - Watch Sling Free.",
-"sub": "",
-"where": "watch.sling.com",
-"url": "https://watch.sling.com/1/program/6da61fc5a234d30d9fff633b9d3afb63/browse",
-"t": 1797460632,
-"author": "",
-"lists": [],
-"snippet": "Wasabi Fenway Bowl: James Madison vs. Pittsburgh. ACC Network. \u2022. Dec 28. \u2022. 11AM. \u2022. College Football. From Fenway Park in Boston.",
-"why": ""
-},
-{
-"id": "t3_1ymm6zg",
-"title": "ISO a room/sublet in Chelsea or West Village \u2013 March 1st move-in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymm6zg/iso_a_roomsublet_in_chelsea_or_west_village_march/",
-"t": 1797460451,
-"author": "",
-"lists": [],
-"snippet": "I'm moving to New York on March 1 and am ideally looking for a furnished room in an existing apartment, but I'm also open to lease takeovers. What I'm ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 128
+"checked_today": 127
 }
