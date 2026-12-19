@@ -1,5 +1,5 @@
 {
-"checked": 1797717698,
+"checked": 1797718602,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2053,12 +2053,12 @@
 "count": 6
 },
 {
-"key": "towns",
+"key": "taxes",
 "count": 5
 },
 {
-"key": "taxes",
-"count": 5
+"key": "towns",
+"count": 4
 },
 {
 "key": "selling",
@@ -2066,18 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yksc5v",
-"t": 1797271175,
-"topics": []
-},
-{
-"id": "t3_1yka66w",
-"t": 1797272974,
-"topics": [
-"towns"
-]
-},
 {
 "id": "t3_1yjgmp2",
 "t": 1797241745,
@@ -6313,9 +6301,55 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yoxwrq",
+"t": 1797718549,
+"topics": []
+},
+{
+"id": "t3_1yoxu01",
+"t": 1797718552,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ymhs6x",
+"title": "Bought my first house, been there 5 months and I want to leave",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymhs6x/bought_my_first_house_been_there_5_months_and_i/video/",
+"t": 1797718558,
+"author": "",
+"lists": [],
+"snippet": "50 votes, 38 comments. Hi guys. my partner and I bought our first home 5 months ago. Supposed to be great, it's a semi detached new ish build, ...",
+"why": ""
+},
+{
+"id": "t3_1yoxu01",
+"title": "WTF",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yoxu01/wtf/",
+"t": 1797718552,
+"author": "",
+"lists": [],
+"snippet": "Hoboken pd checks for barcards and fd check the occupancy amounts and to see if any fire exits have obstructions. What's the issue?",
+"why": ""
+},
+{
+"id": "t3_1yoxwrq",
+"title": "New Year's Eve and New Year's Day events in Bergen County",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yoxwrq/new_years_eve_and_new_years_day_events_in_bergen/",
+"t": 1797718549,
+"author": "",
+"lists": [],
+"snippet": "New Year's Day nature walk at DeKorte Park in Lyndhurst \u00b7 First Day 5K and 1-mile walk in Fair Lawn \u00b7 First Day Hike at NJ Botanical Garden in Ringwood.",
+"why": ""
+},
 {
 "id": "t3_1yoxkju",
 "title": "I did it!!410K 2 bed/2bth Sac, CA@7.1%",
@@ -13479,44 +13513,8 @@
 "lists": [],
 "snippet": "Available now. 1 year lease. Huge, sun-filled, top floor apartment in a private, 2 family house in Kensington. Heat and hot water included.",
 "why": ""
-},
-{
-"id": "t3_1ymjohm",
-"title": "Signed a purchase agreement on a new build townhouse in July 2026 when interest rates were 6.5%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymjohm/signed_a_purchase_agreement_on_a_new_build/video/",
-"t": 1797458641,
-"author": "",
-"lists": [],
-"snippet": "We signed a purchase agreement on a new build townhouse in July when interest rates were 6.5%. I put 15K earnest money down and another 5K ...",
-"why": ""
-},
-{
-"id": "t3_1ymdgfd",
-"title": "Trying to make choices",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymdgfd/trying_to_make_choices/",
-"t": 1797458641,
-"author": "",
-"lists": [],
-"snippet": "Getting closer to making offers but my question is what would you think are better choices to make when deciding on a home? There are a few homes\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymkgex",
-"title": "Did it!! South NJ, 350k @5.625%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymkgex/did_it_south_nj_350k_5625/",
-"t": 1797458641,
-"author": "",
-"lists": [],
-"snippet": "Got the keys about 2 months ago. It's a small townhouse but it's mine!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 128
+"checked_today": 130
 }
