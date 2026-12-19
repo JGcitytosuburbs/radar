@@ -1,5 +1,5 @@
 {
-"checked": 1797705978,
+"checked": 1797706592,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2067,21 +2067,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykcht6",
-"t": 1797269298,
-"topics": []
-},
-{
-"id": "t3_1ykr9nw",
-"t": 1797269298,
-"topics": []
-},
-{
-"id": "t3_1yket1i",
-"t": 1797269298,
-"topics": []
-},
 {
 "id": "t3_1ykh44s",
 "t": 1797269298,
@@ -6310,9 +6295,60 @@
 "id": "t3_1yosyo6",
 "t": 1797705939,
 "topics": []
+},
+{
+"id": "t3_1yorzlr",
+"t": 1797706545,
+"topics": []
+},
+{
+"id": "t3_1yotrwp",
+"t": 1797706545,
+"topics": []
+},
+{
+"id": "t3_1yotan5",
+"t": 1797706545,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yorzlr",
+"title": "Anyone interested in Journal Squared APT?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yorzlr/anyone_interested_in_journal_squared_apt/",
+"t": 1797706545,
+"author": "",
+"lists": [],
+"snippet": "Been living at JSQ tower for a few months now. Happy to answer questions about the building, PATH, amenities, or whatever else.",
+"why": ""
+},
+{
+"id": "t3_1yotrwp",
+"title": "TW: Overdose on Grove",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yotrwp/tw_overdose_on_grove/",
+"t": 1797706545,
+"author": "",
+"lists": [],
+"snippet": "I walked by Grove Street Path station around 10 am and saw police standing over what looked to be a dead body laying in one of the flower beds\u2026",
+"why": ""
+},
+{
+"id": "t3_1yotan5",
+"title": "Another JC disasterpiece",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yotan5/another_jc_disasterpiece/",
+"t": 1797706545,
+"author": "",
+"lists": [],
+"snippet": "Even though the plot of land had by-right zoning and was part of the same redevelopment zone that all of their buildings came from. Eventually, the ...",
+"why": ""
+},
 {
 "id": "t3_1yopqf8",
 "title": "1BR/1BA lease takeover in Long Island City, Queens | Jan 1\u2013July 15, 2027",
@@ -13476,44 +13512,8 @@
 "lists": [],
 "snippet": "Just moved into a 1943 home! We are smelling cigarette smoke coming and going, didn't smell at all on first viewing, inspection, or for the last\u2026",
 "why": ""
-},
-{
-"id": "https://athlonsports.com/college-basketball/georgia-state-panthers-at-james-madison-dukes-ncaab-prediction-picks-odds-dec16-2026",
-"title": "Georgia State Panthers at James Madison Dukes NCAAB Prediction, Picks & Odds for ...",
-"sub": "",
-"where": "athlonsports.com",
-"url": "https://athlonsports.com/college-basketball/georgia-state-panthers-at-james-madison-dukes-ncaab-prediction-picks-odds-dec16-2026",
-"t": 1797445434,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Georgia State Preview: Teams Bring Potent 3-Point Shooting Into Wednesday Matchup. A comprehensive preview, including betting ...",
-"why": ""
-},
-{
-"id": "https://www.builtbybryan.com/resources/moving-to-north-alabama/huntsville-vs-madison-vs-athens",
-"title": "Huntsville vs. Madison vs. Athens, AL: Which City Fits You? - Built by Bryan",
-"sub": "",
-"where": "builtbybryan.com",
-"url": "https://www.builtbybryan.com/resources/moving-to-north-alabama/huntsville-vs-madison-vs-athens",
-"t": 1797444961,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. Athens: Which City Fits You? Most people relocating to North Alabama narrow it down to these three. They share the same job market and sit ...",
-"why": ""
-},
-{
-"id": "t3_1ylz5vh",
-"title": "Leaving NYC/Long Island for Arizona",
-"sub": "SameGrassButGreener",
-"where": "r/SameGrassButGreener",
-"url": "https://www.reddit.com/r/SameGrassButGreener/comments/1ylz5vh/leaving_nyclong_island_for_arizona/",
-"t": 1797444378,
-"author": "",
-"lists": [],
-"snippet": "Leaving NYC/Long Island for Arizona. Has anyone left the NYC/Long Island general area for Arizona? Are you happier? Is your quality of life better ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 131
+"checked_today": 133
 }
