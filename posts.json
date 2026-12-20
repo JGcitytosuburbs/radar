@@ -1,5 +1,5 @@
 {
-"checked": 1797794702,
+"checked": 1797795607,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2035,7 +2035,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 38
+"count": 39
 },
 {
 "key": "afford",
@@ -2067,11 +2067,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl3z8w",
-"t": 1797307176,
-"topics": []
-},
 {
 "id": "t3_1yl4y37",
 "t": 1797308539,
@@ -6310,9 +6305,28 @@
 "id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-ridgewood-nj/gama15e20a65c",
 "t": 1797758228,
 "topics": []
+},
+{
+"id": "t3_1ypl7sp",
+"t": 1797795555,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ypl7sp",
+"title": "Happy birthday to shoe-polish smellin' motherfucker and Middlesex County legend Brian O ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypl7sp/happy_birthday_to_shoepolish_smellin_motherfucker/",
+"t": 1797795555,
+"author": "",
+"lists": [],
+"snippet": "I met him and Mewes back in the early 2000s, when they came to my school (Rochester Institute of Technology) for a showing of Clerks and Q&A.",
+"why": ""
+},
 {
 "id": "t3_1ypiwia",
 "title": "r/NYCapartments on Reddit: [Lease takeover] 2BR/2BA corner, 47th fl, Brooklyn Crossing ...",
@@ -13500,20 +13514,8 @@
 "lists": [],
 "snippet": "Preferably in Burlington county (that's NOT Philly) but also curious to know what's out there in general.",
 "why": ""
-},
-{
-"id": "t3_1ymtdai",
-"title": "Best fence and retaining wall company in Bergen County?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymtdai/best_fence_and_retaining_wall_company_in_bergen/",
-"t": 1797527693,
-"author": "",
-"lists": [],
-"snippet": "It's been 2 years since I moved in my home in Cliffside Park. The home was built in 2023 but the retaining wall and fence already failed with the\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 115
+"checked_today": 113
 }
