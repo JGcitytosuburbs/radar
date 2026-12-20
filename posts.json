@@ -1,5 +1,5 @@
 {
-"checked": 1797789290,
+"checked": 1797790194,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1956,20 +1956,6 @@
 ],
 "snippet": "Hi all! Left the city a year and am now looking for a Brooklyn apartment with flexible timing. I'd like to get a lease takeover or start a new ...",
 "why": ""
-},
-{
-"id": "t3_1yecl21",
-"title": "Annual reminder to check building violation records before signing a lease",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yecl21/annual_reminder_to_check_building_violation/",
-"t": 1796579912,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Before paying an application fee or signing anything, look up the building address on the NYC HPD portal or openigloo to check open heat ...",
-"why": ""
 }
 ],
 "moves": [
@@ -2060,7 +2046,7 @@
 },
 {
 "key": "family",
-"count": 11
+"count": 12
 },
 {
 "key": "coop",
@@ -2080,16 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykv5q9",
-"t": 1797304467,
-"topics": []
-},
-{
-"id": "t3_1yl4zx1",
-"t": 1797304467,
-"topics": []
-},
 {
 "id": "t3_1ykxim1",
 "t": 1797304467,
@@ -6321,9 +6297,45 @@
 "id": "t3_1ypj7j7",
 "t": 1797789245,
 "topics": []
+},
+{
+"id": "t3_1ypj7az",
+"t": 1797790141,
+"topics": []
+},
+{
+"id": "t3_1ypjipn",
+"t": 1797790141,
+"topics": [
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ypj7az",
+"title": "Holiday Jersey-Speak (dialects)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypj7az/holiday_jerseyspeak_dialects/",
+"t": 1797790141,
+"author": "",
+"lists": [],
+"snippet": "Just curious if there are some micro-local or regional terms I've never encountered for a couple of items below. [Background: recently there was ...",
+"why": ""
+},
+{
+"id": "t3_1ypjipn",
+"title": "Place to volunteer near West Orange",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypjipn/place_to_volunteer_near_west_orange/",
+"t": 1797790141,
+"author": "",
+"lists": [],
+"snippet": "Looking for somewhere to volunteer near west orange. I used to volunteer as a recreation therapy assistant at a children's hospital and loved it\u2026",
+"why": ""
+},
 {
 "id": "t3_1ypikqe",
 "title": "Xmas orphan plans",
@@ -13499,32 +13511,8 @@
 "lists": [],
 "snippet": "Husband and I are first time home buyers using a VA loan. Everything was going smoothly, until the VA appraisal - and now we may be delayed on\u2026",
 "why": ""
-},
-{
-"id": "t3_1yn4cc8",
-"title": "Doubt that I'll ever be comfortable pulling trigger - any advice?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yn4cc8/doubt_that_ill_ever_be_comfortable_pulling/",
-"t": 1797523173,
-"author": "",
-"lists": [],
-"snippet": "I have the opportunity to buy a 2br condo in a VHCOL for 420k. Seller counter offered my low ball at that price, to my surprise.",
-"why": ""
-},
-{
-"id": "t3_1yn4adk",
-"title": "Is the selling agent tricking me or is this just how it works in the realtor world",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yn4adk/is_the_selling_agent_tricking_me_or_is_this_just/",
-"t": 1797523173,
-"author": "",
-"lists": [],
-"snippet": "Trying to get a house listed at 140k but made an offer to get it for about 10k lower than that since prices are going down on homes .",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 116
+"checked_today": 113
 }
