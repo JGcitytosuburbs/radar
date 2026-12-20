@@ -1,5 +1,5 @@
 {
-"checked": 1797777265,
+"checked": 1797778170,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2080,11 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykvtye",
-"t": 1797297863,
-"topics": []
-},
 {
 "id": "t3_1ykypmv",
 "t": 1797297863,
@@ -6325,9 +6320,26 @@
 "id": "https://fan.hudl.com/usa/tn/nashville/organization/12942/maplewood-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2MjA3ZGRiNjY1ODg1YzNhOTczNzg%3D&ot=TEAM&oi=736844",
 "t": 1797750260,
 "topics": []
+},
+{
+"id": "t3_1ypcpmj",
+"t": 1797778123,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypcpmj",
+"title": "Potential lost dog sighting??",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypcpmj/potential_lost_dog_sighting/",
+"t": 1797778123,
+"author": "",
+"lists": [],
+"snippet": "On my way to work I saw a medium sized brown dog with a pink ish collar. Looked to be maybe part pitty? She was by herself and seemed skiddish. I\u2026",
+"why": ""
+},
 {
 "id": "t3_1ypdc5g",
 "title": "Why don't they want it? Why hasn't it sold?",
@@ -13515,20 +13527,8 @@
 "lists": [],
 "snippet": "I'm tired of going through all the AI slop. Please let me know of it's actually worth it and people are still finding legitimate homes on ...",
 "why": ""
-},
-{
-"id": "t3_1ymwc6f",
-"title": "Jan 8 \u2013 Aug 1 | Furnished Room in Luxury Bushwick Apartment",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymwc6f/2275month_jan_8_aug_1_furnished_room_in_luxury/",
-"t": 1797510963,
-"author": "",
-"lists": [],
-"snippet": "Looking for a roommate from January 8 \u2013 August 1! Rent is $2275/month. Fully furnished 2-bedroom, 1-bathroom apartment in a brand-new luxury\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 115
+"checked_today": 116
 }
