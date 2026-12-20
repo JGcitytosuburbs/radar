@@ -1,5 +1,5 @@
 {
-"checked": 1797734376,
+"checked": 1797735672,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2066,16 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yku7mu",
-"t": 1797279292,
-"topics": []
-},
-{
-"id": "t3_1ykw51c",
-"t": 1797279292,
-"topics": []
-},
 {
 "id": "t3_1ykumwi",
 "t": 1797279292,
@@ -6313,9 +6303,31 @@
 "id": "t3_1yp1a3a",
 "t": 1797731386,
 "topics": []
+},
+{
+"id": "t3_1yp3a3f",
+"t": 1797735623,
+"topics": []
+},
+{
+"id": "https://www.reddit.com/user/lou_guida/",
+"t": 1797707057,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yp3a3f",
+"title": "Nicer Chinese place open late?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yp3a3f/nicer_chinese_place_open_late/",
+"t": 1797735623,
+"author": "",
+"lists": [],
+"snippet": "I'm in JSQ but was thinking of having Chinese onsite but the two places I know, 62 secret and Jiangnan are closed after 9:30.",
+"why": ""
+},
 {
 "id": "t3_1yp0031",
 "title": "Bedroom in Hell's Kitchen Doorman Building",
@@ -7238,6 +7250,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Southern Mississippi Odds & Picks - Dec 19. Skip to main content. UP NEXT. All sports. NCAAB. 11:30 AM, Dec 19. Kentucky UK ...",
+"why": ""
+},
+{
+"id": "https://www.reddit.com/user/lou_guida/",
+"title": "Lou Guida - Realtor (u/lou_guida)",
+"sub": "",
+"where": "reddit.com",
+"url": "https://www.reddit.com/user/lou_guida/",
+"t": 1797707057,
+"author": "",
+"lists": [],
+"snippet": "Lou Guida - Realtor. u/lou_guida. Tenured realtor for over 10 ... Brooklyn, NY 11213.",
 "why": ""
 },
 {
@@ -13490,30 +13514,6 @@
 "author": "",
 "lists": [],
 "snippet": "Mortgage is 6700. 15 percent down and paying pmi but its under 100 a month. but I get 2550 from my tenant each month. Water is 200 a month and\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymowyh",
-"title": "NYC First-Rent Shield: 2026 Lease Audit, Fee Caps & Email Scripts",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymowyh/nyc_firstrent_shield_2026_lease_audit_fee_caps/",
-"t": 1797475219,
-"author": "",
-"lists": [],
-"snippet": "Sharing a few legal caps and checks I wish I knew before signing my first lease here: \u2022 Application fee is capped at $20 per applicant by law. \u2022\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymp4hy",
-"title": "Luxury Apartment Roach Infestiation Early Lease Termination.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymp4hy/luxury_apartment_roach_infestiation_early_lease/",
-"t": 1797475219,
-"author": "",
-"lists": [],
-"snippet": "Lease I am mentally and physically struggling with roaches, ants, flies infestation at a NYC \"luxury\" aparatment rental. I lived here for 19days\u2026",
 "why": ""
 }
 ],
