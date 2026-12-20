@@ -1,5 +1,5 @@
 {
-"checked": 1797780887,
+"checked": 1797781792,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2060,7 +2060,7 @@
 },
 {
 "key": "family",
-"count": 12
+"count": 11
 },
 {
 "key": "coop",
@@ -2080,33 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykypmv",
-"t": 1797297863,
-"topics": []
-},
-{
-"id": "t3_1yl1ruy",
-"t": 1797297863,
-"topics": []
-},
-{
-"id": "t3_1ykzff9",
-"t": 1797297863,
-"topics": []
-},
-{
-"id": "t3_1ykv6av",
-"t": 1797297863,
-"topics": []
-},
-{
-"id": "t3_1yl0yh0",
-"t": 1797297863,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1yku29u",
 "t": 1797297863,
@@ -6325,9 +6298,94 @@
 "id": "t3_1ypcpmj",
 "t": 1797778123,
 "topics": []
+},
+{
+"id": "t3_1ypaqtc",
+"t": 1797781740,
+"topics": []
+},
+{
+"id": "t3_1ypa7nj",
+"t": 1797781740,
+"topics": []
+},
+{
+"id": "t3_1ypefr7",
+"t": 1797781740,
+"topics": []
+},
+{
+"id": "t3_1ypgary",
+"t": 1797781751,
+"topics": []
+},
+{
+"id": "t3_1ypfiqv",
+"t": 1797781751,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypgary",
+"title": "Landlord wants me to pay contractors",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypgary/landlord_wants_me_to_pay_contractors/",
+"t": 1797781751,
+"author": "",
+"lists": [],
+"snippet": "Hey so I did something stupid last week and locked myself out of the bathroom while the shower was running for about 90 minutes.",
+"why": ""
+},
+{
+"id": "t3_1ypfiqv",
+"title": "UWS - Sublet - $1450/mo",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypfiqv/uws_sublet_1450mo/",
+"t": 1797781751,
+"author": "",
+"lists": [],
+"snippet": "SUBLET - Upper West Side / Columbia 1 room in a 3bed/1bath. 505 W 122nd St. (122nd and Amsterdam) $1450/mo Available Jan 1 thru June 30 (you can\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypaqtc",
+"title": "New art studio",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypaqtc/new_art_studio/",
+"t": 1797781740,
+"author": "",
+"lists": [],
+"snippet": "Hey guys, we are located in Northern New Jersey. We just opened up private 420 friendly art studio, where we host private events, ...",
+"why": ""
+},
+{
+"id": "t3_1ypa7nj",
+"title": "22F seeking a genuine bond",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypa7nj/22f_seeking_a_genuine_bond/",
+"t": 1797781740,
+"author": "",
+"lists": [],
+"snippet": "I'm a 22 year-old looking to establish a genuine, long-term connection with a mature, nurturing man who enjoys taking on a paternal and ...",
+"why": ""
+},
+{
+"id": "t3_1ypefr7",
+"title": "That Time I Saw Bruce Springsteen Celebrate Christmas... at Bonnaroo",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypefr7/that_time_i_saw_bruce_springsteen_celebrate/",
+"t": 1797781740,
+"author": "",
+"lists": [],
+"snippet": "Seeing Bruce Springsteen in all his glory from a few feet away at Bonnaroo in June 2009 was an insane experience I'll never forget.",
+"why": ""
+},
 {
 "id": "t3_1ypgbt9",
 "title": "Lender says I need homeowners insurance bound 10 days before closing. How early did you shop?",
@@ -13467,68 +13525,8 @@
 "lists": [],
 "snippet": "The Madison varsity basketball team has an away conference game @ Telstar (Bethel, ME) on Wednesday, December 23 @ 5:30p.",
 "why": ""
-},
-{
-"id": "https://www.tickpick.com/buy-lovb-madison-vs-lovb-austin-tickets-veterans-memorial-coliseum-at-alliant-energy-center-12-30-26-7pm/8360287/",
-"title": "Veterans Memorial Coliseum At Alliant Energy Center, Dec 30 | TickPick",
-"sub": "",
-"where": "tickpick.com",
-"url": "https://www.tickpick.com/buy-lovb-madison-vs-lovb-austin-tickets-veterans-memorial-coliseum-at-alliant-energy-center-12-30-26-7pm/8360287/",
-"t": 1797515521,
-"author": "",
-"lists": [],
-"snippet": "Buy LOVB Madison vs. LOVB Austin tickets at. Get the Best Prices Guaranteed. Never pay service fees. Find last-minute tickets today on TickPick.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/tennessee/basketball/games/7290839-summit-vs-columbia-academy/preview",
-"title": "Summit vs Columbia Academy Boys Basketball - Dec 17, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/tennessee/basketball/games/7290839-summit-vs-columbia-academy/preview",
-"t": 1797515218,
-"author": "",
-"lists": [],
-"snippet": "View the preview from the Summit vs Columbia Academy Tennessee game on Dec 17, 2026.",
-"why": ""
-},
-{
-"id": "t3_1yn0tqx",
-"title": "UWS Sold",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yn0tqx/uws_sold/",
-"t": 1797513251,
-"author": "",
-"lists": [],
-"snippet": "Just wanted to show example of what you get for your money in prime West 70s. This is a three bed, two bath, shy of 1400 square foot apartment.",
-"why": ""
-},
-{
-"id": "t3_1yn0t1w",
-"title": "Happy birthday to actress and Hunterdon County legend Emma Bell. Born in Weehawken ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn0t1w/happy_birthday_to_actress_and_hunterdon_county/",
-"t": 1797513240,
-"author": "",
-"lists": [],
-"snippet": "Born in Weehawken; raised in Flemington/Readington; alumni of Hunterdon Central Regional HS; best known for Frozen, Final Destination 5, The Walking ...",
-"why": ""
-},
-{
-"id": "t3_1yn0giv",
-"title": "The Peterpank Diner opened on this date in 1957 on Route 9 in Sayreville. It would close on ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn0giv/the_peterpank_diner_opened_on_this_date_in_1957/",
-"t": 1797513240,
-"author": "",
-"lists": [],
-"snippet": "I stopped by there once when I first moved to Jersey, I think it's now either the Starbucks or a Verizon store and a clinic. Don't remember which\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 112
+"checked_today": 117
 }
