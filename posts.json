@@ -1,5 +1,5 @@
 {
-"checked": 1797800117,
+"checked": 1797801022,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2039,7 +2039,7 @@
 },
 {
 "key": "afford",
-"count": 34
+"count": 35
 },
 {
 "key": "commute",
@@ -2067,16 +2067,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yksp49",
-"t": 1797308539,
-"topics": []
-},
-{
-"id": "t3_1yl2njh",
-"t": 1797308545,
-"topics": []
-},
 {
 "id": "t3_1yl0d6z",
 "t": 1797289540,
@@ -6310,9 +6300,45 @@
 "id": "t3_1ypmf2e",
 "t": 1797798275,
 "topics": []
+},
+{
+"id": "t3_1ypk82q",
+"t": 1797800971,
+"topics": []
+},
+{
+"id": "t3_1ypohi5",
+"t": 1797800980,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ypohi5",
+"title": "How much house can we afford in NJ with >$400K HHI?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypohi5/how_much_house_can_we_afford_in_nj_with_400k_hhi/",
+"t": 1797800980,
+"author": "",
+"lists": [],
+"snippet": "My wife (25) and I (27) are starting to look at houses in NJ in the next couple years and are trying to get a realistic idea of what we can ...",
+"why": ""
+},
+{
+"id": "t3_1ypk82q",
+"title": "Statue of Liberty in NJ! United States of NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypk82q/statue_of_liberty_in_nj_united_states_of_nj/",
+"t": 1797800971,
+"author": "",
+"lists": [],
+"snippet": "Jersey VS EVERYBODY!!!!! Come visit the Statue of Liberty !",
+"why": ""
+},
 {
 "id": "t3_1ypkaxb",
 "title": "r/NYCapartments - Spacious Room in Convenient East Village Location",
@@ -13487,30 +13513,6 @@
 "author": "",
 "lists": [],
 "snippet": "La vida para los latinos inmigrantes en el estado de New York no es de temer por eso debes crecer y apoyarnos unos con los otros ...",
-"why": ""
-},
-{
-"id": "https://statz.ai/college-basketball/games/james-madison-vs-elon-2026-12-03-10884194/stats",
-"title": "James Madison vs Elon Team Stats Comparison 2026-27 - Statz AI",
-"sub": "",
-"where": "statz.ai",
-"url": "https://statz.ai/college-basketball/games/james-madison-vs-elon-2026-12-03-10884194/stats",
-"t": 1797531897,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Elon team stats side by side: Statz rating, adjusted offense and defense, tempo, shooting, rebounds and turnovers per game, ...",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-southern-miss-totals-dec-19-2026/",
-"title": "James Madison vs Southern Miss Totals College Basketball Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-southern-miss-totals-dec-19-2026/",
-"t": 1797531565,
-"author": "",
-"lists": [],
-"snippet": "What will be the Total points in the December 19 Men's College Basketball James Madison vs Southern Miss game? Get paid $1 per contract when your ...",
 "why": ""
 }
 ],
