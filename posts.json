@@ -1,5 +1,5 @@
 {
-"checked": 1797781792,
+"checked": 1797782704,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2052,7 +2052,7 @@
 },
 {
 "key": "afford",
-"count": 34
+"count": 35
 },
 {
 "key": "commute",
@@ -2080,11 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yku29u",
-"t": 1797297863,
-"topics": []
-},
 {
 "id": "t3_1yksgfi",
 "t": 1797297863,
@@ -6323,9 +6318,28 @@
 "id": "t3_1ypfiqv",
 "t": 1797781751,
 "topics": []
+},
+{
+"id": "t3_1yp7nd3",
+"t": 1797761644,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ypgks1",
+"title": "Am I ready to talk to a lender or should I keep working on things?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypgks1/am_i_ready_to_talk_to_a_lender_or_should_i_keep/",
+"t": 1797782663,
+"author": "",
+"lists": [],
+"snippet": "I make $2300/month No debts other than student loans, I pay $50/month on an income based PSLF plan. I have about 10 years to go. They total up to\u2026",
+"why": ""
+},
 {
 "id": "t3_1ypgary",
 "title": "Landlord wants me to pay contractors",
@@ -6588,6 +6602,18 @@
 "author": "",
 "lists": [],
 "snippet": "We put in an offer on a home that was listed at 425k. It was listed for ~40 days, we offered 390k and accepted. Now we're feeling unsure about ...",
+"why": ""
+},
+{
+"id": "t3_1yp7nd3",
+"title": "I 28(M) Need a roommate, Union City or Hoboken area $1000 -$1500 budget",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yp7nd3/i_28m_need_a_roommate_union_city_or_hoboken_area/",
+"t": 1797761644,
+"author": "",
+"lists": [],
+"snippet": "So, it looks like you're moving to Jersey City...Check out our New resident FAQ with LOTS of resources about life in JC If you're posting to look or ...",
 "why": ""
 },
 {
@@ -13501,32 +13527,8 @@
 "lists": [],
 "snippet": "since Monday. PSA: BYO\u2026 water.",
 "why": ""
-},
-{
-"id": "t3_1yn1r1s",
-"title": "3rd Alarm Last Night on Union St",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yn1r1s/3rd_alarm_last_night_on_union_st/",
-"t": 1797516849,
-"author": "",
-"lists": [],
-"snippet": "Arson Investigators can arrest people. They go through both a fire academy and a police academy. Sound_Machine_JC.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/me/basketball/game/madison-vs-telstar-bethel/12-23-2026/?c=82abaf97-a67f-4cb1-83b7-fb97aaedfae3",
-"title": "Madison vs Telstar | Basketball | 12/23/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/me/basketball/game/madison-vs-telstar-bethel/12-23-2026/?c=82abaf97-a67f-4cb1-83b7-fb97aaedfae3",
-"t": 1797516331,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has an away conference game @ Telstar (Bethel, ME) on Wednesday, December 23 @ 5:30p.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 117
+"checked_today": 118
 }
