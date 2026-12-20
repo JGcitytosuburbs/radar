@@ -1,5 +1,5 @@
 {
-"checked": 1797762919,
+"checked": 1797763820,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -221,13 +221,13 @@
 "title": "Should I aim to keep rent below 1/40 of salary?",
 "sub": "movingtoNYC",
 "where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynfmxu/should_i_aim_to_keep_rent_below_140_of_salary/",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynfmxu/should_i_aim_to_keep_rent_below_140_of_salary/video/",
 "t": 1797560358,
 "author": "",
 "lists": [
 "rent"
 ],
-"snippet": "Extremely excited but stressed about my upcoming move to NYC. I'm transferring with a job that starts in February, salary is $109k.",
+"snippet": "11 votes, 31 comments. Extremely excited but stressed about my upcoming move to NYC. I'm transferring with a job that starts in February, ...",
 "why": ""
 },
 {
@@ -2046,7 +2046,7 @@
 },
 {
 "key": "family",
-"count": 11
+"count": 12
 },
 {
 "key": "coop",
@@ -2066,16 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl0d2j",
-"t": 1797294239,
-"topics": []
-},
-{
-"id": "t3_1yl0vaj",
-"t": 1797294239,
-"topics": []
-},
 {
 "id": "t3_1yl0tm1",
 "t": 1797294239,
@@ -6309,9 +6299,45 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yp78p4",
+"t": 1797763810,
+"topics": []
+},
+{
+"id": "t3_1yp6gjj",
+"t": 1797763810,
+"topics": [
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yp78p4",
+"title": "Possibly looking for a roommate to share a 2bed room. Naturist friendly would be great but optional",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yp78p4/possibly_looking_for_a_roommate_to_share_a_2bed/",
+"t": 1797763810,
+"author": "",
+"lists": [],
+"snippet": "10K subscribers in the MovingtoNewJersey community. Subreddit for people interested in moving to the Garden State who want to hear from NJ ...",
+"why": ""
+},
+{
+"id": "t3_1yp6gjj",
+"title": "Avalon W Squared, Princeton Junction \u2013 Feedback from Parents with Newborns",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yp6gjj/avalon_w_squared_princeton_junction_feedback_from/",
+"t": 1797763810,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! We're considering moving to Avalon W Squared in Princeton Junction and would love to hear from parents with newborns or young kids ...",
+"why": ""
+},
 {
 "id": "t3_1yp8wm4",
 "title": "Is installing new cabinet panels over water-damaged panels an acceptable repair in a new build?",
@@ -6838,6 +6864,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Summit vs Evergreen Colorado game on Dec 5, 2026.",
+"why": ""
+},
+{
+"id": "https://mysportsweather.com/ncaaf/2026-12-26/jmu-vs-pitt",
+"title": "James Madison at Pittsburgh, Weather Forecast - MySportsWeather",
+"sub": "",
+"where": "mysportsweather.com",
+"url": "https://mysportsweather.com/ncaaf/2026-12-26/jmu-vs-pitt",
+"t": 1797732434,
+"author": "",
+"lists": [],
+"snippet": "James Madison Dukes at Pittsburgh Panthers weather forecast for Saturday, December 26. Kickoff 2:00 PM ET, 33\u00b0F at kickoff, 3 mph wind.",
 "why": ""
 },
 {
@@ -13475,44 +13513,8 @@
 "lists": [],
 "snippet": "Published: Dec. 16, 2026, 9:59 p.m.. Boys Hockey: Westfield vs Governor Livingston-New Providence on January 14, 2026 Colin McGeehan (45) of ...",
 "why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/louisiana/girls-basketball/games/7225109-madison-vs-tensas",
-"title": "Madison vs Tensas Girls Basketball - Dec 11, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/louisiana/girls-basketball/games/7225109-madison-vs-tensas",
-"t": 1797501651,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs Tensas Louisiana game on Dec 11, 2026.",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/405f7876-da4e-4ad5-9fd5-223d85b6ec6d",
-"title": "Watch Charleston Southern vs Piedmont - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/405f7876-da4e-4ad5-9fd5-223d85b6ec6d",
-"t": 1797499877,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Charleston Southern. Catch college basketball's top regional rivalries and conference matchups. Read more +. East Tennessee State vs ...",
-"why": ""
-},
-{
-"id": "https://www.news-herald.com/2026/12/16/madison-vs-geneva-boys-basketball-blue-streaks-cage-eagles-71-27-in-cvc-lake-battle/",
-"title": "Madison vs. Geneva boys basketball: Blue Streaks cage Eagles, 71-27, in CVC Lake battle",
-"sub": "",
-"where": "news-herald.com",
-"url": "https://www.news-herald.com/2026/12/16/madison-vs-geneva-boys-basketball-blue-streaks-cage-eagles-71-27-in-cvc-lake-battle/",
-"t": 1797499419,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. Geneva boys basketball: Blue Streaks cage Eagles, 71-27, in CVC Lake battle \u00b7 Most Popular \u00b7 More in Sports.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 122
+"checked_today": 124
 }
