@@ -1,5 +1,5 @@
 {
-"checked": 1797797534,
+"checked": 1797798316,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2043,7 +2043,7 @@
 },
 {
 "key": "commute",
-"count": 28
+"count": 27
 },
 {
 "key": "family",
@@ -2067,23 +2067,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl5mi0",
-"t": 1797308539,
-"topics": []
-},
-{
-"id": "t3_1yl6ndh",
-"t": 1797308539,
-"topics": []
-},
-{
-"id": "t3_1yl6fh0",
-"t": 1797308539,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1yksp49",
 "t": 1797308539,
@@ -6312,9 +6295,60 @@
 "id": "t3_1ypnoov",
 "t": 1797797485,
 "topics": []
+},
+{
+"id": "t3_1ypmlr0",
+"t": 1797798264,
+"topics": []
+},
+{
+"id": "t3_1ypkaxb",
+"t": 1797798275,
+"topics": []
+},
+{
+"id": "t3_1ypmf2e",
+"t": 1797798275,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypkaxb",
+"title": "r/NYCapartments - Spacious Room in Convenient East Village Location",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypkaxb/spacious_room_in_convenient_east_village_location/",
+"t": 1797798275,
+"author": "",
+"lists": [],
+"snippet": "We are two easygoing, fun guys in our 30s who are looking to fill an open bedroom in our 3BR apartment at least through early October 2027\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypmf2e",
+"title": "$1150 Private Room in Bushwick Month-to-Month Lease",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypmf2e/1150_private_room_in_bushwick_monthtomonth_lease/",
+"t": 1797798275,
+"author": "",
+"lists": [],
+"snippet": "At home, we're pretty chill about music and general noise (it is New York after all), and we'd hope you would be as well. The downstairs roommate is ...",
+"why": ""
+},
+{
+"id": "t3_1ypmlr0",
+"title": "NJ Housing Market Frustration",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypmlr0/nj_housing_market_frustration/",
+"t": 1797798264,
+"author": "",
+"lists": [],
+"snippet": "Saw some houses in Memphis and it's crazy how different the housing market is. You can get a great house for under $200k.",
+"why": ""
+},
 {
 "id": "t3_1ypnoov",
 "title": "Dungeons & Dragons",
@@ -6448,6 +6482,18 @@
 "why": ""
 },
 {
+"id": "https://www.sports-reference.com/cbb/boxscores/2026-12-19-15-louisiana-monroe_w.html",
+"title": "James Madison vs. Louisiana\u2013Monroe Box Score (Women), December 19, 2026",
+"sub": "",
+"where": "sports-reference.com",
+"url": "https://www.sports-reference.com/cbb/boxscores/2026-12-19-15-louisiana-monroe_w.html",
+"t": 1797792302,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Louisiana\u2013Monroe Box Score (Women), December 19, 2026.",
+"why": ""
+},
+{
 "id": "t3_1ypjt5q",
 "title": "looking for a long term sublet or lease takeover:)",
 "sub": "NYCapartments",
@@ -6469,6 +6515,18 @@
 "author": "",
 "lists": [],
 "snippet": "In my recent post, I mentioned that I sublet out my small 1br (converted 450sf studio) in Chelsea I sold in 2021 for ~$3k a month and now a ...",
+"why": ""
+},
+{
+"id": "https://kalshi.com/markets/kxncaafgame/x/kxncaafgame-26dec26jmupitt?op_market_ticker=KXNCAAFGAME-26DEC26JMUPITT-JMU&op_order_side=yes",
+"title": "James Madison vs. Pittsburgh Odds & Prediction, Dec 26 | Kalshi",
+"sub": "",
+"where": "kalshi.com",
+"url": "https://kalshi.com/markets/kxncaafgame/x/kxncaafgame-26dec26jmupitt?op_market_ticker=KXNCAAFGAME-26DEC26JMUPITT-JMU&op_order_side=yes",
+"t": 1797790574,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh odds for Saturday, Dec. 26: James Madison 65%, Pittsburgh 36%. Live prices, spread and total on Kalshi.",
 "why": ""
 },
 {
@@ -7117,6 +7175,18 @@
 "author": "",
 "lists": [],
 "snippet": "Watch - Maplewood vs Stratford \u2022 Game Recap \u2022 Dec 4, 2026 on - Fri, Dec 4, 2026 @ 5:25 PM. Located in Nashville, TN.",
+"why": ""
+},
+{
+"id": "https://www.collegesref.com/compare/herzing-university-madison-vs-lakeland-university",
+"title": "Herzing University-Madison vs Lakeland University Compared - CollegesRef",
+"sub": "",
+"where": "collegesref.com",
+"url": "https://www.collegesref.com/compare/herzing-university-madison-vs-lakeland-university",
+"t": 1797749503,
+"author": "",
+"lists": [],
+"snippet": "Herzing University-Madison vs Lakeland University: acceptance rates (94.3% vs 86.3%), net price ($20293 vs $23722), plus graduation rates and ...",
 "why": ""
 },
 {
@@ -13442,80 +13512,8 @@
 "lists": [],
 "snippet": "What will be the Total points in the December 19 Men's College Basketball James Madison vs Southern Miss game? Get paid $1 per contract when your ...",
 "why": ""
-},
-{
-"id": "t3_1yn86yo",
-"title": "Lost Instacart Order",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yn86yo/lost_instacart_order/",
-"t": 1797530567,
-"author": "",
-"lists": [],
-"snippet": "It's a long shot but anyone recognize this building? My Instacart order got lost and they delivered to the wrong address.",
-"why": ""
-},
-{
-"id": "t3_1yn7dam",
-"title": "Violets From Jamaica (truly) With Love",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yn7dam/violets_from_jamaica_truly_with_love/",
-"t": 1797530567,
-"author": "",
-"lists": [],
-"snippet": "I'm a first gen Jamaican without access to my mother so I miss our food the most around holidays. Ordered from Violets today and while they don't\u2026",
-"why": ""
-},
-{
-"id": "t3_1yn70ol",
-"title": "Criticism of the Governor",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn70ol/criticism_of_the_governor/",
-"t": 1797530562,
-"author": "",
-"lists": [],
-"snippet": "I find it incredibly hilarious and hypocritical that there has not been one post or mention of this Governor skipping Officer Evan Sands funeral\u2026",
-"why": ""
-},
-{
-"id": "t3_1yn6j33",
-"title": "Anyone have any luck using gift income when applying for an apartment?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yn6j33/anyone_have_any_luck_using_gift_income_when/",
-"t": 1797528592,
-"author": "",
-"lists": [],
-"snippet": "Looking at the perfect place that's $3250/month and my partner's salary is only covering $2300/month with the 40x rule.",
-"why": ""
-},
-{
-"id": "t3_1yn2718",
-"title": "Looking for Third Roommate in 3b1.5b in BedStuy [$1300] Feb 1, 2027 Move In",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yn2718/looking_for_third_roommate_in_3b15b_in_bedstuy/",
-"t": 1797528592,
-"author": "",
-"lists": [],
-"snippet": "Two laidback 28 year old men looking for new 3rd roommate as our previous is moving in with their partner. -13 month lease to be signed, with 40x\u2026",
-"why": ""
-},
-{
-"id": "t3_1yn60ag",
-"title": "Bushwick bedroom available",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yn60ag/bushwick_bedroom_available/",
-"t": 1797528592,
-"author": "",
-"lists": [],
-"snippet": "Hi : ) Please read before responding. I have a very large, unfurnished room available for rent starting Jan 1st (can wait until the 15th as well ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 115
+"checked_today": 114
 }
