@@ -1,8 +1,23 @@
 {
-"checked": 1797735672,
+"checked": 1797739088,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yoyrfz",
+"title": "Thoughts from JC, Newark, or Harrison residents?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yoyrfz/thoughts_from_jc_newark_or_harrison_residents/",
+"t": 1797739078,
+"author": "",
+"lists": [
+"nj",
+"rent"
+],
+"snippet": "My husband and I are trying to find a place to live with easy access to the PATH and not too far from I-78 or other highways that can take us ...",
+"why": ""
+},
 {
 "id": "t3_1yovpfo",
 "title": "Film Students Looking for Spring Semester Stay",
@@ -2046,18 +2061,18 @@
 },
 {
 "key": "family",
-"count": 10
+"count": 11
 },
 {
 "key": "coop",
 "count": 6
 },
 {
-"key": "taxes",
-"count": 5
+"key": "towns",
+"count": 4
 },
 {
-"key": "towns",
+"key": "taxes",
 "count": 4
 },
 {
@@ -2066,40 +2081,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykumwi",
-"t": 1797279292,
-"topics": []
-},
-{
-"id": "t3_1ykvct1",
-"t": 1797280191,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ykuxh6",
-"t": 1797280191,
-"topics": [
-"taxes"
-]
-},
-{
-"id": "t3_1ykx67f",
-"t": 1797282003,
-"topics": []
-},
-{
-"id": "t3_1ykvo6y",
-"t": 1797282003,
-"topics": []
-},
-{
-"id": "t3_1ykx71a",
-"t": 1797282896,
-"topics": []
-},
 {
 "id": "t3_1ykwsa0",
 "t": 1797282896,
@@ -6313,9 +6294,103 @@
 "id": "https://www.reddit.com/user/lou_guida/",
 "t": 1797707057,
 "topics": []
+},
+{
+"id": "t3_1yp3kog",
+"t": 1797739036,
+"topics": []
+},
+{
+"id": "t3_1yp4g6o",
+"t": 1797739036,
+"topics": []
+},
+{
+"id": "t3_1yp3r9j",
+"t": 1797739036,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yp3q4s",
+"t": 1797739036,
+"topics": []
+},
+{
+"id": "t3_1yoyrfz",
+"t": 1797739078,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yowfbp",
+"t": 1797739078,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yowfbp",
+"title": "Prospective intern",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yowfbp/prospective_intern/",
+"t": 1797739078,
+"author": "",
+"lists": [],
+"snippet": "Long story short, there's a potential I might need to move to Trenton for an upcoming internship in the summer. I wanted to know if there's any\u2026",
+"why": ""
+},
+{
+"id": "t3_1yp3kog",
+"title": "need someone near New Brunswick who can install a pipe boot flashing on my roof",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yp3kog/need_someone_near_new_brunswick_who_can_install_a/",
+"t": 1797739036,
+"author": "",
+"lists": [],
+"snippet": "doing some remodeling, including adding a half bath which will go through a new 2 inch vent stack through the roof need someone (roofer or ...",
+"why": ""
+},
+{
+"id": "t3_1yp4g6o",
+"title": "Can not pay my Blue Cross Blue Shield health insurance premium on their website, but I am ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yp4g6o/can_not_pay_my_blue_cross_blue_shield_health/",
+"t": 1797739036,
+"author": "",
+"lists": [],
+"snippet": "In November, I tried to pay my December premium bill on the website. But for some reason, the website did not allow me to pay for it.",
+"why": ""
+},
+{
+"id": "t3_1yp3r9j",
+"title": "r/newjersey - Rockaway Townsquare, NJ - 12.19.2026",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yp3r9j/rockaway_townsquare_nj_12192026/",
+"t": 1797739036,
+"author": "",
+"lists": [],
+"snippet": "Back in the day, when I was a child, early 90s etc this place was swarmed with parents and children. I miss that. This mall was so special for my\u2026",
+"why": ""
+},
+{
+"id": "t3_1yp3q4s",
+"title": "I reviewed the career paths of the men--Walter Coffey, and Lou and Mike Venezia. Timing ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yp3q4s/its_not_the_crime_its_the_coverup_i_reviewed_the/",
+"t": 1797739036,
+"author": "",
+"lists": [],
+"snippet": "Public Comment | December 14, 2026 Bloomfield NJ Town Council Meeting After handing out page 4 of the COMPLAINT AND DEMAND 11/16/2025 and ...",
+"why": ""
+},
 {
 "id": "t3_1yp3a3f",
 "title": "Nicer Chinese place open late?",
@@ -6326,6 +6401,18 @@
 "author": "",
 "lists": [],
 "snippet": "I'm in JSQ but was thinking of having Chinese onsite but the two places I know, 62 secret and Jiangnan are closed after 9:30.",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/video/16683629-replay-home-2026-chiefs-vs-buffaloes-dec-19-5-pm",
+"title": "Replay: Home - 2026 Chiefs vs Buffaloes | Dec 19 @ 5 PM - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/video/16683629-replay-home-2026-chiefs-vs-buffaloes-dec-19-5-pm",
+"t": 1797734867,
+"author": "",
+"lists": [],
+"snippet": "Madison vs Omaha \u00b7 LiveToday \u00b7 4:10 PM PST. Cincinnati vs Wheeling \u00b7 LiveToday \u00b7 4:15 PM PST. Bloomington vs Toledo \u00b7 LiveToday \u00b7 4:35 PM PST. Indy vs ...",
 "why": ""
 },
 {
@@ -6458,6 +6545,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Coppin State ; 4. Norfolk State, 16 ; 5. South Carolina St, 13 ; 6. Coppin State, 14 ; 7. N. Carolina Central, 13 ...",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/events/16230785-2026-al-dvorak-invitational/videos?playing=16672705&limit=60",
+"title": "120 lbs Champ. Round 2 - Allen Woo, Lombard (MONTINI) vs Ben Fobert, MOLINE",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/events/16230785-2026-al-dvorak-invitational/videos?playing=16672705&limit=60",
+"t": 1797726520,
+"author": "",
+"lists": [],
+"snippet": "Round 2 - Connor Maddox, Westfield vs Allen Woo, Montini. 8:56. 120 lbs Champ. Round 2 - Connor Maddox, Westfield vs Allen Woo, Montini Catholic.",
 "why": ""
 },
 {
@@ -6602,6 +6701,18 @@
 "author": "",
 "lists": [],
 "snippet": "hi i really miss playing football (soccer) but i'm too out of shape to play an actual game. does anyone around hamilton park wanna pass a ball\u2026",
+"why": ""
+},
+{
+"id": "https://og.com/markets/james-madison-vs-louisianamonroe-2026-12-19-4sz8cz",
+"title": "James Madison vs Louisiana-Monroe Prediction & Odds - College Basketball W - OG.com",
+"sub": "",
+"where": "og.com",
+"url": "https://og.com/markets/james-madison-vs-louisianamonroe-2026-12-19-4sz8cz",
+"t": 1797720321,
+"author": "",
+"lists": [],
+"snippet": "Make your pick for James Madison vs Louisiana-Monroe. Trade on the outcome, view real-time market odds, and profit from your College Basketball W ...",
 "why": ""
 },
 {
@@ -13419,104 +13530,8 @@
 "lists": [],
 "snippet": "Is it worth it trying montclair kimberley academy or montclair coop or one of the catholic options lacordaire or st cassians?",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/mhsaa-mi/gama39bcf17d2",
-"title": "Adrian Madison vs Clinton - Boys Junior Varsity Basketball 02/16/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/mhsaa-mi/gama39bcf17d2",
-"t": 1797487163,
-"author": "",
-"lists": [],
-"snippet": "Watch the Adrian Madison vs Clinton - Boys Junior Varsity Basketball 02/16/2027 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://www.athletic.net/TrackAndField/meet/528786/info",
-"title": "Madison vs Onsted MS 2024 - Meet Info - Track & Field Meet - Athletic.net",
-"sub": "",
-"where": "athletic.net",
-"url": "https://www.athletic.net/TrackAndField/meet/528786/info",
-"t": 1797482602,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Onsted MS 2024 track & field meet on May 14, 2024 at Adrian Madison MS/HS, Adrian, MI. Results, team scores, entries and meet info on ...",
-"why": ""
-},
-{
-"id": "t3_1ymmcnr",
-"title": "Home inspection required for buying a co-op?",
-"sub": "AskNYC_Coops",
-"where": "r/AskNYC_Coops",
-"url": "https://www.reddit.com/r/AskNYC_Coops/comments/1ymmcnr/home_inspection_required_for_buying_a_coop/",
-"t": 1797481691,
-"author": "",
-"lists": [],
-"snippet": "Tips for navigating co-op board applications. Clear search. Search Reddit ... Home inspection required for buying a co-op? We are looking into ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/mansfield-summit-high-school-arlington-tx/gamd01a01fc34?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"title": "M'field Summit vs Cleburne - Boys Varsity Soccer 02/19/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/mansfield-summit-high-school-arlington-tx/gamd01a01fc34?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"t": 1797480054,
-"author": "",
-"lists": [],
-"snippet": "Watch the M'field Summit vs Cleburne - Boys Varsity Soccer 02/19/2027 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/montclair-boys-ice-hockey-holds-off-thee-nutleycolumbiabloomfield-tri-op-for-first-win.html",
-"title": "Montclair boys ice hockey holds off thee Nutley/Columbia/Bloomfield tri-op for first win",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/montclair-boys-ice-hockey-holds-off-thee-nutleycolumbiabloomfield-tri-op-for-first-win.html",
-"t": 1797476571,
-"author": "",
-"lists": [],
-"snippet": "Ice Hockey: Montclair vs Glen Rock, Feb 4, 2026. Jaxon Parma (9) of Montclair collides with John Colonna (4) of Glen Rock during the boys hockey ...",
-"why": ""
-},
-{
-"id": "t3_1ymiwb1",
-"title": "WALL STREET PENTHOUSE STUDIO FOR LEASE! $3,450/mo. Unfurnished or Furnished ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymiwb1/wall_street_penthouse_studio_for_lease_3450mo/",
-"t": 1797475219,
-"author": "",
-"lists": [],
-"snippet": "3450/month \u00b7 Available February 1, 2027 or earlier Live on the top floor of one of Manhattan's most iconic buildings. Penthouse 08 is a bright\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymhb0j",
-"title": "Massive Union Square Sublet \u2014 Feb 2 to Mar 29. $2900/month",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymhb0j/massive_union_square_sublet_feb_2_to_mar_29/",
-"t": 1797475219,
-"author": "",
-"lists": [],
-"snippet": "Subletting 1 bedroom in a spacious Union Square apartment: February & March (2/2\u20133/29) \u2013 $2900 per month Looking for someone to take my room for ...",
-"why": ""
-},
-{
-"id": "t3_1ympck4",
-"title": "Did i make a mistake buying a house this expensive?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ympck4/did_i_make_a_mistake_buying_a_house_this_expensive/",
-"t": 1797475219,
-"author": "",
-"lists": [],
-"snippet": "Mortgage is 6700. 15 percent down and paying pmi but its under 100 a month. but I get 2550 from my tenant each month. Water is 200 a month and\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 123
+"checked_today": 128
 }
