@@ -1,5 +1,5 @@
 {
-"checked": 1797807339,
+"checked": 1797808242,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2025,7 +2025,7 @@
 },
 {
 "key": "afford",
-"count": 35
+"count": 34
 },
 {
 "key": "commute",
@@ -2053,23 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl5v0u",
-"t": 1797312588,
-"topics": []
-},
-{
-"id": "t3_1yl8918",
-"t": 1797318924,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yl5wur",
-"t": 1797318928,
-"topics": []
-},
 {
 "id": "t3_1yl45gn",
 "t": 1797318928,
@@ -6300,9 +6283,72 @@
 "topics": [
 "towns"
 ]
+},
+{
+"id": "t3_1ypqaas",
+"t": 1797808189,
+"topics": []
+},
+{
+"id": "t3_1ypr3j8",
+"t": 1797808191,
+"topics": []
+},
+{
+"id": "t3_1ypqrlq",
+"t": 1797808191,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypr29c",
+"title": "Title: Nelnet late payments destroying my credit. Is buying a house in 2027 still possible?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypr29c/title_nelnet_late_payments_destroying_my_credit/",
+"t": 1797808198,
+"author": "",
+"lists": [],
+"snippet": "My husband and I are hoping to purchase our first home by May/June 2027, but after reviewing my mortgage credit scores, I'm feeling extremely\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypr3j8",
+"title": "Lepore's Pricing",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ypr3j8/lepores_pricing/",
+"t": 1797808191,
+"author": "",
+"lists": [],
+"snippet": "How is the pricing at Lepores? Would love to support a local business if it's reasonable. Was looking to get an assorted platter of things as a gift.",
+"why": ""
+},
+{
+"id": "t3_1ypqrlq",
+"title": "Parking in Hoboken for 2 weeks over Christmas?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ypqrlq/parking_in_hoboken_for_2_weeks_over_christmas/",
+"t": 1797808191,
+"author": "",
+"lists": [],
+"snippet": "I'll be away Dec 23 \u2013 Jan 8 with no one to move my car, and both sides of my street get swept weekly. Has anyone used HPU's Vacation Spot in ...",
+"why": ""
+},
+{
+"id": "t3_1ypqaas",
+"title": "A simple slice just works sometimes",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypqaas/a_simple_slice_just_works_sometimes/",
+"t": 1797808189,
+"author": "",
+"lists": [],
+"snippet": "40 votes, 24 comments. One of the things I miss when traveling is being able to find places that offer pizza by the slice. They exist outside of\u2026",
+"why": ""
+},
 {
 "id": "t3_1ypkutj",
 "title": "My wife (already making 113,00/year) is thinking of switching professions into real state). I ...",
@@ -13454,56 +13500,8 @@
 "lists": [],
 "snippet": "Bought this house about two and a half years ago. All surrounding neighbors have fences, we do not. When we bought the house a survey was done ...",
 "why": ""
-},
-{
-"id": "t3_1yn9xqp",
-"title": "Better to buy our first home together or under just one spouse's name?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yn9xqp/better_to_buy_our_first_home_together_or_under/",
-"t": 1797537229,
-"author": "",
-"lists": [],
-"snippet": "Ex: The CalHFA programs account for your spouse owning property when you try to use their programs. They closed the loophole you are referring to a ...",
-"why": ""
-},
-{
-"id": "t3_1ymonre",
-"title": "Marlboro homeowners: I compared recent home sales to their assessments, and the same ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymonre/marlboro_homeowners_i_compared_recent_home_sales/",
-"t": 1797537220,
-"author": "",
-"lists": [],
-"snippet": "Marlboro's appeal deadline is January 15, 2027, and Marlboro is one of the Monmouth County towns that does not reassess every year.",
-"why": ""
-},
-{
-"id": "t3_1ymv2rt",
-"title": "The Jersey Shore in the off season, recreated in Unreal Engine 5 (Asbury Park, short horror film)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymv2rt/the_jersey_shore_in_the_off_season_recreated_in/",
-"t": 1797537220,
-"author": "",
-"lists": [],
-"snippet": "I've been rebuilding Asbury Park in Unreal Engine 5 for the last few years as an ongoing side project. I wanted to share my latest film from the\u2026",
-"why": ""
-},
-{
-"id": "t3_1yn1wdd",
-"title": "Watching Parkway tolls go up before your eyes",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn1wdd/watching_parkway_tolls_go_up_before_your_eyes/",
-"t": 1797537220,
-"author": "",
-"lists": [],
-"snippet": "This video cannot be played. ... A toll booth worker in a yellow vest is seen interacting with a driver, with a sign in the foreground reminding drivers ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 103
+"checked_today": 104
 }
