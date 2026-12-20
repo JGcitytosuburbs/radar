@@ -1,5 +1,5 @@
 {
-"checked": 1797797410,
+"checked": 1797797534,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2067,11 +2067,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl62m3",
-"t": 1797308539,
-"topics": []
-},
 {
 "id": "t3_1yl5mi0",
 "t": 1797308539,
@@ -6312,9 +6307,26 @@
 "id": "t3_1ypf07f",
 "t": 1797796464,
 "topics": []
+},
+{
+"id": "t3_1ypnoov",
+"t": 1797797485,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypnoov",
+"title": "Dungeons & Dragons",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ypnoov/dungeons_dragons/",
+"t": 1797797485,
+"author": "",
+"lists": [],
+"snippet": "Wondering if there are any high schoolers in the Hamilton Park/Downtown JC area who would be interested in getting together for a Dungeons ...",
+"why": ""
+},
 {
 "id": "t3_1ypliaz",
 "title": "Does anyone know if it's difficult getting a job with NYC philharmonics?",
@@ -13502,20 +13514,8 @@
 "lists": [],
 "snippet": "Hi : ) Please read before responding. I have a very large, unfurnished room available for rent starting Jan 1st (can wait until the 15th as well ...",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/4a3e04a30f/basketball/video/live-and-upcoming",
-"title": "Basketball Live and Upcoming Games - Brown County High School - Nashville, IN",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/4a3e04a30f/basketball/video/live-and-upcoming",
-"t": 1797528048,
-"author": "",
-"lists": [],
-"snippet": "Morristown vs. Brown County. Dec 30, 2026 | 2:30 PM PST. Nashville, IN \u00b7 Varsity Girls Basketball. Morristown High School logo Brown County High ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 114
+"checked_today": 115
 }
