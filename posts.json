@@ -1,8 +1,22 @@
 {
-"checked": 1797766530,
+"checked": 1797768452,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yp8z7i",
+"title": "ISO apartment, flexible move in date!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yp8z7i/iso_apartment_flexible_move_in_date/",
+"t": 1797768411,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi everyone! I am relocating to NYC and looking for a long term stay / lease takeover. \u2022 Budget: up to $4000/month \u2022 Neighborhoods: Chelsea, West\u2026",
+"why": ""
+},
 {
 "id": "t3_1yp6ual",
 "title": "subleasing for one month, testing the waters - any advice?",
@@ -2038,7 +2052,7 @@
 },
 {
 "key": "afford",
-"count": 33
+"count": 34
 },
 {
 "key": "commute",
@@ -2053,12 +2067,12 @@
 "count": 6
 },
 {
-"key": "towns",
+"key": "taxes",
 "count": 4
 },
 {
-"key": "taxes",
-"count": 4
+"key": "towns",
+"count": 3
 },
 {
 "key": "selling",
@@ -2066,33 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl0tm1",
-"t": 1797294239,
-"topics": []
-},
-{
-"id": "t3_1yl1oem",
-"t": 1797294239,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1yl2aor",
-"t": 1797294246,
-"topics": []
-},
-{
-"id": "t3_1yl0d0c",
-"t": 1797294246,
-"topics": []
-},
-{
-"id": "t3_1yl0goz",
-"t": 1797294246,
-"topics": []
-},
 {
 "id": "https://www.maxpreps.com/nj/baseball/game/chatham-vs-morris-hills-rockaway/5-10-2027/?c=c838a80a-c42c-4fa8-9556-9f185b586286",
 "t": 1797235039,
@@ -6311,9 +6298,84 @@
 "topics": [
 "family"
 ]
+},
+{
+"id": "t3_1yp7to3",
+"t": 1797768411,
+"topics": []
+},
+{
+"id": "t3_1yp8z7i",
+"t": 1797768411,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yp75z3",
+"t": 1797768411,
+"topics": []
+},
+{
+"id": "t3_1yp59qq",
+"t": 1797768411,
+"topics": []
+},
+{
+"id": "t3_1ypbozt",
+"t": 1797768411,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yp7to3",
+"title": "Lease Takeover | Yorkville 1BR/1BA - $3250 | Feb 1 (flexible) - May 31 (Renewal Possible)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yp7to3/lease_takeover_yorkville_1br1ba_3250_feb_1/",
+"t": 1797768411,
+"author": "",
+"lists": [],
+"snippet": "Rent: $3250/month Dates: Feb 1 (flexible) \u2013 May 31, with option to renew annually No broker fee: apply directly with management, 40x rent\u2026",
+"why": ""
+},
+{
+"id": "t3_1yp75z3",
+"title": "Lease Takeover | East Village 1BR/1BA | Jan 17(flexible)\u2013May 17 (Renewal Possible)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yp75z3/lease_takeover_east_village_1br1ba_jan/",
+"t": 1797768411,
+"author": "",
+"lists": [],
+"snippet": "Relocating out of NYC and looking for someone to take over my 1BR/1BA lease on Avenue A in the heart of the East Village! Rent: $3795/month Dates\u2026",
+"why": ""
+},
+{
+"id": "t3_1yp59qq",
+"title": "HUGE furnished master bedroom in LIC - $1.9K- next to Court Sq Station - SHOWING 12/20 @ 2pm",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yp59qq/huge_furnished_master_bedroom_in_lic_19k_next_to/",
+"t": 1797768411,
+"author": "",
+"lists": [],
+"snippet": "The person who put down a deposit for the room fell through so this super desirable room has become available again but not for long!",
+"why": ""
+},
+{
+"id": "t3_1ypbozt",
+"title": "Who actually sets the bar for doormen? Downtown vs UES is night and day",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypbozt/who_actually_sets_the_bar_for_doormen_downtown_vs/",
+"t": 1797768411,
+"author": "",
+"lists": [],
+"snippet": "Been in several doorman buildings in downtown Manhattan now and it's the same story in each one. Everyone's union, seniority is everything, and\u2026",
+"why": ""
+},
 {
 "id": "t3_1yp78p4",
 "title": "Possibly looking for a roommate to share a 2bed room. Naturist friendly would be great but optional",
@@ -13465,56 +13527,8 @@
 "lists": [],
 "snippet": "Offer to closing: In NY, attorneys handle the contract, and you'll also have inspection and mortgage approval. Co-ops add a board package and ...",
 "why": ""
-},
-{
-"id": "t3_1ymy43t",
-"title": "Live in south tx, had builder install full lawn irrigation system front, sides, back . Things have ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymy43t/live_in_south_tx_had_builder_install_full_lawn/",
-"t": 1797510961,
-"author": "",
-"lists": [],
-"snippet": "Live in south tx, had builder install full lawn irrigation system front, sides, back . Things have been working so far! 3 yrs in and haven't done ...",
-"why": ""
-},
-{
-"id": "t3_1ymjql3",
-"title": "Rosie's opening",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymjql3/rosies_opening/",
-"t": 1797510956,
-"author": "",
-"lists": [],
-"snippet": "Anyone heard any update about the Rosie's opening, taking over the old Frankie's spot? Instagram still says opening summer/fall 2026\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymybaw",
-"title": "Looking for a bi-weekly cleaning service",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymybaw/looking_for_a_biweekly_cleaning_service/",
-"t": 1797510956,
-"author": "",
-"lists": [],
-"snippet": "Hi, I am looking for a cleaning service twice a week which would cover just the regular maintenance cleaning and be no longer than an hour. Any\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymxddk",
-"title": "Good day care options for my 16 month old toddler in JC",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymxddk/good_day_care_options_for_my_16_month_old_toddler/",
-"t": 1797510956,
-"author": "",
-"lists": [],
-"snippet": "I am looking for great day care options for my 16 month old toddler. He has been home since birth with a full time nanny.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 124
+"checked_today": 129
 }
