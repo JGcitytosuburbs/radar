@@ -1,5 +1,5 @@
 {
-"checked": 1797804630,
+"checked": 1797805533,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2029,7 +2029,7 @@
 },
 {
 "key": "commute",
-"count": 27
+"count": 28
 },
 {
 "key": "family",
@@ -2053,28 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl6d2z",
-"t": 1797312558,
-"topics": []
-},
-{
-"id": "t3_1ykxjw3",
-"t": 1797312588,
-"topics": []
-},
-{
-"id": "t3_1yl4qnd",
-"t": 1797312588,
-"topics": []
-},
-{
-"id": "t3_1yl41g9",
-"t": 1797312588,
-"topics": [
-"towns"
-]
-},
 {
 "id": "t3_1yl5v0u",
 "t": 1797312588,
@@ -6298,9 +6276,81 @@
 "id": "t3_1ypo2qw",
 "t": 1797804578,
 "topics": []
+},
+{
+"id": "t3_1yppzc7",
+"t": 1797805493,
+"topics": []
+},
+{
+"id": "t3_1ypq6vf",
+"t": 1797805493,
+"topics": []
+},
+{
+"id": "t3_1yppznj",
+"t": 1797805493,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ypot2b",
+"t": 1797805493,
+"topics": [
+"towns"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yppzc7",
+"title": "How do I provide proof of past rental payments when I've been in an informal rent arrangement?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yppzc7/how_do_i_provide_proof_of_past_rental_payments/",
+"t": 1797805493,
+"author": "",
+"lists": [],
+"snippet": "I've been in nyc for three years now but the place I'm living in is an informal month-to month arrangement where I pay the landlord directly ...",
+"why": ""
+},
+{
+"id": "t3_1ypq6vf",
+"title": "Cozy Brooklyn apartment for January",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypq6vf/cozy_brooklyn_apartment_for_january/",
+"t": 1797805493,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have NYC in their vision board for 2027? I have the perfect 1 bedroom apartment available in Brooklyn. It's close to the trains A ...",
+"why": ""
+},
+{
+"id": "t3_1yppznj",
+"title": "ISO room in east NYC, Bronx, or Queens to move asap",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yppznj/iso_room_in_east_nyc_bronx_or_queens_to_move_asap/",
+"t": 1797805493,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone, I am a 25 year old working (female) professional looking to move asap, from January 2027, anywhere in the east NYC (midtown or up), ...",
+"why": ""
+},
+{
+"id": "t3_1ypot2b",
+"title": "Brooklyn Sublet | December 28 \u2013 January 17 (Private room in a 2bed/1bath)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypot2b/brooklyn_sublet_december_28_january_17_private/",
+"t": 1797805493,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm subletting my place in Brooklyn while I'm away. Location: Brooklyn, NYC (which neighborhood?) Price: $2500 Dates: December 28\u2026",
+"why": ""
+},
 {
 "id": "t3_1ypopav",
 "title": "We did it! Texas 285k 5.25%!!",
@@ -6974,6 +7024,18 @@
 "why": ""
 },
 {
+"id": "https://www.netsn.live/forums/b46aea1f-b773-4568-8724-249e85eaf914/6867",
+"title": "San Antonio Madison vs San Antonio Lee - NETSN",
+"sub": "",
+"where": "netsn.live",
+"url": "https://www.netsn.live/forums/b46aea1f-b773-4568-8724-249e85eaf914/6867",
+"t": 1797773698,
+"author": "",
+"lists": [],
+"snippet": "THE NETSN COMMUNITY. San Antonio Madison vs San Antonio Lee. Be part of the conversation. Sign in to post, reply, like, or report a post.",
+"why": ""
+},
+{
 "id": "https://www.sports-reference.com/cbb/boxscores/2026-12-19-01-southern-mississippi.html",
 "title": "James Madison vs. Southern Mississippi Box Score (Men), December 19, 2026",
 "sub": "",
@@ -7271,6 +7333,18 @@
 "author": "",
 "lists": [],
 "snippet": "This is a bit of a shout into the void but I was wondering if anyone else grew up/lived in Jersey in the 2010s and remembers this band?",
+"why": ""
+},
+{
+"id": "https://247sports.com/embed/video/JTdCJTIyc2l0ZUtleSUyMiUzQTE0MDklMkMlMjJpZCUyMiUzQSUyMjU1YWU2YzNiLWJmOTUtNGIxZS1iMGUxLWRlNzg3ZGYxYzUzZiUyMiUyQyUyMnVybCUyMiUzQSUyMiUyMiUyQyUyMnZpZGVvcyUyMiUzQSU1QiU1RCUyQyUyMmFwJTIyJTNBdHJ1ZSUyQyUyMndzJTIyJTNBdHJ1ZSUyQyUyMmZ2JTIyJTNBMCUyQyUyMm5hbWUlMjIlM0ElMjJGZW53YXklMjBCb3dsJTIwUGlja3MlM0ElMjBKYW1lcyUyME1hZGlzb24lMjB2cy4lMjBQaXR0JTIyJTJDJTIyaW1hZ2UlMjIlM0ElMjIlMjIlMkMlMjJjbGFzc05hbWUlMjIlM0ElMjJ2aWRlby1wYWdlLXZpZGVvJTIyJTJDJTIybWQlMjIlM0ExJTJDJTIyaXNGYXN0VmlkZW8lMjIlM0FmYWxzZSUyQyUyMmlzQXBwJTIyJTNBZmFsc2UlN0Q=/",
+"title": "Fenway Bowl Picks: James Madison vs. Pitt - 247Sports",
+"sub": "",
+"where": "247sports.com",
+"url": "https://247sports.com/embed/video/JTdCJTIyc2l0ZUtleSUyMiUzQTE0MDklMkMlMjJpZCUyMiUzQSUyMjU1YWU2YzNiLWJmOTUtNGIxZS1iMGUxLWRlNzg3ZGYxYzUzZiUyMiUyQyUyMnVybCUyMiUzQSUyMiUyMiUyQyUyMnZpZGVvcyUyMiUzQSU1QiU1RCUyQyUyMmFwJTIyJTNBdHJ1ZSUyQyUyMndzJTIyJTNBdHJ1ZSUyQyUyMmZ2JTIyJTNBMCUyQyUyMm5hbWUlMjIlM0ElMjJGZW53YXklMjBCb3dsJTIwUGlja3MlM0ElMjBKYW1lcyUyME1hZGlzb24lMjB2cy4lMjBQaXR0JTIyJTJDJTIyaW1hZ2UlMjIlM0ElMjIlMjIlMkMlMjJjbGFzc05hbWUlMjIlM0ElMjJ2aWRlby1wYWdlLXZpZGVvJTIyJTJDJTIybWQlMjIlM0ExJTJDJTIyaXNGYXN0VmlkZW8lMjIlM0FmYWxzZSUyQyUyMmlzQXBwJTIyJTNBZmFsc2UlN0Q=/",
+"t": 1797751320,
+"author": "",
+"lists": [],
+"snippet": "",
 "why": ""
 },
 {
@@ -11166,11 +11240,11 @@
 "title": "126 Bus Driver Abuse - Hoboken",
 "sub": "Hoboken",
 "where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yo2750/126_bus_driver_abuse/",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yo2750/126_bus_driver_abuse/video/",
 "t": 1797619109,
 "author": "",
 "lists": [],
-"snippet": "Are there any laws of protection for someone to stand up for a bus driver? The 11:40AM 126 Washington bus today some loudmouth kid dressed up like ...",
+"snippet": "49 votes, 20 comments. Are there any laws of protection for someone to stand up for a bus driver? The 11:40AM 126 Washington bus today some ...",
 "why": ""
 },
 {
@@ -13428,80 +13502,8 @@
 "lists": [],
 "snippet": "Box score and stats for Chatham vs. Muskingum, women's college lacrosse, Feb 17, 2027.",
 "why": ""
-},
-{
-"id": "https://www.edgeperformancesports.com/blog/ski-doo-summit-vs-freeride/",
-"title": "Ski-Doo Summit vs. Freeride: 2027 Mountain Sled Comparison - Edge Performance Sports",
-"sub": "",
-"where": "edgeperformancesports.com",
-"url": "https://www.edgeperformancesports.com/blog/ski-doo-summit-vs-freeride/",
-"t": 1797536070,
-"author": "",
-"lists": [],
-"snippet": "2027 Ski-Doo Summit vs. Freeride at a Glance. Specification, Summit Adrenaline, Summit X, Summit Expert, Freeride. Engine Options, 600RR / 850 ...",
-"why": ""
-},
-{
-"id": "t3_1yn70lk",
-"title": "private 1BR in a 3BR/2BA on Roosevelt Island, Jan to end of May, $1850/mo",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yn70lk/sublease_female_roommate_wanted_private_1br_in_a/",
-"t": 1797535995,
-"author": "",
-"lists": [],
-"snippet": "Hi all! I'm looking for a female subleaser to take over my room from January through the end of May. The room and apartment \u2022 \u2060Private bedroom in ...",
-"why": ""
-},
-{
-"id": "t3_1yn9ttk",
-"title": "My spouse and I make 70x rent for our gross income and have ~800 credit scores ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yn9ttk/my_spouse_and_i_make_70x_rent_for_our_gross/",
-"t": 1797535995,
-"author": "",
-"lists": [],
-"snippet": "We're only a bit below because we both dump 25% of our paychecks into our Roth 401(k)s and an ESPP. We also have very stable careers, a decent\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykur4h",
-"title": "Should I let my roommate sublet during Christmas?!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykur4h/should_i_let_my_roommate_sublet_during_christmas/video/",
-"t": 1797535995,
-"author": "",
-"lists": [],
-"snippet": "38 votes, 73 comments. I'm relatively new to NYC and not sure what the norms are around this. My roommate is going to her parents for two weeks ...",
-"why": ""
-},
-{
-"id": "t3_1yn5beq",
-"title": "Right before my eyes",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yn5beq/right_before_my_eyes/",
-"t": 1797535082,
-"author": "",
-"lists": [],
-"snippet": "Just saw this driver open his door and dump his old Starbucks cup on the ground. He is double parked in front of the uptown Starbucks with no ...",
-"why": ""
-},
-{
-"id": "t3_1yn8i5h",
-"title": "HVAC plumbing and heating service - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yn8i5h/hvac_plumbing_and_heating_service/",
-"t": 1797535082,
-"author": "",
-"lists": [],
-"snippet": "HVAC, Heating & Plumbing Maintenance \u2013 Jersey City, Bayonne & Hoboken. Experienced maintenance mechanic. Emergency NO-HEAT & BOILER calls welcome!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 105
+"checked_today": 107
 }
