@@ -1,5 +1,5 @@
 {
-"checked": 1797747602,
+"checked": 1797749459,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2080,11 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykux2b",
-"t": 1797290661,
-"topics": []
-},
 {
 "id": "t3_1ykx3te",
 "t": 1797290663,
@@ -6327,9 +6322,26 @@
 "id": "t3_1yp4zel",
 "t": 1797746651,
 "topics": []
+},
+{
+"id": "t3_1yp61xj",
+"t": 1797749413,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yp61xj",
+"title": "Newport path station keys lost",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yp61xj/newport_path_station_keys_lost/",
+"t": 1797749413,
+"author": "",
+"lists": [],
+"snippet": "Please pick up someone left their keys near the turnstile. Feel bad. Upvote 3. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
+"why": ""
+},
 {
 "id": "t3_1yp6v0q",
 "title": "Garage door frame",
@@ -13517,20 +13529,8 @@
 "lists": [],
 "snippet": "If you google an actual question \u201cwhat city does gta refer to\u201d it gives you the answer immediately. It's Toronto. youliveinmydream.",
 "why": ""
-},
-{
-"id": "t3_1ymrqd0",
-"title": "Just got my first condo! Tridel building in Toronto, 360k @ 4.2%. 535 sq feet. Good deal?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymrqd0/just_got_my_first_condo_tridel_building_in/",
-"t": 1797489400,
-"author": "",
-"lists": [],
-"snippet": "10 votes, 10 comments. Bought my first property in Toronto. 535 square feet, no parking or locker. 360k, 535 square feet. Was it a good deal?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 136
+"checked_today": 137
 }
