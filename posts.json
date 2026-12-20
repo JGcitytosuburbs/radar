@@ -1,5 +1,5 @@
 {
-"checked": 1797784782,
+"checked": 1797785680,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2080,21 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl2a5l",
-"t": 1797301332,
-"topics": []
-},
-{
-"id": "t3_1yl1jwy",
-"t": 1797301343,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/in/basketball/game/morristown-vs-oldenburg-academy/freshman/12-14-2026/?c=194fe3be-ed0f-4c98-b9f4-19c0da1eb76b",
-"t": 1797290216,
-"topics": []
-},
 {
 "id": "https://www.youtube.com/watch?v=BTi1k0a0bIQ",
 "t": 1797262987,
@@ -6323,9 +6308,60 @@
 "id": "t3_1ypeuj9",
 "t": 1797784730,
 "topics": []
+},
+{
+"id": "t3_1yphxeu",
+"t": 1797785634,
+"topics": []
+},
+{
+"id": "t3_1yphlq3",
+"t": 1797785634,
+"topics": []
+},
+{
+"id": "t3_1yph76q",
+"t": 1797785634,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yphxeu",
+"title": "do yall put nails and screws to hang things in your apartment?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yphxeu/do_yall_put_nails_and_screws_to_hang_things_in/",
+"t": 1797785634,
+"author": "",
+"lists": [],
+"snippet": "i just want to hang cute art and paintings to make my place feel like a home. but not sure if anyone else has done so.",
+"why": ""
+},
+{
+"id": "t3_1yphlq3",
+"title": "Rock climbing at GV",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yphlq3/rock_climbing_at_gv/",
+"t": 1797785634,
+"author": "",
+"lists": [],
+"snippet": "Hey guys! I am trying to get back into rock climbing and wanted to see if there's any beginner level folks who do top rope here to get together ...",
+"why": ""
+},
+{
+"id": "t3_1yph76q",
+"title": "Dungeons & Dragons",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yph76q/dungeons_dragons/",
+"t": 1797785634,
+"author": "",
+"lists": [],
+"snippet": "Wondering if there are any high schoolers in the Hamilton Park/Downtown JC area who would be interested in getting together for a Dungeons ...",
+"why": ""
+},
 {
 "id": "t3_1ypan4e",
 "title": "Fox call?",
@@ -13489,44 +13525,8 @@
 "lists": [],
 "snippet": "38 votes, 33 comments. I have been the biggest defender of Bread & Salt. They are great cooks, and the food is routinely unbelievable.",
 "why": ""
-},
-{
-"id": "t3_1yn3mqq",
-"title": "Train options from Montclair",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yn3mqq/train_options_from_montclair/",
-"t": 1797523161,
-"author": "",
-"lists": [],
-"snippet": "Looking to take the train from Montclair to Hoboken and was wondering which station, Bay Street or Walnut Street has the best parking options ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/1377b3f3d6/video/live-and-upcoming",
-"title": "Urbana High School Live and Upcoming Games - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/1377b3f3d6/video/live-and-upcoming",
-"t": 1797522086,
-"author": "",
-"lists": [],
-"snippet": "... Madison vs. Urbana. Jan 12, 2027 | 1:45 PM PST. Urbana, OH \u00b7 Junior Varsity Boys Basketball. Trotwood-Madison logo Urbana High School logo. JAN 12. T ...",
-"why": ""
-},
-{
-"id": "https://www.disneyplus.com/en-om/browse/entity-216578d5-af4a-4c14-bc79-3a082e05193d",
-"title": "Watch James Madison vs. George Mason | Disney+",
-"sub": "",
-"where": "disneyplus.com",
-"url": "https://www.disneyplus.com/en-om/browse/entity-216578d5-af4a-4c14-bc79-3a082e05193d",
-"t": 1797521171,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. George Mason. DETAILS. Catch college basketball's top regional rivalries and conference matchups. Duration: ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 115
+"checked_today": 118
 }
