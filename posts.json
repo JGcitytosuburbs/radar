@@ -1,5 +1,5 @@
 {
-"checked": 1797749459,
+"checked": 1797752086,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1956,20 +1956,6 @@
 ],
 "snippet": "Before paying an application fee or signing anything, look up the building address on the NYC HPD portal or openigloo to check open heat ...",
 "why": ""
-},
-{
-"id": "t3_1ye0234",
-"title": "Looking for 4 bedroom apartment starting January",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ye0234/looking_for_4_bedroom_apartment_starting_january/",
-"t": 1796540315,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hey all! Me and my friends are searching for a four bed apartment to rent starting January. Ideal neighborhoods are: williamsburg, ...",
-"why": ""
 }
 ],
 "moves": [
@@ -2080,21 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykx3te",
-"t": 1797290663,
-"topics": []
-},
-{
-"id": "t3_1ykzwvw",
-"t": 1797290668,
-"topics": []
-},
-{
-"id": "t3_1yku3f6",
-"t": 1797290668,
-"topics": []
-},
 {
 "id": "t3_1ykxzoz",
 "t": 1797290668,
@@ -6327,9 +6298,60 @@
 "id": "t3_1yp61xj",
 "t": 1797749413,
 "topics": []
+},
+{
+"id": "t3_1yp7an4",
+"t": 1797752037,
+"topics": []
+},
+{
+"id": "t3_1yp718q",
+"t": 1797752037,
+"topics": []
+},
+{
+"id": "t3_1yp5thv",
+"t": 1797752047,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yp5thv",
+"title": "New neighbors just got a puppy who cries nonstop",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yp5thv/new_neighbors_just_got_a_puppy_who_cries_nonstop/",
+"t": 1797752047,
+"author": "",
+"lists": [],
+"snippet": "89 votes, 34 comments. Title. Normally I don't care cause it's just a puppy but today they left at 9am and didn't return until 11pm and the puppy\u2026",
+"why": ""
+},
+{
+"id": "t3_1yp7an4",
+"title": "Community (free) land/property?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yp7an4/community_free_landproperty/",
+"t": 1797752037,
+"author": "",
+"lists": [],
+"snippet": "Is there anywhere In New jersey where there's a community free to the people to park campers or rvs within reason to live- even if it's helping on ...",
+"why": ""
+},
+{
+"id": "t3_1yp718q",
+"title": "Does anyone remember the band The Amaury from Basking Ridge?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yp718q/does_anyone_remember_the_band_the_amaury_from/",
+"t": 1797752037,
+"author": "",
+"lists": [],
+"snippet": "This is a bit of a shout into the void but I was wondering if anyone else grew up/lived in Jersey in the 2010s and remembers this band?",
+"why": ""
+},
 {
 "id": "t3_1yp61xj",
 "title": "Newport path station keys lost",
@@ -13493,44 +13515,8 @@
 "lists": [],
 "snippet": "Hi everyone! I'm looking for a 1-bedroom in Astoria, Sunnyside, Maspeth, Rego Park, or Richmond Hill. Budget is $2000 max, ...",
 "why": ""
-},
-{
-"id": "t3_1ymr4eh",
-"title": "$2500 Furnished Master Bedroom in Murray Hill",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymr4eh/2500_furnished_master_bedroom_in_murray_hill/",
-"t": 1797489402,
-"author": "",
-"lists": [],
-"snippet": "Moving and looking for a guy (ideally 22\u201328) to take over my room in a flex 2BR in Murray Hill, just a few blocks from Grand Central (< 5 mins) ...",
-"why": ""
-},
-{
-"id": "t3_1ymulrk",
-"title": "Misled on Pets Policy",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymulrk/misled_on_pets_policy/",
-"t": 1797489400,
-"author": "",
-"lists": [],
-"snippet": "On the condo listing I put an offer on it says \u201cPets Allowed\u201d but now during attorney review I find out they only allow ESA pets.",
-"why": ""
-},
-{
-"id": "t3_1ymv400",
-"title": "We did it! GTA, 755k, 4.1%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymv400/we_did_it_gta_755k_41/",
-"t": 1797489400,
-"author": "",
-"lists": [],
-"snippet": "If you google an actual question \u201cwhat city does gta refer to\u201d it gives you the answer immediately. It's Toronto. youliveinmydream.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 139
 }
