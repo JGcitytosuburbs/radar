@@ -1,5 +1,5 @@
 {
-"checked": 1797724925,
+"checked": 1797725819,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2066,21 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykq1ov",
-"t": 1797275679,
-"topics": []
-},
-{
-"id": "t3_1ykv73t",
-"t": 1797276577,
-"topics": []
-},
-{
-"id": "t3_1ykrfe7",
-"t": 1797276581,
-"topics": []
-},
 {
 "id": "t3_1ykt7bt",
 "t": 1797276581,
@@ -6315,9 +6300,60 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/caldwell-boys-basketball-shakes-off-cold-start-downs-montclair.html",
 "t": 1797721685,
 "topics": []
+},
+{
+"id": "t3_1yotyj7",
+"t": 1797725769,
+"topics": []
+},
+{
+"id": "t3_1yp08y8",
+"t": 1797725771,
+"topics": []
+},
+{
+"id": "t3_1yp00pe",
+"t": 1797725771,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yp08y8",
+"title": "I guess light-rail trains are celebrating holidays - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yp08y8/i_guess_lightrail_trains_are_celebrating_holidays/",
+"t": 1797725771,
+"author": "",
+"lists": [],
+"snippet": "I guess light-rail trains are celebrating holidays. Transit. r/Hoboken - A train station display shows a train is delayed by approximately 99.",
+"why": ""
+},
+{
+"id": "t3_1yp00pe",
+"title": "Book clubs in hoboken?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yp00pe/book_clubs_in_hoboken/",
+"t": 1797725771,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm 26F and have been living in Hoboken with my fiance for about two years. I haven't had much luck making local friends, ...",
+"why": ""
+},
+{
+"id": "t3_1yotyj7",
+"title": "Large Room for Rent in Weehawken Township with walk in closet.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yotyj7/large_room_for_rent_in_weehawken_township_with/",
+"t": 1797725769,
+"author": "",
+"lists": [],
+"snippet": "Only way that room is 1600 is if the closet door can suck my balls while I get dressed.",
+"why": ""
+},
 {
 "id": "t3_1yp0e2p",
 "title": "Realtor advice",
@@ -13481,44 +13517,8 @@
 "lists": [],
 "snippet": "Ice Hockey: Montclair vs Glen Rock, Feb 4, 2026. Milo Smith (30) of Glen Rock makes a save against Montclair during the boys hockey game at the ...",
 "why": ""
-},
-{
-"id": "t3_1ymmci7",
-"title": "Home inspection required for buying a co-op?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymmci7/home_inspection_required_for_buying_a_coop/",
-"t": 1797464070,
-"author": "",
-"lists": [],
-"snippet": "Buying a co-op in NYC is a little different from purchasing other ... Advice Dealing with Co-Op Board. 36. 34. Renting From a Co-Op: Am I Cooked ...",
-"why": ""
-},
-{
-"id": "t3_1ymjadj",
-"title": "NYC Room Sublet March 1st",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ymjadj/nyc_room_sublet_march_1st/",
-"t": 1797464070,
-"author": "",
-"lists": [],
-"snippet": "I currently live in Woodlawn, Yonkers but for the last 6 months of my visa I want to experience living in NYC. I move out of Woodlawn on March ...",
-"why": ""
-},
-{
-"id": "t3_1ymluk1",
-"title": "In need of a great elbow surgeon",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymluk1/in_need_of_a_great_elbow_surgeon/",
-"t": 1797463155,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone - after a car accident I developed a large ganglion cyst in my elbow that has been the absolute bane of my existence. The issue is it\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 127
+"checked_today": 130
 }
