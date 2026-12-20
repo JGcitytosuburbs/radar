@@ -1,5 +1,5 @@
 {
-"checked": 1797791998,
+"checked": 1797792898,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2043,7 +2043,7 @@
 },
 {
 "key": "commute",
-"count": 27
+"count": 28
 },
 {
 "key": "family",
@@ -2067,26 +2067,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl2zse",
-"t": 1797307176,
-"topics": []
-},
-{
-"id": "t3_1yl388q",
-"t": 1797307176,
-"topics": []
-},
-{
-"id": "t3_1yl5w7l",
-"t": 1797307176,
-"topics": []
-},
-{
-"id": "t3_1yl5qur",
-"t": 1797307176,
-"topics": []
-},
 {
 "id": "t3_1yl4bte",
 "t": 1797307176,
@@ -6308,9 +6288,79 @@
 "id": "t3_1ypkoew",
 "t": 1797791053,
 "topics": []
+},
+{
+"id": "t3_1ypka58",
+"t": 1797792847,
+"topics": []
+},
+{
+"id": "t3_1ypk1sj",
+"t": 1797792847,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ypk77t",
+"t": 1797792851,
+"topics": []
+},
+{
+"id": "t3_1ypk51l",
+"t": 1797792851,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypk77t",
+"title": "I priced the same 15 groceries at 10 Jersey City-area chains. ShopRite came in 5th, behind ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypk77t/i_priced_the_same_15_groceries_at_10_jersey/",
+"t": 1797792851,
+"author": "",
+"lists": [],
+"snippet": "72 votes, 26 comments. I've been building a grocery price tracker and ran it on Jersey City and Hoboken this week. How it works: Prices come from\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypk51l",
+"title": "Board Games",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypk51l/board_games/",
+"t": 1797792851,
+"author": "",
+"lists": [],
+"snippet": "I'd pick a specific day and start time so folks can actually commit, and aim for a mid-afternoon lull if you do Whole Foods since the food court ...",
+"why": ""
+},
+{
+"id": "t3_1ypka58",
+"title": "Anyone know of a reputable construction company that finishes basements. Complete with ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypka58/anyone_know_of_a_reputable_construction_company/",
+"t": 1797792847,
+"author": "",
+"lists": [],
+"snippet": "Also looking to gut a full bathroom and build out a laundry room. Any recommendation? I'm located in middlesex county.",
+"why": ""
+},
+{
+"id": "t3_1ypk1sj",
+"title": "r/newjersey on Reddit: After 2 grueling months of tackling NJ Transit's bus predictions and ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypk1sj/after_2_grueling_months_of_tackling_nj_transits/",
+"t": 1797792847,
+"author": "",
+"lists": [],
+"snippet": "I'm a stats-nerd, love digging into NJ Transit data and I build a tracker for it in my spare time, called NJT Tracker. For the past two months ...",
+"why": ""
+},
 {
 "id": "t3_1ypjt5q",
 "title": "looking for a long term sublet or lease takeover:)",
@@ -13462,56 +13512,8 @@
 "lists": [],
 "snippet": "My husband got a new job in the city and we planned to relocate for his work. I've always loved coming here but haven't been back since 2023.",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/maplewood-baptist-academy-kinross-mi/gama2b9d79351",
-"title": "Maplewood vs Beaver Island - Boys And Girls Varsity Basketball 02/06/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/maplewood-baptist-academy-kinross-mi/gama2b9d79351",
-"t": 1797524205,
-"author": "",
-"lists": [],
-"snippet": "Watch the Maplewood vs Beaver Island - Boys And Girls Varsity Basketball 02/06/2027 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "t3_1yn5d64",
-"title": "4.5 month old sisters ready for adoption",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn5d64/45_month_old_sisters_ready_for_adoption/",
-"t": 1797524066,
-"author": "",
-"lists": [],
-"snippet": "Sisters Cashew and Chia need a forever home!! I've fostered them for a month and I'd like to see them settle in to a new home before the end of ...",
-"why": ""
-},
-{
-"id": "t3_1yn4ce4",
-"title": "NJ mcdirect now requires an account to search for [lost] ticket?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn4ce4/nj_mcdirect_now_requires_an_account_to_search_for/",
-"t": 1797524066,
-"author": "",
-"lists": [],
-"snippet": "Sometimes our drivers receive parking tickets .. and lose them. Previously, I was able to search for tickets using the name or license plate ...",
-"why": ""
-},
-{
-"id": "t3_1yn4g8p",
-"title": "How much of a pay premium is being remote worth vs Working on site in NYC?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn4g8p/how_much_of_a_pay_premium_is_being_remote_worth/",
-"t": 1797524066,
-"author": "",
-"lists": [],
-"snippet": "I've been thinking of my career (CPG Sales) and have the opportunity for a job in NYC on site 3 days a week. It is a big pay bump but I'm ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 114
+"checked_today": 116
 }
