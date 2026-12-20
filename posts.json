@@ -1,5 +1,5 @@
 {
-"checked": 1797803734,
+"checked": 1797804630,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2053,11 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl60w3",
-"t": 1797312558,
-"topics": []
-},
 {
 "id": "t3_1yl6d2z",
 "t": 1797312558,
@@ -6298,9 +6293,38 @@
 "id": "t3_1ypoa95",
 "t": 1797803689,
 "topics": []
+},
+{
+"id": "t3_1ypo2qw",
+"t": 1797804578,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypopav",
+"title": "We did it! Texas 285k 5.25%!!",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypopav/we_did_it_texas_285k_525/",
+"t": 1797804587,
+"author": "",
+"lists": [],
+"snippet": "339 votes, 53 comments. My fianc\u00e9e and I (both 24) just got our first home!! Very grateful and excited for what's to come and memories we make!!",
+"why": ""
+},
+{
+"id": "t3_1ypo2qw",
+"title": "Western boxing gyms in NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypo2qw/western_boxing_gyms_in_nj/",
+"t": 1797804578,
+"author": "",
+"lists": [],
+"snippet": "Hello everyone, I am looking for a boxing gym that specifically trains western style boxing. I reside in North Jersey however I don't mind ...",
+"why": ""
+},
 {
 "id": "t3_1ypoa95",
 "title": "Where can I get Somali xalwo and Somali food in general in nj?",
@@ -13476,32 +13500,8 @@
 "lists": [],
 "snippet": "HVAC, Heating & Plumbing Maintenance \u2013 Jersey City, Bayonne & Hoboken. Experienced maintenance mechanic. Emergency NO-HEAT & BOILER calls welcome!",
 "why": ""
-},
-{
-"id": "t3_1ynasz5",
-"title": "[University City] Furnished Private Bedroom at The Summit | Flexible March 2027 Move-in",
-"sub": "Drexel",
-"where": "r/Drexel",
-"url": "https://www.reddit.com/r/Drexel/comments/1ynasz5/university_city_furnished_private_bedroom_at_the/",
-"t": 1797534606,
-"author": "",
-"lists": [],
-"snippet": "Spacious closet with sliding mirrors. Shared bathroom. Fully furnished living room with sectional sofa. Dining area with chairs. In-unit washer and ...",
-"why": ""
-},
-{
-"id": "t3_1yn88vj",
-"title": "Liberty Towers",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yn88vj/liberty_towers/",
-"t": 1797534180,
-"author": "",
-"lists": [],
-"snippet": "Hi all, Considering moving here from 70 Greene. The building looks decent from the inside with recent renovations but I was wondering what ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 108
+"checked_today": 105
 }
