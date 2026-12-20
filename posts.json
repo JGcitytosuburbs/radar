@@ -1,5 +1,5 @@
 {
-"checked": 1797783611,
+"checked": 1797784782,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2052,7 +2052,7 @@
 },
 {
 "key": "afford",
-"count": 35
+"count": 34
 },
 {
 "key": "commute",
@@ -2080,48 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yksgfi",
-"t": 1797297863,
-"topics": []
-},
-{
-"id": "t3_1ykuiud",
-"t": 1797297863,
-"topics": []
-},
-{
-"id": "t3_1yktw7z",
-"t": 1797297863,
-"topics": []
-},
-{
-"id": "t3_1yl409v",
-"t": 1797301332,
-"topics": []
-},
-{
-"id": "t3_1yl1xtm",
-"t": 1797301332,
-"topics": []
-},
-{
-"id": "t3_1yl1n9o",
-"t": 1797301332,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yl43g3",
-"t": 1797301332,
-"topics": []
-},
-{
-"id": "t3_1yl1w5d",
-"t": 1797301332,
-"topics": []
-},
 {
 "id": "t3_1yl2a5l",
 "t": 1797301332,
@@ -6325,9 +6283,145 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1ypan4e",
+"t": 1797784730,
+"topics": []
+},
+{
+"id": "t3_1yphqxa",
+"t": 1797784730,
+"topics": []
+},
+{
+"id": "t3_1yp26sp",
+"t": 1797784730,
+"topics": []
+},
+{
+"id": "t3_1yp3yee",
+"t": 1797784730,
+"topics": []
+},
+{
+"id": "t3_1yp44av",
+"t": 1797784730,
+"topics": []
+},
+{
+"id": "t3_1ypak7m",
+"t": 1797784730,
+"topics": []
+},
+{
+"id": "t3_1yphclp",
+"t": 1797784730,
+"topics": []
+},
+{
+"id": "t3_1ypeuj9",
+"t": 1797784730,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypan4e",
+"title": "Fox call?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypan4e/fox_call/",
+"t": 1797784730,
+"author": "",
+"lists": [],
+"snippet": "Rutgers Busch Campus, Piscataway, 4:00 AM.",
+"why": ""
+},
+{
+"id": "t3_1yphqxa",
+"title": "Ridgefield Park laundromat owner uses Kalshi to hedge business costs",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yphqxa/ridgefield_park_laundromat_owner_uses_kalshi_to/",
+"t": 1797784730,
+"author": "",
+"lists": [],
+"snippet": "full article: https://www.northjersey.com/story/news/business/2026/12/01/nj-businesses-bet-kalshi-hedging-costs/92622509007/",
+"why": ""
+},
+{
+"id": "t3_1yp26sp",
+"title": "Man's car breaks down in Lakewood NJ, gets questioned by \u201cneighborhood night watch\u201d",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yp26sp/mans_car_breaks_down_in_lakewood_nj_gets/",
+"t": 1797784730,
+"author": "",
+"lists": [],
+"snippet": "Not even surprised at all \u2026.. It's Ocean County!!!",
+"why": ""
+},
+{
+"id": "t3_1yp3yee",
+"title": "NJ MVC suspension over plates from a car you sold. What happened with your 39:3-40 ticket?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yp3yee/nj_mvc_suspension_over_plates_from_a_car_you_sold/",
+"t": 1797784730,
+"author": "",
+"lists": [],
+"snippet": "Has anyone else in NJ gotten a driving while suspended ticket because of a car they'd already sold? How did you get it resolved?",
+"why": ""
+},
+{
+"id": "t3_1yp44av",
+"title": "Any good music stores in North NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yp44av/any_good_music_stores_in_north_nj/",
+"t": 1797784730,
+"author": "",
+"lists": [],
+"snippet": "Specifically the Bergen County area. Looking for pretty mainstream and modern stuff. I have a few last minute gifts I want to get, and am looking ...",
+"why": ""
+},
+{
+"id": "t3_1ypak7m",
+"title": "Fox call?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypak7m/fox_call/",
+"t": 1797784730,
+"author": "",
+"lists": [],
+"snippet": "4:00 AM in Piscataway, Rutgers Busch campus. Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave. Be the first to comment.",
+"why": ""
+},
+{
+"id": "t3_1yphclp",
+"title": "NJ Geometric/Mandala tattoo artist?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yphclp/nj_geometricmandala_tattoo_artist/",
+"t": 1797784730,
+"author": "",
+"lists": [],
+"snippet": "I am looking for an artist that is skilled in geometric and mandala black and grey like these pictures, and has experience doing them on the head\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypeuj9",
+"title": "why me",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypeuj9/why_me/",
+"t": 1797784730,
+"author": "",
+"lists": [],
+"snippet": "A dashcam records a car driving at night through a city, encountering various traffic situations and intersections. pulled over for speeding\u2026 white ...",
+"why": ""
+},
 {
 "id": "t3_1ypgks1",
 "title": "Am I ready to talk to a lender or should I keep working on things?",
@@ -13430,102 +13524,6 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. George Mason. DETAILS. Catch college basketball's top regional rivalries and conference matchups. Duration: ...",
-"why": ""
-},
-{
-"id": "t3_1yn2s1g",
-"title": "path 33rd",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yn2s1g/path_33rd/",
-"t": 1797520457,
-"author": "",
-"lists": [],
-"snippet": "can hoboken plz have more trains running to 33rd during commuting hours? a lot of companies have been requiring more in person days so the foot\u2026",
-"why": ""
-},
-{
-"id": "t3_1yn28nh",
-"title": "Mikie Sherrill judicial nominee once said, 'Straight white Men should be done in our ranks'",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn28nh/mikie_sherrill_judicial_nominee_once_said/",
-"t": 1797520455,
-"author": "",
-"lists": [],
-"snippet": "yeah, a random facebook comment reacting to trump getting elected isnt something im going to get upset about. less than nothing.",
-"why": ""
-},
-{
-"id": "t3_1yn2qmq",
-"title": "Happy Thursday-broke my one egg yolk-enjoyed it anyway",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn2qmq/happy_thursdaybroke_my_one_egg_yolkenjoyed_it/",
-"t": 1797520455,
-"author": "",
-"lists": [],
-"snippet": "In public I hate when this happens but in private I fuckin love a sloppy egg yolky croissant.",
-"why": ""
-},
-{
-"id": "t3_1yn3yl1",
-"title": "New Jersey Prison Rejected NFL Star From Holding Daughter Before She Died of Cancer",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn3yl1/new_jersey_prison_rejected_nfl_star_from_holding/",
-"t": 1797520455,
-"author": "",
-"lists": [],
-"snippet": "Former Philadelphia Eagles RB Wendell Smallwood spoke of his fight to hold his cancer-battling daughter for the last time.",
-"why": ""
-},
-{
-"id": "https://www.insidelacrosse.com/ncaa/game/cc22ffec-a300-432f-94cd-ff8c18f6ecf5",
-"title": "James Madison vs. Georgetown, Women's Lacrosse, Apr 14, 2027",
-"sub": "",
-"where": "insidelacrosse.com",
-"url": "https://www.insidelacrosse.com/ncaa/game/cc22ffec-a300-432f-94cd-ff8c18f6ecf5",
-"t": 1797517045,
-"author": "",
-"lists": [],
-"snippet": "Box score and stats for James Madison vs. Georgetown, women's college lacrosse, Apr 14, 2027.",
-"why": ""
-},
-{
-"id": "t3_1yn1hap",
-"title": "Just arrived had to share!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yn1hap/just_arrived_had_to_share/",
-"t": 1797516849,
-"author": "",
-"lists": [],
-"snippet": "ah yes , the dumb BIRDS OF ______ bot post that gets posted every quarter.",
-"why": ""
-},
-{
-"id": "t3_1yn11qy",
-"title": "Hi all, can anyone recommend a good hand wash or detailer for my car in Jersey City? No ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yn11qy/hi_all_can_anyone_recommend_a_good_hand_wash_or/",
-"t": 1797516849,
-"author": "",
-"lists": [],
-"snippet": "Steambach in the Newport mall garage is great if you're looking for a proper detailing with attention to detail. It's owned by a husband and wife and ...",
-"why": ""
-},
-{
-"id": "t3_1yn24f7",
-"title": "No Water Fountains Working @ Hamilton Park Fitness",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yn24f7/no_water_fountains_working_hamilton_park_fitness/",
-"t": 1797516849,
-"author": "",
-"lists": [],
-"snippet": "since Monday. PSA: BYO\u2026 water.",
 "why": ""
 }
 ],
