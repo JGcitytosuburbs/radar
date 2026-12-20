@@ -1,5 +1,5 @@
 {
-"checked": 1797726724,
+"checked": 1797727625,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2066,16 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ykt7bt",
-"t": 1797276581,
-"topics": []
-},
-{
-"id": "t3_1ykrblz",
-"t": 1797278393,
-"topics": []
-},
 {
 "id": "t3_1ykur4h",
 "t": 1797278393,
@@ -6315,6 +6305,16 @@
 "id": "t3_1yp00pe",
 "t": 1797725771,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/morristown-wrestling-wins-team-race-at-clifton-mustang-invitational.html",
+"t": 1797723733,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/girls/match/crescenta-valley-la-crescenta-vs-montclair/jv/12-19-2026/?c=aeb63cc6-bf25-4563-8155-654523514b91",
+"t": 1797718001,
+"topics": []
 }
 ],
 "held": [
@@ -6376,6 +6376,18 @@
 "author": "",
 "lists": [],
 "snippet": "Is this a problem? Looking at new build and my father noticed when looking on the street facing the house the drive way is sinking towards the ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/morristown-wrestling-wins-team-race-at-clifton-mustang-invitational.html",
+"title": "Morristown wrestling wins team race at Clifton Mustang Invitational - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/morristown-wrestling-wins-team-race-at-clifton-mustang-invitational.html",
+"t": 1797723733,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 19, 2026, 6:38 p.m.. Morristown vs Manville boys wrestling Evan Cornrow, Morristown during the Morristown vs Manville wrestling ...",
 "why": ""
 },
 {
@@ -6568,6 +6580,18 @@
 "author": "",
 "lists": [],
 "snippet": "New Year's Day nature walk at DeKorte Park in Lyndhurst \u00b7 First Day 5K and 1-mile walk in Fair Lawn \u00b7 First Day Hike at NJ Botanical Garden in Ringwood.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/girls/match/crescenta-valley-la-crescenta-vs-montclair/jv/12-19-2026/?c=aeb63cc6-bf25-4563-8155-654523514b91",
+"title": "Montclair vs Crescenta Valley | Soccer | 12/19/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/soccer/girls/match/crescenta-valley-la-crescenta-vs-montclair/jv/12-19-2026/?c=aeb63cc6-bf25-4563-8155-654523514b91",
+"t": 1797718001,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Montclair (CA) vs Crescenta Valley (La Crescenta, CA) Tournament Soccer Match on Sat, ...",
 "why": ""
 },
 {
@@ -6808,6 +6832,18 @@
 "author": "",
 "lists": [],
 "snippet": "I miss the time when people talked about anything else.",
+"why": ""
+},
+{
+"id": "https://www.espn.com/watch?appName=espnPlay&bucketId=6200&id=0320fa19-99d8-47ed-b041-7d42fb5399ed&roadblock=false&rb=true",
+"title": "Live Sports, Game Replays, Video Highlights - ESPN",
+"sub": "",
+"where": "espn.com",
+"url": "https://www.espn.com/watch?appName=espnPlay&bucketId=6200&id=0320fa19-99d8-47ed-b041-7d42fb5399ed&roadblock=false&rb=true",
+"t": 1797713351,
+"author": "",
+"lists": [],
+"snippet": "Stephen F. Austin vs. UT Rio Grande Valley. ESPN+ \u2022 NCAA Women's Basketball. James Madison vs ...",
 "why": ""
 },
 {
@@ -13481,44 +13517,8 @@
 "lists": [],
 "snippet": "Watch the M'field Summit vs Legacy - Girls Junior Varsity Soccer 03/02/2027 live and on demand online on the NFHS Network.",
 "why": ""
-},
-{
-"id": "https://www.forebet.com/en/football/matches/summit-manonyane-2568300",
-"title": "Summit vs Manonyane Prediction, Stats, H2H - 19 Dec 2026 - Forebet",
-"sub": "",
-"where": "forebet.com",
-"url": "https://www.forebet.com/en/football/matches/summit-manonyane-2568300",
-"t": 1797468123,
-"author": "",
-"lists": [],
-"snippet": "Summit vs Manonyane football predictions and statistics for this match of Lesotho Premier League on 19 Dec 2026.",
-"why": ""
-},
-{
-"id": "t3_1ymjln4",
-"title": "Permit parking only tix in meter? - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ymjln4/permit_parking_only_tix_in_meter/",
-"t": 1797466774,
-"author": "",
-"lists": [],
-"snippet": "Also, sometimes it's expired meter and sometimes it's a permit parking only ticket. So it's up to the officers discretion? We didn't get anywhere ...",
-"why": ""
-},
-{
-"id": "t3_1ymmj92",
-"title": "Lease takeover for 3BR/2BA house near Hamilton Park - will pay broker fee",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ymmj92/lease_takeover_for_3br2ba_house_near_hamilton/",
-"t": 1797465865,
-"author": "",
-"lists": [],
-"snippet": "My family is moving out of the country for a new job and are breaking our lease. We will cover the broker fee for anyone moving in relatively ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 130
+"checked_today": 132
 }
