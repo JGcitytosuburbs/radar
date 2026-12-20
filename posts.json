@@ -1,5 +1,5 @@
 {
-"checked": 1797795607,
+"checked": 1797796510,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2067,16 +2067,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl4y37",
-"t": 1797308539,
-"topics": []
-},
-{
-"id": "t3_1yl4xn2",
-"t": 1797308539,
-"topics": []
-},
 {
 "id": "t3_1yl62m3",
 "t": 1797308539,
@@ -6312,9 +6302,43 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ypliaz",
+"t": 1797796464,
+"topics": []
+},
+{
+"id": "t3_1ypf07f",
+"t": 1797796464,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypliaz",
+"title": "Does anyone know if it's difficult getting a job with NYC philharmonics?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ypliaz/does_anyone_know_if_its_difficult_getting_a_job/",
+"t": 1797796464,
+"author": "",
+"lists": [],
+"snippet": "I mean, popular or not instrument NYC is the most populated musician town. It's hard for all musicians right now and setting your goals on the Phil ...",
+"why": ""
+},
+{
+"id": "t3_1ypf07f",
+"title": "Ladies GAA Club",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ypf07f/ladies_gaa_club/",
+"t": 1797796464,
+"author": "",
+"lists": [],
+"snippet": "Could anyone recommend any ladies football teams in New York? I'm looking for a really social team as I'd be moving there not knowing anyone :) My ...",
+"why": ""
+},
 {
 "id": "t3_1ypl7sp",
 "title": "Happy birthday to shoe-polish smellin' motherfucker and Middlesex County legend Brian O ...",
@@ -13490,32 +13514,8 @@
 "lists": [],
 "snippet": "Morristown vs. Brown County. Dec 30, 2026 | 2:30 PM PST. Nashville, IN \u00b7 Varsity Girls Basketball. Morristown High School logo Brown County High ...",
 "why": ""
-},
-{
-"id": "t3_1yn6dle",
-"title": "Security deposit Return Urgent",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn6dle/security_deposit_return_urgent/",
-"t": 1797527693,
-"author": "",
-"lists": [],
-"snippet": "I never moved into the unit or signed a lease. Landlord is now claiming the security deposit is non refundable. I t was never a holding fee and no ...",
-"why": ""
-},
-{
-"id": "t3_1yn3e7x",
-"title": "ISO Christmas Decked out Bar/Restaurant",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn3e7x/iso_christmas_decked_out_barrestaurant/",
-"t": 1797527693,
-"author": "",
-"lists": [],
-"snippet": "Preferably in Burlington county (that's NOT Philly) but also curious to know what's out there in general.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 113
+"checked_today": 115
 }
