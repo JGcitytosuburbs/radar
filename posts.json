@@ -1,8 +1,22 @@
 {
-"checked": 1797745795,
+"checked": 1797746696,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yp6ual",
+"title": "subleasing for one month, testing the waters - any advice?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yp6ual/subleasing_for_one_month_testing_the_waters_any/",
+"t": 1797746651,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "hi! as per the title, i'm subleasing my hometown friend's apartment in brooklyn for one month while she's out for work. i'm not from around here, ...",
+"why": ""
+},
 {
 "id": "t3_1yoyrfz",
 "title": "Thoughts from JC, Newark, or Harrison residents?",
@@ -2066,21 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yks09q",
-"t": 1797290657,
-"topics": []
-},
-{
-"id": "t3_1ykzn5v",
-"t": 1797290661,
-"topics": []
-},
-{
-"id": "t3_1ykxv9z",
-"t": 1797290661,
-"topics": []
-},
 {
 "id": "t3_1ykux2b",
 "t": 1797290661,
@@ -6313,9 +6312,84 @@
 "id": "t3_1yoxwui",
 "t": 1797745514,
 "topics": []
+},
+{
+"id": "t3_1yp6ual",
+"t": 1797746651,
+"topics": []
+},
+{
+"id": "t3_1yp6wn9",
+"t": 1797746651,
+"topics": []
+},
+{
+"id": "t3_1yp4zel",
+"t": 1797746651,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yp6v0q",
+"title": "Garage door frame",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp6v0q/garage_door_frame/",
+"t": 1797746653,
+"author": "",
+"lists": [],
+"snippet": "Kicking myself for going with inspector recommended by realtor. These are my own photos of the garage door frame. His report had nothing but two ...",
+"why": ""
+},
+{
+"id": "t3_1yp77jv",
+"title": "I did it!! Kauai, HI $820k with $20k seller credit, 6.125%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp77jv/i_did_it_kauai_hi_820k_with_20k_seller_credit_6125/",
+"t": 1797746653,
+"author": "",
+"lists": [],
+"snippet": "Excuse my cheesing in the photo, just such a surreal moment! After coming here for many years, my husband (who is Hawaiian) and I can proudly say ...",
+"why": ""
+},
+{
+"id": "t3_1yp6e25",
+"title": "We did it! Anchorage, AK $279k 6.9%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp6e25/we_did_it_anchorage_ak_279k_69/",
+"t": 1797746653,
+"author": "",
+"lists": [],
+"snippet": "93 votes, 11 comments. It's been awhile since I've been to Anchorage, y'all! Thanks for the invite. Lol! Just kidding! I love those stairs!",
+"why": ""
+},
+{
+"id": "t3_1yp6wn9",
+"title": "PLEASE JUDGE MY PLAN",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yp6wn9/please_judge_my_plan/",
+"t": 1797746651,
+"author": "",
+"lists": [],
+"snippet": "Some areas for Manhattan that I have in mind are Manhattan Valley, Washington Heights, Chinatown, Koreatown, Hells Kitchen, Upper Eastside, Columbus ...",
+"why": ""
+},
+{
+"id": "t3_1yp4zel",
+"title": "Lenox Terrace",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yp4zel/lenox_terrace/",
+"t": 1797746651,
+"author": "",
+"lists": [],
+"snippet": "I am moving to NYC soon and have been searching and searching. Lenox Terrace in Harlem seems to match my needs the best.",
+"why": ""
+},
 {
 "id": "t3_1yp3j4j",
 "title": "UES Lenox Hill Sublet available 2/1 - 4/1",
@@ -13455,68 +13529,8 @@
 "lists": [],
 "snippet": "10 votes, 10 comments. Bought my first property in Toronto. 535 square feet, no parking or locker. 360k, 535 square feet. Was it a good deal?",
 "why": ""
-},
-{
-"id": "t3_1yms92e",
-"title": "Are we ready or should we wait? - What would you do?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yms92e/are_we_ready_or_should_we_wait_what_would_you_do/",
-"t": 1797489400,
-"author": "",
-"lists": [],
-"snippet": "Long story short, I'm recently married and moving back home to Wisconsin in June. I really want to build my dream house as we plan to begin our family ...",
-"why": ""
-},
-{
-"id": "t3_1ymt1td",
-"title": "Is it worth buying a condo then turning it into a rental",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymt1td/is_it_worth_buying_a_condo_then_turning_it_into_a/",
-"t": 1797489400,
-"author": "",
-"lists": [],
-"snippet": "Me and my spouse are looking into investing into rental properties. We are about to close on this condo and the details about the condo fees ...",
-"why": ""
-},
-{
-"id": "t3_1ymrgih",
-"title": "My four-year money tree and I finally did it!!. Boston MA 400K at 5.124%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymrgih/my_fouryear_money_tree_and_i_finally_did_it/",
-"t": 1797489400,
-"author": "",
-"lists": [],
-"snippet": "372 votes, 49 comments. I'm about equally as curious what you got for $400k in Boston as I am how you got a near 5% rate.",
-"why": ""
-},
-{
-"id": "t3_1ymsmxh",
-"title": "Budgeting for backup power after closing",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ymsmxh/budgeting_for_backup_power_after_closing/",
-"t": 1797489400,
-"author": "",
-"lists": [],
-"snippet": "We finally got the keys to our first house! Now comes the part where every room has its own little project list lol. Painting, some furniture ...",
-"why": ""
-},
-{
-"id": "t3_1ympk2x",
-"title": "moving to nyc in feb",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ympk2x/moving_to_nyc_in_feb/",
-"t": 1797489397,
-"author": "",
-"lists": [],
-"snippet": "husband and i are relocating to NYC from LA for his work. he will be working in Hudson Yards and we are trying to find some neighborhoods that is ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 136
 }
