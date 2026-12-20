@@ -1,5 +1,5 @@
 {
-"checked": 1797802836,
+"checked": 1797803734,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2053,11 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl6890",
-"t": 1797312558,
-"topics": []
-},
 {
 "id": "t3_1yl60w3",
 "t": 1797312558,
@@ -6298,9 +6293,26 @@
 "id": "t3_1ypn3nn",
 "t": 1797801888,
 "topics": []
+},
+{
+"id": "t3_1ypoa95",
+"t": 1797803689,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypoa95",
+"title": "Where can I get Somali xalwo and Somali food in general in nj?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypoa95/where_can_i_get_somali_xalwo_and_somali_food_in/",
+"t": 1797803689,
+"author": "",
+"lists": [],
+"snippet": "Title. Can even be a marketplace pickup. I know of safari in nyc but it's not great/what I'm looking for.",
+"why": ""
+},
 {
 "id": "t3_1ypmtzg",
 "title": "balcony + Manhattan skyline views, East Williamsburg. Feb 1 move in (flexible), no broker fee",
@@ -13488,20 +13500,8 @@
 "lists": [],
 "snippet": "Hi all, Considering moving here from 70 Greene. The building looks decent from the inside with recent renovations but I was wondering what ...",
 "why": ""
-},
-{
-"id": "t3_1yn8eet",
-"title": "HVAC, plumbing and heating",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yn8eet/hvac_plumbing_and_heating/",
-"t": 1797534180,
-"author": "",
-"lists": [],
-"snippet": "HVAC, Heating & Plumbing service \u2013 Jersey City, Bayonne & Hoboken. Experienced maintenance mechanic. Emergency NO-HEAT & BOILER calls welcome!\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 107
+"checked_today": 108
 }
