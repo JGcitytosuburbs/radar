@@ -1,8 +1,36 @@
 {
-"checked": 1797810182,
+"checked": 1797810962,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ypq0g5",
+"title": "How do I provide proof of past rental payments when I've been in an informal rent arrangement?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ypq0g5/how_do_i_provide_proof_of_past_rental_payments/",
+"t": 1797810918,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I've been in nyc for three years now but the place I'm living in is an informal month-to month arrangement where I pay the landlord directly ...",
+"why": ""
+},
+{
+"id": "t3_1ypqztc",
+"title": "Future move",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ypqztc/future_move/",
+"t": 1797810918,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hey! I am graduating school next year in April, I am moving to NYC with my husband. How early do I start looking for an apartment and how early ...",
+"why": ""
+},
 {
 "id": "t3_1ypjqan",
 "title": "Looking for studio/1bd for feb or march 1 move in near ridgewood or surrounding areas",
@@ -1993,7 +2021,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 39
+"count": 40
 },
 {
 "key": "afford",
@@ -2001,7 +2029,7 @@
 },
 {
 "key": "commute",
-"count": 28
+"count": 27
 },
 {
 "key": "family",
@@ -2025,23 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl8s2b",
-"t": 1797318937,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yl46hp",
-"t": 1797318937,
-"topics": []
-},
-{
-"id": "t3_1yl85kn",
-"t": 1797318937,
-"topics": []
-},
 {
 "id": "t3_1yl41kq",
 "t": 1797320857,
@@ -6270,9 +6281,38 @@
 "id": "t3_1ypmm75",
 "t": 1797809104,
 "topics": []
+},
+{
+"id": "t3_1ypqlde",
+"t": 1797810916,
+"topics": []
+},
+{
+"id": "t3_1ypq0g5",
+"t": 1797810918,
+"topics": []
+},
+{
+"id": "t3_1ypqztc",
+"t": 1797810918,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ypqlde",
+"title": "qc spa vs sojo spa?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypqlde/qc_spa_vs_sojo_spa/",
+"t": 1797810916,
+"author": "",
+"lists": [],
+"snippet": "Sojo is much superior, went earlier this year and was very happy with their amenties. Food was quality and reasonably priced plus easy to navigate ...",
+"why": ""
+},
 {
 "id": "t3_1ypqz24",
 "title": "1B / 1B with Balcony in LIC (Rent-Stablizied)",
@@ -13460,20 +13500,8 @@
 "lists": [],
 "snippet": "417 votes, 42 comments. Leaders are responsible for the work their department/agency/employees. We shouldn't accept \u201cI don't know/ I'm not aware/ ...",
 "why": ""
-},
-{
-"id": "t3_1yn5phj",
-"title": "Help me find this location!!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn5phj/help_me_find_this_location/",
-"t": 1797539264,
-"author": "",
-"lists": [],
-"snippet": "This video cannot be played. ... A person rides a horse in a sandy arena, practicing equestrian skills. Apparently this is somewhere in North ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 103
+"checked_today": 106
 }
