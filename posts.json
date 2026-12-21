@@ -1,5 +1,5 @@
 {
-"checked": 1797814554,
+"checked": 1797816362,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2025,7 +2025,7 @@
 },
 {
 "key": "afford",
-"count": 34
+"count": 33
 },
 {
 "key": "commute",
@@ -2033,7 +2033,7 @@
 },
 {
 "key": "family",
-"count": 12
+"count": 13
 },
 {
 "key": "coop",
@@ -2053,18 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl7th2",
-"t": 1797326644,
-"topics": []
-},
-{
-"id": "t3_1ylbx6j",
-"t": 1797331160,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yl4sck",
 "t": 1797335341,
@@ -6296,9 +6284,45 @@
 "id": "t3_1yprxsl",
 "t": 1797813628,
 "topics": []
+},
+{
+"id": "t3_1ypt43n",
+"t": 1797816313,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ypsy48",
+"t": 1797816313,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypt43n",
+"title": "JC/Hoboken Part-time Nanny",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypt43n/jchoboken_parttime_nanny/",
+"t": 1797816313,
+"author": "",
+"lists": [],
+"snippet": "Hi! My husband and I recently welcomed a baby girl. She will be 6 months old when I go back to work in April. We will have help 3 days a week, so\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypsy48",
+"title": "Do the fire alarms go off at 70/90 Columbus go off every single day?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypsy48/do_the_fire_alarms_go_off_at_7090_columbus_go_off/",
+"t": 1797816313,
+"author": "",
+"lists": [],
+"snippet": "Genuinely it seems like the fire alarms at these buildings go off at least once a day, if not more. I don't live in them, but nearby. Am I crazy?",
+"why": ""
+},
 {
 "id": "t3_1ypshzb",
 "title": "Could this unit be stabilized?",
@@ -13474,32 +13498,8 @@
 "lists": [],
 "snippet": "Cannabis regulators increased a state cannabis tax by 100% last week in a move that proved unpopular on both sides of the issue: The increase from ...",
 "why": ""
-},
-{
-"id": "t3_1yn2w8w",
-"title": "Louis Gomez was just kidnapped from the streets of Newark",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn2w8w/louis_gomez_was_just_kidnapped_from_the_streets/",
-"t": 1797542309,
-"author": "",
-"lists": [],
-"snippet": "Wasnt kidnapped. He was detained for being in the country illegally. Funny how that is forgotten.",
-"why": ""
-},
-{
-"id": "t3_1ync7zy",
-"title": "I have a friend who wants to take over my apt / lease and willing to go through application ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ync7zy/i_have_a_friend_who_wants_to_take_over_my_apt/",
-"t": 1797539275,
-"author": "",
-"lists": [],
-"snippet": "The apartment building rejects it without providing any reason. But gave two options: one month extra rent to surrender / release. Or vacate FIRST and ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 108
+"checked_today": 110
 }
