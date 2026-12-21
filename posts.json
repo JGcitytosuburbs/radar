@@ -1,8 +1,22 @@
 {
-"checked": 1797872026,
+"checked": 1797872932,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yq5z0g",
+"title": "Moving to Voorhees with a bald eagle nest on the backyard fence line, dealbreaker or not?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yq5z0g/moving_to_voorhees_with_a_bald_eagle_nest_on_the/",
+"t": 1797872922,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hey everyone, looking for some honest local opinions and real-world experiences! We're in the process of buying a home in Voorhees, NJ, ...",
+"why": ""
+},
 {
 "id": "t3_1ypth0p",
 "title": "Moving to JC with a reactive dog?",
@@ -2000,7 +2014,7 @@
 },
 {
 "key": "commute",
-"count": 27
+"count": 28
 },
 {
 "key": "family",
@@ -2024,26 +2038,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylmtah",
-"t": 1797367202,
-"topics": []
-},
-{
-"id": "t3_1yljzt9",
-"t": 1797367202,
-"topics": []
-},
-{
-"id": "t3_1ylmpd9",
-"t": 1797368098,
-"topics": []
-},
-{
-"id": "t3_1ylkokm",
-"t": 1797368997,
-"topics": []
-},
 {
 "id": "t3_1ylqafo",
 "t": 1797370813,
@@ -6253,9 +6247,55 @@
 "id": "t3_1yq8wye",
 "t": 1797871977,
 "topics": []
+},
+{
+"id": "t3_1yqaues",
+"t": 1797872892,
+"topics": []
+},
+{
+"id": "t3_1yqatli",
+"t": 1797872892,
+"topics": [
+"commute"
+]
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-results-recaps-for-monday-dec-21.html",
+"t": 1797863540,
+"topics": []
+},
+{
+"id": "t3_1yq5z0g",
+"t": 1797872922,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqaues",
+"title": "[Lease Takeover] Furnished room in 3BR by Columbia, $2750, Feb\u2013Jul (female only)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqaues/lease_takeover_furnished_room_in_3br_by_columbia/",
+"t": 1797872892,
+"author": "",
+"lists": [],
+"snippet": "Hey all, I'm moving out early and looking for someone to take over my room at Monarch Heights (W 120th St, right by Columbia) from Feb 1 to Jul ...",
+"why": ""
+},
+{
+"id": "t3_1yqatli",
+"title": "Building Recommendations",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqatli/building_recommendations/",
+"t": 1797872892,
+"author": "",
+"lists": [],
+"snippet": "Hey guys, I currently live in Miami and looking to move to NYC next year. I ideally want to live in Midtown (close to Bryant park as I love that\u2026",
+"why": ""
+},
 {
 "id": "t3_1yq3hc2",
 "title": "I did it!!!, Antalya, Turkiye, 100.000\u20ac, cash",
@@ -6338,6 +6378,18 @@
 "author": "",
 "lists": [],
 "snippet": "Same here as a college student. I've only had 1 interview in person and one over the phone. Most have ghosted or moved on with other candidates.",
+"why": ""
+},
+{
+"id": "https://statz.ai/college-football/news/james-madison-vs-pittsburgh-prediction-picks-odds-december-26-2026",
+"title": "James Madison vs Pittsburgh Prediction and Odds, Fenway Bowl - Statz AI",
+"sub": "",
+"where": "statz.ai",
+"url": "https://statz.ai/college-football/news/james-madison-vs-pittsburgh-prediction-picks-odds-december-26-2026",
+"t": 1797871121,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Pittsburgh Prediction, Picks and Odds for the Wasabi Fenway Bowl. Updated 21 December 2026, with the latest odds. PredictionPreview ...",
 "why": ""
 },
 {
@@ -6497,6 +6549,30 @@
 "why": ""
 },
 {
+"id": "https://www.scoresandodds.com/ncaaf/james-madison-vs-pittsburgh",
+"title": "James Madison vs. Pittsburgh Odds, Spreads, and Betting Lines - ScoresAndOdds",
+"sub": "",
+"where": "scoresandodds.com",
+"url": "https://www.scoresandodds.com/ncaaf/james-madison-vs-pittsburgh",
+"t": 1797865192,
+"author": "",
+"lists": [],
+"snippet": "Get James Madison Dukes vs. Pittsburgh Panthers historic matchup records and real-time lines and odds before placing your next bet.",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-results-recaps-for-monday-dec-21.html",
+"title": "Girls basketball: Results & recaps for Monday, Dec. 21 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-results-recaps-for-monday-dec-21.html",
+"t": 1797863540,
+"author": "",
+"lists": [],
+"snippet": "21, 2026, 8:00 a.m.. Girls Basketball: NJSIAA Group 4 Final - Westfield vs. Lenape, March 14, El-Anita Joe-Samuel (21) of Lenape dribbles the ...",
+"why": ""
+},
+{
 "id": "t3_1yq5g5y",
 "title": "Person fatally struck by NJ Transit train in Fair Lawn; Bergen County Line service suspended",
 "sub": "newjersey",
@@ -6509,6 +6585,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/ca/basketball/game/fontana-vs-summit-fontana/1-8-2027/?c=b54d8168-f62a-4d84-bc40-d7c4385d4156",
+"title": "Summit vs Fontana | Basketball | 01/08/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/fontana-vs-summit-fontana/1-8-2027/?c=b54d8168-f62a-4d84-bc40-d7c4385d4156",
+"t": 1797860368,
+"author": "",
+"lists": [],
+"snippet": "The Summit varsity basketball team has an away conference game @ Fontana (CA) on Friday, January 8 @ 7p. Scorekeeper. Fontana. No Scorekeeper.",
+"why": ""
+},
+{
 "id": "t3_1yq51v9",
 "title": "Is tipping the leasing office staff common in luxury buildings now?",
 "sub": "jerseycity",
@@ -6518,6 +6606,18 @@
 "author": "",
 "lists": [],
 "snippet": "I've lived in two \"luxury\" buildings before the one I'm currently in (one in JC the other in NYC) and am accustomed to holiday tipping for the ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/california/baseball/games/7169906-summit-vs-bloomington",
+"title": "Summit vs Bloomington Baseball - Apr 16, 2027 - High School On SI - Sports Illustrated",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/california/baseball/games/7169906-summit-vs-bloomington",
+"t": 1797855337,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Summit vs Bloomington California game on Apr 16, 2027.",
 "why": ""
 },
 {
@@ -6653,6 +6753,42 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/tennessee/basketball/games/7354274-summit-vs-wooddale",
+"title": "Summit vs Wooddale Boys Basketball - Dec 22, 2026 - High School On SI - Sports Illustrated",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/tennessee/basketball/games/7354274-summit-vs-wooddale",
+"t": 1797847972,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Summit vs Wooddale Tennessee game on Dec 22, 2026.",
+"why": ""
+},
+{
+"id": "https://www.on3.com/college/basketball/scoreboard/39004/plays/",
+"title": "College Basketball Plays - James Madison vs George Mason - On3",
+"sub": "",
+"where": "on3.com",
+"url": "https://www.on3.com/college/basketball/scoreboard/39004/plays/",
+"t": 1797847375,
+"author": "",
+"lists": [],
+"snippet": "Box score, team stats and play-by-play for James Madison vs George Mason.",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/welcome/matches/11e0d636-9c96-4f3b-90c4-06a6e665c79b",
+"title": "Watch Georgia State vs Coastal Georgia - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/welcome/matches/11e0d636-9c96-4f3b-90c4-06a6e665c79b",
+"t": 1797844829,
+"author": "",
+"lists": [],
+"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs Georgia State. On Demand. Aired Wed ...",
+"why": ""
+},
+{
 "id": "t3_1yq0tp3",
 "title": "i did it!!! Budapest VII district, 157k, 3%",
 "sub": "FirstTimeHomeBuyer",
@@ -6674,6 +6810,30 @@
 "author": "",
 "lists": [],
 "snippet": "Doing my blue tape walkthrough tomorrow and I'm so nervous. I am set to close on the 30th but does anyone actually close on the date given or is ...",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/welcome/matches/f94bdb34-48fc-48e7-89e7-03bbbd169bd5",
+"title": "Watch James Madison vs Coppin State - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/welcome/matches/f94bdb34-48fc-48e7-89e7-03bbbd169bd5",
+"t": 1797841823,
+"author": "",
+"lists": [],
+"snippet": "Watch the James Madison vs Coppin State game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks.",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/welcome/matches/e5cd5456-0a46-46f7-8b69-33812b348d1f",
+"title": "Watch James Madison vs Georgia Southern - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/welcome/matches/e5cd5456-0a46-46f7-8b69-33812b348d1f",
+"t": 1797841823,
+"author": "",
+"lists": [],
+"snippet": "Watch the James Madison vs Georgia Southern game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks.",
 "why": ""
 },
 {
@@ -6986,6 +7146,18 @@
 "author": "",
 "lists": [],
 "snippet": "1 BR lease take over in Hell's Kitchen! Located on the 3rd floor with dishwasher. Laundromat is right next door.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/va/basketball/girls/game/fairfax-vs-westfield-chantilly/12-28-2026/?c=9de11dde-79a7-49f4-a081-767d5c47d42a",
+"title": "Westfield vs Fairfax | Basketball | 12/28/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/va/basketball/girls/game/fairfax-vs-westfield-chantilly/12-28-2026/?c=9de11dde-79a7-49f4-a081-767d5c47d42a",
+"t": 1797827255,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Westfield (Chantilly, VA) vs Fairfax (VA) Non-Conference Basketball Game on Mon, 12/28/2026.",
 "why": ""
 },
 {
@@ -7706,6 +7878,18 @@
 "author": "",
 "lists": [],
 "snippet": "Could anyone recommend any ladies football teams in New York? I'm looking for a really social team as I'd be moving there not knowing anyone :) My ...",
+"why": ""
+},
+{
+"id": "https://www.vegasodds.com/ncaaf/picks/fenway-bowl/",
+"title": "Fenway Bowl 2026: James Madison vs Pitt Odds & Pick - Vegas Odds",
+"sub": "",
+"where": "vegasodds.com",
+"url": "https://www.vegasodds.com/ncaaf/picks/fenway-bowl/",
+"t": 1797795848,
+"author": "",
+"lists": [],
+"snippet": "Fenway Bowl 2026 prediction for James Madison vs Pitt, with the odds, why the line has jumped three points and our pick for Saturday in Boston.",
 "why": ""
 },
 {
@@ -13287,176 +13471,8 @@
 "lists": [],
 "snippet": "Maplewood vs Engadine - Boys Varsity Basketball 01/11/2027 | Watch Live & On Demand. Engadine High School vs. Maplewood Baptist Academy. Jan 11 ...",
 "why": ""
-},
-{
-"id": "t3_1yl5fjm",
-"title": "Angry",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yl5fjm/angry/video/",
-"t": 1797589721,
-"author": "",
-"lists": [],
-"snippet": "31 votes, 206 comments. **UPDATE**** I GOT THE PLACE!! Thank you to everyone who gave me good advice and empathized with me on this journey. I\u2026",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/events/16636444/results",
-"title": "Madison vs. Century - Results - FloWrestling",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/events/16636444/results",
-"t": 1797589599,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. Century ; Branson Stewart. FF \u00b7 Joshua Neal \u00b7 Ted Smith. F 1:59 \u00b7 Taylor Gugelman. TF 22-7.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/ice-hockey/girls/game/summit-vs-westfield/12-22-2026/?c=8e6aa61f-cc13-4574-97e9-e272ec087332",
-"title": "Westfield vs Summit | Ice Hockey | 12/22/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/ice-hockey/girls/game/summit-vs-westfield/12-22-2026/?c=8e6aa61f-cc13-4574-97e9-e272ec087332",
-"t": 1797588683,
-"author": "",
-"lists": [],
-"snippet": "The Westfield varsity ice hockey team has an away non-conference game @ Summit (NJ) on Tuesday, December 22 @ 4:45p.",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/2c55efc6-5c04-4ff4-8579-892266805f4f",
-"title": "Watch Longwood vs Morgan State - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/2c55efc6-5c04-4ff4-8579-892266805f4f",
-"t": 1797587463,
-"author": "",
-"lists": [],
-"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs Longwood. On Demand. Aired Sun Dec ...",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/090013da-2dbe-40bb-91f2-3d9020146927",
-"title": "Watch Southern Mississippi vs James Madison - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/090013da-2dbe-40bb-91f2-3d9020146927",
-"t": 1797587463,
-"author": "",
-"lists": [],
-"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs Charleston Southern. On Demand. Aired Tue ...",
-"why": ""
-},
-{
-"id": "https://get.nfhsnetwork.com/schools/madison-high-school-san-diego-ca/basketball/video/live-and-upcoming",
-"title": "Basketball Live and Upcoming Games - Madison High School - San Diego, CA",
-"sub": "",
-"where": "get.nfhsnetwork.com",
-"url": "https://get.nfhsnetwork.com/schools/madison-high-school-san-diego-ca/basketball/video/live-and-upcoming",
-"t": 1797586893,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. Hoover. Jan 8, 2027 | 6:00 PM PST. San Diego, CA \u00b7 Varsity Boys Basketball. Madison High School logo Point Loma High School logo. JAN 8 ...",
-"why": ""
-},
-{
-"id": "t3_1ynj3hu",
-"title": "Roommate in master bedroom wants partner and I to start paying majority of rent since we're ...",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ynj3hu/roommate_in_master_bedroom_wants_partner_and_i_to/",
-"t": 1797584057,
-"author": "",
-"lists": [],
-"snippet": "There are 3 floors, and it's quite spacious with two separate living rooms. Up to now, we have been splitting rent by room and splitting utilities/ ...",
-"why": ""
-},
-{
-"id": "t3_1ynkiq6",
-"title": "Room available Jan 1 - Crown Heights, Brooklyn \u2013 $1,433/mo",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ynkiq6/room_available_jan_1_crown_heights_brooklyn_1433mo/",
-"t": 1797584055,
-"author": "",
-"lists": [],
-"snippet": "Taking over my room in a 4BR apartment. I'm moving out of NYC, so the room is available January 1 through July 31, 2027 (end of current lease), ...",
-"why": ""
-},
-{
-"id": "t3_1ynmqz1",
-"title": "Affordable Christmas sublet entire 1b1b in upper manhattan (12/22-26)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ynmqz1/affordable_christmas_sublet_entire_1b1b_in_upper/",
-"t": 1797584055,
-"author": "",
-"lists": [],
-"snippet": "Clean, affordable Christmas sublet in prime upper manhattan location (Dec 22-26) My apartment is in a peaceful, residential part of south harlem\u2026",
-"why": ""
-},
-{
-"id": "t3_1ynkjb7",
-"title": "Room available Jan 1 \u2013 Crown Heights, Brooklyn \u2013 $1,433/mo",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ynkjb7/room_available_jan_1_crown_heights_brooklyn_1433mo/",
-"t": 1797584055,
-"author": "",
-"lists": [],
-"snippet": "Room available Jan 1 \u2013 Crown Heights, Brooklyn \u2013 $1433/mo Taking over my room in a 4BR apartment. I'm moving out of NYC, so the room is available\u2026",
-"why": ""
-},
-{
-"id": "t3_1ynjxan",
-"title": "[Lease Takeover] Rent-stabilized studio in a luxury building in Long Island City",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ynjxan/lease_takeover_rentstabilized_studio_in_a_luxury/",
-"t": 1797584055,
-"author": "",
-"lists": [],
-"snippet": "Hello all! I'm looking for someone to take over my lease-- details below: Location: 43-22 Queens St, Long Island City 11101 (Eagle Lofts) Monthly\u2026",
-"why": ""
-},
-{
-"id": "t3_1ynnwbo",
-"title": "Joined the club, finally! NC, $449k, 5.75%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ynnwbo/joined_the_club_finally_nc_449k_575/",
-"t": 1797584053,
-"author": "",
-"lists": [],
-"snippet": "After saving for over 6 years, my Fiance\u00e9 (25F) and I (27M) are finally able to call ourselves homeowners. We were extremely lucky to get a very ...",
-"why": ""
-},
-{
-"id": "t3_1ynkubt",
-"title": "I DID IT! Pickering, ON 700k @4.34%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ynkubt/i_did_it_pickering_on_700k_434/",
-"t": 1797584053,
-"author": "",
-"lists": [],
-"snippet": "Long-time renter here. This year has been rough, but i locked in, saved a pretty penny and got this beautiful townhome. Wishing luck to all first ...",
-"why": ""
-},
-{
-"id": "t3_1ynjosu",
-"title": "Gen Z teachers",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ynjosu/gen_z_teachers/",
-"t": 1797584053,
-"author": "",
-"lists": [],
-"snippet": "Ok starting off with info we are both teachers making together about $8300 a month and we currently live in Houston Tx which maybe it's attainable ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 111
+"checked_today": 112
 }
