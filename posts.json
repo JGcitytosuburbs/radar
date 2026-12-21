@@ -1,5 +1,5 @@
 {
-"checked": 1797887294,
+"checked": 1797888181,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2034,7 +2034,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 35
+"count": 34
 },
 {
 "key": "afford",
@@ -2046,7 +2046,7 @@
 },
 {
 "key": "family",
-"count": 14
+"count": 13
 },
 {
 "key": "coop",
@@ -2066,19 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yluji2",
-"t": 1797385451,
-"topics": [
-"schools",
-"family"
-]
-},
-{
-"id": "t3_1ylqkee",
-"t": 1797385451,
-"topics": []
-},
 {
 "id": "t3_1yll6cj",
 "t": 1797386348,
@@ -6293,9 +6280,43 @@
 "id": "t3_1yqevbk",
 "t": 1797886319,
 "topics": []
+},
+{
+"id": "t3_1yqgosc",
+"t": 1797888131,
+"topics": []
+},
+{
+"id": "t3_1yqeh6w",
+"t": 1797888131,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqgosc",
+"title": "NJ movie theaters could soon sell alcohol under new bill",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqgosc/nj_movie_theaters_could_soon_sell_alcohol_under/",
+"t": 1797888131,
+"author": "",
+"lists": [],
+"snippet": "63 votes, 40 comments. Knocking back a cocktail while catching a movie sounds like a dream for some. In New Jersey, that dream could become a ...",
+"why": ""
+},
+{
+"id": "t3_1yqeh6w",
+"title": "Mission to Deliver PAC",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqeh6w/mission_to_deliver_pac/",
+"t": 1797888131,
+"author": "",
+"lists": [],
+"snippet": "I just received a flyer in the mail from Mission to Deliver PAC, attempting to bolster our governor's lackluster job performance during her first\u2026",
+"why": ""
+},
 {
 "id": "t3_1yno085",
 "title": "Should I get a structural engineer to check out a house's foundation based on a rumor?",
@@ -13470,30 +13491,6 @@
 "author": "",
 "lists": [],
 "snippet": "Welcome to Ez Pass where A charge to cross a bridge for 2.50 Is not enough it's not enough But you know what would be nifty?",
-"why": ""
-},
-{
-"id": "t3_1ynyhui",
-"title": "ISO room for 1400 in UWS/UES or brooklyn",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ynyhui/iso_room_for_1400_in_uwsues_or_brooklyn/",
-"t": 1797614605,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! My name is Sol and I'm a 26 (F) looking for a room in NYC. My preferred locations are the UWS, UES, BedStuy, and Bushwick, ...",
-"why": ""
-},
-{
-"id": "t3_1ynx4dk",
-"title": "Anyone know where that musical horn every morning comes from?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ynx4dk/anyone_know_where_that_musical_horn_every_morning/",
-"t": 1797614599,
-"author": "",
-"lists": [],
-"snippet": "I work from home and every day around 9:30am hear a musical horn. It's always the same jingle. I'm dying to know.",
 "why": ""
 }
 ],
