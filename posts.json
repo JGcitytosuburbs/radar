@@ -1,5 +1,5 @@
 {
-"checked": 1797826228,
+"checked": 1797827127,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2052,21 +2052,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylmkc4",
-"t": 1797363589,
-"topics": []
-},
-{
-"id": "t3_1yllg2b",
-"t": 1797363589,
-"topics": []
-},
-{
-"id": "t3_1yljf6s",
-"t": 1797363589,
-"topics": []
-},
 {
 "id": "t3_1yl32be",
 "t": 1797363589,
@@ -6291,9 +6276,60 @@
 "id": "t3_1ypwjyf",
 "t": 1797826181,
 "topics": []
+},
+{
+"id": "t3_1ypw3gs",
+"t": 1797827080,
+"topics": []
+},
+{
+"id": "t3_1ypv9aj",
+"t": 1797827080,
+"topics": []
+},
+{
+"id": "t3_1ypvxwt",
+"t": 1797827080,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypw3gs",
+"title": "26M and 27F in Newport, we know basically nobody here. Anyone want to grab a drink?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypw3gs/26m_and_27f_in_newport_we_know_basically_nobody/",
+"t": 1797827080,
+"author": "",
+"lists": [],
+"snippet": "Stuff we like: trying new bars and restaurants, cafes, movies, museums. We play a lot of board games, mostly against each other, which is getting old ...",
+"why": ""
+},
+{
+"id": "t3_1ypv9aj",
+"title": "Sirens and Megaphone around Hamilton Park?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypv9aj/sirens_and_megaphone_around_hamilton_park/",
+"t": 1797827080,
+"author": "",
+"lists": [],
+"snippet": "I hear police sirens followed by a repeated message on a loud megaphone downtown..close to Hamilton Park. Sounds like they are telling people to ...",
+"why": ""
+},
+{
+"id": "t3_1ypvxwt",
+"title": "Tickets Suspended through Jan 4?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypvxwt/tickets_suspended_through_jan_4/",
+"t": 1797827080,
+"author": "",
+"lists": [],
+"snippet": "Does this mean we don't need to move cars for street sweeping until Jan 4? I only see this info on the website, nothing on X or their instagram.",
+"why": ""
+},
 {
 "id": "t3_1ypvzk2",
 "title": "What should I offer on this house?",
@@ -13457,44 +13493,8 @@
 "lists": [],
 "snippet": "I'm a Data engineer with 4 years of experience on F1 STEM OPT right now. Graduated 2025 Dec - Masters in Comp Science, NJ.",
 "why": ""
-},
-{
-"id": "t3_1ynf2d4",
-"title": "Public Access show from the 80's & 90's",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynf2d4/public_access_show_from_the_80s_90s/",
-"t": 1797553878,
-"author": "",
-"lists": [],
-"snippet": "Does anyone remember the name of a NJ public access tv show hosted by a guy that drove a hearse? I remember he wore all black, maybe a trench ...",
-"why": ""
-},
-{
-"id": "t3_1ynggvv",
-"title": "Driving around NJ lately is like\u2026",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynggvv/driving_around_nj_lately_is_like/",
-"t": 1797553878,
-"author": "",
-"lists": [],
-"snippet": "10% of us: \"I'm driving past these cones anyway. I bet its bullshit\"",
-"why": ""
-},
-{
-"id": "https://www.nj.com/galleries/FBTA4C6TAFGZFLIZKLZSJT4WUY/",
-"title": "Boys Basketball: Ridgewood vs Teaneck, December 17, 2026 - nj.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/galleries/FBTA4C6TAFGZFLIZKLZSJT4WUY/",
-"t": 1797551147,
-"author": "",
-"lists": [],
-"snippet": "Ridgewood vs Teaneck boys basketball game at Ridgewood High School in Ridgewood, NJ on Thursday, December 17, 2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 110
+"checked_today": 113
 }
