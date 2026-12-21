@@ -1,5 +1,5 @@
 {
-"checked": 1797830740,
+"checked": 1797831641,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2024,7 +2024,7 @@
 },
 {
 "key": "afford",
-"count": 32
+"count": 31
 },
 {
 "key": "commute",
@@ -2052,43 +2052,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylhe8k",
-"t": 1797363592,
-"topics": []
-},
-{
-"id": "t3_1ylm1zz",
-"t": 1797363594,
-"topics": []
-},
-{
-"id": "t3_1ylmo40",
-"t": 1797363594,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yln808",
-"t": 1797363594,
-"topics": []
-},
-{
-"id": "t3_1ylijd0",
-"t": 1797363594,
-"topics": []
-},
-{
-"id": "t3_1ylk1k4",
-"t": 1797363594,
-"topics": []
-},
-{
-"id": "t3_1ylj706",
-"t": 1797363594,
-"topics": []
-},
 {
 "id": "t3_1ylihfh",
 "t": 1797363594,
@@ -6285,9 +6248,128 @@
 "id": "t3_1ypx6ab",
 "t": 1797829798,
 "topics": []
+},
+{
+"id": "t3_1ypti1l",
+"t": 1797831592,
+"topics": []
+},
+{
+"id": "t3_1ypxsmr",
+"t": 1797831592,
+"topics": []
+},
+{
+"id": "t3_1yptb0t",
+"t": 1797831592,
+"topics": []
+},
+{
+"id": "t3_1yptck9",
+"t": 1797831592,
+"topics": []
+},
+{
+"id": "t3_1ypvp9j",
+"t": 1797831592,
+"topics": []
+},
+{
+"id": "t3_1ypumlv",
+"t": 1797831592,
+"topics": []
+},
+{
+"id": "t3_1yptpj6",
+"t": 1797831592,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypti1l",
+"title": "Moving to JC with a reactive dog?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypti1l/moving_to_jc_with_a_reactive_dog/",
+"t": 1797831592,
+"author": "",
+"lists": [],
+"snippet": "He's leash-reactive around other dogs (mostly barking) but does pretty well as long as we have enough space to create some distance. He's also a bit ...",
+"why": ""
+},
+{
+"id": "t3_1ypxsmr",
+"title": "Got attacked. Pepper spray saved me!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypxsmr/got_attacked_pepper_spray_saved_me/",
+"t": 1797831592,
+"author": "",
+"lists": [],
+"snippet": "I was walking from the JSQ path to my home at 10:30 pm. People were sitting on their porches and smoking. Out of nowhere, a crazy man comes ...",
+"why": ""
+},
+{
+"id": "t3_1yptb0t",
+"title": "Best dosa?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yptb0t/best_dosa/",
+"t": 1797831592,
+"author": "",
+"lists": [],
+"snippet": "Sapthagiri (especially if like a little chew on the inside while being crisp on the outside). Sevenyearsalurker.",
+"why": ""
+},
+{
+"id": "t3_1yptck9",
+"title": "\"Pigs are flying\" / \"Hell froze over.\" The JC website has sweeper information!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yptck9/pigs_are_flying_hell_froze_over_the_jc_website/",
+"t": 1797831592,
+"author": "",
+"lists": [],
+"snippet": "I know the flyer was posted on here and people called and verified (link below) Has anyone got this?\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypvp9j",
+"title": "Blank Street",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypvp9j/blank_street/",
+"t": 1797831592,
+"author": "",
+"lists": [],
+"snippet": "Looks like Trader Joe's is close to opening. Did Blank Street get scrapped? Haven't seen any updates and there was a lot of controversy about ...",
+"why": ""
+},
+{
+"id": "t3_1ypumlv",
+"title": "Struffoli",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ypumlv/struffoli/",
+"t": 1797831592,
+"author": "",
+"lists": [],
+"snippet": "Closest sure bet I know is Sorellina in Hoboken, they make it for the holidays. I'd call before heading over though, seasonal stuff like that ...",
+"why": ""
+},
+{
+"id": "t3_1yptpj6",
+"title": "Just minimally competent plumber, please",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yptpj6/just_minimally_competent_plumber_please/",
+"t": 1797831592,
+"author": "",
+"lists": [],
+"snippet": "I've had two guys come by and I am still having problems with my kitchen sink. Any well vetted plumbers please? Please please please please.",
+"why": ""
+},
 {
 "id": "t3_1ypx4yg",
 "title": "NJ state health insurance",
@@ -13403,92 +13485,8 @@
 "lists": [],
 "snippet": "Theres a Jolliebee on 440 and one in JSQ, I got you my boy.",
 "why": ""
-},
-{
-"id": "t3_1ynic40",
-"title": "pls help path fare evasion",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ynic40/pls_help_path_fare_evasion/",
-"t": 1797560356,
-"author": "",
-"lists": [],
-"snippet": "I'm an F-1 student and recently received a PATH fare-evasion summons in NJ. My card didn't work after 2\u20133 taps, so I tried another card.",
-"why": ""
-},
-{
-"id": "t3_1yngg1y",
-"title": "Lost item at liberty state park",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yngg1y/lost_item_at_liberty_state_park/",
-"t": 1797560356,
-"author": "",
-"lists": [],
-"snippet": "Today i lost a grey pouch with a camara and it was a special gift. I'm begging if anyone foun it to text me or reply.",
-"why": ""
-},
-{
-"id": "t3_1ynho6n",
-"title": "Seeing the announcement that Las Vegas is getting a new NBA team and Seattle is ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynho6n/seeing_the_announcement_that_las_vegas_is_getting/",
-"t": 1797560351,
-"author": "",
-"lists": [],
-"snippet": "104 votes, 33 comments. I used to take my kid to Nets games in the 90'sand early 00's when they were good and the crowds were so quiet you could ...",
-"why": ""
-},
-{
-"id": "t3_1ynh95i",
-"title": "State Grand Jury Duty in college?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynh95i/state_grand_jury_duty_in_college/",
-"t": 1797560351,
-"author": "",
-"lists": [],
-"snippet": "I recently received a summons to serve as a State Grand Juror in February. I'm a full-time college student, and although I attend and dorm at a\u2026",
-"why": ""
-},
-{
-"id": "t3_1ynipwx",
-"title": "Does anyone know what happened on 295 north near Bordentown?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynipwx/does_anyone_know_what_happened_on_295_north_near/",
-"t": 1797560351,
-"author": "",
-"lists": [],
-"snippet": "I was heading southbound during the evening rush hour and noticed the northbound side was completely closed down a bit north of Bordentown.",
-"why": ""
-},
-{
-"id": "t3_1ynhc5b",
-"title": "Iso flemish giant rabbit",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynhc5b/iso_flemish_giant_rabbit/",
-"t": 1797560351,
-"author": "",
-"lists": [],
-"snippet": "Seems impossible to find one that is FIXED AND VACCINATED! But I am still looking! If you're looking to rehome or have a flemish giant rabbit for\u2026",
-"why": ""
-},
-{
-"id": "t3_1ynhqjl",
-"title": "Njdot engineer trainee interview (bsip)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynhqjl/njdot_engineer_trainee_interview_bsip/",
-"t": 1797560351,
-"author": "",
-"lists": [],
-"snippet": "I have an upcoming interview with NJDOT's Bureau of Safety Improvement Programs (BSIP) for an Engineer Trainee Transportation position.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 121
+"checked_today": 128
 }
