@@ -1,5 +1,5 @@
 {
-"checked": 1797870209,
+"checked": 1797871124,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2024,11 +2024,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yljolj",
-"t": 1797367202,
-"topics": []
-},
 {
 "id": "t3_1ylomjz",
 "t": 1797367202,
@@ -6253,9 +6248,38 @@
 "id": "t3_1yq69tv",
 "t": 1797869257,
 "topics": []
+},
+{
+"id": "t3_1ypzs6d",
+"t": 1797871080,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yq4tv2",
+"title": "no good comps to use for pricing, but I'm convinced the flip we're interested in is still way ...",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yq4tv2/no_good_comps_to_use_for_pricing_but_im_convinced/",
+"t": 1797871087,
+"author": "",
+"lists": [],
+"snippet": "we are looking at buying a house in an older, established neighborhood in a suburb of of a tech City in the South. The neighborhood has larger ...",
+"why": ""
+},
+{
+"id": "t3_1ypzs6d",
+"title": "I really want to move to NYC after graduating, but I have no idea how to make it happen. Advice?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ypzs6d/i_really_want_to_move_to_nyc_after_graduating_but/",
+"t": 1797871080,
+"author": "",
+"lists": [],
+"snippet": "I'm 21, graduating with a degree in MIS/business in spring 2027, and I've really been hoping to move to New York by fall 2027.",
+"why": ""
+},
 {
 "id": "t3_1ypr6me",
 "title": "Studio Apt Midtown East Takeover Lease",
@@ -12978,14 +13002,14 @@
 },
 {
 "id": "t3_1ynok8d",
-"title": "r/movingtoNYC on Reddit: Is it easier to stay out late without it effecting sleep/work since NY ...",
+"title": "Is it easier to stay out late without it effecting sleep/work since NY always has something ...",
 "sub": "movingtoNYC",
 "where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynok8d/is_it_easier_to_stay_out_late_without_it/",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynok8d/is_it_easier_to_stay_out_late_without_it/video/",
 "t": 1797608300,
 "author": "",
 "lists": [],
-"snippet": "30 votes, 24 comments. As a visitor it was easy to be up past midnight but I certainly wouldn't push it that far but maybe on occasion if I lived\u2026",
+"snippet": "58 votes, 43 comments. As a visitor it was easy to be up past midnight but I certainly wouldn't push it that far but maybe on occasion if I lived\u2026",
 "why": ""
 },
 {
@@ -13431,32 +13455,8 @@
 "lists": [],
 "snippet": "I've done the BFF app, the meetup and strangers get dinner concept , the \"we should totally hang out again!\" that never happens.",
 "why": ""
-},
-{
-"id": "t3_1ynjut3",
-"title": "Best Indian Food for Sit down/Date?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ynjut3/best_indian_food_for_sit_downdate/",
-"t": 1797584049,
-"author": "",
-"lists": [],
-"snippet": "I've heard great things! Looking forward to trying it soon. Educational_Answer22. \u2022. in 4h. Punjab Meet House or Bricklane Curry House.",
-"why": ""
-},
-{
-"id": "t3_1ynn9wd",
-"title": "Unsecured road covers on Palisade",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ynn9wd/unsecured_road_covers_on_palisade/",
-"t": 1797584049,
-"author": "",
-"lists": [],
-"snippet": "Covers over the road work on Palisade are unsecured and making the loudest banging noises in history r.i.p. to all sleepers\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 117
+"checked_today": 118
 }
