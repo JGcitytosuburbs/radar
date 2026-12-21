@@ -1,5 +1,5 @@
 {
-"checked": 1797812764,
+"checked": 1797813667,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2053,16 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl6rfu",
-"t": 1797326644,
-"topics": []
-},
-{
-"id": "t3_1ykv1br",
-"t": 1797326644,
-"topics": []
-},
 {
 "id": "t3_1yl7th2",
 "t": 1797326644,
@@ -6296,9 +6286,43 @@
 "id": "t3_1ypssn0",
 "t": 1797812716,
 "topics": []
+},
+{
+"id": "t3_1ypshzb",
+"t": 1797813628,
+"topics": []
+},
+{
+"id": "t3_1yprxsl",
+"t": 1797813628,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypshzb",
+"title": "Could this unit be stabilized?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypshzb/could_this_unit_be_stabilized/",
+"t": 1797813628,
+"author": "",
+"lists": [],
+"snippet": "I live in a building with a mix of market rate and stabilized units. A unit just opened up and there hasn't been much work done - replaced ...",
+"why": ""
+},
+{
+"id": "t3_1yprxsl",
+"title": "Fidi studio lease takeover | $4,195",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yprxsl/fidi_studio_lease_takeover_4195/",
+"t": 1797813628,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm looking for someone to take over my lease for a spacious studio in the Financial District starting in the new year (flexible ...",
+"why": ""
+},
 {
 "id": "t3_1ypssn0",
 "title": "Monthly Parking Garage Uptown",
@@ -13474,32 +13498,8 @@
 "lists": [],
 "snippet": "The apartment building rejects it without providing any reason. But gave two options: one month extra rent to surrender / release. Or vacate FIRST and ...",
 "why": ""
-},
-{
-"id": "t3_1yn8jex",
-"title": "[$2500] East Village Room Listing",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yn8jex/2500_east_village_room_listing/",
-"t": 1797539275,
-"author": "",
-"lists": [],
-"snippet": "The room: $2500 a month. Street-facing massive window. Unfurnished. Heat and water are included. Electricity and wifi are split with the roommates.",
-"why": ""
-},
-{
-"id": "t3_1ynbeyo",
-"title": "How's my loan estimate looking?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ynbeyo/hows_my_loan_estimate_looking/",
-"t": 1797539272,
-"author": "",
-"lists": [],
-"snippet": "I've attached both the original interest rate estimate (7.25%) along with a second estimate of us purchasing 1 point down (6.875%). 30 year\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 106
+"checked_today": 108
 }
