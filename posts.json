@@ -1,5 +1,5 @@
 {
-"checked": 1797827127,
+"checked": 1797828040,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2020,7 +2020,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 39
+"count": 38
 },
 {
 "key": "afford",
@@ -2052,38 +2052,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl32be",
-"t": 1797363589,
-"topics": []
-},
-{
-"id": "t3_1ylhc1n",
-"t": 1797363589,
-"topics": []
-},
-{
-"id": "t3_1ylhopj",
-"t": 1797363589,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yli194",
-"t": 1797363589,
-"topics": []
-},
-{
-"id": "t3_1ylhlw8",
-"t": 1797363589,
-"topics": []
-},
-{
-"id": "t3_1yli81n",
-"t": 1797363589,
-"topics": []
-},
 {
 "id": "t3_1ylnpgs",
 "t": 1797363592,
@@ -6291,9 +6259,111 @@
 "id": "t3_1ypvxwt",
 "t": 1797827080,
 "topics": []
+},
+{
+"id": "t3_1yprqqy",
+"t": 1797828001,
+"topics": []
+},
+{
+"id": "t3_1ypqpaw",
+"t": 1797828001,
+"topics": []
+},
+{
+"id": "t3_1ypv6i4",
+"t": 1797828001,
+"topics": []
+},
+{
+"id": "t3_1ypwkk9",
+"t": 1797828001,
+"topics": []
+},
+{
+"id": "t3_1ypuufs",
+"t": 1797828001,
+"topics": []
+},
+{
+"id": "t3_1ypv5hh",
+"t": 1797828001,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yprqqy",
+"title": "$2100 Studio Apt in Elmhurst",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yprqqy/2100_studio_apt_in_elmhurst/",
+"t": 1797828001,
+"author": "",
+"lists": [],
+"snippet": "Awesome studio apt in Elmhurst, Queens. Address: 42-22 Ketcham St Heat and hot water are included Building amenities include elevator, ...",
+"why": ""
+},
+{
+"id": "t3_1ypqpaw",
+"title": "2 Bedroom Lease Takeover Crown Heights",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypqpaw/2_bedroom_lease_takeover_crown_heights/",
+"t": 1797828001,
+"author": "",
+"lists": [],
+"snippet": "2 beds 1 bath Lease Takeover beginning January 1st to March 31st WITH OPTION TO RENEW LEASE. Rent is $4080. Washer/Dryer and Dishwasher in-unit\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypv6i4",
+"title": "BEWARE OF SCAM",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypv6i4/beware_of_scam/",
+"t": 1797828001,
+"author": "",
+"lists": [],
+"snippet": "Guy posing as \"Kevin Burke\" listed an apartment in Turtle Bay NYC. I back-checked their number, 6282725344, and found 3 different listings in\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypwkk9",
+"title": "Seeking sublet/house sit/pet sit APRIL 2027 :)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypwkk9/seeking_sublethouse_sitpet_sit_april_2027/",
+"t": 1797828001,
+"author": "",
+"lists": [],
+"snippet": "Hello! My partner and will be traveling to NYC in April from Melbourne, Australia and are looking for a sublet/house sit/pet sit for either the ...",
+"why": ""
+},
+{
+"id": "t3_1ypuufs",
+"title": "Crown Heights safety",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypuufs/crown_heights_safety/",
+"t": 1797828001,
+"author": "",
+"lists": [],
+"snippet": "Hello! Looking at an apartment in crown heights, not familiar with the area so would love to hear about your experiences with safety here.",
+"why": ""
+},
+{
+"id": "t3_1ypv5hh",
+"title": "$2,900 Hell's Kitchen 1BR Lease Takeover",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypv5hh/2900_hells_kitchen_1br_lease_takeover/",
+"t": 1797828001,
+"author": "",
+"lists": [],
+"snippet": "1 BR lease take over in Hell's Kitchen! Located on the 3rd floor with dishwasher. Laundromat is right next door.",
+"why": ""
+},
 {
 "id": "t3_1ypw3gs",
 "title": "26M and 27F in Newport, we know basically nobody here. Anyone want to grab a drink?",
@@ -13421,80 +13491,8 @@
 "lists": [],
 "snippet": "Summit vs. Loveland. Dec 17, 2026 | 5:00 PM PST. Loveland, CO \u00b7 Junior Varsity Girls Basketball. Summit High School logo St. Mary's High School logo.",
 "why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-southern-miss-dec-19-2026-21f65f41/",
-"title": "James Madison vs Southern Miss College Basketball Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-basketball/events/james-madison-vs-southern-miss-dec-19-2026-21f65f41/",
-"t": 1797557948,
-"author": "",
-"lists": [],
-"snippet": "Who will win the December 19 James Madison vs Southern Miss Men's College Basketball game? Get paid $1 per contract when your prediction is ...",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/tennessee/girls-basketball/games/7294074-summit-vs-columbia-academy",
-"title": "Summit vs Columbia Academy Girls Basketball - Dec 17, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/tennessee/girls-basketball/games/7294074-summit-vs-columbia-academy",
-"t": 1797557634,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Summit vs Columbia Academy Tennessee game on Dec 17, 2026.",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=JIf1uVcxhwQ",
-"title": "LIVE Waterville-Elysian-Morristown vs Central Varsity Basketball - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=JIf1uVcxhwQ",
-"t": 1797555523,
-"author": "",
-"lists": [],
-"snippet": "Waterville-Elysian-Morristown vs Central - 2026 Minnesota High School Basketball Live Stream : Waterville-Elysian-Morristown Buccaneers High ...",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/nj-boys-basketball-results-and-recaps-for-thursday-dec-17.html",
-"title": "N.J. boys basketball: Results and recaps for Thursday, Dec. 17",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/nj-boys-basketball-results-and-recaps-for-thursday-dec-17.html",
-"t": 1797554934,
-"author": "",
-"lists": [],
-"snippet": "Ridgewood vs Teaneck boys basketball game at Ridgewood High School in ... Hoboken vs. Empowerment Academy Charter at Sacred Heart ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/tn/basketball/game/liberty-tech-magnet-jackson-vs-madison-jackson/1-15-2027/?c=79cb7052-5cdb-4302-bc01-c7f5b99373a2",
-"title": "Madison vs Liberty Tech Magnet | Basketball | 01/15/2027 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tn/basketball/game/liberty-tech-magnet-jackson-vs-madison-jackson/1-15-2027/?c=79cb7052-5cdb-4302-bc01-c7f5b99373a2",
-"t": 1797554925,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has an away conference game @ Liberty Tech Magnet (Jackson, TN) on Friday, January 15 @ 7:30p.",
-"why": ""
-},
-{
-"id": "t3_1yngbar",
-"title": "Looking for an IT opportunity",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yngbar/looking_for_an_it_opportunity/",
-"t": 1797553882,
-"author": "",
-"lists": [],
-"snippet": "I'm a Data engineer with 4 years of experience on F1 STEM OPT right now. Graduated 2025 Dec - Masters in Comp Science, NJ.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 113
+"checked_today": 118
 }
