@@ -1,8 +1,22 @@
 {
-"checked": 1797822594,
+"checked": 1797823495,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ypvdbu",
+"title": "Heating rules 65 at night 68 during the day - landlord responsibilities?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypvdbu/heating_rules_65_at_night_68_during_the_day/",
+"t": 1797823442,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "read your lease. Consult a real estate attorney. start looking for a new apartment.",
+"why": ""
+},
 {
 "id": "t3_1ypq0g5",
 "title": "How do I provide proof of past rental payments when I've been in an informal rent arrangement?",
@@ -2024,11 +2038,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylo1zi",
-"t": 1797363589,
-"topics": []
-},
 {
 "id": "t3_1yln0hl",
 "t": 1797363589,
@@ -6265,6 +6274,11 @@
 "id": "t3_1yptz2a",
 "t": 1797822546,
 "topics": []
+},
+{
+"id": "t3_1ypvdbu",
+"t": 1797823442,
+"topics": []
 }
 ],
 "held": [
@@ -7397,6 +7411,18 @@
 "why": ""
 },
 {
+"id": "https://www.vamoseventos.com/event/lovb-madison-vs-lovb-salt-lake-39eac68a-2b7f-4ab3-b191-8bf1f0cadfae",
+"title": "LOVB Madison vs. LOVB Salt Lake (18 Feb 2027) | Verified Tickets From $24.44 (15% OFF)",
+"sub": "",
+"where": "vamoseventos.com",
+"url": "https://www.vamoseventos.com/event/lovb-madison-vs-lovb-salt-lake-39eac68a-2b7f-4ab3-b191-8bf1f0cadfae",
+"t": 1797775433,
+"author": "",
+"lists": [],
+"snippet": "Get tickets, schedule, and venue details for LOVB Madison vs. LOVB Salt Lake at Veterans Memorial Coliseum At Alliant Energy Center in Madison.",
+"why": ""
+},
+{
 "id": "t3_1ypdc5g",
 "title": "Why don't they want it? Why hasn't it sold?",
 "sub": "FirstTimeHomeBuyer",
@@ -7502,6 +7528,18 @@
 "author": "",
 "lists": [],
 "snippet": "Madison vs. Blackfoot. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 19, 2026 | 6:30 PM PST | Blackfoot, ID. Explore More. Bobcats Basketball Madison ...",
+"why": ""
+},
+{
+"id": "https://get.nfhsnetwork.com/events/chatham-high-school-chatham-va/gamc95e3ff4cc",
+"title": "Chatham vs Galileo Magnet - Girls Junior Varsity Basketball 01/26/2027 | Live & On Demand",
+"sub": "",
+"where": "get.nfhsnetwork.com",
+"url": "https://get.nfhsnetwork.com/events/chatham-high-school-chatham-va/gamc95e3ff4cc",
+"t": 1797765278,
+"author": "",
+"lists": [],
+"snippet": "Watch the Chatham vs Galileo Magnet - Girls Junior Varsity Basketball 01/26/2027 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -13443,32 +13481,8 @@
 "lists": [],
 "snippet": "Thanks for reposting a post made on Jersey City to Jersey City.",
 "why": ""
-},
-{
-"id": "t3_1yndwp6",
-"title": "Anyone wants to meet for a drink?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yndwp6/anyone_wants_to_meet_for_a_drink/",
-"t": 1797550478,
-"author": "",
-"lists": [],
-"snippet": "Just feeling like going out for a drink and meeting someone new. Anyone interested now? Newport/grove area please. 34m here.",
-"why": ""
-},
-{
-"id": "t3_1ynez9k",
-"title": "Job Market is Pitiful.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynez9k/job_market_is_pitiful/",
-"t": 1797550474,
-"author": "",
-"lists": [],
-"snippet": "I have been looking for a job for months. I used to be a hub supervisor at a company contracted to clean airplanes. that ended when a new company\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 113
+"checked_today": 114
 }
