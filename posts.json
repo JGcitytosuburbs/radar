@@ -1,5 +1,5 @@
 {
-"checked": 1797861728,
+"checked": 1797862849,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2000,7 +2000,7 @@
 },
 {
 "key": "commute",
-"count": 25
+"count": 26
 },
 {
 "key": "family",
@@ -2024,11 +2024,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylishs",
-"t": 1797363600,
-"topics": []
-},
 {
 "id": "t3_1ylgz4x",
 "t": 1797363600,
@@ -6249,9 +6244,28 @@
 "id": "t3_1yq51v9",
 "t": 1797857767,
 "topics": []
+},
+{
+"id": "t3_1yq5g5y",
+"t": 1797862799,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yq5g5y",
+"title": "Person fatally struck by NJ Transit train in Fair Lawn; Bergen County Line service suspended",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yq5g5y/person_fatally_struck_by_nj_transit_train_in_fair/",
+"t": 1797862799,
+"author": "",
+"lists": [],
+"snippet": "An out-of-service train struck the person near Broadway Station early Monday morning, according to NJ Transit.",
+"why": ""
+},
 {
 "id": "t3_1yq51v9",
 "title": "Is tipping the leasing office staff common in luxury buildings now?",
@@ -13439,20 +13453,8 @@
 "lists": [],
 "snippet": "Westfield vs Hamilton Southeastern (Boys) Mar 25, 2024. 400, 1:05.77, 30th (F). 800, 2:47.98, 28th (F). Westfield vs Fishers-Boys Apr 25, 2023. 1600 ...",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/5314368258/basketball/video/live-and-upcoming",
-"title": "Madison High School Basketball Live and Upcoming Games - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/5314368258/basketball/video/live-and-upcoming",
-"t": 1797576755,
-"author": "",
-"lists": [],
-"snippet": "... Madison vs. Geneva. Jan 26, 2027 | 2:30 PM PST. Geneva, OH \u00b7 Varsity Boys Basketball. Madison High School logo Geneva High School logo. JAN 26 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 112
+"checked_today": 113
 }
