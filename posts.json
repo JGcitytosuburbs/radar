@@ -1,5 +1,5 @@
 {
-"checked": 1797828931,
+"checked": 1797829848,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2020,7 +2020,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 38
+"count": 37
 },
 {
 "key": "afford",
@@ -2036,7 +2036,7 @@
 },
 {
 "key": "coop",
-"count": 6
+"count": 5
 },
 {
 "key": "taxes",
@@ -2052,25 +2052,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylnpgs",
-"t": 1797363592,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yllx8r",
-"t": 1797363592,
-"topics": []
-},
-{
-"id": "t3_1ylj7av",
-"t": 1797363592,
-"topics": [
-"coop"
-]
-},
 {
 "id": "t3_1ylhe8k",
 "t": 1797363592,
@@ -6289,9 +6270,72 @@
 "id": "t3_1ypv5hh",
 "t": 1797828001,
 "topics": []
+},
+{
+"id": "t3_1ypx4yg",
+"t": 1797829798,
+"topics": []
+},
+{
+"id": "t3_1ypxpat",
+"t": 1797829798,
+"topics": []
+},
+{
+"id": "t3_1ypx6ab",
+"t": 1797829798,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypx4yg",
+"title": "NJ state health insurance",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypx4yg/nj_state_health_insurance/",
+"t": 1797829798,
+"author": "",
+"lists": [],
+"snippet": "For the state employees here, how does the bcbs plan work with Medicare? I was poking around. It seems it's sort of like a medigap plan, but you\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypxpat",
+"title": "Our Jersey Boy has passed",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypxpat/our_jersey_boy_has_passed/",
+"t": 1797829798,
+"author": "",
+"lists": [],
+"snippet": "Frankie Valli has died at 92. He was the lead singer of the legendary vocal group The Four Seasons \u2014 which inspired the Broadway show and film ...",
+"why": ""
+},
+{
+"id": "t3_1ypx6ab",
+"title": "Jobs",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypx6ab/jobs/",
+"t": 1797829798,
+"author": "",
+"lists": [],
+"snippet": "Anyone in here work for njcourts or the water/sewer plant? I just applied to both bc I'm looking to get out of my current job. Do you like it?",
+"why": ""
+},
+{
+"id": "t3_1ypy0xc",
+"title": "Rest in peace Frankie Valli",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypy0xc/rest_in_peace_frankie_valli/",
+"t": 1797829798,
+"author": "",
+"lists": [],
+"snippet": "57 votes, 10 comments. Dear grim reaper, you are missing your mark. It's to the southwest of here in a place called DC. Sincerely the human race.",
+"why": ""
+},
 {
 "id": "t3_1yprqqy",
 "title": "$2100 Studio Apt in Elmhurst",
@@ -13443,56 +13487,8 @@
 "lists": [],
 "snippet": "I have an upcoming interview with NJDOT's Bureau of Safety Improvement Programs (BSIP) for an Engineer Trainee Transportation position.",
 "why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/tennessee/basketball/games/7305523-maplewood-vs-stratford/preview",
-"title": "Preview - Maplewood vs Stratford Boys Basketball - Dec 18, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/tennessee/basketball/games/7305523-maplewood-vs-stratford/preview",
-"t": 1797559818,
-"author": "",
-"lists": [],
-"snippet": "View the preview from the Maplewood vs Stratford Tennessee game on Dec 18, 2026.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/rim-of-the-world-high-school-lake-arrowhead-ca/basketball/video/live-and-upcoming?gender=boys&level=varsity",
-"title": "Rim of the World High School Boys Varsity Basketball Live and Upcoming Games",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/rim-of-the-world-high-school-lake-arrowhead-ca/basketball/video/live-and-upcoming?gender=boys&level=varsity",
-"t": 1797559247,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs. RHS. Dec 18, 2026 | 6:30 PM PST. Lake Arrowhead, CA \u00b7 Varsity Boys Basketball. Rim of the World High School logo Hesperia Christian High ...",
-"why": ""
-},
-{
-"id": "https://basketballquant.com/game/401911986",
-"title": "James Madison vs. GA Southern Prediction & Preview (Jan 13, 2027) | Basketball Quant",
-"sub": "",
-"where": "basketballquant.com",
-"url": "https://basketballquant.com/game/401911986",
-"t": 1797558347,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. GA Southern prediction. Projected score: James Madison 81, GA Southern 74. James Madison by 7, 74% to win.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/a20752a7bb/video/live-and-upcoming",
-"title": "Live and Upcoming Games - Summit High School - Frisco, CO - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/a20752a7bb/video/live-and-upcoming",
-"t": 1797558314,
-"author": "",
-"lists": [],
-"snippet": "Summit vs. Loveland. Dec 17, 2026 | 5:00 PM PST. Loveland, CO \u00b7 Junior Varsity Girls Basketball. Summit High School logo St. Mary's High School logo.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 118
+"checked_today": 121
 }
