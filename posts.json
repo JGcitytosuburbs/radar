@@ -1,5 +1,5 @@
 {
-"checked": 1797854207,
+"checked": 1797855108,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2066,16 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yllkcx",
-"t": 1797363600,
-"topics": []
-},
-{
-"id": "t3_1ylkr0n",
-"t": 1797363600,
-"topics": []
-},
 {
 "id": "t3_1yl86a5",
 "t": 1797363600,
@@ -6291,9 +6281,43 @@
 "id": "t3_1yppjr5",
 "t": 1797854159,
 "topics": []
+},
+{
+"id": "t3_1ypkgz2",
+"t": 1797855056,
+"topics": []
+},
+{
+"id": "t3_1yq3unk",
+"t": 1797855056,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypkgz2",
+"title": "Lets Talk About Newark...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypkgz2/lets_talk_about_newark/",
+"t": 1797855056,
+"author": "",
+"lists": [],
+"snippet": "Ahh yes, Newark. The heart of New Jersey and the heart of 20 minutes traffic delays all thanks to one guy from Pennsylvania visiting the state ...",
+"why": ""
+},
+{
+"id": "t3_1yq3unk",
+"title": "New Jersey is the Best",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yq3unk/new_jersey_is_the_best/",
+"t": 1797855056,
+"author": "",
+"lists": [],
+"snippet": "I saw three Cybertrucks with the plates of \"Go 2 Marz\" \"Hello\" and \"Kafka\"",
+"why": ""
+},
 {
 "id": "t3_1yppjr5",
 "title": "r/jerseycity on Reddit: Time warp or camera glitch? Out of several photos I took in the historic ...",
@@ -13469,32 +13493,8 @@
 "lists": [],
 "snippet": "... Madison vs. Brookville. Dec 16, 2026 | 4:15 PM PST. Brookville, OH \u00b7 Varsity Boys Basketball. Geneva High School logo Madison High School logo. ON ...",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt477752078d",
-"title": "Team Highlights: Varsity Girls Basketball Morristown High School vs. Pope John XXIII High School",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlt477752078d",
-"t": 1797572470,
-"author": "",
-"lists": [],
-"snippet": "Morristown vs. Pope John xxIII. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 17, 2026 | 2:30 PM PST | Sparta, NJ. Explore More. Colonials Basketball ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hltbf44257397",
-"title": "Game Recap: Varsity Girls Basketball Morristown High School vs. Pope John XXIII ... - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hltbf44257397",
-"t": 1797572204,
-"author": "",
-"lists": [],
-"snippet": "Morristown vs. Pope John xxIII. GAME RECAP. Varsity Girls Basketball. Dec 17, 2026 | 2:30 PM PST | Sparta, NJ. Explore More. Colonials Basketball ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 114
+"checked_today": 111
 }
