@@ -1,5 +1,5 @@
 {
-"checked": 1797875285,
+"checked": 1797876282,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2038,11 +2038,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylt7xe",
-"t": 1797376221,
-"topics": []
-},
 {
 "id": "t3_1ylrtsh",
 "t": 1797376224,
@@ -6269,9 +6264,26 @@
 "id": "t3_1yqc2bm",
 "t": 1797875246,
 "topics": []
+},
+{
+"id": "t3_1yqclwy",
+"t": 1797876235,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqclwy",
+"title": "What's it like living in Kingsbridge, Bronx, as a young woman?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yqclwy/whats_it_like_living_in_kingsbridge_bronx_as_a/",
+"t": 1797876235,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm a 21-year-old French woman considering moving to Kingsbridge, near the Kingsbridge Library (291 W 231st St) and the Aldi on\u2026",
+"why": ""
+},
 {
 "id": "t3_1yqc2bm",
 "title": "[Offering] Room in a meditation-focused coliving townhouse in Clinton Hill: sauna, private ...",
@@ -7638,6 +7650,18 @@
 "author": "",
 "lists": [],
 "snippet": "Genuinely it seems like the fire alarms at these buildings go off at least once a day, if not more. I don't live in them, but nearby. Am I crazy?",
+"why": ""
+},
+{
+"id": "https://www.soccervital.com/x-vs-y-soccer-prediction-jggajg844.html",
+"title": "Forward Madison vs Sarasota Paradise Prediction, Tip and Match Preview - SoccerVital",
+"sub": "",
+"where": "soccervital.com",
+"url": "https://www.soccervital.com/x-vs-y-soccer-prediction-jggajg844.html",
+"t": 1797814731,
+"author": "",
+"lists": [],
+"snippet": "Forward Madison vs Sarasota Paradise Prediction: Match preview and expert tips for this USA USL League One clash on Saturday 12th September 2026.",
 "why": ""
 },
 {
@@ -13447,32 +13471,8 @@
 "lists": [],
 "snippet": "58 votes, 43 comments. As a visitor it was easy to be up past midnight but I certainly wouldn't push it that far but maybe on occasion if I lived\u2026",
 "why": ""
-},
-{
-"id": "https://www.youtube.com/playlist?list=PLCqpwDeA65DY",
-"title": "Live Summit Vs. Loveland Basketball 12/17/2026 - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/playlist?list=PLCqpwDeA65DY",
-"t": 1797608287,
-"author": "",
-"lists": [],
-"snippet": "Tap to unmute. Your browser can't play this video. Learn more. Live Summit Vs. Loveland Basketball 12/17/2026. Home.",
-"why": ""
-},
-{
-"id": "t3_1ynvs41",
-"title": "Lenders",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ynvs41/lenders/",
-"t": 1797606104,
-"author": "",
-"lists": [],
-"snippet": "I send an initial email to introduce myself and inquire about services and I either get one response then nothing or no response. These are not people ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 125
+"checked_today": 124
 }
