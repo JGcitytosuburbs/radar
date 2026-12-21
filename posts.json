@@ -1,5 +1,5 @@
 {
-"checked": 1797811853,
+"checked": 1797812764,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2029,7 +2029,7 @@
 },
 {
 "key": "commute",
-"count": 27
+"count": 26
 },
 {
 "key": "family",
@@ -2053,23 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl41kq",
-"t": 1797320857,
-"topics": []
-},
-{
-"id": "t3_1ykv0en",
-"t": 1797326642,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yl6w1z",
-"t": 1797326644,
-"topics": []
-},
 {
 "id": "t3_1yl6rfu",
 "t": 1797326644,
@@ -6298,9 +6281,60 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ypp876",
+"t": 1797812714,
+"topics": []
+},
+{
+"id": "t3_1ypi0ir",
+"t": 1797812714,
+"topics": []
+},
+{
+"id": "t3_1ypssn0",
+"t": 1797812716,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypssn0",
+"title": "Monthly Parking Garage Uptown",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ypssn0/monthly_parking_garage_uptown/",
+"t": 1797812716,
+"author": "",
+"lists": [],
+"snippet": "Looking for a monthly parking garage outside of municipal lots for two cars, ideally uptown - any recommendations or places to stay away from?",
+"why": ""
+},
+{
+"id": "t3_1ypp876",
+"title": "Fuck this and fuck Mikie Sherrill",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypp876/fuck_this_and_fuck_mikie_sherrill/",
+"t": 1797812714,
+"author": "",
+"lists": [],
+"snippet": "Why are you so bent out of shape about this OP? Do you have an ulterior motive here? New Jersey stood to miss out on an estimated $911 million in\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypi0ir",
+"title": "1 in 300 boys are born with hypospadias, yet nobody talks about what happens when ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypi0ir/1_in_300_boys_are_born_with_hypospadias_yet/",
+"t": 1797812714,
+"author": "",
+"lists": [],
+"snippet": "Everyone sees sanitized medical diagrams, and almost nobody talks about the real-life adult reality\u2014especially when childhood reconstructive surgeries ...",
+"why": ""
+},
 {
 "id": "t3_1ypqlde",
 "title": "qc spa vs sojo spa?",
@@ -13463,42 +13497,6 @@
 "author": "",
 "lists": [],
 "snippet": "I've attached both the original interest rate estimate (7.25%) along with a second estimate of us purchasing 1 point down (6.875%). 30 year\u2026",
-"why": ""
-},
-{
-"id": "t3_1ymsb0a",
-"title": "TIL in 1892, New Jersey had a bicycle monorail where commuters pedaled special bikes ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymsb0a/til_in_1892_new_jersey_had_a_bicycle_monorail/",
-"t": 1797539264,
-"author": "",
-"lists": [],
-"snippet": "Important to remember that many roads in this era were dirt, and biking on them was slow going. Fast things went on steel rails (and still do).",
-"why": ""
-},
-{
-"id": "t3_1yn4i8k",
-"title": "Notorious hit man Richard \"the Iceman\" Kuklinski was arrested on this date in 1986 after ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn4i8k/notorious_hit_man_richard_the_iceman_kuklinski/",
-"t": 1797539264,
-"author": "",
-"lists": [],
-"snippet": "Dude was a scumbag AND a liar. Claims to have killed over 200+ people. Dudes a fucking loser that wanted attention and he got it until he died as ...",
-"why": ""
-},
-{
-"id": "t3_1yn6vxc",
-"title": "Kim: \"I'm glad that you're throwing your career staff under the bus\"",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yn6vxc/kim_im_glad_that_youre_throwing_your_career_staff/",
-"t": 1797539264,
-"author": "",
-"lists": [],
-"snippet": "417 votes, 42 comments. Leaders are responsible for the work their department/agency/employees. We shouldn't accept \u201cI don't know/ I'm not aware/ ...",
 "why": ""
 }
 ],
