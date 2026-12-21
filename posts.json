@@ -1,5 +1,5 @@
 {
-"checked": 1797891793,
+"checked": 1797892692,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1928,20 +1928,6 @@
 ],
 "snippet": "I started working in the area and need a place close to work to cut my commute time. I am disabled (chronic pain) and the commute can make or ...",
 "why": ""
-},
-{
-"id": "t3_1yfci6i",
-"title": "What is a known stable of the town you live in? Famous landmark? Famous Celebrity? etc.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yfci6i/what_is_a_known_stable_of_the_town_you_live_in/video/",
-"t": 1796682228,
-"author": "",
-"lists": [
-"nj"
-],
-"snippet": "42 votes, 165 comments. I am suprised more and more that people visit the Columbus flea market. I have only visited there only a handful times in ...",
-"why": ""
 }
 ],
 "moves": [
@@ -2032,7 +2018,7 @@
 },
 {
 "key": "family",
-"count": 13
+"count": 12
 },
 {
 "key": "coop",
@@ -2052,30 +2038,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylvezq",
-"t": 1797386348,
-"topics": []
-},
-{
-"id": "t3_1ylnm6o",
-"t": 1797386388,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1ylvwmx",
-"t": 1797386388,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ylqlyr",
-"t": 1797367328,
-"topics": []
-},
 {
 "id": "t3_1yl2k2n",
 "t": 1797294087,
@@ -6276,9 +6238,91 @@
 "id": "t3_1yqbu2y",
 "t": 1797889940,
 "topics": []
+},
+{
+"id": "t3_1yqg8n6",
+"t": 1797892653,
+"topics": []
+},
+{
+"id": "t3_1yqim7y",
+"t": 1797892653,
+"topics": []
+},
+{
+"id": "t3_1yqfc0b",
+"t": 1797892653,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yqgp1y",
+"t": 1797892653,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqbfon",
+"title": "Calculating excise tax on a property in Washington State",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yqbfon/calculating_excise_tax_on_a_property_in/",
+"t": 1797892655,
+"author": "",
+"lists": [],
+"snippet": "I'm trying to find information to assist a family member with the purchase of the other half of her house from her ex-husband. The situation: The\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqg8n6",
+"title": "Supportive housing 30% and fair market rate",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqg8n6/supportive_housing_30_and_fair_market_rate/",
+"t": 1797892653,
+"author": "",
+"lists": [],
+"snippet": "I was told I would have to pay 30% of my income for one bedroom in a two bedroom housing for supportive housing. However I read that supportive\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqim7y",
+"title": "$770/mo (+ ~$65 util.) | 1 Room in 3BR | PLG (Brooklyn) | Jan 1\u2013Apr 30, 2027 (Option to Extend)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqim7y/770mo_65_util_1_room_in_3br_plg_brooklyn_jan_1apr/",
+"t": 1797892653,
+"author": "",
+"lists": [],
+"snippet": "Subletting one unfurnished room in a 3-bedroom apartment from Jan 1\u2013April 30, 2027, with the option to extend at the end of that period (we'll ...",
+"why": ""
+},
+{
+"id": "t3_1yqfc0b",
+"title": "ISO: February UWS 1/2 Bed w/ Elevator",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqfc0b/iso_february_uws_12_bed_w_elevator/",
+"t": 1797892653,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone. My wife and I are looking at moving to the UWS from Washington Heights in February. We are looking at a budget of around $4k but are\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqgp1y",
+"title": "Furnished Room in Williamsburg 2BR/1BA | Available January 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqgp1y/furnished_room_in_williamsburg_2br1ba_2000month/",
+"t": 1797892653,
+"author": "",
+"lists": [],
+"snippet": "Key details Rent: $2000/month Utilities: electricity and WiFi, about $50\u2013100/month Security deposit: one month's rent Move-in: January 202\u2026",
+"why": ""
+},
 {
 "id": "t3_1yqi2fu",
 "title": "We did it! Long Island NY 670k Cash",
@@ -6469,6 +6513,18 @@
 "author": "",
 "lists": [],
 "snippet": "Fenway Bowl \u2014 James Madison vs Pittsburgh Picks, Prediction, Odds, and Line Movement for Saturday December 26 2026 ... Fenway Park, December 26, 2 p.m. ...",
+"why": ""
+},
+{
+"id": "https://kalshi.com/markets/kxncaaffirsttdteam/college-football-first-team-to-score-a-touchdown/kxncaaffirsttdteam-26dec26jmupitt",
+"title": "James Madison vs Pittsburgh: First Team to Score a TD NCAA Football Odds & Predictions",
+"sub": "",
+"where": "kalshi.com",
+"url": "https://kalshi.com/markets/kxncaaffirsttdteam/college-football-first-team-to-score-a-touchdown/kxncaaffirsttdteam-26dec26jmupitt",
+"t": 1797882295,
+"author": "",
+"lists": [],
+"snippet": "Resolves Yes if James Madison scores the first touchdown in the James Madison vs Pittsburgh college football game originally scheduled for Dec 26, ...",
 "why": ""
 },
 {
@@ -7021,6 +7077,18 @@
 "author": "",
 "lists": [],
 "snippet": "I'm 21, graduating with a degree in MIS/business in spring 2027, and I've really been hoping to move to New York by fall 2027.",
+"why": ""
+},
+{
+"id": "https://fan.hudl.com/usa/or/bend/organization/10335/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI4ZGRhMGRiNjY1ODg1YzNjOGVmZDQ%3D&ot=TEAM&oi=169994",
+"title": "Boys' Varsity Basketball VS Sheldon High School The Fighting Irish - Hudl - Fan",
+"sub": "",
+"where": "fan.hudl.com",
+"url": "https://fan.hudl.com/usa/or/bend/organization/10335/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI4ZGRhMGRiNjY1ODg1YzNjOGVmZDQ%3D&ot=TEAM&oi=169994",
+"t": 1797870405,
+"author": "",
+"lists": [],
+"snippet": "Watch - Summit vs Sheldon \u2022 Game Recap \u2022 Dec 20, 2026 on - Sun, Dec 20, 2026 @ 6:00 PM. Located in Bend, OR. Watch live events, past livestreams ...",
 "why": ""
 },
 {
@@ -13393,90 +13461,6 @@
 "author": "",
 "lists": [],
 "snippet": "goodfellas still holds up every single time. as far back as i can remember lol.",
-"why": ""
-},
-{
-"id": "t3_1yo2t53",
-"title": "PSA: Yield Signs",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yo2t53/psa_yield_signs/",
-"t": 1797620912,
-"author": "",
-"lists": [],
-"snippet": "A yield sign is kind of like a cross between a stop sign and slow-down sign. When there are cars coming, you must stop. Unlike a stop sign, ...",
-"why": ""
-},
-{
-"id": "t3_1yo089r",
-"title": "Leben CS300 - moving from NYC to Paris",
-"sub": "audiophile",
-"where": "r/audiophile",
-"url": "https://www.reddit.com/r/audiophile/comments/1yo089r/leben_cs300_moving_from_nyc_to_paris/",
-"t": 1797619336,
-"author": "",
-"lists": [],
-"snippet": "Leben CS300 - moving from NYC to Paris. Science & Tech. Hey everyone,. I have a prized Leben CS300, and I am planning a move to France. Short of ...",
-"why": ""
-},
-{
-"id": "t3_1yo1xy7",
-"title": "Cat found near 10th and Willow. - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yo1xy7/cat_found_near_10th_and_willow/",
-"t": 1797619109,
-"author": "",
-"lists": [],
-"snippet": "On Wednesday 12/16,I found a young female cat in our apartment building's mailroom. We've posted signs throughout our building but haven't heard\u2026",
-"why": ""
-},
-{
-"id": "t3_1yo2750",
-"title": "126 Bus Driver Abuse - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yo2750/126_bus_driver_abuse/video/",
-"t": 1797619109,
-"author": "",
-"lists": [],
-"snippet": "49 votes, 20 comments. Are there any laws of protection for someone to stand up for a bus driver? The 11:40AM 126 Washington bus today some ...",
-"why": ""
-},
-{
-"id": "t3_1yo1ni4",
-"title": "Used AI to generate a picture of \"Hoboken Church Towers Redesign\" (more in comments)",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yo1ni4/used_ai_to_generate_a_picture_of_hoboken_church/",
-"t": 1797619109,
-"author": "",
-"lists": [],
-"snippet": "This was my original post: https://www.reddit.com/r/Hoboken/comments/1j8fn0b/simcity_hoboken_church_towers_redesign_more_in/ Used AI to generate ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/vhsl/381cb83d0c",
-"title": "Chantilly vs Madison - Invalid DateTime | Live & On Demand - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/vhsl/381cb83d0c",
-"t": 1797618803,
-"author": "",
-"lists": [],
-"snippet": "2013 VHSL Group AAA Boys Lacrosse Championship- James Madison vs Chantilly. FINAL. Invalid DateTime | Invalid DateTime Location TBA. Explore More.",
-"why": ""
-},
-{
-"id": "t3_1ynx187",
-"title": "3,500/mo 1 Bed w/Balcony 67th Beach A-train stop *Hidden Gem*",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ynx187/3500mo_1_bed_wbalcony_67th_beach_atrain_stop/",
-"t": 1797618225,
-"author": "",
-"lists": [],
-"snippet": "INQUIRE via StreetEasy\u2026",
 "why": ""
 }
 ],
