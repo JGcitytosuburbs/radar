@@ -1,5 +1,5 @@
 {
-"checked": 1797883326,
+"checked": 1797884243,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2010,7 +2010,7 @@
 },
 {
 "key": "afford",
-"count": 31
+"count": 32
 },
 {
 "key": "commute",
@@ -2018,7 +2018,7 @@
 },
 {
 "key": "family",
-"count": 13
+"count": 14
 },
 {
 "key": "coop",
@@ -2038,26 +2038,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylvpns",
-"t": 1797385451,
-"topics": []
-},
-{
-"id": "t3_1ylubci",
-"t": 1797385451,
-"topics": []
-},
-{
-"id": "t3_1ylt4mp",
-"t": 1797385451,
-"topics": []
-},
-{
-"id": "t3_1ylwx9d",
-"t": 1797385451,
-"topics": []
-},
 {
 "id": "t3_1ylwu3m",
 "t": 1797385451,
@@ -6269,9 +6249,80 @@
 "id": "t3_1ypt4gz",
 "t": 1797812839,
 "topics": []
+},
+{
+"id": "t3_1yqg1o7",
+"t": 1797884194,
+"topics": [
+"afford",
+"family"
+]
+},
+{
+"id": "t3_1yqfd1t",
+"t": 1797884194,
+"topics": []
+},
+{
+"id": "t3_1yqein3",
+"t": 1797884194,
+"topics": []
+},
+{
+"id": "t3_1yqd735",
+"t": 1797884194,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqg1o7",
+"title": "Sherrill Got This One Right. What Did the NJEA Have Lined Up for the Kid Who Can't Afford a Tutor?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqg1o7/commentary_sherrill_got_this_one_right_what_did/",
+"t": 1797884194,
+"author": "",
+"lists": [],
+"snippet": "Apparently, Governor Mikie Sherrill was supposed to be OK with NJ taxpayers getting a federal tax credit for helping pay for a kid's private ...",
+"why": ""
+},
+{
+"id": "t3_1yqfd1t",
+"title": "r/newjersey on Reddit: Can anyone recommend a good, honest solar panel company? Tired ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqfd1t/can_anyone_recommend_a_good_honest_solar_panel/",
+"t": 1797884194,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for a good honest solar company that does not push leasing, I want to own my panels. I'm located in central jersey area.",
+"why": ""
+},
+{
+"id": "t3_1yqein3",
+"title": "Urbex partners ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqein3/urbex_partners/",
+"t": 1797884194,
+"author": "",
+"lists": [],
+"snippet": "Anyone like to explore, looking to find people who like to explore. Lmk if anyone is interested.",
+"why": ""
+},
+{
+"id": "t3_1yqd735",
+"title": "r/newjersey on Reddit: Ineligible for GetCovered because they said I was eligible for ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqd735/ineligible_for_getcovered_because_they_said_i_was/",
+"t": 1797884194,
+"author": "",
+"lists": [],
+"snippet": "So I'm 31, and currently work part time with no insurance. When I first applied like a month or two ago, they asked for a paystub so I sent a ...",
+"why": ""
+},
 {
 "id": "t3_1yqd16x",
 "title": "East village junior one bedroom with washer/dryer in unit and approx $600-$700 below ...",
@@ -13423,56 +13474,8 @@
 "lists": [],
 "snippet": "Hi, for New Years Eve, are there any little kid activities that allows the kids to do things like the countdown or something of the like?",
 "why": ""
-},
-{
-"id": "t3_1yny2je",
-"title": "Anyone having issues with SpeedX deliveries or packages stuck in Linden, NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yny2je/anyone_having_issues_with_speedx_deliveries_or/",
-"t": 1797613692,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! NJ.com is looking into complaints about SpeedX shipping delays, including packages reportedly sitting in Linden, NJ, ...",
-"why": ""
-},
-{
-"id": "t3_1ynyw1a",
-"title": "FYI. Non-emergency contact upgrade in the works\u2026",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ynyw1a/fyi_nonemergency_contact_upgrade_in_the_works/",
-"t": 1797612789,
-"author": "",
-"lists": [],
-"snippet": "The person processing your report.",
-"why": ""
-},
-{
-"id": "t3_1ynykpk",
-"title": "NY Waterway: Jersey City's Porte Liberte ferry service will end December 31",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ynykpk/ny_waterway_jersey_citys_porte_liberte_ferry/",
-"t": 1797612789,
-"author": "",
-"lists": [],
-"snippet": "23 votes, 17 comments. In a letter sent today, NY Waterway Senior VP Don Liloia told Jersey City officials that ferry service at Port Liberte ...",
-"why": ""
-},
-{
-"id": "t3_1ynwttk",
-"title": "Does anyone know this house?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ynwttk/does_anyone_know_this_house/",
-"t": 1797610084,
-"author": "",
-"lists": [],
-"snippet": "Got a package delivered at the wrong place, no available support. Upvote 2. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 124
+"checked_today": 127
 }
