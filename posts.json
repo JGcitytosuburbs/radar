@@ -1,8 +1,50 @@
 {
-"checked": 1797884243,
+"checked": 1797885474,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yqg3jj",
+"title": "Looking for 1/Bd $2,500-2,700!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqg3jj/looking_for_1bd_25002700/",
+"t": 1797885435,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Happy holidays NYC, I just moved here this summer and, my partner and I are looking for a one bedroom janurary move in. We are clean, quiet, ...",
+"why": ""
+},
+{
+"id": "t3_1yqbdke",
+"title": "[WANTED] Furnished studio/1BR within 15-min walk of 18th & 6th (Flatiron/Chelsea/West ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqbdke/wanted_furnished_studio1br_within_15min_walk_of/",
+"t": 1797885435,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi friends, looking for a furnished studio or 1BR for a Feb 1 move-in. Location: within a 15-minute walk of 18th St and 6th Ave, so Flatiron, ...",
+"why": ""
+},
+{
+"id": "t3_1yqgj2j",
+"title": "Which one would you rather do?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqgj2j/which_one_would_you_rather_do/",
+"t": 1797885435,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I'm torn between the two options and need advice! Option A: East Village, proper studio with walking space within the apartment, ...",
+"why": ""
+},
 {
 "id": "t3_1yq5z0g",
 "title": "Moving to Voorhees with a bald eagle nest on the backyard fence line, dealbreaker or not?",
@@ -2006,15 +2048,15 @@
 "topics": [
 {
 "key": "schools",
-"count": 36
+"count": 35
 },
 {
 "key": "afford",
-"count": 32
+"count": 31
 },
 {
 "key": "commute",
-"count": 27
+"count": 26
 },
 {
 "key": "family",
@@ -2030,7 +2072,7 @@
 },
 {
 "key": "towns",
-"count": 3
+"count": 2
 },
 {
 "key": "selling",
@@ -2038,33 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylwu3m",
-"t": 1797385451,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yls1sk",
-"t": 1797385451,
-"topics": [
-"towns",
-"afford"
-]
-},
-{
-"id": "t3_1ylvtjs",
-"t": 1797385451,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ylw13l",
-"t": 1797385451,
-"topics": []
-},
 {
 "id": "t3_1yluh4q",
 "t": 1797385451,
@@ -6272,9 +6287,41 @@
 "id": "t3_1yqd735",
 "t": 1797884194,
 "topics": []
+},
+{
+"id": "t3_1yqg3jj",
+"t": 1797885435,
+"topics": []
+},
+{
+"id": "t3_1yqbdke",
+"t": 1797885435,
+"topics": []
+},
+{
+"id": "t3_1yqc9sb",
+"t": 1797885435,
+"topics": []
+},
+{
+"id": "t3_1yqgj2j",
+"t": 1797885435,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqc9sb",
+"title": "[LISTING] UES Oversized Rent-Stabilized Studio | 68th & 3rd | Available ASAP",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqc9sb/listing_ues_oversized_rentstabilized_studio_68th/",
+"t": 1797885435,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm looking for someone to sublease my oversized, rent-stabilized studio on the Upper East Side. Apartment details: - Rent: ...",
+"why": ""
+},
 {
 "id": "t3_1yqg1o7",
 "title": "Sherrill Got This One Right. What Did the NJEA Have Lined Up for the Kid Who Can't Afford a Tutor?",
@@ -13462,20 +13509,8 @@
 "lists": [],
 "snippet": "I'm graduating this May and want to do a summer J1 in NYC before I head off for the 40 year office grind. As far as I can tell, bartending in the ...",
 "why": ""
-},
-{
-"id": "t3_1ynyklj",
-"title": "New Years Activities for little kids",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynyklj/new_years_activities_for_little_kids/",
-"t": 1797613692,
-"author": "",
-"lists": [],
-"snippet": "Hi, for New Years Eve, are there any little kid activities that allows the kids to do things like the countdown or something of the like?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 127
+"checked_today": 128
 }
