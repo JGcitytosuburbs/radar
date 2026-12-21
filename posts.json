@@ -1,5 +1,5 @@
 {
-"checked": 1797893592,
+"checked": 1797894501,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2022,7 +2022,7 @@
 },
 {
 "key": "coop",
-"count": 5
+"count": 6
 },
 {
 "key": "taxes",
@@ -2038,11 +2038,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylwnvi",
-"t": 1797392669,
-"topics": []
-},
 {
 "id": "t3_1ylxarn",
 "t": 1797392669,
@@ -6258,9 +6253,28 @@
 "id": "t3_1yqiskp",
 "t": 1797893547,
 "topics": []
+},
+{
+"id": "t3_1yqj6tn",
+"t": 1797894460,
+"topics": [
+"coop"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yqj6tn",
+"title": "I did it! Queens, NY - 362K 7%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqj6tn/i_did_it_queens_ny_362k_7/",
+"t": 1797894460,
+"author": "",
+"lists": [],
+"snippet": "90 votes, 19 comments. A co-op, 10/6 ARM, took me 5 months from start to finish but so excited to have this as my own. (I don't like pizza so ...",
+"why": ""
+},
 {
 "id": "t3_1yqi1pa",
 "title": "Star Cleaners/Alterations closing",
@@ -13448,20 +13462,8 @@
 "lists": [],
 "snippet": "Anyone know what the police presence was about in JSQ this morning(9am ish)? Near the Loews theater.",
 "why": ""
-},
-{
-"id": "t3_1yo27mm",
-"title": "Why doesn't The Heights have a Starbucks yet?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yo27mm/why_doesnt_the_heights_have_a_starbucks_yet/",
-"t": 1797620916,
-"author": "",
-"lists": [],
-"snippet": "With all the newer, more modern apartment buildings going up, I feel like The Heights is really making progress. It would be nice to see the\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 128
+"checked_today": 129
 }
