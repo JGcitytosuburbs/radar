@@ -1,8 +1,22 @@
 {
-"checked": 1797834357,
+"checked": 1797835261,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ypth0p",
+"title": "Moving to JC with a reactive dog?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ypth0p/moving_to_jc_with_a_reactive_dog/",
+"t": 1797835210,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "I know it might be challenging but we are hoping to find a neighborhood with quieter residential streets, plenty of walking routes, and enough space ...",
+"why": ""
+},
 {
 "id": "t3_1ypul8z",
 "title": "24, laid off, moving from Richmond to NYC in January with ~$24k.",
@@ -2028,7 +2042,7 @@
 },
 {
 "key": "commute",
-"count": 26
+"count": 25
 },
 {
 "key": "family",
@@ -2052,13 +2066,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylh8ot",
-"t": 1797363594,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1ylglgs",
 "t": 1797363594,
@@ -6280,6 +6287,11 @@
 {
 "id": "https://www.maxpreps.com/pa/basketball/game/maplewood-guys-mills-vs-mercyhurst-prep-erie/jv/1-29-2027/?c=004e4037-03f1-438e-a6a6-fbdbfe9428ac",
 "t": 1797767384,
+"topics": []
+},
+{
+"id": "t3_1ypth0p",
+"t": 1797835210,
 "topics": []
 }
 ],
@@ -13486,5 +13498,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 121
+"checked_today": 122
 }
