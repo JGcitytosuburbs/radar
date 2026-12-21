@@ -1,5 +1,5 @@
 {
-"checked": 1797831641,
+"checked": 1797832542,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2024,7 +2024,7 @@
 },
 {
 "key": "afford",
-"count": 31
+"count": 30
 },
 {
 "key": "commute",
@@ -2052,18 +2052,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylihfh",
-"t": 1797363594,
-"topics": []
-},
-{
-"id": "t3_1yli2lx",
-"t": 1797363594,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1ylimzm",
 "t": 1797363594,
@@ -6283,9 +6271,43 @@
 "id": "t3_1yptpj6",
 "t": 1797831592,
 "topics": []
+},
+{
+"id": "t3_1ypxvel",
+"t": 1797832500,
+"topics": []
+},
+{
+"id": "t3_1ypxoun",
+"t": 1797832500,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypxvel",
+"title": "Seeking Lease Takeover!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypxvel/seeking_lease_takeover/",
+"t": 1797832500,
+"author": "",
+"lists": [],
+"snippet": "Hi all! I'm looking to take over a lease on a 1 bedroom / 1 bath or a large studio. I'm a NYC native, so I'm flexible on lease length and timing\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypxoun",
+"title": "Prospect Heights/Downtown Brooklyn (Lease Takeover) - $4550 through end of June 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypxoun/1_bd_1ba_prospect_heightsdowntown_brooklyn_lease/",
+"t": 1797832500,
+"author": "",
+"lists": [],
+"snippet": "Looking for a lease takeover candidate for my BK spot from Jan 6th onwards - if interested in more details feel free to comment below or DM me ...",
+"why": ""
+},
 {
 "id": "t3_1ypti1l",
 "title": "Moving to JC with a reactive dog?",
@@ -13461,32 +13483,8 @@
 "lists": [],
 "snippet": "Have a dog walker that I've used inconsistently for larger outings but the rates are a little too high for me to afford on a regular cadence. I\u2026",
 "why": ""
-},
-{
-"id": "t3_1yni6xx",
-"title": "Bergen Arches: how it got built & some of our options going forward",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yni6xx/bergen_arches_how_it_got_built_some_of_our/",
-"t": 1797560356,
-"author": "",
-"lists": [],
-"snippet": "Not my content, but it's very informative about the history of the Bergen Arches.",
-"why": ""
-},
-{
-"id": "t3_1yngsfi",
-"title": "Are there any Filipinos/Filipinas here in the group? Would like to connect.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yngsfi/are_there_any_filipinosfilipinas_here_in_the/",
-"t": 1797560356,
-"author": "",
-"lists": [],
-"snippet": "Theres a Jolliebee on 440 and one in JSQ, I got you my boy.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 128
+"checked_today": 122
 }
