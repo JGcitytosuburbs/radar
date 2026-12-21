@@ -1,5 +1,5 @@
 {
-"checked": 1797818196,
+"checked": 1797819074,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2025,7 +2025,7 @@
 },
 {
 "key": "afford",
-"count": 33
+"count": 32
 },
 {
 "key": "commute",
@@ -2053,38 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl4sck",
-"t": 1797335341,
-"topics": []
-},
-{
-"id": "t3_1yl5kex",
-"t": 1797335341,
-"topics": []
-},
-{
-"id": "t3_1yl7pxv",
-"t": 1797335341,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yl6p4x",
-"t": 1797335341,
-"topics": []
-},
-{
-"id": "t3_1yl4qns",
-"t": 1797335341,
-"topics": []
-},
-{
-"id": "t3_1yl8d9t",
-"t": 1797335341,
-"topics": []
-},
 {
 "id": "t3_1ykwrdb",
 "t": 1797335341,
@@ -6296,9 +6264,111 @@
 "id": "t3_1ypsy48",
 "t": 1797816313,
 "topics": []
+},
+{
+"id": "t3_1ypueya",
+"t": 1797819020,
+"topics": []
+},
+{
+"id": "t3_1ypua2o",
+"t": 1797819020,
+"topics": []
+},
+{
+"id": "t3_1ypt6n6",
+"t": 1797819020,
+"topics": []
+},
+{
+"id": "t3_1ypujpj",
+"t": 1797819020,
+"topics": []
+},
+{
+"id": "t3_1ypt1t5",
+"t": 1797819020,
+"topics": []
+},
+{
+"id": "t3_1ypue4v",
+"t": 1797819031,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypue4v",
+"title": "[Hell's Kitchen] Furnished 1BR at 529 W 48th St #14",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ypue4v/hells_kitchen_furnished_1br_at_529_w_48th_st_14/",
+"t": 1797819031,
+"author": "",
+"lists": [],
+"snippet": "Looking for a lease takeover for my place at 529 W 48th St, Apt #14, New York, NY 10036 (Hell's Kitchen, between 10th and 11th Ave). Rent\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypueya",
+"title": "Christmas eve christmas themed bars date night",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypueya/christmas_eve_christmas_themed_bars_date_night/",
+"t": 1797819020,
+"author": "",
+"lists": [],
+"snippet": "I know this is last minute but looking for a christmas themed bar that is super chill and the ambiance is great to take my girl. Really just for\u2026",
+"why": ""
+},
+{
+"id": "t3_1ypua2o",
+"title": "We can't agree on what this NJ delicacy is called. But we can agree: It's delicious",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypua2o/we_cant_agree_on_what_this_nj_delicacy_is_called/",
+"t": 1797819020,
+"author": "",
+"lists": [],
+"snippet": "34 votes, 18 comments. Pork roll is an ultra-processed meat fried in round slices with a slight cut on the side that makes it look like Pac-Man.",
+"why": ""
+},
+{
+"id": "t3_1ypt6n6",
+"title": "Anyone else in NJ keeping more than a couple weeks of food on hand?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypt6n6/anyone_else_in_nj_keeping_more_than_a_couple/",
+"t": 1797819020,
+"author": "",
+"lists": [],
+"snippet": "I'm \"considering\" building up about 30 days of pantry food for my family \u2014 just normal stuff we'd actually eat and rotate through, pasta, soup, ...",
+"why": ""
+},
+{
+"id": "t3_1ypujpj",
+"title": "What is there to do on Christmas Day?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypujpj/what_is_there_to_do_on_christmas_day/",
+"t": 1797819020,
+"author": "",
+"lists": [],
+"snippet": "My Jewish friend was always telling me how he loves Jewish Christmas; you get the day off work, nothing is open, you can just stay in, relax, ...",
+"why": ""
+},
+{
+"id": "t3_1ypt1t5",
+"title": "obgyn recommendations in North Jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ypt1t5/obgyn_recommendations_in_north_jersey/",
+"t": 1797819020,
+"author": "",
+"lists": [],
+"snippet": "I was looking at OBGYN in Hackensack Meridian but they do have appointments until 5 months later. I am looking for a good OBGYN around north new\u2026",
+"why": ""
+},
 {
 "id": "t3_1ypryie",
 "title": "We did it! San Francisco, $1.05m, 6.25%",
@@ -6357,6 +6427,18 @@
 "author": "",
 "lists": [],
 "snippet": "Genuinely it seems like the fire alarms at these buildings go off at least once a day, if not more. I don't live in them, but nearby. Am I crazy?",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/coffee-co-central-high-school-manchester-tn/gam67c5afacc8",
+"title": "Summit vs Mt. Juliet - Boys Varsity Basketball 12/21/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/coffee-co-central-high-school-manchester-tn/gam67c5afacc8",
+"t": 1797813967,
+"author": "",
+"lists": [],
+"snippet": "Watch the Summit vs Mt. Juliet - Boys Varsity Basketball 12/21/2026 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -7125,6 +7207,18 @@
 "author": "",
 "lists": [],
 "snippet": "I make $2300/month No debts other than student loans, I pay $50/month on an income based PSLF plan. I have about 10 years to go. They total up to\u2026",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/signup?redirect=%2Flive%2F264442-2026-chatham-maroons-vs-lasalle-vipers&feature=Live",
+"title": "Stream Chatham vs LaSalle - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/signup?redirect=%2Flive%2F264442-2026-chatham-maroons-vs-lasalle-vipers&feature=Live",
+"t": 1797782370,
+"author": "",
+"lists": [],
+"snippet": "Stream Chatham vs LaSalle. Watch AHL, ECHL, and more. Live or on-demand. Sign Up. Up Next On FloHockey. Live2026 Sherwood Park U17 vs AC Avalanche ...",
 "why": ""
 },
 {
@@ -13402,104 +13496,8 @@
 "lists": [],
 "snippet": "anyone have good recommendations for a dog walker located in the heights? I'm going away for a week in January and my bf needs help with a few ...",
 "why": ""
-},
-{
-"id": "t3_1yndcss",
-"title": "NYE recs? road trip",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yndcss/nye_recs_road_trip/",
-"t": 1797545649,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone, I am looking for recommendations for somewhere to go with my husband new years eve and for the weekend? Driving distance from Ocean\u2026",
-"why": ""
-},
-{
-"id": "t3_1yncz0c",
-"title": "What's Happening In NJ This Weekend | 12/18-12/20 | Broken out by county",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yncz0c/whats_happening_in_nj_this_weekend_12181220/",
-"t": 1797545649,
-"author": "",
-"lists": [],
-"snippet": "New Jersey Event Atlas from Raccoon Media Network: county map, tradition guides, verified dates, and official-source provenance for festivals ...",
-"why": ""
-},
-{
-"id": "t3_1yncuv1",
-"title": "Recommendations? Affordable Wedding Photographer + Videographer \u2013 Mid October 2027",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yncuv1/recommendations_affordable_wedding_photographer/",
-"t": 1797545649,
-"author": "",
-"lists": [],
-"snippet": "Hi all, My fianc\u00e9e and I are getting married on Saturday, October 16, 2027, and we're looking for a photographer and a videographer.",
-"why": ""
-},
-{
-"id": "https://www.athletic.net/TrackAndField/meet/628514/results",
-"title": "Madison vs Blissfield 2026 - Results - Track & Field Meet - Athletic.net",
-"sub": "",
-"where": "athletic.net",
-"url": "https://www.athletic.net/TrackAndField/meet/628514/results",
-"t": 1797544863,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Blissfield 2026 track & field meet on April 23, 2026 at Adrian Madison MS/HS, Adrian, MI. Results, team scores, entries and meet info ...",
-"why": ""
-},
-{
-"id": "t3_1yne15j",
-"title": "Am I stupid or do mortgage lenders make their rates confusing on purpose?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yne15j/am_i_stupid_or_do_mortgage_lenders_make_their/",
-"t": 1797544433,
-"author": "",
-"lists": [],
-"snippet": "Genuine question because how is a normal person supposed to compare these things? Say you're buying your first place and Better shows 6.5%, ...",
-"why": ""
-},
-{
-"id": "t3_1yn80y7",
-"title": "Room on LES $1600",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yn80y7/room_on_les_1600/",
-"t": 1797543334,
-"author": "",
-"lists": [],
-"snippet": "Hello! My roommate and I are looking for 1 more person to apply with us for a 3 bed/1 bath apartment on the Lower East Side. The apartment is on\u2026",
-"why": ""
-},
-{
-"id": "t3_1yn8gqb",
-"title": "Asbury park - 3rd Ave between Langford and memorial. What's the vibe? Is it safe?",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yn8gqb/asbury_park_3rd_ave_between_langford_and_memorial/",
-"t": 1797542351,
-"author": "",
-"lists": [],
-"snippet": "Hi all, I'm looking at a rental in that area. I'm also looking at condos on 2nd and Langford. What's the vibe? Is it safe? There's not much there.",
-"why": ""
-},
-{
-"id": "t3_1ynbykj",
-"title": "Is Jersey Pizza Shop on Bergen Ave the best all around slice joint in JC?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ynbykj/is_jersey_pizza_shop_on_bergen_ave_the_best_all/",
-"t": 1797542314,
-"author": "",
-"lists": [],
-"snippet": "Plain NYC slice - 9/10 Mushroom white slice - 9/10 Margarita - 8.8/10 Grandma - 8.5/10 Detroit - 8.3/10 Garlic Knots - 9.5/10 What a hidden gem ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 104
+"checked_today": 110
 }
