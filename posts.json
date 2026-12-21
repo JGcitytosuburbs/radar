@@ -1,5 +1,5 @@
 {
-"checked": 1797894501,
+"checked": 1797895744,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2038,26 +2038,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylxarn",
-"t": 1797392669,
-"topics": []
-},
-{
-"id": "t3_1ylups7",
-"t": 1797392669,
-"topics": []
-},
-{
-"id": "t3_1yly49c",
-"t": 1797396276,
-"topics": []
-},
-{
-"id": "t3_1ylxzj6",
-"t": 1797396276,
-"topics": []
-},
 {
 "id": "t3_1ylysfv",
 "t": 1797396276,
@@ -6260,9 +6240,77 @@
 "topics": [
 "coop"
 ]
+},
+{
+"id": "t3_1yqikhg",
+"t": 1797895694,
+"topics": []
+},
+{
+"id": "t3_1yqkk83",
+"t": 1797895694,
+"topics": []
+},
+{
+"id": "t3_1yqgxwj",
+"t": 1797895704,
+"topics": []
+},
+{
+"id": "t3_1yqje15",
+"t": 1797895704,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqgxwj",
+"title": "1 BR/1 BA apartment available for sublease",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqgxwj/1_br1_ba_apartment_available_for_sublease/",
+"t": 1797895704,
+"author": "",
+"lists": [],
+"snippet": "Early February through mid July. Flexible on start date. Key details: Fourth floor walk up with lots of natural light 101st St, between Broadway ...",
+"why": ""
+},
+{
+"id": "t3_1yqje15",
+"title": "$2,966 - 1 Bed - Available 1/1!!!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqje15/2966_1_bed_available_11/",
+"t": 1797895704,
+"author": "",
+"lists": [],
+"snippet": "IF ITS LISTED ITS AVAILABLE!! PM TO TOUR IF YOU MEET REQUIREMENTS! $2000 cash if you sign! 1 Bed, 1 Bath next to the botanical gardens! Beautiful\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqikhg",
+"title": "Ho ho ho no! Mall/shopping traffic",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqikhg/ho_ho_ho_no_mallshopping_traffic/",
+"t": 1797895694,
+"author": "",
+"lists": [],
+"snippet": "I love Bergen County's AND ESPECIALLY the PARAMUS blue laws! This is what i am hit with daily in December.",
+"why": ""
+},
+{
+"id": "t3_1yqkk83",
+"title": "Passaic is overhated",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqkk83/passaic_is_overhated/",
+"t": 1797895694,
+"author": "",
+"lists": [],
+"snippet": "One of the best food places in New Jersey, and not even bad, walked there at night, had some fire pupusas and chorizo tacos, people there are ...",
+"why": ""
+},
 {
 "id": "t3_1yqj6tn",
 "title": "I did it! Queens, NY - 362K 7%",
@@ -13414,56 +13462,8 @@
 "lists": [],
 "snippet": "The seller was planning to sell in the Spring as private sale by owner. They have been kind and communicative. We already have a buyers agent which we ...",
 "why": ""
-},
-{
-"id": "t3_1yo1nvm",
-"title": "Path outage again",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yo1nvm/path_outage_again/",
-"t": 1797620916,
-"author": "",
-"lists": [],
-"snippet": "At journal square waiting for signal, train time departures have disappeared. Been waiting on the train to 33rd for 20+ minutes now.",
-"why": ""
-},
-{
-"id": "t3_1yo1v4f",
-"title": "PATHetic",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yo1v4f/pathetic/",
-"t": 1797620916,
-"author": "",
-"lists": [],
-"snippet": "PATH and its signal problems are BEYOND me!!",
-"why": ""
-},
-{
-"id": "t3_1yo29rm",
-"title": "Marvel just told Newport Mall to get your money up",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yo29rm/marvel_just_told_newport_mall_to_get_your_money_up/",
-"t": 1797620916,
-"author": "",
-"lists": [],
-"snippet": "PSA, everyone who is seeing Marvel's Doomsday at Newport Mall, I just saw the 10:00 a.m. showing. To my complete dismay, ...",
-"why": ""
-},
-{
-"id": "t3_1ynz1cn",
-"title": "JSQ Police Activity",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ynz1cn/jsq_police_activity/",
-"t": 1797620916,
-"author": "",
-"lists": [],
-"snippet": "Anyone know what the police presence was about in JSQ this morning(9am ish)? Near the Loews theater.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 129
+"checked_today": 128
 }
