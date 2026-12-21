@@ -1,5 +1,5 @@
 {
-"checked": 1797892692,
+"checked": 1797893592,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2010,7 +2010,7 @@
 },
 {
 "key": "afford",
-"count": 31
+"count": 30
 },
 {
 "key": "commute",
@@ -2038,23 +2038,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yl2k2n",
-"t": 1797294087,
-"topics": []
-},
-{
-"id": "t3_1ylz3ke",
-"t": 1797391769,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ylul9d",
-"t": 1797392669,
-"topics": []
-},
 {
 "id": "t3_1ylwnvi",
 "t": 1797392669,
@@ -6260,9 +6243,60 @@
 "id": "t3_1yqgp1y",
 "t": 1797892653,
 "topics": []
+},
+{
+"id": "t3_1yqi1pa",
+"t": 1797893547,
+"topics": []
+},
+{
+"id": "t3_1yqgava",
+"t": 1797893547,
+"topics": []
+},
+{
+"id": "t3_1yqiskp",
+"t": 1797893547,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqi1pa",
+"title": "Star Cleaners/Alterations closing",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yqi1pa/star_cleanersalterations_closing/",
+"t": 1797893547,
+"author": "",
+"lists": [],
+"snippet": "I just found out that Star Cleaners is closing right after the new year. I've been going to them for cleaning and alterations for almost 25 years\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqgava",
+"title": "Screamed into my ear",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yqgava/screamed_into_my_ear/",
+"t": 1797893547,
+"author": "",
+"lists": [],
+"snippet": "Riding on the sidewalk and proceeded to scream in my ear as passing me. I get we have no bike lanes in that area but I also I heard no bike bell.",
+"why": ""
+},
+{
+"id": "t3_1yqiskp",
+"title": "Jersey City Officials Propose Garfield Ave Redesign At Public Meeting; Removal of Bike Lane",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yqiskp/jersey_city_officials_propose_garfield_ave/",
+"t": 1797893547,
+"author": "",
+"lists": [],
+"snippet": "Jersey City proposes safety upgrades on Garfield Avenue, including wider sidewalks and curb extensions, but potentially removing key bike lanes.",
+"why": ""
+},
 {
 "id": "t3_1yqbfon",
 "title": "Calculating excise tax on a property in Washington State",
@@ -13426,44 +13460,8 @@
 "lists": [],
 "snippet": "With all the newer, more modern apartment buildings going up, I feel like The Heights is really making progress. It would be nice to see the\u2026",
 "why": ""
-},
-{
-"id": "t3_1ynypcj",
-"title": "TD Bank ( Milltown ) - Bad Experience.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynypcj/td_bank_milltown_bad_experience/",
-"t": 1797620912,
-"author": "",
-"lists": [],
-"snippet": "I went to TD bank at Ryders lane. Tellers do not have basic sense of acknowledging the customers. I waited in the line . Teller said \"Sir .",
-"why": ""
-},
-{
-"id": "t3_1yo250t",
-"title": "Horizon Omina Get Covered NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yo250t/horizon_omina_get_covered_nj/",
-"t": 1797620912,
-"author": "",
-"lists": [],
-"snippet": "I'm not sure if anyone else noticed this. I enrolled in a horizon plan for 2027 and was supposed to get a $100 NJ health plan savings.",
-"why": ""
-},
-{
-"id": "t3_1ynupv2",
-"title": "Actor and Essex/Union County legend Ray Liotta was born in Newark on this date in 1954 ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ynupv2/actor_and_essexunion_county_legend_ray_liotta_was/",
-"t": 1797620912,
-"author": "",
-"lists": [],
-"snippet": "goodfellas still holds up every single time. as far back as i can remember lol.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 125
+"checked_today": 128
 }
