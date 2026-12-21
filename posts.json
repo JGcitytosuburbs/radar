@@ -1,8 +1,22 @@
 {
-"checked": 1797825325,
+"checked": 1797826228,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ypul8z",
+"title": "24, laid off, moving from Richmond to NYC in January with ~$24k.",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ypul8z/24_laid_off_moving_from_richmond_to_nyc_in/",
+"t": 1797826181,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I've got a room in Hamilton Heights booked through April, about $24k saved (first months rent already paid, comes out to around 1.1k per month). If I ...",
+"why": ""
+},
 {
 "id": "t3_1ypvdbu",
 "title": "Heating rules 65 at night 68 during the day - landlord responsibilities?",
@@ -2006,7 +2020,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 40
+"count": 39
 },
 {
 "key": "afford",
@@ -2038,23 +2052,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yln0hl",
-"t": 1797363589,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yln8lu",
-"t": 1797363589,
-"topics": []
-},
-{
-"id": "t3_1ylmpuu",
-"t": 1797363589,
-"topics": []
-},
 {
 "id": "t3_1ylmkc4",
 "t": 1797363589,
@@ -6279,9 +6276,60 @@
 "id": "t3_1ypvdbu",
 "t": 1797823442,
 "topics": []
+},
+{
+"id": "t3_1ypul8z",
+"t": 1797826181,
+"topics": []
+},
+{
+"id": "t3_1ypvv28",
+"t": 1797826181,
+"topics": []
+},
+{
+"id": "t3_1ypwjyf",
+"t": 1797826181,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ypvzk2",
+"title": "What should I offer on this house?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypvzk2/what_should_i_offer_on_this_house/",
+"t": 1797826183,
+"author": "",
+"lists": [],
+"snippet": "She also said that they were getting real lowball offers. My realtor and the listing agent seem to think that we could get it for 525k. Should I try ...",
+"why": ""
+},
+{
+"id": "t3_1ypvv28",
+"title": "Moving to NYC on 105k salary",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ypvv28/moving_to_nyc_on_105k_salary/",
+"t": 1797826181,
+"author": "",
+"lists": [],
+"snippet": "Context: Moving from Austin, cats will stay with my brother who\u00b9 i currently live with for 1-3 months while I figure out the housing situation.",
+"why": ""
+},
+{
+"id": "t3_1ypwjyf",
+"title": "How's it like living here?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ypwjyf/hows_it_like_living_here/",
+"t": 1797826181,
+"author": "",
+"lists": [],
+"snippet": "Dumb bait. ... The nyc circle jerk Reddit is that way.",
+"why": ""
+},
 {
 "id": "t3_1ypvave",
 "title": "Houston tx 240k 6.3 percent finally did it",
@@ -13445,44 +13493,8 @@
 "lists": [],
 "snippet": "Ridgewood vs Teaneck boys basketball game at Ridgewood High School in Ridgewood, NJ on Thursday, December 17, 2026.",
 "why": ""
-},
-{
-"id": "t3_1ynfjkk",
-"title": "I did it! IL $190k 6.8%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ynfjkk/i_did_it_il_190k_68/",
-"t": 1797550482,
-"author": "",
-"lists": [],
-"snippet": "184 votes, 29 comments. Bought my first home at 24. No financial help from anyone, we grew up really poor. But i worked hard and with some luck ...",
-"why": ""
-},
-{
-"id": "t3_1ynfirt",
-"title": "Port Authority Police looking a lot like ICE today (12/17/26, Exchange Place)",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ynfirt/port_authority_police_looking_a_lot_like_ice/",
-"t": 1797550478,
-"author": "",
-"lists": [],
-"snippet": "Port Authority PD was standing outside the Port Authority board meeting this afternoon and a few officers really looked like ICE.",
-"why": ""
-},
-{
-"id": "t3_1ync8a8",
-"title": "someone stole a chair outside my shop :c",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ync8a8/someone_stole_a_chair_outside_my_shop_c/",
-"t": 1797550478,
-"author": "",
-"lists": [],
-"snippet": "Thanks for reposting a post made on Jersey City to Jersey City.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 113
+"checked_today": 110
 }
