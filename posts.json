@@ -1,5 +1,5 @@
 {
-"checked": 1797885474,
+"checked": 1797886368,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2080,11 +2080,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yluh4q",
-"t": 1797385451,
-"topics": []
-},
 {
 "id": "t3_1yluji2",
 "t": 1797385451,
@@ -6307,9 +6302,50 @@
 "id": "t3_1yqgj2j",
 "t": 1797885435,
 "topics": []
+},
+{
+"id": "t3_1yqevbk",
+"t": 1797886319,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqh72o",
+"title": "USDA 502 loan/other options",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqh72o/usda_502_loanother_options/",
+"t": 1797886324,
+"author": "",
+"lists": [],
+"snippet": "I have one fraudulent hit on my credit that is in dispute right now, but that's documented with the credit bureau. So there are late payments in the ...",
+"why": ""
+},
+{
+"id": "t3_1yqh2ck",
+"title": "Did your realtor get you a closing gift when you bought your home?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqh2ck/did_your_realtor_get_you_a_closing_gift_when_you/",
+"t": 1797886324,
+"author": "",
+"lists": [],
+"snippet": "We're first-time homebuyers in Vancouver, closing soon, and I'm curious how common closing gifts are here. Someone I know in Toronto got a ...",
+"why": ""
+},
+{
+"id": "t3_1yqevbk",
+"title": "Hair trim that's not $150??",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yqevbk/hair_trim_thats_not_150/",
+"t": 1797886319,
+"author": "",
+"lists": [],
+"snippet": "Hello, I need an inch trimmed off my long hair. The last time I had it done it took the stylist 3 minutes to do it and I paid almost $200 with ...",
+"why": ""
+},
 {
 "id": "t3_1yqc9sb",
 "title": "[LISTING] UES Oversized Rent-Stabilized Studio | 68th & 3rd | Available ASAP",
@@ -13473,44 +13509,8 @@
 "lists": [],
 "snippet": "I was contemplating selling my house to opendoor to avoid agent fees but saw that they charge 5% anyway. Since they pay between 85% to 95% of the\u2026",
 "why": ""
-},
-{
-"id": "t3_1yno085",
-"title": "Should I get a structural engineer to check out a house's foundation based on a rumor?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yno085/should_i_get_a_structural_engineer_to_check_out_a/video/",
-"t": 1797613705,
-"author": "",
-"lists": [],
-"snippet": "34 votes, 47 comments. I am under contract for a house. We had an inspection which brought up minor issues we negotiated with the sellers. The\u2026",
-"why": ""
-},
-{
-"id": "t3_1ynx8k5",
-"title": "Resubmitting an offer with a higher price.",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ynx8k5/resubmitting_an_offer_with_a_higher_price/",
-"t": 1797613705,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have experience with having an offer rejected without a counteroffer and resubmitting with a higher price and/or better terms?",
-"why": ""
-},
-{
-"id": "t3_1ynz8sd",
-"title": "J1 Hospitality - Bartending too aspirational?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ynz8sd/j1_hospitality_bartending_too_aspirational/",
-"t": 1797613699,
-"author": "",
-"lists": [],
-"snippet": "I'm graduating this May and want to do a summer J1 in NYC before I head off for the 40 year office grind. As far as I can tell, bartending in the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 128
+"checked_today": 129
 }
