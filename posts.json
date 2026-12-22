@@ -1,5 +1,5 @@
 {
-"checked": 1797945173,
+"checked": 1797946075,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1997,16 +1997,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymderv",
-"t": 1797443656,
-"topics": []
-},
-{
-"id": "t3_1ymbvby",
-"t": 1797443656,
-"topics": []
-},
 {
 "id": "t3_1ylngol",
 "t": 1797443656,
@@ -6222,9 +6212,43 @@
 "id": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/12-28-2026/?c=38972161-5828-47db-8d50-85e9d3654c6f",
 "t": 1797934553,
 "topics": []
+},
+{
+"id": "t3_1yqd8e0",
+"t": 1797946027,
+"topics": []
+},
+{
+"id": "t3_1yqbxh5",
+"t": 1797946027,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqd8e0",
+"title": "Curly hair salon?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yqd8e0/curly_hair_salon/",
+"t": 1797946027,
+"author": "",
+"lists": [],
+"snippet": "Hi, I'm pretty new here and I need a haircut. I'm wondering if there is a salon or stylist who is experienced with curly hair in the area? I have\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqbxh5",
+"title": "Is this Christmas tree floating down the Hudson?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yqbxh5/is_this_christmas_tree_floating_down_the_hudson/",
+"t": 1797946027,
+"author": "",
+"lists": [],
+"snippet": "It's magical. How does it float to Newport down the river? It's a miracle.",
+"why": ""
+},
 {
 "id": "t3_1yqqpi2",
 "title": "$3125 - Studio apt available in Clinton Hill",
@@ -13400,32 +13424,8 @@
 "lists": [],
 "snippet": "A shooting!? I haven't heard any reporting or received any alerts cause if that was the case news outlets would be all over it & the City would've ...",
 "why": ""
-},
-{
-"id": "t3_1yodoe4",
-"title": "NJ has the best pizza around-love this sicilian pie-happy friday!!!!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yodoe4/nj_has_the_best_pizza_aroundlove_this_sicilian/",
-"t": 1797665828,
-"author": "",
-"lists": [],
-"snippet": "I've been heavy on the Sicilian slice train lately. Enjoy OP, that one looks pretty good.",
-"why": ""
-},
-{
-"id": "t3_1yof2jg",
-"title": "NJ Dating Thread December 2026",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yof2jg/nj_dating_thread_december_2026/",
-"t": 1797665828,
-"author": "",
-"lists": [],
-"snippet": "A couple of months back, people were putting up this thread every month. Let's try it again? 30M. I'm in Middlesex County. I'm an avid tennis and\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 135
 }
