@@ -1,5 +1,5 @@
 {
-"checked": 1797957810,
+"checked": 1797958713,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1973,7 +1973,7 @@
 },
 {
 "key": "commute",
-"count": 27
+"count": 26
 },
 {
 "key": "family",
@@ -1997,18 +1997,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymiyvy",
-"t": 1797453735,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ym47uc",
-"t": 1797452421,
-"topics": []
-},
 {
 "id": "t3_1ylz5vh",
 "t": 1797444378,
@@ -6220,9 +6208,43 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1yr2i5n",
+"t": 1797958661,
+"topics": []
+},
+{
+"id": "t3_1yr387a",
+"t": 1797958667,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr387a",
+"title": "What's it like living in this area?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yr387a/whats_it_like_living_in_this_area/",
+"t": 1797958667,
+"author": "",
+"lists": [],
+"snippet": "If you go more south it gets more asian along Broadway towards Elmhurst (mix of Chinese, Thai and other Southeast asian). There's not much greenspace ...",
+"why": ""
+},
+{
+"id": "t3_1yr2i5n",
+"title": "Vineland data center to pay $2 million over environmental violations",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr2i5n/vineland_data_center_to_pay_2_million_over/",
+"t": 1797958661,
+"author": "",
+"lists": [],
+"snippet": "81 votes, 13 comments. A controversial data center in Vineland, New Jersey, will pay the state more than $2 million for operating 62 natural\u2026",
+"why": ""
+},
 {
 "id": "t3_1yr3lt4",
 "title": "How hard will it be for me to find a home?",
@@ -7037,6 +7059,18 @@
 "author": "",
 "lists": [],
 "snippet": "How is living in Madison vs Milwaukee as someone in mid 20s?",
+"why": ""
+},
+{
+"id": "https://www.flohockey.tv/signup?redirect=%2Flive%2F259500&feature=Live",
+"title": "Stream Madison vs Sioux Falls - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/signup?redirect=%2Flive%2F259500&feature=Live",
+"t": 1797921466,
+"author": "",
+"lists": [],
+"snippet": "Log In Sign Up. Stream Madison vs Sioux Falls. Watch AHL, ECHL, and more. Live or on-demand. Sign Up. Up Next On FloHockey. LiveFloHockey 24/7Watch ...",
 "why": ""
 },
 {
@@ -13386,44 +13420,8 @@
 "lists": [],
 "snippet": "Is there anyone in central Jersey that needs extra hands? Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
 "why": ""
-},
-{
-"id": "t3_1yoiwgw",
-"title": "Avenel/Woodbridge 2:42am",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yoiwgw/avenelwoodbridge_242am/",
-"t": 1797688624,
-"author": "",
-"lists": [],
-"snippet": "Did anyone see those loud bangs and flashes around 07001? It was 6 bangs with flashes, but I couldn't get my camera in time to capture it. It was\u2026",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/girls-cross-country/games/6933221-montclair-vs-tba",
-"title": "Montclair vs TBA Girls Cross Country - Sep 2, 2027 - High School On SI - Sports Illustrated",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/girls-cross-country/games/6933221-montclair-vs-tba",
-"t": 1797687921,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Montclair vs TBA California game on Sep 2, 2027.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlted8a8104ed",
-"title": "Team Highlights: Varsity Boys Basketball Montclair High School vs. Rim of the ... - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlted8a8104ed",
-"t": 1797685932,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs. RHS. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 18, 2026 | 6:30 PM PST | Lake Arrowhead, CA. Explore More. Cavaliers Basketball ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 143
+"checked_today": 144
 }
