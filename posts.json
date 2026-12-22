@@ -1,5 +1,5 @@
 {
-"checked": 1797947882,
+"checked": 1797948781,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1997,11 +1997,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ym8o31",
-"t": 1797443656,
-"topics": []
-},
 {
 "id": "t3_1yma8nk",
 "t": 1797443656,
@@ -6220,9 +6215,38 @@
 "id": "t3_1yqzb2e",
 "t": 1797946926,
 "topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-san-pasqual-escondido/12-28-2026/?c=3ac2711a-f1c0-44c7-97e2-3eb8d301fffe",
+"t": 1797942369,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqz2nv",
+"title": "So cal OC / SD",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqz2nv/so_cal_oc_sd/",
+"t": 1797948738,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for a house , potential \u201cfixer upper\u201d something cheap I can get into the market with . I have income and I work a steady job .",
+"why": ""
+},
+{
+"id": "t3_1yr0aug",
+"title": "We did it! \u20ac800k 4.1% Berlin Germany",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yr0aug/we_did_it_800k_41_berlin_germany/",
+"t": 1797948738,
+"author": "",
+"lists": [],
+"snippet": "Congrats! 120sqm+ or just 80sqm in Mitte?",
+"why": ""
+},
 {
 "id": "t3_1yqynrx",
 "title": "Did anyone else see a missile yesterday?",
@@ -6485,6 +6509,18 @@
 "author": "",
 "lists": [],
 "snippet": "A pragmatic use of religious leaders, a great reduction in police presence, and strong leadership from city hall.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-san-pasqual-escondido/12-28-2026/?c=3ac2711a-f1c0-44c7-97e2-3eb8d301fffe",
+"title": "Montclair vs San Pasqual | Soccer | 12/28/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-san-pasqual-escondido/12-28-2026/?c=3ac2711a-f1c0-44c7-97e2-3eb8d301fffe",
+"t": 1797942369,
+"author": "",
+"lists": [],
+"snippet": "The Montclair varsity soccer team has an away tournament match @ San Pasqual (Escondido, CA) on Monday, December 28 @ 6p.",
 "why": ""
 },
 {
@@ -13386,44 +13422,8 @@
 "lists": [],
 "snippet": "Holidays are often filled with joy, but sometimes they suck too... let's make some space for each other because when it's holly-jolly all the time ...",
 "why": ""
-},
-{
-"id": "t3_1yod5np",
-"title": "Nice place for biryani for visitors with less spicy options?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yod5np/nice_place_for_biryani_for_visitors_with_less/",
-"t": 1797665833,
-"author": "",
-"lists": [],
-"snippet": "It is vegetarian South Indian and they will actually keep it mild if you ask. Get a veg biryani mild with extra raita, plus a masala dosa to share so ...",
-"why": ""
-},
-{
-"id": "t3_1yobnui",
-"title": "For a city that has no money, why did a receive a holiday greeting card in the mail from Solomon?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yobnui/for_a_city_that_has_no_money_why_did_a_receive_a/",
-"t": 1797665833,
-"author": "",
-"lists": [],
-"snippet": "Did the city actually spend money they don't have for this mass (useless) mailing?",
-"why": ""
-},
-{
-"id": "t3_1yog1cs",
-"title": "Has anyone got this?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yog1cs/has_anyone_got_this/",
-"t": 1797665833,
-"author": "",
-"lists": [],
-"snippet": "My cousin said this was given by the ticket maid during street cleaning this morning but I haven't seen anything officially announced in their ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 140
+"checked_today": 141
 }
