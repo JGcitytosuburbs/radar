@@ -1,8 +1,22 @@
 {
-"checked": 1797975861,
+"checked": 1797976767,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yrc5vn",
+"title": "Best beach and town to visit in the winter with an out of state gf?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrc5vn/best_beach_and_town_to_visit_in_the_winter_with/",
+"t": 1797976713,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "I am looking to take my gf from out of state on a winter day trip to the beach. We like being by the water, wanting to grab some good food or ...",
+"why": ""
+},
 {
 "id": "t3_1yr830t",
 "title": "Shared ladies apartment?",
@@ -1845,20 +1859,6 @@
 ],
 "snippet": "Hi everyone! If you're moving to New York this winter, this might save you a stressful apartment hunt. My partner is moving out and looking for\u2026",
 "why": ""
-},
-{
-"id": "t3_1yg7v8k",
-"title": "Seeking recs: looking for a place with an attached garage, or a covered on-site garage place",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg7v8k/seeking_recs_looking_for_a_place_with_an_attached/",
-"t": 1796767109,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi Astoria, I'm looking to move into the neighborhood in the next couple of months and would like any recommendations on finding a place with an\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1945,7 +1945,7 @@
 },
 {
 "key": "commute",
-"count": 25
+"count": 24
 },
 {
 "key": "family",
@@ -1969,23 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymjqcg",
-"t": 1797458644,
-"topics": []
-},
-{
-"id": "t3_1ymjfjb",
-"t": 1797458644,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ymen40",
-"t": 1797458644,
-"topics": []
-},
 {
 "id": "https://www.nfhsnetwork.com/schools/brown-county-high-school-nashville-in/basketball/video/live-and-upcoming?gender=boys&level=varsity",
 "t": 1797426251,
@@ -6186,9 +6169,48 @@
 "id": "t3_1yr64ga",
 "t": 1797974908,
 "topics": []
+},
+{
+"id": "t3_1yrc5vn",
+"t": 1797976713,
+"topics": []
+},
+{
+"id": "t3_1yrbwgl",
+"t": 1797976713,
+"topics": []
+},
+{
+"id": "t3_1yrb8ug",
+"t": 1797976713,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrbwgl",
+"title": "Did you know Resorts was supposed to close when the Taj Mahal opened?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrbwgl/did_you_know_resorts_was_supposed_to_close_when/",
+"t": 1797976713,
+"author": "",
+"lists": [],
+"snippet": "On this day in 1989, Resorts International agreed to Chapter 11 bankruptcy protection. The original closure plan was scrapped after Merv Griffin ...",
+"why": ""
+},
+{
+"id": "t3_1yrb8ug",
+"title": "Strong Christmas Eve storm looms: National Weather Service issues wind advisory for ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrb8ug/strong_christmas_eve_storm_looms_national_weather/",
+"t": 1797976713,
+"author": "",
+"lists": [],
+"snippet": "Heavy rain is expected to cause widespread coastal flooding, along with street and river flooding. Scattered power outages are also a concern.",
+"why": ""
+},
 {
 "id": "t3_1yr8yt9",
 "title": "Complain Complain",
@@ -13364,32 +13386,8 @@
 "lists": [],
 "snippet": "THIS IS NOT A DRILL! Local Event. CODENAME: SANTSCON REPEAT - CODENAME: SANTACON. Upvote 2. Downvote 1 Go to comments",
 "why": ""
-},
-{
-"id": "t3_1yos8wq",
-"title": "Hair Color Recs?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yos8wq/hair_color_recs/",
-"t": 1797700441,
-"author": "",
-"lists": [],
-"snippet": "Hi all, my hair stylist is moving so I'm looking for any recommendations here in Hoboken or JC. I recently went red (aiming for ginger look) and ...",
-"why": ""
-},
-{
-"id": "t3_1yory86",
-"title": "Is today Hoboken Santa-con?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yory86/is_today_hoboken_santacon/",
-"t": 1797700441,
-"author": "",
-"lists": [],
-"snippet": "Seeing some folks in hats and such. Is there something today?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 130
+"checked_today": 132
 }
