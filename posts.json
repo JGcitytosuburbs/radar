@@ -1,8 +1,22 @@
 {
-"checked": 1797926746,
+"checked": 1797945173,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yqpkvd",
+"title": "Looking For Downtown studio/1bd ($4,200/mo budget)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqpkvd/looking_for_downtown_studio1bd_4200mo_budget/",
+"t": 1797945132,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi! I'm moving to NYC early Jan and am looking for a studio or 1bd in one of FiDi/Chelsea/SoHo/West Village, though I'm slightly flexible on ...",
+"why": ""
+},
 {
 "id": "t3_1yqmx2z",
 "title": "Moving back to Edgewater, New Jersey",
@@ -1873,49 +1887,6 @@
 ],
 "snippet": "figured I'd throw this into the void! looking to find a studio or 1 bedroom anywhere north of prospect park basically. max budget is $2.5k but ...",
 "why": ""
-},
-{
-"id": "t3_1yfn92i",
-"title": "What are things to prepare before planning to move ?",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yfn92i/what_are_things_to_prepare_before_planning_to_move/",
-"t": 1796731699,
-"author": "",
-"lists": [
-"nj"
-],
-"snippet": "I live in the South and after losing parents everyone keeps saying moving to New Jersey since you have many extended relatives but umm it's a ...",
-"why": ""
-},
-{
-"id": "t3_1yfot16",
-"title": "Question about the NJ DMV",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yfot16/question_about_the_nj_dmv/",
-"t": 1796731699,
-"author": "",
-"lists": [
-"nj"
-],
-"snippet": "I'm planning to move from California to Jersey and was wondering if I could keep my California driver's license as a souvenir rather than having ...",
-"why": ""
-},
-{
-"id": "t3_1yfm09t",
-"title": "South Brunswick vs. Hopewell, NJ \u2013 Is Hopewell a good place to raise a family?",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yfm09t/south_brunswick_vs_hopewell_nj_is_hopewell_a_good/",
-"t": 1796731699,
-"author": "",
-"lists": [
-"best",
-"nj"
-],
-"snippet": "Are townhomes around $640K a good value? How are property taxes and HOA fees? Is there enough to do for young families in terms of activities, ...",
-"why": "Family choosing a town"
 }
 ],
 "moves": [
@@ -1998,7 +1969,7 @@
 },
 {
 "key": "afford",
-"count": 29
+"count": 30
 },
 {
 "key": "commute",
@@ -2006,7 +1977,7 @@
 },
 {
 "key": "family",
-"count": 15
+"count": 16
 },
 {
 "key": "coop",
@@ -2018,7 +1989,7 @@
 },
 {
 "key": "towns",
-"count": 2
+"count": 3
 },
 {
 "key": "selling",
@@ -2026,93 +1997,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/12-22-2026/?c=dbb5cde8-848d-436d-b148-849e04ea5b57",
-"t": 1797434150,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=08417261-cf57-449b-9be7-0d23b47c9a8d",
-"t": 1797427083,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/global-studies-newark-vs-montclair/12-21-2026/?c=3e0da61e-1fc1-4565-88af-3b7045eee7b4",
-"t": 1797427083,
-"topics": []
-},
-{
-"id": "t3_1ymcg8f",
-"t": 1797441856,
-"topics": []
-},
-{
-"id": "t3_1ymc3bv",
-"t": 1797441856,
-"topics": []
-},
-{
-"id": "t3_1ymc1iu",
-"t": 1797442764,
-"topics": []
-},
-{
-"id": "t3_1ymcy40",
-"t": 1797442764,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ymavyb",
-"t": 1797442764,
-"topics": []
-},
-{
-"id": "t3_1ymemko",
-"t": 1797443656,
-"topics": []
-},
-{
-"id": "t3_1ym2zt8",
-"t": 1797443656,
-"topics": []
-},
-{
-"id": "t3_1ymdpqw",
-"t": 1797443656,
-"topics": []
-},
-{
-"id": "t3_1ym8pnv",
-"t": 1797443656,
-"topics": []
-},
-{
-"id": "t3_1ym2etl",
-"t": 1797443656,
-"topics": []
-},
-{
-"id": "t3_1ymek23",
-"t": 1797443656,
-"topics": []
-},
-{
-"id": "t3_1ymc07b",
-"t": 1797443656,
-"topics": []
-},
-{
-"id": "t3_1ymdcz6",
-"t": 1797443656,
-"topics": []
-},
-{
-"id": "t3_1ylnen2",
-"t": 1797443656,
-"topics": []
-},
 {
 "id": "t3_1ymderv",
 "t": 1797443656,
@@ -6245,9 +6129,330 @@
 "id": "t3_1yqpyg4",
 "t": 1797924176,
 "topics": []
+},
+{
+"id": "t3_1yqp2s7",
+"t": 1797945121,
+"topics": []
+},
+{
+"id": "t3_1yqqwf7",
+"t": 1797945123,
+"topics": []
+},
+{
+"id": "t3_1yqqdxr",
+"t": 1797945123,
+"topics": []
+},
+{
+"id": "t3_1yqmnej",
+"t": 1797945123,
+"topics": []
+},
+{
+"id": "t3_1yqs1vt",
+"t": 1797945125,
+"topics": []
+},
+{
+"id": "t3_1yqrx3r",
+"t": 1797945127,
+"topics": []
+},
+{
+"id": "t3_1yqq4ki",
+"t": 1797945127,
+"topics": []
+},
+{
+"id": "t3_1yqlqsk",
+"t": 1797945127,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1yqldt9",
+"t": 1797945127,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yqqpi2",
+"t": 1797945132,
+"topics": []
+},
+{
+"id": "t3_1yqunew",
+"t": 1797945132,
+"topics": []
+},
+{
+"id": "t3_1yqsdbe",
+"t": 1797945132,
+"topics": []
+},
+{
+"id": "t3_1yqpkvd",
+"t": 1797945132,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yqq9aj",
+"t": 1797945132,
+"topics": []
+},
+{
+"id": "t3_1yquyv7",
+"t": 1797945132,
+"topics": [
+"afford"
+]
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/jv/12-28-2026/?c=5995d3fc-b066-477a-9858-66c4813adda0",
+"t": 1797934553,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/12-28-2026/?c=38972161-5828-47db-8d50-85e9d3654c6f",
+"t": 1797934553,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqqpi2",
+"title": "$3125 - Studio apt available in Clinton Hill",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqqpi2/3125_studio_apt_available_in_clinton_hill/",
+"t": 1797945132,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm looking to transfer my lease for my studio apartment in Clinton Hill Brooklyn, here are the details: - Rent: $3125 (including amenities\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqunew",
+"title": "My NYC apartment radiator gets extremely hot and the super says it cannot be turned off.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqunew/my_nyc_apartment_radiator_gets_extremely_hot_and/",
+"t": 1797945132,
+"author": "",
+"lists": [],
+"snippet": "I just moved to NYC, my apartment with a built-in convector radiator. The heating gets extremely hot, to the point where I have to keep my window\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqsdbe",
+"title": "Bushwick sublet Jan-July!!!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqsdbe/bushwick_sublet_janjuly/",
+"t": 1797945132,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! These are screengrabs from my post here from June. Unfortunately, my subletter has to return to the Netherlands 2 months early, ...",
+"why": ""
+},
+{
+"id": "t3_1yqq9aj",
+"title": "Lease Takeover 1 Bedroom $4300 Rent Stabilized Apartment in LIC Waterfront",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqq9aj/lease_takeover_1_bedroom_4300_rent_stabilized/",
+"t": 1797945132,
+"author": "",
+"lists": [],
+"snippet": "1 bedroom rent-stabilized apartment in Gantry Park Landing building (Hunters Point, Long Island City, Queens) Flexible start around Jan 20, 2027\u2026",
+"why": ""
+},
+{
+"id": "t3_1yquyv7",
+"title": "NYC renters, would you rather pay more for a better apartment or save money and deal with ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yquyv7/nyc_renters_would_you_rather_pay_more_for_a/",
+"t": 1797945132,
+"author": "",
+"lists": [],
+"snippet": "I'm curious where people stand on this. Finding an affordable apartment in NYC is already hard enough, but sometimes a cheaper place comes with ...",
+"why": ""
+},
+{
+"id": "t3_1yqv1je",
+"title": "I did it! Oakland, CA $660K 7.4%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqv1je/i_did_it_oakland_ca_660k_74/",
+"t": 1797945130,
+"author": "",
+"lists": [],
+"snippet": "Congratulations!! Where at Oakland?",
+"why": ""
+},
+{
+"id": "t3_1yqrx3r",
+"title": "Wayfair Furniture Delivery- Doorman Building?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yqrx3r/wayfair_furniture_delivery_doorman_building/",
+"t": 1797945127,
+"author": "",
+"lists": [],
+"snippet": "It's my first time living in a high rise doorman building and I'm curious about how it works getting furniture from Wayfair (or Amazon, etc.).",
+"why": ""
+},
+{
+"id": "t3_1yqq4ki",
+"title": "Best places for mid-20's reasonably priced?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yqq4ki/best_places_for_mid20s_reasonably_priced/",
+"t": 1797945127,
+"author": "",
+"lists": [],
+"snippet": "24M currently living in Westchester (grew up there) with parents; taking metro north each day. I have done this about 1.5 years and still have a ...",
+"why": ""
+},
+{
+"id": "t3_1yqlqsk",
+"title": "What's It Like Living in the Bronx, and Which Neighborhoods Would You Recommend?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yqlqsk/whats_it_like_living_in_the_bronx_and_which/",
+"t": 1797945127,
+"author": "",
+"lists": [],
+"snippet": "A friend of mine is going to do his residency at Saint Barnabas Hospital in the Bronx. I currently live in a suburb of Detroit and work remotely, ...",
+"why": ""
+},
+{
+"id": "t3_1yqldt9",
+"title": "Experienced French au pair",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yqldt9/experienced_french_au_pair/",
+"t": 1797945127,
+"author": "",
+"lists": [],
+"snippet": "I'm a 21-year-old French woman from Paris, currently looking for a host family in New York City! Working with children is both my profession and ...",
+"why": ""
+},
+{
+"id": "t3_1yqs1vt",
+"title": "Lost keys Marin light rail",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yqs1vt/lost_keys_marin_light_rail/",
+"t": 1797945125,
+"author": "",
+"lists": [],
+"snippet": "Keys found late 11pm 12/21 keys left there on a bench at the Marin light rail stop.",
+"why": ""
+},
+{
+"id": "t3_1yqqwf7",
+"title": "Missing Package",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yqqwf7/missing_package/",
+"t": 1797945123,
+"author": "",
+"lists": [],
+"snippet": "They delivered my package to the wrong address. Does anyone know where this is?",
+"why": ""
+},
+{
+"id": "t3_1yqqdxr",
+"title": "Downtown Parking Spot for Rent? - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yqqdxr/downtown_parking_spot_for_rent/",
+"t": 1797945123,
+"author": "",
+"lists": [],
+"snippet": "Recognize the impossibility of this, but checking in to see if anyone knows of someone potentially renting out their parking spot in downtown\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqmnej",
+"title": "[Lease Takeover / Sublet] Furnished 1BR/1BA Loft in Union City (15 min to Times Square)",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yqmnej/lease_takeover_sublet_furnished_1br1ba_loft_in/",
+"t": 1797945123,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to take over my furnished 1 bed / 1 bath loft (\"The Monastery\") at 621 14th St #1 in Union City, NJ, starting January 1, 2027\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqp2s7",
+"title": "Jersey City Police Department Launches Clergy Volunteer Alliance to Expand Community ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqp2s7/jersey_city_police_department_launches_clergy/",
+"t": 1797945121,
+"author": "",
+"lists": [],
+"snippet": "A pragmatic use of religious leaders, a great reduction in police presence, and strong leadership from city hall.",
+"why": ""
+},
+{
+"id": "https://www.bleachernation.com/picks/2026/12/21/james-madison-vs-coppin-state-prediction-spread-total-points-moneyline-picks-tuesday-december-22-2026/",
+"title": "James Madison vs. Coppin State Prediction: Spread, Total Points, Moneyline Picks - Bleacher Nation",
+"sub": "",
+"where": "bleachernation.com",
+"url": "https://www.bleachernation.com/picks/2026/12/21/james-madison-vs-coppin-state-prediction-spread-total-points-moneyline-picks-tuesday-december-22-2026/",
+"t": 1797935772,
+"author": "",
+"lists": [],
+"snippet": "The game airs at 3 p.m. ET on ESPN+. The matchup's point total is set at 138.5. James Madison vs. Coppin State Odds. James Madison odds ...",
+"why": ""
+},
+{
+"id": "https://www.masslive.com/westfieldnews/2026/12/westfield-news-scoreboard-westfield-boys-basketball-cruises-past-belchertown.html",
+"title": "Westfield News scoreboard: Westfield boys basketball cruises past Belchertown",
+"sub": "",
+"where": "masslive.com",
+"url": "https://www.masslive.com/westfieldnews/2026/12/westfield-news-scoreboard-westfield-boys-basketball-cruises-past-belchertown.html",
+"t": 1797934602,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 21, 2026, 11:09 p.m.. Westfield vs. Chicopee boys basketball, Dec. 14, 2026 Evan Miller (23) finds an opening and goes in for the ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/jv/12-28-2026/?c=5995d3fc-b066-477a-9858-66c4813adda0",
+"title": "Union vs Summit | Basketball | 12/28/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/jv/12-28-2026/?c=5995d3fc-b066-477a-9858-66c4813adda0",
+"t": 1797934553,
+"author": "",
+"lists": [],
+"snippet": "The Union JV basketball team has an away non-conference game @ Summit (NJ) on Monday, December 28 @ 10a. Scorekeeper. Summit. No Scorekeeper.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/12-28-2026/?c=38972161-5828-47db-8d50-85e9d3654c6f",
+"title": "Union vs Summit | Basketball | 12/28/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/12-28-2026/?c=38972161-5828-47db-8d50-85e9d3654c6f",
+"t": 1797934553,
+"author": "",
+"lists": [],
+"snippet": "The Union varsity basketball team has an away non-conference game @ Summit (NJ) on Monday, December 28 @ 2:30p.",
+"why": ""
+},
 {
 "id": "t3_1yqpyg4",
 "title": "Lease takeover East Village",
@@ -6426,6 +6631,18 @@
 "author": "",
 "lists": [],
 "snippet": "I've been going through township records and local news on what's happening to some of NJ's struggling malls and shopping centers. Here's where\u2026",
+"why": ""
+},
+{
+"id": "https://knup.com/sports/cbb/predictions/james-madison-vs-coppin-state-prediction-betting-tips-12-22-2026/",
+"title": "James Madison vs Coppin State Prediction on 12/22/2026 - CBB Betting Tips & Pick | Knup",
+"sub": "",
+"where": "knup.com",
+"url": "https://knup.com/sports/cbb/predictions/james-madison-vs-coppin-state-prediction-betting-tips-12-22-2026/",
+"t": 1797923300,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Coppin State prediction, free tips & betting odds for CBB on 12/22/2026. Knup has all your CBB predictions.",
 "why": ""
 },
 {
@@ -13207,248 +13424,8 @@
 "lists": [],
 "snippet": "A couple of months back, people were putting up this thread every month. Let's try it again? 30M. I'm in Middlesex County. I'm an avid tennis and\u2026",
 "why": ""
-},
-{
-"id": "t3_1yoe65o",
-"title": "Best vintage/antique stores in NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yoe65o/best_vintageantique_stores_in_nj/",
-"t": 1797665828,
-"author": "",
-"lists": [],
-"snippet": "Hi there! Looking for home items, silverware, and jewelry (preferably solid or gold filled or silver). Thank you so much!",
-"why": ""
-},
-{
-"id": "t3_1yoelvm",
-"title": "North NJ job search",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yoelvm/north_nj_job_search/",
-"t": 1797665828,
-"author": "",
-"lists": [],
-"snippet": "Struggling to find a job. I am in north new jersey. Will look for everything. Have a bachelor in business management(never worked in that field).",
-"why": ""
-},
-{
-"id": "t3_1yocua1",
-"title": "Millburn Affordable Housing Lottery: The Leon's 30 Units",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yocua1/millburn_affordable_housing_lottery_the_leons_30/",
-"t": 1797665828,
-"author": "",
-"lists": [],
-"snippet": "Someone is gonna get a good deal. May as well be you. Very close to Millburn NJT station. Updated link w/o paywall\u2026",
-"why": ""
-},
-{
-"id": "t3_1yoctp0",
-"title": "r/newjersey - New Jersey, USA in Shanghai, China",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yoctp0/new_jersey_usa_in_shanghai_china/",
-"t": 1797665828,
-"author": "",
-"lists": [],
-"snippet": "208 votes, 13 comments. Which exit off the Turnpike is that??",
-"why": ""
-},
-{
-"id": "t3_1yobxy5",
-"title": "Because doing it at the last moment is the thing to do...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yobxy5/because_doing_it_at_the_last_moment_is_the_thing/",
-"t": 1797665828,
-"author": "",
-"lists": [],
-"snippet": "287 has become the least policed highway in all of New Jersey likely due to the NJSP no longer serving in a functioning capacity.",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/leagues/10826743-united-states-hockey-league-ushl/teams",
-"title": "United States Hockey League (USHL) - Teams - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/leagues/10826743-united-states-hockey-league-ushl/teams",
-"t": 1797663276,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Omaha \u00b7 Tomorrow \u00b7 4:05 PM PST. Des Moines vs Lincoln \u00b7 Tomorrow \u00b7 4:05 PM PST. Waterloo vs Sioux Falls \u00b7 Tomorrow \u00b7 4:05 PM PST. Muskegon ...",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/signup?redirect=%2Flive%2F76306-2023-montclair-blues-u15-aa-vs-new-jersey-bandits-15u-aa&feature=Live",
-"title": "Stream Montclair vs NJ Bandits 15U - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/signup?redirect=%2Flive%2F76306-2023-montclair-blues-u15-aa-vs-new-jersey-bandits-15u-aa&feature=Live",
-"t": 1797663262,
-"author": "",
-"lists": [],
-"snippet": "Log In Sign Up. Stream Montclair vs NJ Bandits 15U. Watch AHL, ECHL, and more. Live or on-demand. Sign Up. Up Next On FloHockey. LiveFloHockey 24/7 ...",
-"why": ""
-},
-{
-"id": "https://www.accuscore.com/game/cmxtgnx2rjr4uo001550yrwpi",
-"title": "James Madison vs Southern Miss Prediction, Odds & Live Score - AccuScore",
-"sub": "",
-"where": "accuscore.com",
-"url": "https://www.accuscore.com/game/cmxtgnx2rjr4uo001550yrwpi",
-"t": 1797660675,
-"author": "",
-"lists": [],
-"snippet": "AccuScore simulated James Madison vs Southern Miss (NCAAB) 50000 times: James Madison win 64% of them. Live odds, value picks and the live score.",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/063224ab-8765-4635-bd96-1b02ce58544b/",
-"title": "Northwestern vs Virginia: First Half College Football Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/063224ab-8765-4635-bd96-1b02ce58544b/",
-"t": 1797658696,
-"author": "",
-"lists": [],
-"snippet": "December 26 James Madison vs Pittsburgh College Football game \u00b7 Liberty @ New Mexico - Moneyline (3-Way) \u00b7 Point difference in the December 24 College ...",
-"why": ""
-},
-{
-"id": "https://www.bleachernation.com/picks/2026/12/18/james-madison-vs-southern-miss-prediction-spread-total-points-moneyline-picks-saturday-december-19-2026/",
-"title": "James Madison vs. Southern Miss Prediction: Spread, Total Points, Moneyline Picks",
-"sub": "",
-"where": "bleachernation.com",
-"url": "https://www.bleachernation.com/picks/2026/12/18/james-madison-vs-southern-miss-prediction-spread-total-points-moneyline-picks-saturday-december-19-2026/",
-"t": 1797657819,
-"author": "",
-"lists": [],
-"snippet": "The Dukes are 4.5-point favorites in the game. The matchup's point total is set at 152.5. James Madison vs. Southern Miss Odds. James Madison odds ...",
-"why": ""
-},
-{
-"id": "https://www.tapinto.net/towns/chatham/sections/sports/articles/fast-start-in-1st-period-send-chatham-boys-ice-hockey-past-nutley-in-opening-round-of-essex-holiday-tournament-young-4-goals",
-"title": "Fast Start in 1st Period Send Chatham Boys Ice Hockey Past Nutley in Opening Round of ... - TAPinto",
-"sub": "",
-"where": "tapinto.net",
-"url": "https://www.tapinto.net/towns/chatham/sections/sports/articles/fast-start-in-1st-period-send-chatham-boys-ice-hockey-past-nutley-in-opening-round-of-essex-holiday-tournament-young-4-goals",
-"t": 1797657490,
-"author": "",
-"lists": [],
-"snippet": "... Chatham vs. NutleyPhoto Credit: TAP Chatham. Owen Young scores in the first period for Chatham off the shot by Luke Brendle that bounced off the ...",
-"why": ""
-},
-{
-"id": "https://accsports.com/news/syracuse-womens-basketball-attendance-record-bucknell/",
-"title": "Syracuse Sets Women's Basketball Attendance Record - ACC Sports Journal",
-"sub": "",
-"where": "accsports.com",
-"url": "https://accsports.com/news/syracuse-womens-basketball-attendance-record-bucknell/",
-"t": 1797656450,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh: Wasabi Fenway Bowl prediction and preview Dec 18 \u00b7 Who is Zoe Brooks? Five things to know about NC State's star Dec 18 ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/53304aaaf8/basketball/video/on-demand",
-"title": "James Caldwell High School Basketball On Demand Games - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/53304aaaf8/basketball/video/on-demand",
-"t": 1797654255,
-"author": "",
-"lists": [],
-"snippet": "2026 NJSIAA Girls Basketball Final. Madison vs. James Caldwell. Mar 6 ... Westfield vs. James Caldwell. Dec 11, 2025 | 1:30 PM PST. West Caldwell ...",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/hat-trick-powers-bridgewater-raritan-boys-hockey-in-win-over-north-hunterdonvoorhees.html",
-"title": "Hat trick powers Bridgewater-Raritan boys hockey in win over North Hunterdon/Voorhees",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/hat-trick-powers-bridgewater-raritan-boys-hockey-in-win-over-north-hunterdonvoorhees.html",
-"t": 1797653417,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 18, 2026, 11:06 p.m.. Boys Hockey: NJSIAA Public Final- Ridgewood vs Bridgewater-Raritan, March 9, Stanley Xenakis (18) of ...",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/video/16659921-replay-home-2026-madison-vs-omaha-dec-18-7-pm",
-"title": "Replay: Home - 2026 Madison vs Omaha | Dec 18 @ 7 PM - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/video/16659921-replay-home-2026-madison-vs-omaha-dec-18-7-pm",
-"t": 1797652626,
-"author": "",
-"lists": [],
-"snippet": "Watch the Home - 2026 Madison vs Omaha replay on FloHockey, where every live and on-demand game is at your fingertips.",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/video/16660074-replay-away-2026-sioux-city-vs-chicago-dec-18-6-pm",
-"title": "Replay: Away - 2026 Sioux City vs Chicago | Dec 18 @ 6 PM - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/video/16660074-replay-away-2026-sioux-city-vs-chicago-dec-18-6-pm",
-"t": 1797652616,
-"author": "",
-"lists": [],
-"snippet": "Replay: Away - 2026 Madison vs Omaha | Dec 18 @ 7 PM. 3:01:52. Replay: Away - 2026 Madison vs Omaha | Dec 18 @ 7 PM \u00b7 Replay: Home - 2026 Madison vs ...",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/video/16659923-replay-away-2026-madison-vs-omaha-dec-18-7-pm",
-"title": "Replay: Away - 2026 Madison vs Omaha | Dec 18 @ 7 PM",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/video/16659923-replay-away-2026-madison-vs-omaha-dec-18-7-pm",
-"t": 1797652611,
-"author": "",
-"lists": [],
-"snippet": "Watch the Away - 2026 Madison vs Omaha replay on FloHockey, where every live and on-demand game is at your fingertips.",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/video/16643582",
-"title": "121 Championship Bracket Champ. Round 2 - Jake Kranz, Simley vs Devan Subbert, Westfield",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/video/16643582",
-"t": 1797651166,
-"author": "",
-"lists": [],
-"snippet": "Round 2 - Devan Subbert, Westfield vs August Gillitzer, Rocori \u00b7 115 lbs Quarterfinal - Devan Subbert, Westfield vs Easton Stangl-McCann, Pierz. 6:00 ...",
-"why": ""
-},
-{
-"id": "t3_1yoc4d6",
-"title": "Success! Hudson Valley, $810k, 6.00%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoc4d6/success_hudson_valley_810k_600/",
-"t": 1797649759,
-"author": "",
-"lists": [],
-"snippet": "How'd you get 6%?!? What lender did you use if you don't mind me asking?",
-"why": ""
-},
-{
-"id": "t3_1yocmzh",
-"title": "I did it! Lynchburg, TN $209,900 6%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yocmzh/i_did_it_lynchburg_tn_209900_6/",
-"t": 1797649759,
-"author": "",
-"lists": [],
-"snippet": "52 votes, 11 comments. Woah. Never thought I'd see Lynchburg. Tullahoma native here.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 125
+"checked_today": 133
 }
