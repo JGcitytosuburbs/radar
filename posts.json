@@ -1,8 +1,23 @@
 {
-"checked": 1797896946,
+"checked": 1797897851,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yqkfnh",
+"title": "How much does a family of four spend in New York City per month?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yqkfnh/how_much_does_a_family_of_four_spend_in_new_york/",
+"t": 1797897805,
+"author": "",
+"lists": [
+"best",
+"nyc"
+],
+"snippet": "$1,000 other stuff (babysitting, leisure, etc.) So, a total of roughly $12k for a 2-income family. It never felt luxurious, but we had good salaries ...",
+"why": "Family choosing a town"
+},
 {
 "id": "t3_1yqg3jj",
 "title": "Looking for 1/Bd $2,500-2,700!",
@@ -2010,7 +2025,7 @@
 },
 {
 "key": "afford",
-"count": 30
+"count": 31
 },
 {
 "key": "commute",
@@ -2038,16 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ym023l",
-"t": 1797398983,
-"topics": []
-},
-{
-"id": "t3_1ym132f",
-"t": 1797399884,
-"topics": []
-},
 {
 "id": "t3_1ym1atq",
 "t": 1797401694,
@@ -6260,9 +6265,33 @@
 "id": "t3_1yqkjp6",
 "t": 1797896899,
 "topics": []
+},
+{
+"id": "t3_1yqkfnh",
+"t": 1797897805,
+"topics": []
+},
+{
+"id": "t3_1yqjahg",
+"t": 1797897805,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yqjahg",
+"title": "Seeking Recs for Manhattan Neighborhoods",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yqjahg/seeking_recs_for_manhattan_neighborhoods/",
+"t": 1797897805,
+"author": "",
+"lists": [],
+"snippet": "I am 35 y/o single guy moving to Manhattan from another state. My apmt budget ceiling is 6k (ideally 5k). I've read a fair amount online about WV/ ...",
+"why": ""
+},
 {
 "id": "t3_1yqeivy",
 "title": "Slow season",
@@ -13450,20 +13479,8 @@
 "lists": [],
 "snippet": "Just received benefits today. If you had a Money Network account in the past, check your account. If not, your best bet is to call tomorrow at ...",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/news/HR_Et5ITSkGB0UtYfpdTfw/soccer-recap-madison-notches-its-first-win-of-the-season--how-to-watch.htm",
-"title": "Soccer Recap: Madison Notches Its First Win of the Season + How To Watch - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/news/HR_Et5ITSkGB0UtYfpdTfw/soccer-recap-madison-notches-its-first-win-of-the-season--how-to-watch.htm",
-"t": 1797624356,
-"author": "",
-"lists": [],
-"snippet": "MaxPreps News - Soccer Recap: Madison vs. Clairemont.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 131
+"checked_today": 130
 }
