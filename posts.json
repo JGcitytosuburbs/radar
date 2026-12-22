@@ -1,5 +1,5 @@
 {
-"checked": 1797974058,
+"checked": 1797974959,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1969,16 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymkdlk",
-"t": 1797458644,
-"topics": []
-},
-{
-"id": "t3_1ymjqh0",
-"t": 1797458644,
-"topics": []
-},
 {
 "id": "t3_1ymjqcg",
 "t": 1797458644,
@@ -6186,9 +6176,43 @@
 "id": "t3_1yr9uq5",
 "t": 1797973110,
 "topics": []
+},
+{
+"id": "t3_1yr8yt9",
+"t": 1797974908,
+"topics": []
+},
+{
+"id": "t3_1yr64ga",
+"t": 1797974908,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr8yt9",
+"title": "Complain Complain",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yr8yt9/complain_complain/",
+"t": 1797974908,
+"author": "",
+"lists": [],
+"snippet": "Niche post but whoever has the completely tented backyard between 1st and 2nd on Willow that is blasting Music, what seems like 24/7 needs to be\u2026",
+"why": ""
+},
+{
+"id": "t3_1yr64ga",
+"title": "Warning - Twin Cleaning",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yr64ga/warning_twin_cleaning/",
+"t": 1797974908,
+"author": "",
+"lists": [],
+"snippet": "34 votes, 35 comments. Attaching screenshots of my conversation with Twin Cleaning services, who left a door knocker advert in my building in\u2026",
+"why": ""
+},
 {
 "id": "t3_1yr9uq5",
 "title": "Moving from South/Central NJ to NYC: reality check & advice on landing a steady IT/tech role first?",
@@ -13363,30 +13387,6 @@
 "author": "",
 "lists": [],
 "snippet": "I'm looking for recommendations for really good preschools in Hoboken. I'd love to hear which schools you genuinely recommend\u2014and, just as\u2026",
-"why": ""
-},
-{
-"id": "t3_1yor1e1",
-"title": "why you should never shave a double-coated dog for shedding season (and what actually helps)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yor1e1/nj_dog_owners_why_you_should_never_shave_a/",
-"t": 1797700439,
-"author": "",
-"lists": [],
-"snippet": "The coat has two layers with different jobs. The soft undercoat insulates and is what sheds out in spring. The longer guard hairs on top protect ...",
-"why": ""
-},
-{
-"id": "t3_1yoqoul",
-"title": "House poor or OK?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoqoul/house_poor_or_ok/",
-"t": 1797699547,
-"author": "",
-"lists": [],
-"snippet": "Hi all! Just got an accepted offer - 790k, 7.1% rate, extremely HCOL area of LI, NY. The strongest seller's market in the United States Fianc\u00e9e ...",
 "why": ""
 }
 ],
