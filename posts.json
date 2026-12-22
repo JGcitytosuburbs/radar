@@ -1,5 +1,5 @@
 {
-"checked": 1797966833,
+"checked": 1797967737,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1955,16 +1955,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymhozv",
-"t": 1797458635,
-"topics": []
-},
-{
-"id": "t3_1ymgegj",
-"t": 1797458635,
-"topics": []
-},
 {
 "id": "t3_1ymgoz8",
 "t": 1797458635,
@@ -6172,9 +6162,43 @@
 "id": "t3_1yr5ipi",
 "t": 1797965887,
 "topics": []
+},
+{
+"id": "t3_1yr7cmf",
+"t": 1797967696,
+"topics": []
+},
+{
+"id": "t3_1yr6byh",
+"t": 1797967696,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr7cmf",
+"title": "Does Freestone have changed over the years?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr7cmf/does_freestone_have_changed_over_the_years/",
+"t": 1797967696,
+"author": "",
+"lists": [],
+"snippet": "I will be moving to Brooklyn or Manhattan (I'm still choosing) for summer class in NYU. I've been told that I should check freestone.",
+"why": ""
+},
+{
+"id": "t3_1yr6byh",
+"title": "Studio apartment in Dumbo, lease takeover",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr6byh/studio_apartment_in_dumbo_lease_takeover/",
+"t": 1797967696,
+"author": "",
+"lists": [],
+"snippet": "Open to viewings and move in ASAP. Lease takeover ends Oct 2027 with ability to renew. 3.6k base rent (below market for the area). Luxury studio\u2026",
+"why": ""
+},
 {
 "id": "t3_1yr67xs",
 "title": "Having no snow is crazy plus 70 degrees out is more crazy",
@@ -13350,32 +13374,8 @@
 "lists": [],
 "snippet": "Looking for someone to take over my lease for Jan 1 or sooner Rent paid thru end of Dec but happy to hand over keys sooner if the landlord agrees ...",
 "why": ""
-},
-{
-"id": "t3_1yohnjr",
-"title": "Move-in Ready Studio in Chinatown, $2800 Rent",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yohnjr/movein_ready_studio_in_chinatown_2800_rent/",
-"t": 1797697760,
-"author": "",
-"lists": [],
-"snippet": "1 Super convenient location: transportation, food, and daily life There are bubble tea shops, affordable breakfast spots, and bakeries right\u2026",
-"why": ""
-},
-{
-"id": "t3_1yoplbj",
-"title": "Anyone recognize where my package got delivered?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yoplbj/anyone_recognize_where_my_package_got_delivered/",
-"t": 1797696833,
-"author": "",
-"lists": [],
-"snippet": "23 votes, 10 comments. Ugghhhh. The app says delivered but this isn't my building. Anyone recognize the spot?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 139
+"checked_today": 141
 }
