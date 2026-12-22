@@ -1,5 +1,5 @@
 {
-"checked": 1797964130,
+"checked": 1797965030,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1927,11 +1927,11 @@
 },
 {
 "key": "afford",
-"count": 29
+"count": 28
 },
 {
 "key": "commute",
-"count": 26
+"count": 25
 },
 {
 "key": "family",
@@ -1947,7 +1947,7 @@
 },
 {
 "key": "towns",
-"count": 3
+"count": 2
 },
 {
 "key": "selling",
@@ -1955,26 +1955,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymj2sr",
-"t": 1797458633,
-"topics": [
-"commute",
-"towns"
-]
-},
-{
-"id": "t3_1ymjlms",
-"t": 1797458633,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ymi1sy",
-"t": 1797458633,
-"topics": []
-},
 {
 "id": "t3_1ymgbp7",
 "t": 1797458633,
@@ -6177,9 +6157,72 @@
 "id": "t3_1yr6mgq",
 "t": 1797964077,
 "topics": []
+},
+{
+"id": "t3_1yr5jkk",
+"t": 1797964991,
+"topics": []
+},
+{
+"id": "t3_1yr44wl",
+"t": 1797964991,
+"topics": []
+},
+{
+"id": "t3_1yr5uvz",
+"t": 1797964991,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr5jkk",
+"title": "have you ever successfully negotiated rent?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr5jkk/have_you_ever_successfully_negotiated_rent/",
+"t": 1797964991,
+"author": "",
+"lists": [],
+"snippet": "how much were you able to bring it down and what were your circumstances? i'm afraid of trying to negotiate and then losing the deal entirely\u2026",
+"why": ""
+},
+{
+"id": "t3_1yr44wl",
+"title": "Large Beautiful Studio in Doorman Building",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr44wl/large_beautiful_studio_in_doorman_building/",
+"t": 1797964991,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm looking to sublet my fully furnished studio in the Financial District, just steps from Battery Park and the Hudson River waterfront. Rent\u2026",
+"why": ""
+},
+{
+"id": "t3_1yr5uvz",
+"title": "Lease Renewal Rate Question",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr5uvz/lease_renewal_rate_question/",
+"t": 1797964991,
+"author": "",
+"lists": [],
+"snippet": "I received my renewal lease in early November and the rate decreased by $100. I signed and returned it immediately and received the countersigned\u2026",
+"why": ""
+},
+{
+"id": "t3_1yr3on0",
+"title": "Got The Keys! Belgrade, Serbia, 140k \u20ac, 4.6%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yr3on0/got_the_keys_belgrade_serbia_140k_46/",
+"t": 1797964989,
+"author": "",
+"lists": [],
+"snippet": "120 votes, 18 comments. 140k euros for a 48 square meter apartment in Belgrade, Serbia. 4.6% fixed for 30 years. Actually got the keys back in ...",
+"why": ""
+},
 {
 "id": "t3_1yr5n4v",
 "title": "For decades, NJ's Supreme Court has forced the state to send extra school aid to poorer ...",
@@ -13331,56 +13374,8 @@
 "lists": [],
 "snippet": "Had an issue with my old NJ ez pass unit. Reached out to them via website and got my replacement unit. The package also came with a foil bag but ...",
 "why": ""
-},
-{
-"id": "t3_1yoodyg",
-"title": "sip ave free parking?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yoodyg/sip_ave_free_parking/",
-"t": 1797692671,
-"author": "",
-"lists": [],
-"snippet": "near hudson community college/lds church very confused abt this. there are signs posted about when you can park. but the meters seem broken? and ...",
-"why": ""
-},
-{
-"id": "https://sports.betmgm.com/en/blog/ncaab/james-madison-southern-miss-prediction-odds-picks-dec-19-college-basketball-jaa/",
-"title": "James Madison vs Southern Miss Prediction, Odds & Best Bets Today - NCAAB, Dec. 19",
-"sub": "",
-"where": "sports.betmgm.com",
-"url": "https://sports.betmgm.com/en/blog/ncaab/james-madison-southern-miss-prediction-odds-picks-dec-19-college-basketball-jaa/",
-"t": 1797691929,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Southern Miss Prediction for Today: The winning team model predicts James Madison will win this college basketball game with 59.8% ...",
-"why": ""
-},
-{
-"id": "t3_1yoji9j",
-"title": "UW-Madison vs. OSU PharmD",
-"sub": "PrePharmacy",
-"where": "r/PrePharmacy",
-"url": "https://www.reddit.com/r/PrePharmacy/comments/1yoji9j/uwmadison_vs_osu_pharmd/",
-"t": 1797691155,
-"author": "",
-"lists": [],
-"snippet": "UW-Madison vs. OSU PharmD. Hi everyone! I am an international student who got accepted to both programs this cycle. I received a scholarship from ...",
-"why": ""
-},
-{
-"id": "t3_1yoo9ei",
-"title": "Free Obama Library T-shirt",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yoo9ei/free_obama_library_tshirt/",
-"t": 1797690717,
-"author": "",
-"lists": [],
-"snippet": "My MIL was kind enough to get me a t-shirt from the Obama library but it's an adult small and my boobs could never. I'd hate for it to go to waste ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 136
 }
