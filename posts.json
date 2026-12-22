@@ -1,5 +1,5 @@
 {
-"checked": 1797949689,
+"checked": 1797950589,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1997,11 +1997,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yma8nk",
-"t": 1797443656,
-"topics": []
-},
 {
 "id": "t3_1ym7yzf",
 "t": 1797443656,
@@ -6220,6 +6215,11 @@
 "id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-san-pasqual-escondido/12-28-2026/?c=3ac2711a-f1c0-44c7-97e2-3eb8d301fffe",
 "t": 1797942369,
 "topics": []
+},
+{
+"id": "t3_1yqg419",
+"t": 1797915486,
+"topics": []
 }
 ],
 "held": [
@@ -6245,6 +6245,18 @@
 "author": "",
 "lists": [],
 "snippet": "Congrats! 120sqm+ or just 80sqm in Mitte?",
+"why": ""
+},
+{
+"id": "t3_1yqpdoz",
+"title": "Sources: Denver Summit FC nearing $1.3M move for Emma Sears",
+"sub": "NWSL",
+"where": "r/NWSL",
+"url": "https://www.reddit.com/r/NWSL/comments/1yqpdoz/sources_denver_summit_fc_nearing_13m_move_for/",
+"t": 1797947645,
+"author": "",
+"lists": [],
+"snippet": "157 votes, 119 comments. Denver Summit FC is closing in on a $1.3 million transfer for forward Emma Sears from Racing Louisville FC, sources told\u2026",
 "why": ""
 },
 {
@@ -6773,6 +6785,18 @@
 "author": "",
 "lists": [],
 "snippet": "How is living in Madison vs Milwaukee as someone in mid 20s?",
+"why": ""
+},
+{
+"id": "t3_1yqg419",
+"title": "Looking to move to Watertown March 2027",
+"sub": "bostonhousing",
+"where": "r/bostonhousing",
+"url": "https://www.reddit.com/r/bostonhousing/comments/1yqg419/looking_to_move_to_watertown_march_2027/",
+"t": 1797915486,
+"author": "",
+"lists": [],
+"snippet": "Moving to Morristown \u00b7 r/Tennessee. \u2022 3mo ago. Moving to Morristown. 2. 34. Moving to Fitchburg tomorrow. r/madisonwi. \u2022 12d ago. Moving to Fitchburg ...",
 "why": ""
 },
 {
@@ -13398,32 +13422,8 @@
 "lists": [],
 "snippet": "First home buyer, I have roughly 410k of income, partner has roughly 65k Brokerage 590k, retirement 245k, 15k in cash I am an airline pilot so my\u2026",
 "why": ""
-},
-{
-"id": "t3_1yo8dve",
-"title": "To the people who requested a bike lane on Gifford Ave",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yo8dve/to_the_people_who_requested_a_bike_lane_on/",
-"t": 1797665833,
-"author": "",
-"lists": [],
-"snippet": "I wish you a very awful holiday. Can't wait for the very common occurrence of a funeral + the emergency services having to traverse this block ...",
-"why": ""
-},
-{
-"id": "t3_1yofus2",
-"title": "Grinchmas Karaoke - Sat 19",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yofus2/grinchmas_karaoke_sat_19/",
-"t": 1797665833,
-"author": "",
-"lists": [],
-"snippet": "Holidays are often filled with joy, but sometimes they suck too... let's make some space for each other because when it's holly-jolly all the time ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 140
+"checked_today": 139
 }
