@@ -1,5 +1,5 @@
 {
-"checked": 1797955103,
+"checked": 1797956006,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1964,16 +1964,16 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "schools",
-"count": 31
-},
-{
 "key": "afford",
 "count": 30
 },
 {
+"key": "schools",
+"count": 29
+},
+{
 "key": "commute",
-"count": 26
+"count": 27
 },
 {
 "key": "family",
@@ -1985,7 +1985,7 @@
 },
 {
 "key": "taxes",
-"count": 5
+"count": 4
 },
 {
 "key": "towns",
@@ -1997,62 +1997,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymfmbf",
-"t": 1797446375,
-"topics": [
-"taxes"
-]
-},
-{
-"id": "t3_1ymen90",
-"t": 1797446375,
-"topics": []
-},
-{
-"id": "t3_1ymfv4q",
-"t": 1797447265,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ymg31a",
-"t": 1797447265,
-"topics": []
-},
-{
-"id": "t3_1ymfqp3",
-"t": 1797447265,
-"topics": []
-},
-{
-"id": "t3_1ymfzdi",
-"t": 1797447267,
-"topics": [
-"schools"
-]
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/nj-girls-hockey-senior-stats-leaders-for-dec-16.html",
-"t": 1797444370,
-"topics": []
-},
-{
-"id": "t3_1ymexxe",
-"t": 1797448177,
-"topics": []
-},
-{
-"id": "t3_1ymgsk9",
-"t": 1797449176,
-"topics": []
-},
-{
-"id": "t3_1ymefe8",
-"t": 1797449176,
-"topics": []
-},
 {
 "id": "t3_1ymiyvy",
 "t": 1797453735,
@@ -6224,9 +6168,181 @@
 "id": "t3_1yr1khv",
 "t": 1797955054,
 "topics": []
+},
+{
+"id": "t3_1yqhnyk",
+"t": 1797955952,
+"topics": []
+},
+{
+"id": "t3_1yr39s5",
+"t": 1797955952,
+"topics": []
+},
+{
+"id": "t3_1yr2kr2",
+"t": 1797955952,
+"topics": []
+},
+{
+"id": "t3_1yr303o",
+"t": 1797955952,
+"topics": []
+},
+{
+"id": "t3_1yr19b7",
+"t": 1797955952,
+"topics": []
+},
+{
+"id": "t3_1yr2j1d",
+"t": 1797955952,
+"topics": []
+},
+{
+"id": "t3_1yr1ej1",
+"t": 1797955952,
+"topics": []
+},
+{
+"id": "t3_1yqwxem",
+"t": 1797955964,
+"topics": []
+},
+{
+"id": "t3_1yqzom7",
+"t": 1797955964,
+"topics": []
+},
+{
+"id": "t3_1yqq25i",
+"t": 1797955964,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yqwxem",
+"title": "Short Term Winter New Year",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqwxem/short_term_winter_new_year/",
+"t": 1797955964,
+"author": "",
+"lists": [],
+"snippet": "Hi all! My friends and I are going to NYC. Wondering if anyone has an apartment available for 12/26 - 1/3? (semi-flexible). We are going to be a\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqzom7",
+"title": "[Lease Takeover] $2600/mo private room in 4BR/2BA, East Village (E 9th St), move in Jan ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqzom7/lease_takeover_2600mo_private_room_in_4br2ba_east/",
+"t": 1797955964,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for someone to take over the lease on my room at 424 East 9th Street, starting between 15th January and Feb. The lease runs until\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqq25i",
+"title": "Furnished Midtown East studio near 2nd Ave and 59th St",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqq25i/furnished_midtown_east_studio_near_2nd_ave_and/",
+"t": 1797955964,
+"author": "",
+"lists": [],
+"snippet": "Full kitchen, renovated bathroom, queen bed plus sofa, dedicated desk with monitor, TV, hardwood floors, lots of closet space, and laundry in building ...",
+"why": ""
+},
+{
+"id": "t3_1yqhnyk",
+"title": "Where can I find the best chicken croquettes (croquetas de pollo) in NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqhnyk/where_can_i_find_the_best_chicken_croquettes/",
+"t": 1797955952,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for chicken croquettes like the ones you find in Miami - crispy golden exterior, creamy, well-seasoned chicken filling, and that\u2026",
+"why": ""
+},
+{
+"id": "t3_1yr39s5",
+"title": "EZ Way Parking",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr39s5/ez_way_parking/",
+"t": 1797955952,
+"author": "",
+"lists": [],
+"snippet": "Anyone use EZ Way Parking at EWR recently? Used them often the last few years, but the last time back in August, we had an issue. When returning\u2026",
+"why": ""
+},
+{
+"id": "t3_1yr2kr2",
+"title": "Amtrak's new Airo trains may be too heavy for aging N.J. bridges",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr2kr2/amtraks_new_airo_trains_may_be_too_heavy_for/",
+"t": 1797955952,
+"author": "",
+"lists": [],
+"snippet": "Amtrak's new Airo trains maybe too heavy to use a bridge in Kearny, Amtrak's Inspector General warned in a report released Monday.",
+"why": ""
+},
+{
+"id": "t3_1yr303o",
+"title": "NJ Family Leave Insurance: Delays, Incorrect FL2 Forms & Families Left Waiting",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr303o/nj_family_leave_insurance_delays_incorrect_fl2/",
+"t": 1797955952,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! Has anyone received their FL2 in the mail yet? If so, how did everything go? I just received mine, and the information is ...",
+"why": ""
+},
+{
+"id": "t3_1yr19b7",
+"title": "New Jersey Disability website down?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr19b7/new_jersey_disability_website_down/",
+"t": 1797955952,
+"author": "",
+"lists": [],
+"snippet": "The website has been down since December. I was able to access it since December 8 to extend my claim for TDI but its been down since ...",
+"why": ""
+},
+{
+"id": "t3_1yr2j1d",
+"title": "How safe and overall good is this area in West New York?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr2j1d/how_safe_and_overall_good_is_this_area_in_west/",
+"t": 1797955952,
+"author": "",
+"lists": [],
+"snippet": "Im trying to book an Airbnb in West New York NJ and wondering if you, locals and residents, have some thoughts about the area as a whole. thank ...",
+"why": ""
+},
+{
+"id": "t3_1yr1ej1",
+"title": "Young girl fighting cancer surprised with new puppy in Westwood",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr1ej1/young_girl_fighting_cancer_surprised_with_new/",
+"t": 1797955952,
+"author": "",
+"lists": [],
+"snippet": "Luci Johnson, 10, is surprised with a dachshund puppy named Louie at Westwoof by Groomington in Westwood. Read her full story here!\u2026",
+"why": ""
+},
 {
 "id": "t3_1yr245c",
 "title": "\"Only\" a \"small\" 3% tax increase every year from Solomon",
@@ -13305,126 +13421,6 @@
 "author": "",
 "lists": [],
 "snippet": "Summit vs. Bear Creek. Jan 6, 2027 | 5:00 PM PST. Lakewood, CO \u00b7 Junior Varsity Boys Basketball. Fruita Monument High School logo Summit High School ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hltacf351ef32",
-"title": "Team Highlights: Varsity Girls Basketball Summit High School vs. St. Mary's High School",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hltacf351ef32",
-"t": 1797685147,
-"author": "",
-"lists": [],
-"snippet": "Summit vs. St. Mary's. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 18, 2026 | 6:00 PM PST | Colorado Springs, CO. Explore More. Pirates Basketball ...",
-"why": ""
-},
-{
-"id": "https://cfbroot.com/bowls/fenway-bowl/",
-"title": "Fenway Bowl - James Madison vs Pittsburgh - CFB Rooting Guide",
-"sub": "",
-"where": "cfbroot.com",
-"url": "https://cfbroot.com/bowls/fenway-bowl/",
-"t": 1797683416,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh. Sat, Dec 26, 2:00 PM ET, ESPN. Updated December 19. James Madison plays Pittsburgh in the Fenway Bowl on Saturday ...",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/in/westfield/organization/4996/westfield-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2M2FjNmRiNjY1ODg1YzNhYWJmMDU%3D&ot=TEAM&oi=13341",
-"title": "Highlight - Watch - Westfield vs Noblesville \u2022 Game Recap \u2022 Dec 18, 2026 - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/in/westfield/organization/4996/westfield-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2M2FjNmRiNjY1ODg1YzNhYWJmMDU%3D&ot=TEAM&oi=13341",
-"t": 1797681871,
-"author": "",
-"lists": [],
-"snippet": "Watch - Westfield vs Noblesville \u2022 Game Recap \u2022 Dec 18, 2026 on - Fri, Dec 18, 2026 @ 4:30 PM. Located in Westfield, IN.",
-"why": ""
-},
-{
-"id": "https://sports.deseret.com/high-school/boys-basketball/game/2026-12-18/north-summit-boys-basketball-vs-tbd-boys-basketball/277521",
-"title": "North Summit vs. TBD - Boys Basketball Game - Sports - Deseret",
-"sub": "",
-"where": "sports.deseret.com",
-"url": "https://sports.deseret.com/high-school/boys-basketball/game/2026-12-18/north-summit-boys-basketball-vs-tbd-boys-basketball/277521",
-"t": 1797680954,
-"author": "",
-"lists": [],
-"snippet": "Scores and updates from the North Summit vs. TBD Boys Basketball game in Utah.",
-"why": ""
-},
-{
-"id": "https://basketballquant.com/game/401911954",
-"title": "James Madison vs. Southern Miss Prediction & Preview (Dec 19, 2026) | Basketball Quant",
-"sub": "",
-"where": "basketballquant.com",
-"url": "https://basketballquant.com/game/401911954",
-"t": 1797671463,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Southern Miss prediction. Projected score: James Madison 79, Southern Miss 75. James Madison by 4.5, 65% to win.",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/people/0DNGdH4JvOt0uKGf3-conner-uredi/videos",
-"title": "Conner Uredi - FloWrestling",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/people/0DNGdH4JvOt0uKGf3-conner-uredi/videos",
-"t": 1797670779,
-"author": "",
-"lists": [],
-"snippet": "Dec 5, 2026. 126 lbs Prelim - Conner Uredi, Lee`s Summit vs Finn McDermott, Joliet (Catholic Academy) \u00b7 126 lbs Prelim - Conner Uredi, ...",
-"why": ""
-},
-{
-"id": "t3_1yoidyv",
-"title": "Looking for a jeweler to fix an engagement ring",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yoidyv/looking_for_a_jeweler_to_fix_an_engagement_ring/",
-"t": 1797669762,
-"author": "",
-"lists": [],
-"snippet": "Looking for recommendations for a reputable jeweler in the NJ who specializes in fine jewelry and custom work. My engagement ring had to be ...",
-"why": ""
-},
-{
-"id": "t3_1yoi6ai",
-"title": "Which New Jersey moment would you most like to step into?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yoi6ai/which_new_jersey_moment_would_you_most_like_to/",
-"t": 1797669762,
-"author": "",
-"lists": [],
-"snippet": "I'm putting together a map in HistoryGuesser, a history guessing game. Which moment from New Jersey's past would be most interesting to explore, ...",
-"why": ""
-},
-{
-"id": "t3_1yohna2",
-"title": "Barqs Zero sugar root beer",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yohna2/barqs_zero_sugar_root_beer/",
-"t": 1797669762,
-"author": "",
-"lists": [],
-"snippet": "Has anyone found Barqs zero sugar root beer anywhere in NJ? I am in central Jersey and haven't found it in ages. I look every time in in the ...",
-"why": ""
-},
-{
-"id": "https://www.dimers.com/cbb/predictions/2026_49_usm_jmu",
-"title": "James Madison vs. Southern Miss Prediction, Picks & Odds [12/19/2026] - Dimers",
-"sub": "",
-"where": "dimers.com",
-"url": "https://www.dimers.com/cbb/predictions/2026_49_usm_jmu",
-"t": 1797668239,
-"author": "",
-"lists": [],
-"snippet": "Our expert computer model has simulated the result of James Madison vs. Southern Miss 10000 times, offering the most up-to-date predictions, ...",
 "why": ""
 }
 ],
