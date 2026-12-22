@@ -1,5 +1,5 @@
 {
-"checked": 1797963243,
+"checked": 1797964130,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1845,20 +1845,6 @@
 ],
 "snippet": "Hi! Does anyone have any recommendations of agencies to help me find an apartment on the Upper West Side/Upper Manhattan?",
 "why": ""
-},
-{
-"id": "t3_1yg2nwg",
-"title": "Looking for Apartment w/ 20lb dog and fiance!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg2nwg/looking_for_apartment_w_20lb_dog_and_fiance/",
-"t": 1796754237,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hello Reddit! Happy holidays! I currently live in LIC, but looking for a more affordable option in renting and our current apartment has some\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1936,11 +1922,11 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
+"key": "schools",
 "count": 30
 },
 {
-"key": "schools",
+"key": "afford",
 "count": 29
 },
 {
@@ -1957,7 +1943,7 @@
 },
 {
 "key": "taxes",
-"count": 4
+"count": 5
 },
 {
 "key": "towns",
@@ -1969,28 +1955,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymka2u",
-"t": 1797458633,
-"topics": []
-},
-{
-"id": "t3_1ymjrdd",
-"t": 1797458633,
-"topics": []
-},
-{
-"id": "t3_1ymivpm",
-"t": 1797458633,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ymk9y5",
-"t": 1797458633,
-"topics": []
-},
 {
 "id": "t3_1ymj2sr",
 "t": 1797458633,
@@ -6190,9 +6154,80 @@
 "id": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-orange/freshman/2-2-2027/?c=9e4e465a-9474-4ba9-94fa-1e9cb15f738d",
 "t": 1797918262,
 "topics": []
+},
+{
+"id": "t3_1yr5n4v",
+"t": 1797964077,
+"topics": [
+"schools",
+"taxes"
+]
+},
+{
+"id": "t3_1yr6wnp",
+"t": 1797964077,
+"topics": []
+},
+{
+"id": "t3_1yr6duz",
+"t": 1797964077,
+"topics": []
+},
+{
+"id": "t3_1yr6mgq",
+"t": 1797964077,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr5n4v",
+"title": "For decades, NJ's Supreme Court has forced the state to send extra school aid to poorer ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr5n4v/for_decades_njs_supreme_court_has_forced_the/",
+"t": 1797964077,
+"author": "",
+"lists": [],
+"snippet": "How would fixing the property tax funding system, which intentionally drives wealth to rich districts, simultaneously put low income schools in ...",
+"why": ""
+},
+{
+"id": "t3_1yr6wnp",
+"title": "Christmas packages reportedly stuck at SpeedX warehouse in Linden, N.J.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr6wnp/christmas_packages_reportedly_stuck_at_speedx/",
+"t": 1797964077,
+"author": "",
+"lists": [],
+"snippet": "With Christmas just days away, customers say packages meant for holiday gifts are still showing up at SpeedX's Linden facility in tracking ...",
+"why": ""
+},
+{
+"id": "t3_1yr6duz",
+"title": "Plan to redevelop office building in downtown West Orange approved",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr6duz/plan_to_redevelop_office_building_in_downtown/",
+"t": 1797964077,
+"author": "",
+"lists": [],
+"snippet": "In 2024, developer Josh Mann, co-founder of Iron Ore Properties, bought an aging office building in downtown West Orange with the hope of bringing ...",
+"why": ""
+},
+{
+"id": "t3_1yr6mgq",
+"title": "How to get a NJ ebike law that actually makes sense",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yr6mgq/how_to_get_a_nj_ebike_law_that_actually_makes/",
+"t": 1797964077,
+"author": "",
+"lists": [],
+"snippet": "Idk what the law is since i dont have an e bike although im sure like most laws jersey makes it probably sucks\u2026 but bayonne bridge is lightwork ...",
+"why": ""
+},
 {
 "id": "https://www.nj.com/highschoolsports/2026/12/swimming-results-and-recaps-for-tuesday-dec-22.html",
 "title": "Swimming: Results and recaps for Tuesday, Dec. 22 - NJ.com",
@@ -13344,56 +13379,8 @@
 "lists": [],
 "snippet": "My MIL was kind enough to get me a t-shirt from the Obama library but it's an adult small and my boobs could never. I'd hate for it to go to waste ...",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt0ca9b78025",
-"title": "Team Highlights: Varsity Girls Basketball Lee's Summit High School vs. Carl Albert ... - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlt0ca9b78025",
-"t": 1797690160,
-"author": "",
-"lists": [],
-"snippet": "Lee's Summit vs. Carl Albert. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 18, 2026 | 4:30 PM PST | Overland Park, KS. Explore More. Titans ...",
-"why": ""
-},
-{
-"id": "t3_1yo4np3",
-"title": "Changing jobs right after closing and post-audit concerns",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yo4np3/changing_jobs_right_after_closing_and_postaudit/",
-"t": 1797688637,
-"author": "",
-"lists": [],
-"snippet": "Husband received a better job offer (moved to new state) right after closing. A bit nervous considering our agent mentioned post-closing audits\u2026",
-"why": ""
-},
-{
-"id": "t3_1yok0dv",
-"title": "The Reality of Studying in New York City as an Indian Student \u2013 Is It Really Worth It?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yok0dv/the_reality_of_studying_in_new_york_city_as_an/",
-"t": 1797688630,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm a 20-year-old student from India, currently in my final year of B.Sc. Information Technology. I'm considering moving to New ...",
-"why": ""
-},
-{
-"id": "t3_1yomzor",
-"title": "NJ hospital system that closed Christ Hospital ranks among nation's worst for patient satisfaction",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yomzor/nj_hospital_system_that_closed_christ_hospital/",
-"t": 1797688628,
-"author": "",
-"lists": [],
-"snippet": "HRH ranks in the bottom 2% nationally \u2026. We need to get them tf out of Hudson County.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 130
+"checked_today": 133
 }
