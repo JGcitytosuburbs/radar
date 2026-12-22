@@ -1,5 +1,5 @@
 {
-"checked": 1797983053,
+"checked": 1797983954,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1937,7 +1937,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 28
+"count": 29
 },
 {
 "key": "afford",
@@ -1952,11 +1952,11 @@
 "count": 18
 },
 {
-"key": "coop",
-"count": 6
+"key": "taxes",
+"count": 5
 },
 {
-"key": "taxes",
+"key": "coop",
 "count": 5
 },
 {
@@ -1969,23 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/nj-girls-hockey-sophomore-stats-leaders-for-dec-16.html",
-"t": 1797451965,
-"topics": []
-},
-{
-"id": "t3_1ymmci7",
-"t": 1797464070,
-"topics": [
-"coop"
-]
-},
-{
-"id": "t3_1ymjadj",
-"t": 1797464070,
-"topics": []
-},
 {
 "id": "t3_1ymmj92",
 "t": 1797465865,
@@ -6186,9 +6169,50 @@
 "id": "t3_1yr9gol",
 "t": 1797981524,
 "topics": []
+},
+{
+"id": "t3_1yredsq",
+"t": 1797983904,
+"topics": []
+},
+{
+"id": "t3_1yrdev4",
+"t": 1797983904,
+"topics": []
+},
+{
+"id": "https://www.youtube.com/watch?v=HII88bLQHnU",
+"t": 1797979462,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yredsq",
+"title": "Tints and no front plate, how often, if at all are they enforced?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yredsq/tints_and_no_front_plate_how_often_if_at_all_are/",
+"t": 1797983904,
+"author": "",
+"lists": [],
+"snippet": "Hello everyone, just bought my new car and I'm going to get tints soon, 35% windshield, 15 front windows and 5% all other windows and I wanted to ...",
+"why": ""
+},
+{
+"id": "t3_1yrdev4",
+"title": "Recc Needed: Restaurants that host Private Rooms/Parties",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrdev4/recc_needed_restaurants_that_host_private/",
+"t": 1797983904,
+"author": "",
+"lists": [],
+"snippet": "I'm hosting a roughly 40 person party for my mother and am looking for recommendations for restaurants in Central/North Jersey that have good ...",
+"why": ""
+},
 {
 "id": "t3_1yrdjh6",
 "title": "Got the keys! Dublin \u20ac515,000 3.2%",
@@ -6307,6 +6331,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hey guys, I'm in ontario canada, 400k mtg left. I need insight/advice and wanted to see if anyone else got something similar?",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=HII88bLQHnU",
+"title": "Live Boys Basketball : Summit vs Oratory Prep - 7:00 PM - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=HII88bLQHnU",
+"t": 1797979462,
+"author": "",
+"lists": [],
+"snippet": "Summit Boys Varsity Basketball @ Oratory Prep Summit vs Oratory Prep New Jersey High School Boys Basketball Hilltoppers vs Rams The Summit varsity ...",
 "why": ""
 },
 {
@@ -7459,6 +7495,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Montclair varsity soccer team has an away tournament match @ San Pasqual (Escondido, CA) on Monday, December 28 @ 6p.",
+"why": ""
+},
+{
+"id": "https://fan.hudl.com/usa/co/breckenridge/organization/13659/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI5MDE4YWRiNjY1ODg1YzNjOWM2MDI%3D&ot=TEAM&oi=229160",
+"title": "SHS - Highlight - Watch - Summit vs St. Mary's \u2022 Game Recap \u2022 Dec 18, 2026 - Hudl - Fan",
+"sub": "",
+"where": "fan.hudl.com",
+"url": "https://fan.hudl.com/usa/co/breckenridge/organization/13659/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI5MDE4YWRiNjY1ODg1YzNjOWM2MDI%3D&ot=TEAM&oi=229160",
+"t": 1797941044,
+"author": "",
+"lists": [],
+"snippet": "Watch - Summit vs St. Mary's \u2022 Game Recap \u2022 Dec 18, 2026 on - Fri, Dec 18, 2026 @ 5:49 PM. Located in Breckenridge, CO.",
 "why": ""
 },
 {
@@ -13339,54 +13387,6 @@
 "author": "",
 "lists": [],
 "snippet": "Mira James Madison vs. UL Monroe Juego NCAA Women's Basketball en vivo en ESPN+ ESPN Deportes. Transmisi\u00f3n en vivo S\u00e1bado, Diciembre 19, 2026.",
-"why": ""
-},
-{
-"id": "t3_1youuso",
-"title": "[Apartment Listing / Lease Takeover] Huge Alcove Studio | Gym, 24/7 Doorman, Unbeatable Transit",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1youuso/apartment_listing_lease_takeover_huge_alcove/",
-"t": 1797708638,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for someone to take over my lease for a spacious alcove studio near 34th St & 6th Ave in Herald Square.",
-"why": ""
-},
-{
-"id": "t3_1yovayg",
-"title": "Where to look for a room for rent?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yovayg/where_to_look_for_a_room_for_rent/",
-"t": 1797708638,
-"author": "",
-"lists": [],
-"snippet": "My budget is 1300 is that a reasonable budget? Looking to rent a room in Manhattan queens brooklyn, I work in Times Square and SoHo so anything ...",
-"why": ""
-},
-{
-"id": "t3_1youqss",
-"title": "What's the oddly specific thing you check on an NYC apartment tour because you got burned once?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1youqss/whats_the_oddly_specific_thing_you_check_on_an/",
-"t": 1797708638,
-"author": "",
-"lists": [],
-"snippet": "I'd start with \u201cwhere does the pizza box go?\u201d You walk in with a large pie. The dish rack is by the sink, the coffee maker's plugged in, and\u2026",
-"why": ""
-},
-{
-"id": "t3_1yotulv",
-"title": "Buying a house at 20 One year update",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yotulv/buying_a_house_at_20_one_year_update/",
-"t": 1797707730,
-"author": "",
-"lists": [],
-"snippet": "I went under contract on my first house around this time last year. I was 20 years old at the time (now 21) this was the 4th house I made an offer ...",
 "why": ""
 }
 ],
