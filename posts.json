@@ -1,5 +1,5 @@
 {
-"checked": 1797899877,
+"checked": 1797901205,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1915,20 +1915,6 @@
 ],
 "snippet": "New resident and need to find a new heated Pilates studio. Any recommendations?",
 "why": ""
-},
-{
-"id": "t3_1yfhvzl",
-"title": "Hoboken Rental Broker",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yfhvzl/hoboken_rental_broker/",
-"t": 1796690304,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Heya! Anyone have a good rental broker in Hoboken? My boyfriend is looking for a studio or 1-bed up to $2500. He found his last apartment there ...",
-"why": ""
 }
 ],
 "moves": [
@@ -2039,21 +2025,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylrzff",
-"t": 1797406209,
-"topics": []
-},
-{
-"id": "t3_1ym2abn",
-"t": 1797406209,
-"topics": []
-},
-{
-"id": "t3_1ylxbe7",
-"t": 1797406209,
-"topics": []
-},
 {
 "id": "t3_1ym0ffx",
 "t": 1797406209,
@@ -6263,9 +6234,60 @@
 "id": "t3_1yqkxzu",
 "t": 1797899836,
 "topics": []
+},
+{
+"id": "t3_1yqjlhk",
+"t": 1797901166,
+"topics": []
+},
+{
+"id": "t3_1yqklyp",
+"t": 1797901166,
+"topics": []
+},
+{
+"id": "t3_1yqlbtx",
+"t": 1797901166,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqjlhk",
+"title": "Studio space available in Chinatown/SoHo border",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqjlhk/studio_space_available_in_chinatownsoho_border/",
+"t": 1797901166,
+"author": "",
+"lists": [],
+"snippet": "Bowery and canal. Perfect location. Big enough for a couple even. Studio space is private. Centrally located and quiet despite the great location.",
+"why": ""
+},
+{
+"id": "t3_1yqklyp",
+"title": "Rent stabilized L shaped studio available for 1/14/27 move in",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqklyp/rent_stabilized_l_shaped_studio_available_for/",
+"t": 1797901166,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to take over my lease in astoria. Apt is an L shaped studio off 30th ave, rent stabilized, dog/cat friendly, 5 min quick walk ...",
+"why": ""
+},
+{
+"id": "t3_1yqlbtx",
+"title": "Looking For A Subletter for My Park Slope Apartment, December 23-Open Ended Date!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqlbtx/looking_for_a_subletter_for_my_park_slope/",
+"t": 1797901166,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to sublet a room in my 2 bedroom apartment in Park Slope/South Slope! It is $2000 a month and you will have the apartment to\u2026",
+"why": ""
+},
 {
 "id": "t3_1yqkgmh",
 "title": "Not sure if this is correct. Any feedback? Helping out my MIL",
@@ -13429,44 +13451,8 @@
 "lists": [],
 "snippet": "Study found 79 percent of New York TikTok rental ads are suspicious Young adults are at higher risk of rental scams, according to the FTC We did ...",
 "why": ""
-},
-{
-"id": "t3_1yo2oxi",
-"title": "Historic Kennedy Building's Transformer Damageed, Block Blighted by \"Bozos\" On HCCC ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yo2oxi/historic_kennedy_buildings_transformer_damageed/",
-"t": 1797627343,
-"author": "",
-"lists": [],
-"snippet": "THE HISTORIC Kennedy Buidling stabds at 100 Newkirk Street -- once, before the three towers went up, it was one of just a few prominent bumps in ...",
-"why": ""
-},
-{
-"id": "t3_1yo4g9v",
-"title": "Cozy/chill weekend breakfast at place with holiday decor",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yo4g9v/cozychill_weekend_breakfast_at_place_with_holiday/",
-"t": 1797627343,
-"author": "",
-"lists": [],
-"snippet": "A friend visiting this weekend and I want to do brunch or breakfast at a place in JC or nearby with nice holiday decor but with a more chill/cozy\u2026",
-"why": ""
-},
-{
-"id": "t3_1yo3r87",
-"title": "Greenpoint 1br with private backyard for $3800",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yo3r87/greenpoint_1br_with_private_backyard_for_3800/",
-"t": 1797625546,
-"author": "",
-"lists": [],
-"snippet": "Looking to sublet my Greenpoint apartment starting January 20th with a flexible end date- at least through July. Apartment features: Spacious\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 130
+"checked_today": 131
 }
