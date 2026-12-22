@@ -1,8 +1,22 @@
 {
-"checked": 1797972253,
+"checked": 1797973156,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yr830t",
+"title": "Shared ladies apartment?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yr830t/shared_ladies_apartment/",
+"t": 1797973110,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "How is anyone supposed to help based on this vague title alone.",
+"why": ""
+},
 {
 "id": "t3_1yr988u",
 "title": "Basement apartments",
@@ -1955,21 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymhbme",
-"t": 1797458639,
-"topics": []
-},
-{
-"id": "t3_1ymhnnx",
-"t": 1797458639,
-"topics": []
-},
-{
-"id": "t3_1ymkgex",
-"t": 1797458641,
-"topics": []
-},
 {
 "id": "t3_1ymkdlk",
 "t": 1797458644,
@@ -6172,9 +6171,48 @@
 "id": "t3_1yr6n9a",
 "t": 1797971299,
 "topics": []
+},
+{
+"id": "t3_1yrabup",
+"t": 1797973103,
+"topics": []
+},
+{
+"id": "t3_1yr830t",
+"t": 1797973110,
+"topics": []
+},
+{
+"id": "t3_1yr9uq5",
+"t": 1797973110,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr9uq5",
+"title": "Moving from South/Central NJ to NYC: reality check & advice on landing a steady IT/tech role first?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yr9uq5/moving_from_southcentral_nj_to_nyc_reality_check/",
+"t": 1797973110,
+"author": "",
+"lists": [],
+"snippet": "Hey guys, looking to make a move from South Jersey and am in need of some advice or a reality check. A little background on me: I am currently an\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrabup",
+"title": "Emergency Rent Assistance in NJ??",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrabup/emergency_rent_assistance_in_nj/",
+"t": 1797973103,
+"author": "",
+"lists": [],
+"snippet": "I am normally very good with on-time rent payments. However, I've gotten into a bit of a situation this month. I had to get surgery that has taken ...",
+"why": ""
+},
 {
 "id": "t3_1yr9xiv",
 "title": "How to learn about homes in general",
@@ -13350,32 +13388,8 @@
 "lists": [],
 "snippet": "Hi all! Just got an accepted offer - 790k, 7.1% rate, extremely HCOL area of LI, NY. The strongest seller's market in the United States Fianc\u00e9e ...",
 "why": ""
-},
-{
-"id": "t3_1yonknm",
-"title": "New hourly job",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yonknm/new_hourly_job/",
-"t": 1797699547,
-"author": "",
-"lists": [],
-"snippet": "Hey guys, I'm trying to buy a home. I worked at a job. I left that company last year and I had worked there for roughly 5 years.",
-"why": ""
-},
-{
-"id": "t3_1yoplb9",
-"title": "I DID IT!!! San Diego, 460k, 6.5%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoplb9/i_did_it_san_diego_460k_65/",
-"t": 1797699547,
-"author": "",
-"lists": [],
-"snippet": "262 votes, 29 comments. Closed and got the keys a few days before my birthday \u263a\ufe0f When I first walked into my condo, I saw how much care the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 128
+"checked_today": 130
 }
