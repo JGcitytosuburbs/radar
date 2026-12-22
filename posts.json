@@ -1,5 +1,5 @@
 {
-"checked": 1797960519,
+"checked": 1797961417,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1983,11 +1983,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylz5vh",
-"t": 1797444378,
-"topics": []
-},
 {
 "id": "t3_1ylz63n",
 "t": 1797441793,
@@ -6204,9 +6199,62 @@
 "id": "t3_1yr387a",
 "t": 1797958667,
 "topics": []
+},
+{
+"id": "t3_1yr4r8y",
+"t": 1797961372,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr4i3e",
+"title": "Loan Estimate",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yr4i3e/loan_estimate/",
+"t": 1797961376,
+"author": "",
+"lists": [],
+"snippet": "It's an FHA land in lieu of down payment loan. We own the land outright and already have a small building we built ourselves that we live in and work ...",
+"why": ""
+},
+{
+"id": "t3_1yr533v",
+"title": "This girl did it all by herself!!! Denver, CO $551,930. %6.6",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yr533v/this_girl_did_it_all_by_herself_denver_co_551930/",
+"t": 1797961376,
+"author": "",
+"lists": [],
+"snippet": "208 votes, 21 comments. Single. 31. Woman. In the heart of RiNo.. Denver, CO.",
+"why": ""
+},
+{
+"id": "t3_1yr4hki",
+"title": "First time buyer in WI",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yr4hki/first_time_buyer_in_wi/",
+"t": 1797961376,
+"author": "",
+"lists": [],
+"snippet": "Hi all! I am looking to buy in Milwaukee suburbs. Here is what i'm working with: 24 y/o 770 credit score 415 monthly car payment (17k loan ...",
+"why": ""
+},
+{
+"id": "t3_1yr4r8y",
+"title": "Man with a van NJ/NY",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yr4r8y/man_with_a_van_njny/",
+"t": 1797961372,
+"author": "",
+"lists": [],
+"snippet": "Im a professional mover with a full size van. -I can make your move quick and easy. -I come with my own equipments and everything needed for the\u2026",
+"why": ""
+},
 {
 "id": "t3_1yr387a",
 "title": "What's it like living in this area?",
@@ -13358,56 +13406,8 @@
 "lists": [],
 "snippet": "Hi, Does anyone know of any streets or neighborhoods with lots of Christmas lights? Unfortunately, our whole family is sick, and we had to change ...",
 "why": ""
-},
-{
-"id": "t3_1yomrmv",
-"title": "For those that frequent the Pine Barrens, what a good spot to part and complete a short hike ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yomrmv/for_those_that_frequent_the_pine_barrens_what_a/",
-"t": 1797688624,
-"author": "",
-"lists": [],
-"snippet": "Double Trouble State Park is great in combining pine barrens trails, cranberry bogs, and a historic abandoned village all in a leisurely loop.",
-"why": ""
-},
-{
-"id": "t3_1yolz2o",
-"title": "Free New Jersey Weekend Events from 12/18/26 to 12/20/26",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yolz2o/free_new_jersey_weekend_events_from_121826_to/",
-"t": 1797688624,
-"author": "",
-"lists": [],
-"snippet": "These are free weekend events from December 18th to the 20th in New Jersey! Head out for a fun Christmas outing.",
-"why": ""
-},
-{
-"id": "t3_1yom7as",
-"title": "Does anybody have any idea what this flying object could be? This was recorded near ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yom7as/does_anybody_have_any_idea_what_this_flying/",
-"t": 1797688624,
-"author": "",
-"lists": [],
-"snippet": "39 votes, 27 comments. Space X rocket launch. EDIT: yup, they launched at 6:18 so you would have seen that 6:20-6:25 ish.",
-"why": ""
-},
-{
-"id": "t3_1yoli6k",
-"title": "Need a job until march",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yoli6k/need_a_job_until_march/",
-"t": 1797688624,
-"author": "",
-"lists": [],
-"snippet": "Is there anyone in central Jersey that needs extra hands? Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 138
 }
