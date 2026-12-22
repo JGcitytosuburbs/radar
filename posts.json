@@ -1,5 +1,5 @@
 {
-"checked": 1797954638,
+"checked": 1797955103,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1965,7 +1965,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 32
+"count": 31
 },
 {
 "key": "afford",
@@ -1973,7 +1973,7 @@
 },
 {
 "key": "commute",
-"count": 25
+"count": 26
 },
 {
 "key": "family",
@@ -1985,7 +1985,7 @@
 },
 {
 "key": "taxes",
-"count": 4
+"count": 5
 },
 {
 "key": "towns",
@@ -1997,38 +1997,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymd7ck",
-"t": 1797443660,
-"topics": []
-},
-{
-"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7292797-westfield-vs-plainfield",
-"t": 1797435131,
-"topics": [
-"schools"
-]
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-morristown/jv/12-22-2026/?c=c97ec04d-b347-4bd0-abed-172ff6b542e5",
-"t": 1797434153,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-westfield/12-20-2026/?c=9f97ffc7-814d-4dc2-b84b-1b13400cf426",
-"t": 1797418393,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gama53e414673?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-06-10aaa0j",
-"t": 1797407114,
-"topics": []
-},
-{
-"id": "t3_1ym852r",
-"t": 1797446375,
-"topics": []
-},
 {
 "id": "t3_1ymfmbf",
 "t": 1797446375,
@@ -6222,9 +6190,115 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yr245c",
+"t": 1797955054,
+"topics": [
+"taxes"
+]
+},
+{
+"id": "t3_1yr1m3z",
+"t": 1797955054,
+"topics": []
+},
+{
+"id": "t3_1yr1b1a",
+"t": 1797955054,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yr1jsy",
+"t": 1797955054,
+"topics": []
+},
+{
+"id": "t3_1yr2om5",
+"t": 1797955054,
+"topics": []
+},
+{
+"id": "t3_1yr1khv",
+"t": 1797955054,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr245c",
+"title": "\"Only\" a \"small\" 3% tax increase every year from Solomon",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yr245c/only_a_small_3_tax_increase_every_year_from/",
+"t": 1797955054,
+"author": "",
+"lists": [],
+"snippet": "You'd need something to pay for all that. The city loses money on every new resident. Property taxes are below what people cost the city. Every new ...",
+"why": ""
+},
+{
+"id": "t3_1yr1m3z",
+"title": "Port Libert\u00e9 Could Be Added to Future Bayonne-Manhattan Ferry Service",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yr1m3z/port_libert%C3%A9_could_be_added_to_future/",
+"t": 1797955054,
+"author": "",
+"lists": [],
+"snippet": "With service from Port Libert\u00e9 to Manhattan ending, some residents are pinning their hopes on a future Bayonne-Port Libert\u00e9-Manhattan route.",
+"why": ""
+},
+{
+"id": "t3_1yr1b1a",
+"title": "NYC commuters",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yr1b1a/nyc_commuters/",
+"t": 1797955054,
+"author": "",
+"lists": [],
+"snippet": "JC Heights people- realistically, how difficult is it commuting to grand central and back weekly to work in office?",
+"why": ""
+},
+{
+"id": "t3_1yr1jsy",
+"title": "Heights fitness Downtown JC",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yr1jsy/heights_fitness_downtown_jc/",
+"t": 1797955054,
+"author": "",
+"lists": [],
+"snippet": "I want to start by saying that I actually like this gym. I enjoy working out here, and I have even built friendships with some of the employees.",
+"why": ""
+},
+{
+"id": "t3_1yr2om5",
+"title": "Cast iron lofts Shuttles/Amenities",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yr2om5/cast_iron_lofts_shuttlesamenities/",
+"t": 1797955054,
+"author": "",
+"lists": [],
+"snippet": "Hi All, Looking to potentially make a move to Cast Iron Lofts from another nearby managed building and was curious for those living there how the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yr1khv",
+"title": "Recognize this JC address/front desk?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yr1khv/recognize_this_jc_addressfront_desk/",
+"t": 1797955054,
+"author": "",
+"lists": [],
+"snippet": "Trying to hunt down a present for my son that was delivered to the wrong address (thanks Fed Ex.) I reported to fed ex and contacted the retailer ...",
+"why": ""
+},
 {
 "id": "t3_1yr0w91",
 "title": "Manhattan neighborhood recs",
@@ -13352,80 +13426,8 @@
 "lists": [],
 "snippet": "Our expert computer model has simulated the result of James Madison vs. Southern Miss 10000 times, offering the most up-to-date predictions, ...",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/va/basketball/game/cave-spring-roanoke-vs-chatham/12-29-2026/?c=2d48af6e-fc20-4483-96a0-225c2a39f275",
-"title": "Chatham vs Cave Spring | Basketball | 12/29/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/va/basketball/game/cave-spring-roanoke-vs-chatham/12-29-2026/?c=2d48af6e-fc20-4483-96a0-225c2a39f275",
-"t": 1797667054,
-"author": "",
-"lists": [],
-"snippet": "The Chatham varsity basketball team has an away non-conference game @ Cave Spring (Roanoke, VA) on Tuesday, December 29 @ 7p.",
-"why": ""
-},
-{
-"id": "t3_1yoczns",
-"title": "HUGE furnished room in 2B1B in East Village | $2,700/mo all-in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yoczns/huge_furnished_room_in_2b1b_in_east_village/",
-"t": 1797665839,
-"author": "",
-"lists": [],
-"snippet": "Subletting my room in the East Village from January 1 through March 31 (dates flexible). $2700/month with EVERYTHING included all utilities, wifi\u2026",
-"why": ""
-},
-{
-"id": "t3_1yoaf61",
-"title": "$6500 net price Corner 1 bedroom PH in Murray hill, 1/2 month free, amenities free",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yoaf61/6500_net_price_corner_1_bedroom_ph_in_murray_hill/",
-"t": 1797665839,
-"author": "",
-"lists": [],
-"snippet": "Gorgeous corner 1-bedroom with separate tiny office space in hallway with great views. Never before lived in, with W/D Gross price is $7900 but ...",
-"why": ""
-},
-{
-"id": "t3_1yo5u8h",
-"title": "[Listing] $4864/mo net effective ($5675 gross) 2BR/2BA in East Harlem (205 E 110th St)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yo5u8h/listing_4864mo_net_effective_5675_gross_2br2ba_in/",
-"t": 1797665839,
-"author": "",
-"lists": [],
-"snippet": "2 bed / 2 bath at 205 E 110th St, Unit #1403 (between 3rd & 2nd Ave), East Harlem, NY 10029. Exclusive listing (Nooklyn NYC LLC).",
-"why": ""
-},
-{
-"id": "t3_1yoh3f7",
-"title": "Is it smart- 635k home",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoh3f7/is_it_smart_635k_home/",
-"t": 1797665837,
-"author": "",
-"lists": [],
-"snippet": "For context. Home is 635k, our offer accepted. Rate locked at 6.99% but could buy down. For example, 6.99% total payment 5018 monthly.",
-"why": ""
-},
-{
-"id": "t3_1yogxpf",
-"title": "Long term housing market supply and demand",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yogxpf/long_term_housing_market_supply_and_demand/",
-"t": 1797665837,
-"author": "",
-"lists": [],
-"snippet": "I know there's technically a housing shortage right now, but something I've been thinking about is what the housing market might look like 20\u201330 years ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 139
+"checked_today": 144
 }
