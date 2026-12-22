@@ -1,8 +1,22 @@
 {
-"checked": 1797969543,
+"checked": 1797970442,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yr988u",
+"title": "Basement apartments",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr988u/basement_apartments/",
+"t": 1797970403,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "So im trying to find a two bedroom for about $2000. It seems to me like my only option is a basement apartment. Ok cool, i dont mind as long i ...",
+"why": ""
+},
 {
 "id": "t3_1yqpkvd",
 "title": "Looking For Downtown studio/1bd ($4,200/mo budget)",
@@ -1923,7 +1937,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 30
+"count": 29
 },
 {
 "key": "afford",
@@ -1935,7 +1949,7 @@
 },
 {
 "key": "family",
-"count": 16
+"count": 17
 },
 {
 "key": "coop",
@@ -1955,38 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymgoz8",
-"t": 1797458635,
-"topics": []
-},
-{
-"id": "t3_1ymktbm",
-"t": 1797458637,
-"topics": []
-},
-{
-"id": "t3_1ymiipb",
-"t": 1797458637,
-"topics": []
-},
-{
-"id": "t3_1ymhvvj",
-"t": 1797458637,
-"topics": []
-},
-{
-"id": "t3_1ymgbpj",
-"t": 1797458637,
-"topics": []
-},
-{
-"id": "t3_1ymftx0",
-"t": 1797458637,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1ymhry3",
 "t": 1797458639,
@@ -6172,9 +6154,101 @@
 "id": "t3_1yr6byh",
 "t": 1797967696,
 "topics": []
+},
+{
+"id": "t3_1yr7a7d",
+"t": 1797970397,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yr5gwo",
+"t": 1797970403,
+"topics": []
+},
+{
+"id": "t3_1yr2bst",
+"t": 1797970403,
+"topics": []
+},
+{
+"id": "t3_1yr6n9d",
+"t": 1797970403,
+"topics": []
+},
+{
+"id": "t3_1yr988u",
+"t": 1797970403,
+"topics": []
+},
+{
+"id": "t3_1yr69ji",
+"t": 1797970403,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr5gwo",
+"title": "Jan-Mar Furnished Prime Williamsburg $1,275",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr5gwo/janmar_furnished_prime_williamsburg_1275/",
+"t": 1797970403,
+"author": "",
+"lists": [],
+"snippet": "FURNISHED SUBLET > Jan 3, 2027 to March 10, 2027, slightly flexible PRICE > $1275 + $25/mo for furnishings. $17 for internet, utilities ~$8\u2026",
+"why": ""
+},
+{
+"id": "t3_1yr2bst",
+"title": "Has anyone had any luck making up for being under 40x using a 3rd party guarantor ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr2bst/has_anyone_had_any_luck_making_up_for_being_under/",
+"t": 1797970403,
+"author": "",
+"lists": [],
+"snippet": "While most agents say this is possible, we had one tell us this rarely happens and it's more for low credit. I'd appreciate any insight into this to ...",
+"why": ""
+},
+{
+"id": "t3_1yr6n9d",
+"title": "Is this what i think it is?!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr6n9d/is_this_what_i_think_it_is/",
+"t": 1797970403,
+"author": "",
+"lists": [],
+"snippet": "just randomly checked my eufy camera and it seems like my neighbors have something going on.. possible roach infestation?! I'm disgusted. And now\u2026",
+"why": ""
+},
+{
+"id": "t3_1yr69ji",
+"title": "Private Bedroom, Fully Furnished 4B2B East Harlem",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr69ji/1884month_private_bedroom_fully_furnished_4b2b/",
+"t": 1797970403,
+"author": "",
+"lists": [],
+"snippet": "Sharing a few openings at The Reserve, a newer high-rise in East Harlem. There's a mix of layouts available, from private furnished suites all ...",
+"why": ""
+},
+{
+"id": "t3_1yr7a7d",
+"title": "The HBLR is cinema",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yr7a7d/the_hblr_is_cinema/",
+"t": 1797970397,
+"author": "",
+"lists": [],
+"snippet": "I used to take light rail from tpke parking lot to Hudson street. Then later Hudson to Newport mall. Always there were some \u201ckids\u201d on there acting up ...",
+"why": ""
+},
 {
 "id": "t3_1yr2gd1",
 "title": "I need some advice",
@@ -13314,68 +13388,8 @@
 "lists": [],
 "snippet": "Zachery Little, Summit vs Matthew Arndt, Battlefield. 6:36. 157 lbs 7th Place Match. Zachery Little, Summit vs Matthew Arndt, Battlefield. Tyler ...",
 "why": ""
-},
-{
-"id": "t3_1yohk2u",
-"title": "Subletting Private Room/Bathroom on 64th & Amsterdam, $1600 rent",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yohk2u/subletting_private_roombathroom_on_64th_amsterdam/",
-"t": 1797697760,
-"author": "",
-"lists": [],
-"snippet": "Hi all! I'm looking to sublet my apartment Dec. 20 - Jan. 11 (3 weeks). Apartment is shared with 3 roommates (4 residents in all).",
-"why": ""
-},
-{
-"id": "t3_1yoqu0h",
-"title": "Using investment trading 1099 to qualify for apartments in nyc",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yoqu0h/using_investment_trading_1099_to_qualify_for/",
-"t": 1797697760,
-"author": "",
-"lists": [],
-"snippet": "You're going to need to show 2-3 years of demonstrable income via your tax returns as well as significant liquid assets. How big is your portfolio ...",
-"why": ""
-},
-{
-"id": "t3_1yopwkm",
-"title": "rent stabilized apartment interview?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yopwkm/rent_stabilized_apartment_interview/",
-"t": 1797697760,
-"author": "",
-"lists": [],
-"snippet": "hi all! applied for a rent stabilized unit, and now have a virtual interview. what is typically asked in the interview, and what comes next after\u2026",
-"why": ""
-},
-{
-"id": "t3_1yoktn5",
-"title": "What justifies these rents in NYC?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yoktn5/what_justifies_these_rents_in_nyc/",
-"t": 1797697760,
-"author": "",
-"lists": [],
-"snippet": "I know NYC has historically always been more expensive. Is it the high concentration of wealthy people and jobs? Limited space?",
-"why": ""
-},
-{
-"id": "t3_1yoninn",
-"title": "Roommate Needed, January 1st Move In",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yoninn/roommate_needed_january_1st_move_in/",
-"t": 1797697760,
-"author": "",
-"lists": [],
-"snippet": "Hi, I am looking for a new roommate to move into my old roommate's room and take over the rest of the lease. The lease ends August 31, 2027.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 129
+"checked_today": 135
 }
