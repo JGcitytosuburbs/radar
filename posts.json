@@ -1,8 +1,36 @@
 {
-"checked": 1797908427,
+"checked": 1797910007,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yqnt69",
+"title": "In Need of Rental Advice",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqnt69/in_need_of_rental_advice/",
+"t": 1797909964,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Long story short: My partner and I rent in Elmhurst (we have roommates) and found out we are having a baby, now due just a few months from now.",
+"why": ""
+},
+{
+"id": "t3_1yqp8jp",
+"title": "Looking for a small workspace to rent in North Jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqp8jp/looking_for_a_small_workspace_to_rent_in_north/",
+"t": 1797909954,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I mainly need a place where I can sand, paint, refinish and restore furniture, including spray painting. It would also be nice to have some room to ...",
+"why": ""
+},
 {
 "id": "t3_1yqkfnh",
 "title": "How much does a family of four spend in New York City per month?",
@@ -1993,19 +2021,19 @@
 "topics": [
 {
 "key": "schools",
-"count": 34
-},
-{
-"key": "afford",
 "count": 31
 },
 {
+"key": "afford",
+"count": 29
+},
+{
 "key": "commute",
-"count": 26
+"count": 25
 },
 {
 "key": "family",
-"count": 12
+"count": 13
 },
 {
 "key": "coop",
@@ -2025,78 +2053,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ym2yrg",
-"t": 1797406209,
-"topics": []
-},
-{
-"id": "t3_1ylt8l4",
-"t": 1797406209,
-"topics": []
-},
-{
-"id": "https://fan.hudl.com/usa/pa/guys-mills/organization/63690/maplewoodschoo-high-school/team/34765/boys-varsity-football/video",
-"t": 1797363851,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ym1aqt",
-"t": 1797413427,
-"topics": []
-},
-{
-"id": "t3_1yly4af",
-"t": 1797413427,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ym0kcn",
-"t": 1797413427,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yly1mf",
-"t": 1797414327,
-"topics": []
-},
-{
-"id": "t3_1ym5hhu",
-"t": 1797414327,
-"topics": [
-"afford"
-]
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/aa210e2685/basketball/video/on-demand",
-"t": 1797387732,
-"topics": [
-"schools"
-]
-},
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam0d738581f1",
-"t": 1797409004,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ym4s95",
-"t": 1797424262,
-"topics": []
-},
-{
-"id": "t3_1ym5dlv",
-"t": 1797424262,
-"topics": []
-},
 {
 "id": "t3_1ylu62q",
 "t": 1797424262,
@@ -6249,9 +6205,239 @@
 "id": "t3_1ypnb7z",
 "t": 1797797427,
 "topics": []
+},
+{
+"id": "t3_1yqnbd2",
+"t": 1797909954,
+"topics": []
+},
+{
+"id": "t3_1yqlys7",
+"t": 1797909954,
+"topics": []
+},
+{
+"id": "t3_1yqp8jp",
+"t": 1797909954,
+"topics": []
+},
+{
+"id": "t3_1yqmwle",
+"t": 1797909964,
+"topics": []
+},
+{
+"id": "t3_1yqmior",
+"t": 1797909964,
+"topics": []
+},
+{
+"id": "t3_1yqhp1e",
+"t": 1797909964,
+"topics": []
+},
+{
+"id": "t3_1yqmkwt",
+"t": 1797909964,
+"topics": []
+},
+{
+"id": "t3_1yqm88b",
+"t": 1797909964,
+"topics": []
+},
+{
+"id": "t3_1yqp4u2",
+"t": 1797909964,
+"topics": []
+},
+{
+"id": "t3_1yqp78w",
+"t": 1797909964,
+"topics": []
+},
+{
+"id": "t3_1yqnt69",
+"t": 1797909964,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yqht7x",
+"t": 1797909964,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yqmwle",
+"title": "Married couple looking for a furnished sublet | May 17 \u2013 July 5, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqmwle/married_couple_looking_for_a_furnished_sublet_may/",
+"t": 1797909964,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! My wife (34F) and I (33M) need to be in NYC for about seven weeks and are looking for a furnished studio or 1BR. I work in tech at\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqmior",
+"title": "Furnished Studio Duplex in Greenpoint / Williamsburg, 1 Block from McCarren Park & G Train",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqmior/furnished_studio_duplex_in_greenpoint/",
+"t": 1797909964,
+"author": "",
+"lists": [],
+"snippet": "Hi all! I'm subletting my studio duplex in Greenpoint (right on the Williamsburg border) for January and February. I can be flexible on the end ...",
+"why": ""
+},
+{
+"id": "t3_1yqhp1e",
+"title": "How to get apt with sub 700 credit score and sub 100k salary?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqhp1e/how_to_get_apt_with_sub_700_credit_score_and_sub/",
+"t": 1797909964,
+"author": "",
+"lists": [],
+"snippet": "Facebook marketplace is likely where you can meet private landlords who might be willing to overlook some issues- esp if you have a 3rd party\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqmkwt",
+"title": "Rent Destabilization Question",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqmkwt/rent_destabilization_question/",
+"t": 1797909964,
+"author": "",
+"lists": [],
+"snippet": "I am currently resigning a lease where the rent stabilization (J-51 benefit) is estimated to expire June 30 2028. Our current options are: one ...",
+"why": ""
+},
+{
+"id": "t3_1yqm88b",
+"title": "Tipping doorman when moving?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqm88b/tipping_doorman_when_moving/",
+"t": 1797909964,
+"author": "",
+"lists": [],
+"snippet": "What's the etiquette for tipping Doorman when moving? We moved in October, and I didn't tip the Doorman of my old building when I moved. Should I\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqp4u2",
+"title": "Lease Break",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqp4u2/lease_break/",
+"t": 1797909964,
+"author": "",
+"lists": [],
+"snippet": "Hi! My landlord is stating that I have to use their broker if I terminate the lease and pay the fee. There is nothing stated in my lease about ...",
+"why": ""
+},
+{
+"id": "t3_1yqp78w",
+"title": "31m student / dad looking for roommate/sublet",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqp78w/31m_student_dad_looking_for_roommatesublet/",
+"t": 1797909964,
+"author": "",
+"lists": [],
+"snippet": "Hey I'm super embarrassed to write this but I believe in being honest and having nothing to hide so here it goes I'm getting a divorce, ...",
+"why": ""
+},
+{
+"id": "t3_1yqht7x",
+"title": "iso female roommate ASAP",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yqht7x/iso_female_roommate_asap/",
+"t": 1797909964,
+"author": "",
+"lists": [],
+"snippet": "Hi! I am looking for someone to move in on January 1st, 2027 (flexible for an earlier move in). Apartment Details: Private bedroom and your own\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqmojq",
+"title": "Full remote at 180k, 30k cash, pre approved for 250+ but trying to buy or build something ...",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqmojq/full_remote_at_180k_30k_cash_pre_approved_for_250/",
+"t": 1797909962,
+"author": "",
+"lists": [],
+"snippet": "I currently live in a van but its getting cold. I still might just live in the van on land but considering a cheap new tiny house if I can get ...",
+"why": ""
+},
+{
+"id": "t3_1yqn7ne",
+"title": "Possible Foundation issues",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqn7ne/possible_foundation_issues/",
+"t": 1797909962,
+"author": "",
+"lists": [],
+"snippet": "Looking at homes in the surrounding Houston area. I found one and then my inspection showed a corner popped. This is what was documented in the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqnos7",
+"title": "We did it! Charlotte, NC $840k 5.5%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqnos7/we_did_it_charlotte_nc_840k_55/",
+"t": 1797909962,
+"author": "",
+"lists": [],
+"snippet": "275 votes, 46 comments. After 13 offers over 5 years we finally bought our dream home.",
+"why": ""
+},
+{
+"id": "t3_1yqa9q2",
+"title": "How did you know this house was for you?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqa9q2/how_did_you_know_this_house_was_for_you/",
+"t": 1797909962,
+"author": "",
+"lists": [],
+"snippet": "Did you just see a house and say \"this is the one\"? How did you factor space, neighborhood or any other factors into your first home? What about\u2026",
+"why": ""
+},
+{
+"id": "t3_1yqnbd2",
+"title": "South Jersey Luthier",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqnbd2/south_jersey_luthier/",
+"t": 1797909954,
+"author": "",
+"lists": [],
+"snippet": "Looking for a luthier that people have used and recommend. Cherry hill/Mt Laurel areas but will travel for a good one, thanks!",
+"why": ""
+},
+{
+"id": "t3_1yqlys7",
+"title": "For those of you in Jersey who work in politics, how did you first get acquainted with and join ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yqlys7/for_those_of_you_in_jersey_who_work_in_politics/",
+"t": 1797909954,
+"author": "",
+"lists": [],
+"snippet": "I am specifically making a post because I would prefer hearing from those who were or are in a similar position, your advice is very much appreciated.",
+"why": ""
+},
 {
 "id": "t3_1yqm24j",
 "title": "SIGN: Tell New Jersey to Pass Winston's Law to Protect Animals From Abandonment",
@@ -6862,6 +7048,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi everyone! I'm looking for someone to sublease my oversized, rent-stabilized studio on the Upper East Side. Apartment details: - Rent: ...",
+"why": ""
+},
+{
+"id": "https://www.ziprecruiter.com/e/Innovative-School-Summit-What-is-the-difference-between-Innovative-School-Summit-vs-Education-Conference-Organizer",
+"title": "What is the difference between Innovative School Summit vs Education Conference Organizer",
+"sub": "",
+"where": "ziprecruiter.com",
+"url": "https://www.ziprecruiter.com/e/Innovative-School-Summit-What-is-the-difference-between-Innovative-School-Summit-vs-Education-Conference-Organizer",
+"t": 1797884753,
+"author": "",
+"lists": [],
+"snippet": "What is the difference between Innovative School Summit vs Education Conference Organizer? ; Industry Usage, Educational institutions, nonprofits, ...",
 "why": ""
 },
 {
@@ -13271,188 +13469,8 @@
 "lists": [],
 "snippet": "If you are taking NJ transit train most trains getting there will require you to leave Hoboken and Secaucus Junction at the top/ start of the hour ...",
 "why": ""
-},
-{
-"id": "t3_1yoa9kg",
-"title": "Birthday card found on Hoboken path",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yoa9kg/birthday_card_found_on_hoboken_path/",
-"t": 1797646581,
-"author": "",
-"lists": [],
-"snippet": "Just got off the Hoboken path train to 14th st station and found Casey's 26th birthday card unopened on the ground in a cute envelope!",
-"why": ""
-},
-{
-"id": "t3_1yo9r92",
-"title": "Potentially Lost Wallet",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yo9r92/potentially_lost_wallet/",
-"t": 1797646581,
-"author": "",
-"lists": [],
-"snippet": "If anyone found a brown card holder wallet with a license inside, a few cards and a skyway gift card please DM me. Walked from the path up to ...",
-"why": ""
-},
-{
-"id": "t3_1yo90u2",
-"title": "Can't park there",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yo90u2/cant_park_there/",
-"t": 1797646579,
-"author": "",
-"lists": [],
-"snippet": "112 votes, 13 comments. TBF he was probably drunk or high, so he'll really need that 2 week paid vacation after receiving an accommodation.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/missouri/girls-basketball/games/7332480-madison-vs-bucklinmacon-county",
-"title": "Madison vs Bucklin-Macon County Girls Basketball - Dec 18, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/missouri/girls-basketball/games/7332480-madison-vs-bucklinmacon-county",
-"t": 1797643891,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs Bucklin-Macon County Missouri game on Dec 18, 2026.",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/video/16647319",
-"title": "152 Championship Bracket Cons. Round 2 - Grayden Gunderson, Westfield vs Braylon ...",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/video/16647319",
-"t": 1797639092,
-"author": "",
-"lists": [],
-"snippet": "152 Championship Bracket Cons. Round 2 - Grayden Gunderson, Westfield vs Braylon Bach, Brandon Valley.",
-"why": ""
-},
-{
-"id": "t3_1yntexd",
-"title": "Looking for owner operators",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yntexd/looking_for_owner_operators/",
-"t": 1797637547,
-"author": "",
-"lists": [],
-"snippet": "Trucking company hiring owner operators and have a few drivers looking for drivers to put in their trucks. Busy work daily and home daily.",
-"why": ""
-},
-{
-"id": "t3_1ylukpu",
-"title": "The amount of headlights not on while it's dark and rainy is too damn high",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ylukpu/the_amount_of_headlights_not_on_while_its_dark/video/",
-"t": 1797637547,
-"author": "",
-"lists": [],
-"snippet": "277 votes, 50 comments. Either turn them on or fix them.",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/video/16648218",
-"title": "107 Championship Bracket Champ. Round 3 - Max Dinh, Centennial vs Easton Busho, Westfield",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/video/16648218",
-"t": 1797635833,
-"author": "",
-"lists": [],
-"snippet": "... Westfield vs Rylan Swanson,. 1:12. 105 lbs Placement (4 Team) - Easton ... Westfield vs Tripp Toops,. 6:24. 105 lbs Finals (8 Team) - Easton ...",
-"why": ""
-},
-{
-"id": "t3_1yo7oci",
-"title": "Buyer broker contract to view house",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yo7oci/buyer_broker_contract_to_view_house/",
-"t": 1797635134,
-"author": "",
-"lists": [],
-"snippet": "TLDR: a buyer broker reached out to me after I submitted a tour request on Zillow. They sent me a non-exclusive buy broker contract to sign that\u2026",
-"why": ""
-},
-{
-"id": "t3_1yo83bj",
-"title": "I Did It! Rochester NY, 290k @ 6.15%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yo83bj/i_did_it_rochester_ny_290k_615/",
-"t": 1797635134,
-"author": "",
-"lists": [],
-"snippet": "15-Year fixed, 1.9pt buy down. Four bedroom, two bath, 1300sqft ranch built in the '50s. I still have my lease around the corner for another\u2026",
-"why": ""
-},
-{
-"id": "t3_1yo7z6p",
-"title": "Tros Greek Street Food - Permanently Closed",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yo7z6p/tros_greek_street_food_permanently_closed/",
-"t": 1797635130,
-"author": "",
-"lists": [],
-"snippet": "So not a giant loss, but it's a big prominent space on Bergen Ave. I hope we get something great! I still miss Carvao BBQ. This neighborhood needs ...",
-"why": ""
-},
-{
-"id": "t3_1yo8nl5",
-"title": "Do bus drivers follow different laws or what? - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yo8nl5/do_bus_drivers_follow_different_laws_or_what/",
-"t": 1797635128,
-"author": "",
-"lists": [],
-"snippet": "I commute daily so i see plenty of nj transit buses going in and out of the city from Hoboken and to parts of northern nj. They would rather smash a ...",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/california/baseball/games/6924371-summit-vs-madison",
-"title": "Summit vs Madison Baseball - Mar 23, 2027 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/california/baseball/games/6924371-summit-vs-madison",
-"t": 1797633879,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Summit vs Madison California game on Mar 23, 2027.",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/video/16649624",
-"title": "106 lbs Champ. Round 3 - Zayne Schwartz, Westfield vs Kade Wiest, Wasatch - FloWrestling",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/video/16649624",
-"t": 1797633665,
-"author": "",
-"lists": [],
-"snippet": "106 lbs Champ. Round 3 - Zayne Schwartz, Westfield vs Kade Wiest, Wasatch.",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/video/16642872",
-"title": "106 lbs Champ. Round 2 - Everett Green, South Summit vs Jackson Joyce, Herriman",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/video/16642872",
-"t": 1797633664,
-"author": "",
-"lists": [],
-"snippet": "106 lbs Champ. Round 2 - Everett Green, South Summit vs Jackson Joyce, Herriman.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 131
+"checked_today": 138
 }
