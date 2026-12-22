@@ -1,5 +1,5 @@
 {
-"checked": 1797907521,
+"checked": 1797908427,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2025,11 +2025,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ylylsa",
-"t": 1797406209,
-"topics": []
-},
 {
 "id": "t3_1ym2yrg",
 "t": 1797406209,
@@ -6249,6 +6244,11 @@
 "id": "t3_1yqmhgr",
 "t": 1797904219,
 "topics": []
+},
+{
+"id": "t3_1ypnb7z",
+"t": 1797797427,
+"topics": []
 }
 ],
 "held": [
@@ -9070,6 +9070,18 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the M'field Summit vs Legacy - Boys Varsity Basketball 02/02/2027 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
+"id": "t3_1ypnb7z",
+"title": "32 [M4F] #NYC - Realtor looking to take you on an apartment tour and make it fun for you!",
+"sub": "RandomActsOfMuffDive",
+"where": "r/RandomActsOfMuffDive",
+"url": "https://www.reddit.com/r/RandomActsOfMuffDive/comments/1ypnb7z/32_m4f_nyc_realtor_looking_to_take_you_on_an/",
+"t": 1797797427,
+"author": "",
+"lists": [],
+"snippet": "32 [M4F] #NYC - Realtor looking to take you on an apartment tour and make it fun for you! Hi there! Title is pretty self explanatory\u2026I'm a realtor ...",
 "why": ""
 },
 {
@@ -13438,18 +13450,6 @@
 "author": "",
 "lists": [],
 "snippet": "106 lbs Champ. Round 2 - Everett Green, South Summit vs Jackson Joyce, Herriman.",
-"why": ""
-},
-{
-"id": "t3_1yo6ic0",
-"title": "harlem USPS not delivering mail or packages. What are my options?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yo6ic0/harlem_usps_not_delivering_mail_or_packages_what/",
-"t": 1797633328,
-"author": "",
-"lists": [],
-"snippet": "am i the only one with this issue? unfortunately i live within the harlem usps delivery area, but i'm lucky if i get any mail each week.",
 "why": ""
 }
 ],
