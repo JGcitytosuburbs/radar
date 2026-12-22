@@ -1,5 +1,5 @@
 {
-"checked": 1797976767,
+"checked": 1797978366,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1937,19 +1937,19 @@
 "topics": [
 {
 "key": "schools",
-"count": 29
-},
-{
-"key": "afford",
 "count": 28
 },
 {
+"key": "afford",
+"count": 27
+},
+{
 "key": "commute",
-"count": 24
+"count": 25
 },
 {
 "key": "family",
-"count": 17
+"count": 18
 },
 {
 "key": "coop",
@@ -1969,45 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/schools/brown-county-high-school-nashville-in/basketball/video/live-and-upcoming?gender=boys&level=varsity",
-"t": 1797426251,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ymkryj",
-"t": 1797459547,
-"topics": []
-},
-{
-"id": "t3_1yml2ht",
-"t": 1797459547,
-"topics": []
-},
-{
-"id": "t3_1yml1y2",
-"t": 1797459547,
-"topics": []
-},
-{
-"id": "t3_1ymlebm",
-"t": 1797459553,
-"topics": []
-},
-{
-"id": "https://www.youtube.com/watch?v=EWFbEy9yUu8",
-"t": 1797456210,
-"topics": []
-},
-{
-"id": "t3_1ymiusa",
-"t": 1797459586,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1ymm6zg",
 "t": 1797460451,
@@ -6184,9 +6145,144 @@
 "id": "t3_1yrb8ug",
 "t": 1797976713,
 "topics": []
+},
+{
+"id": "t3_1yrb6hm",
+"t": 1797978318,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yrbb6f",
+"t": 1797978320,
+"topics": []
+},
+{
+"id": "t3_1yrbsu9",
+"t": 1797978320,
+"topics": []
+},
+{
+"id": "t3_1yratp0",
+"t": 1797978320,
+"topics": []
+},
+{
+"id": "t3_1yrbghn",
+"t": 1797978320,
+"topics": []
+},
+{
+"id": "t3_1yrbkbi",
+"t": 1797978320,
+"topics": []
+},
+{
+"id": "t3_1yr9fni",
+"t": 1797978327,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yr9fni",
+"title": "Lease Takeover ASAP By EOY - Midtown East Studio $2750",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr9fni/lease_takeover_asap_by_eoy_midtown_east_studio/",
+"t": 1797978327,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone - looking for somebody to takeover my studio apartment as soon as possible! Rent: $2750/month + utilities (internet + electricity)\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrbb6f",
+"title": "Can someone Identify this person that just assaulted a senior citizen on Bergen ave",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrbb6f/can_someone_identify_this_person_that_just/",
+"t": 1797978320,
+"author": "",
+"lists": [],
+"snippet": "11 votes, 11 comments. Why these two having their beef in the traffic lane in JSQ? both deserve a punch.",
+"why": ""
+},
+{
+"id": "t3_1yrbsu9",
+"title": "Free mashed potatoes",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrbsu9/free_mashed_potatoes/",
+"t": 1797978320,
+"author": "",
+"lists": [],
+"snippet": "Recently, a friend of mine who works at ACME told me that behind Raymour & Flanigan on 440\u2014by the Home Depot\u2014there are two pallets of instant ...",
+"why": ""
+},
+{
+"id": "t3_1yratp0",
+"title": "Is Lush at Newport Mall closed?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yratp0/is_lush_at_newport_mall_closed/",
+"t": 1797978320,
+"author": "",
+"lists": [],
+"snippet": "I saw that there was flooding at the mall a couple weeks ago. I can't find more information online, is that location still closed?",
+"why": ""
+},
+{
+"id": "t3_1yrbghn",
+"title": "What are some of the best places to post about lease transfer for 1 bedroom apartment in ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrbghn/what_are_some_of_the_best_places_to_post_about/",
+"t": 1797978320,
+"author": "",
+"lists": [],
+"snippet": "My lease expires on 31st July 2027. There is also an option to renew it for 12 months. It's a luxury high rise behind BJ'/Shop-rite so rent for\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrbkbi",
+"title": "Ms Anderson you lost your wallet",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrbkbi/ms_anderson_you_lost_your_wallet/",
+"t": 1797978320,
+"author": "",
+"lists": [],
+"snippet": "Ms Anderson, you lost your wallet on 5th between Coles and Jersey. If I don't hear from you today it will be at the JCPD building on 7th St ...",
+"why": ""
+},
+{
+"id": "t3_1yrb6hm",
+"title": "Apple Montessori, Bright Horizon Maxwell Place or Hoboken Children Academy",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yrb6hm/apple_montessori_bright_horizon_maxwell_place_or/",
+"t": 1797978318,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have any experience or recommendations on those three daycares but the prices vary a lot. Would love some feedback on them, thanks!",
+"why": ""
+},
+{
+"id": "https://meacsports.com/boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2F3yUP2OsCgk8fKAyU65efI1tOanWFvsrl%2FqhMRez4TcePRM7Bhdayei7A0JKqZ8RlwS6uQON0nxXgmD%2B7KFFcd6kNNDJjwUjo7kEen3fsPT0Iq%2FwqA3Q%2BERYeUmMAjai0mE94&path=mbb",
+"title": "James Madison vs Coppin St. - Men's Basketball - 12/22/2026 - Box Score",
+"sub": "",
+"where": "meacsports.com",
+"url": "https://meacsports.com/boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2F3yUP2OsCgk8fKAyU65efI1tOanWFvsrl%2FqhMRez4TcePRM7Bhdayei7A0JKqZ8RlwS6uQON0nxXgmD%2B7KFFcd6kNNDJjwUjo7kEen3fsPT0Iq%2FwqA3Q%2BERYeUmMAjai0mE94&path=mbb",
+"t": 1797977176,
+"author": "",
+"lists": [],
+"snippet": "Date: 12/22/2026 ; Attendance: 2256 ; Site: Atlantic Union Bank Center, Harrisonburg, VA ; Referees: Tucson Grigg, Mike Nance, Jeb Hartness ...",
+"why": ""
+},
 {
 "id": "t3_1yrbwgl",
 "title": "Did you know Resorts was supposed to close when the Taj Mahal opened?",
@@ -13290,104 +13386,8 @@
 "lists": [],
 "snippet": "For example, I noticed there's an \"Investigator Trainee\" position open and it has 15 vacancies - That seems like a lot of vacancies which makes me ...",
 "why": ""
-},
-{
-"id": "https://sports.deseret.com/high-school/boys-basketball/game/2026-12-19/north-summit-boys-basketball-vs-hurricane-boys-basketball/277521",
-"title": "North Summit vs. Hurricane - Boys Basketball Game - Sports - Deseret",
-"sub": "",
-"where": "sports.deseret.com",
-"url": "https://sports.deseret.com/high-school/boys-basketball/game/2026-12-19/north-summit-boys-basketball-vs-hurricane-boys-basketball/277521",
-"t": 1797703789,
-"author": "",
-"lists": [],
-"snippet": "Scores and updates from the North Summit vs. Hurricane Boys Basketball game in Utah.",
-"why": ""
-},
-{
-"id": "t3_1yoshl2",
-"title": "Hamilton heights apartment hunt",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yoshl2/hamilton_heights_apartment_hunt/",
-"t": 1797703241,
-"author": "",
-"lists": [],
-"snippet": "I'm new to the area and finding out about some amazing, seemingly rent stabilized apartments in Hamilton heights area My guess is that many of ...",
-"why": ""
-},
-{
-"id": "t3_1yosl5x",
-"title": "$1150/mo \u2014 Jan 1 lease takeover (Bushwick/ Ridgewood)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yosl5x/1150mo_jan_1_lease_takeover_bushwick_ridgewood/",
-"t": 1797703241,
-"author": "",
-"lists": [],
-"snippet": "Hello! I'm looking for someone to take over my lease from January 1 to June 1 with option to renew. The apartment: Rent is $1150/ mo with WiFi ...",
-"why": ""
-},
-{
-"id": "t3_1yoljlv",
-"title": "Bayonne - 3 Bed 2 Bath Apartment for Rent",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yoljlv/bayonne_3_bed_2_bath_apartment_for_rent/",
-"t": 1797703241,
-"author": "",
-"lists": [],
-"snippet": "DM me for more information or to schedule a showing. View the listing and apply here: ...",
-"why": ""
-},
-{
-"id": "t3_1yosbpr",
-"title": "Is this area safe to live in?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yosbpr/is_this_area_safe_to_live_in/",
-"t": 1797703235,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'll be moving to New Jersey with my family, and I travel to Kings Borough for my new job. So a 30 min walk to Path @ Journal Square. Please\u2026",
-"why": ""
-},
-{
-"id": "t3_1yorxrz",
-"title": "Fare increase but no escalator?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yorxrz/fare_increase_but_no_escalator/",
-"t": 1797703235,
-"author": "",
-"lists": [],
-"snippet": "28 votes, 14 comments. Two escalators running up at XPL, but not a down one. But sure take my 25\u00a2 next month.",
-"why": ""
-},
-{
-"id": "t3_1yos71x",
-"title": "Snowmen",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yos71x/snowmen/",
-"t": 1797700441,
-"author": "",
-"lists": [],
-"snippet": "Is there some kind of Waving Snowmen Mafia on Garden Street? If you don't have a snowman are you still accepted to the street community?",
-"why": ""
-},
-{
-"id": "t3_1yos2ml",
-"title": "!THIS IS NOT A DRILL!",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yos2ml/this_is_not_a_drill/",
-"t": 1797700441,
-"author": "",
-"lists": [],
-"snippet": "THIS IS NOT A DRILL! Local Event. CODENAME: SANTSCON REPEAT - CODENAME: SANTACON. Upvote 2. Downvote 1 Go to comments",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 132
+"checked_today": 139
 }
