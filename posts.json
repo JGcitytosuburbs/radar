@@ -1,5 +1,5 @@
 {
-"checked": 1797979583,
+"checked": 1797981563,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1945,7 +1945,7 @@
 },
 {
 "key": "commute",
-"count": 25
+"count": 26
 },
 {
 "key": "family",
@@ -1969,36 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymm6zg",
-"t": 1797460451,
-"topics": []
-},
-{
-"id": "t3_1ymli05",
-"t": 1797460451,
-"topics": []
-},
-{
-"id": "t3_1ymm6lk",
-"t": 1797462252,
-"topics": []
-},
-{
-"id": "t3_1ymluk1",
-"t": 1797463155,
-"topics": []
-},
-{
-"id": "t3_1ymlxgg",
-"t": 1797463155,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/morristown-high-school-morristown-nj/gamf6c9aab627?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"t": 1797456657,
-"topics": []
-},
 {
 "id": "https://www.nj.com/highschoolsports/2026/12/nj-girls-hockey-sophomore-stats-leaders-for-dec-16.html",
 "t": 1797451965,
@@ -6184,9 +6154,113 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1yrcc36",
+"t": 1797981513,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yrcne1",
+"t": 1797981513,
+"topics": []
+},
+{
+"id": "t3_1yrda3r",
+"t": 1797981513,
+"topics": []
+},
+{
+"id": "t3_1yrdmyp",
+"t": 1797981517,
+"topics": []
+},
+{
+"id": "t3_1yrbp7x",
+"t": 1797981519,
+"topics": []
+},
+{
+"id": "t3_1yr9gol",
+"t": 1797981524,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr9gol",
+"title": "Looking for Roommate / Group - Weekend of Jan 15 move-in",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yr9gol/looking_for_roommate_group_weekend_of_jan_15/",
+"t": 1797981524,
+"author": "",
+"lists": [],
+"snippet": "I am a 23 year old Investment Banking analyst being relocated to New York in mid January. I am open to joining a group or finding 1-2 people to ...",
+"why": ""
+},
+{
+"id": "t3_1yrbp7x",
+"title": "Is $90k enough to live comfortably in NYC at 26?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yrbp7x/is_90k_enough_to_live_comfortably_in_nyc_at_26/",
+"t": 1797981519,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm 26 and just got a job offer in NYC: $90k base plus a $18k annual bonus, so about $108k all in. I currently make $59k in Florida, ...",
+"why": ""
+},
+{
+"id": "t3_1yrdmyp",
+"title": "Car Scratched in BJs",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrdmyp/car_scratched_in_bjs/",
+"t": 1797981517,
+"author": "",
+"lists": [],
+"snippet": "Hello! If you have a white CRV that was parked in the lot outside BJs and shoprite. Your front bumper on the left side was scratch by a RAM multi\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrcc36",
+"title": "NJ Transit deploys first of 374 new Multilevel III railcars",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrcc36/nj_transit_deploys_first_of_374_new_multilevel/",
+"t": 1797981513,
+"author": "",
+"lists": [],
+"snippet": "The first of NJ Transit's 374 Multilevel III rail cars went in service Monday afternoon, but without their specially designed power cars which\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrcne1",
+"title": "dermatologist - south jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrcne1/dermatologist_south_jersey/",
+"t": 1797981513,
+"author": "",
+"lists": [],
+"snippet": "Hello! Looking for a dermatologist in south jersey that takes medicaid! At this rate ill take any suggestions I can get aside from hmgsderm!",
+"why": ""
+},
+{
+"id": "t3_1yrda3r",
+"title": "r/newjersey on Reddit: PSA: Don'g go to Paramus Hyundai. They do not honor the numbers ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrda3r/psa_dong_go_to_paramus_hyundai_they_do_not_honor/",
+"t": 1797981513,
+"author": "",
+"lists": [],
+"snippet": "54 votes, 17 comments. I am posting this so other people do not waste a trip like I did. Paramus Hyundai first contacted me about buying my Tesla.",
+"why": ""
+},
 {
 "id": "t3_1yrci3t",
 "title": "4.72 mortgage td bank? fixed 3 yrs or 5 yrs?",
@@ -6485,6 +6559,18 @@
 "author": "",
 "lists": [],
 "snippet": "Open to viewings and move in ASAP. Lease takeover ends Oct 2027 with ability to renew. 3.6k base rent (below market for the area). Luxury studio\u2026",
+"why": ""
+},
+{
+"id": "https://www.thedurbingroup.com/westfield-vs-noblesville/",
+"title": "Westfield vs. Noblesville, Indiana | The Durbin Group",
+"sub": "",
+"where": "thedurbingroup.com",
+"url": "https://www.thedurbingroup.com/westfield-vs-noblesville/",
+"t": 1797966805,
+"author": "",
+"lists": [],
+"snippet": "Community comparison \u00b7 The Durbin Group at Coldwell Banker Kaiser Real Estate. Westfield vs. Noblesville: which fits you?",
 "why": ""
 },
 {
@@ -7409,6 +7495,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, in-game and post-game details from the Mansfield Summit (Arlington, TX) vs Cleburne (TX) Conference Basketball Game on Tue, ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/tennessee/basketball/games/7354274-summit-vs-wooddale/preview",
+"title": "Preview - Summit vs Wooddale Boys Basketball - Dec 22, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/tennessee/basketball/games/7354274-summit-vs-wooddale/preview",
+"t": 1797924656,
+"author": "",
+"lists": [],
+"snippet": "View the preview from the Summit vs Wooddale Tennessee game on Dec 22, 2026.",
 "why": ""
 },
 {
@@ -13290,104 +13388,8 @@
 "lists": [],
 "snippet": "James Madison vs Southern Mississippi Odds & Picks - Dec 19. Skip to main content. UP NEXT. All sports. NCAAB. 11:30 AM, Dec 19. Kentucky UK ...",
 "why": ""
-},
-{
-"id": "https://www.reddit.com/user/lou_guida/",
-"title": "Lou Guida - Realtor (u/lou_guida)",
-"sub": "",
-"where": "reddit.com",
-"url": "https://www.reddit.com/user/lou_guida/",
-"t": 1797707057,
-"author": "",
-"lists": [],
-"snippet": "Lou Guida - Realtor. u/lou_guida. Tenured realtor for over 10 ... Brooklyn, NY 11213.",
-"why": ""
-},
-{
-"id": "t3_1yorzlr",
-"title": "Anyone interested in Journal Squared APT?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yorzlr/anyone_interested_in_journal_squared_apt/",
-"t": 1797706545,
-"author": "",
-"lists": [],
-"snippet": "Been living at JSQ tower for a few months now. Happy to answer questions about the building, PATH, amenities, or whatever else.",
-"why": ""
-},
-{
-"id": "t3_1yotrwp",
-"title": "TW: Overdose on Grove",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yotrwp/tw_overdose_on_grove/",
-"t": 1797706545,
-"author": "",
-"lists": [],
-"snippet": "I walked by Grove Street Path station around 10 am and saw police standing over what looked to be a dead body laying in one of the flower beds\u2026",
-"why": ""
-},
-{
-"id": "t3_1yotan5",
-"title": "Another JC disasterpiece",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yotan5/another_jc_disasterpiece/",
-"t": 1797706545,
-"author": "",
-"lists": [],
-"snippet": "Even though the plot of land had by-right zoning and was part of the same redevelopment zone that all of their buildings came from. Eventually, the ...",
-"why": ""
-},
-{
-"id": "t3_1yopqf8",
-"title": "1BR/1BA lease takeover in Long Island City, Queens | Jan 1\u2013July 15, 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yopqf8/1br1ba_lease_takeover_in_long_island_city_queens/",
-"t": 1797705939,
-"author": "",
-"lists": [],
-"snippet": "I'm the current tenant at Link Apartments QPN, 41-46 27th Street, Long Island City, NY 11101. I'm looking for someone to take over the entire\u2026",
-"why": ""
-},
-{
-"id": "t3_1yosyo6",
-"title": "Entire Bushwick 1-bed apt for $3,050 only 1 block from L train",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yosyo6/entire_bushwick_1bed_apt_for_3050_only_1_block/",
-"t": 1797705939,
-"author": "",
-"lists": [],
-"snippet": "Available 12/24, end date is flexible** Entire furnished 1-bedroom apartment in Bushwick/Ridgewood border for $3050 Located directly on the L\u2026",
-"why": ""
-},
-{
-"id": "https://www.dimers.com/cbb/news/james-madison-vs-southern-miss-prediction-12-19-2026-ac",
-"title": "James Madison vs. Southern Miss prediction favors Dukes on Dec. 19, 2026 - Dimers",
-"sub": "",
-"where": "dimers.com",
-"url": "https://www.dimers.com/cbb/news/james-madison-vs-southern-miss-prediction-12-19-2026-ac",
-"t": 1797705625,
-"author": "",
-"lists": [],
-"snippet": "The Dukes have a 61.7% win probability, and the best value is on the under at 152.5. James Madison vs. Southern Miss Prediction.",
-"why": ""
-},
-{
-"id": "t3_1yotddw",
-"title": "Need help identifying apartment building for lost package",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yotddw/need_help_identifying_apartment_building_for_lost/",
-"t": 1797704114,
-"author": "",
-"lists": [],
-"snippet": "Near 5th and madison would really appreciate it thank you... Upvote 2. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 137
 }
