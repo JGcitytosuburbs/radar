@@ -1,5 +1,5 @@
 {
-"checked": 1797967737,
+"checked": 1797968642,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -6175,6 +6175,18 @@
 }
 ],
 "held": [
+{
+"id": "t3_1yr2gd1",
+"title": "I need some advice",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yr2gd1/i_need_some_advice/",
+"t": 1797968601,
+"author": "",
+"lists": [],
+"snippet": "I constantly hear people saying it's a terrible time to buy because of interest rates and home prices, while others say there's no reason to wait. I'm ...",
+"why": ""
+},
 {
 "id": "t3_1yr7cmf",
 "title": "Does Freestone have changed over the years?",
@@ -13362,20 +13374,8 @@
 "lists": [],
 "snippet": "I'm considering moving into Hoyt & Horn and really liked the apartment and building when I toured it. However, a surprisingly large number of ...",
 "why": ""
-},
-{
-"id": "t3_1yodk01",
-"title": "Lease take over: 1 bed in forest hills $1950 thru April",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yodk01/lease_take_over_1_bed_in_forest_hills_1950_thru/",
-"t": 1797697760,
-"author": "",
-"lists": [],
-"snippet": "Looking for someone to take over my lease for Jan 1 or sooner Rent paid thru end of Dec but happy to hand over keys sooner if the landlord agrees ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 129
 }
