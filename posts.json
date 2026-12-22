@@ -1,5 +1,5 @@
 {
-"checked": 1797970442,
+"checked": 1797971350,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1845,20 +1845,6 @@
 ],
 "snippet": "Hi Astoria, I'm looking to move into the neighborhood in the next couple of months and would like any recommendations on finding a place with an\u2026",
 "why": ""
-},
-{
-"id": "t3_1yg6ulz",
-"title": "Upper west side/ upper Manhattan",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yg6ulz/upper_west_side_upper_manhattan/",
-"t": 1796761451,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi! Does anyone have any recommendations of agencies to help me find an apartment on the Upper West Side/Upper Manhattan?",
-"why": ""
 }
 ],
 "moves": [
@@ -1969,11 +1955,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymhry3",
-"t": 1797458639,
-"topics": []
-},
 {
 "id": "t3_1ymhbme",
 "t": 1797458639,
@@ -6186,9 +6167,26 @@
 "id": "t3_1yr69ji",
 "t": 1797970403,
 "topics": []
+},
+{
+"id": "t3_1yr6n9a",
+"t": 1797971299,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yr6n9a",
+"title": "Local financial advisors (recommendations and who to avoid)",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yr6n9a/local_financial_advisors_recommendations_and_who/",
+"t": 1797971299,
+"author": "",
+"lists": [],
+"snippet": "Any local financial advisors you recommend? Any to avoid? (And no, I don't want to just invest on my own - I'd rather pay a profsssional). Not\u2026",
+"why": ""
+},
 {
 "id": "t3_1yr5gwo",
 "title": "Jan-Mar Furnished Prime Williamsburg $1,275",
@@ -6511,6 +6509,18 @@
 "author": "",
 "lists": [],
 "snippet": "... Frankton @ 2:30pm Jeffersonville vs. Westfield @ 4:15pm Clinton Prairie vs. Concordia @ 6pm Westfield vs. Norwell @ 7:45pm https://t.co/BF9btY8Pts.",
+"why": ""
+},
+{
+"id": "t3_1yqpk0r",
+"title": "Does anyone have experiences with the co-op board of 136 w 75th street?",
+"sub": "Upperwestside",
+"where": "r/Upperwestside",
+"url": "https://www.reddit.com/r/Upperwestside/comments/1yqpk0r/does_anyone_have_experiences_with_the_coop_board/",
+"t": 1797959147,
+"author": "",
+"lists": [],
+"snippet": "r/AskNYC_Coops \u2022 in 3 hr. Does anyone have experiences with the co-op board of 136 w 75th street? Upvote 0. Downvote 0 Go to comments",
 "why": ""
 },
 {
@@ -13364,32 +13374,8 @@
 "lists": [],
 "snippet": "24 votes, 16 comments. West side LA. Convinced wife to let me build our first home. Bought the lot, running the build, now framing starts next ...",
 "why": ""
-},
-{
-"id": "t3_1yoo34f",
-"title": "Looking for honest advice for first-time buyer in Edmonton",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoo34f/looking_for_honest_advice_for_firsttime_buyer_in/",
-"t": 1797699547,
-"author": "",
-"lists": [],
-"snippet": "My spouse and I are 35 and first-time homebuyers looking to purchase in Edmonton. We have saved $100K, earn a combined annual income of $170K, ...",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/events/14651155?said=dd44cf30-c478-4544-894f-c33a95cffd90",
-"title": "2025 Beast of the East - Home - FloWrestling",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/events/14651155?said=dd44cf30-c478-4544-894f-c33a95cffd90",
-"t": 1797698703,
-"author": "",
-"lists": [],
-"snippet": "Zachery Little, Summit vs Matthew Arndt, Battlefield. 6:36. 157 lbs 7th Place Match. Zachery Little, Summit vs Matthew Arndt, Battlefield. Tyler ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 132
 }
