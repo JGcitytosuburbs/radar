@@ -1,5 +1,5 @@
 {
-"checked": 1797953293,
+"checked": 1797954196,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1965,7 +1965,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 31
+"count": 32
 },
 {
 "key": "afford",
@@ -1997,11 +1997,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ym7yzf",
-"t": 1797443656,
-"topics": []
-},
 {
 "id": "t3_1ymd7ck",
 "t": 1797443660,
@@ -6220,9 +6215,28 @@
 "id": "t3_1yqg419",
 "t": 1797915486,
 "topics": []
+},
+{
+"id": "t3_1yr0w91",
+"t": 1797954152,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yr0w91",
+"title": "Manhattan neighborhood recs",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yr0w91/manhattan_neighborhood_recs/",
+"t": 1797954152,
+"author": "",
+"lists": [],
+"snippet": "Recs?? Ideally Manhattan cuz I go to school and work here, also ideally not gentrifying (hence the appeal of moving into an old fidi office building).",
+"why": ""
+},
 {
 "id": "t3_1yqz2nv",
 "title": "So cal OC / SD",
@@ -13410,20 +13424,8 @@
 "lists": [],
 "snippet": "We've spent at least three years watching the market. First in Chicago. Decided against moving there. Then the last two years monitoring and ...",
 "why": ""
-},
-{
-"id": "t3_1yoe8vy",
-"title": "850k house is it smart?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoe8vy/850k_house_is_it_smart/",
-"t": 1797665837,
-"author": "",
-"lists": [],
-"snippet": "First home buyer, I have roughly 410k of income, partner has roughly 65k Brokerage 590k, retirement 245k, 15k in cash I am an airline pilot so my\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 138
+"checked_today": 139
 }
