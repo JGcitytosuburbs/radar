@@ -20,7 +20,7 @@ GROUPS = ["MovingtoNewJersey", "newjersey", "Hoboken", "jerseycity", "NYCapartme
 # ===== EDIT HERE: rules. A post matches a list when its title fits. =====
 NJ_PLACES = r"(nj|new jersey|hoboken|jersey city|montclair|maplewood|south orange|summit|short hills|millburn|westfield|madison|chatham|morristown|morris county|cranford|bloomfield|denville|weehawken|edgewater|ridgewood|glen ridge|essex county|bergen|union county|suburbs?|weehawken|edgewater|west new york|glen ridge|bloomfield|millburn|short hills|morris township|morris plains|cranford|ridgewood|west orange|denville|boonton|mountain lakes|livingston|caldwell|verona|nutley|berkeley heights|new providence|florham park|basking ridge|bernardsville|upper montclair|hamilton park|downtown jersey city|paulus hook)"
 NYC_PLACES = r"(nyc|new york|manhattan|brooklyn|queens|the city|astoria|park slope|upper west side|uws|upper east side|ues|harlem|lic|long island city|williamsburg|greenpoint|brooklyn heights|carroll gardens|cobble hill|fort greene|prospect heights|bushwick|bed-?stuy|ditmas park|bay ridge|sunnyside|forest hills|jackson heights|ridgewood queens|tribeca|west village|east village|greenwich village|chelsea|murray hill|upper manhattan|washington heights|inwood|yorkville|fidi|financial district|battery park|lower east side|soho)"
-NEVER = r"(roommate|sublet|sublease|lease takeover|furniture|ticket|car insurance|auto insurance|\bcar\b|cars|dealer|vehicle|truck|parking|job|hiring|for rent:|\[for rent\]|giveaway|lost|found|scam|free |boxes|packing|nintendo|playstation|xbox|for sale|\(originally|\bobo\b|ac unit|air conditioner|fossil|climate|election|senate|congress|inspector|inspection|contractor|plumber|electrician|roofer|hvac|handyman|landscap\w*|painter|movers|moving company|attorney|lawyer|exterminator|pest|daycare|babysitter|dentist|doctor|pediatrician|vet\b|gym|restaurant|cbd|gumm\w*|edibles?|dispensar\w*|cannabis|weed)"
+NEVER = r"(roommate|sublet|sublease|lease takeover|furniture|ticket|car insurance|auto insurance|\bcar\b|cars|dealer|vehicle|truck|parking|job|hiring|for rent:|\[for rent\]|giveaway|lost|found|scam|free |boxes|packing|nintendo|playstation|xbox|for sale(?! by owner)|\(originally|\bobo\b|ac unit|air conditioner|fossil|climate|election|senate|congress|inspector|inspection|contractor|plumber|electrician|roofer|hvac|handyman|landscap\w*|painter|movers|moving company|attorney|lawyer|exterminator|pest|daycare|babysitter|dentist|doctor|pediatrician|vet\b|gym|restaurant|cbd|gumm\w*|edibles?|dispensar\w*|cannabis|weed)"
 
 RULES = {
     # People moving to New Jersey
@@ -77,7 +77,7 @@ NJ_STRONG = r"\b(nj|midtown direct|new jersey|hoboken|jersey city|montclair|mapl
 NJ_MAYBE = r"\b(summit|madison|westfield|chatham|suburbs?)\b"   # also common words, so only with other NJ clues
 NYC_STRONG = r"\b(nyc|new york|manhattan|brooklyn|queens|astoria|park slope|upper west side|upper east side|harlem|long island city|williamsburg|greenpoint|brooklyn heights|carroll gardens|cobble hill|fort greene|prospect heights|bushwick|bed-?stuy|ditmas park|bay ridge|sunnyside|forest hills|jackson heights|ridgewood queens|tribeca|west village|east village|greenwich village|chelsea|murray hill|upper manhattan|washington heights|inwood|yorkville|fidi|financial district|battery park|lower east side|soho)\b"
 NJ_SUBS = {"njparents", "newjersey", "movingtonewjersey", "hoboken", "jerseycity", "maplewood", "morristown", "southorange", "westfieldnj", "summitnj", "montclairnj"}
-NYC_SUBS = {"nyc", "asknyc", "nycapartments", "movingtonyc", "brooklyn", "astoria", "queens", "manhattan"}
+NYC_SUBS = {"upperwestside", "uppereastside", "parkslope", "asknyc_coops", "foresthills", "williamsburg", "nyc", "asknyc", "nycapartments", "movingtonyc", "brooklyn", "astoria", "queens", "manhattan"}
 
 KEEP_DAYS = 14
 
@@ -119,12 +119,14 @@ ELSEWHERE = r"\b(california|norcal|socal|bay area|los angeles|san diego|texas|au
 NOISE = (r"\b(varsity|jv|wrestling|basketball|soccer|football|lacrosse|hockey|baseball|softball|volleyball|sports?|maxpreps|tournament|playoffs?)\b"   # school games ("Montclair vs Summit")
          r"|\bwhere (to|can i|do you|should i) (buy|get|find)\b(?! a (house|home|condo|co-?op|apartment))|\b(comics?|peppers?|christmas trees?|food recommendations?|town seal|bagels?|pizza|thrift)\b"
          r"|\b(room listing|private room|room for rent|furnished room|roomates?|roomies?|move[- ]out sale|moving sale|referral|hud|section 8|vouchers?|buy here pay here)\b|\bfor rent!?\s*$|\b(italian|sushi|brunch|takeout)\b"
-         r"|\b(agrees|announces?|approves?|governor|lawmakers|legislat\w*|detention|ice|immigra\w*|police|court|judge|lawsuit|arrest\w*|officials|ordinance|senator|mayor)\b")   # news headlines
+         r"|\b(agrees|announces?|approves?|governor|lawmakers|legislat\w*|detention|ice|immigra\w*|police|court|judge|lawsuit|arrest\w*|officials|ordinance|senator|mayor)\b"   # news headlines
+         r"|\b(moving help|help moving|affordable mov(ers|ing)|handywoman|room available|get covered|health (plans?|insurance)|prediction market|all-season)\b|\bi built an?\b|\bhow much does a .* spend\b|\bfor rent in\b")   # ads and chatter
 # Parts of New Jersey outside Josh's area (dropped unless the title also names one of his towns)
 FAR_NJ = r"\b(atlantic highlands|plainsboro|lawrenceville|williamstown|new brunswick|princeton|toms river|cherry hill|south amboy|south jersey|jersey shore|asbury park|red bank|freehold|edison|trenton|camden|vineland|ocean county|monmouth|middlesex|mercer county|burlington|gloucester|cape may|atlantic city|lakewood|piscataway|east brunswick|old bridge|woodbridge|sayreville|marlboro|manalapan|hamilton township|ewing|somerset county|bridgewater)\b"
 MY_TOWNS = r"(hoboken|jersey city|weehawken|edgewater|west new york|montclair|upper montclair|glen ridge|bloomfield|maplewood|south orange|millburn|short hills|summit|chatham|madison|morristown|morris township|morris plains|westfield|cranford|ridgewood|west orange|denville|boonton|livingston|caldwell|new providence|berkeley heights|mountain lakes|florham park|verona|nutley|basking ridge|bernardsville|teaneck|lyndhurst|essex county|morris county|union county|bergen county|hudson county)"
 
-OK_SUBS = {"movingtonewjersey", "newjersey", "njparents", "hoboken", "jerseycity", "maplewood", "montclair", "morristown", "southorange",
+BUYER_SUBS = {"firsttimehomebuyer", "realestate", "real_estate", "homebuying", "realestateadvice"}   # nearly everyone here is buying or selling
+OK_SUBS = {"upperwestside", "uppereastside", "parkslope", "asknyc_coops", "foresthills", "williamsburg", "movingtonewjersey", "newjersey", "njparents", "hoboken", "jerseycity", "maplewood", "montclair", "morristown", "southorange",
            "westfieldnj", "summitnj", "montclairnj", "bergencounty", "essexcounty", "movingtonyc", "nycapartments", "nyc", "asknyc", "newyorkcity",
            "brooklyn", "queens", "astoria", "manhattan", "uws", "ues", "firsttimehomebuyer", "realestate", "real_estate", "realestateadvice",
            "homebuying", "realtors", "askrealestate", "personalfinance", "fire", "parenting", "longisland", "westchester"}
@@ -158,6 +160,16 @@ def keep_lists(title, sub, snippet=""):
     for name in ("agent", "sell"):
         if name in hits and (nj or nyc):
             out.append(name)
+    # Buyer groups: if the title names New Jersey or New York City, it's a local buyer or seller, however it's worded
+    bought = r"\b(i|we) did it\b|\b(got|have) (the|our|my) keys\b|\b(just|finally|officially) closed\b|\b\d\.\d{2,3} ?%?\s*$|\b\d ?%\s*$"   # already bought ("I did it! Queens, 362K 7%")
+    if s in BUYER_SUBS and not re.search(bought, t):
+        if re.search(NJ_STRONG, t) and "nj" not in out:
+            out.append("nj")
+        elif re.search(NYC_STRONG, t) and "nyc" not in out:
+            out.append("nyc")
+    # Local housing-market questions ("NJ Housing Market Frustration")
+    if re.search(r"\b(housing|real estate) market\b|\btitle company\b", t) and (nj or nyc) and not {"nj", "nyc"} & set(out):
+        out.append("nj" if nj else "nyc")
     # People LOOKING for a rental (not offering rooms, sublets or lease takeovers; NEVER already drops those)
     seeking = r"\b(looking for|iso|in search of|searching for|need|needs|help (me )?find(ing)?|hunting for|trying to find)\b.{0,40}\b(apartment|apt|1 ?br|2 ?br|3 ?br|one bedroom|two bedroom|studio|place to (live|rent)|rental|a place)\b"
     moving_need = r"\b(moving|relocating) to (nyc|new york|the city|nj|new jersey|hoboken|jersey city|brooklyn|queens|manhattan)\b.{0,80}\b(apartment|place|rental|lease|neighborhood)\b"
@@ -189,7 +201,7 @@ def keep_lists(title, sub, snippet=""):
     return out
 
 
-def why_best(title, snippet, lists):
+def why_best(title, snippet, lists, sub=""):
     """Why a post is one of Josh's best leads, in a few words, or "" if it isn't."""
     t = title.lower()
     tx = t + " " + (snippet or "").lower()
@@ -205,7 +217,11 @@ def why_best(title, snippet, lists):
         return ""
     if re.search(r"\b(buy|buying|bought|purchas\w*|first[- ]time (home ?)?buyers?|house[- ]hunt\w*|home ?buying|down ?payment|pre-?approv\w*|closing costs?|make an offer|offer on|board package)\b", t) or re.search(r"\b(co-?op|condo)\b.*\b(buy|buying|purchas\w*|vs|or)\b", t):
         return "Buying"
-    if re.search(r"\b(left|leaving|leave|moving out of|moving from|get out of|outgrow\w*)\b.{0,40}\b(nyc|the city|manhattan|brooklyn|queens|new york)\b|\bfor the suburbs\b|\b(city|nyc) to (the )?(suburbs|nj|new jersey)\b", tx):
+    if (sub or "").lower() in BUYER_SUBS or re.search(r"\btitle company\b|\bco-?op board of\b", t):
+        return "Buying"
+    if re.search(r"\b(housing|real estate) market\b", t):
+        return "Market question"
+    if re.search(r"\b(left|leaving|leave|moving out of|moving from|get out of|outgrow\w*)\b\s+(nyc|the city|manhattan|brooklyn|queens|new york)\b|\bfor the suburbs\b|\b(city|nyc) to (the )?(suburbs|nj|new jersey)\b", tx):
         return "Leaving the city"
     if re.search(r"\b(kids|children|family|families|raise a child|baby|toddler)\b", t) or ("nj" in lists and re.search(r"\b(schools?|school district)\b", t)):
         return "Family choosing a town"
@@ -214,6 +230,8 @@ def why_best(title, snippet, lists):
         return "Moving to New Jersey"
     if mine and re.search(r"\b(living in|live in|experiences?|thoughts on|like living|vs\.?|versus|or|moving to|considering)\b", t):
         return "Asking about " + mine.group(1).title()
+    if "nj" in lists and re.search(r"\bwhere (to|should (i|we)) (live|move)\b|\bwhich town\b", t):
+        return "Choosing where to live"
     return ""
 
 
@@ -358,10 +376,19 @@ def main(out="posts.json"):
     recent = sorted((p for p in by_id.values() if p["t"] >= cutoff), key=lambda p: -p["t"])
     for p in recent:   # Best leads: the posts most worth Josh's time
         p["lists"] = [l for l in p["lists"] if l != "best"]
-        p["why"] = why_best(p["title"], p.get("snippet", ""), p["lists"]) if p["lists"] else ""
+        p["why"] = why_best(p["title"], p.get("snippet", ""), p["lists"], p.get("sub", "")) if p["lists"] else ""
         if p["why"]:
             p["lists"].insert(0, "best")
-    posts = [p for p in recent if p["lists"] and p["id"] not in HIDE and p["title"].strip().lower() not in HIDE_TITLES][:300]
+    titles = set()   # the same question posted in two groups shows once
+    for p in recent:
+        key = p["title"].strip().lower()
+        if p["lists"] and key in titles:
+            p["dup"] = True
+        else:
+            p.pop("dup", None)
+            if p["lists"]:
+                titles.add(key)
+    posts = [p for p in recent if p["lists"] and not p.get("dup") and p["id"] not in HIDE and p["title"].strip().lower() not in HIDE_TITLES][:300]
     held = [p for p in recent if not p["lists"]][:600]
     # topics: remember what local posts were about for 7 days, then count
     seen = {s["id"]: s for s in old.get("seen", [])}
