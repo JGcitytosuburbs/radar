@@ -1,5 +1,5 @@
 {
-"checked": 1798038110,
+"checked": 1798038627,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1923,7 +1923,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 30
+"count": 29
 },
 {
 "key": "commute",
@@ -1935,14 +1935,14 @@
 },
 {
 "key": "family",
-"count": 18
-},
-{
-"key": "coop",
-"count": 5
+"count": 17
 },
 {
 "key": "taxes",
+"count": 4
+},
+{
+"key": "coop",
 "count": 4
 },
 {
@@ -1955,36 +1955,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymgs0i",
-"t": 1797487815,
-"topics": [
-"schools",
-"coop"
-]
-},
-{
-"id": "t3_1ymxcw5",
-"t": 1797497828,
-"topics": []
-},
-{
-"id": "t3_1ymywyl",
-"t": 1797510952,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1ymxzec",
-"t": 1797510952,
-"topics": []
-},
-{
-"id": "t3_1ymjql3",
-"t": 1797510956,
-"topics": []
-},
 {
 "id": "t3_1ymybaw",
 "t": 1797510956,
@@ -6176,9 +6146,94 @@
 "id": "t3_1yrt3gd",
 "t": 1798036252,
 "topics": []
+},
+{
+"id": "t3_1yrtle2",
+"t": 1798038582,
+"topics": []
+},
+{
+"id": "t3_1yrt286",
+"t": 1798038582,
+"topics": []
+},
+{
+"id": "t3_1yruipb",
+"t": 1798038582,
+"topics": []
+},
+{
+"id": "t3_1yrtatd",
+"t": 1798038582,
+"topics": []
+},
+{
+"id": "t3_1yrufp2",
+"t": 1798038582,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrtle2",
+"title": "Elevators at BLVD Jersey City",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrtle2/elevators_at_blvd_jersey_city/",
+"t": 1798038582,
+"author": "",
+"lists": [],
+"snippet": "Looking at some units and seeing lots of reports that south tower elevators never working. If you live there, are they still broken?",
+"why": ""
+},
+{
+"id": "t3_1yrt286",
+"title": "Any Indians around Jersey City for Christmas & New Year's?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrt286/any_indians_around_jersey_city_for_christmas_new/",
+"t": 1798038582,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm sticking around Jersey City for Christmas and New Year's and looking to connect with fellow Indians in town instead of spending ...",
+"why": ""
+},
+{
+"id": "t3_1yruipb",
+"title": "NJJ Article on Ghosts Automatically Removed From /r/jerseycity Due To Heavy Public Reporting",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yruipb/njj_article_on_ghosts_automatically_removed_from/",
+"t": 1798038582,
+"author": "",
+"lists": [],
+"snippet": "IN AN ACT of what can only be termed \"popular press suppression,\" the reading public of r/jerseycoty reacted with such vehemence against an ...",
+"why": ""
+},
+{
+"id": "t3_1yrtatd",
+"title": "Whats up with the fire alarm in downtown/newport?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrtatd/whats_up_with_the_fire_alarm_in_downtownnewport/",
+"t": 1798038582,
+"author": "",
+"lists": [],
+"snippet": "There's a fire alarm going for the last ~30min. Usually fire trucks get dispatched in less than 5 minutes to shut it down.",
+"why": ""
+},
+{
+"id": "t3_1yrufp2",
+"title": "JFK Blvd closure",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrufp2/jfk_blvd_closure/",
+"t": 1798038582,
+"author": "",
+"lists": [],
+"snippet": "Anyone know why JFK Blvd is closed around Carlton?",
+"why": ""
+},
 {
 "id": "t3_1yrp62f",
 "title": "We did it \u2744\ufe0f Colorado, $340k, 5.3%",
@@ -13318,68 +13373,8 @@
 "lists": [],
 "snippet": "Back in the day, when I was a child, early 90s etc this place was swarmed with parents and children. I miss that. This mall was so special for my\u2026",
 "why": ""
-},
-{
-"id": "t3_1yp3q4s",
-"title": "I reviewed the career paths of the men--Walter Coffey, and Lou and Mike Venezia. Timing ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yp3q4s/its_not_the_crime_its_the_coverup_i_reviewed_the/",
-"t": 1797739036,
-"author": "",
-"lists": [],
-"snippet": "Public Comment | December 14, 2026 Bloomfield NJ Town Council Meeting After handing out page 4 of the COMPLAINT AND DEMAND 11/16/2025 and ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/madison-high-school-adrian-adrian-mi/gam8d08dfa608?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-06-10aaa0j",
-"title": "Adrian Madison vs Ida - Girls Junior Varsity Basketball 02/23/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/madison-high-school-adrian-adrian-mi/gam8d08dfa608?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre&ftag=MPM-06-10aaa0j",
-"t": 1797738887,
-"author": "",
-"lists": [],
-"snippet": "Watch the Adrian Madison vs Ida - Girls Junior Varsity Basketball 02/23/2027 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/pa/guys-mills/organization/63690/maplewoodschoo-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2ZjM0MTIyNDhiNmU1MWI3MWRlZTk%3D&ot=TEAM&oi=251463",
-"title": "Watch - Maplewood vs Farrell \u2022 Game Recap \u2022 Dec 17, 2026 - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/pa/guys-mills/organization/63690/maplewoodschoo-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2ZjM0MTIyNDhiNmU1MWI3MWRlZTk%3D&ot=TEAM&oi=251463",
-"t": 1797738177,
-"author": "",
-"lists": [],
-"snippet": "Watch - Maplewood vs Farrell \u2022 Game Recap \u2022 Dec 17, 2026 on - Thu, Dec 17, 2026 @ 4:49 PM. Located in Guys Mills, PA.",
-"why": ""
-},
-{
-"id": "https://www.facebook.com/jonathan.warrington.5/videos/kelsey-rose-jr-showing-off-some-handles-and-mid-range-there-arent-many-big-men-t/1503110355295789/",
-"title": "Madison vs JCS Basketball: Big Man Handles and Mid-Range Highlights - Facebook",
-"sub": "",
-"where": "facebook.com",
-"url": "https://www.facebook.com/jonathan.warrington.5/videos/kelsey-rose-jr-showing-off-some-handles-and-mid-range-there-arent-many-big-men-t/1503110355295789/",
-"t": 1797736341,
-"author": "",
-"lists": [],
-"snippet": "Madison vs JCS Basketball: Big Man Handles and Mid-Range Highlights. Summarized by AI from the post below. Jonathan Warrington. 19m\u00b7. Kelsey Rose Jr ...",
-"why": ""
-},
-{
-"id": "t3_1yp3a3f",
-"title": "Nicer Chinese place open late?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yp3a3f/nicer_chinese_place_open_late/",
-"t": 1797735623,
-"author": "",
-"lists": [],
-"snippet": "I'm in JSQ but was thinking of having Chinese onsite but the two places I know, 62 secret and Jiangnan are closed after 9:30.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 114
+"checked_today": 119
 }
