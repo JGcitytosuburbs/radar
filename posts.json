@@ -1,5 +1,5 @@
 {
-"checked": 1798011934,
+"checked": 1798012845,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1955,11 +1955,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymokxr",
-"t": 1797489402,
-"topics": []
-},
 {
 "id": "t3_1ymicqv",
 "t": 1797489402,
@@ -6176,9 +6171,26 @@
 "id": "t3_1yrjp4x",
 "t": 1798008276,
 "topics": []
+},
+{
+"id": "t3_1yrlpfi",
+"t": 1798012795,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrlpfi",
+"title": "How is college life in wayne for foreign students?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrlpfi/how_is_college_life_in_wayne_for_foreign_students/",
+"t": 1798012795,
+"author": "",
+"lists": [],
+"snippet": "i will be moving to wayne new jersey in jan for college and couldn't exactly understand what to pack as some say its too cold and others say its ...",
+"why": ""
+},
 {
 "id": "t3_1yrkhuj",
 "title": "Is this Flu?",
@@ -13366,20 +13378,8 @@
 "lists": [],
 "snippet": "1, 2, 3, 4, T. SUM, \u2014, \u2014, \u2014, \u2014, \u2014. AS, \u2014, \u2014, \u2014, \u2014, \u2014. home team logo. Arlington Seguin. Arlington Seguin. Mansfield Summit: Scoring.",
 "why": ""
-},
-{
-"id": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-coppin-state/314268",
-"title": "Predictions for James Madison vs Coppin State - 22/12/2026 - Forebet",
-"sub": "",
-"where": "forebet.com",
-"url": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-coppin-state/314268",
-"t": 1797728414,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Coppin State ; 4. Norfolk State, 16 ; 5. South Carolina St, 13 ; 6. Coppin State, 14 ; 7. N. Carolina Central, 13 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 134
 }
