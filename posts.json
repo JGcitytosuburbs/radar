@@ -1,5 +1,5 @@
 {
-"checked": 1798043838,
+"checked": 1798044459,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -145,21 +145,6 @@
 ],
 "snippet": "Hi! I'm moving to NYC early Jan and am looking for a studio or 1bd in one of FiDi/Chelsea/SoHo/West Village, though I'm slightly flexible on ...",
 "why": ""
-},
-{
-"id": "t3_1yqqsl0",
-"title": "Ranch home, NJ",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqqsl0/ranch_home_nj/",
-"t": 1797924174,
-"author": "",
-"lists": [
-"best",
-"nj"
-],
-"snippet": "My husband and I bought our first home 5 years ago and I heard that home owning is expensive but DAMN! I'm having such a tough time renovating\u2026",
-"why": "Buying"
 },
 {
 "id": "t3_1yqmx2z",
@@ -8802,6 +8787,18 @@
 "why": ""
 },
 {
+"id": "t3_1yqqsl0",
+"title": "Ranch home, NJ",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqqsl0/ranch_home_nj/",
+"t": 1797924174,
+"author": "",
+"lists": [],
+"snippet": "My husband and I bought our first home 5 years ago and I heard that home owning is expensive but DAMN! I'm having such a tough time renovating\u2026",
+"why": ""
+},
+{
 "id": "t3_1yqr9w7",
 "title": "Thoughts on Gardner Ave?",
 "sub": "jerseycity",
@@ -13251,18 +13248,6 @@
 "author": "",
 "lists": [],
 "snippet": "Moving to New Jersey - areas to live for a 5-day commute to Midtown ... Moving to NJ: Which Districts Have Strong Special Education, Avoid ...",
-"why": ""
-},
-{
-"id": "t3_1yl165r",
-"title": "I built an apartment search tool that factors in your commute to Manhattan",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yl165r/i_built_an_apartment_search_tool_that_factors_in/",
-"t": 1797304467,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm an NYC renter who built AptScout to simplify apartment hunting for myself and my roommates. It grades apartments based on your\u2026",
 "why": ""
 }
 ],
