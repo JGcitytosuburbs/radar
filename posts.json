@@ -1,5 +1,5 @@
 {
-"checked": 1797983954,
+"checked": 1797984858,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1937,7 +1937,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 29
+"count": 30
 },
 {
 "key": "afford",
@@ -1952,12 +1952,12 @@
 "count": 18
 },
 {
-"key": "taxes",
+"key": "coop",
 "count": 5
 },
 {
-"key": "coop",
-"count": 5
+"key": "taxes",
+"count": 4
 },
 {
 "key": "towns",
@@ -1969,38 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymmj92",
-"t": 1797465865,
-"topics": []
-},
-{
-"id": "t3_1ymjln4",
-"t": 1797466774,
-"topics": []
-},
-{
-"id": "t3_1ymn6p4",
-"t": 1797467676,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/glen-rock-boys-ice-hockey-battles-montclair-kimberley-to-tie.html",
-"t": 1797464602,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/nj-boys-hockey-njiihl-stats-leaders-for-dec-16.html",
-"t": 1797461693,
-"topics": []
-},
-{
-"id": "t3_1ymnqvu",
-"t": 1797468568,
-"topics": [
-"taxes"
-]
-},
 {
 "id": "t3_1ymocel",
 "t": 1797468568,
@@ -6186,9 +6154,101 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yrdu7p",
+"t": 1797984812,
+"topics": []
+},
+{
+"id": "t3_1yrdmsd",
+"t": 1797984812,
+"topics": []
+},
+{
+"id": "t3_1yrdc6e",
+"t": 1797984812,
+"topics": []
+},
+{
+"id": "t3_1yrensl",
+"t": 1797984812,
+"topics": []
+},
+{
+"id": "t3_1yrdox2",
+"t": 1797984812,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam138d6dfa76",
+"t": 1797982117,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yrdu7p",
+"title": "NJJ Tuesday Edition -- \"Jersey City Wirez\" Under Consideration in Alleged NFL Expansion Talks",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrdu7p/njj_tuesday_edition_jersey_city_wirez_under/",
+"t": 1797984812,
+"author": "",
+"lists": [],
+"snippet": "LOUISVILLE, OAKLAND and Alberta -- and our fair Jersey City! -- are reported to be under consideration for a seriously-pondered 2030 NFL ...",
+"why": ""
+},
+{
+"id": "t3_1yrdmsd",
+"title": "Jersey ave light rail",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrdmsd/jersey_ave_light_rail/",
+"t": 1797984812,
+"author": "",
+"lists": [],
+"snippet": "Join. Jersey ave light rail. Heads up, transit police are at this station. Upvote 0. Downvote 3 Go to comments. Share. Comments Section.",
+"why": ""
+},
+{
+"id": "t3_1yrdc6e",
+"title": "Free fades",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrdc6e/free_fades/",
+"t": 1797984812,
+"author": "",
+"lists": [],
+"snippet": "To anyone stealing packages, especially the crackhead that stole the pillows my wife bought for my birthday, I'll run the fade with you.",
+"why": ""
+},
+{
+"id": "t3_1yrensl",
+"title": "PATH Signal failure",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrensl/path_signal_failure/",
+"t": 1797984812,
+"author": "",
+"lists": [],
+"snippet": "Vibe coded signals I fear.",
+"why": ""
+},
+{
+"id": "t3_1yrdox2",
+"title": "Ricotta",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrdox2/ricotta/",
+"t": 1797984812,
+"author": "",
+"lists": [],
+"snippet": "Anyone know of a spot that sells fresh ricotta? Willing to travel.",
+"why": ""
+},
 {
 "id": "t3_1yredsq",
 "title": "Tints and no front plate, how often, if at all are they enforced?",
@@ -6247,6 +6307,18 @@
 "author": "",
 "lists": [],
 "snippet": "10 votes, 25 comments. So I've been under contract since October to purchase this house. To give context it is a flip house but I have done my ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam138d6dfa76",
+"title": "Varsity Boys Basketball Leetonia vs. Maplewood Dec 22, 2026 - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam138d6dfa76",
+"t": 1797982117,
+"author": "",
+"lists": [],
+"snippet": "Maplewood vs Leetonia - Boys Varsity Basketball 12/22/2026 | Watch Live & On Demand. Leetonia High School vs. Maplewood High School.",
 "why": ""
 },
 {
@@ -6319,6 +6391,18 @@
 "author": "",
 "lists": [],
 "snippet": "54 votes, 17 comments. I am posting this so other people do not waste a trip like I did. Paramus Hyundai first contacted me about buying my Tesla.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam606fe3aa11",
+"title": "Arts High School vs. Chatham High School - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam606fe3aa11",
+"t": 1797981276,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs Arts - Girls Varsity Basketball 12/22/2026 | Watch Live & On Demand. Arts High School vs. Chatham High School. Dec 22, 2026 | 7:00 PM EST ...",
 "why": ""
 },
 {
@@ -13304,92 +13388,8 @@
 "lists": [],
 "snippet": "The Edison Valley Playhouse was first established in 1895, and is a red building with historic architecture. It has served as a venue for live\u2026",
 "why": ""
-},
-{
-"id": "https://www.espn.com/watch/player?bucketId=6200&id=9f574f18-0698-4dab-94f6-46e45c23b61b&appName=NFLMobile",
-"title": "WatchESPN: Live Sports, Game Replays, Video Highlights",
-"sub": "",
-"where": "espn.com",
-"url": "https://www.espn.com/watch/player?bucketId=6200&id=9f574f18-0698-4dab-94f6-46e45c23b61b&appName=NFLMobile",
-"t": 1797710656,
-"author": "",
-"lists": [],
-"snippet": "To stream this event on your phone, you need the ESPN App. James Madison vs. UL Monroe. ESPN+ \u2022 NCAA Women's Basketball. Download the ESPN App.",
-"why": ""
-},
-{
-"id": "https://www.espn.com/watch/player?bucketId=6200&id=1b983928-4481-43a4-abc8-f4d621a63fcf&appName=NFLMobile",
-"title": "WatchESPN: Live Sports, Game Replays, Video Highlights",
-"sub": "",
-"where": "espn.com",
-"url": "https://www.espn.com/watch/player?bucketId=6200&id=1b983928-4481-43a4-abc8-f4d621a63fcf&appName=NFLMobile",
-"t": 1797710654,
-"author": "",
-"lists": [],
-"snippet": "To stream this event on your phone, you need the ESPN App. James Madison vs. Southern Miss. ESPN+ \u2022 NCAA Men's Basketball. Download the ESPN App.",
-"why": ""
-},
-{
-"id": "https://www.on3.com/college/basketball/scoreboard/22975/",
-"title": "College Basketball - James Madison vs Georgia Southern - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/basketball/scoreboard/22975/",
-"t": 1797710485,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs Georgia Southern.",
-"why": ""
-},
-{
-"id": "t3_1yov69p",
-"title": "Risk of Buying a Home Approximately 300 feet from powerlines, and 700 feet from a ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yov69p/risk_of_buying_a_home_approximately_300_feet_from/",
-"t": 1797710441,
-"author": "",
-"lists": [],
-"snippet": "About 700 feet away is a transmission tower that's visible from the corner of the front yard from a distance. The backyard is a mountain and no towers ...",
-"why": ""
-},
-{
-"id": "t3_1yourvh",
-"title": "ShopRite question",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yourvh/shoprite_question/",
-"t": 1797710435,
-"author": "",
-"lists": [],
-"snippet": "No recent news on that. Normally the developer will wait until the new building is fully leased and refinanced. For a building that size with its ...",
-"why": ""
-},
-{
-"id": "t3_1ymfqp3",
-"title": "\u201cSkip the Stuff\u201d law hurts fast food employees",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymfqp3/skip_the_stuff_law_hurts_fast_food_employees/video/",
-"t": 1797709528,
-"author": "",
-"lists": [],
-"snippet": "103 votes, 61 comments. My daughter is a worker at a fast food establishment and she has come home almost every day since the law went into ...",
-"why": ""
-},
-{
-"id": "https://espndeportes.espn.com/watch/player/_/id/9f574f18-0698-4dab-94f6-46e45c23b61b",
-"title": "James Madison vs. UL Monroe 19/12/26 - Mira Juego en vivo - ESPN Deportes",
-"sub": "",
-"where": "espndeportes.espn.com",
-"url": "https://espndeportes.espn.com/watch/player/_/id/9f574f18-0698-4dab-94f6-46e45c23b61b",
-"t": 1797708717,
-"author": "",
-"lists": [],
-"snippet": "Mira James Madison vs. UL Monroe Juego NCAA Women's Basketball en vivo en ESPN+ ESPN Deportes. Transmisi\u00f3n en vivo S\u00e1bado, Diciembre 19, 2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 137
 }
