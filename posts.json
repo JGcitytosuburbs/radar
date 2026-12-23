@@ -1,5 +1,5 @@
 {
-"checked": 1797998399,
+"checked": 1797999308,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1926,12 +1926,12 @@
 "count": 30
 },
 {
-"key": "commute",
-"count": 28
+"key": "afford",
+"count": 27
 },
 {
-"key": "afford",
-"count": 26
+"key": "commute",
+"count": 27
 },
 {
 "key": "family",
@@ -1955,43 +1955,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymi9f7",
-"t": 1797489395,
-"topics": []
-},
-{
-"id": "t3_1ymt0sx",
-"t": 1797489395,
-"topics": []
-},
-{
-"id": "t3_1ymtujg",
-"t": 1797489395,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ymquya",
-"t": 1797489395,
-"topics": []
-},
-{
-"id": "t3_1ymrntj",
-"t": 1797489395,
-"topics": []
-},
-{
-"id": "t3_1ymrtb8",
-"t": 1797489395,
-"topics": []
-},
-{
-"id": "t3_1ympk2x",
-"t": 1797489397,
-"topics": []
-},
 {
 "id": "t3_1ymrbxp",
 "t": 1797489402,
@@ -6176,9 +6139,130 @@
 "id": "t3_1yrh3sm",
 "t": 1797998347,
 "topics": []
+},
+{
+"id": "t3_1yri5vv",
+"t": 1797999262,
+"topics": []
+},
+{
+"id": "t3_1yrgtmd",
+"t": 1797999262,
+"topics": []
+},
+{
+"id": "t3_1yr95pv",
+"t": 1797999262,
+"topics": []
+},
+{
+"id": "t3_1yrgvbp",
+"t": 1797999262,
+"topics": []
+},
+{
+"id": "t3_1yrh604",
+"t": 1797999262,
+"topics": []
+},
+{
+"id": "t3_1yrizb6",
+"t": 1797999268,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yrfrjk",
+"t": 1797999268,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrizb6",
+"title": "Looking for cat-friendly Astoria room <$1500 for Feb-Mar move in!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrizb6/looking_for_catfriendly_astoria_room_1500_for/",
+"t": 1797999268,
+"author": "",
+"lists": [],
+"snippet": "Hi All, I'm looking for a room in Astoria for a Feb 1 or March 1 move in. My budget is <$1500. I'm 24F working hybrid as a graphic designer.",
+"why": ""
+},
+{
+"id": "t3_1yrfrjk",
+"title": "Private room in Williamsburg (Grand & Driggs) \u2013 $3000/mo all-in, Jan\u2013Aug 11, in-unit W/D",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrfrjk/private_room_in_williamsburg_grand_driggs_3000mo/",
+"t": 1797999268,
+"author": "",
+"lists": [],
+"snippet": "Private bedroom available for sublet in a 3 bed / 2 bath apartment in prime Williamsburg (Grand St & Driggs Ave).",
+"why": ""
+},
+{
+"id": "t3_1yri5vv",
+"title": "Garbage man or Grinch?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yri5vv/garbage_man_or_grinch/",
+"t": 1797999262,
+"author": "",
+"lists": [],
+"snippet": "Why not both?",
+"why": ""
+},
+{
+"id": "t3_1yrgtmd",
+"title": "Toki Kitchen Appreciation Post",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrgtmd/toki_kitchen_appreciation_post/",
+"t": 1797999262,
+"author": "",
+"lists": [],
+"snippet": "I've gone to Toki Kitchen a few times and love it! i like the casual Japanese food menu (don't always want to be in a more formal sit down\u2026",
+"why": ""
+},
+{
+"id": "t3_1yr95pv",
+"title": "Is everyone aware of the nonprofit See Spot Rescued, which fosters dogs before they're ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yr95pv/is_everyone_aware_of_the_nonprofit_see_spot/",
+"t": 1797999262,
+"author": "",
+"lists": [],
+"snippet": "Not to push people away from animal rescue shelters but I would steer clear from SSR. We had a horrible experience. I'd prefer to take this out ...",
+"why": ""
+},
+{
+"id": "t3_1yrgvbp",
+"title": "Solomon hosts meeting with McGinley Square board on 128 Glenwood Ave.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrgvbp/solomon_hosts_meeting_with_mcginley_square_board/",
+"t": 1797999262,
+"author": "",
+"lists": [],
+"snippet": "https://hudsoncountyview.com/solomon-hosts-meeting-with-mcginley-square-board-on-128-glenwood-ave/",
+"why": ""
+},
+{
+"id": "t3_1yrh604",
+"title": "Payment options for the Liberty State Park parking lot monthly ticket",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrh604/payment_options_for_the_liberty_state_park/",
+"t": 1797999262,
+"author": "",
+"lists": [],
+"snippet": "Went to the terminal at the Liberty State Park Light Rail station to buy a monthly parking ticket as usual and noticed, that only daily ...",
+"why": ""
+},
 {
 "id": "t3_1yrh3sm",
 "title": "I HATE RT 22",
@@ -13294,92 +13378,8 @@
 "lists": [],
 "snippet": "James Madison vs Southern Miss. Basketball Game Summary - December 19, 2026 | NCAA.com \u00b7 DI Men's Basketball \u00b7 NCAA Footer Navigation Menu.",
 "why": ""
-},
-{
-"id": "t3_1yozoz7",
-"title": "Movies and Tv shows filmed in New Jersey. Are you surprised by any of them?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yozoz7/movies_and_tv_shows_filmed_in_new_jersey_are_you/",
-"t": 1797722158,
-"author": "",
-"lists": [],
-"snippet": "Parts of Burn After Reading were filmed in the old Tower Records on 17 in Paramus.",
-"why": ""
-},
-{
-"id": "t3_1yoyv5h",
-"title": "Flemington becomes 11th New Jersey municipality to endorse ranked-choice voting",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yoyv5h/flemington_becomes_11th_new_jersey_municipality/",
-"t": 1797722158,
-"author": "",
-"lists": [],
-"snippet": "Flemington has become the eleventh New Jersey municipality to call on the legislature to authorize ranked-choice voting in local elections, ...",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/caldwell-boys-basketball-shakes-off-cold-start-downs-montclair.html",
-"title": "Caldwell boys basketball shakes off cold start, downs Montclair - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/caldwell-boys-basketball-shakes-off-cold-start-downs-montclair.html",
-"t": 1797721685,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 19, 2026, 6:04 p.m.. Montclair vs Caldwell boys basketball Joey Diorio, 2, Caldwell shoots during an earlier game.Ed Murray| For NJ ...",
-"why": ""
-},
-{
-"id": "t3_1yozkio",
-"title": "To pay some principal down early or not?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yozkio/to_pay_some_principal_down_early_or_not/",
-"t": 1797721265,
-"author": "",
-"lists": [],
-"snippet": "So, I am purchasing a duplex as a first time homebuyer that I intend to live in for at least 5 years. I am early 30s and just starting on this\u2026",
-"why": ""
-},
-{
-"id": "t3_1yox2xg",
-"title": "looking for someone to kick a ball around with",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yox2xg/looking_for_someone_to_kick_a_ball_around_with/",
-"t": 1797721261,
-"author": "",
-"lists": [],
-"snippet": "hi i really miss playing football (soccer) but i'm too out of shape to play an actual game. does anyone around hamilton park wanna pass a ball\u2026",
-"why": ""
-},
-{
-"id": "https://og.com/markets/james-madison-vs-louisianamonroe-2026-12-19-4sz8cz",
-"title": "James Madison vs Louisiana-Monroe Prediction & Odds - College Basketball W - OG.com",
-"sub": "",
-"where": "og.com",
-"url": "https://og.com/markets/james-madison-vs-louisianamonroe-2026-12-19-4sz8cz",
-"t": 1797720321,
-"author": "",
-"lists": [],
-"snippet": "Make your pick for James Madison vs Louisiana-Monroe. Trade on the outcome, view real-time market odds, and profit from your College Basketball W ...",
-"why": ""
-},
-{
-"id": "https://espndeportes.espn.com/espnplus/player/_/eventCalendarId/401911954",
-"title": "James Madison vs. Southern Miss 19/12/26 - Mira Juego en vivo - ESPN Deportes",
-"sub": "",
-"where": "espndeportes.espn.com",
-"url": "https://espndeportes.espn.com/espnplus/player/_/eventCalendarId/401911954",
-"t": 1797719702,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Southern Miss ... GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 144
 }
