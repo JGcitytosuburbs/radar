@@ -1,8 +1,22 @@
 {
-"checked": 1798058893,
+"checked": 1798060741,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ys1hyx",
+"title": "ISO 1 Bedroom apartment",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ys1hyx/iso_1_bedroom_apartment/",
+"t": 1798060699,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I am relocating to NYC for work and currently looking for a 1-bedroom apartment, ideally with a January 4 move-in date, although I have some\u2026",
+"why": ""
+},
 {
 "id": "t3_1ys0eia",
 "title": "Looking for a studio or 1BR in Manhattan by Dec 31",
@@ -1832,11 +1846,11 @@
 "count": 30
 },
 {
-"key": "commute",
-"count": 27
+"key": "afford",
+"count": 28
 },
 {
-"key": "afford",
+"key": "commute",
 "count": 27
 },
 {
@@ -1861,51 +1875,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yn70lk",
-"t": 1797535995,
-"topics": []
-},
-{
-"id": "t3_1yn9ttk",
-"t": 1797535995,
-"topics": []
-},
-{
-"id": "t3_1ymonre",
-"t": 1797537220,
-"topics": []
-},
-{
-"id": "t3_1ymv2rt",
-"t": 1797537220,
-"topics": []
-},
-{
-"id": "t3_1yn1wdd",
-"t": 1797537220,
-"topics": []
-},
-{
-"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gamfd9608a32f",
-"t": 1797490365,
-"topics": []
-},
-{
-"id": "t3_1yn9nt8",
-"t": 1797537807,
-"topics": []
-},
-{
-"id": "t3_1yn9wcd",
-"t": 1797537807,
-"topics": []
-},
-{
-"id": "t3_1yn89yh",
-"t": 1797538121,
-"topics": []
-},
 {
 "id": "t3_1ymsb0a",
 "t": 1797539264,
@@ -6077,9 +6046,164 @@
 "id": "t3_1yrtpvu",
 "t": 1798058851,
 "topics": []
+},
+{
+"id": "t3_1ys2mu9",
+"t": 1798060687,
+"topics": []
+},
+{
+"id": "t3_1ys28e5",
+"t": 1798060687,
+"topics": []
+},
+{
+"id": "t3_1ys39fc",
+"t": 1798060687,
+"topics": []
+},
+{
+"id": "t3_1ys3csa",
+"t": 1798060687,
+"topics": []
+},
+{
+"id": "t3_1ys2qoz",
+"t": 1798060687,
+"topics": []
+},
+{
+"id": "t3_1ys2zat",
+"t": 1798060692,
+"topics": []
+},
+{
+"id": "t3_1ys2d1l",
+"t": 1798060699,
+"topics": []
+},
+{
+"id": "t3_1ys1hyx",
+"t": 1798060699,
+"topics": []
+},
+{
+"id": "t3_1ys3ueg",
+"t": 1798060699,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ys2d1l",
+"title": "[Looking For] Roommate(s) to apartment-hunt with \u2014 LIC/Astoria or North Brooklyn",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ys2d1l/looking_for_roommates_to_apartmenthunt_with/",
+"t": 1798060699,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm Will, moving to NYC from SoCal around March and looking for one or more roommates to apartment-hunt with. About me: late 20s\u2026",
+"why": ""
+},
+{
+"id": "t3_1ys3ueg",
+"title": "Humble me please.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ys3ueg/humble_me_please/",
+"t": 1798060699,
+"author": "",
+"lists": [],
+"snippet": "Hi all, I am moving from sf to nyc with my boyfriend. We are looking for a 2 bed (we both work from home sometimes) with a max budget of $8500.",
+"why": ""
+},
+{
+"id": "t3_1ys2klc",
+"title": "First time buyer with student debt",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ys2klc/first_time_buyer_with_student_debt/",
+"t": 1798060696,
+"author": "",
+"lists": [],
+"snippet": "Currently renting in a bleak situation. I applied and was told I was preapproved for a mortgage last week. I dont remember what I estimated the\u2026",
+"why": ""
+},
+{
+"id": "t3_1ys2zat",
+"title": "Joel Brooks Gifford Ave?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ys2zat/joel_brooks_gifford_ave/",
+"t": 1798060692,
+"author": "",
+"lists": [],
+"snippet": "Can someone explain this to me? I do think community engagement is important but this seems odd. What specifically are residents concerned with?",
+"why": ""
+},
+{
+"id": "t3_1ys2mu9",
+"title": "Going out tonight",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ys2mu9/going_out_tonight/",
+"t": 1798060687,
+"author": "",
+"lists": [],
+"snippet": "Going out with hubby to a cigar lounge. We went a couple weeks back to one in south Hackensack and thinking of going back there tonight or try ...",
+"why": ""
+},
+{
+"id": "t3_1ys28e5",
+"title": "The lights of Union City rival Times Square. Just look from space.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ys28e5/the_lights_of_union_city_rival_times_square_just/",
+"t": 1798060687,
+"author": "",
+"lists": [],
+"snippet": "Union City's mayor is a true believer that a brighter city is a safer city.",
+"why": ""
+},
+{
+"id": "t3_1ys39fc",
+"title": "Slow down - there's whales out yonder offshore! (in the Atlantic 0cean - off the coast of New Jersey)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ys39fc/slow_down_theres_whales_out_yonder_offshore_in/",
+"t": 1798060687,
+"author": "",
+"lists": [],
+"snippet": "Whales in the Atlantic off the mouth of the Chesapeake Bay area, Ocean City/Rehoboth area, NYC area, and the Boston area. Right Whale Dynamic ...",
+"why": ""
+},
+{
+"id": "t3_1ys3csa",
+"title": "ICE Spotting - Edison & Highland Park",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ys3csa/ice_spotting_edison_highland_park/",
+"t": 1798060687,
+"author": "",
+"lists": [],
+"snippet": "ICE Spotting - Edison & Highland Park. Central Jersey. Spotted around 230pm today 12/23. Upvote 4. Downvote 0 Go to comments",
+"why": ""
+},
+{
+"id": "t3_1ys2qoz",
+"title": "Trenton station at 12am?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ys2qoz/trenton_station_at_12am/",
+"t": 1798060687,
+"author": "",
+"lists": [],
+"snippet": "Hello! I know this sub has already seen several questions about Trenton station, but all the posts I saw didn't answer my question. I will be in\u2026",
+"why": ""
+},
 {
 "id": "t3_1ys02pt",
 "title": "Jan 1st lease- FINAL ROOMMATE NEEDED to apply by Christmas",
@@ -13171,116 +13295,8 @@
 "lists": [],
 "snippet": "Specifically the Bergen County area. Looking for pretty mainstream and modern stuff. I have a few last minute gifts I want to get, and am looking ...",
 "why": ""
-},
-{
-"id": "t3_1ypak7m",
-"title": "Fox call?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ypak7m/fox_call/",
-"t": 1797784730,
-"author": "",
-"lists": [],
-"snippet": "4:00 AM in Piscataway, Rutgers Busch campus. Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave. Be the first to comment.",
-"why": ""
-},
-{
-"id": "t3_1yphclp",
-"title": "NJ Geometric/Mandala tattoo artist?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yphclp/nj_geometricmandala_tattoo_artist/",
-"t": 1797784730,
-"author": "",
-"lists": [],
-"snippet": "I am looking for an artist that is skilled in geometric and mandala black and grey like these pictures, and has experience doing them on the head\u2026",
-"why": ""
-},
-{
-"id": "t3_1ypeuj9",
-"title": "why me",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ypeuj9/why_me/",
-"t": 1797784730,
-"author": "",
-"lists": [],
-"snippet": "A dashcam records a car driving at night through a city, encountering various traffic situations and intersections. pulled over for speeding\u2026 white ...",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/video/16685051-matthew-lynn-shootout-winning-goal-2026-madison-capitols-vs-omaha-lancers-dec-19",
-"title": "Matthew Lynn Shootout Winning Goal | 2026 Madison Capitols vs Omaha Lancers | Dec 19",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/video/16685051-matthew-lynn-shootout-winning-goal-2026-madison-capitols-vs-omaha-lancers-dec-19",
-"t": 1797783589,
-"author": "",
-"lists": [],
-"snippet": "Replay: Home - 2026 Madison vs Omaha | Dec 19 @ 6 PM. 3:05:17. Replay: Home - 2026 Madison vs Omaha | Dec 19 @ 6 PM \u00b7 Replay: Away - 2026 Madison vs ...",
-"why": ""
-},
-{
-"id": "t3_1ypgks1",
-"title": "Am I ready to talk to a lender or should I keep working on things?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypgks1/am_i_ready_to_talk_to_a_lender_or_should_i_keep/",
-"t": 1797782663,
-"author": "",
-"lists": [],
-"snippet": "I make $2300/month No debts other than student loans, I pay $50/month on an income based PSLF plan. I have about 10 years to go. They total up to\u2026",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/signup?redirect=%2Flive%2F264442-2026-chatham-maroons-vs-lasalle-vipers&feature=Live",
-"title": "Stream Chatham vs LaSalle - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/signup?redirect=%2Flive%2F264442-2026-chatham-maroons-vs-lasalle-vipers&feature=Live",
-"t": 1797782370,
-"author": "",
-"lists": [],
-"snippet": "Stream Chatham vs LaSalle. Watch AHL, ECHL, and more. Live or on-demand. Sign Up. Up Next On FloHockey. Live2026 Sherwood Park U17 vs AC Avalanche ...",
-"why": ""
-},
-{
-"id": "t3_1ypgary",
-"title": "Landlord wants me to pay contractors",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ypgary/landlord_wants_me_to_pay_contractors/",
-"t": 1797781751,
-"author": "",
-"lists": [],
-"snippet": "Hey so I did something stupid last week and locked myself out of the bathroom while the shower was running for about 90 minutes.",
-"why": ""
-},
-{
-"id": "t3_1ypfiqv",
-"title": "UWS - Sublet - $1450/mo",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ypfiqv/uws_sublet_1450mo/",
-"t": 1797781751,
-"author": "",
-"lists": [],
-"snippet": "SUBLET - Upper West Side / Columbia 1 room in a 3bed/1bath. 505 W 122nd St. (122nd and Amsterdam) $1450/mo Available Jan 1 thru June 30 (you can\u2026",
-"why": ""
-},
-{
-"id": "t3_1ypaqtc",
-"title": "New art studio",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ypaqtc/new_art_studio/",
-"t": 1797781740,
-"author": "",
-"lists": [],
-"snippet": "Hey guys, we are located in Northern New Jersey. We just opened up private 420 friendly art studio, where we host private events, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 131
+"checked_today": 137
 }
