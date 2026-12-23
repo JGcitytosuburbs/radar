@@ -162,7 +162,8 @@ def keep_lists(title, sub, snippet=""):
             out.append(name)
     # Buyer groups: if the title names New Jersey or New York City, it's a local buyer or seller, however it's worded
     bought = r"\b(i|we) did it\b|\b(got|have) (the|our|my) keys\b|\b(just|finally|officially) closed\b|\b\d\.\d{2,3} ?%?\s*$|\b\d ?%\s*$"   # already bought ("I did it! Queens, 362K 7%")
-    if s in BUYER_SUBS and not re.search(bought, t):
+    owners = r"\b(bought|closed on) (our|my|a|this) (first |new )?(home|house|place|condo|co-?op|apartment)\b.{0,40}\b(ago|last (year|month|week|summer|spring|fall|winter))\b"   # already homeowners
+    if s in BUYER_SUBS and not re.search(bought, t) and not re.search(owners, t + " " + x):
         if re.search(NJ_STRONG, t) and "nj" not in out:
             out.append("nj")
         elif re.search(NYC_STRONG, t) and "nyc" not in out:
