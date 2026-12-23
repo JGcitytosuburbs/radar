@@ -1,5 +1,5 @@
 {
-"checked": 1798061637,
+"checked": 1798062554,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1851,7 +1851,7 @@
 },
 {
 "key": "commute",
-"count": 27
+"count": 26
 },
 {
 "key": "family",
@@ -1875,13 +1875,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymsb0a",
-"t": 1797539264,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1yn4i8k",
 "t": 1797539264,
@@ -6093,9 +6086,26 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1ys0o1a",
+"t": 1798062513,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ys0o1a",
+"title": "Sellers Backed out.. twice [vent]",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ys0o1a/sellers_backed_out_twice_vent/",
+"t": 1798062513,
+"author": "",
+"lists": [],
+"snippet": "21 votes, 17 comments. This is mostly a vent, but we've been trying to buy our first home in NJ for a while. We put an offer in the Sunday before\u2026",
+"why": ""
+},
 {
 "id": "t3_1ys2d1l",
 "title": "[Looking For] Roommate(s) to apartment-hunt with \u2014 LIC/Astoria or North Brooklyn",
@@ -6310,6 +6320,18 @@
 "author": "",
 "lists": [],
 "snippet": "She was on short term disability and at the beginning of December had to fax in her FLI application. Crickets\u2026 I'm pessimistically assuming this will ...",
+"why": ""
+},
+{
+"id": "https://kalshi.com/markets/kxncaafwinmargin/college-football-winning-margin/kxncaafwinmargin-26dec26jmupitt",
+"title": "James Madison vs Pittsburgh: Winning Margin NCAA Football Odds & Predictions - Kalshi",
+"sub": "",
+"where": "kalshi.com",
+"url": "https://kalshi.com/markets/kxncaafwinmargin/college-football-winning-margin/kxncaafwinmargin-26dec26jmupitt",
+"t": 1798055117,
+"author": "",
+"lists": [],
+"snippet": "Track what Kalshi's markets predict for \"James Madison vs Pittsburgh: Winning Margin\", or trade it yourself.",
 "why": ""
 },
 {
@@ -7102,6 +7124,18 @@
 "author": "",
 "lists": [],
 "snippet": "TikTok video from Zain Husain (@zainhusain3): \u201cWasabi Fenway Bowl: James Madison vs. Pitt Prediction #boston #pittsburgh #fenwaypark #redsox ...",
+"why": ""
+},
+{
+"id": "https://fan.hudl.com/usa/ca/fontana/organization/1967/summit-high-school/team/395836/girls-varsity-soccer/video",
+"title": "Girls Varsity Soccer | Summit High School | Video - Hudl - Fan",
+"sub": "",
+"where": "fan.hudl.com",
+"url": "https://fan.hudl.com/usa/ca/fontana/organization/1967/summit-high-school/team/395836/girls-varsity-soccer/video",
+"t": 1798031642,
+"author": "",
+"lists": [],
+"snippet": "Summit vs Rialto Game Highlights - Feb. 12, 2025. 89 Views. Thumbnail Image. Feb 6, 2025. 1:16. Summit vs Kaiser Game Highlights - Feb. 4, 2025. 33 ...",
 "why": ""
 },
 {
@@ -13259,44 +13293,8 @@
 "lists": [],
 "snippet": "full article: https://www.northjersey.com/story/news/business/2026/12/01/nj-businesses-bet-kalshi-hedging-costs/92622509007/",
 "why": ""
-},
-{
-"id": "t3_1yp26sp",
-"title": "Man's car breaks down in Lakewood NJ, gets questioned by \u201cneighborhood night watch\u201d",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yp26sp/mans_car_breaks_down_in_lakewood_nj_gets/",
-"t": 1797784730,
-"author": "",
-"lists": [],
-"snippet": "Not even surprised at all \u2026.. It's Ocean County!!!",
-"why": ""
-},
-{
-"id": "t3_1yp3yee",
-"title": "NJ MVC suspension over plates from a car you sold. What happened with your 39:3-40 ticket?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yp3yee/nj_mvc_suspension_over_plates_from_a_car_you_sold/",
-"t": 1797784730,
-"author": "",
-"lists": [],
-"snippet": "Has anyone else in NJ gotten a driving while suspended ticket because of a car they'd already sold? How did you get it resolved?",
-"why": ""
-},
-{
-"id": "t3_1yp44av",
-"title": "Any good music stores in North NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yp44av/any_good_music_stores_in_north_nj/",
-"t": 1797784730,
-"author": "",
-"lists": [],
-"snippet": "Specifically the Bergen County area. Looking for pretty mainstream and modern stuff. I have a few last minute gifts I want to get, and am looking ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 136
 }
