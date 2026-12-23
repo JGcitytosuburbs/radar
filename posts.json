@@ -1,5 +1,5 @@
 {
-"checked": 1798062554,
+"checked": 1798063441,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1875,11 +1875,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yn4i8k",
-"t": 1797539264,
-"topics": []
-},
 {
 "id": "t3_1yn6vxc",
 "t": 1797539264,
@@ -6091,9 +6086,26 @@
 "id": "t3_1ys0o1a",
 "t": 1798062513,
 "topics": []
+},
+{
+"id": "t3_1ys3ptt",
+"t": 1798063392,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ys3ptt",
+"title": "First, he wins $1M. Then, a VIP Super Bowl trip. Is this the luckiest man in N.J.?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ys3ptt/first_he_wins_1m_then_a_vip_super_bowl_trip_is/",
+"t": 1798063392,
+"author": "",
+"lists": [],
+"snippet": "Michael Kozuch of Tinton Falls has always dreamed of going to the Super Bowl, but never thought he'd get the chance because of the cost.",
+"why": ""
+},
 {
 "id": "t3_1ys0o1a",
 "title": "Sellers Backed out.. twice [vent]",
@@ -7280,6 +7292,18 @@
 "author": "",
 "lists": [],
 "snippet": "i will be moving to wayne new jersey in jan for college and couldn't exactly understand what to pack as some say its too cold and others say its ...",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/people/0Dfxt2yFmi1FzP26h-zoey-gimmeson/videos",
+"title": "Zoey Gimmeson - FloWrestling",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/people/0Dfxt2yFmi1FzP26h-zoey-gimmeson/videos",
+"t": 1798011601,
+"author": "",
+"lists": [],
+"snippet": "Round 1 - Zoey Gimmeson, South Summit vs Holly Rowley. 7:30. Feb 14, 2025. 3A 130 lbs Champ. Round 1 - Zoey Gimmeson, South Summit vs Holly Rowley, ...",
 "why": ""
 },
 {
@@ -13269,32 +13293,8 @@
 "lists": [],
 "snippet": "Watch the M'field Summit vs Legacy - Girls Varsity Basketball 02/02/2027 live and on demand online on the NFHS Network.",
 "why": ""
-},
-{
-"id": "t3_1ypan4e",
-"title": "Fox call?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ypan4e/fox_call/",
-"t": 1797784730,
-"author": "",
-"lists": [],
-"snippet": "Rutgers Busch Campus, Piscataway, 4:00 AM.",
-"why": ""
-},
-{
-"id": "t3_1yphqxa",
-"title": "Ridgefield Park laundromat owner uses Kalshi to hedge business costs",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yphqxa/ridgefield_park_laundromat_owner_uses_kalshi_to/",
-"t": 1797784730,
-"author": "",
-"lists": [],
-"snippet": "full article: https://www.northjersey.com/story/news/business/2026/12/01/nj-businesses-bet-kalshi-hedging-costs/92622509007/",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 136
+"checked_today": 134
 }
