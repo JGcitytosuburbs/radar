@@ -1,5 +1,5 @@
 {
-"checked": 1797989372,
+"checked": 1797990280,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1917,7 +1917,7 @@
 },
 {
 "key": "afford",
-"count": 26
+"count": 25
 },
 {
 "key": "family",
@@ -1941,28 +1941,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ympck4",
-"t": 1797475219,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ymowyh",
-"t": 1797475219,
-"topics": []
-},
-{
-"id": "t3_1ymp4hy",
-"t": 1797475219,
-"topics": []
-},
-{
-"id": "t3_1ymj9i6",
-"t": 1797475219,
-"topics": []
-},
 {
 "id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam5421f94057",
 "t": 1797455402,
@@ -6158,9 +6136,77 @@
 "id": "t3_1yrf6t2",
 "t": 1797989323,
 "topics": []
+},
+{
+"id": "t3_1yrexb2",
+"t": 1797990232,
+"topics": []
+},
+{
+"id": "t3_1yrfsx3",
+"t": 1797990232,
+"topics": []
+},
+{
+"id": "t3_1yrfe78",
+"t": 1797990232,
+"topics": []
+},
+{
+"id": "t3_1yrfdo4",
+"t": 1797990232,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrexb2",
+"title": "Things to do for homeless person on Christmas?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrexb2/things_to_do_for_homeless_person_on_christmas/",
+"t": 1797990232,
+"author": "",
+"lists": [],
+"snippet": "My shelter is probably going to kick me out for the day on Xmas, what are some low-cost or fun things to do that day? I got 40 bucks on me I'm\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrfsx3",
+"title": "Fire as usual",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrfsx3/fire_as_usual/",
+"t": 1797990232,
+"author": "",
+"lists": [],
+"snippet": "Any sandwich or platter really. They don't have the largest menu, so it's all good. Get a schwarma with red sauce if you like spicy. I wish they sold ...",
+"why": ""
+},
+{
+"id": "t3_1yrfe78",
+"title": "ISO cleaning company recs",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrfe78/iso_cleaning_company_recs/",
+"t": 1797990232,
+"author": "",
+"lists": [],
+"snippet": "I just moved here a few months ago and am so busy with work. My apartment is clean, but it needs a deep clean. Any recommendations on cleaners?",
+"why": ""
+},
+{
+"id": "t3_1yrfdo4",
+"title": "Car on fire on Pulaski Skyway/139",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrfdo4/car_on_fire_on_pulaski_skyway139/",
+"t": 1797990232,
+"author": "",
+"lists": [],
+"snippet": "41 votes, 10 comments. ~5pm car on fire on the Pulaski Skyway/139 ramp feeding into the Holland Tunnel. Traffic fully stopped eastbound. Hope\u2026",
+"why": ""
+},
 {
 "id": "t3_1yrexpz",
 "title": "Siding contractor",
@@ -13312,56 +13358,8 @@
 "lists": [],
 "snippet": "- Climb the stairs at the train station, board the Hoboken train and blow the whistle. - Hop into a 1920s automobile and drive around town. - Visit ...",
 "why": ""
-},
-{
-"id": "t3_1youed1",
-"title": "JUST LISTED!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1youed1/just_listed/",
-"t": 1797715855,
-"author": "",
-"lists": [],
-"snippet": "JUST LISTED! 255 79th Street, Unit #B2, Brooklyn, NY 11209 Asking $325000 or Lease for $2500 monthly This is a 1 Bedroom 1 Bathroom co-op\u2026",
-"why": ""
-},
-{
-"id": "https://www.on3.com/college/football/scoreboard/31670/plays/",
-"title": "College Football Plays - James Madison vs Elon - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/football/scoreboard/31670/plays/",
-"t": 1797715529,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs Elon.",
-"why": ""
-},
-{
-"id": "t3_1yowuv0",
-"title": "Hoboken Shooting",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yowuv0/hoboken_shooting/",
-"t": 1797714944,
-"author": "",
-"lists": [],
-"snippet": "I mean, if it was a coverup, we wouldn't hear anything at all. Not saying they couldn't have been faster, but there's a difference.",
-"why": ""
-},
-{
-"id": "t3_1yowrp0",
-"title": "Santa con Holiday sweater",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yowrp0/santa_con_holiday_sweater/",
-"t": 1797714944,
-"author": "",
-"lists": [],
-"snippet": "Just drinking and I saw someone with a Christmas sweater and I swear the back of it said \"Unibomber.\" There were handcuff designs and I couldn't ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 145
 }
