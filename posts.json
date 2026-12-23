@@ -1,8 +1,22 @@
 {
-"checked": 1798042640,
+"checked": 1798043554,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yrwbr1",
+"title": "Best Downtown apartment buildings",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yrwbr1/best_downtown_apartment_buildings/",
+"t": 1798043504,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "looking for opinions on best apartment buildings with amenities, doorman and good vibe near path?",
+"why": ""
+},
 {
 "id": "t3_1yrslb4",
 "title": "Harlem 1b1b - $2800/mth (10 W 135th St, video in post)",
@@ -1922,12 +1936,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "schools",
+"key": "commute",
 "count": 28
 },
 {
-"key": "commute",
-"count": 27
+"key": "schools",
+"count": 28
 },
 {
 "key": "afford",
@@ -1955,16 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yn0giv",
-"t": 1797513240,
-"topics": []
-},
-{
-"id": "t3_1yn0tqx",
-"t": 1797513251,
-"topics": []
-},
 {
 "id": "t3_1yn1hap",
 "t": 1797516849,
@@ -6167,9 +6171,33 @@
 "id": "https://www.maxpreps.com/oh/basketball/game/champion-warren-vs-maplewood-cortland/jv/12-29-2026/?c=f6dfd605-b8e1-47bc-950c-e42344fc8336",
 "t": 1798013900,
 "topics": []
+},
+{
+"id": "t3_1yrwevy",
+"t": 1798043504,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yrwbr1",
+"t": 1798043504,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrwevy",
+"title": "Demolition Noises Midtown",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yrwevy/demolition_noises_midtown/",
+"t": 1798043504,
+"author": "",
+"lists": [],
+"snippet": "Anyone know what that loud demolition/ collapse noise is? Hear it around 8th/Clinton in the distance.",
+"why": ""
+},
 {
 "id": "t3_1yrp388",
 "title": "Need help moving",
@@ -13357,20 +13385,8 @@
 "lists": [],
 "snippet": "I am moving to NYC soon and have been searching and searching. Lenox Terrace in Harlem seems to match my needs the best.",
 "why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/ia/akron/organization/6263/akron-westfield-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2ZjllY2MzNTM3YzE1NmY1N2VjMDM%3D&ot=TEAM&oi=109266",
-"title": "Akron-Westfield Boys Basketball VS St. Mary's High School Hawks - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/ia/akron/organization/6263/akron-westfield-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2ZjllY2MzNTM3YzE1NmY1N2VjMDM%3D&ot=TEAM&oi=109266",
-"t": 1797745866,
-"author": "",
-"lists": [],
-"snippet": "Watch - Akron-Westfield vs St. Mary's \u2022 Game Recap \u2022 Dec 18, 2026 on - Fri, Dec 18, 2026 @ 5:15 PM. Located in Akron, IA.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 117
+"checked_today": 119
 }
