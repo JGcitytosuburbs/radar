@@ -1,8 +1,22 @@
 {
-"checked": 1798015540,
+"checked": 1798016448,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yrkn38",
+"title": "Renting with a $90K salary and $150K+ in investment income?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yrkn38/renting_with_a_90k_salary_and_150k_in_investment/",
+"t": 1798016399,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "My company is transferring me to their Manhattan office in a couple months and I want to budget up to $5000/month for rent (though hoping to find\u2026",
+"why": ""
+},
 {
 "id": "t3_1yrhv6u",
 "title": "Looking for apartment advice - how screwed am I?",
@@ -1927,7 +1941,7 @@
 },
 {
 "key": "afford",
-"count": 27
+"count": 28
 },
 {
 "key": "commute",
@@ -1955,11 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymicqv",
-"t": 1797489402,
-"topics": []
-},
 {
 "id": "t3_1ymhbl3",
 "t": 1797489402,
@@ -6176,6 +6185,13 @@
 "id": "t3_1yrlpfi",
 "t": 1798012795,
 "topics": []
+},
+{
+"id": "t3_1yrkn38",
+"t": 1798016399,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
@@ -13381,5 +13397,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 134
+"checked_today": 135
 }
