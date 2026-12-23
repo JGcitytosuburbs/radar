@@ -213,6 +213,12 @@ def why_best(title, snippet, lists, sub=""):
         return "Asking for an agent"
     if "sell" in lists:
         return "Selling a home"
+    # wondering whether to use an agent (not just complaining about fees)
+    if re.search(r"\b(is|are|do (i|we|you) need|should (i|we)|worth|need)\b.{0,25}\b(broker|realtor|real estate agent)\b(?! fee)", t):
+        return "Asking about using an agent"
+    # lives in the city now and is heading to one of Josh's towns, even if they're renting first
+    if "nj" in lists and re.search(r"\b(live|living|rent|renting|based) in (nyc|the city|new york city|manhattan|brooklyn|queens)\b", tx) and re.search(r"\b(mov(e|ing)|relocat\w*)\b", tx) and re.search(r"\b" + MY_TOWNS + r"\b", tx):
+        return "Leaving the city"
     rent_only = re.search(r"\b(room|roommates?|studio|1 ?br|2 ?br|apartment for|iso|sublet|furnished|lease|renting|for rent)\b", t) and not re.search(r"\b(buy|buying|purchas\w*)\b", t)
     if rent_only or ("rent" in lists and not re.search(r"\b(buy|buying|bought|purchas\w*|realtor|agent|co-?op|condo|down ?payment|mortgage)\b", tx)):
         return ""
