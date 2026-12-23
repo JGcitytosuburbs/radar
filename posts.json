@@ -1,5 +1,5 @@
 {
-"checked": 1797991174,
+"checked": 1797992081,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1941,11 +1941,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymqef7",
-"t": 1797489391,
-"topics": []
-},
 {
 "id": "t3_1yms35c",
 "t": 1797489391,
@@ -6162,9 +6157,38 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yr4swk",
+"t": 1797992030,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrfzsp",
+"title": "Got the keys! Minnesota 712k 6.625% VA",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrfzsp/got_the_keys_minnesota_712k_6625_va/",
+"t": 1797992037,
+"author": "",
+"lists": [],
+"snippet": "Congratulations!! That fireplace and wall are incredible, enjoy your new home!!",
+"why": ""
+},
+{
+"id": "t3_1yr4swk",
+"title": "Man with a van NJ/NYC - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yr4swk/man_with_a_van_njnyc/",
+"t": 1797992030,
+"author": "",
+"lists": [],
+"snippet": "Im a professional mover with a full size van. -I can make your move quick and easy. -I come with my own equipments and everything needed for the\u2026",
+"why": ""
+},
 {
 "id": "t3_1yrfpbo",
 "title": "Lenox Hill (mid-60s) 1Br + 1Bath - $3k/m",
@@ -6799,6 +6823,18 @@
 "author": "",
 "lists": [],
 "snippet": "Date: 12/22/2026 ; Attendance: 2256 ; Site: Atlantic Union Bank Center, Harrisonburg, VA ; Referees: Tucson Grigg, Mike Nance, Jeb Hartness ...",
+"why": ""
+},
+{
+"id": "https://parrotscoring.com/ut/girls-volleyball/game/ut-north-summit-braves-girls-volleyball-varsity-vs-ut-ogden-tigers-girls-volleyball-varsity-aug-15-2026-game/play-by-play/",
+"title": "North Summit vs Ogden Play-by-Play | Utah Girls Volleyball | ParrotScoring",
+"sub": "",
+"where": "parrotscoring.com",
+"url": "https://parrotscoring.com/ut/girls-volleyball/game/ut-north-summit-braves-girls-volleyball-varsity-vs-ut-ogden-tigers-girls-volleyball-varsity-aug-15-2026-game/play-by-play/",
+"t": 1797977049,
+"author": "",
+"lists": [],
+"snippet": "North Summit vs Ogden Play-by-Play | Utah Girls Volleyball | ParrotScoring.",
 "why": ""
 },
 {
@@ -13328,44 +13364,8 @@
 "lists": [],
 "snippet": "View pregame, in-game and post-game details from the Montclair (CA) vs Crescenta Valley (La Crescenta, CA) Tournament Soccer Match on Sat, ...",
 "why": ""
-},
-{
-"id": "t3_1yoxkju",
-"title": "I did it!!410K 2 bed/2bth Sac, CA@7.1%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoxkju/i_did_it410k_2_bed2bth_sac_ca71/",
-"t": 1797717656,
-"author": "",
-"lists": [],
-"snippet": "106 votes, 13 comments. After following everyone on here and clapping for everyone, my time has come\u263a\ufe0f Took 25 years, but im here.",
-"why": ""
-},
-{
-"id": "t3_1yoxgaz",
-"title": "Got the keys!",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoxgaz/got_the_keys/",
-"t": 1797717656,
-"author": "",
-"lists": [],
-"snippet": "Congrats! Merry Christmas! This post is missing a picture of the housekeys being held up with the house or living room in the back, and a pizza!",
-"why": ""
-},
-{
-"id": "t3_1yoxqv1",
-"title": "Asking sellers to remove part of drywall to see extent of structural damage and estimate",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoxqv1/asking_sellers_to_remove_part_of_drywall_to_see/",
-"t": 1797717656,
-"author": "",
-"lists": [],
-"snippet": "Is it unreasonable ask? Contractor can't get an estimate of required work otherwise. There is water damage that affected structural integrity of ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 143
+"checked_today": 144
 }
