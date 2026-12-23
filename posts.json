@@ -1,5 +1,5 @@
 {
-"checked": 1798020956,
+"checked": 1798021871,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1969,11 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymox49",
-"t": 1797489402,
-"topics": []
-},
 {
 "id": "t3_1ymr4eh",
 "t": 1797489402,
@@ -6190,9 +6185,26 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/chatham-girls-basketball-upends-no-17-arts-in-defensive-battle.html",
 "t": 1798010629,
 "topics": []
+},
+{
+"id": "t3_1yrp7uz",
+"t": 1798021823,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrp7uz",
+"title": "seeking owner of these lost groceries :(",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yrp7uz/seeking_owner_of_these_lost_groceries/",
+"t": 1798021823,
+"author": "",
+"lists": [],
+"snippet": "Two bags of Walmart groceries were dropped off outside our door tonight and it just occurred to me that their rightful owner might be in this\u2026",
+"why": ""
+},
 {
 "id": "t3_1yro541",
 "title": "How do you deal with a non-cooperating seller?",
@@ -13380,20 +13392,8 @@
 "lists": [],
 "snippet": "121 votes, 10 comments. We are IN LOVE with our new-not-new 1920s craftsman. We had really great luck finding her, and we went from pre-approved ...",
 "why": ""
-},
-{
-"id": "t3_1yp2208",
-"title": "Looking for the dark skinned girl in the light rail.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yp2208/looking_for_the_dark_skinned_girl_in_the_light/",
-"t": 1797731380,
-"author": "",
-"lists": [],
-"snippet": "Hello, this might be the most dramatic thing ive done ever, but there was this dark skinned girl i cross glances with a couple times at the west ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 134
+"checked_today": 135
 }
