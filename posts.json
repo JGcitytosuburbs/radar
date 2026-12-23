@@ -1,5 +1,5 @@
 {
-"checked": 1797990280,
+"checked": 1797991174,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1913,11 +1913,11 @@
 },
 {
 "key": "commute",
-"count": 27
+"count": 28
 },
 {
 "key": "afford",
-"count": 25
+"count": 26
 },
 {
 "key": "family",
@@ -1932,40 +1932,15 @@
 "count": 4
 },
 {
-"key": "towns",
+"key": "selling",
 "count": 2
 },
 {
-"key": "selling",
-"count": 1
+"key": "towns",
+"count": 2
 }
 ],
 "seen": [
-{
-"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam5421f94057",
-"t": 1797455402,
-"topics": []
-},
-{
-"id": "t3_1ymp0mb",
-"t": 1797489391,
-"topics": []
-},
-{
-"id": "t3_1ymrskq",
-"t": 1797489391,
-"topics": []
-},
-{
-"id": "t3_1ymrvsi",
-"t": 1797489391,
-"topics": []
-},
-{
-"id": "t3_1ympyng",
-"t": 1797489391,
-"topics": []
-},
 {
 "id": "t3_1ymqef7",
 "t": 1797489391,
@@ -6156,9 +6131,100 @@
 "id": "t3_1yrfdo4",
 "t": 1797990232,
 "topics": []
+},
+{
+"id": "t3_1yrfpbo",
+"t": 1797991135,
+"topics": []
+},
+{
+"id": "t3_1yrfqjl",
+"t": 1797991135,
+"topics": []
+},
+{
+"id": "t3_1yrgyhv",
+"t": 1797991135,
+"topics": [
+"selling"
+]
+},
+{
+"id": "t3_1yrftw2",
+"t": 1797991135,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yrfcm8",
+"t": 1797991135,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yrfpbo",
+"title": "Lenox Hill (mid-60s) 1Br + 1Bath - $3k/m",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrfpbo/lenox_hill_mid60s_1br_1bath_3km/",
+"t": 1797991135,
+"author": "",
+"lists": [],
+"snippet": "1 year lease starting 2/15/27. I'm giving up the place I've called home for the last few years due to job relocation. I've always found this\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrfqjl",
+"title": "Lease Takeover in Flushing",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrfqjl/lease_takeover_in_flushing/",
+"t": 1797991135,
+"author": "",
+"lists": [],
+"snippet": "Hello! Two roommates (POC & Queer) looking for a third roommate who is interested in a 3BD2BR starting mid-January. Apartment is located near\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrgyhv",
+"title": "selling and buying in nyc - for sale by owner?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrgyhv/selling_and_buying_in_nyc_for_sale_by_owner/",
+"t": 1797991135,
+"author": "",
+"lists": [],
+"snippet": "does anyone have any experience with streeteasy for sale by owner (FSBO)? is it really as easy as it seems to sell an apartment yourself (with a\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrftw2",
+"title": "Crazy Tenant Living at Sky Luxury Apartments in Hell's Kitchen / Midtown West",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrftw2/crazy_tenant_living_at_sky_luxury_apartments_in/",
+"t": 1797991135,
+"author": "",
+"lists": [],
+"snippet": "There's are some crazy tenants, such as this tenant living at Sky Luxury Apartments located at 605 W 42nd St who writes insane emails to the ...",
+"why": ""
+},
+{
+"id": "t3_1yrfcm8",
+"title": "Looking for a Room in Manhattan \u2013 $1600 Budget, Female Roommates Preferred",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrfcm8/looking_for_a_room_in_manhattan_1600_budget/",
+"t": 1797991135,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm looking for a room to rent in Manhattan, preferably in an apartment shared with other women. My budget is $1600 per month, and I\u2026",
+"why": ""
+},
 {
 "id": "t3_1yrexb2",
 "title": "Things to do for homeless person on Christmas?",
@@ -13298,68 +13364,8 @@
 "lists": [],
 "snippet": "Is it unreasonable ask? Contractor can't get an estimate of required work otherwise. There is water damage that affected structural integrity of ...",
 "why": ""
-},
-{
-"id": "t3_1yoxjd8",
-"title": "What's happening in Loews's Theater right now?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yoxjd8/whats_happening_in_loewss_theater_right_now/video/",
-"t": 1797717651,
-"author": "",
-"lists": [],
-"snippet": "16 votes, 33 comments. There's a long queue outside with people along with their kids and I've been living in journal square area for 3 years and\u2026",
-"why": ""
-},
-{
-"id": "t3_1yowrqb",
-"title": "Used Uplift V2 Uplift standing desk with original parts and assembly instructions - $350",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yowrqb/used_uplift_v2_uplift_standing_desk_with_original/",
-"t": 1797717651,
-"author": "",
-"lists": [],
-"snippet": "Hello! I'm selling a used Uplift V2 desk bought new in 2022. Comes partially disassembled with all parts, screws, extras (like privacy panel, ...",
-"why": ""
-},
-{
-"id": "t3_1yowbk8",
-"title": "The Well-Stocked Icebox \u2014 Jersey City Grocery Bargains, December 18, 2026",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yowbk8/the_wellstocked_icebox_jersey_city_grocery/",
-"t": 1797717651,
-"author": "",
-"lists": [],
-"snippet": "By Herbert \u201cHerb\u201d Butterworth, The Frugal Gourmand Friday edition, updated Saturday with additional circulars. We do our best, but please\u2026",
-"why": ""
-},
-{
-"id": "https://accsports.com/news/florida-state-fundraising-glenn-schumann/",
-"title": "Florida State boosters raise $33.4 million as renewals surge after Schumann hire",
-"sub": "",
-"where": "accsports.com",
-"url": "https://accsports.com/news/florida-state-fundraising-glenn-schumann/",
-"t": 1797716582,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh: Wasabi Fenway Bowl prediction and preview Dec 18 \u00b7 Who is Zoe Brooks? Five things to know about NC State's star Dec 18.",
-"why": ""
-},
-{
-"id": "t3_1yoqbe2",
-"title": "I recreated South Orange as it looked in 1924, and you can explore it in 3D",
-"sub": "Maplewood",
-"where": "r/Maplewood",
-"url": "https://www.reddit.com/r/Maplewood/comments/1yoqbe2/i_recreated_south_orange_as_it_looked_in_1924_and/",
-"t": 1797715859,
-"author": "",
-"lists": [],
-"snippet": "- Climb the stairs at the train station, board the Hoboken train and blow the whistle. - Hop into a 1920s automobile and drive around town. - Visit ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 145
+"checked_today": 143
 }
