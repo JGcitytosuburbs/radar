@@ -1,8 +1,22 @@
 {
-"checked": 1798044459,
+"checked": 1798045362,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yr7n5l",
+"title": "please help an exchange student!!!",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yr7n5l/please_help_an_exchange_student/",
+"t": 1798045316,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi! I'm looking for an apt around lower manhattan since I'm considering to take a summer class in NYU this summer. I know it's still winter, ...",
+"why": ""
+},
 {
 "id": "t3_1yrwbr1",
 "title": "Best Downtown apartment buildings",
@@ -1798,12 +1812,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "commute",
-"count": 28
+"key": "schools",
+"count": 29
 },
 {
-"key": "schools",
-"count": 28
+"key": "commute",
+"count": 27
 },
 {
 "key": "afford",
@@ -1831,53 +1845,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yn11qy",
-"t": 1797516849,
-"topics": []
-},
-{
-"id": "t3_1yn24f7",
-"t": 1797516849,
-"topics": []
-},
-{
-"id": "t3_1yn1r1s",
-"t": 1797516849,
-"topics": []
-},
-{
-"id": "t3_1yn28nh",
-"t": 1797520455,
-"topics": []
-},
-{
-"id": "t3_1yn2qmq",
-"t": 1797520455,
-"topics": []
-},
-{
-"id": "t3_1yn3yl1",
-"t": 1797520455,
-"topics": []
-},
-{
-"id": "t3_1yn2s1g",
-"t": 1797520457,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yn3mqq",
-"t": 1797523161,
-"topics": []
-},
-{
-"id": "t3_1yn571l",
-"t": 1797523168,
-"topics": []
-},
 {
 "id": "t3_1yn5d64",
 "t": 1797524066,
@@ -6047,9 +6014,188 @@
 "topics": [
 "coop"
 ]
+},
+{
+"id": "t3_1yrwkdk",
+"t": 1798045310,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yrw0n2",
+"t": 1798045310,
+"topics": []
+},
+{
+"id": "t3_1yrvgs8",
+"t": 1798045310,
+"topics": []
+},
+{
+"id": "t3_1yrxgwy",
+"t": 1798045310,
+"topics": []
+},
+{
+"id": "t3_1yrvyy4",
+"t": 1798045310,
+"topics": []
+},
+{
+"id": "t3_1yrwdqn",
+"t": 1798045310,
+"topics": []
+},
+{
+"id": "t3_1yr7n5l",
+"t": 1798045316,
+"topics": []
+},
+{
+"id": "t3_1yrrvru",
+"t": 1798045316,
+"topics": []
+},
+{
+"id": "t3_1yrr6jt",
+"t": 1798045316,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrvvjh",
+"title": "Needing Help and Some Direction.",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrvvjh/needing_help_and_some_direction/",
+"t": 1798045318,
+"author": "",
+"lists": [],
+"snippet": "My mom recently moved in with me into my rental. She is disabled and receives about 1100 a month. I want to buy a home because I'm spending so ...",
+"why": ""
+},
+{
+"id": "t3_1yrx8fx",
+"title": "Small vent, also advice needed on areas to buy in phoenix",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrx8fx/small_vent_also_advice_needed_on_areas_to_buy_in/",
+"t": 1798045318,
+"author": "",
+"lists": [],
+"snippet": "I'm feeling very discouraged about house prospects. My husband and I are expecting our first child (ages 26 and 28) and we wanted to purchase a ...",
+"why": ""
+},
+{
+"id": "t3_1yrvxwr",
+"title": "What's a non-negotiable when buying a first home?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrvxwr/whats_a_nonnegotiable_when_buying_a_first_home/",
+"t": 1798045318,
+"author": "",
+"lists": [],
+"snippet": "Curious to see what everyone views as problems that would make them back out of a home sale. For me, a top non-negotiable is having recent\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrrvru",
+"title": "I'm moving back (closer at least) to NYC, need some suggestions",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yrrvru/im_moving_back_closer_at_least_to_nyc_need_some/",
+"t": 1798045316,
+"author": "",
+"lists": [],
+"snippet": "Like the title says, the short version is I work in the TV industry, and was living between Bushwick and Park Slope for almost a decade, ...",
+"why": ""
+},
+{
+"id": "t3_1yrr6jt",
+"title": "Any aerospace/defense jobs in the city or other boroughs?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yrr6jt/any_aerospacedefense_jobs_in_the_city_or_other/",
+"t": 1798045316,
+"author": "",
+"lists": [],
+"snippet": "From Cali, work in aerospace, wanna experience NYC living but my job field is niche in that i can only either move to SoCAl (will probably end up\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrwkdk",
+"title": "r/newjersey on Reddit: Teachers unions and public school advocates say Gov. Sherrill made ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrwkdk/teachers_unions_and_public_school_advocates_say/",
+"t": 1798045310,
+"author": "",
+"lists": [],
+"snippet": "123 votes, 34 comments. New Jersey families can use the scholarship money to fund private school tuition, tutoring and other expenses.",
+"why": ""
+},
+{
+"id": "t3_1yrw0n2",
+"title": "First solo trip (Christmas week, based in Newport JC) \u2014 must-see spots, day trips ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrw0n2/first_solo_trip_christmas_week_based_in_newport/",
+"t": 1798045310,
+"author": "",
+"lists": [],
+"snippet": "Vegetarian food in Jersey City, Hoboken, or easily reachable in NYC (especially spots open over the holidays). Local transit passes vs. Apple Pay: ...",
+"why": ""
+},
+{
+"id": "t3_1yrvgs8",
+"title": "Red-Tailed Hawk rescue this morning",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrvgs8/redtailed_hawk_rescue_this_morning/",
+"t": 1798045310,
+"author": "",
+"lists": [],
+"snippet": "Went out to get firewood this morning and saw this poor guy with a wing nearly busted off. I called my buddy who also happens to be our local ...",
+"why": ""
+},
+{
+"id": "t3_1yrxgwy",
+"title": "Panettone",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrxgwy/panettone/",
+"t": 1798045310,
+"author": "",
+"lists": [],
+"snippet": "Italian-Americans were, in general, super horny to elect the fella who fricked up the panettone pipeline. Action/reaction.",
+"why": ""
+},
+{
+"id": "t3_1yrvyy4",
+"title": "Where to buy De La Rosa Mazapan in Morris County?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrvyy4/where_to_buy_de_la_rosa_mazapan_in_morris_county/",
+"t": 1798045310,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone and happy holidays. I goofed and accidently ordered sugar-free De La Rosa for my girlfriends stocking stuffer and am now panicking ...",
+"why": ""
+},
+{
+"id": "t3_1yrwdqn",
+"title": "Haircuts",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrwdqn/haircuts/",
+"t": 1798045310,
+"author": "",
+"lists": [],
+"snippet": "Anybody know of a place I can get a haircut for masc lesbian around South Plainfield area?",
+"why": ""
+},
 {
 "id": "t3_1yrwevy",
 "title": "Demolition Noises Midtown",
@@ -6123,6 +6269,18 @@
 "why": ""
 },
 {
+"id": "https://x.com/youwagersport/status/2135764188702425109",
+"title": "YouWager Sports on X: \"James Madison vs Pittsburgh Betting Prediction, College Football ...",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/youwagersport/status/2135764188702425109",
+"t": 1798041779,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Pittsburgh Betting Prediction, College Football Predictions, December 26, 2026 Can James Madison put enough points on the board ...",
+"why": ""
+},
+{
 "id": "t3_1yrvjvz",
 "title": "We did it! Hamburg, 120 m2, 350K, 4,05%",
 "sub": "FirstTimeHomeBuyer",
@@ -6132,6 +6290,18 @@
 "author": "",
 "lists": [],
 "snippet": "Wohnung oder Haus? Fenster und Heizung sehen schon \u00e4lter aus, wie ist denn der Sanierungsstand? Teppich und Kronleuchter lassen auf \u00e4lteres ...",
+"why": ""
+},
+{
+"id": "https://t.co/dTIbGTc1Bd",
+"title": "James Madison vs Pittsburgh Betting Prediction | Wasabi Fenway Bowl - t.co / X",
+"sub": "",
+"where": "t.co",
+"url": "https://t.co/dTIbGTc1Bd",
+"t": 1798041675,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Pittsburgh Betting Prediction. Get the December 26, 2026 moneyline pick, recent results, and matchup breakdown.",
 "why": ""
 },
 {
@@ -6372,6 +6542,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hey everyone! I'm sticking around Hoboken for Christmas and New Year's and looking to connect with fellow Indians in town instead of spending the\u2026",
+"why": ""
+},
+{
+"id": "https://www.tiktok.com/@zainhusain3/video/7722493498569641229",
+"title": "Wasabi Fenway Bowl: James Madison vs. Pitt Prediction #boston #pitt... | TikTok",
+"sub": "",
+"where": "tiktok.com",
+"url": "https://www.tiktok.com/@zainhusain3/video/7722493498569641229",
+"t": 1798033496,
+"author": "",
+"lists": [],
+"snippet": "TikTok video from Zain Husain (@zainhusain3): \u201cWasabi Fenway Bowl: James Madison vs. Pitt Prediction #boston #pittsburgh #fenwaypark #redsox ...",
 "why": ""
 },
 {
@@ -13081,176 +13263,8 @@
 "lists": [],
 "snippet": "Watch - Maplewood vs Stratford \u2022 Game Recap \u2022 Dec 4, 2026 on - Fri, Dec 4, 2026 @ 5:25 PM. Located in Nashville, TN.",
 "why": ""
-},
-{
-"id": "https://www.collegesref.com/compare/herzing-university-madison-vs-lakeland-university",
-"title": "Herzing University-Madison vs Lakeland University Compared - CollegesRef",
-"sub": "",
-"where": "collegesref.com",
-"url": "https://www.collegesref.com/compare/herzing-university-madison-vs-lakeland-university",
-"t": 1797749503,
-"author": "",
-"lists": [],
-"snippet": "Herzing University-Madison vs Lakeland University: acceptance rates (94.3% vs 86.3%), net price ($20293 vs $23722), plus graduation rates and ...",
-"why": ""
-},
-{
-"id": "t3_1yp61xj",
-"title": "Newport path station keys lost",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yp61xj/newport_path_station_keys_lost/",
-"t": 1797749413,
-"author": "",
-"lists": [],
-"snippet": "Please pick up someone left their keys near the turnstile. Feel bad. Upvote 3. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
-"why": ""
-},
-{
-"id": "https://accsports.com/news/wake-forest-texas-rose-bowl-arch-manning-cfp/",
-"title": "Wake Forest will face Arch Manning, Texas in Rose Bowl after Longhorns rout Boise State",
-"sub": "",
-"where": "accsports.com",
-"url": "https://accsports.com/news/wake-forest-texas-rose-bowl-arch-manning-cfp/",
-"t": 1797748973,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh: Wasabi Fenway Bowl prediction and preview. Dec 18. Clemson hires Geep Wade as offensive line coach. Dec 18. More News ...",
-"why": ""
-},
-{
-"id": "https://accsports.com/news/kentucky-beats-unc-105-74-cbs-sports-classic/",
-"title": "Kentucky obliterates UNC 105-74 after halftime tie in CBS Sports Classic",
-"sub": "",
-"where": "accsports.com",
-"url": "https://accsports.com/news/kentucky-beats-unc-105-74-cbs-sports-classic/",
-"t": 1797748973,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh: Wasabi Fenway Bowl prediction and preview. Dec 18. Army vs. Virginia Tech: Freedom Mortgage Military Bowl prediction ...",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/virginia/basketball/games/7037671-westfield-vs-gainesville",
-"title": "Westfield vs Gainesville Boys Basketball - Nov 23, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/virginia/basketball/games/7037671-westfield-vs-gainesville",
-"t": 1797748008,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Westfield vs Gainesville Virginia game on Nov 23, 2026.",
-"why": ""
-},
-{
-"id": "t3_1yp6v0q",
-"title": "Garage door frame",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp6v0q/garage_door_frame/",
-"t": 1797746653,
-"author": "",
-"lists": [],
-"snippet": "Kicking myself for going with inspector recommended by realtor. These are my own photos of the garage door frame. His report had nothing but two ...",
-"why": ""
-},
-{
-"id": "t3_1yp77jv",
-"title": "I did it!! Kauai, HI $820k with $20k seller credit, 6.125%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp77jv/i_did_it_kauai_hi_820k_with_20k_seller_credit_6125/",
-"t": 1797746653,
-"author": "",
-"lists": [],
-"snippet": "Excuse my cheesing in the photo, just such a surreal moment! After coming here for many years, my husband (who is Hawaiian) and I can proudly say ...",
-"why": ""
-},
-{
-"id": "t3_1yp6e25",
-"title": "We did it! Anchorage, AK $279k 6.9%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp6e25/we_did_it_anchorage_ak_279k_69/",
-"t": 1797746653,
-"author": "",
-"lists": [],
-"snippet": "93 votes, 11 comments. It's been awhile since I've been to Anchorage, y'all! Thanks for the invite. Lol! Just kidding! I love those stairs!",
-"why": ""
-},
-{
-"id": "t3_1yp6wn9",
-"title": "PLEASE JUDGE MY PLAN",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yp6wn9/please_judge_my_plan/",
-"t": 1797746651,
-"author": "",
-"lists": [],
-"snippet": "Some areas for Manhattan that I have in mind are Manhattan Valley, Washington Heights, Chinatown, Koreatown, Hells Kitchen, Upper Eastside, Columbus ...",
-"why": ""
-},
-{
-"id": "t3_1yp4zel",
-"title": "Lenox Terrace",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yp4zel/lenox_terrace/",
-"t": 1797746651,
-"author": "",
-"lists": [],
-"snippet": "I am moving to NYC soon and have been searching and searching. Lenox Terrace in Harlem seems to match my needs the best.",
-"why": ""
-},
-{
-"id": "t3_1ymjlms",
-"title": "Affordable moving help in Essex County, NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ymjlms/affordable_moving_help_in_essex_county_nj/",
-"t": 1797458633,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have recommendations for affordable movers or independent moving services in Northern NJ? I'm looking to move some prepacked boxes and ...",
-"why": ""
-},
-{
-"id": "t3_1ylmqbl",
-"title": "1 bdr/1bath for rent in Bushwick (close to Ridgewood border), 5 min walk to L - Whole Apartment",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ylmqbl/1_bdr1bath_for_rent_in_bushwick_close_to/",
-"t": 1797378040,
-"author": "",
-"lists": [],
-"snippet": "Welcome home to a fully renovated, garden level apartment in a classic two-family townhouse in Bushwick. Listed by owner (no fees).",
-"why": ""
-},
-{
-"id": "t3_1yl4qnd",
-"title": "Room Available in Jersey City",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yl4qnd/room_available_in_jersey_city/",
-"t": 1797312588,
-"author": "",
-"lists": [],
-"snippet": "Private / Shared Spot Available in a Renovate Apartment | Jersey City Heights Location: 152 Sherman Ave, Jersey City, NJ 07307 \ud83d\uddd3\ufe0f Available\u2026",
-"why": ""
-},
-{
-"id": "t3_1yl5v0u",
-"title": "NYC \u2192 Jersey City, self-employed family of 3: which Get Covered NJ plans are actually good",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yl5v0u/nyc_jersey_city_selfemployed_family_of_3_which/",
-"t": 1797312588,
-"author": "",
-"lists": [],
-"snippet": "Moving to New Jersey - areas to live for a 5-day commute to Midtown ... Moving to NJ: Which Districts Have Strong Special Education, Avoid ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 120
+"checked_today": 127
 }
