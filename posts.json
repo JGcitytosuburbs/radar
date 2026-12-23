@@ -1,8 +1,22 @@
 {
-"checked": 1798041720,
+"checked": 1798042640,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yrslb4",
+"title": "Harlem 1b1b - $2800/mth (10 W 135th St, video in post)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrslb4/harlem_1b1b_2800mth_10_w_135th_st_video_in_post/",
+"t": 1798042601,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hey folks! I need to leave my apartment for work on the 4th of January so I'm looking for a lease takeover from 1/5/2027 thru to end of my lease ...",
+"why": ""
+},
 {
 "id": "t3_1yrkn38",
 "title": "Renting with a $90K salary and $150K+ in investment income?",
@@ -1909,7 +1923,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 29
+"count": 28
 },
 {
 "key": "commute",
@@ -1941,43 +1955,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymvvcv",
-"t": 1797510963,
-"topics": []
-},
-{
-"id": "t3_1ymt111",
-"t": 1797510963,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/no-7-westfield-boys-ice-hockey-pulls-away-from-no-13-middletown-north.html",
-"t": 1797502039,
-"topics": []
-},
-{
-"id": "https://www.si.com/high-school/stats/new-jersey/ice-hockey/games/7281858-westfield-vs-middletown-north",
-"t": 1797493034,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ymoeu3",
-"t": 1797512337,
-"topics": []
-},
-{
-"id": "t3_1ymy412",
-"t": 1797512337,
-"topics": []
-},
-{
-"id": "t3_1yn0t1w",
-"t": 1797513240,
-"topics": []
-},
 {
 "id": "t3_1yn0giv",
 "t": 1797513240,
@@ -6155,9 +6132,104 @@
 "id": "t3_1yrt9az",
 "t": 1798041666,
 "topics": []
+},
+{
+"id": "t3_1yrw0wb",
+"t": 1798042594,
+"topics": []
+},
+{
+"id": "t3_1yrvqpk",
+"t": 1798042594,
+"topics": []
+},
+{
+"id": "t3_1yrslb4",
+"t": 1798042601,
+"topics": []
+},
+{
+"id": "t3_1yrp388",
+"t": 1798042601,
+"topics": []
+},
+{
+"id": "t3_1yrw686",
+"t": 1798042601,
+"topics": []
+},
+{
+"id": "t3_1yrhqod",
+"t": 1798042601,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/game/champion-warren-vs-maplewood-cortland/jv/12-29-2026/?c=f6dfd605-b8e1-47bc-950c-e42344fc8336",
+"t": 1798013900,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrp388",
+"title": "Need help moving",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrp388/need_help_moving/",
+"t": 1798042601,
+"author": "",
+"lists": [],
+"snippet": "Clicking the organizing profile (Marie McArdle) reveals another profile (Bianca). Pure scam full stop.",
+"why": ""
+},
+{
+"id": "t3_1yrw686",
+"title": "How common are rent payment portal fees in NYC buildings?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrw686/how_common_are_rent_payment_portal_fees_in_nyc/",
+"t": 1798042601,
+"author": "",
+"lists": [],
+"snippet": "I noticed management companies like Yak use AppFolio for rent collection and some AppFolio portals charge around $10 for debit card payments. Are\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrhqod",
+"title": "Bedroom + connected office in rent stabilized Washington Heights apt (190th & St Nicholas)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrhqod/bedroom_connected_office_in_rent_stabilized/",
+"t": 1798042601,
+"author": "",
+"lists": [],
+"snippet": "Hi, looking for a roommate for February 1 in Washington Heights! I've lived in this apt for 9 years now and while it has its quirks, ...",
+"why": ""
+},
+{
+"id": "t3_1yrw0wb",
+"title": "First solo trip (Christmas week, based in Newport JC)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrw0wb/first_solo_trip_christmas_week_based_in_newport/",
+"t": 1798042594,
+"author": "",
+"lists": [],
+"snippet": "Vegetarian food in Jersey City, Hoboken, or easily reachable in NYC (especially spots open over the holidays). Local transit passes vs. Apple Pay: ...",
+"why": ""
+},
+{
+"id": "t3_1yrvqpk",
+"title": "Almost there folks\u2026",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrvqpk/almost_there_folks/",
+"t": 1798042594,
+"author": "",
+"lists": [],
+"snippet": "I saw them wheeling in a bunch of kitchen equipment as i walked by the other day. Interior still looked pretty unfinished but i guess it probably\u2026",
+"why": ""
+},
 {
 "id": "t3_1yrvjvz",
 "title": "We did it! Hamburg, 120 m2, 350K, 4,05%",
@@ -6264,6 +6336,18 @@
 "author": "",
 "lists": [],
 "snippet": "25 votes, 51 comments. I can't freaking believe we get a storm on thanksgiving and now we're getting one on Christmas. Literally ZERO other storms ...",
+"why": ""
+},
+{
+"id": "https://www.bettingnews.com/articles/ncaaf/college-football-bowl-game-player-props-2026-12-23-12-26/",
+"title": "College Football Bowl Game Player Props Best Bets & Analysis - Betting News",
+"sub": "",
+"where": "bettingnews.com",
+"url": "https://www.bettingnews.com/articles/ncaaf/college-football-bowl-game-player-props-2026-12-23-12-26/",
+"t": 1798040203,
+"author": "",
+"lists": [],
+"snippet": "Wasabi Fenway Bowl: James Madison vs Pittsburgh, 2:00 PM EST; Duke's Mayo Bowl: Illinois vs North Carolina, 3:30 PM EST; 68 Ventures Bowl: Marshall ...",
 "why": ""
 },
 {
@@ -6411,6 +6495,18 @@
 "why": ""
 },
 {
+"id": "https://pickdawgz.com/college-football-picks/james-madison-vs-pittsburgh-prediction-12-26-2026-todays-college-football-picks/",
+"title": "James Madison vs Pittsburgh Prediction 12/26/2026 Today's College Football Picks",
+"sub": "",
+"where": "pickdawgz.com",
+"url": "https://pickdawgz.com/college-football-picks/james-madison-vs-pittsburgh-prediction-12-26-2026-todays-college-football-picks/",
+"t": 1798027815,
+"author": "",
+"lists": [],
+"snippet": "In this James Madison vs Pitt prediction for this College Football matchup on Saturday, December 26th, James Madison is coming as -4.5 favorites.",
+"why": ""
+},
+{
 "id": "t3_1yrp7uz",
 "title": "seeking owner of these lost groceries :(",
 "sub": "Hoboken",
@@ -6435,6 +6531,18 @@
 "why": ""
 },
 {
+"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/bcfd21b9-fbd5-42e6-b049-43ea9c57295b/",
+"title": "James Madison vs Pittsburgh: First Half Spread College Football Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/bcfd21b9-fbd5-42e6-b049-43ea9c57295b/",
+"t": 1798019177,
+"author": "",
+"lists": [],
+"snippet": "What will be the margin of victory in the first half of the James Madison vs Pittsburgh college football game originally scheduled for Dec 26, ...",
+"why": ""
+},
+{
 "id": "t3_1yro541",
 "title": "How do you deal with a non-cooperating seller?",
 "sub": "FirstTimeHomeBuyer",
@@ -6456,6 +6564,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. Pittsburgh, 1 p.m. (ESPN). Duke's Mayo Bowl. at Charlotte, N.C.. Illinois vs. North Carolina, 2:30 p.m. (ABC). 68 Ventures Bowl. at ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/oh/basketball/game/champion-warren-vs-maplewood-cortland/jv/12-29-2026/?c=f6dfd605-b8e1-47bc-950c-e42344fc8336",
+"title": "Maplewood vs Champion | Basketball | 12/29/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/oh/basketball/game/champion-warren-vs-maplewood-cortland/jv/12-29-2026/?c=f6dfd605-b8e1-47bc-950c-e42344fc8336",
+"t": 1798013900,
+"author": "",
+"lists": [],
+"snippet": "The Maplewood JV basketball team has an away non-conference game @ Champion (Warren, OH) on Tuesday, December 29 @ 5:30p.",
 "why": ""
 },
 {
@@ -13249,116 +13369,8 @@
 "lists": [],
 "snippet": "Watch - Akron-Westfield vs St. Mary's \u2022 Game Recap \u2022 Dec 18, 2026 on - Fri, Dec 18, 2026 @ 5:15 PM. Located in Akron, IA.",
 "why": ""
-},
-{
-"id": "t3_1yp3j4j",
-"title": "UES Lenox Hill Sublet available 2/1 - 4/1",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yp3j4j/ues_lenox_hill_sublet_available_21_41/",
-"t": 1797745514,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone- Subletting my large 1 bedroom apartment in Lenox Hill (UES) this winter, beginning February 1 with the option to go until 4/1.",
-"why": ""
-},
-{
-"id": "t3_1yoxwui",
-"title": "800$ Private room available Now- Jamaica Queens",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yoxwui/800_private_room_available_now_jamaica_queens/",
-"t": 1797745514,
-"author": "",
-"lists": [],
-"snippet": "Private ground-level basement room in Jamaica, Queens (Big windows and good natural light), unfurnished. $800/month (firm), month-to-month, plus\u2026",
-"why": ""
-},
-{
-"id": "t3_1yp23l3",
-"title": "Buyer versus real estate agents and mortgage lenders",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp23l3/buyer_versus_real_estate_agents_and_mortgage/",
-"t": 1797745512,
-"author": "",
-"lists": [],
-"snippet": "How do I keep as much of my own money as I can when the real estate agent, even if it's a buyer agent, and the mortgage lenders, whether it's a ...",
-"why": ""
-},
-{
-"id": "t3_1yp3j9k",
-"title": "Got the keys! 425k, 6%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp3j9k/got_the_keys_425k_6/",
-"t": 1797745512,
-"author": "",
-"lists": [],
-"snippet": "First home! Home came fully furnished- from The coffee Cups to the couch. Move in ready previous owner only had home for 2 years as a second home\u2026",
-"why": ""
-},
-{
-"id": "t3_1yp4rec",
-"title": "We did it! Illinois 90k 7.1%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp4rec/we_did_it_illinois_90k_71/",
-"t": 1797745512,
-"author": "",
-"lists": [],
-"snippet": "313 votes, 50 comments. Never really intended to buy a house but after a rental company came in and bought up a swath of housing and then jacked ...",
-"why": ""
-},
-{
-"id": "t3_1yp3ztr",
-"title": "I did something! Brighton, Melbourne, A$800k 6.37%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp3ztr/i_did_something_brighton_melbourne_a800k_637/",
-"t": 1797745512,
-"author": "",
-"lists": [],
-"snippet": "107 votes, 15 comments. 27M bought my first place and was definitely not on my 2026 resolution. Feels unreal!",
-"why": ""
-},
-{
-"id": "t3_1your93",
-"title": "ShopRite question",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1your93/shoprite_question/",
-"t": 1797745508,
-"author": "",
-"lists": [],
-"snippet": "Anyone have info on when the old ShopRite is getting torn down and construction is starting? Tried searching old posts but I'm bad at this\u2026",
-"why": ""
-},
-{
-"id": "t3_1yp6a4x",
-"title": "I built an app for swapping and sharing things with neighbors",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yp6a4x/i_built_an_app_for_swapping_and_sharing_things/",
-"t": 1797745508,
-"author": "",
-"lists": [],
-"snippet": "I've been working on an app called SwapHood, which recently launched on the App Store. The idea is to have a place where neighbors can swap items ...",
-"why": ""
-},
-{
-"id": "t3_1yp42vy",
-"title": "Looking for friends in JC",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yp42vy/looking_for_friends_in_jc/",
-"t": 1797745508,
-"author": "",
-"lists": [],
-"snippet": "Hey! I'm 33F, divorced, Indian, vegetarian and single in JC. Not to be a sad story, but my friends of similar age have notlw found partners and ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 120
+"checked_today": 117
 }
