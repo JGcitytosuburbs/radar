@@ -1,5 +1,5 @@
 {
-"checked": 1798030885,
+"checked": 1798031783,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -6528,6 +6528,18 @@
 "why": ""
 },
 {
+"id": "https://www.city-data.com/restaurants/IL/la-bamba-chicago-inc.html",
+"title": "La Bamba Chicago , Inc, 122 W MADISON ST, Chicago, IL 60602 - City-Data.com",
+"sub": "",
+"where": "city-data.com",
+"url": "https://www.city-data.com/restaurants/IL/la-bamba-chicago-inc.html",
+"t": 1797992046,
+"author": "",
+"lists": [],
+"snippet": "La Bamba Chicago , Inc, 122 W MADISON ST, Chicago, IL 60602 - Restaurant inspection findings and violations.",
+"why": ""
+},
+{
 "id": "t3_1yrfzsp",
 "title": "Got the keys! Minnesota 712k 6.625% VA",
 "sub": "FirstTimeHomeBuyer",
@@ -7368,6 +7380,18 @@
 "why": ""
 },
 {
+"id": "https://www.city-data.com/restaurants/TX/Acosta-Food-Mart.html",
+"title": "Acosta Food Mart, 13003 Aldine Westfield Rd, Houston, TX 77039 - City-Data.com",
+"sub": "",
+"where": "city-data.com",
+"url": "https://www.city-data.com/restaurants/TX/Acosta-Food-Mart.html",
+"t": 1797971277,
+"author": "",
+"lists": [],
+"snippet": "Acosta Food Mart, 13003 Aldine Westfield Rd, Houston, TX 77039 - Restaurant inspection findings and violations.",
+"why": ""
+},
+{
 "id": "t3_1yr5gwo",
 "title": "Jan-Mar Furnished Prime Williamsburg $1,275",
 "sub": "NYCapartments",
@@ -7497,6 +7521,18 @@
 "author": "",
 "lists": [],
 "snippet": "Community comparison \u00b7 The Durbin Group at Coldwell Banker Kaiser Real Estate. Westfield vs. Noblesville: which fits you?",
+"why": ""
+},
+{
+"id": "https://www.city-data.com/airports/Ssm-Health-St-Marys-Hospital-Madison-Heliport-Madison-Wisconsin.html",
+"title": "Ssm Health, St. Marys Hospital - Madison Heliport (WS52) - City-Data.com",
+"sub": "",
+"where": "city-data.com",
+"url": "https://www.city-data.com/airports/Ssm-Health-St-Marys-Hospital-Madison-Heliport-Madison-Wisconsin.html",
+"t": 1797965926,
+"author": "",
+"lists": [],
+"snippet": "operation at the Dane County Regional Airport in Madison, Wisconsin. He entered the country in March 2019 with legal permission to stay until ...",
 "why": ""
 },
 {
@@ -13342,44 +13378,8 @@
 "lists": [],
 "snippet": "i'm very friendly with all of the Doorman in my building and talk to them quite often. They've been very helpful to me and I've tipped quite well\u2026",
 "why": ""
-},
-{
-"id": "t3_1yp2hkc",
-"title": "Lessons learned from dealing with bad real estate agent",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp2hkc/lessons_learned_from_dealing_with_bad_real_estate/",
-"t": 1797731384,
-"author": "",
-"lists": [],
-"snippet": "After a difficult experience with our real estate agent, my husband and I have been reflecting on the warning signs we could have spotted earlier\u2026",
-"why": ""
-},
-{
-"id": "t3_1yotb2q",
-"title": "Ready to go!!!!! Ahh! :)",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yotb2q/ready_to_go_ahh/",
-"t": 1797731384,
-"author": "",
-"lists": [],
-"snippet": "I haven't minded too much living with in laws while searching, but in law bro has unpredictable anger issues And for months I would be scared hearing ...",
-"why": ""
-},
-{
-"id": "t3_1yp1rrm",
-"title": "Dallas vs. Atlanta: Which city actually has more extreme weather?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp1rrm/dallas_vs_atlanta_which_city_actually_has_more/",
-"t": 1797731384,
-"author": "",
-"lists": [],
-"snippet": "I compared historical weather records and climate normals for Dallas and Atlanta. Rather than just comparing average temperatures, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 120
 }
