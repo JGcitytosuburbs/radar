@@ -1,5 +1,5 @@
 {
-"checked": 1797988467,
+"checked": 1797988833,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1941,11 +1941,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymph1b",
-"t": 1797475211,
-"topics": []
-},
 {
 "id": "t3_1ympqwz",
 "t": 1797475211,
@@ -6160,9 +6155,26 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1yrfhcq",
+"t": 1797988787,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrfhcq",
+"title": "luxury building across street from public housing Yay or Nay?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yrfhcq/luxury_building_across_street_from_public_housing/",
+"t": 1797988787,
+"author": "",
+"lists": [],
+"snippet": "HI! looking at a super nice building with great amenities in upper westside-ish. I work from home and have a teenager and a dog.",
+"why": ""
+},
 {
 "id": "t3_1yrdy8k",
 "title": "We did it! Calgary 345k 4.03%",
@@ -13350,20 +13362,8 @@
 "lists": [],
 "snippet": "Live coverage of the James Madison Dukes vs. Southern Miss Golden Eagles NCAAM game on ESPN, including live score, highlights and updated stats.",
 "why": ""
-},
-{
-"id": "t3_1yoxcvm",
-"title": "It's scary how many people here think buying a house is a good financial decision (in the US)",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yoxcvm/its_scary_how_many_people_here_think_buying_a/",
-"t": 1797714048,
-"author": "",
-"lists": [],
-"snippet": "Currently in the US, houses are at one of their most unaffordable times in history. Even when it wasn't, historically renting and putting your ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 134
+"checked_today": 135
 }
