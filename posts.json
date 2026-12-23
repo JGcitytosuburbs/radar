@@ -1,5 +1,5 @@
 {
-"checked": 1797984858,
+"checked": 1797985774,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1831,34 +1831,6 @@
 ],
 "snippet": "Move to Harrison.",
 "why": ""
-},
-{
-"id": "t3_1ygabiu",
-"title": "ISO apartment January move in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ygabiu/iso_apartment_january_move_in/",
-"t": 1796775757,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi I'm Young 24m I just completed my masters program at John Jay and I'm looking for a long term apartment or studio in Manhattan, Queens, or\u2026",
-"why": ""
-},
-{
-"id": "t3_1ygb4bx",
-"title": "Moving to NYC in January? Alcove studio with private balcony + in-unit W/D, Manhattan ...",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygb4bx/moving_to_nyc_in_january_alcove_studio_with/",
-"t": 1796775752,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi everyone! If you're moving to New York this winter, this might save you a stressful apartment hunt. My partner is moving out and looking for\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1969,16 +1941,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymocel",
-"t": 1797468568,
-"topics": []
-},
-{
-"id": "t3_1ymnsrl",
-"t": 1797468580,
-"topics": []
-},
 {
 "id": "t3_1ymirw2",
 "t": 1797468580,
@@ -6186,9 +6148,43 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yrb7k7",
+"t": 1797985735,
+"topics": []
+},
+{
+"id": "t3_1yre25h",
+"t": 1797985735,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrb7k7",
+"title": "STILL AVAILABLE - $2,966 1 Bedroom Next to the park",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yrb7k7/still_available_2966_1_bedroom_next_to_the_park/",
+"t": 1797985735,
+"author": "",
+"lists": [],
+"snippet": "Beautiful, modern, and clean apartment 1 block away from botanical gardens! We are looking for someone to take over our lease as we move to relocate ...",
+"why": ""
+},
+{
+"id": "t3_1yre25h",
+"title": "need help between corporate housing options: 95 wall, 555ten, 777 6th avenur apartments",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yre25h/need_help_between_corporate_housing_options_95/",
+"t": 1797985735,
+"author": "",
+"lists": [],
+"snippet": "hi all! i'm moving to NYC in january and i've been weighing my corporate housing options. my office is in the chelsea area. would love any insight ...",
+"why": ""
+},
 {
 "id": "t3_1yrdu7p",
 "title": "NJJ Tuesday Edition -- \"Jersey City Wirez\" Under Consideration in Alleged NFL Expansion Talks",
@@ -13364,32 +13360,8 @@
 "lists": [],
 "snippet": "If you're flying out of New Jersey on Christmas Eve and you can change your flight, I'd move it to Tuesday or early Wednesday.",
 "why": ""
-},
-{
-"id": "t3_1yovgbg",
-"title": "What are the things that make someone a \"true\" New Jerseyan?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yovgbg/what_are_the_things_that_make_someone_a_true_new/",
-"t": 1797711331,
-"author": "",
-"lists": [],
-"snippet": "(Although both my folks are NJ born and raised and neither of them gives a flying toss what it's called.) The ability to talk at great length about ...",
-"why": ""
-},
-{
-"id": "t3_1yov8st",
-"title": "Edison Valley Playhouse in Edison",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yov8st/edison_valley_playhouse_in_edison/",
-"t": 1797711331,
-"author": "",
-"lists": [],
-"snippet": "The Edison Valley Playhouse was first established in 1895, and is a red building with historic architecture. It has served as a venue for live\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 139
 }
