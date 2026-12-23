@@ -1,5 +1,5 @@
 {
-"checked": 1798047170,
+"checked": 1798049166,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1737,20 +1737,6 @@
 ],
 "snippet": "Hey - I'm moving to Jersey city. Will be working in Newport. I am currently looking for 1 bed or studio with alcove. Budget is under 3k. I've\u2026",
 "why": ""
-},
-{
-"id": "t3_1ygpvq3",
-"title": "3 bed Apartment buildings with elevator?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ygpvq3/3_bed_apartment_buildings_with_elevator/",
-"t": 1796837856,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi everyone! During our search, we found Parker Towers in Forest Hills area which seem to be in a good location for transport and family vibes.",
-"why": ""
 }
 ],
 "moves": [
@@ -1849,7 +1835,7 @@
 },
 {
 "key": "taxes",
-"count": 4
+"count": 3
 },
 {
 "key": "selling",
@@ -1861,23 +1847,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yn1sno",
-"t": 1797524977,
-"topics": []
-},
-{
-"id": "t3_1ymoegp",
-"t": 1797524981,
-"topics": []
-},
-{
-"id": "t3_1yn5ypg",
-"t": 1797526777,
-"topics": [
-"taxes"
-]
-},
 {
 "id": "t3_1yn6cfa",
 "t": 1797526777,
@@ -6077,9 +6046,72 @@
 "id": "t3_1yrxhwf",
 "t": 1798046223,
 "topics": []
+},
+{
+"id": "t3_1yrx7ja",
+"t": 1798049113,
+"topics": []
+},
+{
+"id": "t3_1yrxunp",
+"t": 1798049113,
+"topics": []
+},
+{
+"id": "https://m.youtube.com/watch?v=51IJPcBjews",
+"t": 1797989899,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrxwuk",
+"title": "We did it! 560k \u20ac 4,0% Near Berlin Germany",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrxwuk/we_did_it_560k_40_near_berlin_germany/",
+"t": 1798049122,
+"author": "",
+"lists": [],
+"snippet": "922 qm Property, 146 qm House, extra Utility space 94 qm.",
+"why": ""
+},
+{
+"id": "t3_1yrxgc9",
+"title": "Need Advice - Contract Fell Through",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrxgc9/need_advice_contract_fell_through/",
+"t": 1798049122,
+"author": "",
+"lists": [],
+"snippet": "My partner and I have been house searching since August. We found a house that was built in '97 and looked it cosmetically. Most houses in the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrx7ja",
+"title": "Restraining order against spouse",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrx7ja/restraining_order_against_spouse/",
+"t": 1798049113,
+"author": "",
+"lists": [],
+"snippet": "Hello. I currently reside outside the States, and I have an indefinite temporary restraining order in effect against my husband based in ...",
+"why": ""
+},
+{
+"id": "t3_1yrxunp",
+"title": "I went to CT one time and they looked at me like I was an alien asking for a taylorham egg ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrxunp/i_went_to_ct_one_time_and_they_looked_at_me_like/",
+"t": 1798049113,
+"author": "",
+"lists": [],
+"snippet": "It has always astounded me that once you cross state lines, Taylor ham/Pork roll just... Evaporates. So hard to find.",
+"why": ""
+},
 {
 "id": "t3_1yrmbgr",
 "title": "Appraisers & Real Estate Pros: Does a repaired \"car drove through the garage at 90 mph\" hit ...",
@@ -6801,6 +6833,18 @@
 "why": ""
 },
 {
+"id": "https://x.com/LS_LancerATH/status/2135437893644489209",
+"title": "La Salle Athletics on X: \"Gameday! FR: 3p | JV: 4:30p | Var: 6p Bill Cady Court Summit ...",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/LS_LancerATH/status/2135437893644489209",
+"t": 1798010513,
+"author": "",
+"lists": [],
+"snippet": "Gameday! FR: 3p | JV: 4:30p | Var: 6p Bill Cady Court Summit vs La Salle Stream: https://t.co/HxWWtcqSA0 @LS_LancerMBB @LaSalleAlumni ...",
+"why": ""
+},
+{
 "id": "t3_1yrkhuj",
 "title": "Is this Flu?",
 "sub": "jerseycity",
@@ -7221,6 +7265,18 @@
 "why": ""
 },
 {
+"id": "https://m.youtube.com/watch?v=51IJPcBjews",
+"title": "BOYS BASKETBALL | Ridgewood vs Bridgeport - HIGHLIGHT - YouTube",
+"sub": "",
+"where": "m.youtube.com",
+"url": "https://m.youtube.com/watch?v=51IJPcBjews",
+"t": 1797989899,
+"author": "",
+"lists": [],
+"snippet": "Ridgewood vs Bridgeport | Game Highlight [12/18/26] The Ridgewood Generals battled until the final buzzer against Bridgeport, coming up just ...",
+"why": ""
+},
+{
 "id": "t3_1yrexpz",
 "title": "Siding contractor",
 "sub": "newjersey",
@@ -7458,6 +7514,18 @@
 "author": "",
 "lists": [],
 "snippet": "hi all! i'm moving to NYC in january and i've been weighing my corporate housing options. my office is in the chelsea area. would love any insight ...",
+"why": ""
+},
+{
+"id": "https://www.athletic.net/CrossCountry/meet/285916/info",
+"title": "Longmeadow vs Westfield vs SICS (Boys only) 2026 - Meet Info - Cross Country Meet - Athletic.net",
+"sub": "",
+"where": "athletic.net",
+"url": "https://www.athletic.net/CrossCountry/meet/285916/info",
+"t": 1797985535,
+"author": "",
+"lists": [],
+"snippet": "Longmeadow vs Westfield vs SICS (Boys only) 2026 cross country meet on September 15, 2026 at Park Square, Westfield, MA. Results, team scores ...",
 "why": ""
 },
 {
@@ -13195,92 +13263,8 @@
 "lists": [],
 "snippet": "On 12/19, the Madison varsity basketball team won their away tournament game against New Living Word (Ruston, LA) by a score of 53-46.",
 "why": ""
-},
-{
-"id": "t3_1yp8wm4",
-"title": "Is installing new cabinet panels over water-damaged panels an acceptable repair in a new build?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yp8wm4/is_installing_new_cabinet_panels_over/",
-"t": 1797762878,
-"author": "",
-"lists": [],
-"snippet": "I recently purchased a brand-new home that had water damage and bubbling on the interior cabinet panels underneath the kitchen and bathroom sinks\u2026",
-"why": ""
-},
-{
-"id": "t3_1ypaxcm",
-"title": "21 but can only afford 55+",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypaxcm/21_but_can_only_afford_55/",
-"t": 1797762878,
-"author": "",
-"lists": [],
-"snippet": "We've been given a 60 day notice on our current rental and absolutely scrambling to find a new home. We can't afford any rentals at the moment ...",
-"why": ""
-},
-{
-"id": "t3_1ypalhv",
-"title": "Concerns about what to do",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypalhv/concerns_about_what_to_do/",
-"t": 1797762878,
-"author": "",
-"lists": [],
-"snippet": "We put in an offer on a home that was listed at 425k. It was listed for ~40 days, we offered 390k and accepted. Now we're feeling unsure about ...",
-"why": ""
-},
-{
-"id": "t3_1yp7nd3",
-"title": "I 28(M) Need a roommate, Union City or Hoboken area $1000 -$1500 budget",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yp7nd3/i_28m_need_a_roommate_union_city_or_hoboken_area/",
-"t": 1797761644,
-"author": "",
-"lists": [],
-"snippet": "So, it looks like you're moving to Jersey City...Check out our New resident FAQ with LOTS of resources about life in JC If you're posting to look or ...",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/ca3a0781-559f-456e-9331-80c54f25058f",
-"title": "Watch Bucknell vs Delaware - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/ca3a0781-559f-456e-9331-80c54f25058f",
-"t": 1797761532,
-"author": "",
-"lists": [],
-"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs Bucknell. On Demand. Aired Sat Dec ...",
-"why": ""
-},
-{
-"id": "t3_1yp9o0e",
-"title": "I am sick and tired of the delivery robots",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yp9o0e/i_am_sick_and_tired_of_the_delivery_robots/",
-"t": 1797761068,
-"author": "",
-"lists": [],
-"snippet": "They are not cute. They are not innocent. These things are a safety hazard that serve zero use other than to make a few corporations richer. They\u2026",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-ridgewood-nj/gama15e20a65c",
-"title": "Ridgewood vs Morristown - Girls Junior Varsity Lacrosse 04/23/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/ridgewood-high-school-ridgewood-nj/gama15e20a65c",
-"t": 1797758228,
-"author": "",
-"lists": [],
-"snippet": "Keep watching ; Westfield vs. Ridgewood. Jun 9, 2026 \u00b7 1:30 PM PDT ; Ridgewood vs. Morristown. Jun 9, 2026 \u00b7 12:00 PM PDT ; Montclair vs. Ridgewood. Jun 4, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 130
+"checked_today": 131
 }
