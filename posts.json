@@ -1,5 +1,5 @@
 {
-"checked": 1798017347,
+"checked": 1798018247,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1940,11 +1940,11 @@
 "count": 30
 },
 {
-"key": "afford",
-"count": 28
+"key": "commute",
+"count": 27
 },
 {
-"key": "commute",
+"key": "afford",
 "count": 27
 },
 {
@@ -1969,13 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymhbl3",
-"t": 1797489402,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1ymox49",
 "t": 1797489402,
@@ -6192,6 +6185,11 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/chatham-girls-basketball-upends-no-17-arts-in-defensive-battle.html",
+"t": 1798010629,
+"topics": []
 }
 ],
 "held": [
@@ -6208,6 +6206,18 @@
 "why": ""
 },
 {
+"id": "https://www.arkansasonline.com/news/2026/dec/23/college-football-bowl-schedule/",
+"title": "College football bowl schedule | The Arkansas Democrat-Gazette",
+"sub": "",
+"where": "arkansasonline.com",
+"url": "https://www.arkansasonline.com/news/2026/dec/23/college-football-bowl-schedule/",
+"t": 1798014102,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh, 1 p.m. (ESPN). Duke's Mayo Bowl. at Charlotte, N.C.. Illinois vs. North Carolina, 2:30 p.m. (ABC). 68 Ventures Bowl. at ...",
+"why": ""
+},
+{
 "id": "t3_1yrlpfi",
 "title": "How is college life in wayne for foreign students?",
 "sub": "newjersey",
@@ -6217,6 +6227,18 @@
 "author": "",
 "lists": [],
 "snippet": "i will be moving to wayne new jersey in jan for college and couldn't exactly understand what to pack as some say its too cold and others say its ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/chatham-girls-basketball-upends-no-17-arts-in-defensive-battle.html",
+"title": "Chatham girls basketball upends No. 17 Arts in defensive battle - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/chatham-girls-basketball-upends-no-17-arts-in-defensive-battle.html",
+"t": 1798010629,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 23, 2026, 12:23 a.m.. Girls Basketball: NJSIAA Group 3 Semifinals - Chatham vs. Old Tappan, March 11 Ashley Nowicki (11) of Chatham ...",
 "why": ""
 },
 {
@@ -6721,6 +6743,18 @@
 "author": "",
 "lists": [],
 "snippet": "Get reliable James Madison vs Notre Dame of Maryland predictions 29 Dec 2026, expert tips, and in-depth analysis. Improve your betting success ...",
+"why": ""
+},
+{
+"id": "https://www.rotowire.com/cbasketball/box-score/james-madison-vs-coppin-state-2026-12-22-3008772",
+"title": "Coppin State 57, James Madison 70[64] - Fantasy Box Score Page | RotoWire",
+"sub": "",
+"where": "rotowire.com",
+"url": "https://www.rotowire.com/cbasketball/box-score/james-madison-vs-coppin-state-2026-12-22-3008772",
+"t": 1797987988,
+"author": "",
+"lists": [],
+"snippet": "Coppin State 57, James Madison 70[64]. December 22, 2026, 03:00 PM PST, Atlantic Union Bank Center ...",
 "why": ""
 },
 {
@@ -13358,44 +13392,8 @@
 "lists": [],
 "snippet": "Hello, this might be the most dramatic thing ive done ever, but there was this dark skinned girl i cross glances with a couple times at the west ...",
 "why": ""
-},
-{
-"id": "t3_1yp1lhn",
-"title": "What municipality's population were you surprised by learning about?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yp1lhn/what_municipalitys_population_were_you_surprised/",
-"t": 1797731376,
-"author": "",
-"lists": [],
-"snippet": "For me about like 10-ish years ago, it was learning that Hamilton Township in Mercer County was the 9th largest municipality in the state with 88 ...",
-"why": ""
-},
-{
-"id": "t3_1yp2m0b",
-"title": "Looking for Gateway Tunnel progress photos",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yp2m0b/looking_for_gateway_tunnel_progress_photos/",
-"t": 1797731376,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have better photos of the progress of the tunnel from a passing train? I try to get pictures but they never come out good.",
-"why": ""
-},
-{
-"id": "t3_1yp1yjg",
-"title": "Nj last minute proposal locations",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yp1yjg/nj_last_minute_proposal_locations/",
-"t": 1797731376,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone, I am being very last minute but I need some last minute proposal ideas in NJ/NY. She told me thay she did not want any restaurant or\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 136
 }
