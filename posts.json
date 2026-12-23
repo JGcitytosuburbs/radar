@@ -1,5 +1,5 @@
 {
-"checked": 1798007419,
+"checked": 1798008321,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1955,16 +1955,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymu9w0",
-"t": 1797489402,
-"topics": []
-},
-{
-"id": "t3_1ymsog5",
-"t": 1797489402,
-"topics": []
-},
 {
 "id": "t3_1ymokxr",
 "t": 1797489402,
@@ -6176,9 +6166,43 @@
 "id": "t3_1yrdp85",
 "t": 1798007380,
 "topics": []
+},
+{
+"id": "t3_1yrkhuj",
+"t": 1798008276,
+"topics": []
+},
+{
+"id": "t3_1yrjp4x",
+"t": 1798008276,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrkhuj",
+"title": "Is this Flu?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrkhuj/is_this_flu/",
+"t": 1798008276,
+"author": "",
+"lists": [],
+"snippet": "Got this irritating dry cough for like a week now. Entire chest hurts from coughing. Developed chills, fever and a blocked nose after a week of\u2026",
+"why": ""
+},
+{
+"id": "t3_1yrjp4x",
+"title": "Someone's Lost Cat !!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yrjp4x/someones_lost_cat/",
+"t": 1798008276,
+"author": "",
+"lists": [],
+"snippet": "I feel like I saw another post online from when this cat went missing, but for the life of me can't remember where I saw it! Hope this helps!",
+"why": ""
+},
 {
 "id": "t3_1yrjleu",
 "title": "30 [m4a] Roslyn apartment available with rent covered!",
@@ -13354,32 +13378,8 @@
 "lists": [],
 "snippet": "James Madison vs Coppin State ; 4. Norfolk State, 16 ; 5. South Carolina St, 13 ; 6. Coppin State, 14 ; 7. N. Carolina Central, 13 ...",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/al/basketball/game/bob-jones-madison-vs-columbia-huntsville/12-28-2026/?c=2a9fda3b-7acb-4ff4-840f-af1f0f3059fc",
-"title": "Bob Jones vs Columbia | Basketball | 12/28/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/al/basketball/game/bob-jones-madison-vs-columbia-huntsville/12-28-2026/?c=2a9fda3b-7acb-4ff4-840f-af1f0f3059fc",
-"t": 1797727198,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Bob Jones (Madison, AL) vs Columbia (Huntsville, AL) Tournament Basketball Game on Mon, ...",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/events/16230785-2026-al-dvorak-invitational/videos?playing=16672705&limit=60",
-"title": "120 lbs Champ. Round 2 - Allen Woo, Lombard (MONTINI) vs Ben Fobert, MOLINE",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/events/16230785-2026-al-dvorak-invitational/videos?playing=16672705&limit=60",
-"t": 1797726520,
-"author": "",
-"lists": [],
-"snippet": "Round 2 - Connor Maddox, Westfield vs Allen Woo, Montini. 8:56. 120 lbs Champ. Round 2 - Connor Maddox, Westfield vs Allen Woo, Montini Catholic.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 144
 }
