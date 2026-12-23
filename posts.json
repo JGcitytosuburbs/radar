@@ -1,5 +1,5 @@
 {
-"checked": 1797985774,
+"checked": 1797986666,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1917,7 +1917,7 @@
 },
 {
 "key": "commute",
-"count": 26
+"count": 27
 },
 {
 "key": "family",
@@ -1941,21 +1941,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymirw2",
-"t": 1797468580,
-"topics": []
-},
-{
-"id": "t3_1ymo31v",
-"t": 1797468580,
-"topics": []
-},
-{
-"id": "t3_1ymnlhe",
-"t": 1797468580,
-"topics": []
-},
 {
 "id": "t3_1ymph1b",
 "t": 1797475211,
@@ -6158,9 +6143,62 @@
 "id": "t3_1yre25h",
 "t": 1797985735,
 "topics": []
+},
+{
+"id": "t3_1yreq1i",
+"t": 1797986616,
+"topics": []
+},
+{
+"id": "t3_1yrewos",
+"t": 1797986616,
+"topics": []
+},
+{
+"id": "t3_1yre62r",
+"t": 1797986616,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yreq1i",
+"title": "Update on the shooting on 3rd and Jackson st. - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yreq1i/update_on_the_shooting_on_3rd_and_jackson_st/",
+"t": 1797986616,
+"author": "",
+"lists": [],
+"snippet": "12 votes, 15 comments. According to the Hoboken Police Department, the shooter has been apprehended. However, what I find incredibly disturbing ...",
+"why": ""
+},
+{
+"id": "t3_1yrewos",
+"title": "Things to do for homeless person on Christmas day in Hoboken?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yrewos/things_to_do_for_homeless_person_on_christmas_day/",
+"t": 1797986616,
+"author": "",
+"lists": [],
+"snippet": "My shelter is probably going to kick me out for the day on Xmas, what are some low-cost or fun things to do that day? I got 40 bucks on me I'm\u2026",
+"why": ""
+},
+{
+"id": "t3_1yre62r",
+"title": "Lost keys between 2-8th on adam's. has a spiderman key on the chain if found",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yre62r/lost_keys_between_28th_on_adams_has_a_spiderman/",
+"t": 1797986616,
+"author": "",
+"lists": [],
+"snippet": "Checked the gym I thought I thought I left them in & walked my commute back home. they may have fell out of pocket while citi biking home home\u2026",
+"why": ""
+},
 {
 "id": "t3_1yrb7k7",
 "title": "STILL AVAILABLE - $2,966 1 Bedroom Next to the park",
@@ -13324,44 +13362,8 @@
 "lists": [],
 "snippet": "... Basketball. Live. James Madison vs. Southern Miss. ESPN+ \u2022 NCAA Men's Basketball. Live. Jackson State vs. UAB. ESPN+ \u2022 NCAA Women's Basketball. Live ...",
 "why": ""
-},
-{
-"id": "https://www.versussportssimulator.com/WCBB/simulations/James%20Madison-vs-Texas",
-"title": "Women's College Basketball Game Prediction: James Madison vs Texas - Versus Sports Simulator",
-"sub": "",
-"where": "versussportssimulator.com",
-"url": "https://www.versussportssimulator.com/WCBB/simulations/James%20Madison-vs-Texas",
-"t": 1797712863,
-"author": "",
-"lists": [],
-"snippet": "Dukes vs Longhorns prediction from our Women's College Basketball simulation model. View projected spread, win probability, and total, ...",
-"why": ""
-},
-{
-"id": "t3_1yov3li",
-"title": "Who are South Jersey's most recognizable internet personalities?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yov3li/who_are_south_jerseys_most_recognizable_internet/",
-"t": 1797711331,
-"author": "",
-"lists": [],
-"snippet": "We have a lot of really interesting content creators here in South Jersey. Some are the OGs who have been doing this for over a decade, ...",
-"why": ""
-},
-{
-"id": "t3_1yovnkc",
-"title": "r/newjersey on Reddit: NJ Christmas Eve Storm: Early weather forecast, travel impacts from ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yovnkc/nj_christmas_eve_storm_early_weather_forecast/",
-"t": 1797711331,
-"author": "",
-"lists": [],
-"snippet": "If you're flying out of New Jersey on Christmas Eve and you can change your flight, I'd move it to Tuesday or early Wednesday.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 139
+"checked_today": 138
 }
