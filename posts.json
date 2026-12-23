@@ -1,5 +1,5 @@
 {
-"checked": 1797997510,
+"checked": 1797998399,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1955,11 +1955,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ymtk80",
-"t": 1797489395,
-"topics": []
-},
 {
 "id": "t3_1ymi9f7",
 "t": 1797489395,
@@ -6176,9 +6171,26 @@
 "id": "t3_1yrhv6u",
 "t": 1797995648,
 "topics": []
+},
+{
+"id": "t3_1yrh3sm",
+"t": 1797998347,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yrh3sm",
+"title": "I HATE RT 22",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yrh3sm/i_hate_rt_22/",
+"t": 1797998347,
+"author": "",
+"lists": [],
+"snippet": "Everytime I come to union and drive on rt 22 i almost get into an accident. THREEE different times just now did someone crash into me wtf is ...",
+"why": ""
+},
 {
 "id": "t3_1yrhl1h",
 "title": "Single homeowners, what made you decide to buy property on your own?",
@@ -6576,6 +6588,18 @@
 "why": ""
 },
 {
+"id": "https://www.leader-call.com/sports/football-on-tv-dec-23-29/article_f73e96a8-32ae-4b71-8fd4-1d4cf63556f3.html",
+"title": "Football on TV Dec. 23-29 | Sports - Laurel Leader-Call",
+"sub": "",
+"where": "leader-call.com",
+"url": "https://www.leader-call.com/sports/football-on-tv-dec-23-29/article_f73e96a8-32ae-4b71-8fd4-1d4cf63556f3.html",
+"t": 1797986147,
+"author": "",
+"lists": [],
+"snippet": "1 p.m. ESPN \u2014 Fenway Bowl, James Madison vs. Pittsburgh. 2:30 p.m. ABC \u2014 Duke's Mayo Bowl, Illinois vs. North Carolina. 4:30 p.m. ESPN \u2014 66 Ventures ...",
+"why": ""
+},
+{
 "id": "t3_1yrb7k7",
 "title": "STILL AVAILABLE - $2,966 1 Bedroom Next to the park",
 "sub": "NYCapartments",
@@ -6837,6 +6861,18 @@
 "author": "",
 "lists": [],
 "snippet": "Summit Boys Varsity Basketball @ Oratory Prep Summit vs Oratory Prep New Jersey High School Boys Basketball Hilltoppers vs Rams The Summit varsity ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/madison-san-diego-vs-mira-mesa-san-diego/12-22-2026/?c=4bd942fe-1b69-4d94-a3ac-4fd723c2ce26",
+"title": "Madison vs Mira Mesa | Basketball | 12/22/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/madison-san-diego-vs-mira-mesa-san-diego/12-22-2026/?c=4bd942fe-1b69-4d94-a3ac-4fd723c2ce26",
+"t": 1797979370,
+"author": "",
+"lists": [],
+"snippet": "On 12/22, the Madison varsity basketball team lost their away tournament game against Mira Mesa (San Diego, CA) by a score of 66-58.",
 "why": ""
 },
 {
@@ -13342,44 +13378,8 @@
 "lists": [],
 "snippet": "James Madison vs. Southern Miss ... GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call ...",
 "why": ""
-},
-{
-"id": "t3_1yovqbq",
-"title": "Tiered commission?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yovqbq/tiered_commission/",
-"t": 1797719462,
-"author": "",
-"lists": [],
-"snippet": "Looking at potentially selling my home in the spring/summer. This would be so to job relocation. I obviously don't know how much the house will ...",
-"why": ""
-},
-{
-"id": "t3_1yotlji",
-"title": "How unappealing is it to have rooms with bold colors?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yotlji/how_unappealing_is_it_to_have_rooms_with_bold/",
-"t": 1797719462,
-"author": "",
-"lists": [],
-"snippet": "21 votes, 142 comments. My listing agent kindly advised that we mute the colors around our house before listing. I've looked at other houses on\u2026",
-"why": ""
-},
-{
-"id": "t3_1yoz7l1",
-"title": "Luxury apartment building recommendations in Manhattan \u2013 $4\u20135k budget",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yoz7l1/luxury_apartment_building_recommendations_in/",
-"t": 1797719460,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm a 26F looking to move to Manhattan in January and will be living alone. I'm starting a new job around a 10 minute walk Penn ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 136
+"checked_today": 137
 }
