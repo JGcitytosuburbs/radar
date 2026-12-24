@@ -1,8 +1,36 @@
 {
-"checked": 1798119072,
+"checked": 1798122943,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ys78d3",
+"title": "[ISO] 2-3BR Rent-Stabilized in Queens/ Brooklyn (Jackson Heights, Rego Park, Woodside ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ys78d3/iso_23br_rentstabilized_in_queens_brooklyn/",
+"t": 1798122901,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi everyone! I'm looking for a 2 or 3-bedroom l\u00e9ase takeover rent-stabilized apartment in Jackson Heights, Rego Park, Woodside, Cypress Hills, or\u2026",
+"why": ""
+},
+{
+"id": "t3_1ys9lof",
+"title": "31M Looking for a Room in Brooklyn Area | <$1500/Mo",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ys9lof/31m_looking_for_a_room_in_brooklyn_area_1500mo/",
+"t": 1798122901,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Moving to the city to get out of seasonal work and looking for a room to rent, lease takeover, or sublet starting mid January.",
+"why": ""
+},
 {
 "id": "t3_1ys5qyh",
 "title": "What will apartment hunting in June look like?",
@@ -1814,7 +1842,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 31
+"count": 30
 },
 {
 "key": "afford",
@@ -1846,38 +1874,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ynheb6",
-"t": 1797560362,
-"topics": []
-},
-{
-"id": "t3_1ynhe00",
-"t": 1797560362,
-"topics": []
-},
-{
-"id": "t3_1ynbhmn",
-"t": 1797560362,
-"topics": []
-},
-{
-"id": "t3_1ynhsgm",
-"t": 1797560362,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/nj-boys-basketball-results-and-recaps-for-thursday-dec-17.html",
-"t": 1797554934,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ynjydj",
-"t": 1797563052,
-"topics": []
-},
 {
 "id": "t3_1ynla9q",
 "t": 1797565555,
@@ -6057,9 +6053,87 @@
 "id": "t3_1ysdo9k",
 "t": 1798117255,
 "topics": []
+},
+{
+"id": "t3_1ysisr6",
+"t": 1798122901,
+"topics": []
+},
+{
+"id": "t3_1yschwf",
+"t": 1798122901,
+"topics": []
+},
+{
+"id": "t3_1ys78d3",
+"t": 1798122901,
+"topics": []
+},
+{
+"id": "t3_1ys9lof",
+"t": 1798122901,
+"topics": []
+},
+{
+"id": "t3_1ysbpyd",
+"t": 1798122901,
+"topics": []
+},
+{
+"id": "t3_1ysgupm",
+"t": 1798122901,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ysisr6",
+"title": "Looking for a Furnished Sublet Near Bryant Park | Jan 30 \u2013 Mid-May |",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ysisr6/looking_for_a_furnished_sublet_near_bryant_park/",
+"t": 1798122901,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm a student moving to NYC for a clinical rotation and looking for a furnished short-term rental: Dates: January 30 \u2013 mid-May 202\u2026",
+"why": ""
+},
+{
+"id": "t3_1yschwf",
+"title": "Looking For Roommate / Group In Murray Hill or Gramercy Park",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yschwf/looking_for_roommate_group_in_murray_hill_or/",
+"t": 1798122901,
+"author": "",
+"lists": [],
+"snippet": "I am a 23 year old moving to New York the weekend of 1/30 to start a new job in finance, open to joining a group or finding 1-2 people to find a\u2026",
+"why": ""
+},
+{
+"id": "t3_1ysbpyd",
+"title": "NYC's Housing Crisis: Remote Workers vs. On-Site Workers",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ysbpyd/nycs_housing_crisis_remote_workers_vs_onsite/",
+"t": 1798122901,
+"author": "",
+"lists": [],
+"snippet": "We have entered a new economic era, and our housing laws should reflect that. People who are required to work in person should have priority for\u2026",
+"why": ""
+},
+{
+"id": "t3_1ysgupm",
+"title": "Inwood primary bedroom in 2BR/2BA, Jan 1-Feb 28, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ysgupm/room_2054_inwood_primary_bedroom_in_2br2ba_jan/",
+"t": 1798122901,
+"author": "",
+"lists": [],
+"snippet": "Primary bedroom available for sublet in a 2BR/2BA apartment at Inwood Living, 3880 9th Ave, Manhattan, NY 10034. Dates: January 1 - February 28, ...",
+"why": ""
+},
 {
 "id": "t3_1ysdo9k",
 "title": "How is it working for RWJ as a nurse?",
@@ -13211,56 +13285,8 @@
 "lists": [],
 "snippet": "Hi everyone! I'm a personal stylist based in Jersey City. I've worked in the fashion industry for over eight years and am currently growing my ...",
 "why": ""
-},
-{
-"id": "t3_1yptz2a",
-"title": "Is Ocean Avenue, Jersey City Safe?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yptz2a/is_ocean_avenue_jersey_city_safe/",
-"t": 1797822546,
-"author": "",
-"lists": [],
-"snippet": "Hey all. I was thinking of moving to this area. I found a really nice house to rent. I saw this article from about 7 years ago.",
-"why": ""
-},
-{
-"id": "t3_1ypue4v",
-"title": "[Hell's Kitchen] Furnished 1BR at 529 W 48th St #14",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ypue4v/hells_kitchen_furnished_1br_at_529_w_48th_st_14/",
-"t": 1797819031,
-"author": "",
-"lists": [],
-"snippet": "Looking for a lease takeover for my place at 529 W 48th St, Apt #14, New York, NY 10036 (Hell's Kitchen, between 10th and 11th Ave). Rent\u2026",
-"why": ""
-},
-{
-"id": "t3_1ypueya",
-"title": "Christmas eve christmas themed bars date night",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ypueya/christmas_eve_christmas_themed_bars_date_night/",
-"t": 1797819020,
-"author": "",
-"lists": [],
-"snippet": "I know this is last minute but looking for a christmas themed bar that is super chill and the ambiance is great to take my girl. Really just for\u2026",
-"why": ""
-},
-{
-"id": "t3_1ypua2o",
-"title": "We can't agree on what this NJ delicacy is called. But we can agree: It's delicious",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ypua2o/we_cant_agree_on_what_this_nj_delicacy_is_called/",
-"t": 1797819020,
-"author": "",
-"lists": [],
-"snippet": "34 votes, 18 comments. Pork roll is an ultra-processed meat fried in round slices with a slight cut on the side that makes it look like Pac-Man.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 109
+"checked_today": 114
 }
