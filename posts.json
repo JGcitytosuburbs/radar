@@ -1,5 +1,5 @@
 {
-"checked": 1798096883,
+"checked": 1798117266,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1814,15 +1814,15 @@
 "topics": [
 {
 "key": "schools",
-"count": 30
+"count": 31
 },
 {
 "key": "afford",
-"count": 27
+"count": 26
 },
 {
 "key": "commute",
-"count": 25
+"count": 24
 },
 {
 "key": "family",
@@ -1846,20 +1846,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ynfqwc",
-"t": 1797560358,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ynh0j6",
-"t": 1797560358,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1ynheb6",
 "t": 1797560362,
@@ -6059,9 +6045,69 @@
 "id": "t3_1yscb28",
 "t": 1798096842,
 "topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/indiana/basketball/games/7365538-morristown-vs-brown-county",
+"t": 1798087900,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1ysdo9k",
+"t": 1798117255,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ysdo9k",
+"title": "How is it working for RWJ as a nurse?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ysdo9k/how_is_it_working_for_rwj_as_a_nurse/",
+"t": 1798117255,
+"author": "",
+"lists": [],
+"snippet": "NYC nurse (working in Bronx) of 4 years, looking to buy a home in central NJ/middlesex county. I applied to some Manhattan facilities but haven't ...",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/news/ncaaf/minnesota-vs-ucf-where-to-watch-december-26-2026/",
+"title": "Minnesota vs. UCF: What Channel Is the Game On? TV and Time (Dec. 26) - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/news/ncaaf/minnesota-vs-ucf-where-to-watch-december-26-2026/",
+"t": 1798107006,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh: What Channel Is the Game On? TV and Time (Dec. 26). December 24, 2026. Popular guides. College Football Playoff \u00b7 Bowl ...",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/news/ncaaf/james-madison-vs-pittsburgh-where-to-watch-december-26-2026/",
+"title": "James Madison vs. Pittsburgh: What Channel Is the Game On? TV and Time (Dec. 26)",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/news/ncaaf/james-madison-vs-pittsburgh-where-to-watch-december-26-2026/",
+"t": 1798107006,
+"author": "",
+"lists": [],
+"snippet": "A bowl win would lift the Panthers over .500 and give them something to build on after a rough finish in conference play. James Madison vs. Pittsburgh ...",
+"why": ""
+},
+{
+"id": "https://statz.ai/college-football/games/james-madison-vs-pittsburgh-prediction-2026-12-26/best-matchups",
+"title": "James Madison vs Pittsburgh Best Matchups: Defense vs Position - Statz AI",
+"sub": "",
+"where": "statz.ai",
+"url": "https://statz.ai/college-football/games/james-madison-vs-pittsburgh-prediction-2026-12-26/best-matchups",
+"t": 1798101240,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Pittsburgh best matchups: where each defense gives up the most to quarterbacks, running backs and receivers over its last ten ...",
+"why": ""
+},
 {
 "id": "t3_1ys7qao",
 "title": "Which of this is a better layot for a rental property ?",
@@ -6315,6 +6361,42 @@
 "why": ""
 },
 {
+"id": "https://www.tapinto.net/towns/chatham/sections/sports/articles/no-1-ranked-delbarton-boys-ice-hockey-snaps-10th-ranked-chatham-s-six-game-winning-streak-4-2-with-two-goals-in-the-third",
+"title": "No. 1-ranked Delbarton Boys Ice Hockey Snaps 10th-ranked Chatham's Six-Game Winning ...",
+"sub": "",
+"where": "tapinto.net",
+"url": "https://www.tapinto.net/towns/chatham/sections/sports/articles/no-1-ranked-delbarton-boys-ice-hockey-snaps-10th-ranked-chatham-s-six-game-winning-streak-4-2-with-two-goals-in-the-third",
+"t": 1798089227,
+"author": "",
+"lists": [],
+"snippet": "Senior Charlie Dunn had a goal and an assist for Chatham vs. DelbartonPhoto Credit: TAP Chatham. Connor Schaaf, Chatham ice hockey goalie. Chatham ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/indiana/basketball/games/7365538-morristown-vs-brown-county",
+"title": "Morristown vs Brown County Boys Basketball - Dec 30, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/indiana/basketball/games/7365538-morristown-vs-brown-county",
+"t": 1798087900,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Morristown vs Brown County Indiana game on Dec 30, 2026.",
+"why": ""
+},
+{
+"id": "https://ats.io/college-football/james-madison-vs-pittsburgh-prediction-fenway-bowl-2026/",
+"title": "James Madison vs Pittsburgh Prediction: 2026 Fenway Bowl - ATS.io",
+"sub": "",
+"where": "ats.io",
+"url": "https://ats.io/college-football/james-madison-vs-pittsburgh-prediction-fenway-bowl-2026/",
+"t": 1798087814,
+"author": "",
+"lists": [],
+"snippet": "Read our James Madison vs Pittsburgh prediction for the 2026 Fenway Bowl, featuring expert analysis, a projected final score, and keys to the ...",
+"why": ""
+},
+{
 "id": "t3_1ys6are",
 "title": "Need help on quality home fixtures.",
 "sub": "FirstTimeHomeBuyer",
@@ -6444,6 +6526,18 @@
 "author": "",
 "lists": [],
 "snippet": "Bibby & Tiggy are looking for their forever home! We fostered these sweet, almost 4-month-old bonded brothers. They're cuddly, playful, ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/highlights/hlta311858a0f",
+"title": "Team Highlights: Varsity Boys Basketball Summit High School vs. Warren County ... - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/highlights/hlta311858a0f",
+"t": 1798079089,
+"author": "",
+"lists": [],
+"snippet": "Summit vs. Warren County. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 23, 2026 | 2:00 PM PST | Manchester, TN. Explore More. Pioneers Basketball ...",
 "why": ""
 },
 {
@@ -6672,6 +6766,18 @@
 "author": "",
 "lists": [],
 "snippet": "The man was attacked on Aug. 7 and died two months later, investigators said.",
+"why": ""
+},
+{
+"id": "https://www.athletic.net/TrackAndField/meet/220800/results/f/3/lj",
+"title": "Summit vs Fontana 2014 - Womens Frosh/Soph Long Jump Results - Track & Field Meet",
+"sub": "",
+"where": "athletic.net",
+"url": "https://www.athletic.net/TrackAndField/meet/220800/results/f/3/lj",
+"t": 1798068583,
+"author": "",
+"lists": [],
+"snippet": "Womens Frosh/Soph Long Jump results from Summit vs Fontana 2014 on April 23, 2014 at Fontana High School, Fontana, CA.",
 "why": ""
 },
 {
@@ -13153,116 +13259,8 @@
 "lists": [],
 "snippet": "34 votes, 18 comments. Pork roll is an ultra-processed meat fried in round slices with a slight cut on the side that makes it look like Pac-Man.",
 "why": ""
-},
-{
-"id": "t3_1ypt6n6",
-"title": "Anyone else in NJ keeping more than a couple weeks of food on hand?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ypt6n6/anyone_else_in_nj_keeping_more_than_a_couple/",
-"t": 1797819020,
-"author": "",
-"lists": [],
-"snippet": "I'm \"considering\" building up about 30 days of pantry food for my family \u2014 just normal stuff we'd actually eat and rotate through, pasta, soup, ...",
-"why": ""
-},
-{
-"id": "t3_1ypujpj",
-"title": "What is there to do on Christmas Day?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ypujpj/what_is_there_to_do_on_christmas_day/",
-"t": 1797819020,
-"author": "",
-"lists": [],
-"snippet": "My Jewish friend was always telling me how he loves Jewish Christmas; you get the day off work, nothing is open, you can just stay in, relax, ...",
-"why": ""
-},
-{
-"id": "t3_1ypt1t5",
-"title": "obgyn recommendations in North Jersey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ypt1t5/obgyn_recommendations_in_north_jersey/",
-"t": 1797819020,
-"author": "",
-"lists": [],
-"snippet": "I was looking at OBGYN in Hackensack Meridian but they do have appointments until 5 months later. I am looking for a good OBGYN around north new\u2026",
-"why": ""
-},
-{
-"id": "https://www.on3.com/college/basketball/scoreboard/39065/plays/",
-"title": "College Basketball Plays - James Madison vs Fordham - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/basketball/scoreboard/39065/plays/",
-"t": 1797818246,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs Fordham.",
-"why": ""
-},
-{
-"id": "t3_1ypryie",
-"title": "We did it! San Francisco, $1.05m, 6.25%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypryie/we_did_it_san_francisco_105m_625/",
-"t": 1797817234,
-"author": "",
-"lists": [],
-"snippet": "As fucked up as it is, that 'million dollar house' IS cheap for San Francisco, unheard of really. I don't make up the prices. It's CRAZY competitive ...",
-"why": ""
-},
-{
-"id": "t3_1ypt99x",
-"title": "Closed Monday! Denver, 599k, 4.75%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypt99x/closed_monday_denver_599k_475/",
-"t": 1797817234,
-"author": "",
-"lists": [],
-"snippet": "Closed Monday! Sat on market for 3 months, was able to negotiate $30k in concessions along with a new roof, serviced garage, radon system, etc.",
-"why": ""
-},
-{
-"id": "t3_1ypth6c",
-"title": "Is this water damage or something else?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ypth6c/is_this_water_damage_or_something_else/",
-"t": 1797817234,
-"author": "",
-"lists": [],
-"snippet": "Supposed to have the inspection sometime next week. There were a bunch of other properties that my realtor pointed out trouble in the basement ...",
-"why": ""
-},
-{
-"id": "t3_1ypt43n",
-"title": "JC/Hoboken Part-time Nanny",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ypt43n/jchoboken_parttime_nanny/",
-"t": 1797816313,
-"author": "",
-"lists": [],
-"snippet": "Comments Section ; Moving to JC/Hoboken Jan 2026 - need honest reviews on specific buildings \u00b7 0. 17 ; Just got out of a relationship and realizing I ...",
-"why": ""
-},
-{
-"id": "t3_1ypsy48",
-"title": "Do the fire alarms go off at 70/90 Columbus go off every single day?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ypsy48/do_the_fire_alarms_go_off_at_7090_columbus_go_off/",
-"t": 1797816313,
-"author": "",
-"lists": [],
-"snippet": "Genuinely it seems like the fire alarms at these buildings go off at least once a day, if not more. I don't live in them, but nearby. Am I crazy?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 115
+"checked_today": 109
 }
