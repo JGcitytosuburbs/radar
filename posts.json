@@ -1,5 +1,5 @@
 {
-"checked": 1798229881,
+"checked": 1798235715,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1650,20 +1650,6 @@
 ],
 "snippet": "My girlfriend (25F) got a job in Whippany, New Jersey and will be moving there this summer. She enjoys the outdoors, she is short, likes to run\u2026",
 "why": "Choosing where to live"
-},
-{
-"id": "t3_1yilnb4",
-"title": "Apartment hunting in NJ \u2013 recommendations for towns and apartment buildings? ($3500 budget)",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yilnb4/apartment_hunting_in_nj_recommendations_for_towns/",
-"t": 1797024866,
-"author": "",
-"lists": [
-"nj"
-],
-"snippet": "In terms of apartments, we're looking for: A spacious 1-bedroom + den, or 2-bedroom. Maximum rent of $3,500/month. Parking availability.",
-"why": ""
 }
 ],
 "moves": [
@@ -1741,12 +1727,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
-"count": 24
+"key": "commute",
+"count": 25
 },
 {
-"key": "commute",
-"count": 24
+"key": "afford",
+"count": 23
 },
 {
 "key": "schools",
@@ -1774,33 +1760,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yoe65o",
-"t": 1797665828,
-"topics": []
-},
-{
-"id": "t3_1yoelvm",
-"t": 1797665828,
-"topics": []
-},
-{
-"id": "t3_1yocua1",
-"t": 1797665828,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yoctp0",
-"t": 1797665828,
-"topics": []
-},
-{
-"id": "t3_1yobxy5",
-"t": 1797665828,
-"topics": []
-},
 {
 "id": "t3_1yoctfh",
 "t": 1797665830,
@@ -5964,9 +5923,84 @@
 "id": "https://www.kansas.com/e-edition/edition-sports/article318729677.html",
 "t": 1798215644,
 "topics": []
+},
+{
+"id": "t3_1ytjncf",
+"t": 1798235665,
+"topics": []
+},
+{
+"id": "t3_1ytk9xf",
+"t": 1798235676,
+"topics": []
+},
+{
+"id": "t3_1ytiz09",
+"t": 1798235676,
+"topics": []
+},
+{
+"id": "t3_1ytiwjw",
+"t": 1798235676,
+"topics": [
+"commute"
+]
+},
+{
+"id": "https://www.maxpreps.com/nj/ice-hockey/game/bergen-catholic-oradell-vs-madison/12-28-2026/?c=be2df7e8-e6eb-4f48-af39-61314058a258",
+"t": 1798196609,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ytk9xf",
+"title": "LEASE TAKEOVER | UPPER WEST SIDE, NYC | JAN/FEB 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ytk9xf/lease_takeover_upper_west_side_nyc_janfeb_2027/",
+"t": 1798235676,
+"author": "",
+"lists": [],
+"snippet": "Lease ends: September 2027. Monthly rent: $5,495. Amenities: $95/month (optional). Apartment & Location: Modern, bright apartment with beautiful ...",
+"why": ""
+},
+{
+"id": "t3_1ytiz09",
+"title": "Sun direction",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ytiz09/sun_direction/",
+"t": 1798235676,
+"author": "",
+"lists": [],
+"snippet": "Hi! I read a post about having floor to ceiling windows. That looked really great on paper, but living in it was like living in a glass hot house ...",
+"why": ""
+},
+{
+"id": "t3_1ytiwjw",
+"title": "sunny, quiet, rent-stabilized 1BR in chinatown/LES for $2575! 2 min walk to the F train",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ytiwjw/sunny_quiet_rentstabilized_1br_in_chinatownles/",
+"t": 1798235676,
+"author": "",
+"lists": [],
+"snippet": "sadly i'm leaving my awesome one bedroom on the chinatown LES border to shorten my commute to my art studio in Brooklyn. i've really loved living\u2026",
+"why": ""
+},
+{
+"id": "t3_1ytjncf",
+"title": "Chinese food?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ytjncf/chinese_food/",
+"t": 1798235665,
+"author": "",
+"lists": [],
+"snippet": "Hot pot is Shoo Long Kan in Fort Lee. Hot Fish in Hackensack and Wang's Chinese for Szechuan and Hunan. Soup Dumpling Plus for XLB. There's no decent ...",
+"why": ""
+},
 {
 "id": "t3_1ytdeio",
 "title": "I put all NYC rent-stabilized buildings into a searchable Google Sheet (with coordinates)",
@@ -6388,6 +6422,18 @@
 "why": ""
 },
 {
+"id": "https://www.dallasnews.com/high-school-sports/boys-basketball/game/2026/176248/mansfield-summit-vs-el-paso-chapin",
+"title": "Mansfield Summit 0, El Paso Chapin 0 - Boys' Basketball Game Summary | Dallas News",
+"sub": "",
+"where": "dallasnews.com",
+"url": "https://www.dallasnews.com/high-school-sports/boys-basketball/game/2026/176248/mansfield-summit-vs-el-paso-chapin",
+"t": 1798222168,
+"author": "",
+"lists": [],
+"snippet": "1, 2, 3, 4, T. SUM, \u2014, \u2014, \u2014, \u2014, \u2014. EPCH, \u2014, \u2014, \u2014, \u2014, \u2014. El Paso Chapin. El Paso Chapin. Mansfield Summit: Scoring. Currently no stats available.",
+"why": ""
+},
+{
 "id": "https://www.kansas.com/e-edition/edition-sports/article318729677.html",
 "title": "Sports on the Air for Saturday, Dec. 26: TV, radio schedule in Wichita",
 "sub": "",
@@ -6724,6 +6770,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/nj/ice-hockey/game/bergen-catholic-oradell-vs-madison/12-28-2026/?c=be2df7e8-e6eb-4f48-af39-61314058a258",
+"title": "Madison vs Bergen Catholic | Ice Hockey | 12/28/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/ice-hockey/game/bergen-catholic-oradell-vs-madison/12-28-2026/?c=be2df7e8-e6eb-4f48-af39-61314058a258",
+"t": 1798196609,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Madison (NJ) vs Bergen Catholic (Oradell, NJ) Non-Conference Ice Hockey Game on Mon, ...",
+"why": ""
+},
+{
 "id": "https://www.fubo.tv/welcome/program/SH067875210000/detroit-lions-vs-chicago-bears-nfl-football-in-game-live-gameday",
 "title": "Watch Detroit Lions vs. Chicago Bears NFL Football In-Game Liv... - Fubo",
 "sub": "",
@@ -6733,6 +6791,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. Pittsburgh NCAA College Football In-Game Live Gameday. Live coverage and analysis as James Madison takes on Pittsburgh in college ...",
+"why": ""
+},
+{
+"id": "https://www.versussportssimulator.com/WCBB/simulations/James%20Madison-vs-Virginia",
+"title": "Women's College Basketball Game Prediction: James Madison vs Virginia - Versus Sports Simulator",
+"sub": "",
+"where": "versussportssimulator.com",
+"url": "https://www.versussportssimulator.com/WCBB/simulations/James%20Madison-vs-Virginia",
+"t": 1798194317,
+"author": "",
+"lists": [],
+"snippet": "Dukes vs Cavaliers prediction from our Women's College Basketball simulation model. View projected spread, win probability, and total, ...",
 "why": ""
 },
 {
@@ -7057,6 +7127,18 @@
 "author": "",
 "lists": [],
 "snippet": "Dukes vs Pirates prediction from our Women's College Basketball simulation model. View projected spread, win probability, and total, or run custom ...",
+"why": ""
+},
+{
+"id": "https://kalshi.com/markets/KXNCAAFGAME/KXNCAAFGAME-26DEC26JMUPITT?ref=calibrate&utm_source=calibrate&utm_medium=affiliate&utm_campaign=beta",
+"title": "James Madison vs. Pittsburgh Odds & Prediction, Dec 26 | Kalshi",
+"sub": "",
+"where": "kalshi.com",
+"url": "https://kalshi.com/markets/KXNCAAFGAME/KXNCAAFGAME-26DEC26JMUPITT?ref=calibrate&utm_source=calibrate&utm_medium=affiliate&utm_campaign=beta",
+"t": 1798169921,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh odds for Saturday, Dec. 26: James Madison 68%, Pittsburgh 33%. Live prices, spread and total on Kalshi.",
 "why": ""
 },
 {
@@ -10844,11 +10926,11 @@
 "title": "Single homeowners, what made you decide to buy property on your own?",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrhl1h/single_homeowners_what_made_you_decide_to_buy/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrhl1h/single_homeowners_what_made_you_decide_to_buy/video/",
 "t": 1797997469,
 "author": "",
 "lists": [],
-"snippet": "12 votes, 39 comments. Hi! I'm 29F, single, and considering purchasing my own home in the next few months. I've lived independently for the past\u2026",
+"snippet": "73 votes, 121 comments. Hi! I'm 29F, single, and considering purchasing my own home in the next few months. I've lived independently for the past\u2026",
 "why": ""
 },
 {
@@ -13070,104 +13152,8 @@
 "lists": [],
 "snippet": "I've been going through township records and local news on what's happening to some of NJ's struggling malls and shopping centers. Here's where\u2026",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hltfddbdcfcbd",
-"title": "Team Highlights: Varsity Boys Basketball Madison High School vs. Freeburg High School",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hltfddbdcfcbd",
-"t": 1797923535,
-"author": "",
-"lists": [],
-"snippet": "Madison vs. Freeburg. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 21, 2026 | 5:30 PM PST | Freeburg, IL. Explore More. Midgets Basketball Freeburg ...",
-"why": ""
-},
-{
-"id": "https://knup.com/sports/cbb/predictions/james-madison-vs-coppin-state-prediction-betting-tips-12-22-2026/",
-"title": "James Madison vs Coppin State Prediction on 12/22/2026 - CBB Betting Tips & Pick | Knup",
-"sub": "",
-"where": "knup.com",
-"url": "https://knup.com/sports/cbb/predictions/james-madison-vs-coppin-state-prediction-betting-tips-12-22-2026/",
-"t": 1797923300,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Coppin State prediction, free tips & betting odds for CBB on 12/22/2026. Knup has all your CBB predictions.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt3e1894150a",
-"title": "Team Highlights: Varsity Girls Basketball Pickerington North High School vs. Newark High School",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hlt3e1894150a",
-"t": 1797923147,
-"author": "",
-"lists": [],
-"snippet": "Team Highlights: Varsity Girls Basketball Groveport Madison vs. Newark High School - Newark. Newark. Dec 11, 2026 | 4:30 PM PST. Newark, OH.",
-"why": ""
-},
-{
-"id": "t3_1yqqxlo",
-"title": "How is living in Madison vs Milwaukee as someone in mid 20s?",
-"sub": "howislivingthere",
-"where": "r/howislivingthere",
-"url": "https://www.reddit.com/r/howislivingthere/comments/1yqqxlo/how_is_living_in_madison_vs_milwaukee_as_someone/",
-"t": 1797921863,
-"author": "",
-"lists": [],
-"snippet": "How is living in Madison vs Milwaukee as someone in mid 20s?",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/signup?redirect=%2Flive%2F259500&feature=Live",
-"title": "Stream Madison vs Sioux Falls - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/signup?redirect=%2Flive%2F259500&feature=Live",
-"t": 1797921466,
-"author": "",
-"lists": [],
-"snippet": "Log In Sign Up. Stream Madison vs Sioux Falls. Watch AHL, ECHL, and more. Live or on-demand. Sign Up. Up Next On FloHockey. LiveFloHockey 24/7Watch ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-orange/freshman/2-2-2027/?c=9e4e465a-9474-4ba9-94fa-1e9cb15f738d",
-"title": "Montclair vs Orange | Basketball | 02/02/2027 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-orange/freshman/2-2-2027/?c=9e4e465a-9474-4ba9-94fa-1e9cb15f738d",
-"t": 1797918262,
-"author": "",
-"lists": [],
-"snippet": "The Montclair freshman basketball team has an away non-conference game @ Orange (NJ) on Tuesday, February 2 @ 4p.",
-"why": ""
-},
-{
-"id": "t3_1yqg419",
-"title": "Looking to move to Watertown March 2027",
-"sub": "bostonhousing",
-"where": "r/bostonhousing",
-"url": "https://www.reddit.com/r/bostonhousing/comments/1yqg419/looking_to_move_to_watertown_march_2027/",
-"t": 1797915486,
-"author": "",
-"lists": [],
-"snippet": "Moving to Morristown \u00b7 r/Tennessee. \u2022 3mo ago. Moving to Morristown. 2. 34. Moving to Fitchburg tomorrow. r/madisonwi. \u2022 12d ago. Moving to Fitchburg ...",
-"why": ""
-},
-{
-"id": "t3_1yqosee",
-"title": "28M making $125k a year. How much house can I realistically afford on a single income?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqosee/28m_making_125k_a_year_how_much_house_can_i/",
-"t": 1797913018,
-"author": "",
-"lists": [],
-"snippet": "I'm 28, single, and looking to purchase my first home sometime next year in the state of Iowa where cost of living is lower. I've been going back ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 144
+"checked_today": 103
 }
