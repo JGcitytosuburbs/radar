@@ -1,5 +1,5 @@
 {
-"checked": 1798238469,
+"checked": 1798239374,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1760,16 +1760,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yocnfn",
-"t": 1797665830,
-"topics": []
-},
-{
-"id": "t3_1yoe556",
-"t": 1797665830,
-"topics": []
-},
 {
 "id": "t3_1yo8dve",
 "t": 1797665833,
@@ -5953,9 +5943,43 @@
 "afford",
 "selling"
 ]
+},
+{
+"id": "t3_1ytl783",
+"t": 1798239321,
+"topics": []
+},
+{
+"id": "t3_1ytiz2q",
+"t": 1798239328,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ytiz2q",
+"title": "Moving in Feb, Looking for neighborhood recs",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ytiz2q/moving_in_feb_looking_for_neighborhood_recs/",
+"t": 1798239328,
+"author": "",
+"lists": [],
+"snippet": "TLDR: Early 30s, South Asian. No Roommates. Cyclist. Cinephile. Queens reccomendations? Background: I wanted to move to NY in 2025 but I wussed ...",
+"why": ""
+},
+{
+"id": "t3_1ytl783",
+"title": "r/newjersey on Reddit: What jobs pay in each New Jersey county, from $924 a week in Cape ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ytl783/what_jobs_pay_in_each_new_jersey_county_from_924/",
+"t": 1798239321,
+"author": "",
+"lists": [],
+"snippet": "The average job in Somerset County pays about $2020 a week. In Cape May County it's $924, less than half. The state average is $1620. After\u2026",
+"why": ""
+},
 {
 "id": "t3_1ytje7u",
 "title": "Moving Sale \u2013 Jersey City: Everything Must Go! IKEA Furniture, HP Monitors, Nespresso ...",
@@ -13131,32 +13155,8 @@
 "lists": [],
 "snippet": "Looking for a good vet place near my area. Currently been using Bond Vet but I feel like im being overcharged.",
 "why": ""
-},
-{
-"id": "t3_1yqpgh7",
-"title": "Is $6k for 10-12 months of Invisalign reasonable or is it on the higher end for Morris county NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yqpgh7/is_6k_for_1012_months_of_invisalign_reasonable_or/",
-"t": 1797924165,
-"author": "",
-"lists": [],
-"snippet": "If anyone has any recommendations in north or central jersey lmk! Willing to drive a little further if the price difference is material!",
-"why": ""
-},
-{
-"id": "t3_1yqqjsc",
-"title": "Late Night Martial Arts Club",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yqqjsc/late_night_martial_arts_club/",
-"t": 1797924165,
-"author": "",
-"lists": [],
-"snippet": "Does anyone know of any gyms (BJJ, Muay Thai, Boxing, Wrestling, Judo) that have open mats or classes after 10 PM? Need a club for the night owls.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 104
+"checked_today": 106
 }
