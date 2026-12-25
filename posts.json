@@ -1,5 +1,5 @@
 {
-"checked": 1798235715,
+"checked": 1798236663,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1732,7 +1732,7 @@
 },
 {
 "key": "afford",
-"count": 23
+"count": 24
 },
 {
 "key": "schools",
@@ -1751,20 +1751,15 @@
 "count": 4
 },
 {
-"key": "taxes",
+"key": "selling",
 "count": 3
 },
 {
-"key": "selling",
-"count": 2
+"key": "taxes",
+"count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1yoctfh",
-"t": 1797665830,
-"topics": []
-},
 {
 "id": "t3_1yocnfn",
 "t": 1797665830,
@@ -5950,9 +5945,29 @@
 "id": "https://www.maxpreps.com/nj/ice-hockey/game/bergen-catholic-oradell-vs-madison/12-28-2026/?c=be2df7e8-e6eb-4f48-af39-61314058a258",
 "t": 1798196609,
 "topics": []
+},
+{
+"id": "t3_1ytje7u",
+"t": 1798236617,
+"topics": [
+"afford",
+"selling"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ytje7u",
+"title": "Moving Sale \u2013 Jersey City: Everything Must Go! IKEA Furniture, HP Monitors, Nespresso ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ytje7u/moving_sale_jersey_city_everything_must_go_ikea/",
+"t": 1798236617,
+"author": "",
+"lists": [],
+"snippet": "Happy Holiday guys! I'm relocating out of state soon and selling a bunch of furniture, electronics, and household items at affordable prices\u2026",
+"why": ""
+},
 {
 "id": "t3_1ytk9xf",
 "title": "LEASE TAKEOVER | UPPER WEST SIDE, NYC | JAN/FEB 2027",
@@ -13140,20 +13155,8 @@
 "lists": [],
 "snippet": "Does anyone know of any gyms (BJJ, Muay Thai, Boxing, Wrestling, Judo) that have open mats or classes after 10 PM? Need a club for the night owls.",
 "why": ""
-},
-{
-"id": "t3_1yqhmas",
-"title": "Livingston in foreclosure, Voorhees plan collapsed, Brunswick Square filling in",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yqhmas/where_njs_struggling_malls_stand_heading_into/",
-"t": 1797924165,
-"author": "",
-"lists": [],
-"snippet": "I've been going through township records and local news on what's happening to some of NJ's struggling malls and shopping centers. Here's where\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 103
+"checked_today": 104
 }
