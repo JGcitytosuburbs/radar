@@ -1,5 +1,5 @@
 {
-"checked": 1798240287,
+"checked": 1798241180,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1760,16 +1760,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yofus2",
-"t": 1797665833,
-"topics": []
-},
-{
-"id": "t3_1yod5np",
-"t": 1797665833,
-"topics": []
-},
 {
 "id": "t3_1yobnui",
 "t": 1797665833,
@@ -5953,9 +5943,43 @@
 "id": "t3_1ytlbci",
 "t": 1798240242,
 "topics": []
+},
+{
+"id": "t3_1ytl2uh",
+"t": 1798241138,
+"topics": []
+},
+{
+"id": "t3_1ytlu2y",
+"t": 1798241138,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ytl2uh",
+"title": "Need new housing before breaking up with my boyfriend",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ytl2uh/need_new_housing_before_breaking_up_with_my/",
+"t": 1798241138,
+"author": "",
+"lists": [],
+"snippet": "I currently live with my bf of 4 years and I'm planning on ending things in the next few months. We've lived together for about a year and a half ...",
+"why": ""
+},
+{
+"id": "t3_1ytlu2y",
+"title": "ISO roommate forest hills queens",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ytlu2y/iso_roommate_forest_hills_queens/",
+"t": 1798241138,
+"author": "",
+"lists": [],
+"snippet": "master room, huuuuuge kitchen, living room. dishwasher laundry in building and gym! 1550$ Looking for a woman / non binary person lgbt friendly!",
+"why": ""
+},
 {
 "id": "t3_1ytlbci",
 "title": "Moving sale: perfume",
@@ -13131,32 +13155,8 @@
 "lists": [],
 "snippet": "Shooter was killed by police in early December after fatally shooting two children at a home and later a police officer.",
 "why": ""
-},
-{
-"id": "t3_1yqe9hs",
-"title": "Gov. Sherrill opts NJ into Trump scholarship program critics deride as 'vouchers'",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yqe9hs/gov_sherrill_opts_nj_into_trump_scholarship/",
-"t": 1797924165,
-"author": "",
-"lists": [],
-"snippet": "So essentially, parents who want to send their kids to private schools can now get vouchers drawn from public taxpayer money to do so. Utterly\u2026",
-"why": ""
-},
-{
-"id": "t3_1yqsfyg",
-"title": "Why is everyone and their mother a reseller/flipper these days?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yqsfyg/why_is_everyone_and_their_mother_a/",
-"t": 1797924165,
-"author": "",
-"lists": [],
-"snippet": "It is disheartening that today it feels as though anytime you try to sell something for a decent price that you don't need so someone else could\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 107
+"checked_today": 109
 }
