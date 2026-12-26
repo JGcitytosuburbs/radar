@@ -1,5 +1,5 @@
 {
-"checked": 1798312959,
+"checked": 1798316401,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1660,21 +1660,6 @@
 ],
 "snippet": "Exactly what it says! My roommates and I are all 10 yr+ New Yorkers but I don't know Crown Heights as well as other neighborhoods.",
 "why": ""
-},
-{
-"id": "t3_1yj60l9",
-"title": "Jersey City vs. Hoboken vs. Bayonne \u2013 Apartment recommendations for hybrid NYC commute?",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yj60l9/jersey_city_vs_hoboken_vs_bayonne_apartment/",
-"t": 1797105921,
-"author": "",
-"lists": [
-"nj",
-"rent"
-],
-"snippet": "Hi everyone! I'm currently looking for a modern 2-bedroom, 2-bathroom apartment with a budget of around $3500\u2013$4000. I work in Midtown Manhattan\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1753,7 +1738,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 29
+"count": 30
 },
 {
 "key": "afford",
@@ -1765,7 +1750,7 @@
 },
 {
 "key": "family",
-"count": 17
+"count": 18
 },
 {
 "key": "towns",
@@ -1785,26 +1770,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://varsity.startribune.com/sports/girls-basketball/game/46115913",
-"t": 1797714205,
-"topics": []
-},
-{
-"id": "t3_1yoxwrq",
-"t": 1797718549,
-"topics": []
-},
-{
-"id": "t3_1yoxu01",
-"t": 1797718552,
-"topics": []
-},
-{
-"id": "t3_1yowcjb",
-"t": 1797719456,
-"topics": []
-},
 {
 "id": "t3_1yoz7l1",
 "t": 1797719460,
@@ -5987,9 +5952,81 @@
 "id": "https://www.midfloridanewspapers.com/highlands_news-sun/sports-on-tv-saturday-dec-26/article_e246255b-88a6-44c1-a425-c04fa9b28bf9.html",
 "t": 1798298019,
 "topics": []
+},
+{
+"id": "t3_1yu8kb5",
+"t": 1798316348,
+"topics": []
+},
+{
+"id": "t3_1yu79lc",
+"t": 1798316353,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yu7bsk",
+"t": 1798316353,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yu7wo4",
+"t": 1798316360,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yu7wo4",
+"title": "**Short Term Sublease*** Greenpoint Jan 15- Feb 16",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yu7wo4/short_term_sublease_greenpoint_jan_15_feb_16/",
+"t": 1798316360,
+"author": "",
+"lists": [],
+"snippet": "1 bed in a 2 bed 1 bath apartment in greenpoint! Room is fully furnished with a queen bed, makeup vanity, dresser.",
+"why": ""
+},
+{
+"id": "t3_1yu79lc",
+"title": "Possible rodent poisoning in the area",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yu79lc/possible_rodent_poisoning_in_the_area/",
+"t": 1798316353,
+"author": "",
+"lists": [],
+"snippet": "Please be careful with your dogs and children around those little parks by ps16. There tons of dead squirrels inside trees and on the grounds.",
+"why": ""
+},
+{
+"id": "t3_1yu7bsk",
+"title": "How's the PATH commute? Is ferry a better option?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yu7bsk/hows_the_path_commute_is_ferry_a_better_option/",
+"t": 1798316353,
+"author": "",
+"lists": [],
+"snippet": "I currently live in LIC with a roommate, but I'm hoping to get my own place and have been considering Journal Square in Jersey City as one of my\u2026",
+"why": ""
+},
+{
+"id": "t3_1yu8kb5",
+"title": "How do I legally control squirrels in this state?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yu8kb5/how_do_i_legally_control_squirrels_in_this_state/",
+"t": 1798316348,
+"author": "",
+"lists": [],
+"snippet": "I have a major squirrel problem on my property thanks to the neighborhood asshole feeding them peanuts. It's attracted rats and mice, ...",
+"why": ""
+},
 {
 "id": "t3_1yu6frp",
 "title": "[Short-Term Sublet] Fully Furnished Brooklyn Heights Studio (Late Feb thru March)",
@@ -6072,6 +6109,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Pitt Prediction, Pick, Fenway Bowl Odds for Saturday, Dec. 26. Details.. Sat, Dec 26 2026, 11:11am - 12:11pm. 578 hjkhgk, AL ...",
+"why": ""
+},
+{
+"id": "https://steady.page/en/bowls/posts/5bcfc7d3-b28a-4f5d-b6cb-1ce927def741",
+"title": "[!@NCAA LIVE++] James Madison vs Pittsburgh Live Stream Pinstripe\u2026 - Bowls - Steady",
+"sub": "",
+"where": "steady.page",
+"url": "https://steady.page/en/bowls/posts/5bcfc7d3-b28a-4f5d-b6cb-1ce927def741",
+"t": 1798311374,
+"author": "",
+"lists": [],
+"snippet": "Live coverage of the James Madison vs Pittsburgh NCAA College Football 2026 Pinstripe Bowl Game on ESPN, including live score, highlights and ...",
 "why": ""
 },
 {
@@ -6471,6 +6520,18 @@
 "why": ""
 },
 {
+"id": "https://athlonsports.com/college-football/how-to-watch-james-madison-vs-pittsburgh-for-free-fenway-bowl-live-stream-tv-channel",
+"title": "How to Watch James Madison vs Pittsburgh for Free: Fenway Bowl Live Stream, TV Channel",
+"sub": "",
+"where": "athlonsports.com",
+"url": "https://athlonsports.com/college-football/how-to-watch-james-madison-vs-pittsburgh-for-free-fenway-bowl-live-stream-tv-channel",
+"t": 1798308817,
+"author": "",
+"lists": [],
+"snippet": "Find out to watch James Madison vs Pittsburgh for free, including TV channel and live stream options for Fenway Bowl.",
+"why": ""
+},
+{
 "id": "https://www.sfchronicle.com/sports/article/sportscal-22597037.php",
 "title": "Bay Area sports calendar, Dec. 26-27 - San Francisco Chronicle",
 "sub": "",
@@ -6483,6 +6544,18 @@
 "why": ""
 },
 {
+"id": "https://www.profootballnetwork.com/cfb/pittsburgh-james-madison-fenway-bowl-prediction-2026/",
+"title": "Pittsburgh vs. James Madison Prediction: Can the Panthers Overcome Their Offensive ...",
+"sub": "",
+"where": "profootballnetwork.com",
+"url": "https://www.profootballnetwork.com/cfb/pittsburgh-james-madison-fenway-bowl-prediction-2026/",
+"t": 1798305020,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh Fenway Bowl Preview. Date: Saturday, Dec. 26, 2026; Kickoff: 2 p.m. ET; Location: Fenway Park, Boston, Mass. TV: ESPN ...",
+"why": ""
+},
+{
 "id": "https://www.rotowire.com/cfootball/article/college-football-dfs-draftkings-picks-and-strategy-for-saturday-december-26-153738",
 "title": "College Football DFS DraftKings CFB DFS December 26 2026 | RotoWire",
 "sub": "",
@@ -6492,6 +6565,18 @@
 "author": "",
 "lists": [],
 "snippet": "2 p.m. ET: James Madison vs. Pittsburgh in the Fenway Bowl. 3:30 p.m. ET: Illinois vs. North Carolina in the Duke's Mayo Bowl. 5:30 p.m. ET ...",
+"why": ""
+},
+{
+"id": "https://x.com/roadtocfb/status/2136821502016414047",
+"title": "Road to CFB on X: \"BIG day of college football bowls: - James Madison vs Pitt (2) - X",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/roadtocfb/status/2136821502016414047",
+"t": 1798304680,
+"author": "",
+"lists": [],
+"snippet": "BIG day of college football bowls: - Virginia vs Northwestern (12) - James Madison vs Pitt (2) - Illinois vs UNC (3:30) - Marshall vs Central ...",
 "why": ""
 },
 {
@@ -13093,104 +13178,8 @@
 "lists": [],
 "snippet": "OCEAN COUNTY NJ- Has anybody received this litter advertisement on their property in the last year? I find it hilarious that someone is trying to\u2026",
 "why": ""
-},
-{
-"id": "t3_1yrfhcq",
-"title": "luxury building across street from public housing Yay or Nay?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yrfhcq/luxury_building_across_street_from_public_housing/",
-"t": 1797988787,
-"author": "",
-"lists": [],
-"snippet": "HI! looking at a super nice building with great amenities in upper westside-ish. I work from home and have a teenager and a dog.",
-"why": ""
-},
-{
-"id": "https://betimate.com/en/basketball-predictions/james-madison-vs-notre-dame-of-maryland/2026-12-29/game",
-"title": "James Madison vs Notre Dame of Maryland Basketball Predictions & Stats 29 Dec 2026",
-"sub": "",
-"where": "betimate.com",
-"url": "https://betimate.com/en/basketball-predictions/james-madison-vs-notre-dame-of-maryland/2026-12-29/game",
-"t": 1797988771,
-"author": "",
-"lists": [],
-"snippet": "Get reliable James Madison vs Notre Dame of Maryland predictions 29 Dec 2026, expert tips, and in-depth analysis. Improve your betting success ...",
-"why": ""
-},
-{
-"id": "https://www.rotowire.com/cbasketball/box-score/james-madison-vs-coppin-state-2026-12-22-3008772",
-"title": "Coppin State 57, James Madison 70[64] - Fantasy Box Score Page | RotoWire",
-"sub": "",
-"where": "rotowire.com",
-"url": "https://www.rotowire.com/cbasketball/box-score/james-madison-vs-coppin-state-2026-12-22-3008772",
-"t": 1797987988,
-"author": "",
-"lists": [],
-"snippet": "Coppin State 57, James Madison 70[64]. December 22, 2026, 03:00 PM PST, Atlantic Union Bank Center ...",
-"why": ""
-},
-{
-"id": "t3_1yrdy8k",
-"title": "We did it! Calgary 345k 4.03%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrdy8k/we_did_it_calgary_345k_403/",
-"t": 1797987523,
-"author": "",
-"lists": [],
-"snippet": "97 votes, 11 comments. Got our first home! 3 beds 2.5 baths with double car garage townhome!",
-"why": ""
-},
-{
-"id": "t3_1yrefeo",
-"title": "Did I buy smart or bad choice?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrefeo/did_i_buy_smart_or_bad_choice/",
-"t": 1797987523,
-"author": "",
-"lists": [],
-"snippet": "I brought my very first home 7 years ago for $215k at 2.75 interest. it's about 2000 sqft and 3 beds. Most of my friends have since brought homes\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrftwr",
-"title": "How Much Would You Pay Extra for a Top-Floor Unit?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrftwr/how_much_would_you_pay_extra_for_a_topfloor_unit/",
-"t": 1797987523,
-"author": "",
-"lists": [],
-"snippet": "We're considering buying a condo in a concrete building and are torn between two units. The first is an 810 sq. ft. (About 75 sqm) top-floor ...",
-"why": ""
-},
-{
-"id": "t3_1yrfg1h",
-"title": "Should I continue living at Walmart, buy land and improve it as a personal campground with ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrfg1h/should_i_continue_living_at_walmart_buy_land_and/",
-"t": 1797987523,
-"author": "",
-"lists": [],
-"snippet": "I have OCD in that I cant deal with an apartment, condo or used house. The house can literally be a shed and a prison cell inside but it and the ...",
-"why": ""
-},
-{
-"id": "t3_1yreq1i",
-"title": "Update on the shooting on 3rd and Jackson st. - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yreq1i/update_on_the_shooting_on_3rd_and_jackson_st/",
-"t": 1797986616,
-"author": "",
-"lists": [],
-"snippet": "12 votes, 15 comments. According to the Hoboken Police Department, the shooter has been apprehended. However, what I find incredibly disturbing ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 125
+"checked_today": 99
 }
