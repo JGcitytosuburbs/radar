@@ -1,5 +1,5 @@
 {
-"checked": 1798244851,
+"checked": 1798245821,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1760,11 +1760,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yoaf61",
-"t": 1797665839,
-"topics": []
-},
 {
 "id": "t3_1yo5u8h",
 "t": 1797665839,
@@ -5955,9 +5950,26 @@
 "id": "https://www.flowrestling.org/people/0D148SGhe67eYe0qn-amairany-belmont/videos",
 "t": 1798212676,
 "topics": []
+},
+{
+"id": "t3_1ytm3aa",
+"t": 1798245773,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ytm3aa",
+"title": "Best Christmas lights in Hoboken?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ytm3aa/best_christmas_lights_in_hoboken/",
+"t": 1798245773,
+"author": "",
+"lists": [],
+"snippet": "Family is in town and don't want to go all the way to dyker heights as originally planned, so looking for some places to walk by here. Any\u2026",
+"why": ""
+},
 {
 "id": "t3_1ytmayi",
 "title": "ICE was taking people in NJ on Christmas today",
@@ -13145,20 +13157,8 @@
 "lists": [],
 "snippet": "62 votes, 10 comments. Congrats. We have almost the shade of kitchen but slightly darker floors and cabinets.",
 "why": ""
-},
-{
-"id": "t3_1yqr647",
-"title": "Overambitious and unrealistic for first time buyers?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqr647/overambitious_and_unrealistic_for_first_time/",
-"t": 1797924174,
-"author": "",
-"lists": [],
-"snippet": "My fianc\u00e9 and I (both 29) are looking to move back to our hometown in a year to purchase a new home in a nice community that a commercial builder ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 113
+"checked_today": 114
 }
