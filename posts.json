@@ -1,8 +1,22 @@
 {
-"checked": 1798253888,
+"checked": 1798255146,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ytnk2x",
+"title": "ISO Williamsburg, Greenpoint studio or 1B starting ~3/1",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ytnk2x/iso_williamsburg_greenpoint_studio_or_1b_starting/",
+"t": 1798255106,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi! Starting early jic the right thing comes along. Looking for a studio or 1 bedroom in Williamsburg (Bedford stop) or Greenpoint that is small\u2026",
+"why": ""
+},
 {
 "id": "t3_1ysx8re",
 "title": "Best-Value Neighborhood for Commute to Flatiron?",
@@ -1745,21 +1759,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yoli6k",
-"t": 1797688624,
-"topics": []
-},
-{
-"id": "t3_1yoiwgw",
-"t": 1797688624,
-"topics": []
-},
-{
-"id": "t3_1yomzor",
-"t": 1797688628,
-"topics": []
-},
 {
 "id": "t3_1yo69hz",
 "t": 1797688628,
@@ -5947,9 +5946,48 @@
 "id": "t3_1ytpqwh",
 "t": 1798253843,
 "topics": []
+},
+{
+"id": "t3_1ytphku",
+"t": 1798255106,
+"topics": []
+},
+{
+"id": "t3_1ytnk2x",
+"t": 1798255106,
+"topics": []
+},
+{
+"id": "t3_1ytn1g7",
+"t": 1798255106,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ytphku",
+"title": "Co Signer vs Guarantor",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ytphku/co_signer_vs_guarantor/",
+"t": 1798255106,
+"author": "",
+"lists": [],
+"snippet": "I make around the 35x not 40x. I don't know anyone who could be my guarantor. I can have my mom co-sign but she makes less than half of what I do\u2026",
+"why": ""
+},
+{
+"id": "t3_1ytn1g7",
+"title": "[Listing] 1 Room Sublet in Central Park North/Harlem ($1800) - Available Jan 1",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ytn1g7/listing_1_room_sublet_in_central_park_northharlem/",
+"t": 1798255106,
+"author": "",
+"lists": [],
+"snippet": "A few things about the place: -Large basement garden apartment in an elevator building on West 113th st. between Frederick Douglass and Adam Clayton.",
+"why": ""
+},
 {
 "id": "t3_1ytpe65",
 "title": "Where is the best Hot Chocolate in the area?",
@@ -5984,6 +6022,18 @@
 "author": "",
 "lists": [],
 "snippet": "Comments Section \u00b7 Wanted it to work \u00b7 \u201cJust wanted to let you know\u201d \u00b7 Did you guys know? \u00b7 You dirty bastards \u00b7 Yes you \u00b7 You need me \u00b7 Wonder what's going ...",
+"why": ""
+},
+{
+"id": "https://www.ctpost.com/sports/article/weekend-time-schedule-22597713.php",
+"title": "Weekend Time Schedule - CTPost",
+"sub": "",
+"where": "ctpost.com",
+"url": "https://www.ctpost.com/sports/article/weekend-time-schedule-22597713.php",
+"t": 1798251175,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh at Boston, 2 p.m.. Duke's Mayo Bowl. Advertisement. Article continues below this ad. Illinois vs. North Carolina at ...",
 "why": ""
 },
 {
@@ -13113,44 +13163,8 @@
 "lists": [],
 "snippet": "A friend of mine is going to do his residency at Saint Barnabas Hospital in the Bronx. I currently live in a suburb of Detroit and work remotely, ...",
 "why": ""
-},
-{
-"id": "t3_1yqldt9",
-"title": "Experienced French au pair",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yqldt9/experienced_french_au_pair/",
-"t": 1797945127,
-"author": "",
-"lists": [],
-"snippet": "I'm a 21-year-old French woman from Paris, currently looking for a host family in New York City! Working with children is both my profession and ...",
-"why": ""
-},
-{
-"id": "t3_1yqs1vt",
-"title": "Lost keys Marin light rail",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yqs1vt/lost_keys_marin_light_rail/",
-"t": 1797945125,
-"author": "",
-"lists": [],
-"snippet": "Keys found late 11pm 12/21 keys left there on a bench at the Marin light rail stop.",
-"why": ""
-},
-{
-"id": "t3_1yqqwf7",
-"title": "Missing Package",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yqqwf7/missing_package/",
-"t": 1797945123,
-"author": "",
-"lists": [],
-"snippet": "They delivered my package to the wrong address. Does anyone know where this is?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 98
+"checked_today": 101
 }
