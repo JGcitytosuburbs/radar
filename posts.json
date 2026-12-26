@@ -1,5 +1,5 @@
 {
-"checked": 1798318195,
+"checked": 1798319099,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1742,7 +1742,7 @@
 },
 {
 "key": "afford",
-"count": 24
+"count": 23
 },
 {
 "key": "schools",
@@ -1750,7 +1750,7 @@
 },
 {
 "key": "family",
-"count": 18
+"count": 19
 },
 {
 "key": "towns",
@@ -1770,18 +1770,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yox88g",
-"t": 1797719460,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yow39f",
-"t": 1797719460,
-"topics": []
-},
 {
 "id": "t3_1yox2xg",
 "t": 1797721261,
@@ -5974,9 +5962,57 @@
 "id": "t3_1yu7wn1",
 "t": 1798318152,
 "topics": []
+},
+{
+"id": "t3_1yu92cn",
+"t": 1798319047,
+"topics": []
+},
+{
+"id": "t3_1yu8ejg",
+"t": 1798319047,
+"topics": [
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yu92cn",
+"title": "NJ Discord for Events and Socializing",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yu92cn/nj_discord_for_events_and_socializing/",
+"t": 1798319047,
+"author": "",
+"lists": [],
+"snippet": "The server is 21+ but we encourage people of all different backgrounds and interests to join. We've hosted everything from dinners and caf\u00e9 meetups to ...",
+"why": ""
+},
+{
+"id": "t3_1yu8ejg",
+"title": "My mom gave out Christmas cash in old money holder envelopes from our long defunct local bank",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yu8ejg/my_mom_gave_out_christmas_cash_in_old_money/",
+"t": 1798319047,
+"author": "",
+"lists": [],
+"snippet": "They found a stack of these in a box of my grandmother's old papers (she passed in 2019)-I remember getting cash from my grandmother as a kid in\u2026",
+"why": ""
+},
+{
+"id": "https://www.vavel.com/en-us/ncaa/college-football/2026/12/26/1285166-james-madison-vs-pittsburgh-live-dukes-and-panthers-score-updates-in-wasabi-fenway-bowl.html",
+"title": "James Madison vs Pittsburgh LIVE, Dukes and Panthers Score Updates in Wasabi Fenway ...",
+"sub": "",
+"where": "vavel.com",
+"url": "https://www.vavel.com/en-us/ncaa/college-football/2026/12/26/1285166-james-madison-vs-pittsburgh-live-dukes-and-panthers-score-updates-in-wasabi-fenway-bowl.html",
+"t": 1798318174,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Pittsburgh LIVE, Dukes and Panthers Score Updates in Wasabi Fenway Bowl (. James Madison vs Pittsburgh LIVE, Dukes and Panthers ...",
+"why": ""
+},
 {
 "id": "t3_1yu7wn1",
 "title": "Moving out of a toxic household in NYC on a $93k salary, how much should I save?",
@@ -5999,6 +6035,18 @@
 "author": "",
 "lists": [],
 "snippet": "Live: James Madison Dukes @ Pitt Panthers. 67.4k views. Follow the College Football live score, box score, player stats and play-by-play on Real.",
+"why": ""
+},
+{
+"id": "https://www.dimers.com/cfb/news/james-madison-vs-pittsburgh-prediction-12-26-2026-ac",
+"title": "James Madison vs. Pittsburgh prediction favors Dukes in Fenway Bowl 2026 - Dimers",
+"sub": "",
+"where": "dimers.com",
+"url": "https://www.dimers.com/cfb/news/james-madison-vs-pittsburgh-prediction-12-26-2026-ac",
+"t": 1798316471,
+"author": "",
+"lists": [],
+"snippet": "Our Fenway Bowl prediction gives the Dukes a 77.4% win probability, but the best value is on the Panthers to cover at +11.5. James Madison vs.",
 "why": ""
 },
 {
@@ -6062,6 +6110,18 @@
 "why": ""
 },
 {
+"id": "https://www.prizepicks.com/playbook-article/james-madison-vs-pittsburgh-prediction-picks-fenway-bowl-december-24",
+"title": "James Madison vs. Pittsburgh Prediction, Christmas Eve Picks - 12/24/26 - PrizePicks",
+"sub": "",
+"where": "prizepicks.com",
+"url": "https://www.prizepicks.com/playbook-article/james-madison-vs-pittsburgh-prediction-picks-fenway-bowl-december-24",
+"t": 1798315328,
+"author": "",
+"lists": [],
+"snippet": "Our James Madison vs. Pittsburgh prediction and picks for the Fenway Bowl on Saturday, December 26, are headlined by JC Evans and Blue Hicks.",
+"why": ""
+},
+{
 "id": "https://x.com/rsd4444/status/2136893631751688422",
 "title": "Dr. Steve (not a doctor) on X: \"College football is back in full swing! Today's bowl game lineup",
 "sub": "",
@@ -6071,6 +6131,18 @@
 "author": "",
 "lists": [],
 "snippet": "Today's bowl game lineup: 2:00 PM James Madison vs. Pittsburgh 5:30 PM Marshall vs. Central Michigan 7:30 PM Minnesota vs. UCF ...",
+"why": ""
+},
+{
+"id": "https://www.pickswise.com/college-football/news/college-football-bowl-best-bets-for-saturday-december-26-inc-james-madison-vs-pitt-minnesota-vs-ucf/",
+"title": "College Football Bowl Best Bets for Saturday, December 26, inc. James Madison vs Pitt ...",
+"sub": "",
+"where": "pickswise.com",
+"url": "https://www.pickswise.com/college-football/news/college-football-bowl-best-bets-for-saturday-december-26-inc-james-madison-vs-pitt-minnesota-vs-ucf/",
+"t": 1798313308,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. NCAAF. College Football Bowl Best Bets for Saturday, December 26, inc. James Madison vs Pitt & Minnesota vs UCF. Sam ...",
 "why": ""
 },
 {
@@ -6143,6 +6215,18 @@
 "author": "",
 "lists": [],
 "snippet": "A window from The Journal fell out of the building on December 14th and shattered. They did a half-assed job of cleaning it up.",
+"why": ""
+},
+{
+"id": "https://www.thebiglead.com/james-madison-pittsburgh-fenway-bowl-live-stream/",
+"title": "How to watch James Madison vs. Pittsburgh: Live stream Fenway Bowl, TV channel",
+"sub": "",
+"where": "thebiglead.com",
+"url": "https://www.thebiglead.com/james-madison-pittsburgh-fenway-bowl-live-stream/",
+"t": 1798312372,
+"author": "",
+"lists": [],
+"snippet": "How to watch James Madison vs Pittsburgh. Date: Saturday, December 26, 2026; Time: 2 PM EDT; Channel: ESPN; Stream: Fubo (try for free).",
 "why": ""
 },
 {
@@ -6575,6 +6659,18 @@
 "author": "",
 "lists": [],
 "snippet": "Find out to watch James Madison vs Pittsburgh for free, including TV channel and live stream options for Fenway Bowl.",
+"why": ""
+},
+{
+"id": "https://lufkindailynews.com/news_reuters/national/james-madison-vs-pitt-fenway-bowl-odds-prediction/article_5feec388-1530-544b-be7e-f886b890965b.html",
+"title": "James Madison vs. Pitt: Fenway Bowl Odds, Prediction | National | lufkindailynews.com",
+"sub": "",
+"where": "lufkindailynews.com",
+"url": "https://lufkindailynews.com/news_reuters/national/james-madison-vs-pitt-fenway-bowl-odds-prediction/article_5feec388-1530-544b-be7e-f886b890965b.html",
+"t": 1798307418,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pitt: Fenway Bowl Odds, Prediction ... The Fenway Bowl is a matchup between one of the top teams in the Group of 5 and an ACC opponent ...",
 "why": ""
 },
 {
@@ -13080,104 +13176,8 @@
 "lists": [],
 "snippet": "There's are some crazy tenants, such as this tenant living at Sky Luxury Apartments located at 605 W 42nd St who writes insane emails to the ...",
 "why": ""
-},
-{
-"id": "t3_1yrfcm8",
-"title": "Looking for a Room in Manhattan \u2013 $1600 Budget, Female Roommates Preferred",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrfcm8/looking_for_a_room_in_manhattan_1600_budget/",
-"t": 1797991135,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for a room to rent in Manhattan, preferably in an apartment shared with other women. My budget is $1600 per month, and I\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrexb2",
-"title": "Things to do for homeless person on Christmas?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrexb2/things_to_do_for_homeless_person_on_christmas/",
-"t": 1797990232,
-"author": "",
-"lists": [],
-"snippet": "My shelter is probably going to kick me out for the day on Xmas, what are some low-cost or fun things to do that day? I got 40 bucks on me I'm\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrfsx3",
-"title": "Fire as usual",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrfsx3/fire_as_usual/",
-"t": 1797990232,
-"author": "",
-"lists": [],
-"snippet": "Any sandwich or platter really. They don't have the largest menu, so it's all good. Get a schwarma with red sauce if you like spicy. I wish they sold ...",
-"why": ""
-},
-{
-"id": "t3_1yrfe78",
-"title": "ISO cleaning company recs",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrfe78/iso_cleaning_company_recs/",
-"t": 1797990232,
-"author": "",
-"lists": [],
-"snippet": "I just moved here a few months ago and am so busy with work. My apartment is clean, but it needs a deep clean. Any recommendations on cleaners?",
-"why": ""
-},
-{
-"id": "t3_1yrfdo4",
-"title": "Car on fire on Pulaski Skyway/139",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrfdo4/car_on_fire_on_pulaski_skyway139/",
-"t": 1797990232,
-"author": "",
-"lists": [],
-"snippet": "41 votes, 10 comments. ~5pm car on fire on the Pulaski Skyway/139 ramp feeding into the Holland Tunnel. Traffic fully stopped eastbound. Hope\u2026",
-"why": ""
-},
-{
-"id": "https://m.youtube.com/watch?v=51IJPcBjews",
-"title": "BOYS BASKETBALL | Ridgewood vs Bridgeport - HIGHLIGHT - YouTube",
-"sub": "",
-"where": "m.youtube.com",
-"url": "https://m.youtube.com/watch?v=51IJPcBjews",
-"t": 1797989899,
-"author": "",
-"lists": [],
-"snippet": "Ridgewood vs Bridgeport | Game Highlight [12/18/26] The Ridgewood Generals battled until the final buzzer against Bridgeport, coming up just ...",
-"why": ""
-},
-{
-"id": "t3_1yrexpz",
-"title": "Siding contractor",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yrexpz/siding_contractor/",
-"t": 1797989323,
-"author": "",
-"lists": [],
-"snippet": "I have a lead on a sidings job in Englewood (Bergen). Anybody know a contractor I can partner with for this and future leads?",
-"why": ""
-},
-{
-"id": "t3_1yrfytx",
-"title": "Has anyone been a waiter at bubbas33 in nj",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yrfytx/has_anyone_been_a_waiter_at_bubbas33_in_nj/",
-"t": 1797989323,
-"author": "",
-"lists": [],
-"snippet": "Like Parlin area? I use to go with coworkers before moving but a lot of guys from the steel mill go to that bubba's and a lot of the older people ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 100
+"checked_today": 102
 }
