@@ -1,5 +1,5 @@
 {
-"checked": 1798317300,
+"checked": 1798318195,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1742,7 +1742,7 @@
 },
 {
 "key": "afford",
-"count": 25
+"count": 24
 },
 {
 "key": "schools",
@@ -1770,13 +1770,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yoz7l1",
-"t": 1797719460,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yox88g",
 "t": 1797719460,
@@ -5976,9 +5969,50 @@
 "id": "t3_1yu7wo4",
 "t": 1798316360,
 "topics": []
+},
+{
+"id": "t3_1yu7wn1",
+"t": 1798318152,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yu7wn1",
+"title": "Moving out of a toxic household in NYC on a $93k salary, how much should I save?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yu7wn1/moving_out_of_a_toxic_household_in_nyc_on_a_93k/",
+"t": 1798318152,
+"author": "",
+"lists": [],
+"snippet": "Hi! I am born and raised in nyc and am looking to move out of a toxic household. Right now I live with my family in the Bronx, ...",
+"why": ""
+},
+{
+"id": "https://www.realapp.com/zxOT2IEF403",
+"title": "James Madison vs Pitt Live Score & Player Stats - Dec 26, 2026 | Real Sports App",
+"sub": "",
+"where": "realapp.com",
+"url": "https://www.realapp.com/zxOT2IEF403",
+"t": 1798316582,
+"author": "",
+"lists": [],
+"snippet": "Live: James Madison Dukes @ Pitt Panthers. 67.4k views. Follow the College Football live score, box score, player stats and play-by-play on Real.",
+"why": ""
+},
+{
+"id": "https://oddscrowd.com/insight/James-Madison-vs-Pittsburgh-Prediction-CFB-Fenway-Bowl-Odds-and-Best-Bets-1226",
+"title": "James Madison vs. Pittsburgh Prediction, CFB Fenway Bowl Odds & Best Bets (12/26)",
+"sub": "",
+"where": "oddscrowd.com",
+"url": "https://oddscrowd.com/insight/James-Madison-vs-Pittsburgh-Prediction-CFB-Fenway-Bowl-Odds-and-Best-Bets-1226",
+"t": 1798316440,
+"author": "",
+"lists": [],
+"snippet": "Seth Cromwell finishes drives, Corey Scott gets open downfield, and Pittsburgh's offense stays stuck. James Madison vs. Pittsburgh Predictions. Pick # ...",
+"why": ""
+},
 {
 "id": "t3_1yu7wo4",
 "title": "**Short Term Sublease*** Greenpoint Jan 15- Feb 16",
@@ -6025,6 +6059,18 @@
 "author": "",
 "lists": [],
 "snippet": "I have a major squirrel problem on my property thanks to the neighborhood asshole feeding them peanuts. It's attracted rats and mice, ...",
+"why": ""
+},
+{
+"id": "https://x.com/rsd4444/status/2136893631751688422",
+"title": "Dr. Steve (not a doctor) on X: \"College football is back in full swing! Today's bowl game lineup",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/rsd4444/status/2136893631751688422",
+"t": 1798314519,
+"author": "",
+"lists": [],
+"snippet": "Today's bowl game lineup: 2:00 PM James Madison vs. Pittsburgh 5:30 PM Marshall vs. Central Michigan 7:30 PM Minnesota vs. UCF ...",
 "why": ""
 },
 {
@@ -13130,56 +13176,8 @@
 "lists": [],
 "snippet": "Like Parlin area? I use to go with coworkers before moving but a lot of guys from the steel mill go to that bubba's and a lot of the older people ...",
 "why": ""
-},
-{
-"id": "t3_1yr6lzb",
-"title": "Hail Damage car Salvage tile rebuild",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yr6lzb/hail_damage_car_salvage_tile_rebuild/",
-"t": 1797989323,
-"author": "",
-"lists": [],
-"snippet": "Hey, so I bought a hail-damaged car through an online broker from Copart, and now I need to get the salvage title rebuilt in NJ.",
-"why": ""
-},
-{
-"id": "t3_1yrgr9v",
-"title": "Hackensack, Holy name hospital and Cooperman Barnebas, which one is better for delivery?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yrgr9v/hackensack_holy_name_hospital_and_cooperman/",
-"t": 1797989323,
-"author": "",
-"lists": [],
-"snippet": "Barnebas is furthe away from where I am located. I have heard good things about all 3 of these hospitals. But I am trying to figure out which one ...",
-"why": ""
-},
-{
-"id": "t3_1yrgizr",
-"title": "Any good jobs in NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yrgizr/any_good_jobs_in_nj/",
-"t": 1797989323,
-"author": "",
-"lists": [],
-"snippet": "Last year I graduated with a career in business management, I am currently work at a bank. I also speak Spanish, but I feel like I am behind only\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrf6t2",
-"title": "Twice in the last year someone threw this business card on my yard with a rock in it",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yrf6t2/twice_in_the_last_year_someone_threw_this/",
-"t": 1797989323,
-"author": "",
-"lists": [],
-"snippet": "OCEAN COUNTY NJ- Has anybody received this litter advertisement on their property in the last year? I find it hilarious that someone is trying to\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 99
+"checked_today": 100
 }
