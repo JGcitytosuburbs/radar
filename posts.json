@@ -1,8 +1,22 @@
 {
-"checked": 1798309274,
+"checked": 1798312959,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ytzcg6",
+"title": "How is the PATH commute? Considering moving from LIC to Journal Square.",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ytzcg6/how_is_the_path_commute_considering_moving_from/",
+"t": 1798312914,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "I currently live in LIC with a roommate, but I'm hoping to get my own place and have been considering Journal Square in Jersey City as one of my\u2026",
+"why": ""
+},
 {
 "id": "t3_1yu1g57",
 "title": "Need accommodation",
@@ -1661,20 +1675,6 @@
 ],
 "snippet": "Hi everyone! I'm currently looking for a modern 2-bedroom, 2-bathroom apartment with a budget of around $3500\u2013$4000. I work in Midtown Manhattan\u2026",
 "why": ""
-},
-{
-"id": "t3_1yj67lg",
-"title": "[Looking For] Furnished Studio/1BR | Apr 1 | Easy Midtown East Commute",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yj67lg/looking_for_furnished_studio1br_apr_1_25003250/",
-"t": 1797099763,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi everyone! I'm relocating from Toronto to NYC for work this spring and looking for a furnished studio or 1BR.",
-"why": ""
 }
 ],
 "moves": [
@@ -1753,7 +1753,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 27
+"count": 29
 },
 {
 "key": "afford",
@@ -1765,7 +1765,7 @@
 },
 {
 "key": "family",
-"count": 18
+"count": 17
 },
 {
 "key": "towns",
@@ -1773,49 +1773,18 @@
 },
 {
 "key": "coop",
-"count": 4
-},
-{
-"key": "selling",
 "count": 3
 },
 {
 "key": "taxes",
 "count": 3
+},
+{
+"key": "selling",
+"count": 2
 }
 ],
 "seen": [
-{
-"id": "t3_1youed1",
-"t": 1797715855,
-"topics": [
-"coop"
-]
-},
-{
-"id": "t3_1yoqbe2",
-"t": 1797715859,
-"topics": []
-},
-{
-"id": "t3_1yoxjd8",
-"t": 1797717651,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yowrqb",
-"t": 1797717651,
-"topics": [
-"selling"
-]
-},
-{
-"id": "t3_1yowbk8",
-"t": 1797717651,
-"topics": []
-},
 {
 "id": "https://varsity.startribune.com/sports/girls-basketball/game/46115913",
 "t": 1797714205,
@@ -1933,11 +1902,6 @@
 {
 "id": "t3_1yp3a3f",
 "t": 1797735623,
-"topics": []
-},
-{
-"id": "https://www.reddit.com/user/lou_guida/",
-"t": 1797707057,
 "topics": []
 },
 {
@@ -5989,9 +5953,187 @@
 "id": "t3_1yu1g57",
 "t": 1798309263,
 "topics": []
+},
+{
+"id": "t3_1yu59c6",
+"t": 1798312912,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ytp7yj",
+"t": 1798312914,
+"topics": []
+},
+{
+"id": "t3_1ytzcg6",
+"t": 1798312914,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yu6frp",
+"t": 1798312918,
+"topics": []
+},
+{
+"id": "t3_1yu5lao",
+"t": 1798312918,
+"topics": []
+},
+{
+"id": "https://www.midfloridanewspapers.com/highlands_news-sun/sports-on-tv-saturday-dec-26/article_e246255b-88a6-44c1-a425-c04fa9b28bf9.html",
+"t": 1798298019,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yu6frp",
+"title": "[Short-Term Sublet] Fully Furnished Brooklyn Heights Studio (Late Feb thru March)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yu6frp/shortterm_sublet_fully_furnished_brooklyn_heights/",
+"t": 1798312918,
+"author": "",
+"lists": [],
+"snippet": "Availability:** * Move in as early as February 26th * Move out by March 31st/April 1st * Slightly flexible on both ends **The Apartment:** * $360\u2026",
+"why": ""
+},
+{
+"id": "t3_1yu5lao",
+"title": "Several HPD Violations in New Apartment- What are our rights?!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yu5lao/several_hpd_violations_in_new_apartment_what_are/",
+"t": 1798312918,
+"author": "",
+"lists": [],
+"snippet": "For one, we did not sign up for electric heating or stove (I don't think I would have signed a lease with electric heating) and second, I might be ...",
+"why": ""
+},
+{
+"id": "t3_1yu3e19",
+"title": "Just purchased a row home and dealing with excessively loud neighbors. What are my options?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yu3e19/just_purchased_a_row_home_and_dealing_with/",
+"t": 1798312916,
+"author": "",
+"lists": [],
+"snippet": "However, this feels excessive. Here are the issues: Frequent, aggressive screaming and cursing, including at their children. Between the yelling and ...",
+"why": ""
+},
+{
+"id": "t3_1yu38te",
+"title": "How do you even start to prepare for home ownership?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yu38te/how_do_you_even_start_to_prepare_for_home/",
+"t": 1798312916,
+"author": "",
+"lists": [],
+"snippet": "I am 28 and have a goal of owning my own house and small piece of land someday. However, this seems just plain impossible. I take home about 3900 ...",
+"why": ""
+},
+{
+"id": "t3_1ytp7yj",
+"title": "What's Up With The Nativist Vitriol?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ytp7yj/whats_up_with_the_nativist_vitriol/",
+"t": 1798312914,
+"author": "",
+"lists": [],
+"snippet": "The entire concept of harboring disdain for tourists or non-native people living in your homeland is so third-world, beach destination coded. Not\u2026",
+"why": ""
+},
+{
+"id": "t3_1yu59c6",
+"title": "Why is there so much shattered glass around the PATH Journal square station?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yu59c6/why_is_there_so_much_shattered_glass_around_the/",
+"t": 1798312912,
+"author": "",
+"lists": [],
+"snippet": "A window from The Journal fell out of the building on December 14th and shattered. They did a half-assed job of cleaning it up.",
+"why": ""
+},
+{
+"id": "https://www.enterprise-journal.com/node/564259",
+"title": "James Madison vs Pitt Prediction, Pick, Fenway Bowl Odds for Saturday, Dec. 26",
+"sub": "",
+"where": "enterprise-journal.com",
+"url": "https://www.enterprise-journal.com/node/564259",
+"t": 1798311400,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Pitt Prediction, Pick, Fenway Bowl Odds for Saturday, Dec. 26. Details.. Sat, Dec 26 2026, 11:11am - 12:11pm. 578 hjkhgk, AL ...",
+"why": ""
+},
+{
+"id": "https://steady.page/en/16ef0f6d-99c4-4547-afdc-5a676fa01131/posts/eab463da-2676-407a-8eb0-fe8a8ed2c4bb/",
+"title": "LIVE: Fenway Bowl College Football Live : James Madison vs Pittsburgh\u2026 - nhl",
+"sub": "",
+"where": "steady.page",
+"url": "https://steady.page/en/16ef0f6d-99c4-4547-afdc-5a676fa01131/posts/eab463da-2676-407a-8eb0-fe8a8ed2c4bb/",
+"t": 1798311253,
+"author": "",
+"lists": [],
+"snippet": "Live coverage of the James Madison vs Pittsburgh NCAA College Football 2026 Pinstripe Bowl Game on ESPN, including live score, highlights and updated ...",
+"why": ""
+},
+{
+"id": "https://www.nwonewswatch.com/classifieds/events/community-events/2204468",
+"title": "[Free]*James Madison vs Pittsburgh - Live Score college Fenway Bowl In 26th December 2026",
+"sub": "",
+"where": "nwonewswatch.com",
+"url": "https://www.nwonewswatch.com/classifieds/events/community-events/2204468",
+"t": 1798310316,
+"author": "",
+"lists": [],
+"snippet": "[Free]*James Madison vs Pittsburgh - Live Score college Fenway Bowl In 26th December 2026 The 2026 Wasabi Fenway Bowl between the Pittsburgh ...",
+"why": ""
+},
+{
+"id": "https://hailfloridahail.com/a-florida-fan-s-college-football-bowl-game-viewing-guide-for-the-day-after-christmas-01masrm6n32f",
+"title": "A Florida fan's college football bowl game viewing guide for the day after Christmas",
+"sub": "",
+"where": "hailfloridahail.com",
+"url": "https://hailfloridahail.com/a-florida-fan-s-college-football-bowl-game-viewing-guide-for-the-day-after-christmas-01masrm6n32f",
+"t": 1798309825,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pitt\u2014Wasabi Fenway Bowl, 2:30 p.m. ET on ESPN. Remember when Billy Napier looked like the hottest name in coaching when he got ...",
+"why": ""
+},
+{
+"id": "https://www.nwonewswatch.com/classifieds/events/community-events/2204462",
+"title": "Fenway Bowl Live : James Madison Dukes vs Pittsburgh Panthers Live updates",
+"sub": "",
+"where": "nwonewswatch.com",
+"url": "https://www.nwonewswatch.com/classifieds/events/community-events/2204462",
+"t": 1798309712,
+"author": "",
+"lists": [],
+"snippet": "James Madison has a shot at its third 10-win season in four years as it faces Pittsburgh in the Fenway Bowl on Saturday. How to watch James Madison vs ...",
+"why": ""
+},
+{
+"id": "https://lasvegassportsbetting.com/james-madison-at-pittsburgh-ncaa-football-game-odds-picks-predictions-2026-12-26/",
+"title": "James Madison vs Pittsburgh Fenway Bowl Picks & Predictions - Las Vegas Sports Betting",
+"sub": "",
+"where": "lasvegassportsbetting.com",
+"url": "https://lasvegassportsbetting.com/james-madison-at-pittsburgh-ncaa-football-game-odds-picks-predictions-2026-12-26/",
+"t": 1798309294,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Pittsburgh Fenway Bowl Picks & Predictions. Dukes chase 10 wins as short-handed Panthers face Bowl Season test in Boston. by. LVSB ...",
+"why": ""
+},
 {
 "id": "t3_1ytmrhj",
 "title": "r/MovingtoNewJersey on Reddit: 1-Bedroom Apartment for Rent in New Brunswick, NJ",
@@ -6329,6 +6471,30 @@
 "why": ""
 },
 {
+"id": "https://www.sfchronicle.com/sports/article/sportscal-22597037.php",
+"title": "Bay Area sports calendar, Dec. 26-27 - San Francisco Chronicle",
+"sub": "",
+"where": "sfchronicle.com",
+"url": "https://www.sfchronicle.com/sports/article/sportscal-22597037.php",
+"t": 1798305805,
+"author": "",
+"lists": [],
+"snippet": "SATURDAY ; COLLEGE FOOTBALL ; 9a Pinstripe Bowl: Virginia vs. Northwestern KGO (7) KXTV (10) (1050) ; 11a Fenway Bowl: James Madison vs. Pittsburgh ESPN.",
+"why": ""
+},
+{
+"id": "https://www.rotowire.com/cfootball/article/college-football-dfs-draftkings-picks-and-strategy-for-saturday-december-26-153738",
+"title": "College Football DFS DraftKings CFB DFS December 26 2026 | RotoWire",
+"sub": "",
+"where": "rotowire.com",
+"url": "https://www.rotowire.com/cfootball/article/college-football-dfs-draftkings-picks-and-strategy-for-saturday-december-26-153738",
+"t": 1798304819,
+"author": "",
+"lists": [],
+"snippet": "2 p.m. ET: James Madison vs. Pittsburgh in the Fenway Bowl. 3:30 p.m. ET: Illinois vs. North Carolina in the Duke's Mayo Bowl. 5:30 p.m. ET ...",
+"why": ""
+},
+{
 "id": "https://www.cbssports.com/betting/news/james-madison-pittsburgh-odds-prediction-time-2026-fenway-bowl-picks/amp/",
 "title": "James Madison vs. Pittsburgh odds, prediction, time: 2026 Fenway Bowl picks from proven model",
 "sub": "",
@@ -6338,6 +6504,30 @@
 "author": "",
 "lists": [],
 "snippet": "Learn more. James Madison vs. Pittsburgh odds, prediction, time: 2026 Fenway Bowl picks from proven model.",
+"why": ""
+},
+{
+"id": "https://www.sportsline.com/insiders/james-madison-vs-pittsburgh-odds-picks-time-2026-fenway-bowl-prediction-from-proven-model/",
+"title": "James Madison vs. Pittsburgh odds, picks, time: 2026 Fenway Bowl prediction from proven model",
+"sub": "",
+"where": "sportsline.com",
+"url": "https://www.sportsline.com/insiders/james-madison-vs-pittsburgh-odds-picks-time-2026-fenway-bowl-prediction-from-proven-model/",
+"t": 1798302312,
+"author": "",
+"lists": [],
+"snippet": "If you click and sign up, place a wager or make a trade, we may receive compensation at no cost to you. James Madison vs. Pittsburgh odds, picks, time ...",
+"why": ""
+},
+{
+"id": "https://sports.yahoo.com/college-football/articles/poll-silliest-bowl-game-130000325.html",
+"title": "Poll: What's Silliest Bowl Game? - Yahoo Sports",
+"sub": "",
+"where": "sports.yahoo.com",
+"url": "https://sports.yahoo.com/college-football/articles/poll-silliest-bowl-game-130000325.html",
+"t": 1798301501,
+"author": "",
+"lists": [],
+"snippet": "Wasabi Fenway Bowl (James Madison vs. Pittsburgh) Duke's Mayo Bowl (Illinois vs. North Carolina) 68 Ventures Bowl (Marshall vs. Central Michigan)",
 "why": ""
 },
 {
@@ -6389,6 +6579,30 @@
 "why": ""
 },
 {
+"id": "https://www.newsbreak.com/western-iowa-today-500235/5092027515263-saturday-december-26-college-football-bowl-schedule",
+"title": "Saturday, December 26, College Football Bowl Schedule - NewsBreak",
+"sub": "",
+"where": "newsbreak.com",
+"url": "https://www.newsbreak.com/western-iowa-today-500235/5092027515263-saturday-december-26-college-football-bowl-schedule",
+"t": 1798299427,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Pittsburgh: 2:30 p.m. Dukes Mayo Bowl: Illinois vs North Carolina: 4:30 p.m. 68 Ventures Bowl: Marshall vs Central Michigan. 6:30 ...",
+"why": ""
+},
+{
+"id": "https://www.espn.com/watch?appName=espnPlay&bucketId=6200&id=d2ab3aac-20ca-4d6d-b84c-02db482df5e3&playertech=brightcove&roadblock=false&rb=true",
+"title": "Live Sports, Game Replays, Video Highlights - ESPN",
+"sub": "",
+"where": "espn.com",
+"url": "https://www.espn.com/watch?appName=espnPlay&bucketId=6200&id=d2ab3aac-20ca-4d6d-b84c-02db482df5e3&playertech=brightcove&roadblock=false&rb=true",
+"t": 1798298429,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh. NCAA Football ; Marshall vs. Central Michigan. NCAA Football ; Tampa Bay Lightning vs. Florida Panthers. NHL.",
+"why": ""
+},
+{
 "id": "https://x.com/gameonpaper/status/2136843220718084182/photo/1",
 "title": "Game on Paper - X",
 "sub": "",
@@ -6398,6 +6612,18 @@
 "author": "",
 "lists": [],
 "snippet": "Fenway Bowl: James Madison vs. Pitt Game on Paper projection: James Madison by 3.8 Full game preview: gameonpaper.com/game/401874418.",
+"why": ""
+},
+{
+"id": "https://www.midfloridanewspapers.com/highlands_news-sun/sports-on-tv-saturday-dec-26/article_e246255b-88a6-44c1-a425-c04fa9b28bf9.html",
+"title": "Sports on TV: Saturday, Dec. 26 | Highlands News-Sun | midfloridanewspapers.com",
+"sub": "",
+"where": "midfloridanewspapers.com",
+"url": "https://www.midfloridanewspapers.com/highlands_news-sun/sports-on-tv-saturday-dec-26/article_e246255b-88a6-44c1-a425-c04fa9b28bf9.html",
+"t": 1798298019,
+"author": "",
+"lists": [],
+"snippet": "ABC \u2014 Bad Boy Mowers Pinstripe Bowl: Virginia vs. Northwestern, New York. 2 p.m.. ESPN \u2014 Wasabi Fenway Bowl: James Madison vs. Pittsburgh, Boston.",
 "why": ""
 },
 {
@@ -12963,236 +13189,8 @@
 "lists": [],
 "snippet": "12 votes, 15 comments. According to the Hoboken Police Department, the shooter has been apprehended. However, what I find incredibly disturbing ...",
 "why": ""
-},
-{
-"id": "t3_1yrewos",
-"title": "Things to do for homeless person on Christmas day in Hoboken?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yrewos/things_to_do_for_homeless_person_on_christmas_day/",
-"t": 1797986616,
-"author": "",
-"lists": [],
-"snippet": "My shelter is probably going to kick me out for the day on Xmas, what are some low-cost or fun things to do that day? I got 40 bucks on me I'm\u2026",
-"why": ""
-},
-{
-"id": "t3_1yre62r",
-"title": "Lost keys between 2-8th on adam's. has a spiderman key on the chain if found",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yre62r/lost_keys_between_28th_on_adams_has_a_spiderman/",
-"t": 1797986616,
-"author": "",
-"lists": [],
-"snippet": "Checked the gym I thought I thought I left them in & walked my commute back home. they may have fell out of pocket while citi biking home home\u2026",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/game3a3e92b5e",
-"title": "Junior Varsity Girls Basketball LIVE Arts vs. Chatham Dec 22, 2026 - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/game3a3e92b5e",
-"t": 1797986449,
-"author": "",
-"lists": [],
-"snippet": "Chatham vs Arts - Girls Junior Varsity Basketball 12/22/2026 | Watch Live & On Demand. Arts High School vs. Chatham High School. LIVE.",
-"why": ""
-},
-{
-"id": "https://www.leader-call.com/sports/football-on-tv-dec-23-29/article_f73e96a8-32ae-4b71-8fd4-1d4cf63556f3.html",
-"title": "Football on TV Dec. 23-29 | Sports - Laurel Leader-Call",
-"sub": "",
-"where": "leader-call.com",
-"url": "https://www.leader-call.com/sports/football-on-tv-dec-23-29/article_f73e96a8-32ae-4b71-8fd4-1d4cf63556f3.html",
-"t": 1797986147,
-"author": "",
-"lists": [],
-"snippet": "1 p.m. ESPN \u2014 Fenway Bowl, James Madison vs. Pittsburgh. 2:30 p.m. ABC \u2014 Duke's Mayo Bowl, Illinois vs. North Carolina. 4:30 p.m. ESPN \u2014 66 Ventures ...",
-"why": ""
-},
-{
-"id": "t3_1yrb7k7",
-"title": "STILL AVAILABLE - $2,966 1 Bedroom Next to the park",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrb7k7/still_available_2966_1_bedroom_next_to_the_park/",
-"t": 1797985735,
-"author": "",
-"lists": [],
-"snippet": "Beautiful, modern, and clean apartment 1 block away from botanical gardens! We are looking for someone to take over our lease as we move to relocate ...",
-"why": ""
-},
-{
-"id": "t3_1yre25h",
-"title": "need help between corporate housing options: 95 wall, 555ten, 777 6th avenur apartments",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yre25h/need_help_between_corporate_housing_options_95/",
-"t": 1797985735,
-"author": "",
-"lists": [],
-"snippet": "hi all! i'm moving to NYC in january and i've been weighing my corporate housing options. my office is in the chelsea area. would love any insight ...",
-"why": ""
-},
-{
-"id": "https://www.athletic.net/CrossCountry/meet/285916/info",
-"title": "Longmeadow vs Westfield vs SICS (Boys only) 2026 - Meet Info - Cross Country Meet - Athletic.net",
-"sub": "",
-"where": "athletic.net",
-"url": "https://www.athletic.net/CrossCountry/meet/285916/info",
-"t": 1797985535,
-"author": "",
-"lists": [],
-"snippet": "Longmeadow vs Westfield vs SICS (Boys only) 2026 cross country meet on September 15, 2026 at Park Square, Westfield, MA. Results, team scores ...",
-"why": ""
-},
-{
-"id": "t3_1yrdu7p",
-"title": "NJJ Tuesday Edition -- \"Jersey City Wirez\" Under Consideration in Alleged NFL Expansion Talks",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrdu7p/njj_tuesday_edition_jersey_city_wirez_under/",
-"t": 1797984812,
-"author": "",
-"lists": [],
-"snippet": "LOUISVILLE, OAKLAND and Alberta -- and our fair Jersey City! -- are reported to be under consideration for a seriously-pondered 2030 NFL ...",
-"why": ""
-},
-{
-"id": "t3_1yrdmsd",
-"title": "Jersey ave light rail",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrdmsd/jersey_ave_light_rail/",
-"t": 1797984812,
-"author": "",
-"lists": [],
-"snippet": "Join. Jersey ave light rail. Heads up, transit police are at this station. Upvote 0. Downvote 3 Go to comments. Share. Comments Section.",
-"why": ""
-},
-{
-"id": "t3_1yrdc6e",
-"title": "Free fades",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrdc6e/free_fades/",
-"t": 1797984812,
-"author": "",
-"lists": [],
-"snippet": "To anyone stealing packages, especially the crackhead that stole the pillows my wife bought for my birthday, I'll run the fade with you.",
-"why": ""
-},
-{
-"id": "t3_1yrensl",
-"title": "PATH Signal failure",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrensl/path_signal_failure/",
-"t": 1797984812,
-"author": "",
-"lists": [],
-"snippet": "Vibe coded signals I fear.",
-"why": ""
-},
-{
-"id": "t3_1yrdox2",
-"title": "Ricotta",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrdox2/ricotta/",
-"t": 1797984812,
-"author": "",
-"lists": [],
-"snippet": "Anyone know of a spot that sells fresh ricotta? Willing to travel.",
-"why": ""
-},
-{
-"id": "t3_1yredsq",
-"title": "Tints and no front plate, how often, if at all are they enforced?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yredsq/tints_and_no_front_plate_how_often_if_at_all_are/",
-"t": 1797983904,
-"author": "",
-"lists": [],
-"snippet": "Hello everyone, just bought my new car and I'm going to get tints soon, 35% windshield, 15 front windows and 5% all other windows and I wanted to ...",
-"why": ""
-},
-{
-"id": "t3_1yrdev4",
-"title": "Recc Needed: Restaurants that host Private Rooms/Parties",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yrdev4/recc_needed_restaurants_that_host_private/",
-"t": 1797983904,
-"author": "",
-"lists": [],
-"snippet": "I'm hosting a roughly 40 person party for my mother and am looking for recommendations for restaurants in Central/North Jersey that have good ...",
-"why": ""
-},
-{
-"id": "t3_1yrdjh6",
-"title": "Got the keys! Dublin \u20ac515,000 3.2%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrdjh6/got_the_keys_dublin_515000_32/",
-"t": 1797983011,
-"author": "",
-"lists": [],
-"snippet": "Got the keys 17th Dec, only now have the energy to post here it was a long road.",
-"why": ""
-},
-{
-"id": "t3_1yrd8l2",
-"title": "Loan Estimate check",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrd8l2/loan_estimate_check/",
-"t": 1797983011,
-"author": "",
-"lists": [],
-"snippet": "We shopped around and this was the best interest rate we could secure here in SE Virginia. Does anything look off before we sign? We have good\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrcpk3",
-"title": "Attorneys are now involved",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrcpk3/attorneys_are_now_involved/",
-"t": 1797983011,
-"author": "",
-"lists": [],
-"snippet": "10 votes, 25 comments. So I've been under contract since October to purchase this house. To give context it is a flip house but I have done my ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam138d6dfa76",
-"title": "Varsity Boys Basketball Leetonia vs. Maplewood Dec 22, 2026 - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam138d6dfa76",
-"t": 1797982117,
-"author": "",
-"lists": [],
-"snippet": "Maplewood vs Leetonia - Boys Varsity Basketball 12/22/2026 | Watch Live & On Demand. Leetonia High School vs. Maplewood High School.",
-"why": ""
-},
-{
-"id": "t3_1yr9gol",
-"title": "Looking for Roommate / Group - Weekend of Jan 15 move-in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yr9gol/looking_for_roommate_group_weekend_of_jan_15/",
-"t": 1797981524,
-"author": "",
-"lists": [],
-"snippet": "I am a 23 year old Investment Banking analyst being relocated to New York in mid January. I am open to joining a group or finding 1-2 people to ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 119
+"checked_today": 125
 }
