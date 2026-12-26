@@ -1,5 +1,5 @@
 {
-"checked": 1798327563,
+"checked": 1798328460,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1688,48 +1688,6 @@
 "nj"
 ],
 "snippet": "Heard it's the Wild West out there. What's the best way to commute to the city this evening?",
-"why": ""
-},
-{
-"id": "t3_1yjc7j0",
-"title": "ISO a room/apartment, March 1st move in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjc7j0/iso_a_roomapartment_march_1st_move_in/",
-"t": 1797118746,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "My current sublease ends in March, so I'm looking for a room in an existing apartment or a potential lease takeover. I'm also open to finding a new ...",
-"why": ""
-},
-{
-"id": "t3_1yje703",
-"title": "Is an early morning move worth it in Brooklyn?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yje703/is_an_early_morning_move_worth_it_in_brooklyn/",
-"t": 1797118742,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Moving from a third floor walkup to another apartment nearby. No elevator at either place, unfortunately. I'm looking at Northeastern Movers and\u2026",
-"why": ""
-},
-{
-"id": "t3_1yjg6fp",
-"title": "Considering an apartment around Pacific and Kingston in Crown Heights - Vibes?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yjg6fp/considering_an_apartment_around_pacific_and/",
-"t": 1797118742,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Exactly what it says! My roommates and I are all 10 yr+ New Yorkers but I don't know Crown Heights as well as other neighborhoods.",
 "why": ""
 }
 ],
@@ -6059,6 +6017,18 @@
 ],
 "held": [
 {
+"id": "t3_1yu3vjh",
+"title": "Need some advice regarding new home build",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yu3vjh/need_some_advice_regarding_new_home_build/",
+"t": 1798328420,
+"author": "",
+"lists": [],
+"snippet": "Hey folks. Looking for some advice here. I own 5 acres of land in rural southeast US. Land is already set with utilities but needs septic.",
+"why": ""
+},
+{
 "id": "t3_1yuaiok",
 "title": "Thinking about moving to NYC. Born and raised in Rockland, spent last 10 years in South ...",
 "sub": "movingtoNYC",
@@ -10095,11 +10065,11 @@
 "title": "Is building your own home really even worth it anymore?",
 "sub": "RealEstate",
 "where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ysjf1n/is_building_your_own_home_really_even_worth_it/",
+"url": "https://www.reddit.com/r/RealEstate/comments/1ysjf1n/is_building_your_own_home_really_even_worth_it/video/",
 "t": 1798144554,
 "author": "",
 "lists": [],
-"snippet": "The lots I found the area are about 100k for .33 acre plots, my wife is a designer and I know an architect who could do all the drawing but the ...",
+"snippet": "111 votes, 152 comments. I've been looking at homes in the Austin area and I decided to move on to looking for empty lots.",
 "why": ""
 },
 {
@@ -13245,20 +13215,8 @@
 "lists": [],
 "snippet": "I have a few holes in my apartment that are big enough for roaches to come through. I'm not sure how to fix them. I've been told that caulk will\u2026",
 "why": ""
-},
-{
-"id": "t3_1yrknx0",
-"title": "We Did IT! Sac 382k @ 6.5%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrknx0/we_did_it_sac_382k_65/",
-"t": 1798005572,
-"author": "",
-"lists": [],
-"snippet": "Congrats. Someone gotta figure out these interest rates though, ho lee shit. Because after 30 years, yeah you bought yourself a nice home, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 112
+"checked_today": 111
 }
