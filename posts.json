@@ -1,5 +1,5 @@
 {
-"checked": 1798251483,
+"checked": 1798253888,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1745,16 +1745,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yolz2o",
-"t": 1797688624,
-"topics": []
-},
-{
-"id": "t3_1yom7as",
-"t": 1797688624,
-"topics": []
-},
 {
 "id": "t3_1yoli6k",
 "t": 1797688624,
@@ -5947,9 +5937,43 @@
 "id": "t3_1ytmtla",
 "t": 1798251433,
 "topics": []
+},
+{
+"id": "t3_1ytpe65",
+"t": 1798253843,
+"topics": []
+},
+{
+"id": "t3_1ytpqwh",
+"t": 1798253843,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ytpe65",
+"title": "Where is the best Hot Chocolate in the area?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ytpe65/where_is_the_best_hot_chocolate_in_the_area/",
+"t": 1798253843,
+"author": "",
+"lists": [],
+"snippet": "I have a hankering for Hot Chocolate. Where do you get your favorite?",
+"why": ""
+},
+{
+"id": "t3_1ytpqwh",
+"title": "$18.20 for McShaker Fries at McDonalds",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ytpqwh/1820_for_mcshaker_fries_at_mcdonalds/",
+"t": 1798253843,
+"author": "",
+"lists": [],
+"snippet": "Lol, a McDonalds outlet in Jersey City's charging $18.20 for McShaker Fries!!! Upvote 0. Downvote 2 Go to comments",
+"why": ""
+},
 {
 "id": "t3_1ytmtla",
 "title": "Where y'all at",
@@ -13125,32 +13149,8 @@
 "lists": [],
 "snippet": "They delivered my package to the wrong address. Does anyone know where this is?",
 "why": ""
-},
-{
-"id": "t3_1yqqdxr",
-"title": "Downtown Parking Spot for Rent? - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yqqdxr/downtown_parking_spot_for_rent/",
-"t": 1797945123,
-"author": "",
-"lists": [],
-"snippet": "Recognize the impossibility of this, but checking in to see if anyone knows of someone potentially renting out their parking spot in downtown\u2026",
-"why": ""
-},
-{
-"id": "t3_1yqmnej",
-"title": "[Lease Takeover / Sublet] Furnished 1BR/1BA Loft in Union City (15 min to Times Square)",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yqmnej/lease_takeover_sublet_furnished_1br1ba_loft_in/",
-"t": 1797945123,
-"author": "",
-"lists": [],
-"snippet": "Looking for someone to take over my furnished 1 bed / 1 bath loft (\"The Monastery\") at 621 14th St #1 in Union City, NJ, starting January 1, 2027\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 96
+"checked_today": 98
 }
