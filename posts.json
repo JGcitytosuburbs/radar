@@ -1,5 +1,5 @@
 {
-"checked": 1798248775,
+"checked": 1798249675,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1759,11 +1759,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yohna2",
-"t": 1797669762,
-"topics": []
-},
 {
 "id": "t3_1yon7ib",
 "t": 1797688624,
@@ -5961,9 +5956,26 @@
 "schools",
 "family"
 ]
+},
+{
+"id": "t3_1ytnis1",
+"t": 1798249630,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ytnis1",
+"title": "Personal trainer looking to take on more clients!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ytnis1/personal_trainer_looking_to_take_on_more_clients/",
+"t": 1798249630,
+"author": "",
+"lists": [],
+"snippet": "Personal trainer looking to take on more clients! DM for my rate and website! Upvote 1. Downvote 2 Go to comments",
+"why": ""
+},
 {
 "id": "t3_1yto2xk",
 "title": "What are the first things you should do after buying your first home?",
@@ -13151,20 +13163,8 @@
 "lists": [],
 "snippet": "RFH: An Incredible Comeback in a Great Hockey Game! I was in Red Bank tonight to watch the Westfield vs. RFH game. With both teams coming into the ...",
 "why": ""
-},
-{
-"id": "https://www.bleachernation.com/picks/2026/12/21/james-madison-vs-coppin-state-prediction-spread-total-points-moneyline-picks-tuesday-december-22-2026/",
-"title": "James Madison vs. Coppin State Prediction: Spread, Total Points, Moneyline Picks - Bleacher Nation",
-"sub": "",
-"where": "bleachernation.com",
-"url": "https://www.bleachernation.com/picks/2026/12/21/james-madison-vs-coppin-state-prediction-spread-total-points-moneyline-picks-tuesday-december-22-2026/",
-"t": 1797935772,
-"author": "",
-"lists": [],
-"snippet": "The game airs at 3 p.m. ET on ESPN+. The matchup's point total is set at 138.5. James Madison vs. Coppin State Odds. James Madison odds ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 93
+"checked_today": 94
 }
