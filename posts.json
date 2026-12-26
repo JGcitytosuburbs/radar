@@ -1,5 +1,5 @@
 {
-"checked": 1798320005,
+"checked": 1798323066,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -16,6 +16,21 @@
 ],
 "snippet": "Preferably on first floor, if not the building must have an elevator A standing shower would be great but a tub works too Budget is $2600 max.",
 "why": ""
+},
+{
+"id": "t3_1yu8zbw",
+"title": "Are people still moving to NJ? Specifically northern or central jersey?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yu8zbw/are_people_still_moving_to_nj_specifically/",
+"t": 1798316230,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "Im asking if people are still moving to jersey in drives like they are say north and south Carolina? Ive been here plenty and theres always tons ...",
+"why": "Moving to New Jersey"
 },
 {
 "id": "t3_1ytzcg6",
@@ -1752,19 +1767,19 @@
 "topics": [
 {
 "key": "commute",
-"count": 30
+"count": 31
 },
 {
 "key": "afford",
-"count": 24
+"count": 25
+},
+{
+"key": "family",
+"count": 20
 },
 {
 "key": "schools",
 "count": 20
-},
-{
-"key": "family",
-"count": 19
 },
 {
 "key": "towns",
@@ -1784,41 +1799,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yp08y8",
-"t": 1797725771,
-"topics": []
-},
-{
-"id": "t3_1yp00pe",
-"t": 1797725771,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/morristown-wrestling-wins-team-race-at-clifton-mustang-invitational.html",
-"t": 1797723733,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/girls/match/crescenta-valley-la-crescenta-vs-montclair/jv/12-19-2026/?c=aeb63cc6-bf25-4563-8155-654523514b91",
-"t": 1797718001,
-"topics": []
-},
-{
-"id": "t3_1yp1lhn",
-"t": 1797731376,
-"topics": []
-},
-{
-"id": "t3_1yp2m0b",
-"t": 1797731376,
-"topics": []
-},
-{
-"id": "t3_1yp1yjg",
-"t": 1797731376,
-"topics": []
-},
 {
 "id": "t3_1yp2208",
 "t": 1797731380,
@@ -5990,9 +5970,134 @@
 "id": "t3_1yu9iva",
 "t": 1798319963,
 "topics": []
+},
+{
+"id": "t3_1yu8zbw",
+"t": 1798316230,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yuaf3s",
+"t": 1798323016,
+"topics": []
+},
+{
+"id": "t3_1yu9wz3",
+"t": 1798323016,
+"topics": []
+},
+{
+"id": "t3_1yuawgb",
+"t": 1798323020,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yuaiwv",
+"t": 1798323020,
+"topics": []
+},
+{
+"id": "t3_1yuayks",
+"t": 1798323020,
+"topics": []
+},
+{
+"id": "t3_1yuak6p",
+"t": 1798323026,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yuak6p",
+"title": "Looking for a 1bd in in Astoria (3.2k budget)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yuak6p/looking_for_a_1bd_in_in_astoria_32k_budget/",
+"t": 1798323026,
+"author": "",
+"lists": [],
+"snippet": "Hi folks. Just accepted a job offer in NYC and looking for a fairly decent 1bd in astoria towards the busier areas with resturants / bars.",
+"why": ""
+},
+{
+"id": "t3_1yu9r9p",
+"title": "Rates or customer service",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yu9r9p/rates_or_customer_service/",
+"t": 1798323024,
+"author": "",
+"lists": [],
+"snippet": "As a first time buyer, what do you feel is more important from a mortgage company, rock bottom rates or great customer service.",
+"why": ""
+},
+{
+"id": "t3_1yuawgb",
+"title": "RIP Squirrels of Lincoln Park",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuawgb/rip_squirrels_of_lincoln_park/",
+"t": 1798323020,
+"author": "",
+"lists": [],
+"snippet": "Does anyone, who walks Lincoln Park with dogs or kids, notice a large amount of dead squirrels lying everywhere lately? This is mostly by the\u2026",
+"why": ""
+},
+{
+"id": "t3_1yuaiwv",
+"title": "Top 5 grocery stores I'd rather see across from JSQ than a WholeFoods",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuaiwv/top_5_grocery_stores_id_rather_see_across_from/",
+"t": 1798323020,
+"author": "",
+"lists": [],
+"snippet": "Garden Farm Market A mega Patel's Aldi Lidl Pathmark They just fit the character and vibe of JSQ so much more\u2026",
+"why": ""
+},
+{
+"id": "t3_1yuayks",
+"title": "Is this sound normal/safe in a highrise?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuayks/is_this_sound_normalsafe_in_a_highrise/",
+"t": 1798323020,
+"author": "",
+"lists": [],
+"snippet": "A friend of mine who lives in The Journal sent this to me during the storm. It's her first time living in a highrise.",
+"why": ""
+},
+{
+"id": "t3_1yuaf3s",
+"title": "Polar Express train rides canceled today in Whippany",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yuaf3s/polar_express_train_rides_canceled_today_in/",
+"t": 1798323016,
+"author": "",
+"lists": [],
+"snippet": "Families buy these tickets in the summertime, they can be hard to get. Their Instagram post says they're having technical problems.",
+"why": ""
+},
+{
+"id": "t3_1yu9wz3",
+"title": "Best ramen spot in Northern Jersey now that Batten Ramen closed down? Go!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yu9wz3/best_ramen_spot_in_northern_jersey_now_that/",
+"t": 1798323016,
+"author": "",
+"lists": [],
+"snippet": "You will not like the answer. But Jinya Ramen works for me. Its near Totowa. I know it's a chain. But it hits the spot for me.",
+"why": ""
+},
 {
 "id": "t3_1yu925b",
 "title": "how much should i spend on rent?",
@@ -6042,6 +6147,18 @@
 "why": ""
 },
 {
+"id": "https://www.coinbase.com/predictions/event/KXNCAAFTOTAL-26DEC26JMUPITT",
+"title": "James Madison vs Pittsburgh: Total Points | Prediction Markets - Coinbase",
+"sub": "",
+"where": "coinbase.com",
+"url": "https://www.coinbase.com/predictions/event/KXNCAAFTOTAL-26DEC26JMUPITT",
+"t": 1798319541,
+"author": "",
+"lists": [],
+"snippet": "Live odds for \u201cJames Madison vs Pittsburgh: Total Points\u201d: Over 31.5 points leads at 99%. Trade on the future with Coinbase Predictions.",
+"why": ""
+},
+{
 "id": "t3_1yu92cn",
 "title": "NJ Discord for Events and Socializing",
 "sub": "newjersey",
@@ -6087,6 +6204,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi! I am born and raised in nyc and am looking to move out of a toxic household. Right now I live with my family in the Bronx, ...",
+"why": ""
+},
+{
+"id": "https://www.sportsbettingdime.com/news/college-football/james-madison-vs-pitt-player-props-fenway-bowl/",
+"title": "James Madison vs Pitt Player Props & Best Prop Bets for the Fenway Bowl - Sports Betting Dime",
+"sub": "",
+"where": "sportsbettingdime.com",
+"url": "https://www.sportsbettingdime.com/news/college-football/james-madison-vs-pitt-player-props-fenway-bowl/",
+"t": 1798317443,
+"author": "",
+"lists": [],
+"snippet": "See James Madison vs Pitt player props and Fenway Bowl touchdown picks, including the target prices for Seth Cromwell, JC Evans and Malik Knight.",
 "why": ""
 },
 {
@@ -6174,6 +6303,18 @@
 "why": ""
 },
 {
+"id": "https://247sports.com/article/pitt-volleyball-keegan-cook-dan-fisher-294841242/",
+"title": "Keegan Cook joins Pitt Volleyball as top assistant/GM without many moves to make",
+"sub": "",
+"where": "247sports.com",
+"url": "https://247sports.com/article/pitt-volleyball-keegan-cook-dan-fisher-294841242/",
+"t": 1798316011,
+"author": "",
+"lists": [],
+"snippet": "Few players expected to depart as Pitt finalizes roster for 2027 season. James Santelli 7 hrs 3. Fenway Bowl Picks: James Madison vs.",
+"why": ""
+},
+{
 "id": "https://www.prizepicks.com/playbook-article/james-madison-vs-pittsburgh-prediction-picks-fenway-bowl-december-24",
 "title": "James Madison vs. Pittsburgh Prediction, Christmas Eve Picks - 12/24/26 - PrizePicks",
 "sub": "",
@@ -6183,6 +6324,30 @@
 "author": "",
 "lists": [],
 "snippet": "Our James Madison vs. Pittsburgh prediction and picks for the Fenway Bowl on Saturday, December 26, are headlined by JC Evans and Blue Hicks.",
+"why": ""
+},
+{
+"id": "https://www.newsbreak.com/cbs-sports-1740733/5092398902032-james-madison-vs-pittsburgh-odds-prediction-time-2026-fenway-bowl-picks-from-proven-model",
+"title": "James Madison vs. Pittsburgh odds, prediction, time: 2026 Fenway Bowl picks from proven model",
+"sub": "",
+"where": "newsbreak.com",
+"url": "https://www.newsbreak.com/cbs-sports-1740733/5092398902032-james-madison-vs-pittsburgh-odds-prediction-time-2026-fenway-bowl-picks-from-proven-model",
+"t": 1798314825,
+"author": "",
+"lists": [],
+"snippet": "Pittsburgh vs. James Madison odds. James Madison vs. Pittsburgh spread. James Madison -8. James Madison vs.",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=HUhAFCG_pNY",
+"title": "Pittsburgh vs James Madison LIVE | College Football LIVE | NCAAF LIVE - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=HUhAFCG_pNY",
+"t": 1798314822,
+"author": "",
+"lists": [],
+"snippet": "... Madison vs Pittsburgh James Madison vs Pittsburgh College Football College Football College Football LIVE NCAAF LIVE NCAAF NCAA Football NCAA ...",
 "why": ""
 },
 {
@@ -13048,152 +13213,8 @@
 "lists": [],
 "snippet": "Not to push people away from animal rescue shelters but I would steer clear from SSR. We had a horrible experience. I'd prefer to take this out ...",
 "why": ""
-},
-{
-"id": "t3_1yrgvbp",
-"title": "Solomon hosts meeting with McGinley Square board on 128 Glenwood Ave.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrgvbp/solomon_hosts_meeting_with_mcginley_square_board/",
-"t": 1797999262,
-"author": "",
-"lists": [],
-"snippet": "https://hudsoncountyview.com/solomon-hosts-meeting-with-mcginley-square-board-on-128-glenwood-ave/",
-"why": ""
-},
-{
-"id": "t3_1yrh604",
-"title": "Payment options for the Liberty State Park parking lot monthly ticket",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrh604/payment_options_for_the_liberty_state_park/",
-"t": 1797999262,
-"author": "",
-"lists": [],
-"snippet": "Went to the terminal at the Liberty State Park Light Rail station to buy a monthly parking ticket as usual and noticed, that only daily ...",
-"why": ""
-},
-{
-"id": "t3_1yrh3sm",
-"title": "I HATE RT 22",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yrh3sm/i_hate_rt_22/",
-"t": 1797998347,
-"author": "",
-"lists": [],
-"snippet": "Everytime I come to union and drive on rt 22 i almost get into an accident. THREEE different times just now did someone crash into me wtf is ...",
-"why": ""
-},
-{
-"id": "t3_1yrhl1h",
-"title": "Single homeowners, what made you decide to buy property on your own?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrhl1h/single_homeowners_what_made_you_decide_to_buy/video/",
-"t": 1797997469,
-"author": "",
-"lists": [],
-"snippet": "73 votes, 121 comments. Hi! I'm 29F, single, and considering purchasing my own home in the next few months. I've lived independently for the past\u2026",
-"why": ""
-},
-{
-"id": "t3_1yri5qs",
-"title": "we did it! raleigh triangle 400k 6.525%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yri5qs/we_did_it_raleigh_triangle_400k_6525/",
-"t": 1797997469,
-"author": "",
-"lists": [],
-"snippet": "i posted a month ago about the fthb anxiety and here's my update! everything went so incredibly smooth and we closed perfectly. to think i went ...",
-"why": ""
-},
-{
-"id": "t3_1yricb0",
-"title": "Edmonton. 170k. 5.24% in 2024.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yricb0/edmonton_170k_524_in_2024/",
-"t": 1797997469,
-"author": "",
-"lists": [],
-"snippet": "Did I screw myself or was that a smart decision? Lol. It's a 3 bed 1.5 bath 1980 condo townhouse.",
-"why": ""
-},
-{
-"id": "https://statz.ai/college-football/games/james-madison-vs-north-carolina-prediction-2024-09-21/team-stats",
-"title": "James Madison vs North Carolina Team Stats - Week 4",
-"sub": "",
-"where": "statz.ai",
-"url": "https://statz.ai/college-football/games/james-madison-vs-north-carolina-prediction-2024-09-21/team-stats",
-"t": 1797996890,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs North Carolina team stats (James Madison 70, North Carolina 50): total, passing and rushing yards, first downs, third and fourth ...",
-"why": ""
-},
-{
-"id": "t3_1yrhyw1",
-"title": "Need some advice Rent stabilized renewal/ledger",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrhyw1/need_some_advice_rent_stabilized_renewalledger/",
-"t": 1797995648,
-"author": "",
-"lists": [],
-"snippet": "I received a rent stabilized lease renewal in the mail earlier this month December 2026 it says that your current lease is expiring on 2/28/27. I\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrf008",
-"title": "Looking to rent a one bedroom in Forest Hills.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrf008/looking_to_rent_a_one_bedroom_in_forest_hills/",
-"t": 1797995648,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone ! Looking to rent a one bedroom in Forest Hills. If anyone has any leads please let me know ! Can move towards end Jan.",
-"why": ""
-},
-{
-"id": "t3_1yrbeyp",
-"title": "LIC Luxury 2BR | ~$5,990 Net Effective | Mid-January Lease Takeover",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrbeyp/lic_luxury_2br_5990_net_effective_midjanuary/",
-"t": 1797995648,
-"author": "",
-"lists": [],
-"snippet": "The first photo is the sunset from our living room. You get the same Manhattan skyline from the main bedroom, too. We're looking for someone to ...",
-"why": ""
-},
-{
-"id": "https://www.city-data.com/restaurants/IL/la-bamba-chicago-inc.html",
-"title": "La Bamba Chicago , Inc, 122 W MADISON ST, Chicago, IL 60602 - City-Data.com",
-"sub": "",
-"where": "city-data.com",
-"url": "https://www.city-data.com/restaurants/IL/la-bamba-chicago-inc.html",
-"t": 1797992046,
-"author": "",
-"lists": [],
-"snippet": "La Bamba Chicago , Inc, 122 W MADISON ST, Chicago, IL 60602 - Restaurant inspection findings and violations.",
-"why": ""
-},
-{
-"id": "t3_1yrfzsp",
-"title": "Got the keys! Minnesota 712k 6.625% VA",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrfzsp/got_the_keys_minnesota_712k_6625_va/",
-"t": 1797992037,
-"author": "",
-"lists": [],
-"snippet": "Congratulations!! That fireplace and wall are incredible, enjoy your new home!!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 107
+"checked_today": 109
 }
