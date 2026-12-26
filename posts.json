@@ -1,8 +1,22 @@
 {
-"checked": 1798324502,
+"checked": 1798326656,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yub4ua",
+"title": "NJ or CT?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yub4ua/nj_or_ct/",
+"t": 1798326645,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Currently located in CT, we have children. We make right around 100k a year, currently renting. And I was just wondering if NJ would maybe be ...",
+"why": ""
+},
 {
 "id": "t3_1yu8fcz",
 "title": "ISO expansive studio or 1 Bed in Astoria or Sunnyside",
@@ -1775,7 +1789,7 @@
 },
 {
 "key": "family",
-"count": 20
+"count": 21
 },
 {
 "key": "schools",
@@ -1799,36 +1813,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yp2208",
-"t": 1797731380,
-"topics": []
-},
-{
-"id": "t3_1yp0031",
-"t": 1797731386,
-"topics": []
-},
-{
-"id": "t3_1yp1a3a",
-"t": 1797731386,
-"topics": []
-},
-{
-"id": "t3_1yp3a3f",
-"t": 1797735623,
-"topics": []
-},
-{
-"id": "t3_1yp3kog",
-"t": 1797739036,
-"topics": []
-},
-{
-"id": "t3_1yp4g6o",
-"t": 1797739036,
-"topics": []
-},
 {
 "id": "t3_1yp3r9j",
 "t": 1797739036,
@@ -6011,9 +5995,101 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yubzgy",
+"t": 1798326603,
+"topics": []
+},
+{
+"id": "t3_1yub8qx",
+"t": 1798326603,
+"topics": []
+},
+{
+"id": "t3_1yubasw",
+"t": 1798326607,
+"topics": []
+},
+{
+"id": "t3_1yuc84k",
+"t": 1798326607,
+"topics": []
+},
+{
+"id": "t3_1yuaiok",
+"t": 1798326610,
+"topics": []
+},
+{
+"id": "t3_1yub4ua",
+"t": 1798326645,
+"topics": [
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yuaiok",
+"title": "Thinking about moving to NYC. Born and raised in Rockland, spent last 10 years in South ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yuaiok/thinking_about_moving_to_nyc_born_and_raised_in/",
+"t": 1798326610,
+"author": "",
+"lists": [],
+"snippet": "NYC was always a preffered destination of mine, and I always had a goal to eventually move there. South Florida always intrigued me, so moved there in ...",
+"why": ""
+},
+{
+"id": "t3_1yubasw",
+"title": "CUNJ Speech Saturday -- William Pitt's \"On the Right of Taxing America\" (1766) -- 12-26-26",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yubasw/cunj_speech_saturday_william_pitts_on_the_right/",
+"t": 1798326607,
+"author": "",
+"lists": [],
+"snippet": "As the video description starts, you'll have to turn your screen or your head sideways after the introductory remarks, or else leave it as it\u2026",
+"why": ""
+},
+{
+"id": "t3_1yuc84k",
+"title": "Lush Newport Centre Boxing Day Sale!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuc84k/lush_newport_centre_boxing_day_sale/",
+"t": 1798326607,
+"author": "",
+"lists": [],
+"snippet": "unbeknownst to me, Lush is still having their boxing day sale given their store closure. they have lots of good stuff! I got my son a ton of bath\u2026",
+"why": ""
+},
+{
+"id": "t3_1yubzgy",
+"title": "What's goin on at RT 22 East in Union?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yubzgy/whats_goin_on_at_rt_22_east_in_union/",
+"t": 1798326603,
+"author": "",
+"lists": [],
+"snippet": "Past Krispy Kreme it's bumper to bumper traffic. I see signs indicating to go to the right lane with a lot of cop cars up ahead when I passed\u2026",
+"why": ""
+},
+{
+"id": "t3_1yub8qx",
+"title": "Rehoming Such a Lovely Cat",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yub8qx/rehoming_such_a_lovely_cat/",
+"t": 1798326603,
+"author": "",
+"lists": [],
+"snippet": "What a beauty. Tabbies are the best.",
+"why": ""
+},
 {
 "id": "t3_1yuak6p",
 "title": "Looking for a 1bd in in Astoria (3.2k budget)",
@@ -6072,6 +6148,18 @@
 "author": "",
 "lists": [],
 "snippet": "A friend of mine who lives in The Journal sent this to me during the storm. It's her first time living in a highrise.",
+"why": ""
+},
+{
+"id": "https://247sports.com/college/notre-dame/reply/294866635/",
+"title": "James Madison vs Bill belichick. - 247Sports",
+"sub": "",
+"where": "247sports.com",
+"url": "https://247sports.com/college/notre-dame/reply/294866635/",
+"t": 1798323017,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Bill belichick. ... Become an Annual VIP member today and get access to VIP content, ad-free forums & more. ... Become an Annual VIP ...",
 "why": ""
 },
 {
@@ -13141,80 +13229,8 @@
 "lists": [],
 "snippet": "Ever since moving into my new apartment, I've had a wave of homesickness for my childhood home. I drive by it once and awhile, and, while alot of ...",
 "why": ""
-},
-{
-"id": "t3_1yri9if",
-"title": "Asking for too much",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yri9if/asking_for_too_much/",
-"t": 1798001990,
-"author": "",
-"lists": [],
-"snippet": "Am I asking for too much when negotiating a new construction purchase agreement? We're purchasing a $425k Pulte home with $25500 in builder\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrizb6",
-"title": "Looking for cat-friendly Astoria room <$1500 for Feb-Mar move in!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrizb6/looking_for_catfriendly_astoria_room_1500_for/",
-"t": 1797999268,
-"author": "",
-"lists": [],
-"snippet": "Hi All, I'm looking for a room in Astoria for a Feb 1 or March 1 move in. My budget is <$1500. I'm 24F working hybrid as a graphic designer.",
-"why": ""
-},
-{
-"id": "t3_1yrfrjk",
-"title": "Private room in Williamsburg (Grand & Driggs) \u2013 $3000/mo all-in, Jan\u2013Aug 11, in-unit W/D",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrfrjk/private_room_in_williamsburg_grand_driggs_3000mo/",
-"t": 1797999268,
-"author": "",
-"lists": [],
-"snippet": "Private bedroom available for sublet in a 3 bed / 2 bath apartment in prime Williamsburg (Grand St & Driggs Ave).",
-"why": ""
-},
-{
-"id": "t3_1yri5vv",
-"title": "Garbage man or Grinch?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yri5vv/garbage_man_or_grinch/",
-"t": 1797999262,
-"author": "",
-"lists": [],
-"snippet": "Why not both?",
-"why": ""
-},
-{
-"id": "t3_1yrgtmd",
-"title": "Toki Kitchen Appreciation Post",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrgtmd/toki_kitchen_appreciation_post/",
-"t": 1797999262,
-"author": "",
-"lists": [],
-"snippet": "I've gone to Toki Kitchen a few times and love it! i like the casual Japanese food menu (don't always want to be in a more formal sit down\u2026",
-"why": ""
-},
-{
-"id": "t3_1yr95pv",
-"title": "Is everyone aware of the nonprofit See Spot Rescued, which fosters dogs before they're ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yr95pv/is_everyone_aware_of_the_nonprofit_see_spot/",
-"t": 1797999262,
-"author": "",
-"lists": [],
-"snippet": "Not to push people away from animal rescue shelters but I would steer clear from SSR. We had a horrible experience. I'd prefer to take this out ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 108
+"checked_today": 111
 }
