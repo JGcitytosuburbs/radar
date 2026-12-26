@@ -1,5 +1,5 @@
 {
-"checked": 1798242137,
+"checked": 1798243967,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1736,7 +1736,7 @@
 },
 {
 "key": "schools",
-"count": 19
+"count": 20
 },
 {
 "key": "family",
@@ -1760,31 +1760,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yobnui",
-"t": 1797665833,
-"topics": []
-},
-{
-"id": "t3_1yog1cs",
-"t": 1797665833,
-"topics": []
-},
-{
-"id": "t3_1yo59pb",
-"t": 1797665833,
-"topics": []
-},
-{
-"id": "t3_1yoci0j",
-"t": 1797665833,
-"topics": []
-},
-{
-"id": "t3_1yoczns",
-"t": 1797665839,
-"topics": []
-},
 {
 "id": "t3_1yoaf61",
 "t": 1797665839,
@@ -5953,9 +5928,72 @@
 "id": "t3_1ytlu2y",
 "t": 1798241138,
 "topics": []
+},
+{
+"id": "t3_1ytmayi",
+"t": 1798243918,
+"topics": []
+},
+{
+"id": "t3_1ytm48b",
+"t": 1798243918,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-teaneck/1-2-2027/?c=91a562d2-5321-4478-a7b4-ecafd28ad70d",
+"t": 1798241413,
+"topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7379681-madison-vs-new-providence/preview",
+"t": 1798236768,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.flowrestling.org/people/0D148SGhe67eYe0qn-amairany-belmont/videos",
+"t": 1798212676,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ytmayi",
+"title": "ICE was taking people in NJ on Christmas today",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ytmayi/ice_was_taking_people_in_nj_on_christmas_today/",
+"t": 1798243918,
+"author": "",
+"lists": [],
+"snippet": "80 votes, 15 comments. ICE was in Elizabeth and Newark today (Christmas Day). According to iceout.org , NJ was one of the only states hit today.",
+"why": ""
+},
+{
+"id": "t3_1ytm48b",
+"title": "new jersey's rent control caps are insane",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ytm48b/new_jerseys_rent_control_caps_are_insane/",
+"t": 1798243918,
+"author": "",
+"lists": [],
+"snippet": "How do you increase housing supply when there are no open lots in a town and everything is privately owned.....you have nowhere to build new ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-teaneck/1-2-2027/?c=91a562d2-5321-4478-a7b4-ecafd28ad70d",
+"title": "Montclair vs Teaneck | Basketball | 01/02/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-teaneck/1-2-2027/?c=91a562d2-5321-4478-a7b4-ecafd28ad70d",
+"t": 1798241413,
+"author": "",
+"lists": [],
+"snippet": "The Montclair varsity basketball team has an away non-conference game @ Teaneck (NJ) on Saturday, January 2 @ 12:30p.",
+"why": ""
+},
 {
 "id": "t3_1ytl2uh",
 "title": "Need new housing before breaking up with my boyfriend",
@@ -6017,6 +6055,18 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7379681-madison-vs-new-providence/preview",
+"title": "Preview - Madison vs New Providence Boys Basketball - Dec 26, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7379681-madison-vs-new-providence/preview",
+"t": 1798236768,
+"author": "",
+"lists": [],
+"snippet": "View the preview from the Madison vs New Providence New Jersey game on Dec 26, 2026.",
+"why": ""
+},
+{
 "id": "t3_1ytje7u",
 "title": "Moving Sale \u2013 Jersey City: Everything Must Go! IKEA Furniture, HP Monitors, Nespresso ...",
 "sub": "jerseycity",
@@ -6074,6 +6124,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hot pot is Shoo Long Kan in Fort Lee. Hot Fish in Hackensack and Wang's Chinese for Szechuan and Hunan. Soup Dumpling Plus for XLB. There's no decent ...",
+"why": ""
+},
+{
+"id": "https://cfb.app/26/james-madison-vs-pittsburgh",
+"title": "James Madison vs Pittsburgh 2026 - CFB APP",
+"sub": "",
+"where": "cfb.app",
+"url": "https://cfb.app/26/james-madison-vs-pittsburgh",
+"t": 1798232661,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Pittsburgh game preview: kickoff time, venue, and the live score, stats, and public picks once the 2026 game starts.",
 "why": ""
 },
 {
@@ -6530,6 +6592,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the South Summit vs Juab Utah game on Dec 30, 2026.",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/people/0D148SGhe67eYe0qn-amairany-belmont/videos",
+"title": "Amairany Belmont - FloWrestling",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/people/0D148SGhe67eYe0qn-amairany-belmont/videos",
+"t": 1798212676,
+"author": "",
+"lists": [],
+"snippet": "Nov 21, 2026. 145 lbs 3rd Place Match - Savannah Barajas, Montclair vs Amairany Belmont, Fontana \u00b7 145 lbs Cons. Semi - Kenya Garcia, Montclair vs ...",
 "why": ""
 },
 {
@@ -13083,80 +13157,8 @@
 "lists": [],
 "snippet": "My fianc\u00e9 and I (both 29) are looking to move back to our hometown in a year to purchase a new home in a nice community that a commercial builder ...",
 "why": ""
-},
-{
-"id": "t3_1yqrb6p",
-"title": "First time Making an offer",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqrb6p/first_time_making_an_offer/",
-"t": 1797924174,
-"author": "",
-"lists": [],
-"snippet": "Hello! I just submitted my first offer. It's for a manufactured home that was built in spring of 2026, listed at 219k. I'm approved for 200k.",
-"why": ""
-},
-{
-"id": "t3_1yqpx2x",
-"title": "3rd Party Inspection Report",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqpx2x/3rd_party_inspection_report/",
-"t": 1797924174,
-"author": "",
-"lists": [],
-"snippet": "I'm buying a new construction. I got my 3rd party inspection done. Most items were minor and the builder has agreed to fix all. There is one item\u2026",
-"why": ""
-},
-{
-"id": "t3_1yqqc9q",
-"title": "Decision paralysis",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqqc9q/decision_paralysis/",
-"t": 1797924174,
-"author": "",
-"lists": [],
-"snippet": "For example, a house closer to the city would have a small property and be farther away from nature. I grew up in nature so I feel depressed being in ...",
-"why": ""
-},
-{
-"id": "t3_1yqqsl0",
-"title": "Ranch home, NJ",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqqsl0/ranch_home_nj/",
-"t": 1797924174,
-"author": "",
-"lists": [],
-"snippet": "My husband and I bought our first home 5 years ago and I heard that home owning is expensive but DAMN! I'm having such a tough time renovating\u2026",
-"why": ""
-},
-{
-"id": "t3_1yqr9w7",
-"title": "Thoughts on Gardner Ave?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yqr9w7/thoughts_on_gardner_ave/",
-"t": 1797924170,
-"author": "",
-"lists": [],
-"snippet": "Thinking of renting a room on that street. Current tenant said the area is pretty safe, would you agree?",
-"why": ""
-},
-{
-"id": "t3_1yqig81",
-"title": "New Jersey shooting death toll rises to four after grandmother dies in hospital",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yqig81/new_jersey_shooting_death_toll_rises_to_four/",
-"t": 1797924165,
-"author": "",
-"lists": [],
-"snippet": "Shooter was killed by police in early December after fatally shooting two children at a home and later a police officer.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 108
+"checked_today": 113
 }
