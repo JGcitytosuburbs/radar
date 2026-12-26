@@ -1,8 +1,22 @@
 {
-"checked": 1798255146,
+"checked": 1798257975,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ytq10p",
+"title": "Living solo",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ytq10p/living_solo/",
+"t": 1798257931,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "When it comes to getting a solo apartment in NYC, savings are very secondary to income. Don't get me wrong: you want to have a comfortable savings ...",
+"why": ""
+},
 {
 "id": "t3_1ytnk2x",
 "title": "ISO Williamsburg, Greenpoint studio or 1B starting ~3/1",
@@ -1727,7 +1741,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 26
+"count": 25
 },
 {
 "key": "afford",
@@ -1739,7 +1753,7 @@
 },
 {
 "key": "family",
-"count": 18
+"count": 17
 },
 {
 "key": "towns",
@@ -1759,14 +1773,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yo69hz",
-"t": 1797688628,
-"topics": [
-"commute",
-"family"
-]
-},
 {
 "id": "t3_1yohwim",
 "t": 1797688628,
@@ -5961,9 +5967,26 @@
 "id": "t3_1ytn1g7",
 "t": 1798255106,
 "topics": []
+},
+{
+"id": "t3_1ytq10p",
+"t": 1798257931,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "https://www.altoonamirror.com/sports/2026/12/james-madison-vs-pitt-football-preview/",
+"title": "James Madison vs. Pitt football preview - Altoona Mirror",
+"sub": "",
+"where": "altoonamirror.com",
+"url": "https://www.altoonamirror.com/sports/2026/12/james-madison-vs-pitt-football-preview/",
+"t": 1798256887,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pitt Wasabi Fenway Bowl SATURDAY Kickoff: 2 p.m. Where: Fenway Park, Boston Capacity: 39213 TV: ESPN Radio: WBFD-FM 98.7 ...",
+"why": ""
+},
 {
 "id": "t3_1ytphku",
 "title": "Co Signer vs Guarantor",
@@ -6034,6 +6057,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. Pittsburgh at Boston, 2 p.m.. Duke's Mayo Bowl. Advertisement. Article continues below this ad. Illinois vs. North Carolina at ...",
+"why": ""
+},
+{
+"id": "https://www.365scores.com/en-us/a.-football/match/ncaaf-(fbs)-382/james-madison-pittsburgh-6753-14472-382",
+"title": "James Madison vs Pittsburgh: Scores, Results Lineups, H2H & Odds",
+"sub": "",
+"where": "365scores.com",
+"url": "https://www.365scores.com/en-us/a.-football/match/ncaaf-(fbs)-382/james-madison-pittsburgh-6753-14472-382",
+"t": 1798250816,
+"author": "",
+"lists": [],
+"snippet": "Follow James Madison Vs Pittsburgh. Get Ready with Results, Predictions, Lineups, H2H, Stats, Odds & Winning Tips!",
 "why": ""
 },
 {
@@ -13139,32 +13174,8 @@
 "lists": [],
 "snippet": "It's my first time living in a high rise doorman building and I'm curious about how it works getting furniture from Wayfair (or Amazon, etc.).",
 "why": ""
-},
-{
-"id": "t3_1yqq4ki",
-"title": "Best places for mid-20's reasonably priced?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yqq4ki/best_places_for_mid20s_reasonably_priced/",
-"t": 1797945127,
-"author": "",
-"lists": [],
-"snippet": "24M currently living in Westchester (grew up there) with parents; taking metro north each day. I have done this about 1.5 years and still have a ...",
-"why": ""
-},
-{
-"id": "t3_1yqlqsk",
-"title": "What's It Like Living in the Bronx, and Which Neighborhoods Would You Recommend?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yqlqsk/whats_it_like_living_in_the_bronx_and_which/",
-"t": 1797945127,
-"author": "",
-"lists": [],
-"snippet": "A friend of mine is going to do his residency at Saint Barnabas Hospital in the Bronx. I currently live in a suburb of Detroit and work remotely, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 101
+"checked_today": 102
 }
