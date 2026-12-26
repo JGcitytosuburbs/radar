@@ -1,5 +1,5 @@
 {
-"checked": 1798296767,
+"checked": 1798297700,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1733,12 +1733,12 @@
 "count": 23
 },
 {
-"key": "schools",
+"key": "family",
 "count": 18
 },
 {
-"key": "family",
-"count": 17
+"key": "schools",
+"count": 18
 },
 {
 "key": "towns",
@@ -1758,28 +1758,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yor37v",
-"t": 1797700441,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yosbpr",
-"t": 1797703235,
-"topics": []
-},
-{
-"id": "t3_1yorxrz",
-"t": 1797703235,
-"topics": []
-},
-{
-"id": "t3_1yoshl2",
-"t": 1797703241,
-"topics": []
-},
 {
 "id": "t3_1yosl5x",
 "t": 1797703241,
@@ -5951,9 +5929,80 @@
 "id": "t3_1yu0pz5",
 "t": 1798296727,
 "topics": []
+},
+{
+"id": "t3_1yu1p0h",
+"t": 1798297647,
+"topics": []
+},
+{
+"id": "t3_1yu05ww",
+"t": 1798297647,
+"topics": []
+},
+{
+"id": "t3_1ytxr2z",
+"t": 1798297647,
+"topics": [
+"schools",
+"family"
+]
+},
+{
+"id": "https://www.stamfordadvocate.com/sports/article/weekend-time-schedule-22597713.php",
+"t": 1798256386,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yu1p0h",
+"title": "Best Pork Roll Egg & Cheese off 95",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yu1p0h/best_pork_roll_egg_cheese_off_95/",
+"t": 1798297647,
+"author": "",
+"lists": [],
+"snippet": "Tomorrow morning I will be passing through New Jersey on I-95. Where can I find the best pork roll egg & cheese conveniently close to 95 on a ...",
+"why": ""
+},
+{
+"id": "t3_1yu05ww",
+"title": "A flood watch is now in effect across all of New Jersey's 21 counties as another coastal ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yu05ww/a_flood_watch_is_now_in_effect_across_all_of_new/",
+"t": 1798297647,
+"author": "",
+"lists": [],
+"snippet": "Man, this winter is turning out to be exactly as predicted. I'm also looking at weather predictions a week out and seeing temps in the high 40's and ...",
+"why": ""
+},
+{
+"id": "t3_1ytxr2z",
+"title": "ICE in Teaneck, NJ abducted a little girl from a school bus stop (1/29/26)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ytxr2z/ice_in_teaneck_nj_abducted_a_little_girl_from_a/",
+"t": 1798297647,
+"author": "",
+"lists": [],
+"snippet": "These scumbags make me sick. Im honestly not sure I could control myself if I saw Ice abducting children or anyone else for that matter.",
+"why": ""
+},
+{
+"id": "https://www.bettingnews.com/articles/ncaaf/ncaa-football-expert-picks-predictions-2026-12-26/",
+"title": "Boxing Day Bowl Games: NCAA Football Expert Picks and Predictions (12/26)",
+"sub": "",
+"where": "bettingnews.com",
+"url": "https://www.bettingnews.com/articles/ncaaf/ncaa-football-expert-picks-predictions-2026-12-26/",
+"t": 1798296978,
+"author": "",
+"lists": [],
+"snippet": "That severely hurts both sides of the ball for the favorites, and I think catching a field goal is too many points for Virginia. James Madison vs.",
+"why": ""
+},
 {
 "id": "t3_1yu0pz5",
 "title": "Ask for this repaired before I leave my contract or repair myself?",
@@ -5976,6 +6025,18 @@
 "author": "",
 "lists": [],
 "snippet": "Wow such a great price for this property. 1.7% rate, haven't seen that since 2019.",
+"why": ""
+},
+{
+"id": "https://cjsportsradio.com/2026/12/26/holiday-time-means-tournament-showcase-time-for-gmc-somerset-county-girls-basketball-teams/",
+"title": "Holiday time means tournament, showcase time for GMC, Somerset County girls' basketball teams",
+"sub": "",
+"where": "cjsportsradio.com",
+"url": "https://cjsportsradio.com/2026/12/26/holiday-time-means-tournament-showcase-time-for-gmc-somerset-county-girls-basketball-teams/",
+"t": 1798295606,
+"author": "",
+"lists": [],
+"snippet": "Saturday: Union Catholic vs. Pascack Valley, 10 am \u00b7 Saturday: Westfield vs. Union City, 11:30 am \u00b7 Franklin vs. St. John Vianney, 1 pm \u00b7 Saturday: ...",
 "why": ""
 },
 {
@@ -6027,6 +6088,18 @@
 "why": ""
 },
 {
+"id": "https://westerniowatoday.com/2026/12/26/saturday-december-26-college-football-bowl-schedule/",
+"title": "Saturday, December 26, College Football Bowl Schedule - 96.5 KSOM",
+"sub": "",
+"where": "westerniowatoday.com",
+"url": "https://westerniowatoday.com/2026/12/26/saturday-december-26-college-football-bowl-schedule/",
+"t": 1798289533,
+"author": "",
+"lists": [],
+"snippet": "11:00 a.m. Pinstripe Bowl: Virginia vs Northwestern 1:00 p.m. Fenway Bowl: James Madison vs Pittsburgh: 2:30 p...",
+"why": ""
+},
+{
 "id": "https://keithparnell.com/football/college-football/games/james-madison-vs-pittsburgh-2026-12-26/",
 "title": "James Madison vs. Pittsburgh: Time, TV and Preview (Dec. 26, 2026) | KP Sports",
 "sub": "",
@@ -6036,6 +6109,54 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison Dukes vs. Pittsburgh Panthers, Dec. 26, 2026 at 2:00 PM ET at Fenway Park, Boston, MA on ESPN. Records, standings, and live score.",
+"why": ""
+},
+{
+"id": "https://www.covers.com/ncaaf/bowl-game-top-picks-saturday-dec-26-2026",
+"title": "College Football Bowl Game Top Picks & Best Bets Today - Covers.com",
+"sub": "",
+"where": "covers.com",
+"url": "https://www.covers.com/ncaaf/bowl-game-top-picks-saturday-dec-26-2026",
+"t": 1798288631,
+"author": "",
+"lists": [],
+"snippet": "Saturday, Dec. 26 bowl game picks \u00b7 Virginia vs. Northwestern prediction for the Pinstripe Bowl: Northwestern moneyline \u00b7 James Madison vs. Pittsburgh ...",
+"why": ""
+},
+{
+"id": "https://www.spokesman.com/stories/2026/dec/25/on-the-air/",
+"title": "On the air - The Spokesman-Review",
+"sub": "",
+"where": "spokesman.com",
+"url": "https://www.spokesman.com/stories/2026/dec/25/on-the-air/",
+"t": 1798286882,
+"author": "",
+"lists": [],
+"snippet": "9 a.m.: Pinstripe: Virginia vs. Northwestern ABC. 11 a.m.: Fenway: James Madison vs. Pitt ESPN. 12:30 p.m.: Duke's Mayo: Illinois vs. North Carolina ...",
+"why": ""
+},
+{
+"id": "https://www.galvnews.com/news_reuters/nation/james-madison-vs-pitt-fenway-bowl-odds-prediction/article_67a39ef5-6577-5cc2-beac-a41530a927c9.html",
+"title": "James Madison vs. Pitt: Fenway Bowl Odds, Prediction | Nation - Galveston Daily News",
+"sub": "",
+"where": "galvnews.com",
+"url": "https://www.galvnews.com/news_reuters/nation/james-madison-vs-pitt-fenway-bowl-odds-prediction/article_67a39ef5-6577-5cc2-beac-a41530a927c9.html",
+"t": 1798285602,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pitt: Fenway Bowl Odds, Prediction. Owen Hillman, College Sports Wire; Dec 26, 2026; 14 mins ago. Facebook \u00b7 Twitter \u00b7 WhatsApp ...",
+"why": ""
+},
+{
+"id": "https://collegesportswire.usatoday.com/story/sports/college/college-football/2026/12/26/james-madison-pitt-fenway-bowl-odds-prediction/93366676007/",
+"title": "James Madison vs. Pitt: Fenway Bowl Odds, Prediction - College Sports Wire - USA Today",
+"sub": "",
+"where": "collegesportswire.usatoday.com",
+"url": "https://collegesportswire.usatoday.com/story/sports/college/college-football/2026/12/26/james-madison-pitt-fenway-bowl-odds-prediction/93366676007/",
+"t": 1798285437,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pitt: Fenway Bowl Odds, Prediction \u00b7 The Fenway Bowl is a matchup between one of the top teams in the Group of 5 and an ACC opponent.",
 "why": ""
 },
 {
@@ -6351,6 +6472,18 @@
 "why": ""
 },
 {
+"id": "https://www.nfhsnetwork.com/schools/riverside-high-school-leesburg-va/softball/video/live-and-upcoming?gender=girls&level=junior+varsity",
+"title": "Softball Live and Upcoming Games - Riverside High School - Leesburg, VA - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/schools/riverside-high-school-leesburg-va/softball/video/live-and-upcoming?gender=girls&level=junior+varsity",
+"t": 1798269865,
+"author": "",
+"lists": [],
+"snippet": "Riverside High School Girls Junior Varsity Softball Live and Upcoming Games \u00b7 Madison vs. Riverside \u00b7 Tuscarora vs. Riverside \u00b7 Westfield vs. Riverside.",
+"why": ""
+},
+{
 "id": "t3_1ytpx2l",
 "title": "We did it! Albuquerque $335K 7.25%",
 "sub": "FirstTimeHomeBuyer",
@@ -6516,6 +6649,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. Pitt Wasabi Fenway Bowl SATURDAY Kickoff: 2 p.m. Where: Fenway Park, Boston Capacity: 39213 TV: ESPN Radio: WBFD-FM 98.7 ...",
+"why": ""
+},
+{
+"id": "https://www.stamfordadvocate.com/sports/article/weekend-time-schedule-22597713.php",
+"title": "Weekend Time Schedule - Stamford Advocate",
+"sub": "",
+"where": "stamfordadvocate.com",
+"url": "https://www.stamfordadvocate.com/sports/article/weekend-time-schedule-22597713.php",
+"t": 1798256386,
+"author": "",
+"lists": [],
+"snippet": "Virginia vs. Northwestern at New York, noon. Fenway Bowl. James Madison vs. Pittsburgh at Boston, 2 p.m.. More For You.",
 "why": ""
 },
 {
@@ -13009,152 +13154,8 @@
 "lists": [],
 "snippet": "Community comparison \u00b7 The Durbin Group at Coldwell Banker Kaiser Real Estate. Westfield vs. Noblesville: which fits you?",
 "why": ""
-},
-{
-"id": "https://www.city-data.com/airports/Ssm-Health-St-Marys-Hospital-Madison-Heliport-Madison-Wisconsin.html",
-"title": "Ssm Health, St. Marys Hospital - Madison Heliport (WS52) - City-Data.com",
-"sub": "",
-"where": "city-data.com",
-"url": "https://www.city-data.com/airports/Ssm-Health-St-Marys-Hospital-Madison-Heliport-Madison-Wisconsin.html",
-"t": 1797965926,
-"author": "",
-"lists": [],
-"snippet": "operation at the Dane County Regional Airport in Madison, Wisconsin. He entered the country in March 2019 with legal permission to stay until ...",
-"why": ""
-},
-{
-"id": "t3_1yr67xs",
-"title": "Having no snow is crazy plus 70 degrees out is more crazy",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yr67xs/having_no_snow_is_crazy_plus_70_degrees_out_is/",
-"t": 1797965887,
-"author": "",
-"lists": [],
-"snippet": "NYC was reclassed as a sub-tropical climate recently. That said, it hasn't hit 70 in a while. Thursday's high is 62 but it's going to be raining. Then ...",
-"why": ""
-},
-{
-"id": "t3_1yr76l3",
-"title": "Late 20s - Turtle Bay / Murray Hill",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yr76l3/late_20s_turtle_bay_murray_hill/",
-"t": 1797965887,
-"author": "",
-"lists": [],
-"snippet": "Hi! I am moving to the city in a couple of weeks and have been looking for studios under $3400. Pickings were very slim but I ended up finding a\u2026",
-"why": ""
-},
-{
-"id": "t3_1yr5ipi",
-"title": "Murray Hill - Pros and Cons???",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yr5ipi/murray_hill_pros_and_cons/",
-"t": 1797965887,
-"author": "",
-"lists": [],
-"snippet": "Anyone care to give their two cents about a mid 20's with a nice entry-level corporate job moving to Murray Hill from out of state.",
-"why": ""
-},
-{
-"id": "t3_1yr5jkk",
-"title": "have you ever successfully negotiated rent?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yr5jkk/have_you_ever_successfully_negotiated_rent/",
-"t": 1797964991,
-"author": "",
-"lists": [],
-"snippet": "how much were you able to bring it down and what were your circumstances? i'm afraid of trying to negotiate and then losing the deal entirely\u2026",
-"why": ""
-},
-{
-"id": "t3_1yr44wl",
-"title": "Large Beautiful Studio in Doorman Building",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yr44wl/large_beautiful_studio_in_doorman_building/",
-"t": 1797964991,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm looking to sublet my fully furnished studio in the Financial District, just steps from Battery Park and the Hudson River waterfront. Rent\u2026",
-"why": ""
-},
-{
-"id": "t3_1yr5uvz",
-"title": "Lease Renewal Rate Question",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yr5uvz/lease_renewal_rate_question/",
-"t": 1797964991,
-"author": "",
-"lists": [],
-"snippet": "I received my renewal lease in early November and the rate decreased by $100. I signed and returned it immediately and received the countersigned\u2026",
-"why": ""
-},
-{
-"id": "t3_1yr3on0",
-"title": "Got The Keys! Belgrade, Serbia, 140k \u20ac, 4.6%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yr3on0/got_the_keys_belgrade_serbia_140k_46/",
-"t": 1797964989,
-"author": "",
-"lists": [],
-"snippet": "120 votes, 18 comments. 140k euros for a 48 square meter apartment in Belgrade, Serbia. 4.6% fixed for 30 years. Actually got the keys back in ...",
-"why": ""
-},
-{
-"id": "https://www.griceconnect.com/classifieds/events/community-events/2203450",
-"title": "James Madison vs Coppin State Live Men's College Basketball update 2026",
-"sub": "",
-"where": "griceconnect.com",
-"url": "https://www.griceconnect.com/classifieds/events/community-events/2203450",
-"t": 1797964840,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Coppin State Live Men's College Basketball update 2026 The college basketball schedule for Tuesday is packed with 86 Division I ...",
-"why": ""
-},
-{
-"id": "t3_1yr5n4v",
-"title": "For decades, NJ's Supreme Court has forced the state to send extra school aid to poorer ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yr5n4v/for_decades_njs_supreme_court_has_forced_the/",
-"t": 1797964077,
-"author": "",
-"lists": [],
-"snippet": "How would fixing the property tax funding system, which intentionally drives wealth to rich districts, simultaneously put low income schools in ...",
-"why": ""
-},
-{
-"id": "t3_1yr6wnp",
-"title": "Christmas packages reportedly stuck at SpeedX warehouse in Linden, N.J.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yr6wnp/christmas_packages_reportedly_stuck_at_speedx/",
-"t": 1797964077,
-"author": "",
-"lists": [],
-"snippet": "With Christmas just days away, customers say packages meant for holiday gifts are still showing up at SpeedX's Linden facility in tracking ...",
-"why": ""
-},
-{
-"id": "t3_1yr6duz",
-"title": "Plan to redevelop office building in downtown West Orange approved",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yr6duz/plan_to_redevelop_office_building_in_downtown/",
-"t": 1797964077,
-"author": "",
-"lists": [],
-"snippet": "In 2024, developer Josh Mann, co-founder of Iron Ore Properties, bought an aging office building in downtown West Orange with the hope of bringing ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 91
+"checked_today": 95
 }
