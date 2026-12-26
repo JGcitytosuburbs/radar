@@ -1,5 +1,5 @@
 {
-"checked": 1798249675,
+"checked": 1798250577,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1759,11 +1759,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yon7ib",
-"t": 1797688624,
-"topics": []
-},
 {
 "id": "t3_1yomrmv",
 "t": 1797688624,
@@ -5961,6 +5956,11 @@
 "id": "t3_1ytnis1",
 "t": 1798249630,
 "topics": []
+},
+{
+"id": "https://www.pmg-ky2.com/ap/ap_sports/weekend-time-schedule/article_cc451f5f-447c-54f4-9391-0fa60191cfc2.html",
+"t": 1798247809,
+"topics": []
 }
 ],
 "held": [
@@ -6058,6 +6058,42 @@
 "author": "",
 "lists": [],
 "snippet": "Anyone in Morris county w.o internet ? The weather wasn't even bad.",
+"why": ""
+},
+{
+"id": "https://www.pmg-ky2.com/ap/ap_sports/weekend-time-schedule/article_cc451f5f-447c-54f4-9391-0fa60191cfc2.html",
+"title": "Weekend Time Schedule | Ap Sports | pmg-ky2.com",
+"sub": "",
+"where": "pmg-ky2.com",
+"url": "https://www.pmg-ky2.com/ap/ap_sports/weekend-time-schedule/article_cc451f5f-447c-54f4-9391-0fa60191cfc2.html",
+"t": 1798247809,
+"author": "",
+"lists": [],
+"snippet": "COLLEGE FOOTBALL. Pinstripe Bowl. Virginia vs. Northwestern at New York, noon. Fenway Bowl. James Madison vs. Pittsburgh at Boston, 2 p.m.. Duke's ...",
+"why": ""
+},
+{
+"id": "https://www.disneyplus.com/hu-hu/browse/entity-4180080f-3a9f-461f-a340-a4cbc7e4a90a",
+"title": "James Madison vs. Pittsburgh megtekint\u00e9se - Disney+",
+"sub": "",
+"where": "disneyplus.com",
+"url": "https://www.disneyplus.com/hu-hu/browse/entity-4180080f-3a9f-461f-a340-a4cbc7e4a90a",
+"t": 1798246736,
+"author": "",
+"lists": [],
+"snippet": "The best teams in college football compete to showcase talent and athleticism in the bowl games. James Madison vs. Pittsburgh. R\u00c9SZLETEK ...",
+"why": ""
+},
+{
+"id": "https://baytobaynews.com/stories/weekend-time-schedule,375028",
+"title": "Weekend Time Schedule | Bay to Bay News - BaytoBayNews.com",
+"sub": "",
+"where": "baytobaynews.com",
+"url": "https://baytobaynews.com/stories/weekend-time-schedule,375028",
+"t": 1798246290,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh at Boston, 2 p.m.. Duke's Mayo Bowl. Illinois vs. North Carolina at Charlotte, N.C., 3:30 p.m.. 68 Ventures Bowl.",
 "why": ""
 },
 {
@@ -13127,44 +13163,8 @@
 "lists": [],
 "snippet": "A pragmatic use of religious leaders, a great reduction in police presence, and strong leadership from city hall.",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-san-pasqual-escondido/12-28-2026/?c=3ac2711a-f1c0-44c7-97e2-3eb8d301fffe",
-"title": "Montclair vs San Pasqual | Soccer | 12/28/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-san-pasqual-escondido/12-28-2026/?c=3ac2711a-f1c0-44c7-97e2-3eb8d301fffe",
-"t": 1797942369,
-"author": "",
-"lists": [],
-"snippet": "The Montclair varsity soccer team has an away tournament match @ San Pasqual (Escondido, CA) on Monday, December 28 @ 6p.",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/co/breckenridge/organization/13659/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI5MDE4YWRiNjY1ODg1YzNjOWM2MDI%3D&ot=TEAM&oi=229160",
-"title": "SHS - Highlight - Watch - Summit vs St. Mary's \u2022 Game Recap \u2022 Dec 18, 2026 - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/co/breckenridge/organization/13659/summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI5MDE4YWRiNjY1ODg1YzNjOWM2MDI%3D&ot=TEAM&oi=229160",
-"t": 1797941044,
-"author": "",
-"lists": [],
-"snippet": "Watch - Summit vs St. Mary's \u2022 Game Recap \u2022 Dec 18, 2026 on - Fri, Dec 18, 2026 @ 5:49 PM. Located in Breckenridge, CO.",
-"why": ""
-},
-{
-"id": "https://www.facebook.com/111Hockey/videos/westfield-vs-rfh-an-incredible-comeback-in-a-great-hockey-game-i-was-in-red-bank/1138687389217743/",
-"title": "Westfield vs. RFH: 3-Goal Comeback Overtime Hockey Win | Jeffrey Chicola - Facebook",
-"sub": "",
-"where": "facebook.com",
-"url": "https://www.facebook.com/111Hockey/videos/westfield-vs-rfh-an-incredible-comeback-in-a-great-hockey-game-i-was-in-red-bank/1138687389217743/",
-"t": 1797937380,
-"author": "",
-"lists": [],
-"snippet": "RFH: An Incredible Comeback in a Great Hockey Game! I was in Red Bank tonight to watch the Westfield vs. RFH game. With both teams coming into the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 94
+"checked_today": 95
 }
