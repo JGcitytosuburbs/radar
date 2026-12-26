@@ -1,5 +1,5 @@
 {
-"checked": 1798250577,
+"checked": 1798251483,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1635,20 +1635,6 @@
 ],
 "snippet": "Hi everyone! I'm looking for a long-term one-bedroom apartment and would love to connect with anyone planning to move out, break their lease or ...",
 "why": ""
-},
-{
-"id": "t3_1yioasf",
-"title": "iso 3 bed apartment in Bed Stuy",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yioasf/iso_3_bed_apartment_in_bed_stuy/",
-"t": 1797041032,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "I'll take a shot in the dark here. >$4000, 3 bedrooms, good income with a sole guarantor making 300k, need to sign before January 1st.",
-"why": ""
 }
 ],
 "moves": [
@@ -1759,11 +1745,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yomrmv",
-"t": 1797688624,
-"topics": []
-},
 {
 "id": "t3_1yolz2o",
 "t": 1797688624,
@@ -5961,9 +5942,26 @@
 "id": "https://www.pmg-ky2.com/ap/ap_sports/weekend-time-schedule/article_cc451f5f-447c-54f4-9391-0fa60191cfc2.html",
 "t": 1798247809,
 "topics": []
+},
+{
+"id": "t3_1ytmtla",
+"t": 1798251433,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ytmtla",
+"title": "Where y'all at",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ytmtla/where_yall_at/",
+"t": 1798251433,
+"author": "",
+"lists": [],
+"snippet": "Comments Section \u00b7 Wanted it to work \u00b7 \u201cJust wanted to let you know\u201d \u00b7 Did you guys know? \u00b7 You dirty bastards \u00b7 Yes you \u00b7 You need me \u00b7 Wonder what's going ...",
+"why": ""
+},
 {
 "id": "t3_1ytnis1",
 "title": "Personal trainer looking to take on more clients!",
@@ -13151,20 +13149,8 @@
 "lists": [],
 "snippet": "Looking for someone to take over my furnished 1 bed / 1 bath loft (\"The Monastery\") at 621 14th St #1 in Union City, NJ, starting January 1, 2027\u2026",
 "why": ""
-},
-{
-"id": "t3_1yqp2s7",
-"title": "Jersey City Police Department Launches Clergy Volunteer Alliance to Expand Community ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yqp2s7/jersey_city_police_department_launches_clergy/",
-"t": 1797945121,
-"author": "",
-"lists": [],
-"snippet": "A pragmatic use of religious leaders, a great reduction in police presence, and strong leadership from city hall.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 95
+"checked_today": 96
 }
