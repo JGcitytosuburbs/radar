@@ -1,5 +1,5 @@
 {
-"checked": 1798247874,
+"checked": 1798248775,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1735,11 +1735,11 @@
 },
 {
 "key": "schools",
-"count": 20
+"count": 21
 },
 {
 "key": "family",
-"count": 16
+"count": 18
 },
 {
 "key": "towns",
@@ -1759,31 +1759,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.tapinto.net/towns/chatham/sections/sports/articles/fast-start-in-1st-period-send-chatham-boys-ice-hockey-past-nutley-in-opening-round-of-essex-holiday-tournament-young-4-goals",
-"t": 1797657490,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/hat-trick-powers-bridgewater-raritan-boys-hockey-in-win-over-north-hunterdonvoorhees.html",
-"t": 1797653417,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-friday-dec-18.html",
-"t": 1797647874,
-"topics": []
-},
-{
-"id": "t3_1yoidyv",
-"t": 1797669762,
-"topics": []
-},
-{
-"id": "t3_1yoi6ai",
-"t": 1797669762,
-"topics": []
-},
 {
 "id": "t3_1yohna2",
 "t": 1797669762,
@@ -5956,9 +5931,123 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1ytnw9e",
+"t": 1798248724,
+"topics": []
+},
+{
+"id": "t3_1ytn0sk",
+"t": 1798248724,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ytnku3",
+"t": 1798248724,
+"topics": []
+},
+{
+"id": "t3_1ytlo7d",
+"t": 1798248730,
+"topics": []
+},
+{
+"id": "t3_1ytmeh0",
+"t": 1798248730,
+"topics": [
+"schools",
+"family"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yto2xk",
+"title": "What are the first things you should do after buying your first home?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yto2xk/what_are_the_first_things_you_should_do_after/",
+"t": 1798248732,
+"author": "",
+"lists": [],
+"snippet": "What projects are worth completing before moving furniture in? Are there any purchases or projects you regret spending money on too early? What's ...",
+"why": ""
+},
+{
+"id": "t3_1ytn3ta",
+"title": "Following up from before...",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytn3ta/following_up_from_before/",
+"t": 1798248732,
+"author": "",
+"lists": [],
+"snippet": "My parents and I started deep cleaning yesterday. My stepmom SCRUBBED the bathroom clean, it smelled great, looked great, etc.",
+"why": ""
+},
+{
+"id": "t3_1ytlo7d",
+"title": "Where would you live in NYC as a 30 yo single F making $150K?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ytlo7d/where_would_you_live_in_nyc_as_a_30_yo_single_f/",
+"t": 1798248730,
+"author": "",
+"lists": [],
+"snippet": "Hey guys! I've lived in Greenwich Village in a 2 bd 1 bath for the past four years in a street facing room off the kitchen\u2026and with my roommate\u2026",
+"why": ""
+},
+{
+"id": "t3_1ytmeh0",
+"title": "Moving for diversity",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ytmeh0/moving_for_diversity/",
+"t": 1798248730,
+"author": "",
+"lists": [],
+"snippet": "Where would you live NYC as family of 5 - 2 kids college. 1 entering kindergarten. 3 / 4 bedroom ideal. White family with a black child.",
+"why": ""
+},
+{
+"id": "t3_1ytnw9e",
+"title": "Anyone out there dealing with the viral respiratory infection from hell?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ytnw9e/anyone_out_there_dealing_with_the_viral/",
+"t": 1798248724,
+"author": "",
+"lists": [],
+"snippet": "I am on day 5 of dealing with a fever. The fever was steady between 103 and 104 on day 3 of this shit. Before and since its been a steady 101.",
+"why": ""
+},
+{
+"id": "t3_1ytn0sk",
+"title": "Parents - When Did You Start Teaching Your Kids To Drive?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ytn0sk/parents_when_did_you_start_teaching_your_kids_to/",
+"t": 1798248724,
+"author": "",
+"lists": [],
+"snippet": "Was curious about this. Figured I'd ask in here considering we have the highest driving age...",
+"why": ""
+},
+{
+"id": "t3_1ytnku3",
+"title": "Internet out?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ytnku3/internet_out/",
+"t": 1798248724,
+"author": "",
+"lists": [],
+"snippet": "Anyone in Morris county w.o internet ? The weather wasn't even bad.",
+"why": ""
+},
 {
 "id": "t3_1ytm3aa",
 "title": "Best Christmas lights in Hoboken?",
@@ -13074,92 +13163,8 @@
 "lists": [],
 "snippet": "The game airs at 3 p.m. ET on ESPN+. The matchup's point total is set at 138.5. James Madison vs. Coppin State Odds. James Madison odds ...",
 "why": ""
-},
-{
-"id": "https://www.masslive.com/westfieldnews/2026/12/westfield-news-scoreboard-westfield-boys-basketball-cruises-past-belchertown.html",
-"title": "Westfield News scoreboard: Westfield boys basketball cruises past Belchertown",
-"sub": "",
-"where": "masslive.com",
-"url": "https://www.masslive.com/westfieldnews/2026/12/westfield-news-scoreboard-westfield-boys-basketball-cruises-past-belchertown.html",
-"t": 1797934602,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 21, 2026, 11:09 p.m.. Westfield vs. Chicopee boys basketball, Dec. 14, 2026 Evan Miller (23) finds an opening and goes in for the ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/jv/12-28-2026/?c=5995d3fc-b066-477a-9858-66c4813adda0",
-"title": "Union vs Summit | Basketball | 12/28/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/jv/12-28-2026/?c=5995d3fc-b066-477a-9858-66c4813adda0",
-"t": 1797934553,
-"author": "",
-"lists": [],
-"snippet": "The Union JV basketball team has an away non-conference game @ Summit (NJ) on Monday, December 28 @ 10a. Scorekeeper. Summit. No Scorekeeper.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/12-28-2026/?c=38972161-5828-47db-8d50-85e9d3654c6f",
-"title": "Union vs Summit | Basketball | 12/28/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/12-28-2026/?c=38972161-5828-47db-8d50-85e9d3654c6f",
-"t": 1797934553,
-"author": "",
-"lists": [],
-"snippet": "The Union varsity basketball team has an away non-conference game @ Summit (NJ) on Monday, December 28 @ 2:30p.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/tx/basketball/game/cleburne-vs-mansfield-summit-arlington/12-22-2026/?c=1d765fe3-7e9e-4a40-b5a2-a7ec244b0224",
-"title": "Mansfield Summit vs Cleburne | Basketball | 12/22/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tx/basketball/game/cleburne-vs-mansfield-summit-arlington/12-22-2026/?c=1d765fe3-7e9e-4a40-b5a2-a7ec244b0224",
-"t": 1797927213,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Mansfield Summit (Arlington, TX) vs Cleburne (TX) Conference Basketball Game on Tue, ...",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/tennessee/basketball/games/7354274-summit-vs-wooddale/preview",
-"title": "Preview - Summit vs Wooddale Boys Basketball - Dec 22, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/tennessee/basketball/games/7354274-summit-vs-wooddale/preview",
-"t": 1797924656,
-"author": "",
-"lists": [],
-"snippet": "View the preview from the Summit vs Wooddale Tennessee game on Dec 22, 2026.",
-"why": ""
-},
-{
-"id": "t3_1yqpyg4",
-"title": "Lease takeover East Village",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yqpyg4/lease_takeover_east_village/",
-"t": 1797924176,
-"author": "",
-"lists": [],
-"snippet": "Lease takeover Feb 1 in East Village on A and 13th! 3300$ wiling to sell furniture if interested.",
-"why": ""
-},
-{
-"id": "t3_1yqroyh",
-"title": "We did it!! 365k 6.8% Minneapolis",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yqroyh/we_did_it_365k_68_minneapolis/",
-"t": 1797924174,
-"author": "",
-"lists": [],
-"snippet": "62 votes, 10 comments. Congrats. We have almost the shade of kitchen but slightly darker floors and cabinets.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 88
+"checked_today": 93
 }
