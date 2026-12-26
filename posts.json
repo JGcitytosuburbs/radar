@@ -1,8 +1,36 @@
 {
-"checked": 1798326656,
+"checked": 1798327563,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yubpfu",
+"title": "AFFORDABLE STUDIO APT SEARCH",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yubpfu/affordable_studio_apt_search/",
+"t": 1798327524,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "NYC housing search Looking for an unfurnished studio or one-bedroom for a flexible February\u2013May move-in. $1400 max, cat-friendly, ...",
+"why": ""
+},
+{
+"id": "t3_1yuc2je",
+"title": "Affordable Studio Search",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yuc2je/affordable_studio_search/",
+"t": 1798327524,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I'm currently looking for a long-term studio or one-bedroom apartment in New York City, with a flexible move-in date between February 15 and ...",
+"why": ""
+},
 {
 "id": "t3_1yub4ua",
 "title": "NJ or CT?",
@@ -1781,18 +1809,18 @@
 "topics": [
 {
 "key": "commute",
-"count": 31
+"count": 30
 },
 {
 "key": "afford",
-"count": 25
-},
-{
-"key": "family",
-"count": 21
+"count": 27
 },
 {
 "key": "schools",
+"count": 20
+},
+{
+"key": "family",
 "count": 20
 },
 {
@@ -1813,25 +1841,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yp3r9j",
-"t": 1797739036,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yp3q4s",
-"t": 1797739036,
-"topics": []
-},
-{
-"id": "t3_1yoyrfz",
-"t": 1797739078,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1yowfbp",
 "t": 1797739078,
@@ -6027,6 +6036,25 @@
 "topics": [
 "family"
 ]
+},
+{
+"id": "t3_1yubpfu",
+"t": 1798327524,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yuc2je",
+"t": 1798327524,
+"topics": [
+"afford"
+]
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/26-point-outing-pushes-madison-boys-basketball-past-new-providence.html",
+"t": 1798319223,
+"topics": []
 }
 ],
 "held": [
@@ -6088,6 +6116,18 @@
 "author": "",
 "lists": [],
 "snippet": "What a beauty. Tabbies are the best.",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=UW0gaTLW64E",
+"title": "James Madison vs. Pitt Game Highlights | 2026 ACC Football - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=UW0gaTLW64E",
+"t": 1798325817,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pitt: In the Wasabi Fenway Bowl at Fenway Park in Boston, the Dukes defeated the Panthers, 31-17. Pitt lost the game despite ...",
 "why": ""
 },
 {
@@ -6235,6 +6275,18 @@
 "why": ""
 },
 {
+"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/0731f054-e2b4-4d87-a8f9-2256bd922b92/",
+"title": "LSU vs Iowa State: Third Quarter College Football Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/0731f054-e2b4-4d87-a8f9-2256bd922b92/",
+"t": 1798319716,
+"author": "",
+"lists": [],
+"snippet": "Similar events. Houston @ Oregon - Moneyline (3-Way) \u00b7 December 30 Louisville vs Auburn College Football game \u00b7 James Madison vs Pittsburgh: Third ...",
+"why": ""
+},
+{
 "id": "https://www.coinbase.com/predictions/event/KXNCAAFTOTAL-26DEC26JMUPITT",
 "title": "James Madison vs Pittsburgh: Total Points | Prediction Markets - Coinbase",
 "sub": "",
@@ -6244,6 +6296,18 @@
 "author": "",
 "lists": [],
 "snippet": "Live odds for \u201cJames Madison vs Pittsburgh: Total Points\u201d: Over 31.5 points leads at 99%. Trade on the future with Coinbase Predictions.",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/26-point-outing-pushes-madison-boys-basketball-past-new-providence.html",
+"title": "26-point outing pushes Madison boys basketball past New Providence - nj.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/26-point-outing-pushes-madison-boys-basketball-past-new-providence.html",
+"t": 1798319223,
+"author": "",
+"lists": [],
+"snippet": "26, 2026, 4:02 p.m.. Boys Basketball: MCT Semifinal - Chatham vs. Madison, February 14, 2026 Cruz Cassett (13) of Madison makes a pass during the ...",
 "why": ""
 },
 {
@@ -13193,44 +13257,8 @@
 "lists": [],
 "snippet": "Congrats. Someone gotta figure out these interest rates though, ho lee shit. Because after 30 years, yeah you bought yourself a nice home, ...",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hltd04abbbfc6",
-"title": "Summit vs. Coffee County - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/highlights/hltd04abbbfc6",
-"t": 1798002570,
-"author": "",
-"lists": [],
-"snippet": "Summit vs. Coffee County. TEAM HIGHLIGHTS. Varsity Girls Basketball. Dec 22, 2026 | 10:00 PM UTC | Manchester, TN. Explore More. Spartans Basketball ...",
-"why": ""
-},
-{
-"id": "t3_1yrios5",
-"title": "Smoke alarm woke us up at 2am, the Christmas tree was smoldering",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrios5/smoke_alarm_woke_us_up_at_2am_the_christmas_tree/",
-"t": 1798001990,
-"author": "",
-"lists": [],
-"snippet": "I mean hot. And it wasn't even just the lights. We had a little space heater plugged into the same strip, because the living room heat has been awful ...",
-"why": ""
-},
-{
-"id": "t3_1yrjefl",
-"title": "Is it worth it to buy your childhood home?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrjefl/is_it_worth_it_to_buy_your_childhood_home/",
-"t": 1798001990,
-"author": "",
-"lists": [],
-"snippet": "Ever since moving into my new apartment, I've had a wave of homesickness for my childhood home. I drive by it once and awhile, and, while alot of ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 111
+"checked_today": 112
 }
