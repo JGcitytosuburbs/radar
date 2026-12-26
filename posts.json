@@ -1,8 +1,22 @@
 {
-"checked": 1798245821,
+"checked": 1798246722,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ysx8re",
+"title": "Best-Value Neighborhood for Commute to Flatiron?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ysx8re/bestvalue_neighborhood_for_commute_to_flatiron/",
+"t": 1798246669,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "I am commuting to Flatiron, near the 23rd PATH station. It is a hybrid job so I can stay home if bad weather / delays, but I prefer to go into ...",
+"why": ""
+},
 {
 "id": "t3_1ytgxg5",
 "title": "ISO brooklyn 1 bedroom apartment/ lease take over March 1st",
@@ -1728,7 +1742,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 25
+"count": 26
 },
 {
 "key": "afford",
@@ -1760,11 +1774,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yo5u8h",
-"t": 1797665839,
-"topics": []
-},
 {
 "id": "https://www.tapinto.net/towns/chatham/sections/sports/articles/fast-start-in-1st-period-send-chatham-boys-ice-hockey-past-nutley-in-opening-round-of-essex-holiday-tournament-young-4-goals",
 "t": 1797657490,
@@ -5955,6 +5964,13 @@
 "id": "t3_1ytm3aa",
 "t": 1798245773,
 "topics": []
+},
+{
+"id": "t3_1ysx8re",
+"t": 1798246669,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
@@ -13160,5 +13176,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 114
+"checked_today": 88
 }
