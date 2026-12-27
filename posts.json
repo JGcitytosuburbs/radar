@@ -1,5 +1,5 @@
 {
-"checked": 1798390828,
+"checked": 1798391803,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1787,11 +1787,11 @@
 "count": 28
 },
 {
-"key": "schools",
+"key": "family",
 "count": 19
 },
 {
-"key": "family",
+"key": "schools",
 "count": 19
 },
 {
@@ -1812,38 +1812,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ypqlde",
-"t": 1797810916,
-"topics": []
-},
-{
-"id": "t3_1ypq0g5",
-"t": 1797810918,
-"topics": []
-},
-{
-"id": "t3_1ypqztc",
-"t": 1797810918,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ypp876",
-"t": 1797812714,
-"topics": []
-},
-{
-"id": "t3_1ypi0ir",
-"t": 1797812714,
-"topics": []
-},
-{
-"id": "t3_1ypssn0",
-"t": 1797812716,
-"topics": []
-},
 {
 "id": "t3_1ypshzb",
 "t": 1797813628,
@@ -6018,9 +5986,101 @@
 "id": "t3_1yuud5x",
 "t": 1798390776,
 "topics": []
+},
+{
+"id": "t3_1yuvtgg",
+"t": 1798391752,
+"topics": []
+},
+{
+"id": "t3_1yuudcy",
+"t": 1798391754,
+"topics": []
+},
+{
+"id": "t3_1yulz28",
+"t": 1798391761,
+"topics": []
+},
+{
+"id": "t3_1yuvvxb",
+"t": 1798391761,
+"topics": []
+},
+{
+"id": "t3_1yuv8wo",
+"t": 1798391761,
+"topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7401158-madison-vs-sparta",
+"t": 1798340406,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yulz28",
+"title": "Lease Takeover $1419 Hamilton Heights 1/15 Move-In",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yulz28/lease_takeover_1419_hamilton_heights_115_movein/",
+"t": 1798391761,
+"author": "",
+"lists": [],
+"snippet": "Private Room Lease Takeover in Hamilton Heights | Jan 15 \u2013 July 31 | Option to Renew Private bedroom available in a spacious 3 bed / 2 bath\u2026",
+"why": ""
+},
+{
+"id": "t3_1yuvvxb",
+"title": "ISO THIRD ROOMMATE BROOKLYN BEDSTUY ASAP PLS $1100 JAN 1ST MOVE IN",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yuvvxb/iso_third_roommate_brooklyn_bedstuy_asap_pls_1100/",
+"t": 1798391761,
+"author": "",
+"lists": [],
+"snippet": "Looking for a third roommate to join my friend Eli & I in our apartment (see last two slides for pics of us). It's a stunning three bed two bath\u2026",
+"why": ""
+},
+{
+"id": "t3_1yuv8wo",
+"title": "Roommate or Lease Takeover in Mott Haven, South Bronx | Jan 1 or Feb 1",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yuv8wo/roommate_or_lease_takeover_in_mott_haven_south/",
+"t": 1798391761,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! I'm a 23-year-old male looking for a roommate or a lease takeover in one of the newer luxury apartment buildings in Mott Haven, ...",
+"why": ""
+},
+{
+"id": "t3_1yuudcy",
+"title": "Dodgers in Jersey City",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuudcy/dodgers_in_jersey_city/",
+"t": 1798391754,
+"author": "",
+"lists": [],
+"snippet": "131K subscribers in the jerseycity community. Home of the hit and run councilperson and zero traffic law enforcement. A community for redditors ...",
+"why": ""
+},
+{
+"id": "t3_1yuvtgg",
+"title": "Back to business....in search of a Cobb Salad - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yuvtgg/back_to_businessin_search_of_a_cobb_salad/",
+"t": 1798391752,
+"author": "",
+"lists": [],
+"snippet": "Now that we have power back....who has the best Cobb Salad in town? Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
+"why": ""
+},
 {
 "id": "t3_1yuvvj6",
 "title": "Give me a location in Jersey that would look amazing as a painting of a snowy landscape.",
@@ -6979,6 +7039,18 @@
 "author": "",
 "lists": [],
 "snippet": "STOLEN iPAD \u2013 PLEASE HELP! My iPad was stolen, and I am currently able to track its location through Apple's Find My to Bergen Ave in Jersey city.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7401158-madison-vs-sparta",
+"title": "Madison vs Sparta Girls Basketball - Dec 27, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7401158-madison-vs-sparta",
+"t": 1798340406,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Sparta New Jersey game on Dec 27, 2026.",
 "why": ""
 },
 {
@@ -13148,80 +13220,8 @@
 "lists": [],
 "snippet": "I have a flight tomorrow into Newark NJ landing at 6:10 PM. How bad is it looking for me?",
 "why": ""
-},
-{
-"id": "t3_1ys4isr",
-"title": "Hudson County man accused of using cordless vacuum to beat person to death arrested ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ys4isr/hudson_county_man_accused_of_using_cordless/",
-"t": 1798073338,
-"author": "",
-"lists": [],
-"snippet": "The man was attacked on Aug. 7 and died two months later, investigators said.",
-"why": ""
-},
-{
-"id": "https://www.athletic.net/TrackAndField/meet/220800/results/f/3/lj",
-"title": "Summit vs Fontana 2014 - Womens Frosh/Soph Long Jump Results - Track & Field Meet",
-"sub": "",
-"where": "athletic.net",
-"url": "https://www.athletic.net/TrackAndField/meet/220800/results/f/3/lj",
-"t": 1798068583,
-"author": "",
-"lists": [],
-"snippet": "Womens Frosh/Soph Long Jump results from Summit vs Fontana 2014 on April 23, 2014 at Fontana High School, Fontana, CA.",
-"why": ""
-},
-{
-"id": "t3_1ys3ptt",
-"title": "First, he wins $1M. Then, a VIP Super Bowl trip. Is this the luckiest man in N.J.?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ys3ptt/first_he_wins_1m_then_a_vip_super_bowl_trip_is/",
-"t": 1798063392,
-"author": "",
-"lists": [],
-"snippet": "Michael Kozuch of Tinton Falls has always dreamed of going to the Super Bowl, but never thought he'd get the chance because of the cost.",
-"why": ""
-},
-{
-"id": "t3_1ys0o1a",
-"title": "Sellers Backed out.. twice [vent]",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ys0o1a/sellers_backed_out_twice_vent/",
-"t": 1798062513,
-"author": "",
-"lists": [],
-"snippet": "21 votes, 17 comments. This is mostly a vent, but we've been trying to buy our first home in NJ for a while. We put an offer in the Sunday before\u2026",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-plainfield/12-28-2026/?c=592948ae-b60e-4f25-a084-36b686c529cd",
-"title": "Montclair vs Plainfield | Basketball | 12/28/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-plainfield/12-28-2026/?c=592948ae-b60e-4f25-a084-36b686c529cd",
-"t": 1798062036,
-"author": "",
-"lists": [],
-"snippet": "The Montclair varsity basketball team has an away non-conference game @ Plainfield (NJ) on Monday, December 28 @ 9a.",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=_oC7RW696Es",
-"title": "Montclair vs. West Morris Mendham Basketball Full Game - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=_oC7RW696Es",
-"t": 1798061803,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs. West Morris Mendham - 2026 New Jersey High School Basketball Montclair Boys Varsity Basketball @ West Morris Mendham GAME DETAIL: ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 155
 }
