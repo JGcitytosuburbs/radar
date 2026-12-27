@@ -1,5 +1,5 @@
 {
-"checked": 1798334771,
+"checked": 1798335678,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1827,46 +1827,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yoxwui",
-"t": 1797745514,
-"topics": []
-},
-{
-"id": "t3_1yp6ual",
-"t": 1797746651,
-"topics": []
-},
-{
-"id": "t3_1yp6wn9",
-"t": 1797746651,
-"topics": []
-},
-{
-"id": "t3_1yp4zel",
-"t": 1797746651,
-"topics": []
-},
-{
-"id": "t3_1yp61xj",
-"t": 1797749413,
-"topics": []
-},
-{
-"id": "t3_1yp7an4",
-"t": 1797752037,
-"topics": []
-},
-{
-"id": "t3_1yp718q",
-"t": 1797752037,
-"topics": []
-},
-{
-"id": "t3_1yp5thv",
-"t": 1797752047,
-"topics": []
-},
 {
 "id": "t3_1yp0e3c",
 "t": 1797754745,
@@ -6043,9 +6003,145 @@
 "id": "t3_1yufcpw",
 "t": 1798334728,
 "topics": []
+},
+{
+"id": "t3_1yuedbq",
+"t": 1798335625,
+"topics": []
+},
+{
+"id": "t3_1yuee42",
+"t": 1798335625,
+"topics": []
+},
+{
+"id": "t3_1yueto8",
+"t": 1798335625,
+"topics": []
+},
+{
+"id": "t3_1yudujg",
+"t": 1798335630,
+"topics": []
+},
+{
+"id": "t3_1yufjxs",
+"t": 1798335630,
+"topics": []
+},
+{
+"id": "t3_1yueyey",
+"t": 1798335630,
+"topics": []
+},
+{
+"id": "t3_1yuf3ne",
+"t": 1798335630,
+"topics": []
+},
+{
+"id": "t3_1yufaq8",
+"t": 1798335630,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yudujg",
+"title": "Columbus drive paving",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yudujg/columbus_drive_paving/",
+"t": 1798335630,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know if there are any plans for Columbus Drive to be paved? It's definitely needed so I'm curious if anyone has any info.",
+"why": ""
+},
+{
+"id": "t3_1yufjxs",
+"title": "Car towed for \"Emergency No Parking\" while I was out of state\u2014no signs were up when I left ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yufjxs/car_towed_for_emergency_no_parking_while_i_was/",
+"t": 1798335630,
+"author": "",
+"lists": [],
+"snippet": "Looking for some advice from anyone who has dealt with this before. \u200bLast Saturday, I parked my car on the street right in front of my house.",
+"why": ""
+},
+{
+"id": "t3_1yueyey",
+"title": "Where to buy Calico Critters?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yueyey/where_to_buy_calico_critters/",
+"t": 1798335630,
+"author": "",
+"lists": [],
+"snippet": "Be the first to comment. Nobody's responded to this post yet. Add your thoughts and get the conversation going.",
+"why": ""
+},
+{
+"id": "t3_1yuf3ne",
+"title": "Pulaski closed",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuf3ne/pulaski_closed/",
+"t": 1798335630,
+"author": "",
+"lists": [],
+"snippet": "What is happening on Pulaski skyway? I see a lot of police cars and ambulance.",
+"why": ""
+},
+{
+"id": "t3_1yufaq8",
+"title": "American dream mall rn",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yufaq8/american_dream_mall_rn/",
+"t": 1798335630,
+"author": "",
+"lists": [],
+"snippet": "20 votes, 15 comments. Any idea what's happening? Cops, ambulances, people running. We just ran out.",
+"why": ""
+},
+{
+"id": "t3_1yuedbq",
+"title": "These billboards are getting out of control",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yuedbq/these_billboards_are_getting_out_of_control/",
+"t": 1798335625,
+"author": "",
+"lists": [],
+"snippet": "I'm a meat eater, and I fully understand that the differences between what's meat and what's a pet largely comes down to cultural norms.",
+"why": ""
+},
+{
+"id": "t3_1yuee42",
+"title": "NJM has lost its mind with a 113% premium increase!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yuee42/njm_has_lost_its_mind_with_a_113_premium_increase/",
+"t": 1798335625,
+"author": "",
+"lists": [],
+"snippet": "11 votes, 28 comments. Just got an email from NJM that my auto insurance will be increasing by over 113% from $1309 to $2791.55.",
+"why": ""
+},
+{
+"id": "t3_1yueto8",
+"title": "Anyone finish their attic?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yueto8/anyone_finish_their_attic/",
+"t": 1798335625,
+"author": "",
+"lists": [],
+"snippet": "Our attic feels too me like a solid amount of space, and it's become my \"fantasy project\" to finish it. But the center where it's highest is only\u2026",
+"why": ""
+},
 {
 "id": "t3_1yuesmc",
 "title": "Got the keys! San Francisco 1.6 m in cash!",
@@ -13149,104 +13245,8 @@
 "lists": [],
 "snippet": "Log In Sign Up. Stream Chatham vs St. Marys. Watch AHL, ECHL, and more. Live or on-demand. Sign Up. Up Next On FloHockey. LiveFloHockey 24/7 ...",
 "why": ""
-},
-{
-"id": "t3_1yrrhg3",
-"title": "2nd Alarm 3153 Kennedy blvd",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrrhg3/2nd_alarm_3153_kennedy_blvd/",
-"t": 1798028131,
-"author": "",
-"lists": [],
-"snippet": "Thanks for posting. I've been hearing sirens for what feels like quite a while now!",
-"why": ""
-},
-{
-"id": "https://pickdawgz.com/college-football-picks/james-madison-vs-pittsburgh-prediction-12-26-2026-todays-college-football-picks/",
-"title": "James Madison vs Pittsburgh Prediction 12/26/2026 Today's College Football Picks",
-"sub": "",
-"where": "pickdawgz.com",
-"url": "https://pickdawgz.com/college-football-picks/james-madison-vs-pittsburgh-prediction-12-26-2026-todays-college-football-picks/",
-"t": 1798027815,
-"author": "",
-"lists": [],
-"snippet": "In this James Madison vs Pitt prediction for this College Football matchup on Saturday, December 26th, James Madison is coming as -4.5 favorites.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/chatham/chatham-cougars/basketball/girls/media/videos/?videoid=bb40e349-a175-4e8d-87c3-17ba65f6714e",
-"title": "Chatham Girls Basketball Videos - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/chatham/chatham-cougars/basketball/girls/media/videos/?videoid=bb40e349-a175-4e8d-87c3-17ba65f6714e",
-"t": 1798023888,
-"author": "",
-"lists": [],
-"snippet": "Morristown vs Chatham Girls Va... Feb 13, 2025. 2:23. Chatham Girls Varsity Basketba... Jan 15, 2025. 4:43. Chatham vs Morristown Girls Va... Jan ...",
-"why": ""
-},
-{
-"id": "t3_1yrp7uz",
-"title": "seeking owner of these lost groceries :(",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yrp7uz/seeking_owner_of_these_lost_groceries/",
-"t": 1798021823,
-"author": "",
-"lists": [],
-"snippet": "Two bags of Walmart groceries were dropped off outside our door tonight and it just occurred to me that their rightful owner might be in this\u2026",
-"why": ""
-},
-{
-"id": "https://statz.ai/college-basketball/games/james-madison-vs-georgia-southern-2025-12-20-51405",
-"title": "James Madison vs Georgia Southern Final Score and Result, Dec 20 - Statz AI",
-"sub": "",
-"where": "statz.ai",
-"url": "https://statz.ai/college-basketball/games/james-madison-vs-georgia-southern-2025-12-20-51405",
-"t": 1798019647,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Georgia Southern result from Dec 20: Georgia Southern won 96-92. How it went against our prediction and the betting line, ...",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/e9afd3ed-68b4-4ffc-b1ef-e63ab6b722ee/",
-"title": "James Madison vs Pittsburgh: First Quarter Total Points College Football Prediction Market",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/e9afd3ed-68b4-4ffc-b1ef-e63ab6b722ee/",
-"t": 1798019306,
-"author": "",
-"lists": [],
-"snippet": "How many total points will there be in the First Quarter of the James Madison vs Pittsburgh college football game originally scheduled for Dec 26, ...",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/9df9b307-9d35-4db2-be0c-5b9a1bda1108/",
-"title": "James Madison vs Pittsburgh: First Quarter Spread College Football Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/9df9b307-9d35-4db2-be0c-5b9a1bda1108/",
-"t": 1798019183,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh: First Quarter Spread. 1st Quarter James Madison -1.5 points0\u00a2. 1st Quarter James Madison -2.5 points0\u00a2. 1st Quarter ...",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/bcfd21b9-fbd5-42e6-b049-43ea9c57295b/",
-"title": "James Madison vs Pittsburgh: First Half Spread College Football Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/bcfd21b9-fbd5-42e6-b049-43ea9c57295b/",
-"t": 1798019177,
-"author": "",
-"lists": [],
-"snippet": "What will be the margin of victory in the first half of the James Madison vs Pittsburgh college football game originally scheduled for Dec 26, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 114
+"checked_today": 117
 }
