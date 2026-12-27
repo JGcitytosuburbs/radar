@@ -1,5 +1,5 @@
 {
-"checked": 1798380601,
+"checked": 1798381500,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1798,11 +1798,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ypf07f",
-"t": 1797796464,
-"topics": []
-},
 {
 "id": "t3_1ypnoov",
 "t": 1797797485,
@@ -6004,9 +5999,26 @@
 "id": "t3_1yum8kz",
 "t": 1798380553,
 "topics": []
+},
+{
+"id": "t3_1yu25tt",
+"t": 1798381460,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yu25tt",
+"title": "Attorney General James Sues New York City Landlord for Charging Illegal Fees and ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yu25tt/attorney_general_james_sues_new_york_city/",
+"t": 1798381460,
+"author": "",
+"lists": [],
+"snippet": "NEW YORK \u2013 New York Attorney General Letitia James today sued New York City property management company Bettina Equities and its owners, ...",
+"why": ""
+},
 {
 "id": "t3_1yur5uk",
 "title": "24 hour maintenance number for Bela and the Bedford?",
@@ -13194,20 +13206,8 @@
 "lists": [],
 "snippet": "73 votes, 35 comments. How is this not a bigger news story?!? Absolute insanity. Has anyone heard anything regarding this?",
 "why": ""
-},
-{
-"id": "https://www.wctrib.com/sports/local-sports-calendar-and-tv-sports-listings-for-thursday-dec-24-2026",
-"title": "Local Sports Calendar and TV Sports Listings for Thursday, Dec. 24, 2026",
-"sub": "",
-"where": "wctrib.com",
-"url": "https://www.wctrib.com/sports/local-sports-calendar-and-tv-sports-listings-for-thursday-dec-24-2026",
-"t": 1798057952,
-"author": "",
-"lists": [],
-"snippet": "NCAA: James Madison vs. Pittsburgh, 1 p.m., ESPN. NCAA: Illinois vs. North Carolina, 2:30 p.m., ABC. NFL: Cincinnati at Indianapolis, 3:30 p.m., NFL ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 134
+"checked_today": 135
 }
