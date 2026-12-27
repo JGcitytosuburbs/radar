@@ -1,5 +1,5 @@
 {
-"checked": 1798357938,
+"checked": 1798377889,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1766,7 +1766,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 30
+"count": 29
 },
 {
 "key": "afford",
@@ -1774,7 +1774,7 @@
 },
 {
 "key": "schools",
-"count": 19
+"count": 20
 },
 {
 "key": "family",
@@ -1799,45 +1799,8 @@
 ],
 "seen": [
 {
-"id": "t3_1ypka58",
-"t": 1797792847,
-"topics": []
-},
-{
-"id": "t3_1ypk1sj",
-"t": 1797792847,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ypk77t",
-"t": 1797792851,
-"topics": []
-},
-{
-"id": "t3_1ypk51l",
-"t": 1797792851,
-"topics": []
-},
-{
-"id": "t3_1ypiwia",
-"t": 1797794663,
-"topics": []
-},
-{
-"id": "t3_1ypii4h",
-"t": 1797794663,
-"topics": []
-},
-{
 "id": "t3_1yplmg2",
 "t": 1797794663,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/ridgewood-high-school-ridgewood-nj/gama15e20a65c",
-"t": 1797758228,
 "topics": []
 },
 {
@@ -2195,11 +2158,6 @@
 {
 "id": "https://www.maxpreps.com/news/J9l-yyNWokSdCtVzBuprUw/soccer-recap-montclair-falls-to-corona--how-to-watch.htm",
 "t": 1797831919,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/pa/basketball/game/maplewood-guys-mills-vs-mercyhurst-prep-erie/jv/1-29-2027/?c=004e4037-03f1-438e-a6a6-fbdbfe9428ac",
-"t": 1797767384,
 "topics": []
 },
 {
@@ -6006,9 +5964,195 @@
 "id": "t3_1yuhsgr",
 "t": 1798357897,
 "topics": []
+},
+{
+"id": "t3_1yuf24z",
+"t": 1798377849,
+"topics": []
+},
+{
+"id": "t3_1yupofv",
+"t": 1798377849,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam0954a3f36a",
+"t": 1798374996,
+"topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield",
+"t": 1798367013,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/1-2-2027/?c=ed7b161b-caec-44aa-8ee9-5481fdc0e66a",
+"t": 1798360895,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/jv/1-2-2027/?c=ab1b9e14-994f-4999-9bab-391c7da44e76",
+"t": 1798360894,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/freshman/1-2-2027/?c=ef3ae638-6540-48e2-b3af-224ae074647a",
+"t": 1798358560,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/hoboken-vs-union-city/jv/1-12-2027/?c=6a85f66b-d4e2-4e42-8cfc-5793e698ca46",
+"t": 1798336291,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yuf24z",
+"title": "I ROOM IN 3 BED 2 BATH BROOKLYN APARTMENT $1100 JAN 1",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yuf24z/i_room_in_3_bed_2_bath_brooklyn_apartment_1100/",
+"t": 1798377849,
+"author": "",
+"lists": [],
+"snippet": "Hiiii Reddit we're back (Added shitty screenshots from the video bc I know the listing pictures are awful and everyone was yelling at meeee) ...",
+"why": ""
+},
+{
+"id": "t3_1yupofv",
+"title": "Looking for a 2bed starting from April 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yupofv/looking_for_a_2bed_starting_from_april_2027/",
+"t": 1798377849,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, I am looking for a sublet/lease takeover starting from April 1st 2027. Minimum 2 bedrooms / 1 bathroom.",
+"why": ""
+},
+{
+"id": "t3_1yug07r",
+"title": "First time",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yug07r/first_time/",
+"t": 1798377847,
+"author": "",
+"lists": [],
+"snippet": "My girlfriend and I are wanting to move out of the renting situation and I am looking for advice. - information about obtaining a home loan ...",
+"why": ""
+},
+{
+"id": "t3_1yulpre",
+"title": "Why is there a news blackout on the Jan 7th large investor house purchase ban?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yulpre/why_is_there_a_news_blackout_on_the_jan_7th_large/",
+"t": 1798377847,
+"author": "",
+"lists": [],
+"snippet": "So anything that is presently owned by an investment fund can perpetually stay that way and be bounced around between funds. Also management companies ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam0954a3f36a",
+"title": "Madison vs New Providence - Boys Junior Varsity Basketball 12/27/2026 - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam0954a3f36a",
+"t": 1798374996,
+"author": "",
+"lists": [],
+"snippet": "Watch the Madison vs New Providence - Boys Junior Varsity Basketball 12/27/2026 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/inter-state/basketball/girls/game/chatham-nj-vs-tappan-zee-orangeburg-ny/1-2-2027/?c=87c61b5f-ce28-40b6-be70-e8c209682632",
+"title": "Chatham vs Tappan Zee | Basketball | 01/02/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/inter-state/basketball/girls/game/chatham-nj-vs-tappan-zee-orangeburg-ny/1-2-2027/?c=87c61b5f-ce28-40b6-be70-e8c209682632",
+"t": 1798369398,
+"author": "",
+"lists": [],
+"snippet": "The Chatham varsity basketball team has an away non-conference game @ Tappan Zee (Orangeburg, NY) on Saturday, January 2 @ 1p.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield",
+"title": "Montclair vs Plainfield Boys Basketball - Dec 28, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield",
+"t": 1798367013,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Montclair vs Plainfield New Jersey game on Dec 28, 2026.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/north-carolina/girls-basketball/games/7426398-madison-vs-north-davidson",
+"title": "Madison vs North Davidson Girls Basketball - Dec 28, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/north-carolina/girls-basketball/games/7426398-madison-vs-north-davidson",
+"t": 1798366943,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs North Davidson North Carolina game on Dec 28, 2026.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/1-2-2027/?c=ed7b161b-caec-44aa-8ee9-5481fdc0e66a",
+"title": "Nogales vs Montclair | Basketball | 01/02/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/1-2-2027/?c=ed7b161b-caec-44aa-8ee9-5481fdc0e66a",
+"t": 1798360895,
+"author": "",
+"lists": [],
+"snippet": "The Nogales varsity basketball team has an away non-conference game @ Montclair (CA) on Saturday, January 2 @ 1p.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/jv/1-2-2027/?c=ab1b9e14-994f-4999-9bab-391c7da44e76",
+"title": "Nogales vs Montclair | Basketball | 01/02/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/jv/1-2-2027/?c=ab1b9e14-994f-4999-9bab-391c7da44e76",
+"t": 1798360894,
+"author": "",
+"lists": [],
+"snippet": "The Nogales JV basketball team has an away non-conference game @ Montclair (CA) on Saturday, January 2 @ 11:30a.",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/welcome/matches/bde7ca4b-25bf-47d4-9e67-1c48884a7129",
+"title": "Watch James Madison vs Notre Dame (Md.) - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/welcome/matches/bde7ca4b-25bf-47d4-9e67-1c48884a7129",
+"t": 1798360186,
+"author": "",
+"lists": [],
+"snippet": "Watch the James Madison vs Notre Dame (Md.) game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/freshman/1-2-2027/?c=ef3ae638-6540-48e2-b3af-224ae074647a",
+"title": "Nogales vs Montclair | Basketball | 01/02/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/freshman/1-2-2027/?c=ef3ae638-6540-48e2-b3af-224ae074647a",
+"t": 1798358560,
+"author": "",
+"lists": [],
+"snippet": "The Nogales freshman basketball team has an away non-conference game @ Montclair (CA) on Saturday, January 2 @ 10a.",
+"why": ""
+},
 {
 "id": "t3_1yu7lij",
 "title": "***Short Term Sublet** in Greenpoint January 15-February 16",
@@ -6454,6 +6598,54 @@
 "why": ""
 },
 {
+"id": "https://www.tiktok.com/@xinart_easydrawing/video/7723865960452558111",
+"title": "James Madison vs. Pitt Game Highlights | 2026 ACC Football #cfb #colle... | TikTok",
+"sub": "",
+"where": "tiktok.com",
+"url": "https://www.tiktok.com/@xinart_easydrawing/video/7723865960452558111",
+"t": 1798356958,
+"author": "",
+"lists": [],
+"snippet": "TikTok video from xinart_easydrawing (@xinart_easydrawing): \u201cJames Madison vs. Pitt Game Highlights | 2026 ACC Football #cfb #collegefootball ...",
+"why": ""
+},
+{
+"id": "https://www.espn.com/watch/player?bucketId=6200&id=b34219fc-65de-467c-baa7-e1dfadaa1326&appName=NFLMobile",
+"title": "James Madison vs. Pittsburgh - ESPN",
+"sub": "",
+"where": "espn.com",
+"url": "https://www.espn.com/watch/player?bucketId=6200&id=b34219fc-65de-467c-baa7-e1dfadaa1326&appName=NFLMobile",
+"t": 1798355068,
+"author": "",
+"lists": [],
+"snippet": "To stream this event on your phone, you need the ESPN App. James Madison vs. Pittsburgh. ESPN2 \u2022 NCAA Football. Download the ESPN App.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/kansas/girls-basketball/games/7412640-madison-vs-lebo",
+"title": "Madison vs Lebo Girls Basketball - Jan 5, 2027 - High School On SI - Sports Illustrated",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/kansas/girls-basketball/games/7412640-madison-vs-lebo",
+"t": 1798354608,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Lebo Kansas game on Jan 5, 2027.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/inter-state/basketball/girls/game/green-canyon-wolfpack-north-logan-ut-vs-madison-rexburg-id/12-28-2026/?c=93d95dd5-cdac-4524-96d2-3a3185e254c7",
+"title": "Madison vs Green Canyon | Basketball | 12/28/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/inter-state/basketball/girls/game/green-canyon-wolfpack-north-logan-ut-vs-madison-rexburg-id/12-28-2026/?c=93d95dd5-cdac-4524-96d2-3a3185e254c7",
+"t": 1798350020,
+"author": "",
+"lists": [],
+"snippet": "The Madison varsity basketball team has a neutral tournament game vs. Green Canyon (North Logan, UT) on Monday, December 28 @ 6p.",
+"why": ""
+},
+{
 "id": "https://www.facebook.com/espnfans.mexico/videos/se-calentaron-los-%C3%A1nimos-entre-la-universidad-de-james-madison-y-pittsburgh/1632717605274417/",
 "title": "James Madison vs Pittsburgh Brawl at Wasabi Fenway Bowl | ESPN Fans - Facebook",
 "sub": "",
@@ -6547,6 +6739,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hiiii Reddit we're back LOVE the NYC housing market!!! Officially was approved for a gorgeous 3bed 2bath in Bed Stuy but our 3rd roommate ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/hoboken-vs-union-city/jv/1-12-2027/?c=6a85f66b-d4e2-4e42-8cfc-5793e698ca46",
+"title": "Hoboken vs Union City | Basketball | 01/12/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/girls/game/hoboken-vs-union-city/jv/1-12-2027/?c=6a85f66b-d4e2-4e42-8cfc-5793e698ca46",
+"t": 1798336291,
+"author": "",
+"lists": [],
+"snippet": "The Hoboken JV basketball team has an away non-conference game @ Union City (NJ) on Tuesday, January 12 @ 6p.",
 "why": ""
 },
 {
@@ -6655,6 +6859,18 @@
 "author": "",
 "lists": [],
 "snippet": "Our attic feels too me like a solid amount of space, and it's become my \"fantasy project\" to finish it. But the center where it's highest is only\u2026",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-arkansas-st-dec-30-2026/",
+"title": "James Madison vs Arkansas St. Women's College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-arkansas-st-dec-30-2026/",
+"t": 1798335021,
+"author": "",
+"lists": [],
+"snippet": "Who will win the James Madison vs Arkansas St. women's college basketball game originally scheduled for Dec 31, 2026?",
 "why": ""
 },
 {
@@ -6787,6 +7003,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hey folks. Looking for some advice here. I own 5 acres of land in rural southeast US. Land is already set with utilities but needs septic.",
+"why": ""
+},
+{
+"id": "https://www.aol.com/articles/pittsburgh-vs-james-madison-prediction-170011000.html",
+"title": "Pittsburgh vs. James Madison Prediction: Can the Panthers Overcome Their Offensive ...",
+"sub": "",
+"where": "aol.com",
+"url": "https://www.aol.com/articles/pittsburgh-vs-james-madison-prediction-170011000.html",
+"t": 1798327131,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh Fenway Bowl Preview. Date: Saturday, Dec. 26, 2026. Kickoff: 2 p.m. ET. Location: Fenway Park, Boston, Mass. TV: ESPN.",
 "why": ""
 },
 {
@@ -11630,11 +11858,11 @@
 "title": "Bank wire transfers",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ysl6x0/bank_wire_transfers/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ysl6x0/bank_wire_transfers/video/",
 "t": 1798124305,
 "author": "",
 "lists": [],
-"snippet": "Hi we will be closing on our new home January 6th all cash my main concern is how safe is it to do a bank wire transfer she wants us to meet with ...",
+"snippet": "11 votes, 71 comments. Hi we will be closing on our new home January 6th all cash my main concern is how safe is it to do a bank wire transfer ...",
 "why": ""
 },
 {
@@ -12980,236 +13208,8 @@
 "lists": [],
 "snippet": "I'm a Veteran (26M) who just got into school in New York and will need a place around lik end of January with a February 1st ish move in flexible\u2026",
 "why": ""
-},
-{
-"id": "t3_1yrslgl",
-"title": "Central Harlem Sublet Jan 17-April 17; 2k/mo (negotiable)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrslgl/central_harlem_sublet_jan_17april_17_2kmo/",
-"t": 1798054990,
-"author": "",
-"lists": [],
-"snippet": "Hello! I (31F, graduate student) am looking to sublet my central Harlem studio apartment while I am away for research.",
-"why": ""
-},
-{
-"id": "t3_1yrwntq",
-"title": "2 beds 1 bath Lease Takeover beginning January 1st to March 31st WITH OPTION TO ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrwntq/2_beds_1_bath_lease_takeover_beginning_january/",
-"t": 1798054990,
-"author": "",
-"lists": [],
-"snippet": "250K subscribers in the NYCapartments community. All things NYC (and surrounding areas) Housing and Real Estate Related!",
-"why": ""
-},
-{
-"id": "t3_1yrz5mi",
-"title": "chicken on palisade",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrz5mi/chicken_on_palisade/",
-"t": 1798054983,
-"author": "",
-"lists": [],
-"snippet": "136 votes, 32 comments. That's definitely the same little rascal that got out on Sunday earlier this week! I ended up picking her up and bringing ...",
-"why": ""
-},
-{
-"id": "t3_1yry799",
-"title": "Flock cameras",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yry799/flock_cameras/",
-"t": 1798054983,
-"author": "",
-"lists": [],
-"snippet": "So JC does have a few, but my goodness, Elizabeth and Perth Amboy, whew!",
-"why": ""
-},
-{
-"id": "t3_1yrz6um",
-"title": "Happy Festivus! [From Greenville to Seinfeld]",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yrz6um/happy_festivus_from_greenville_to_seinfeld/",
-"t": 1798054983,
-"author": "",
-"lists": [],
-"snippet": "hollywoodreporter.com. December 23 has been deemed Festivus day after it was written into 'Seinfeld. Open. Upvote 1. Downvote 0 Go to comments",
-"why": ""
-},
-{
-"id": "t3_1ys0qrj",
-"title": "3D printer",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ys0qrj/3d_printer/",
-"t": 1798054981,
-"author": "",
-"lists": [],
-"snippet": "Does anyone in town have a 3D printer and would be willing to print a small plastic piece (size of a thumb) if I paid? The plastic part I need is\u2026",
-"why": ""
-},
-{
-"id": "t3_1yreqj9",
-"title": "NJ GP Dentist Salary",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yreqj9/nj_gp_dentist_salary/",
-"t": 1798054979,
-"author": "",
-"lists": [],
-"snippet": "k is more then enough to live very comfortably in a nice town. The experienced ones that open up shop for themselves probably make a little more\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrz9oo",
-"title": "Trump Sighting in Warren County",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yrz9oo/trump_sighting_in_warren_county/",
-"t": 1798054979,
-"author": "",
-"lists": [],
-"snippet": "How tf are they supposed to get to the house protected by a minefield of dollar store Christmas decorations?",
-"why": ""
-},
-{
-"id": "https://www.vavel.com/en-us/ncaa/2026/12/23/1284985-louisiana-vs-jacksonville-state-live-score-ncaa.html",
-"title": "Louisiana vs Jacksonville State LIVE, Latest Score, Goals and NCAA Game Updates",
-"sub": "",
-"where": "vavel.com",
-"url": "https://www.vavel.com/en-us/ncaa/2026/12/23/1284985-louisiana-vs-jacksonville-state-live-score-ncaa.html",
-"t": 1798052674,
-"author": "",
-"lists": [],
-"snippet": "On Saturday (26), four more games take place: Virginia vs Northwest, James Madison vs Pittsburgh, Illinois vs North Carolina, Marshall vs Central ...",
-"why": ""
-},
-{
-"id": "https://www.predictem.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-odds-pick/",
-"title": "James Madison vs Pitt Prediction: Fenway Bowl Odds & Pick | Predictem",
-"sub": "",
-"where": "predictem.com",
-"url": "https://www.predictem.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-odds-pick/",
-"t": 1798049940,
-"author": "",
-"lists": [],
-"snippet": "James Madison is a 4.5-point favorite over Pitt in the Fenway Bowl. Our James Madison vs Pitt prediction follows the line move and Pitt's depleted ...",
-"why": ""
-},
-{
-"id": "t3_1yrxwuk",
-"title": "We did it! 560k \u20ac 4,0% Near Berlin Germany",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrxwuk/we_did_it_560k_40_near_berlin_germany/",
-"t": 1798049122,
-"author": "",
-"lists": [],
-"snippet": "922 qm Property, 146 qm House, extra Utility space 94 qm.",
-"why": ""
-},
-{
-"id": "t3_1yrxgc9",
-"title": "Need Advice - Contract Fell Through",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrxgc9/need_advice_contract_fell_through/",
-"t": 1798049122,
-"author": "",
-"lists": [],
-"snippet": "My partner and I have been house searching since August. We found a house that was built in '97 and looked it cosmetically. Most houses in the\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrx7ja",
-"title": "Restraining order against spouse",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yrx7ja/restraining_order_against_spouse/",
-"t": 1798049113,
-"author": "",
-"lists": [],
-"snippet": "Hello. I currently reside outside the States, and I have an indefinite temporary restraining order in effect against my husband based in ...",
-"why": ""
-},
-{
-"id": "t3_1yrxunp",
-"title": "I went to CT one time and they looked at me like I was an alien asking for a taylorham egg ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yrxunp/i_went_to_ct_one_time_and_they_looked_at_me_like/",
-"t": 1798049113,
-"author": "",
-"lists": [],
-"snippet": "It has always astounded me that once you cross state lines, Taylor ham/Pork roll just... Evaporates. So hard to find.",
-"why": ""
-},
-{
-"id": "t3_1yrmbgr",
-"title": "Appraisers & Real Estate Pros: Does a repaired \"car drove through the garage at 90 mph\" hit ...",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yrmbgr/appraisers_real_estate_pros_does_a_repaired_car/",
-"t": 1798047132,
-"author": "",
-"lists": [],
-"snippet": "From a real estate perspective, I wouldn't automatically assume that the property has lost value. Personally, I would recommend having an ...",
-"why": ""
-},
-{
-"id": "t3_1yrepvp",
-"title": "im stressing about the size of the house we are going for. (1050square ft)",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yrepvp/im_stressing_about_the_size_of_the_house_we_are/",
-"t": 1798047132,
-"author": "",
-"lists": [],
-"snippet": "its in a quiet place with alot of green and its fairly newly build (2020). its half open and has a carport which is nice. basically everything about ...",
-"why": ""
-},
-{
-"id": "t3_1yrhp58",
-"title": "Agent opted not to renew contract for 2027. Give a card? gift? nothing?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yrhp58/agent_opted_not_to_renew_contract_for_2027_give_a/",
-"t": 1798047132,
-"author": "",
-"lists": [],
-"snippet": "So my real estate agent decided not to renew our contract (with me as a buyer) for the year to come. I could speculate reasons why, ...",
-"why": ""
-},
-{
-"id": "t3_1yrfhr2",
-"title": "Do realtors pull surveys that are referenced in the deed?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yrfhr2/do_realtors_pull_surveys_that_are_referenced_in/",
-"t": 1798047132,
-"author": "",
-"lists": [],
-"snippet": "Found out after buying that our lot was 3/4 of an acre smaller than what the home was listed with (basically cut our property size in half but ...",
-"why": ""
-},
-{
-"id": "t3_1yrxh8c",
-"title": "Furnace breaks the morning of closing. Who pays the bill?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yrxh8c/furnace_breaks_the_morning_of_closing_who_pays/",
-"t": 1798047132,
-"author": "",
-"lists": [],
-"snippet": "So I'm an investor and I'm doing a transaction with another investor. He's a friend of mine. We have an off market sale of three duplexes.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 131
 }
