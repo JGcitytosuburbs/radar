@@ -1,5 +1,5 @@
 {
-"checked": 1798384383,
+"checked": 1798385282,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1770,7 +1770,7 @@
 },
 {
 "key": "afford",
-"count": 26
+"count": 27
 },
 {
 "key": "schools",
@@ -1798,16 +1798,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ypkaxb",
-"t": 1797798275,
-"topics": []
-},
-{
-"id": "t3_1ypmf2e",
-"t": 1797798275,
-"topics": []
-},
 {
 "id": "t3_1ypk82q",
 "t": 1797800971,
@@ -6004,9 +5994,45 @@
 "id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam774f83e424",
 "t": 1798374996,
 "topics": []
+},
+{
+"id": "t3_1yuu09a",
+"t": 1798385242,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yuu3io",
+"t": 1798385242,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yuu09a",
+"title": "Starting 3/31 or 4/1- ISO 1 bed or Studio Sublet in Brooklyn | up to $3.9K ish",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yuu09a/starting_331_or_41_iso_1_bed_or_studio_sublet_in/",
+"t": 1798385242,
+"author": "",
+"lists": [],
+"snippet": "Looking for a sublet or furnished lease take over starting March 31 or April 1 \u00b7 Budget: $3.9k with a little wiggle room higher for the right thing.",
+"why": ""
+},
+{
+"id": "t3_1yuu3io",
+"title": "LIC Waterfront | Sunny Penthouse Studio | January Lease Takeover (option to extend in July)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yuu3io/lic_waterfront_sunny_penthouse_studio_3570month/",
+"t": 1798385242,
+"author": "",
+"lists": [],
+"snippet": "Moving out of my Long Island City apartment and looking for someone to take over my lease, from now through July. I've lived here for over 3 ...",
+"why": ""
+},
 {
 "id": "t3_1yuti0q",
 "title": "How Early Can I Withdraw 401K Funds for House Downpayment?",
@@ -13182,32 +13208,8 @@
 "lists": [],
 "snippet": "We are looking to buy a stand alone home in a college town. The town offers large incentives to buyers if they work in the town, which we do so ...",
 "why": ""
-},
-{
-"id": "t3_1ys0mdc",
-"title": "Anyone else volunteering in food not bombs?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ys0mdc/anyone_else_volunteering_in_food_not_bombs/",
-"t": 1798058845,
-"author": "",
-"lists": [],
-"snippet": "Be the first to comment. Nobody's responded to this post yet. Add your thoughts and get the conversation going. Food Not Bombs.",
-"why": ""
-},
-{
-"id": "t3_1ys2707",
-"title": "PATH Christmas schedule?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ys2707/path_christmas_schedule/",
-"t": 1798058845,
-"author": "",
-"lists": [],
-"snippet": "I have to travel on Christmas day but can't seem to find the Christmas PATH schedule other than it being a modified Saturday schedule. Am I blind?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 132
+"checked_today": 133
 }
