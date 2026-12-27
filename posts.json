@@ -1,5 +1,5 @@
 {
-"checked": 1798393601,
+"checked": 1798395495,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1773,23 +1773,23 @@
 "count": 28
 },
 {
-"key": "family",
+"key": "schools",
 "count": 19
 },
 {
-"key": "schools",
-"count": 19
+"key": "family",
+"count": 18
 },
 {
 "key": "towns",
 "count": 5
 },
 {
-"key": "coop",
-"count": 3
+"key": "taxes",
+"count": 4
 },
 {
-"key": "taxes",
+"key": "coop",
 "count": 3
 },
 {
@@ -1798,48 +1798,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ypt43n",
-"t": 1797816313,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1ypsy48",
-"t": 1797816313,
-"topics": []
-},
-{
-"id": "t3_1ypueya",
-"t": 1797819020,
-"topics": []
-},
-{
-"id": "t3_1ypua2o",
-"t": 1797819020,
-"topics": []
-},
-{
-"id": "t3_1ypt6n6",
-"t": 1797819020,
-"topics": []
-},
-{
-"id": "t3_1ypujpj",
-"t": 1797819020,
-"topics": []
-},
-{
-"id": "t3_1ypt1t5",
-"t": 1797819020,
-"topics": []
-},
-{
-"id": "t3_1ypue4v",
-"t": 1797819031,
-"topics": []
-},
 {
 "id": "t3_1yppw4t",
 "t": 1797822546,
@@ -6006,9 +5964,147 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1yuxe8f",
+"t": 1798395445,
+"topics": []
+},
+{
+"id": "t3_1yux8q7",
+"t": 1798395445,
+"topics": []
+},
+{
+"id": "t3_1yuwtgk",
+"t": 1798395445,
+"topics": []
+},
+{
+"id": "t3_1yuwz0u",
+"t": 1798395445,
+"topics": []
+},
+{
+"id": "t3_1yuworc",
+"t": 1798395447,
+"topics": []
+},
+{
+"id": "t3_1yuw3l0",
+"t": 1798395449,
+"topics": []
+},
+{
+"id": "t3_1yuwsfq",
+"t": 1798395449,
+"topics": [
+"taxes"
+]
+},
+{
+"id": "t3_1yux88c",
+"t": 1798395455,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yux88c",
+"title": "1 Bed 1 Bath Lease Takeover | Sunset Park, Brooklyn, 4th Ave & 36th St",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yux88c/1_bed_1_bath_lease_takeover_sunset_park_brooklyn/",
+"t": 1798395455,
+"author": "",
+"lists": [],
+"snippet": "The Apartment 1 Bed 1 Bath apartment with office ~850 SF, top floor 3rd floor walk up Sunset Park Brooklyn, 4th Ave & 36th st Huge kitchen, ...",
+"why": ""
+},
+{
+"id": "t3_1yuw3l0",
+"title": "Key found (for an e-bike?)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuw3l0/key_found_for_an_ebike/",
+"t": 1798395449,
+"author": "",
+"lists": [],
+"snippet": "Found this in the street and placed it on a bench by Newark Ave and Brunswick Street. It might be from a delivery person's e-bike (?)",
+"why": ""
+},
+{
+"id": "t3_1yuwsfq",
+"title": "This is not normal Jersey City.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuwsfq/this_is_not_normal_jersey_city/",
+"t": 1798395449,
+"author": "",
+"lists": [],
+"snippet": "Trying to understand how an obscene property tax increase, AI cameras surveilling drivers to give them tickets (under the guise of street safety\u2026",
+"why": ""
+},
+{
+"id": "t3_1yuworc",
+"title": "Best way to find roommates in Hoboken as a woman in her late 20s?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yuworc/best_way_to_find_roommates_in_hoboken_as_a_woman/",
+"t": 1798395447,
+"author": "",
+"lists": [],
+"snippet": "28f, born and raised in northern nj and looking to move to the Hoboken area. Ideally I'd love to find one or two girls around my age with similar\u2026",
+"why": ""
+},
+{
+"id": "t3_1yuxe8f",
+"title": "High tide at Willowbrook Mall parking lot",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yuxe8f/high_tide_at_willowbrook_mall_parking_lot/",
+"t": 1798395445,
+"author": "",
+"lists": [],
+"snippet": "This is one of many flooded parking lots over on the AMC side of the Willowbrook mall area.",
+"why": ""
+},
+{
+"id": "t3_1yux8q7",
+"title": "Happy birthday to musician/writer and Middlesex County legend Lenny Kaye. Raised in ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yux8q7/happy_birthday_to_musicianwriter_and_middlesex/",
+"t": 1798395445,
+"author": "",
+"lists": [],
+"snippet": "Raised in North Brunswick; 1963 New Brunswick HS grad; known for his work with the Patti Smith Group, his contributions to music magazines, and his DJ ...",
+"why": ""
+},
+{
+"id": "t3_1yuwtgk",
+"title": "NJ Hall of Fame actor and Essex County legend John Amos was born in Newark on this ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yuwtgk/nj_hall_of_fame_actor_and_essex_county_legend/",
+"t": 1798395445,
+"author": "",
+"lists": [],
+"snippet": "RIP; proud to learn he was a NJ native. He was amazing as Chairman of the Joint Chiefs in The West Wing; so much gravitas, but could bring the ...",
+"why": ""
+},
+{
+"id": "t3_1yuwz0u",
+"title": "r/newjersey on Reddit: Happy anniversary to Bergen/Passaic County legends The Jonas Brothers",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yuwz0u/happy_anniversary_to_bergenpassaic_county_legends/",
+"t": 1798395445,
+"author": "",
+"lists": [],
+"snippet": "Happy anniversary to Bergen/Passaic County legends The Jonas Brothers; their first single, \"Mandy\", was released on this date in 2005.",
+"why": ""
+},
 {
 "id": "t3_1yuis9h",
 "title": "Gay man 34 looking for more than DTJC",
@@ -13112,104 +13208,8 @@
 "lists": [],
 "snippet": "Hi all! I relocated recently for work and had to leave my apartment in Newport. It's honestly the best place I've lived, so I wanted to share it ...",
 "why": ""
-},
-{
-"id": "t3_1ys1c10",
-"title": "Not to be a downer but its not too safe to post pictures of your keys of your new place online ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ys1c10/not_to_be_a_downer_but_its_not_too_safe_to_post/",
-"t": 1798073346,
-"author": "",
-"lists": [],
-"snippet": "That's more of a targeted attack vs a random thing. Plus I'd imagine most people are posting the keys they got when moving in before changing the ...",
-"why": ""
-},
-{
-"id": "t3_1ys52sq",
-"title": "Requesting official loan estimate prior to signing purchase agreement",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ys52sq/requesting_official_loan_estimate_prior_to/",
-"t": 1798073346,
-"author": "",
-"lists": [],
-"snippet": "Buying a new build and committed to using builder's preferred lender for certain incentive. He provided the fee estimate for the loan (which ...",
-"why": ""
-},
-{
-"id": "t3_1ys579i",
-"title": "Living here for 8 week internship",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ys579i/living_here_for_8_week_internship/",
-"t": 1798073344,
-"author": "",
-"lists": [],
-"snippet": "You'll be alright. Most college students don't have a kitchen (idk how old you are but) you can make it work. It's NYC and midtown at that there's ...",
-"why": ""
-},
-{
-"id": "t3_1ys74a7",
-"title": "The lights of this small NJ city (Union City) rival Times Square. Just look from space.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ys74a7/the_lights_of_this_small_nj_city_union_city_rival/",
-"t": 1798073342,
-"author": "",
-"lists": [],
-"snippet": "Union City's mayor is a true believer that a brighter city is a safer city.",
-"why": ""
-},
-{
-"id": "t3_1ys34td",
-"title": "Fcking animal stole my sons gift. Greenville Area",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ys34td/fcking_animal_stole_my_sons_gift_greenville_area/",
-"t": 1798073342,
-"author": "",
-"lists": [],
-"snippet": "EGOIST GOD SPOTTED.",
-"why": ""
-},
-{
-"id": "t3_1ys4l87",
-"title": "ShopRite liquor store is open",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ys4l87/shoprite_liquor_store_is_open/",
-"t": 1798073342,
-"author": "",
-"lists": [],
-"snippet": "That's it. It's now open.",
-"why": ""
-},
-{
-"id": "t3_1ys41zu",
-"title": "hair",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ys41zu/hair/",
-"t": 1798073342,
-"author": "",
-"lists": [],
-"snippet": "anywhere i can get a trim and cute baby bangs that doesnt cost tooo much (budget is $70ish)",
-"why": ""
-},
-{
-"id": "t3_1ys5w6w",
-"title": "Diarrhea on 1st n Jefferson",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ys5w6w/diarrhea_on_1st_n_jefferson/",
-"t": 1798073340,
-"author": "",
-"lists": [],
-"snippet": "Please clean up after your dogs or at least feed them healthy diets because that is unnatural.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 157
+"checked_today": 165
 }
