@@ -1,8 +1,22 @@
 {
-"checked": 1798330269,
+"checked": 1798331169,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yucos8",
+"title": "Looking for NYC Studio or 1 BR Apartment for 3k",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yucos8/looking_for_nyc_studio_or_1_br_apartment_for_3k/",
+"t": 1798331126,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I'm looking to rent an entire studio or 1-bedroom apartment for 3k ideally starting 1/30 in either upper east side, gramercy park or east village\u2026",
+"why": ""
+},
 {
 "id": "t3_1yubpfu",
 "title": "AFFORDABLE STUDIO APT SEARCH",
@@ -1771,7 +1785,7 @@
 },
 {
 "key": "afford",
-"count": 27
+"count": 28
 },
 {
 "key": "schools",
@@ -1799,16 +1813,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yp42vy",
-"t": 1797745508,
-"topics": []
-},
-{
-"id": "t3_1yp5td8",
-"t": 1797745508,
-"topics": []
-},
 {
 "id": "t3_1yp3j4j",
 "t": 1797745514,
@@ -6013,9 +6017,33 @@
 "id": "t3_1yudfzi",
 "t": 1798330224,
 "topics": []
+},
+{
+"id": "t3_1yucgo3",
+"t": 1798331126,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yucos8",
+"t": 1798331126,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yucgo3",
+"title": "LOOKING FOR A THIRD ROOMMATE \u2013 NYC (QUEENS, BROOKLYN)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yucgo3/looking_for_a_third_roommate_nyc_queens_brooklyn/",
+"t": 1798331126,
+"author": "",
+"lists": [],
+"snippet": "Manhattan: Open to considering Manhattan if we come across an apartment that fits our budget! We're hoping to find a 3-bedroom apartment and someone ...",
+"why": ""
+},
 {
 "id": "t3_1yudwsg",
 "title": "Double parking camera ticket christopher columbus",
@@ -13202,18 +13230,6 @@
 "author": "",
 "lists": [],
 "snippet": "Location: Ontario, Canada. Firmed up the offer and it's now due to close in 2 months (I had to give my landlord 2 month notice). There are a few\u2026",
-"why": ""
-},
-{
-"id": "https://www.arkansasonline.com/news/2026/dec/23/college-football-bowl-schedule/",
-"title": "College football bowl schedule | The Arkansas Democrat-Gazette",
-"sub": "",
-"where": "arkansasonline.com",
-"url": "https://www.arkansasonline.com/news/2026/dec/23/college-football-bowl-schedule/",
-"t": 1798014102,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh, 1 p.m. (ESPN). Duke's Mayo Bowl. at Charlotte, N.C.. Illinois vs. North Carolina, 2:30 p.m. (ABC). 68 Ventures Bowl. at ...",
 "why": ""
 }
 ],
