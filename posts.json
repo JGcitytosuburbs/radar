@@ -1,5 +1,5 @@
 {
-"checked": 1798379694,
+"checked": 1798380601,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1774,7 +1774,7 @@
 },
 {
 "key": "schools",
-"count": 20
+"count": 19
 },
 {
 "key": "family",
@@ -1798,23 +1798,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yplmg2",
-"t": 1797794663,
-"topics": []
-},
-{
-"id": "t3_1ypl7sp",
-"t": 1797795555,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ypliaz",
-"t": 1797796464,
-"topics": []
-},
 {
 "id": "t3_1ypf07f",
 "t": 1797796464,
@@ -6006,9 +5989,60 @@
 "id": "https://www.maxpreps.com/nj/basketball/girls/game/hoboken-vs-union-city/jv/1-12-2027/?c=6a85f66b-d4e2-4e42-8cfc-5793e698ca46",
 "t": 1798336291,
 "topics": []
+},
+{
+"id": "t3_1yur5uk",
+"t": 1798380553,
+"topics": []
+},
+{
+"id": "t3_1yuqjky",
+"t": 1798380553,
+"topics": []
+},
+{
+"id": "t3_1yum8kz",
+"t": 1798380553,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yur5uk",
+"title": "24 hour maintenance number for Bela and the Bedford?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yur5uk/24_hour_maintenance_number_for_bela_and_the/",
+"t": 1798380553,
+"author": "",
+"lists": [],
+"snippet": "I know this is unconventional but I'm desperate and it's worth a shot - Anyone live at Bela and the Bedford and know the emergency maintenance\u2026",
+"why": ""
+},
+{
+"id": "t3_1yuqjky",
+"title": "Journal Square path station escalators need to get their shit together",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuqjky/journal_square_path_station_escalators_need_to/",
+"t": 1798380553,
+"author": "",
+"lists": [],
+"snippet": "Why are those two escalators operating for approximately one day a month and then broken immediately the next day and down for another several ...",
+"why": ""
+},
+{
+"id": "t3_1yum8kz",
+"title": "Why do people keep leaning on their horns on west side ave",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yum8kz/why_do_people_keep_leaning_on_their_horns_on_west/",
+"t": 1798380553,
+"author": "",
+"lists": [],
+"snippet": "For like an hour every few mins cars are honking like crazy. Does anyone know why.",
+"why": ""
+},
 {
 "id": "t3_1yuf24z",
 "title": "I ROOM IN 3 BED 2 BATH BROOKLYN APARTMENT $1100 JAN 1",
@@ -13172,44 +13206,8 @@
 "lists": [],
 "snippet": "NCAA: James Madison vs. Pittsburgh, 1 p.m., ESPN. NCAA: Illinois vs. North Carolina, 2:30 p.m., ABC. NFL: Cincinnati at Indianapolis, 3:30 p.m., NFL ...",
 "why": ""
-},
-{
-"id": "https://www.arkansasonline.com/news/2026/dec/23/todays-tv-all-times-central/",
-"title": "Today's TV All times Central | The Arkansas Democrat-Gazette",
-"sub": "",
-"where": "arkansasonline.com",
-"url": "https://www.arkansasonline.com/news/2026/dec/23/todays-tv-all-times-central/",
-"t": 1798056745,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh, 1 p.m.;ESPN. DUKE'S MAYO BOWL. Illinois vs. North Carolina, 2:30 p.m.;ABC. 68 VENTURES BOWL. Marshall vs. Central ...",
-"why": ""
-},
-{
-"id": "https://kalshi.com/markets/kxncaafwinmargin/college-football-winning-margin/kxncaafwinmargin-26dec26jmupitt",
-"title": "James Madison vs Pittsburgh: Winning Margin NCAA Football Odds & Predictions - Kalshi",
-"sub": "",
-"where": "kalshi.com",
-"url": "https://kalshi.com/markets/kxncaafwinmargin/college-football-winning-margin/kxncaafwinmargin-26dec26jmupitt",
-"t": 1798055117,
-"author": "",
-"lists": [],
-"snippet": "Track what Kalshi's markets predict for \"James Madison vs Pittsburgh: Winning Margin\", or trade it yourself.",
-"why": ""
-},
-{
-"id": "t3_1yrxibc",
-"title": "VET Student Looking for a Studio / 1BR/ 2BR in Brooklyn - February 1 Move-In",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrxibc/vet_student_looking_for_a_studio_1br_2br_in/",
-"t": 1798054990,
-"author": "",
-"lists": [],
-"snippet": "I'm a Veteran (26M) who just got into school in New York and will need a place around lik end of January with a February 1st ish move in flexible\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 131
+"checked_today": 134
 }
