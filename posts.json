@@ -1,5 +1,5 @@
 {
-"checked": 1798387158,
+"checked": 1798388995,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1702,20 +1702,6 @@
 ],
 "snippet": "I'm a young pianist from Mongolia who is with her mom traveling to Jersey City for my performance in Carnegie Hall. I'm genuinely upset that a ...",
 "why": ""
-},
-{
-"id": "t3_1yjuhd4",
-"title": "Studio or one bedroom - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yjuhd4/studio_or_one_bedroom/",
-"t": 1797179287,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Looking for a studio or one bedroom in hoboken No pets Working professional For rent starting jan 2027 Please dm or comment if you have what i'm\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1794,7 +1780,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 29
+"count": 28
 },
 {
 "key": "afford",
@@ -1810,7 +1796,7 @@
 },
 {
 "key": "towns",
-"count": 6
+"count": 5
 },
 {
 "key": "coop",
@@ -1826,30 +1812,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ypq6vf",
-"t": 1797805493,
-"topics": []
-},
-{
-"id": "t3_1yppznj",
-"t": 1797805493,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ypot2b",
-"t": 1797805493,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1ypqaas",
-"t": 1797808189,
-"topics": []
-},
 {
 "id": "t3_1ypr3j8",
 "t": 1797808191,
@@ -6036,9 +5998,77 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yuv4xp",
+"t": 1798388945,
+"topics": []
+},
+{
+"id": "t3_1yut84n",
+"t": 1798388945,
+"topics": []
+},
+{
+"id": "t3_1yuuwxj",
+"t": 1798388947,
+"topics": []
+},
+{
+"id": "t3_1yuv82t",
+"t": 1798388947,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yuuwxj",
+"title": "Ceramic Studio",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuuwxj/ceramic_studio/",
+"t": 1798388947,
+"author": "",
+"lists": [],
+"snippet": "Hi neighbors \u2014 I'm the owner of Vacant Casa, a small ceramics studio here in Hoboken. We currently have a limited number of monthly memberships\u2026",
+"why": ""
+},
+{
+"id": "t3_1yuv82t",
+"title": "r/jerseycity on Reddit: Is it possible that large-scale institutional and private capital backed ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuv82t/is_it_possible_that_largescale_institutional_and/",
+"t": 1798388947,
+"author": "",
+"lists": [],
+"snippet": "Water everywhere: Leaking windows, roofs, and facades (even on middle floors), drafty doors, and poor grading that sent runoff everywhere. The men's ...",
+"why": ""
+},
+{
+"id": "t3_1yuv4xp",
+"title": "Power outage, downtown?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yuv4xp/power_outage_downtown/",
+"t": 1798388945,
+"author": "",
+"lists": [],
+"snippet": "Between floods and water main breaks, chronically abandoned businesses, faulty power, living in this jank ass city is truly exhausting.",
+"why": ""
+},
+{
+"id": "t3_1yut84n",
+"title": "House work",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yut84n/house_work/",
+"t": 1798388945,
+"author": "",
+"lists": [],
+"snippet": "Hello - ISO of someone to do work in our bathroom (not a full reno) We will buy all materials and just need someone install / remove new tile\u2026",
+"why": ""
+},
 {
 "id": "t3_1yumg6h",
 "title": "[23 M4F] Anyone down to cuddle (platonic)?",
@@ -13190,56 +13220,8 @@
 "lists": [],
 "snippet": "Can someone explain this to me? I do think community engagement is important but this seems odd. What specifically are residents concerned with?",
 "why": ""
-},
-{
-"id": "t3_1ys2mu9",
-"title": "Going out tonight",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ys2mu9/going_out_tonight/",
-"t": 1798060687,
-"author": "",
-"lists": [],
-"snippet": "Going out with hubby to a cigar lounge. We went a couple weeks back to one in south Hackensack and thinking of going back there tonight or try ...",
-"why": ""
-},
-{
-"id": "t3_1ys28e5",
-"title": "The lights of Union City rival Times Square. Just look from space.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ys28e5/the_lights_of_union_city_rival_times_square_just/",
-"t": 1798060687,
-"author": "",
-"lists": [],
-"snippet": "Union City's mayor is a true believer that a brighter city is a safer city.",
-"why": ""
-},
-{
-"id": "t3_1ys39fc",
-"title": "Slow down - there's whales out yonder offshore! (in the Atlantic 0cean - off the coast of New Jersey)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ys39fc/slow_down_theres_whales_out_yonder_offshore_in/",
-"t": 1798060687,
-"author": "",
-"lists": [],
-"snippet": "Whales in the Atlantic off the mouth of the Chesapeake Bay area, Ocean City/Rehoboth area, NYC area, and the Boston area. Right Whale Dynamic ...",
-"why": ""
-},
-{
-"id": "t3_1ys3csa",
-"title": "ICE Spotting - Edison & Highland Park",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ys3csa/ice_spotting_edison_highland_park/",
-"t": 1798060687,
-"author": "",
-"lists": [],
-"snippet": "ICE Spotting - Edison & Highland Park. Central Jersey. Spotted around 230pm today 12/23. Upvote 4. Downvote 0 Go to comments",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 145
 }
