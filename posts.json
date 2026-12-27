@@ -1,5 +1,5 @@
 {
-"checked": 1798395495,
+"checked": 1798396464,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1774,7 +1774,7 @@
 },
 {
 "key": "schools",
-"count": 19
+"count": 20
 },
 {
 "key": "family",
@@ -1798,11 +1798,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yppw4t",
-"t": 1797822546,
-"topics": []
-},
 {
 "id": "t3_1ypvczt",
 "t": 1797822546,
@@ -6006,6 +6001,13 @@
 "id": "t3_1yux88c",
 "t": 1798395455,
 "topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield/preview",
+"t": 1798389334,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -6247,6 +6249,18 @@
 "author": "",
 "lists": [],
 "snippet": "Copying from my comment in the r/Jerseycity crosspost: Via Wikipedia: On April 19, 1956, the Dodgers played the Philadelphia Phillies in their ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield/preview",
+"title": "Preview - Montclair vs Plainfield Boys Basketball - Dec 28, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield/preview",
+"t": 1798389334,
+"author": "",
+"lists": [],
+"snippet": "View the preview from the Montclair vs Plainfield New Jersey game on Dec 28, 2026.",
 "why": ""
 },
 {
@@ -6571,6 +6585,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Madison vs North Davidson North Carolina game on Dec 28, 2026.",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/welcome/matches/b6603372-1f41-40e7-994a-ec89e8ade1c8",
+"title": "Watch Georgia vs Georgia Southern - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/welcome/matches/b6603372-1f41-40e7-994a-ec89e8ade1c8",
+"t": 1798365133,
+"author": "",
+"lists": [],
+"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs Georgia Southern. On Demand. Aired Tue ...",
 "why": ""
 },
 {
@@ -13184,32 +13210,8 @@
 "lists": [],
 "snippet": "In late October, our upstairs neighbor informed us she had an active bed bug infestation and had had one for some time. We reached out to the ...",
 "why": ""
-},
-{
-"id": "t3_1ys22wn",
-"title": "Lease Takeover - Ditmas Park - $2520 a month",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ys22wn/lease_takeover_ditmas_park_2520_a_month/",
-"t": 1798073348,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for someone to take over my lease on a rent-stabilized apartment starting February 1. Rent is $2520/month plus electric and internet\u2026",
-"why": ""
-},
-{
-"id": "t3_1ys0ayh",
-"title": "Huge 1300 sqft 2B2B with Hudson River views, few min walk to Newport PATH, lease ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ys0ayh/huge_1300_sqft_2b2b_with_hudson_river_views_few/",
-"t": 1798073348,
-"author": "",
-"lists": [],
-"snippet": "Hi all! I relocated recently for work and had to leave my apartment in Newport. It's honestly the best place I've lived, so I wanted to share it ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 165
+"checked_today": 139
 }
