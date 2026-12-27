@@ -1,5 +1,5 @@
 {
-"checked": 1798340088,
+"checked": 1798340990,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1802,12 +1802,12 @@
 "count": 28
 },
 {
-"key": "schools",
+"key": "family",
 "count": 20
 },
 {
-"key": "family",
-"count": 20
+"key": "schools",
+"count": 19
 },
 {
 "key": "towns",
@@ -1827,23 +1827,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yp9o0e",
-"t": 1797761068,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-rialto/freshman/12-26-2026/?c=4b5e3e6c-c7be-4ddb-8894-c14ec6cdeb59",
-"t": 1797753821,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/highlights/hlt6bb360dc04",
-"t": 1797741454,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1yp78p4",
 "t": 1797763810,
@@ -6043,9 +6026,72 @@
 "id": "t3_1yufv9c",
 "t": 1798340037,
 "topics": []
+},
+{
+"id": "t3_1yug00q",
+"t": 1798340943,
+"topics": []
+},
+{
+"id": "t3_1yugty5",
+"t": 1798340943,
+"topics": []
+},
+{
+"id": "t3_1yuh9cc",
+"t": 1798340949,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yuh9cc",
+"title": "ISO 1 to apply to huge Crown Heights 4B2BA 1/1 $4600/mo (ASAP)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yuh9cc/iso_1_to_apply_to_huge_crown_heights_4b2ba_11/",
+"t": 1798340949,
+"author": "",
+"lists": [],
+"snippet": "Posting on behalf of my friend Carolyn. Looking for one more to apply to huge 4B2BA in crown heights, located on Schenectady and St. Marks.",
+"why": ""
+},
+{
+"id": "t3_1yug00q",
+"title": "Suggestions for Jersey living",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yug00q/suggestions_for_jersey_living/",
+"t": 1798340943,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, Hope you are doing well. I'm looking to build a social circle and want to make friends in their 30s and 40s who are qualified ...",
+"why": ""
+},
+{
+"id": "t3_1yugj35",
+"title": "Are you from Idaho?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yugj35/are_you_from_idaho/",
+"t": 1798340943,
+"author": "",
+"lists": [],
+"snippet": "Last year, we fell short of five states: Alaska, Hawaii, South Dakota, West Virginia, and Wyoming. (We allow seeing plates in other states, we just ...",
+"why": ""
+},
+{
+"id": "t3_1yugty5",
+"title": "LOST/ STOLEN IPAD WILL GIVE REWARD.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yugty5/lost_stolen_ipad_will_give_reward/",
+"t": 1798340943,
+"author": "",
+"lists": [],
+"snippet": "STOLEN iPAD \u2013 PLEASE HELP! My iPad was stolen, and I am currently able to track its location through Apple's Find My to Bergen Ave in Jersey city.",
+"why": ""
+},
 {
 "id": "t3_1yug019",
 "title": "Loving this gorgeous winter thus far",
@@ -13197,56 +13243,8 @@
 "lists": [],
 "snippet": "Anyone know why JFK Blvd is closed around Carlton?",
 "why": ""
-},
-{
-"id": "t3_1yrp62f",
-"title": "We did it \u2744\ufe0f Colorado, $340k, 5.3%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrp62f/we_did_it_colorado_340k_53/",
-"t": 1798038065,
-"author": "",
-"lists": [],
-"snippet": "241 votes, 18 comments. Just in time for the winter solstice. It feels auspicious to have this special day happen here and now, especially after ...",
-"why": ""
-},
-{
-"id": "t3_1yroq72",
-"title": "92% of my HOA dues go directly to Spectrum, is that weird?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yroq72/92_of_my_hoa_dues_go_directly_to_spectrum_is_that/",
-"t": 1798038065,
-"author": "",
-"lists": [],
-"snippet": "236 votes, 76 comments. Just got my first HOA budget report and I'm just finding it so weird that 92% of the dues they collect go to Spectrum for\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrrspg",
-"title": "Got the keys! Dublin \u20ac425K 3.8%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrrspg/got_the_keys_dublin_425k_38/",
-"t": 1798038065,
-"author": "",
-"lists": [],
-"snippet": "Finally managed to buy our first home! A lot of renovation work ahead!",
-"why": ""
-},
-{
-"id": "t3_1yrsj9z",
-"title": "Buy an entry level home now, or wait and buy a forever home?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrsj9z/buy_an_entry_level_home_now_or_wait_and_buy_a/",
-"t": 1798038065,
-"author": "",
-"lists": [],
-"snippet": "Given the current housing market I'm unsure, that if buying a cheaper \u201cstarter\u201d home that doesn't really fit my lifestyle (ideally need garage/space ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 118
+"checked_today": 119
 }
