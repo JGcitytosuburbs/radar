@@ -1,8 +1,36 @@
 {
-"checked": 1798386185,
+"checked": 1798387158,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yuoww4",
+"title": "Not sure where to stay?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yuoww4/not_sure_where_to_stay/",
+"t": 1798387114,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi all Moving to NYC - 29M, single with about 5k budget to spend per month on rent (could spend a little more if critical). Would like a 1 bedder\u2026",
+"why": ""
+},
+{
+"id": "t3_1yunl1u",
+"title": "I need a place to stay by March and on such a budget I'm 36F and single with a chill small ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yunl1u/i_need_a_place_to_stay_by_march_and_on_such_a/",
+"t": 1798387108,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I need a place to stay by March and on such a budget I'm 36F and single with a chill small rescue dog in Morristown area rn.",
+"why": ""
+},
 {
 "id": "t3_1yujpvk",
 "title": "ISO STUDIO or 1 Bedroom",
@@ -1770,7 +1798,7 @@
 },
 {
 "key": "afford",
-"count": 27
+"count": 28
 },
 {
 "key": "schools",
@@ -1798,48 +1826,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ypk82q",
-"t": 1797800971,
-"topics": []
-},
-{
-"id": "t3_1ypohi5",
-"t": 1797800980,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ypmtzg",
-"t": 1797801888,
-"topics": []
-},
-{
-"id": "t3_1ypocyh",
-"t": 1797801888,
-"topics": []
-},
-{
-"id": "t3_1ypn3nn",
-"t": 1797801888,
-"topics": []
-},
-{
-"id": "t3_1ypoa95",
-"t": 1797803689,
-"topics": []
-},
-{
-"id": "t3_1ypo2qw",
-"t": 1797804578,
-"topics": []
-},
-{
-"id": "t3_1yppzc7",
-"t": 1797805493,
-"topics": []
-},
 {
 "id": "t3_1ypq6vf",
 "t": 1797805493,
@@ -6006,9 +5992,113 @@
 "id": "t3_1yuu3io",
 "t": 1798385242,
 "topics": []
+},
+{
+"id": "t3_1yunl1u",
+"t": 1798387108,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yumg6h",
+"t": 1798387108,
+"topics": []
+},
+{
+"id": "t3_1yut3z4",
+"t": 1798387108,
+"topics": []
+},
+{
+"id": "t3_1yuo12p",
+"t": 1798387108,
+"topics": []
+},
+{
+"id": "t3_1yus845",
+"t": 1798387108,
+"topics": []
+},
+{
+"id": "t3_1ysvgm9",
+"t": 1798387108,
+"topics": []
+},
+{
+"id": "t3_1yunnct",
+"t": 1798387108,
+"topics": []
+},
+{
+"id": "t3_1yuoww4",
+"t": 1798387114,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yumg6h",
+"title": "[23 M4F] Anyone down to cuddle (platonic)?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yumg6h/23_m4f_anyone_down_to_cuddle_platonic/",
+"t": 1798387108,
+"author": "",
+"lists": [],
+"snippet": "been feeling quite depressed lately and would really enjoy a calm cuddle / nap. I have no one to spend New Year's with this year.",
+"why": ""
+},
+{
+"id": "t3_1yut3z4",
+"title": "It's been 5 years since my wife and I shared our project where we researched and visited all ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yut3z4/its_been_5_years_since_my_wife_and_i_shared_our/",
+"t": 1798387108,
+"author": "",
+"lists": [],
+"snippet": "We were familiar with folk-music legend Dave Van Ronk's raucous, gravely tune \u201cGarden State Stomp,\u201d which basically is just a rattled off list of 80 ...",
+"why": ""
+},
+{
+"id": "t3_1yuo12p",
+"title": "Punk Rock Flea Market",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yuo12p/punk_rock_flea_market/",
+"t": 1798387108,
+"author": "",
+"lists": [],
+"snippet": "January 16 & 17 2027 at the Morristown Armory, 430 Western Ave, Morristown, NJ The Punk Rock Flea Market\u2122 | The Beast Coast's Ultimate Undrgrnd\u2026",
+"why": ""
+},
+{
+"id": "t3_1yus845",
+"title": "Walking by the water front in Edgewater",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yus845/walking_by_the_water_front_in_edgewater/",
+"t": 1798387108,
+"author": "",
+"lists": [],
+"snippet": "Hello! I live in Passaic county and wanted some recommendations of where I can park my car and then take a walk by the river front in Edgewater?\u2026",
+"why": ""
+},
+{
+"id": "t3_1yunnct",
+"title": "Heavy Police Response at American Dream Mall",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yunnct/heavy_police_response_at_american_dream_mall/",
+"t": 1798387108,
+"author": "",
+"lists": [],
+"snippet": "437 votes, 142 comments. handgun fired, no injuries, 3 men fled, still being investigated, mall open as usual tomorrow.",
+"why": ""
+},
 {
 "id": "t3_1yuu09a",
 "title": "Starting 3/31 or 4/1- ISO 1 bed or Studio Sublet in Brooklyn | up to $3.9K ish",
@@ -11102,11 +11192,11 @@
 "title": "T'was the night before Christmas...",
 "sub": "newjersey",
 "where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ysvgm9/twas_the_night_before_christmas/",
+"url": "https://www.reddit.com/r/newjersey/comments/1ysvgm9/twas_the_night_before_christmas/video/",
 "t": 1798159429,
 "author": "",
 "lists": [],
-"snippet": "Its so scary. Heat off, doors open. It feels so odd. The year I went to Florida fir Christmas, it felt cooler than this.",
+"snippet": "129 votes, 47 comments. And it feels like spring.",
 "why": ""
 },
 {
@@ -11594,11 +11684,11 @@
 "title": "What's happening on flooded Christmas eve",
 "sub": "newjersey",
 "where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yst4mq/whats_happening_on_flooded_christmas_eve/",
+"url": "https://www.reddit.com/r/newjersey/comments/1yst4mq/whats_happening_on_flooded_christmas_eve/video/",
 "t": 1798144542,
 "author": "",
 "lists": [],
-"snippet": "What's everyone who doesn't celebrate Christmas doing on this rainy flooded Christmas eve? And if you are celebrating Christmas, what's cooking?",
+"snippet": "94 votes, 129 comments. What's everyone who doesn't celebrate Christmas doing on this rainy flooded Christmas eve? And if you are celebrating\u2026",
 "why": ""
 },
 {
@@ -13148,68 +13238,8 @@
 "lists": [],
 "snippet": "ICE Spotting - Edison & Highland Park. Central Jersey. Spotted around 230pm today 12/23. Upvote 4. Downvote 0 Go to comments",
 "why": ""
-},
-{
-"id": "t3_1ys2qoz",
-"title": "Trenton station at 12am?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ys2qoz/trenton_station_at_12am/",
-"t": 1798060687,
-"author": "",
-"lists": [],
-"snippet": "Hello! I know this sub has already seen several questions about Trenton station, but all the posts I saw didn't answer my question. I will be in\u2026",
-"why": ""
-},
-{
-"id": "t3_1ys02pt",
-"title": "Jan 1st lease- FINAL ROOMMATE NEEDED to apply by Christmas",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ys02pt/jan_1st_lease_final_roommate_needed_to_apply_by/",
-"t": 1798058851,
-"author": "",
-"lists": [],
-"snippet": "Hey yall! We are seeking our final member early to mid 20s to apply for an apartment for a Jan. 1st move in ASAP. The apartment is on 137th by\u2026",
-"why": ""
-},
-{
-"id": "t3_1yrysz4",
-"title": "r/NYCapartments on Reddit: Newly Renovated 1 Bedroom Apartment (Rego Park)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrysz4/newly_renovated_1_bedroom_apartment_rego_park_2150/",
-"t": 1798058851,
-"author": "",
-"lists": [],
-"snippet": "Newly renovated 900 sq ft 4th floor elevator apartment in Rego Park. Features 1 bedroom, 1 bath, and includes flexible space ideal for a home ...",
-"why": ""
-},
-{
-"id": "t3_1yrtpvu",
-"title": "$1500 studio in Staten Island, additional $50 during the summer months. DM only if serious!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yrtpvu/1500_studio_in_staten_island_additional_50_during/",
-"t": 1798058851,
-"author": "",
-"lists": [],
-"snippet": "You would've been better off\u2026.. just saying $1550. Now everyone knows it's illegal.",
-"why": ""
-},
-{
-"id": "t3_1yrz5au",
-"title": "Asking rentals if they want to sell?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrz5au/asking_rentals_if_they_want_to_sell/",
-"t": 1798058849,
-"author": "",
-"lists": [],
-"snippet": "We are looking to buy a stand alone home in a college town. The town offers large incentives to buyers if they work in the town, which we do so ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 141
 }
