@@ -1,5 +1,5 @@
 {
-"checked": 1798338384,
+"checked": 1798340088,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1827,16 +1827,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://fan.hudl.com/usa/pa/guys-mills/organization/63690/maplewoodschoo-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjI2ZjM0MTIyNDhiNmU1MWI3MWRlZTk%3D&ot=TEAM&oi=251463",
-"t": 1797738177,
-"topics": []
-},
-{
-"id": "t3_1yp79rj",
-"t": 1797755648,
-"topics": []
-},
 {
 "id": "t3_1yp9o0e",
 "t": 1797761068,
@@ -6043,9 +6033,43 @@
 "id": "t3_1yue41t",
 "t": 1798336538,
 "topics": []
+},
+{
+"id": "t3_1yug019",
+"t": 1798340037,
+"topics": []
+},
+{
+"id": "t3_1yufv9c",
+"t": 1798340037,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yug019",
+"title": "Loving this gorgeous winter thus far",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yug019/loving_this_gorgeous_winter_thus_far/",
+"t": 1798340037,
+"author": "",
+"lists": [],
+"snippet": "Apart from some occasional heavy rain, as my first year moving to Jersey City this winter weather-wise thus far has treated me pretty well.",
+"why": ""
+},
+{
+"id": "t3_1yufv9c",
+"title": "Alleged active shooter at American Dream Mall",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yufv9c/alleged_active_shooter_at_american_dream_mall/",
+"t": 1798340037,
+"author": "",
+"lists": [],
+"snippet": "Even if it was just a false alarm if anything scary happens in a crowd like that people are going to freak out. Hopefully everyone is safe.",
+"why": ""
+},
 {
 "id": "t3_1yue41t",
 "title": "1 PRIVATE ROOM IN A 3 BED 2 BARH IN BROOKLYN $1050 JAN 1",
@@ -13221,32 +13245,8 @@
 "lists": [],
 "snippet": "Given the current housing market I'm unsure, that if buying a cheaper \u201cstarter\u201d home that doesn't really fit my lifestyle (ideally need garage/space ...",
 "why": ""
-},
-{
-"id": "t3_1yrtzc6",
-"title": "How to kindly say no to mold assessment.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yrtzc6/how_to_kindly_say_no_to_mold_assessment/",
-"t": 1798038065,
-"author": "",
-"lists": [],
-"snippet": "I know im going to get called stupid for waiving this, but I don't care. We have been looking for a house for 2.5 years and I'm just over this\u2026",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/people/0D2GyxCQByhpCfjYp-thomas-oleary/videos",
-"title": "Thomas O`Leary - FloWrestling",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/people/0D2GyxCQByhpCfjYp-thomas-oleary/videos",
-"t": 1798037799,
-"author": "",
-"lists": [],
-"snippet": "Jan 5, 2024. 175 lbs Cons. Round 4 - Thomas O`Leary, Summit vs Nate Holder, Montgomery Bell Aca. 175 lbs Champ. Round 3 - Jake Stacey, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 116
+"checked_today": 118
 }
