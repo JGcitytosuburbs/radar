@@ -1,5 +1,5 @@
 {
-"checked": 1798396464,
+"checked": 1798397367,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1798,16 +1798,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ypvczt",
-"t": 1797822546,
-"topics": []
-},
-{
-"id": "t3_1ypqw1g",
-"t": 1797822546,
-"topics": []
-},
 {
 "id": "t3_1yptz2a",
 "t": 1797822546,
@@ -6008,9 +5998,43 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yuxsel",
+"t": 1798397320,
+"topics": []
+},
+{
+"id": "t3_1yuyusb",
+"t": 1798397320,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yuxsel",
+"title": "Cleaning Service?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yuxsel/cleaning_service/",
+"t": 1798397320,
+"author": "",
+"lists": [],
+"snippet": "Hi! I'm Anelize, owner of Anelize Cleaning. If you're still looking for a cleaner, I'd be happy to provide a quote for the initial deep cleaning and ...",
+"why": ""
+},
+{
+"id": "t3_1yuyusb",
+"title": "NYE suggestions for 35yo singles - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yuyusb/nye_suggestions_for_35yo_singles/",
+"t": 1798397320,
+"author": "",
+"lists": [],
+"snippet": "Howdy folks. What the title suggests. Looking for something fun to do on NYE for a few 35 year old singles where we wouldn't be surrounded by a ...",
+"why": ""
+},
 {
 "id": "t3_1yux88c",
 "title": "1 Bed 1 Bath Lease Takeover | Sunset Park, Brooklyn, 4th Ave & 36th St",
@@ -13186,32 +13210,8 @@
 "lists": [],
 "snippet": "On December 21, a federal judge in Seattle largely denied Zillow's motion to dismiss a proposed class-action lawsuit involving alleged mortgage\u2026",
 "why": ""
-},
-{
-"id": "t3_1ys7zyt",
-"title": "2027 new grad moving into nyc-when and where to find a lease?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ys7zyt/2027_new_grad_moving_into_nycwhen_and_where_to/",
-"t": 1798073348,
-"author": "",
-"lists": [],
-"snippet": "Hi!! I'm graduating around May 2027 and looking to move into NYC post grad with two roommates. We are trying to find a 3B2B around 14th-28th st ...",
-"why": ""
-},
-{
-"id": "t3_1ys1taj",
-"title": "What's the best way to get some quick legal advice regarding a bed bug situation where the ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ys1taj/whats_the_best_way_to_get_some_quick_legal_advice/",
-"t": 1798073348,
-"author": "",
-"lists": [],
-"snippet": "In late October, our upstairs neighbor informed us she had an active bed bug infestation and had had one for some time. We reached out to the ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 139
+"checked_today": 141
 }
