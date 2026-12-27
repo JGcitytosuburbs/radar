@@ -1,5 +1,5 @@
 {
-"checked": 1798392707,
+"checked": 1798393601,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1766,7 +1766,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 28
+"count": 29
 },
 {
 "key": "afford",
@@ -1798,16 +1798,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ypshzb",
-"t": 1797813628,
-"topics": []
-},
-{
-"id": "t3_1yprxsl",
-"t": 1797813628,
-"topics": []
-},
 {
 "id": "t3_1ypt43n",
 "t": 1797816313,
@@ -6004,9 +5994,45 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yuis9h",
+"t": 1798393557,
+"topics": []
+},
+{
+"id": "t3_1yuh0kg",
+"t": 1798393557,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yuis9h",
+"title": "Gay man 34 looking for more than DTJC",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yuis9h/gay_man_34_looking_for_more_than_dtjc/",
+"t": 1798393557,
+"author": "",
+"lists": [],
+"snippet": "Hello\u2014 I moved back to.NJ to Downtown JC (Grove St) after growing up by the shore and ten years in other parts of the country.",
+"why": ""
+},
+{
+"id": "t3_1yuh0kg",
+"title": "East 10th & Ave B / Ave C \u2014 Thoughts on Area?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yuh0kg/east_10th_ave_b_ave_c_thoughts_on_area/",
+"t": 1798393557,
+"author": "",
+"lists": [],
+"snippet": "I am moving to Manhattan for the first time as a working professional in his late twenties (occasional commutes to Hudson Yards) and liked the vibes ...",
+"why": ""
+},
 {
 "id": "t3_1yuirl7",
 "title": "How effective is the soundproofing in townhomes?",
@@ -13182,32 +13208,8 @@
 "lists": [],
 "snippet": "Please clean up after your dogs or at least feed them healthy diets because that is unnatural.",
 "why": ""
-},
-{
-"id": "t3_1ys6jud",
-"title": "Pathmark, the supermarket born in N.J., is making a comeback. Here's where.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ys6jud/pathmark_the_supermarket_born_in_nj_is_making_a/",
-"t": 1798073338,
-"author": "",
-"lists": [],
-"snippet": "Fond memories of some Pathmarks of yore. 440 in Jersey City, the West Orange Whole Foods, and the East Hanover Dick's.",
-"why": ""
-},
-{
-"id": "t3_1ys6jy2",
-"title": "Keyport Toxic Landfill Update",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ys6jy2/keyport_toxic_landfill_update/",
-"t": 1798073338,
-"author": "",
-"lists": [],
-"snippet": "I cannot believe what is happening across the state with the NJ Department of Environmental Protection. This video is from\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 155
+"checked_today": 157
 }
