@@ -1,5 +1,5 @@
 {
-"checked": 1798488742,
+"checked": 1798490009,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1729,20 +1729,6 @@
 ],
 "snippet": "Hello, This is gonna be rough lol. I am looking for suggestions on areas I should consider moving to in NJ, and I think I might be asking for to ...",
 "why": "Moving to New Jersey"
-},
-{
-"id": "t3_1yku7mu",
-"title": "Airbnb for first month? Or sign lease now?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yku7mu/airbnb_for_first_month_or_sign_lease_now/",
-"t": 1797279292,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Moving from out of state for Feb 1st- have the opportunity to sign a lease takeover in Chinatown for 8 months in a good building newly renovated\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1825,7 +1811,7 @@
 },
 {
 "key": "afford",
-"count": 30
+"count": 29
 },
 {
 "key": "schools",
@@ -1853,28 +1839,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqqpi2",
-"t": 1797945132,
-"topics": []
-},
-{
-"id": "t3_1yqunew",
-"t": 1797945132,
-"topics": []
-},
-{
-"id": "t3_1yqsdbe",
-"t": 1797945132,
-"topics": []
-},
-{
-"id": "t3_1yqpkvd",
-"t": 1797945132,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yqq9aj",
 "t": 1797945132,
@@ -6082,9 +6046,113 @@
 "id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-morristown/freshman/1-6-2027/?c=e41984d4-fe67-4ac4-863b-07049e109c9b",
 "t": 1798466620,
 "topics": []
+},
+{
+"id": "t3_1yvjgwv",
+"t": 1798489963,
+"topics": []
+},
+{
+"id": "t3_1yvv5q0",
+"t": 1798489967,
+"topics": []
+},
+{
+"id": "t3_1yvth94",
+"t": 1798489967,
+"topics": []
+},
+{
+"id": "t3_1yvttt0",
+"t": 1798489967,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvv5q0",
+"title": "First time considering a roommate in years. The game has changed. Advice?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yvv5q0/first_time_considering_a_roommate_in_years_the/",
+"t": 1798489967,
+"author": "",
+"lists": [],
+"snippet": "Ten years later, I'll admit I'm half the problem. My apartment is a one-man nudist colony. I cook constantly and I'm loud about it. I blast music, ...",
+"why": ""
+},
+{
+"id": "t3_1yvth94",
+"title": "r/NYCapartments on Reddit: Furnished West Village 1BD Sublet | 1/15\u20137/31",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yvth94/furnished_west_village_1bd_sublet_115731/",
+"t": 1798489967,
+"author": "",
+"lists": [],
+"snippet": "Fully furnished 1 bedroom for sublet, third floor of a walk-up building in West Village and near Meatpacking Duration: 6.5 months, from 1/15 ...",
+"why": ""
+},
+{
+"id": "t3_1yvttt0",
+"title": "Bushwick 2 BR For Rent - $3695/month - 89 Schaefer St #3 - No Fee",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yvttt0/bushwick_2_br_for_rent_3695month_89_schaefer_st_3/",
+"t": 1798489967,
+"author": "",
+"lists": [],
+"snippet": "Some pictures have been virtually staged with AI to show the scale of the rooms. Original pictures included as well.",
+"why": ""
+},
+{
+"id": "t3_1yvui5k",
+"title": "Real Estate Agent Help",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yvui5k/real_estate_agent_help/",
+"t": 1798489965,
+"author": "",
+"lists": [],
+"snippet": "Hi, I am a massive beginner in this space. How can I find a good real estate agent to work with?",
+"why": ""
+},
+{
+"id": "t3_1yvv4m0",
+"title": "Should a dirt road be a hard no? Why or why not?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yvv4m0/should_a_dirt_road_be_a_hard_no_why_or_why_not/",
+"t": 1798489965,
+"author": "",
+"lists": [],
+"snippet": "Just beginning our home buying journey. We have been pre approved and connected with a relator but have not toured anything yet.",
+"why": ""
+},
+{
+"id": "t3_1yvufjo",
+"title": "I did it! Italy, 158k 3,3%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yvufjo/i_did_it_italy_158k_33/",
+"t": 1798489965,
+"author": "",
+"lists": [],
+"snippet": "287 votes, 30 comments. 96m^2 and a garage. Moving in by myself, I wouldn't have minded renting, but the rent for a worse house would be almost ...",
+"why": ""
+},
+{
+"id": "t3_1yvjgwv",
+"title": "Title: Looking for a reliable cleaner near StuyTown (20th St, Manhattan) \u2013 every 2\u20133 weeks",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yvjgwv/title_looking_for_a_reliable_cleaner_near/",
+"t": 1798489963,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, My son lives alone in StuyTown (near 20th St in Manhattan) and works long hours, so I'm helping him look for a reliable cleaner to ...",
+"why": ""
+},
 {
 "id": "t3_1yvu8hp",
 "title": "Ocean View | Asbury Park Horror Short in Unreal Engine 5",
@@ -10962,11 +11030,11 @@
 "title": "NYC landlord won't return $11500 security deposit despite written approval",
 "sub": "NYCapartments",
 "where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yu2zky/nyc_landlord_wont_return_11500_security_deposit/",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yu2zky/nyc_landlord_wont_return_11500_security_deposit/video/",
 "t": 1798309232,
 "author": "",
 "lists": [],
-"snippet": "I moved out of my Manhattan apartment in mid-November under a mutually signed lease surrender agreement (we initiated breaking the lease). The\u2026",
+"snippet": "73 votes, 31 comments. I moved out of my Manhattan apartment in mid-November under a mutually signed lease surrender agreement (we initiated ...",
 "why": ""
 },
 {
@@ -13200,92 +13268,8 @@
 "lists": [],
 "snippet": "I'm helping a few college students explore housing options for Summer 2027 when they will be interning in NYC. Please share advice or resources ...",
 "why": ""
-},
-{
-"id": "t3_1yt3oqv",
-"title": "Restaurants open today for Christmas",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yt3oqv/restaurants_open_today_for_christmas/",
-"t": 1798209882,
-"author": "",
-"lists": [],
-"snippet": "We allocated a higher budget for giving this year for Christmas so the plan is to pick up food from various places to donate. Is there a list of\u2026",
-"why": ""
-},
-{
-"id": "t3_1yt0qjp",
-"title": "fog on christmas eve",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yt0qjp/fog_on_christmas_eve/",
-"t": 1798209882,
-"author": "",
-"lists": [],
-"snippet": "Yeah, saw it too. Like none of the tops of buildings were visible in NYC.",
-"why": ""
-},
-{
-"id": "t3_1yt4map",
-"title": "What's up with this holiday schedule",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yt4map/whats_up_with_this_holiday_schedule/",
-"t": 1798209882,
-"author": "",
-"lists": [],
-"snippet": "No it's correct, for some reason PATH schedules trains from origin station, not optimizing it for the system, meaning you get silly headways like ...",
-"why": ""
-},
-{
-"id": "t3_1yt4a15",
-"title": "Loud Booms in Downtown",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yt4a15/loud_booms_in_downtown/",
-"t": 1798209882,
-"author": "",
-"lists": [],
-"snippet": "Merry Christmas!! Anyone else hear 4 very loud bangs around 12:50-1:00 AM? What was that?",
-"why": ""
-},
-{
-"id": "t3_1yt2uq8",
-"title": "Merry Christmas and R.I.P.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yt2uq8/merry_christmas_and_rip/",
-"t": 1798209882,
-"author": "",
-"lists": [],
-"snippet": "A moment of silence for all of the umbrellas in Journal Square that did not survive the Christmas storm of 2026. Rest in Peace.",
-"why": ""
-},
-{
-"id": "t3_1yt3kjx",
-"title": "NJJ Editorial -- \"We're all in this together\"",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yt3kjx/njj_editorial_were_all_in_this_together/",
-"t": 1798209882,
-"author": "",
-"lists": [],
-"snippet": "We are all against cronyism, grift, litter, fraud, and that grfiting frauding overgrown-crony piece of litter Trump, even the Republicans. We are all ...",
-"why": ""
-},
-{
-"id": "t3_1yt1572",
-"title": "What happened to the serial pooper?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yt1572/what_happened_to_the_serial_pooper/",
-"t": 1798209882,
-"author": "",
-"lists": [],
-"snippet": "Comments Section ; LucyRising \u00b7 Merry Christmas, everyone. Kattired ; sonnyangelsanonymous \u00b7 he was arrested a few weeks ago. https://patch.com/new-jersey ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 153
+"checked_today": 157
 }
