@@ -1,5 +1,5 @@
 {
-"checked": 1798498206,
+"checked": 1798499107,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1836,11 +1836,11 @@
 "topics": [
 {
 "key": "commute",
-"count": 32
+"count": 31
 },
 {
 "key": "afford",
-"count": 29
+"count": 30
 },
 {
 "key": "schools",
@@ -1868,28 +1868,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqwxem",
-"t": 1797955964,
-"topics": []
-},
-{
-"id": "t3_1yqzom7",
-"t": 1797955964,
-"topics": []
-},
-{
-"id": "t3_1yqq25i",
-"t": 1797955964,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yr2i5n",
-"t": 1797958661,
-"topics": []
-},
 {
 "id": "t3_1yr387a",
 "t": 1797958667,
@@ -6089,9 +6067,67 @@
 "id": "t3_1yvwyjm",
 "t": 1798497279,
 "topics": []
+},
+{
+"id": "t3_1yvdfp6",
+"t": 1798480957,
+"topics": []
+},
+{
+"id": "t3_1yvxtlv",
+"t": 1798499058,
+"topics": []
+},
+{
+"id": "t3_1yvy5dk",
+"t": 1798499058,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yvyq3z",
+"t": 1798499058,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvxtlv",
+"title": "NJIN \ud83d\uddd1\ufe0f\u2026 bring back Montclair radiology!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvxtlv/njin_bring_back_montclair_radiology/",
+"t": 1798499058,
+"author": "",
+"lists": [],
+"snippet": "Anyone else realize NJIN is just a network of disorganized and rude gaslighters? I've gone to several locations and it's always a problem with ...",
+"why": ""
+},
+{
+"id": "t3_1yvy5dk",
+"title": "best affordable places",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvy5dk/best_affordable_places/",
+"t": 1798499058,
+"author": "",
+"lists": [],
+"snippet": "I'm looking to move to jersey towards the end of 2027. Where are the best, affordable places for me to live? Bonus points for safe areas.",
+"why": ""
+},
+{
+"id": "t3_1yvyq3z",
+"title": "Car Registration for Military",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvyq3z/car_registration_for_military/",
+"t": 1798499058,
+"author": "",
+"lists": [],
+"snippet": "Hello, I am active duty stationed out of state and trying to register a vehicle. I am a NJ resident. The problem is that NJ is saying I need to ...",
+"why": ""
+},
 {
 "id": "t3_1yvyme0",
 "title": "Which investment would you rather purchase ? Both for rental as well as resale value",
@@ -6786,6 +6822,18 @@
 "author": "",
 "lists": [],
 "snippet": "It got hit while parking and resulted in internal damages? the steering is all wonky to the point of being undrivable. last guy I took it to in\u2026",
+"why": ""
+},
+{
+"id": "t3_1yvdfp6",
+"title": "Morristown NYE",
+"sub": "northjersey",
+"where": "r/northjersey",
+"url": "https://www.reddit.com/r/northjersey/comments/1yvdfp6/morristown_nye/",
+"t": 1798480957,
+"author": "",
+"lists": [],
+"snippet": "Hi all!! I'm 22F and am planning on doing the Morristown NYE pub crawl this year. My friends and I all got tickets but most of them either stuck ...",
 "why": ""
 },
 {
@@ -13243,56 +13291,8 @@
 "lists": [],
 "snippet": "Mamta, could you break down your vote? \u2026. \u201cYes\u201d",
 "why": ""
-},
-{
-"id": "t3_1ytghhl",
-"title": "Big FU to Newport mall for the blockade",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytghhl/big_fu_to_newport_mall_for_the_blockade/",
-"t": 1798229833,
-"author": "",
-"lists": [],
-"snippet": "The mall is closed and therefore completely blocks anyone living in neighborhoods west of the mall that rely on walking through the mall to get ...",
-"why": ""
-},
-{
-"id": "t3_1ytf0p2",
-"title": "anywhere i can get a bagel right now?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytf0p2/anywhere_i_can_get_a_bagel_right_now/",
-"t": 1798229833,
-"author": "",
-"lists": [],
-"snippet": "Comments Section \u00b7 Attempted break-in \u00b7 is this a normal amount of cream cheese for an NYC bagel? \u00b7 Best pancakes? \u00b7 Bang bang who? \u00b7 Takeout decision ...",
-"why": ""
-},
-{
-"id": "t3_1ytddi4",
-"title": "What's the parking rule from Christmas to New Years in Jersey City?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytddi4/whats_the_parking_rule_from_christmas_to_new/",
-"t": 1798229833,
-"author": "",
-"lists": [],
-"snippet": "Unable to find any explicit posts by official JC social handles. Is anyone aware about the parking enforcement rules from Friday to next week?",
-"why": ""
-},
-{
-"id": "t3_1ytdr7q",
-"title": "Any food events today? Preferably free",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytdr7q/any_food_events_today_preferably_free/",
-"t": 1798229833,
-"author": "",
-"lists": [],
-"snippet": "I participated in some thanksgiving free food events and it was quite nice, wondering if Christmas has some as well.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 183
+"checked_today": 187
 }
