@@ -1,8 +1,37 @@
 {
-"checked": 1798499107,
+"checked": 1798500014,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yvytt9",
+"title": "Looking for studio, 1bed, or room close to Prospect Park",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yvytt9/looking_for_studio_1bed_or_room_close_to_prospect/",
+"t": 1798499973,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Helloo, my lease ends in Jan and I'll be looking for a new place Feb 1/end of Jan. Wanted to try searching a bit early and see what I can line up\u2026",
+"why": ""
+},
+{
+"id": "t3_1yvz6n4",
+"title": "I decided to move to New Jersey on a whim because I'm tired of living in a tight small space ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yvz6n4/i_decided_to_move_to_new_jersey_on_a_whim_because/",
+"t": 1798499973,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "I've been thinking a lot about the cost of living in New York and what we're actually supposed to consider reasonable when it comes to rent.",
+"why": "Moving to New Jersey"
+},
 {
 "id": "t3_1yvy5gv",
 "title": "best affordable places",
@@ -1844,7 +1873,7 @@
 },
 {
 "key": "schools",
-"count": 23
+"count": 22
 },
 {
 "key": "family",
@@ -1852,7 +1881,7 @@
 },
 {
 "key": "taxes",
-"count": 5
+"count": 4
 },
 {
 "key": "towns",
@@ -1868,39 +1897,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yr387a",
-"t": 1797958667,
-"topics": []
-},
-{
-"id": "t3_1yr4r8y",
-"t": 1797961372,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/swimming-results-and-recaps-for-tuesday-dec-22.html",
-"t": 1797961905,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-orange/freshman/2-2-2027/?c=9e4e465a-9474-4ba9-94fa-1e9cb15f738d",
-"t": 1797918262,
-"topics": []
-},
-{
-"id": "t3_1yr5n4v",
-"t": 1797964077,
-"topics": [
-"schools",
-"taxes"
-]
-},
-{
-"id": "t3_1yr6wnp",
-"t": 1797964077,
-"topics": []
-},
 {
 "id": "t3_1yr6duz",
 "t": 1797964077,
@@ -6089,9 +6085,87 @@
 "id": "t3_1yvyq3z",
 "t": 1798499058,
 "topics": []
+},
+{
+"id": "t3_1yvypqt",
+"t": 1798499967,
+"topics": []
+},
+{
+"id": "t3_1yvyrfr",
+"t": 1798499967,
+"topics": []
+},
+{
+"id": "t3_1yvykdi",
+"t": 1798499973,
+"topics": []
+},
+{
+"id": "t3_1yvytt9",
+"t": 1798499973,
+"topics": []
+},
+{
+"id": "t3_1yvzf3y",
+"t": 1798499973,
+"topics": []
+},
+{
+"id": "t3_1yvz6n4",
+"t": 1798499973,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvykdi",
+"title": "Altered security deposit check to management company",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yvykdi/altered_security_deposit_check_to_management/",
+"t": 1798499973,
+"author": "",
+"lists": [],
+"snippet": "Back in August my roommate and I resigned our lease to a building that's managed by Empire Management (check goes to Seville Associates though so idk ...",
+"why": ""
+},
+{
+"id": "t3_1yvzf3y",
+"title": "LEASE TAKEOVER 1B/1B in Long Island City",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yvzf3y/lease_takeover_1b1b_in_long_island_city_3808mo/",
+"t": 1798499973,
+"author": "",
+"lists": [],
+"snippet": "1 Bed 1 Bath - Apartment Hi everyone! I'm urgently looking for someone to sublease/takeover my lease in Long Island City from Jan 15, ...",
+"why": ""
+},
+{
+"id": "t3_1yvypqt",
+"title": "NYE fireworks viewing",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yvypqt/nye_fireworks_viewing/",
+"t": 1798499967,
+"author": "",
+"lists": [],
+"snippet": "Where is the best place on the waterfront to see fireworks on the Hudson this New Year's Eve? Is it possible?",
+"why": ""
+},
+{
+"id": "t3_1yvyrfr",
+"title": "NYE musician available",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yvyrfr/nye_musician_available/",
+"t": 1798499967,
+"author": "",
+"lists": [],
+"snippet": "If you are having a NYE party and would like to add live music solo guitar looper I am available. Please DM me for specifics/details. Thanks.",
+"why": ""
+},
 {
 "id": "t3_1yvxtlv",
 "title": "NJIN \ud83d\uddd1\ufe0f\u2026 bring back Montclair radiology!",
@@ -13243,56 +13317,8 @@
 "lists": [],
 "snippet": "362 votes, 106 comments. Merry Christmas everyone. Wish everyone a lovely holiday season! We have been chasing our dream of owning a house in ...",
 "why": ""
-},
-{
-"id": "t3_1ytgwe0",
-"title": "Anyone recognize this front desk?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytgwe0/anyone_recognize_this_front_desk/",
-"t": 1798229833,
-"author": "",
-"lists": [],
-"snippet": "My sister lives in FL and I sent her a package but accidentally put JC in the city/state/zip, but the street address is hers.",
-"why": ""
-},
-{
-"id": "t3_1ythrma",
-"title": "How Much Longer Do You Think This Place Will Last?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ythrma/how_much_longer_do_you_think_this_place_will_last/",
-"t": 1798229833,
-"author": "",
-"lists": [],
-"snippet": "Having spoken to a few businesses on the block, owners have seen a massive decline in foot traffic on Grove Street over the past 3 years.",
-"why": ""
-},
-{
-"id": "t3_1yth2wx",
-"title": "Police chase carjacked EWR airport shuttle to Holland Tunnel",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yth2wx/police_chase_carjacked_ewr_airport_shuttle_to/",
-"t": 1798229833,
-"author": "",
-"lists": [],
-"snippet": "First saw this via https://x.com/scootercasterny/status/2136460793159745980 but the YouTube video has more footage. Quoting the description below: ...",
-"why": ""
-},
-{
-"id": "t3_1ytgizp",
-"title": "An impassioned issue which deserves careful thought and explanation by your elected officials",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytgizp/an_impassioned_issue_which_deserves_careful/",
-"t": 1798229833,
-"author": "",
-"lists": [],
-"snippet": "Mamta, could you break down your vote? \u2026. \u201cYes\u201d",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 187
+"checked_today": 192
 }
