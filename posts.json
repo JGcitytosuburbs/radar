@@ -1,5 +1,5 @@
 {
-"checked": 1798413680,
+"checked": 1798416661,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1688,34 +1688,6 @@
 ],
 "snippet": "Hi Everyone, 22F college student moving from Nebraska to New York to transfer schools here, looking for a place to stay for a semester.",
 "why": ""
-},
-{
-"id": "t3_1yjzp44",
-"title": "ISO: Affordable Studio or 1-Bedroom Apartment \u2013 Late January 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjzp44/iso_affordable_studio_or_1bedroom_apartment_late/",
-"t": 1797204603,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi everyone! I'm relocating from South Florida to New York and looking for an affordable private apartment available toward the end of January ...",
-"why": ""
-},
-{
-"id": "t3_1yjzbjn",
-"title": "Looking for 1br / studio Jan 31 first date/feb1st around 2700 max",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yjzbjn/looking_for_1br_studio_jan_31_first_datefeb1st/",
-"t": 1797204603,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hey all. Checking the waters early for anybody possibly looking to longer term sublease or lease transfer their studio/ 1bed.",
-"why": ""
 }
 ],
 "moves": [
@@ -1798,7 +1770,7 @@
 },
 {
 "key": "commute",
-"count": 28
+"count": 29
 },
 {
 "key": "schools",
@@ -1826,26 +1798,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yq2uw3",
-"t": 1797869257,
-"topics": []
-},
-{
-"id": "t3_1ypzs0e",
-"t": 1797869257,
-"topics": []
-},
-{
-"id": "t3_1yq69tv",
-"t": 1797869257,
-"topics": []
-},
-{
-"id": "t3_1ypzs6d",
-"t": 1797871080,
-"topics": []
-},
 {
 "id": "t3_1yq8wye",
 "t": 1797871977,
@@ -6054,9 +6006,79 @@
 "topics": [
 "taxes"
 ]
+},
+{
+"id": "t3_1yv6027",
+"t": 1798416611,
+"topics": []
+},
+{
+"id": "t3_1yv5ccm",
+"t": 1798416611,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yv5moh",
+"t": 1798416615,
+"topics": []
+},
+{
+"id": "t3_1yv687e",
+"t": 1798416615,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yv5moh",
+"title": "NJJ Video Update -- \"The Journal\" Management Partially Tapes Off Falling-Window Area by JSQ ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yv5moh/njj_video_update_the_journal_management_partially/",
+"t": 1798416615,
+"author": "",
+"lists": [],
+"snippet": "Unusually for us, we do NOT recommend disregarding these particular pieces of seemingly-random red tape; in fact we call for a good number more ...",
+"why": ""
+},
+{
+"id": "t3_1yv687e",
+"title": "Looking for a part time job",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yv687e/looking_for_a_part_time_job/",
+"t": 1798416615,
+"author": "",
+"lists": [],
+"snippet": "I am currently 25 y/o living in Newport. Looking for employment but it's been so hard lately, all of the family owned businesses are being ...",
+"why": ""
+},
+{
+"id": "t3_1yv6027",
+"title": "She wrestled a crazed raccoon to protect a dog",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yv6027/she_wrestled_a_crazed_raccoon_to_protect_a_dog/",
+"t": 1798416611,
+"author": "",
+"lists": [],
+"snippet": "Tara Rice grabbed the animal by its tail after it bit a young dog named Riggs.",
+"why": ""
+},
+{
+"id": "t3_1yv5ccm",
+"title": "Can NJ Transit reserve earlier/closer cars for families and the elderly?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yv5ccm/can_nj_transit_reserve_earliercloser_cars_for/",
+"t": 1798416611,
+"author": "",
+"lists": [],
+"snippet": "Yesterday was my first time taking NJ Transit. Specifically, I was on the service between Trenton and NY Penn Station, joining the ride from\u2026",
+"why": ""
+},
 {
 "id": "t3_1yv42ic",
 "title": "Anyone want to apply with me to a 2B2B in Elmhurst, Queens? Move in Jan 1/early Jan, your ...",
@@ -6547,6 +6569,18 @@
 "author": "",
 "lists": [],
 "snippet": "We have all sorts of arts and craft activities, board games, and a nice area to just hang out! We want this place to be affordable so it's just starts ...",
+"why": ""
+},
+{
+"id": "https://www.newsbreak.com/iheartsports-399562707/5094012471919-swac-basketball-tv-schedule-december-28",
+"title": "SWAC Basketball TV & Schedule - December 28 - NewsBreak",
+"sub": "",
+"where": "newsbreak.com",
+"url": "https://www.newsbreak.com/iheartsports-399562707/5094012471919-swac-basketball-tv-schedule-december-28",
+"t": 1798410469,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh Dec. 26 Fenway Bowl: TV, Stream. Find out where to watch the vs. game on December 26, 2026. Pittsburgh, PA \u00b7 1d.",
 "why": ""
 },
 {
@@ -7231,6 +7265,18 @@
 "author": "",
 "lists": [],
 "snippet": "Published: Dec. 26, 2026, 3:41 p.m.. Boys Basketball: MCT Semifinal - Chatham vs. Madison, February 14, 2026 Cruz Cassett (13) of Madison makes a ...",
+"why": ""
+},
+{
+"id": "https://www.on3.com/college/football/scoreboard/2011332/plays/",
+"title": "College Football Plays - James Madison vs Pittsburgh - On3",
+"sub": "",
+"where": "on3.com",
+"url": "https://www.on3.com/college/football/scoreboard/2011332/plays/",
+"t": 1798376054,
+"author": "",
+"lists": [],
+"snippet": "Box score, team stats and play-by-play for James Madison vs Pittsburgh.",
 "why": ""
 },
 {
@@ -13184,80 +13230,8 @@
 "lists": [],
 "snippet": "I am a 23 year old moving to New York the weekend of 1/30 to start a new job in finance, open to joining a group or finding 1-2 people to find a\u2026",
 "why": ""
-},
-{
-"id": "t3_1ysbpyd",
-"title": "NYC's Housing Crisis: Remote Workers vs. On-Site Workers",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ysbpyd/nycs_housing_crisis_remote_workers_vs_onsite/",
-"t": 1798122901,
-"author": "",
-"lists": [],
-"snippet": "We have entered a new economic era, and our housing laws should reflect that. People who are required to work in person should have priority for\u2026",
-"why": ""
-},
-{
-"id": "t3_1ysgupm",
-"title": "Inwood primary bedroom in 2BR/2BA, Jan 1-Feb 28, 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ysgupm/room_2054_inwood_primary_bedroom_in_2br2ba_jan/",
-"t": 1798122901,
-"author": "",
-"lists": [],
-"snippet": "Primary bedroom available for sublet in a 2BR/2BA apartment at Inwood Living, 3880 9th Ave, Manhattan, NY 10034. Dates: January 1 - February 28, ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/chula-vista-high-school-chula-vista-ca/gam3a00c3aa01?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"title": "Chula Vista vs Madison - Girls Varsity Basketball 01/30/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/chula-vista-high-school-chula-vista-ca/gam3a00c3aa01?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"t": 1798120955,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Chula Vista. Sat, Jan 30, 2027 \u00b7 1:00 PM PST. Chula Vista, CA. Unlock this matchup, plus every game from your favorite teams all season ...",
-"why": ""
-},
-{
-"id": "https://collegebasketballdata.com/games/47231/preview",
-"title": "James Madison vs. Delaware | CBBD - College Basketball Data",
-"sub": "",
-"where": "collegebasketballdata.com",
-"url": "https://collegebasketballdata.com/games/47231/preview",
-"t": 1798119170,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Delaware. Final \u00b7 Checked Dec 24, 2026, 5:33 AM PST \u00b7 No live updates. James MadisonAway \u00b7 CAA. 66. DelawareHome \u00b7 CAA. 68. Saturday ...",
-"why": ""
-},
-{
-"id": "t3_1ysdo9k",
-"title": "How is it working for RWJ as a nurse?",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ysdo9k/how_is_it_working_for_rwj_as_a_nurse/",
-"t": 1798117255,
-"author": "",
-"lists": [],
-"snippet": "NYC nurse (working in Bronx) of 4 years, looking to buy a home in central NJ/middlesex county. I applied to some Manhattan facilities but haven't ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/oh/basketball/girls/game/indian-valley-gnadenhutten-vs-ridgewood-west-lafayette/12-30-2026/?c=1e1fffc2-ea42-42ca-9e12-53b12e949a6e",
-"title": "Ridgewood vs Indian Valley | Basketball | 12/30/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/oh/basketball/girls/game/indian-valley-gnadenhutten-vs-ridgewood-west-lafayette/12-30-2026/?c=1e1fffc2-ea42-42ca-9e12-53b12e949a6e",
-"t": 1798116315,
-"author": "",
-"lists": [],
-"snippet": "The Ridgewood varsity basketball team has an away conference game @ Indian Valley (Gnadenhutten, OH) on Wednesday, December 30 @ 2:30p.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 158
+"checked_today": 155
 }
