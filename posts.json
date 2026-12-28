@@ -1,5 +1,5 @@
 {
-"checked": 1798475104,
+"checked": 1798476005,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1853,11 +1853,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqmwle",
-"t": 1797909964,
-"topics": []
-},
 {
 "id": "t3_1yqmior",
 "t": 1797909964,
@@ -6091,9 +6086,26 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yvjhmi",
+"t": 1798475953,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvjhmi",
+"title": "Places to stay in NJ",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yvjhmi/places_to_stay_in_nj/",
+"t": 1798475953,
+"author": "",
+"lists": [],
+"snippet": "Short term rentals month to month pet friendly on short notice in NJ. 1 upvote. Upvote 1. Downvote 0 Go to comments",
+"why": ""
+},
 {
 "id": "t3_1yvhotk",
 "title": "Be Warned! The Reserve NYC: Management calls the Police on the Tenant President",
@@ -13281,20 +13293,8 @@
 "lists": [],
 "snippet": "Does anyone trust any local moving companies in Monmouth County NJ? 41. 32. Moving to Morristown \u00b7 r/Tennessee. \u2022 3mo ago. Moving to Morristown.",
 "why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/il/casey/organization/19739/casey-westfield-high-school/team/109332/girls-varsity-basketball/video",
-"title": "Girls Varsity Basketball | Casey-Westfield High School | Video - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/il/casey/organization/19739/casey-westfield-high-school/team/109332/girls-varsity-basketball/video",
-"t": 1798171997,
-"author": "",
-"lists": [],
-"snippet": "Highlights ; Dec 15, 4:20pm. 2:05. Casey-Westfield vs Martinsville \u2022 Game Recap \u2022 Dec 15, 2026 ; Dec 10, 3:55pm. 2:06. Casey-Westfield at Red Hill \u2022 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 160
+"checked_today": 156
 }
