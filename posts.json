@@ -1,5 +1,5 @@
 {
-"checked": 1798487840,
+"checked": 1798488742,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -127,7 +127,7 @@
 "best",
 "nj"
 ],
-"snippet": "What areas of NJ (besides Hoboken and Jersey City) are easiest to commute to New York from? Ideally looking for an area that's relatively cheap ...",
+"snippet": "Moving to NJ. Advice. What areas of NJ (besides Hoboken and Jersey City) are easiest to commute to New York from? Ideally looking for an area that's ...",
 "why": "Moving to New Jersey"
 },
 {
@@ -1833,7 +1833,7 @@
 },
 {
 "key": "family",
-"count": 16
+"count": 15
 },
 {
 "key": "taxes",
@@ -1841,7 +1841,7 @@
 },
 {
 "key": "towns",
-"count": 5
+"count": 4
 },
 {
 "key": "selling",
@@ -1853,35 +1853,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqs1vt",
-"t": 1797945125,
-"topics": []
-},
-{
-"id": "t3_1yqrx3r",
-"t": 1797945127,
-"topics": []
-},
-{
-"id": "t3_1yqq4ki",
-"t": 1797945127,
-"topics": []
-},
-{
-"id": "t3_1yqlqsk",
-"t": 1797945127,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1yqldt9",
-"t": 1797945127,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1yqqpi2",
 "t": 1797945132,
@@ -6086,9 +6057,82 @@
 "id": "t3_1yvtyvu",
 "t": 1798487792,
 "topics": []
+},
+{
+"id": "t3_1yvu8hp",
+"t": 1798488690,
+"topics": []
+},
+{
+"id": "t3_1yvtp8a",
+"t": 1798488690,
+"topics": []
+},
+{
+"id": "t3_1yvtiqq",
+"t": 1798488690,
+"topics": []
+},
+{
+"id": "t3_1yvubmu",
+"t": 1798488690,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-morristown/freshman/1-6-2027/?c=e41984d4-fe67-4ac4-863b-07049e109c9b",
+"t": 1798466620,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvu8hp",
+"title": "Ocean View | Asbury Park Horror Short in Unreal Engine 5",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvu8hp/ocean_view_asbury_park_horror_short_in_unreal/",
+"t": 1798488690,
+"author": "",
+"lists": [],
+"snippet": "has anyone been down to Asbury Park recently and seen the monstrosity that is swallowing up the iconic Wonder Bar? I've recreated it in Unreal ...",
+"why": ""
+},
+{
+"id": "t3_1yvtp8a",
+"title": "Duplicate real id",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvtp8a/duplicate_real_id/",
+"t": 1798488690,
+"author": "",
+"lists": [],
+"snippet": "I lost my id in the chaos of Christmas time and am traveling January 17th I ordered a duplicate ID last night December 27th.",
+"why": ""
+},
+{
+"id": "t3_1yvtiqq",
+"title": "Pseg",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvtiqq/pseg/",
+"t": 1798488690,
+"author": "",
+"lists": [],
+"snippet": "I interviewed for pseg back in october , wont go into many specifics but it was in their gas department. I havent heard anything back, ...",
+"why": ""
+},
+{
+"id": "t3_1yvubmu",
+"title": "Discord community for transgender people in NJ!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvubmu/discord_community_for_transgender_people_in_nj/",
+"t": 1798488690,
+"author": "",
+"lists": [],
+"snippet": "Hii friends! I created a cute little Discord called Garden State Trans & Allies! The server is aimed at bringing together the transgender ...",
+"why": ""
+},
 {
 "id": "t3_1yvu77c",
 "title": "Looking for handyman recommendation",
@@ -6159,6 +6203,18 @@
 "author": "",
 "lists": [],
 "snippet": "12 votes, 11 comments. I'm trying to decide if I should wait to drive back to west Hudson County from upstate NY (Albany).",
+"why": ""
+},
+{
+"id": "https://www.disneyplus.com/nl-sr/browse/entity-21648456-fc04-4248-9361-ce9a0dc65852",
+"title": "American Football - Disney+",
+"sub": "",
+"where": "disneyplus.com",
+"url": "https://www.disneyplus.com/nl-sr/browse/entity-21648456-fc04-4248-9361-ce9a0dc65852",
+"t": 1798485228,
+"author": "",
+"lists": [],
+"snippet": "thumbnail - James Madison vs. Pittsburgh Opnieuw afspelen. thumbnail - Virginia vs. Northwestern Opnieuw afspelen. thumbnail - Los Angeles Rams vs ...",
 "why": ""
 },
 {
@@ -6771,6 +6827,18 @@
 "author": "",
 "lists": [],
 "snippet": "Short term rentals month to month pet friendly on short notice in NJ.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-morristown/freshman/1-6-2027/?c=e41984d4-fe67-4ac4-863b-07049e109c9b",
+"title": "Morristown vs Chatham | Basketball | 01/06/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/game/chatham-vs-morristown/freshman/1-6-2027/?c=e41984d4-fe67-4ac4-863b-07049e109c9b",
+"t": 1798466620,
+"author": "",
+"lists": [],
+"snippet": "The Morristown freshman basketball team has an away non-conference game @ Chatham (NJ) on Wednesday, January 6 @ 4p.",
 "why": ""
 },
 {
@@ -7431,6 +7499,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs. Pittsburgh. ESPNU \u2022 NCAA Football. Upcoming. See All. 8:30 AMSECN. Curtain Call: The 35th SEC ...",
+"why": ""
+},
+{
+"id": "https://www.espn.com/watch?appName=espnPlay&bucketId=6200&id=926c5be9-f04d-485c-924d-753ada958e1a&playertech=brightcove&roadblock=false&rb=true",
+"title": "Live Sports, Game Replays, Video Highlights - ESPN",
+"sub": "",
+"where": "espn.com",
+"url": "https://www.espn.com/watch?appName=espnPlay&bucketId=6200&id=926c5be9-f04d-485c-924d-753ada958e1a&playertech=brightcove&roadblock=false&rb=true",
+"t": 1798446145,
+"author": "",
+"lists": [],
+"snippet": "ESPN \u2022 SportsCenter. James Madison vs. Pittsburgh. LIVE. James Madison vs. Pittsburgh. ESPNU \u2022 NCAA Football. Professional Cuesports League (PCL).",
 "why": ""
 },
 {
@@ -13204,92 +13284,8 @@
 "lists": [],
 "snippet": "Comments Section ; LucyRising \u00b7 Merry Christmas, everyone. Kattired ; sonnyangelsanonymous \u00b7 he was arrested a few weeks ago. https://patch.com/new-jersey ...",
 "why": ""
-},
-{
-"id": "t3_1yt1xav",
-"title": "r/Hoboken on Reddit: It's oh so quiet ... shhh shhhh",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yt1xav/its_oh_so_quiet_shhh_shhhh/",
-"t": 1798209880,
-"author": "",
-"lists": [],
-"snippet": "I can't believe how quiet it is in town right now. Wow. Any good recommendations for a great breakfast somewhere tomorrow morning in Hoboken?",
-"why": ""
-},
-{
-"id": "t3_1ysxhf3",
-"title": "Bad Tap Water Quality",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ysxhf3/bad_tap_water_quality/",
-"t": 1798209880,
-"author": "",
-"lists": [],
-"snippet": "I ran a test with one of those $10 simple handheld measuring sticks. Ran it on distilled water and shows 4ppm. Ran on my GE refrigerator (fairly ...",
-"why": ""
-},
-{
-"id": "t3_1yt3fij",
-"title": "Church Friends in Jersey!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yt3fij/church_friends_in_jersey/",
-"t": 1798209878,
-"author": "",
-"lists": [],
-"snippet": "Going into the new year, I really want church friends! Friends who I can study the Bible with and go to church with but also hang out with.",
-"why": ""
-},
-{
-"id": "t3_1yt4vq6",
-"title": "Any place(s) for a person without a home to get a decent meal on Christmas?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yt4vq6/any_places_for_a_person_without_a_home_to_get_a/video/",
-"t": 1798209878,
-"author": "",
-"lists": [],
-"snippet": "210 votes, 52 comments. Got a roof over my head but that's it. Zero income. Work injury almost took me out a few years ago. Been healing and have\u2026",
-"why": ""
-},
-{
-"id": "t3_1ysjctd",
-"title": "Agrivoltaics combine solar arrays with agriculture. New Jersey has a plan to expand access",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ysjctd/agrivoltaics_combine_solar_arrays_with/",
-"t": 1798209878,
-"author": "",
-"lists": [],
-"snippet": "Also known as agrisolar, the practice has become increasingly popular as states look to meet their clean energy goals.",
-"why": ""
-},
-{
-"id": "https://sportsbookwire.usatoday.com/story/sports/ncaaf/2026/12/25/james-madison-vs-pitt-fenway-bowl-odds-picks-and-predictions/93371446007/",
-"title": "James Madison Dukes vs. Pitt Panthers odds, picks and predictions - Sportsbook Wire",
-"sub": "",
-"where": "sportsbookwire.usatoday.com",
-"url": "https://sportsbookwire.usatoday.com/story/sports/ncaaf/2026/12/25/james-madison-vs-pitt-fenway-bowl-odds-picks-and-predictions/93371446007/",
-"t": 1798207794,
-"author": "",
-"lists": [],
-"snippet": "Kickoff is at 2 p.m. ET (ESPN). Let's analyze college football odds around the James Madison vs. Pitt odds and make our expert college football picks ...",
-"why": ""
-},
-{
-"id": "https://www.covers.com/ncaaf/james-madison-vs-pitt-prediction-picks-odds-dec-26-2026",
-"title": "James Madison vs Pitt Prediction, Picks & Odds: College Football Fenway Bowl",
-"sub": "",
-"where": "covers.com",
-"url": "https://www.covers.com/ncaaf/james-madison-vs-pitt-prediction-picks-odds-dec-26-2026",
-"t": 1798207354,
-"author": "",
-"lists": [],
-"snippet": "Our James Madison vs. Pitt prediction and picks for the Fenway Bowl back the Dukes to win decisively against the Panthers on Dec. 26.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 153
 }
