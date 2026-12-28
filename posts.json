@@ -1,5 +1,5 @@
 {
-"checked": 1798472399,
+"checked": 1798473303,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1839,11 +1839,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqkjp6",
-"t": 1797896899,
-"topics": []
-},
 {
 "id": "t3_1yqkfnh",
 "t": 1797897805,
@@ -6066,9 +6061,26 @@
 "id": "t3_1yvnil1",
 "t": 1798472353,
 "topics": []
+},
+{
+"id": "t3_1yvn8nt",
+"t": 1798473251,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvn8nt",
+"title": "Taking my Road Test in Rahway tomorrow: any tips?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvn8nt/taking_my_road_test_in_rahway_tomorrow_any_tips/",
+"t": 1798473251,
+"author": "",
+"lists": [],
+"snippet": "You don't need to cover the backup camera. That may have been a problem years ago, but the NJ MVC road test page now says backup cameras and parking ...",
+"why": ""
+},
 {
 "id": "t3_1yvmtoi",
 "title": "Best domestic violence lawyer in JC/hudson county and why?",
@@ -13256,20 +13268,8 @@
 "lists": [],
 "snippet": "Ya filthy animals :)",
 "why": ""
-},
-{
-"id": "t3_1ystsau",
-"title": "I know, we always say north and south and now central jersey. But really, the shore is the fourth area.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ystsau/i_know_we_always_say_north_and_south_and_now/",
-"t": 1798159429,
-"author": "",
-"lists": [],
-"snippet": "I grew up on the Jersey Shore, went to high school in Manasquan grew up in Bradley Beach. My first job was a summer job working for public works\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 148
 }
