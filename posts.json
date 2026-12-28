@@ -1,5 +1,5 @@
 {
-"checked": 1798484175,
+"checked": 1798485066,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1715,20 +1715,6 @@
 ],
 "snippet": "Looking for a dance studio in JC/Hoboken that has beginner dance classes at 8pm or later. Everywhere I've seen so far has 7pm latest, ...",
 "why": ""
-},
-{
-"id": "t3_1ykubqc",
-"title": "Looking for apartment max 2000-2600",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ykubqc/looking_for_apartment_max_20002600/",
-"t": 1797274781,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hello all I am in the need of housing and have a roommate prepared to join me. 2 25F with a guarantor and no pets. If anyone knows of apartments ...",
-"why": ""
 }
 ],
 "moves": [
@@ -1815,7 +1801,7 @@
 },
 {
 "key": "schools",
-"count": 23
+"count": 24
 },
 {
 "key": "family",
@@ -1839,26 +1825,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqs62r",
-"t": 1797924165,
-"topics": []
-},
-{
-"id": "t3_1yqpgh7",
-"t": 1797924165,
-"topics": []
-},
-{
-"id": "t3_1yqqjsc",
-"t": 1797924165,
-"topics": []
-},
-{
-"id": "t3_1yqhmas",
-"t": 1797924165,
-"topics": []
-},
 {
 "id": "t3_1yqr9w7",
 "t": 1797924170,
@@ -6070,9 +6036,55 @@
 "id": "t3_1yvnp9e",
 "t": 1798483211,
 "topics": []
+},
+{
+"id": "t3_1yvsl1f",
+"t": 1798485019,
+"topics": []
+},
+{
+"id": "t3_1yvl6w6",
+"t": 1798485021,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/girls-ice-hockey-top-5-dec-28-newcomer-joins-as-2026-comes-to-a-close.html",
+"t": 1798482820,
+"topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427844-hoboken-vs-dayton/preview",
+"t": 1798461090,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yvl6w6",
+"title": "What are the best sites that actually work for finding housing and work in NYC?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yvl6w6/what_are_the_best_sites_that_actually_work_for/",
+"t": 1798485021,
+"author": "",
+"lists": [],
+"snippet": "Does anyone ever have luck with Zillow or Craigslist for housing? Craigslist is bleak for jobs. I'm open to lots of types of work.",
+"why": ""
+},
+{
+"id": "t3_1yvsl1f",
+"title": "Looking for Synth | 2nd Guitar players",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yvsl1f/looking_for_synth_2nd_guitar_players/",
+"t": 1798485019,
+"author": "",
+"lists": [],
+"snippet": "Hello! Looking for a synth/keyboard player and/or a 2nd guitarist to join a newly formed group in Jersey City. We've currently have guitar, ...",
+"why": ""
+},
 {
 "id": "t3_1yvny8n",
 "title": "I did it! Vilnius, 225k, 4.3%",
@@ -6107,6 +6119,18 @@
 "author": "",
 "lists": [],
 "snippet": "Today isn't a holiday, so unless you see a Nixle alert, I'd move the car. The ticket is $50.",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/girls-ice-hockey-top-5-dec-28-newcomer-joins-as-2026-comes-to-a-close.html",
+"title": "Girls Ice Hockey Top 5, Dec. 28: Newcomer joins as 2026 comes to a close - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/girls-ice-hockey-top-5-dec-28-newcomer-joins-as-2026-comes-to-a-close.html",
+"t": 1798482820,
+"author": "",
+"lists": [],
+"snippet": "| Published: Dec. 28, 2026, 6:00 a.m.. Girls Ice Hockey: Glen Rock/Ridgewood vs. Princeton Day, December 2, Sammy Dandy (6) of Princeton Day takes ...",
 "why": ""
 },
 {
@@ -6275,6 +6299,18 @@
 "author": "",
 "lists": [],
 "snippet": "Short term rentals month to month pet friendly on short notice in NJ. 1 upvote. Upvote 1. Downvote 0 Go to comments",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/girls/game/roosevelt-eastvale-vs-summit-fontana/jv/12-28-2026/?c=ac162c33-8dad-4c3d-a493-6f920a580c93",
+"title": "Summit vs Roosevelt | Basketball | 12/28/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/girls/game/roosevelt-eastvale-vs-summit-fontana/jv/12-28-2026/?c=ac162c33-8dad-4c3d-a493-6f920a580c93",
+"t": 1798474667,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Summit (Fontana, CA) vs Roosevelt (Eastvale, CA) Non-Conference Basketball Game on Mon, ...",
 "why": ""
 },
 {
@@ -6530,6 +6566,18 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/indiana/basketball/games/7365618-madison-vs-christian-academy/preview",
+"title": "Madison vs Christian Academy Boys Basketball - Dec 28, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/indiana/basketball/games/7365618-madison-vs-christian-academy/preview",
+"t": 1798472664,
+"author": "",
+"lists": [],
+"snippet": "View the preview from the Madison vs Christian Academy Indiana game on Dec 28, 2026.",
+"why": ""
+},
+{
 "id": "t3_1yvmtoi",
 "title": "Best domestic violence lawyer in JC/hudson county and why?",
 "sub": "jerseycity",
@@ -6575,6 +6623,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Madison JV basketball team has an away non-conference game @ Sparta (NJ) on Tuesday, December 29 @ 10:30a.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/kansas/basketball/games/7410115-lees-summit-vs-south",
+"title": "Lee's Summit vs South Boys Basketball - Jan 2, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/kansas/basketball/games/7410115-lees-summit-vs-south",
+"t": 1798471135,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Lee's Summit vs South Kansas game on Jan 2, 2027.",
 "why": ""
 },
 {
@@ -6647,6 +6707,18 @@
 "author": "",
 "lists": [],
 "snippet": "28, 2026, 7:00 a.m.. Boys Ice Hockey: Summit vs. Gov. Livingston, December 27, 2026 Ethan Nelson (8) of Summit celebrates after scoring the game ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427844-hoboken-vs-dayton/preview",
+"title": "Preview - Hoboken vs Dayton Boys Basketball - Dec 28, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427844-hoboken-vs-dayton/preview",
+"t": 1798461090,
+"author": "",
+"lists": [],
+"snippet": "View the preview from the Hoboken vs Dayton New Jersey game on Dec 28, 2026.",
 "why": ""
 },
 {
@@ -13188,92 +13260,8 @@
 "lists": [],
 "snippet": "Dukes vs Cavaliers prediction from our Women's College Basketball simulation model. View projected spread, win probability, and total, ...",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/0b1cb29334/baseball/video/on-demand",
-"title": "Baseball On Demand Games - Timberview High School - Arlington, TX - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/0b1cb29334/baseball/video/on-demand",
-"t": 1798192339,
-"author": "",
-"lists": [],
-"snippet": "M'field Summit vs. Timberview. Apr 7, 2026 | 5:00 PM PDT. Arlington, TX \u00b7 Varsity Boys Baseball. Centennial High School - Frisco logo Timberview High ...",
-"why": ""
-},
-{
-"id": "https://www.coinbase.com/predictions/event/KXNCAAF2HSPREAD-26DEC26JMUPITT",
-"title": "James Madison vs Pittsburgh: 2nd Half Spread | Prediction Markets - Coinbase",
-"sub": "",
-"where": "coinbase.com",
-"url": "https://www.coinbase.com/predictions/event/KXNCAAF2HSPREAD-26DEC26JMUPITT",
-"t": 1798183916,
-"author": "",
-"lists": [],
-"snippet": "Live odds for \u201cJames Madison vs Pittsburgh: 2nd Half Spread\u201d: James Madison wins by over 9.5 points leads at 0%. Trade on the future with Coinbase ...",
-"why": ""
-},
-{
-"id": "t3_1ysot7u",
-"title": "I've gotta stop the bleed and I don't know how. (Unsellable home in VA/US)",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ysot7u/ive_gotta_stop_the_bleed_and_i_dont_know_how/",
-"t": 1798182423,
-"author": "",
-"lists": [],
-"snippet": "47 votes, 85 comments. TL;DR: I have a property that I cannot sell or rent and it's killing me financially. I don't know why it's not desirable.",
-"why": ""
-},
-{
-"id": "t3_1ysztuz",
-"title": "Room Available in East Village | 4BR Apartment | Working Professionals",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ysztuz/room_available_in_east_village_4br_apartment/",
-"t": 1798182421,
-"author": "",
-"lists": [],
-"snippet": "We have 1 room opening in our East Village apartment for a February 1st move in, and we want to find the right fit. You will be joining 3 male\u2026",
-"why": ""
-},
-{
-"id": "t3_1yssyx7",
-"title": "How to value property with little to no comps",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yssyx7/how_to_value_property_with_little_to_no_comps/",
-"t": 1798182419,
-"author": "",
-"lists": [],
-"snippet": "Looking at a property with 80 acres and a home. House was custom built in 2001 but little to nothing has been repaired or replaced.",
-"why": ""
-},
-{
-"id": "t3_1yspga6",
-"title": "Leaking roof 4 months after home purchase",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yspga6/leaking_roof_4_months_after_home_purchase/",
-"t": 1798182419,
-"author": "",
-"lists": [],
-"snippet": "Speaking advice on the current problem. Philadelphia duplex bought back in August, renovation is finally done and today discovered a roof leak in ...",
-"why": ""
-},
-{
-"id": "t3_1yszgtd",
-"title": "Dermatologist/medspa in NYC or Jersey City for hyperpigmentation chemical peel on brown ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yszgtd/dermatologistmedspa_in_nyc_or_jersey_city_for/",
-"t": 1798182415,
-"author": "",
-"lists": [],
-"snippet": "Hi, I live between NYC and Jersey City and need local recommendations. Photo cropped for privacy, daylight, no filter. Fitzpatrick IV brown skin.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 150
 }
