@@ -1,5 +1,5 @@
 {
-"checked": 1798476939,
+"checked": 1798477855,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1853,11 +1853,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqm88b",
-"t": 1797909964,
-"topics": []
-},
 {
 "id": "t3_1yqp4u2",
 "t": 1797909964,
@@ -6091,6 +6086,11 @@
 "id": "t3_1yvpjur",
 "t": 1798476898,
 "topics": []
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-sparta/jv/12-29-2026/?c=297a1585-1746-4644-bbad-c243f8a410f8",
+"t": 1798471339,
+"topics": []
 }
 ],
 "held": [
@@ -6440,6 +6440,18 @@
 "author": "",
 "lists": [],
 "snippet": "Do you eat bacon often? It's normal unless you buy better quality.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-sparta/jv/12-29-2026/?c=297a1585-1746-4644-bbad-c243f8a410f8",
+"title": "Madison vs Sparta | Basketball | 12/29/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/nj/basketball/girls/game/madison-vs-sparta/jv/12-29-2026/?c=297a1585-1746-4644-bbad-c243f8a410f8",
+"t": 1798471339,
+"author": "",
+"lists": [],
+"snippet": "The Madison JV basketball team has an away non-conference game @ Sparta (NJ) on Tuesday, December 29 @ 10:30a.",
 "why": ""
 },
 {
@@ -13281,20 +13293,8 @@
 "lists": [],
 "snippet": "Fitzpatrick IV brown skin. My face and backs of hands are significantly darker than my chest/upper arms, farmer tan look. Cheeks are lighter, skin ...",
 "why": ""
-},
-{
-"id": "t3_1yszp4o",
-"title": "Merry christmas",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yszp4o/merry_christmas/",
-"t": 1798182410,
-"author": "",
-"lists": [],
-"snippet": "Hello fellow NJ residents. Have a merry christmas. Upvote 28. Downvote 2 Go to comments. Share. Comments Section. WarriorNeedFoodBadly.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 158
+"checked_today": 155
 }
