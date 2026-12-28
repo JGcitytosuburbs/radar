@@ -1,5 +1,5 @@
 {
-"checked": 1798481456,
+"checked": 1798482357,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1815,11 +1815,11 @@
 },
 {
 "key": "schools",
-"count": 24
+"count": 23
 },
 {
 "key": "family",
-"count": 18
+"count": 16
 },
 {
 "key": "taxes",
@@ -1839,31 +1839,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqq02h",
-"t": 1797913014,
-"topics": []
-},
-{
-"id": "t3_1yqmx2z",
-"t": 1797924163,
-"topics": []
-},
-{
-"id": "t3_1yqig81",
-"t": 1797924165,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yqe9hs",
-"t": 1797924165,
-"topics": [
-"schools",
-"family"
-]
-},
 {
 "id": "t3_1yqsfyg",
 "t": 1797924165,
@@ -6075,9 +6050,77 @@
 "id": "t3_1yvq457",
 "t": 1798480513,
 "topics": []
+},
+{
+"id": "t3_1yvrs9y",
+"t": 1798482305,
+"topics": []
+},
+{
+"id": "t3_1yvrqqt",
+"t": 1798482305,
+"topics": []
+},
+{
+"id": "t3_1yvqvxr",
+"t": 1798482309,
+"topics": []
+},
+{
+"id": "t3_1yvqiz4",
+"t": 1798482309,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvqvxr",
+"title": "Tailor",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yvqvxr/tailor/",
+"t": 1798482309,
+"author": "",
+"lists": [],
+"snippet": "Any recommendations and can you share general prices that you would pay for having pants hemmed and tops cropped?",
+"why": ""
+},
+{
+"id": "t3_1yvqiz4",
+"title": "Anyone know a dependable scrap metal collector?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yvqiz4/anyone_know_a_dependable_scrap_metal_collector/",
+"t": 1798482309,
+"author": "",
+"lists": [],
+"snippet": "I'd rather give my brass, copper, aluminum and iron scrap to someone who'll make some money rather than curbing it for the city pickup, ...",
+"why": ""
+},
+{
+"id": "t3_1yvrs9y",
+"title": "EWK vs PHL?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvrs9y/ewk_vs_phl/",
+"t": 1798482305,
+"author": "",
+"lists": [],
+"snippet": "I moved to NJ over a year ago and I'm located in south NJ, so usually the first major airport I look at for travel is PHL (pls don't downvote me\u2026",
+"why": ""
+},
+{
+"id": "t3_1yvrqqt",
+"title": "Mechanic around Collingswood who could reliably work on a 2001 Boxster S?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvrqqt/mechanic_around_collingswood_who_could_reliably/",
+"t": 1798482305,
+"author": "",
+"lists": [],
+"snippet": "It got hit while parking and resulted in internal damages? the steering is all wonky to the point of being undrivable. last guy I took it to in\u2026",
+"why": ""
+},
 {
 "id": "t3_1yvq457",
 "title": "[Listing] Lease Takeover in East Harlem 1200 Sq Ft 2BR/1BA for $3600/month with Private ...",
@@ -13229,56 +13272,8 @@
 "lists": [],
 "snippet": "We are all against cronyism, grift, litter, fraud, and that grfiting frauding overgrown-crony piece of litter Trump, even the Republicans. We are all ...",
 "why": ""
-},
-{
-"id": "t3_1yt2pc5",
-"title": "Merry Floodin' Christmas",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yt2pc5/merry_floodin_christmas/",
-"t": 1798182410,
-"author": "",
-"lists": [],
-"snippet": "Just got home from extended family, needing to put presents out for the kids, and there's water everywhere downstairs. My backyard is a swamp\u2026",
-"why": ""
-},
-{
-"id": "t3_1yt2yqz",
-"title": "Another over-blown storm prediction? Pun intended haha. First Thanksgiving and now Christmas Eve",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yt2yqz/another_overblown_storm_prediction_pun_intended/",
-"t": 1798182410,
-"author": "",
-"lists": [],
-"snippet": "If it was 30 degrees colder, then this would have been a calamity. Thankfully, it was mostly rain and a bit of wind.",
-"why": ""
-},
-{
-"id": "t3_1yt1qjg",
-"title": "looking for reasonably priced piercing places around central nj",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yt1qjg/looking_for_reasonably_priced_piercing_places/",
-"t": 1798182410,
-"author": "",
-"lists": [],
-"snippet": "Looking for a piercing place thats around central NJ but I'm willing to go a bit farther if needed! I'm a college student so I'm hoping for reccs\u2026",
-"why": ""
-},
-{
-"id": "t3_1yt1ypy",
-"title": "New Basement Flooding After Last Nights Rain",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yt1ypy/new_basement_flooding_after_last_nights_rain/",
-"t": 1798182410,
-"author": "",
-"lists": [],
-"snippet": "Anyone else notice they have new flooding after last night's rainfall? I assume the soil is too cold to absorb this rain which caused the water ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 152
+"checked_today": 148
 }
