@@ -1,5 +1,5 @@
 {
-"checked": 1798466093,
+"checked": 1798466983,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1839,11 +1839,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqkk83",
-"t": 1797895694,
-"topics": []
-},
 {
 "id": "t3_1yqgxwj",
 "t": 1797895704,
@@ -6066,6 +6061,11 @@
 "id": "t3_1yuxld8",
 "t": 1798393256,
 "topics": []
+},
+{
+"id": "t3_1yuzybi",
+"t": 1798426692,
+"topics": []
 }
 ],
 "held": [
@@ -6667,6 +6667,18 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the Chatham vs Hillsborough - Girls Junior Varsity Basketball 12/29/2026 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
+"id": "t3_1yuzybi",
+"title": "anyone have moving boxes?",
+"sub": "Morristown",
+"where": "r/Morristown",
+"url": "https://www.reddit.com/r/Morristown/comments/1yuzybi/anyone_have_moving_boxes/",
+"t": 1798426692,
+"author": "",
+"lists": [],
+"snippet": "anyone recently move and have good condition moving boxes? we're starting to pack and i'm trying to avoid $2 a box if possible lol DM me!",
 "why": ""
 },
 {
@@ -7314,7 +7326,7 @@
 "t": 1798413630,
 "author": "",
 "lists": [],
-"snippet": "Anything distinctive, such as an engraving, scratches, or the serial number. A photo of you wearing it, or the box or papers, would help too. I'm ...",
+"snippet": "Comments Section ; New England. Not for the faint of heart. \u00b7 59. 25 ; Moving to Morristown. 2. 35 ; Anyone living in Titusville, Pa? 5. 6 ...",
 "why": ""
 },
 {
@@ -13256,20 +13268,8 @@
 "lists": [],
 "snippet": "James Madison vs. Pittsburgh When: Saturday, December 26, 02:00 PM Eastern Where: Fenway Park, Boston, MA Watch: ESPN Odds: James Madison by 3.5 ...",
 "why": ""
-},
-{
-"id": "https://www.kangarootickets.com/tickets/Veterans-Memorial-Coliseum-At-Alliant-Energy-Center/2027-01-01-19-00-00/LOVB-Madison-vs-LOVB-Atlanta-tickets.aspx",
-"title": "LOVB Madison vs. LOVB Atlanta Live at Veterans Memorial Coliseum At Alliant Energy Center",
-"sub": "",
-"where": "kangarootickets.com",
-"url": "https://www.kangarootickets.com/tickets/Veterans-Memorial-Coliseum-At-Alliant-Energy-Center/2027-01-01-19-00-00/LOVB-Madison-vs-LOVB-Atlanta-tickets.aspx",
-"t": 1798145574,
-"author": "",
-"lists": [],
-"snippet": "Concerts \u00b7 Sports \u00b7 Theatre \u00b7 Cityguides \u00b7 1-888-622-6606; Set Location. Search by City or State: Search.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 145
 }
