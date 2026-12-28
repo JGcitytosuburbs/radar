@@ -1,5 +1,5 @@
 {
-"checked": 1798471497,
+"checked": 1798472399,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1839,16 +1839,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqkzvt",
-"t": 1797896899,
-"topics": []
-},
-{
-"id": "t3_1yqjzy8",
-"t": 1797896899,
-"topics": []
-},
 {
 "id": "t3_1yqkjp6",
 "t": 1797896899,
@@ -6061,9 +6051,60 @@
 "id": "t3_1yvjhgd",
 "t": 1798467833,
 "topics": []
+},
+{
+"id": "t3_1yvmtoi",
+"t": 1798472353,
+"topics": []
+},
+{
+"id": "t3_1yuz2e5",
+"t": 1798472353,
+"topics": []
+},
+{
+"id": "t3_1yvnil1",
+"t": 1798472353,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvmtoi",
+"title": "Best domestic violence lawyer in JC/hudson county and why?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yvmtoi/best_domestic_violence_lawyer_in_jchudson_county/",
+"t": 1798472353,
+"author": "",
+"lists": [],
+"snippet": "you are defending yourself against DV accusations? or you are going to court and need representation facing someone accused of DV against you?",
+"why": ""
+},
+{
+"id": "t3_1yuz2e5",
+"title": "NYE suggestions for 35yo singles",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuz2e5/nye_suggestions_for_35yo_singles/",
+"t": 1798472353,
+"author": "",
+"lists": [],
+"snippet": "a little hard to make suggestions when you've told us literally nothing about you except your age and relationship status.",
+"why": ""
+},
+{
+"id": "t3_1yvnil1",
+"title": "Urban meadow Bacon Tears apart when you put it in the frying pan",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yvnil1/urban_meadow_bacon_tears_apart_when_you_put_it_in/",
+"t": 1798472353,
+"author": "",
+"lists": [],
+"snippet": "Do you eat bacon often? It's normal unless you buy better quality.",
+"why": ""
+},
 {
 "id": "t3_1yvjvoz",
 "title": "Alone on Nye",
@@ -13227,44 +13268,8 @@
 "lists": [],
 "snippet": "I grew up on the Jersey Shore, went to high school in Manasquan grew up in Bradley Beach. My first job was a summer job working for public works\u2026",
 "why": ""
-},
-{
-"id": "t3_1ystv4h",
-"title": "This House Won't Have To Worry About Flooding",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ystv4h/this_house_wont_have_to_worry_about_flooding/",
-"t": 1798159429,
-"author": "",
-"lists": [],
-"snippet": "This was a home near Pequannock NJ. I run a mobile business so i see often a lot of areas in that township that floods from a nearby river and ...",
-"why": ""
-},
-{
-"id": "https://ground.news/article/james-madison-vs-pitt-prediction-fenway-bowl-december-26-2026",
-"title": "Pitt, James Madison Set for Fenway Bowl Showdown - Ground News",
-"sub": "",
-"where": "ground.news",
-"url": "https://ground.news/article/james-madison-vs-pitt-prediction-fenway-bowl-december-26-2026",
-"t": 1798157092,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pitt Prediction: Fenway Bowl December 26, 2026. 8 hours ago. Think freely.Subscribe and get full access to Ground NewsSubscribe ...",
-"why": ""
-},
-{
-"id": "https://x.com/Yidhari_Timely/status/2136127002856079522",
-"title": "Timely Yidhari on X: \"Yunkui Summit vs Mockingbird! (losers bracket)\" / X",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/Yidhari_Timely/status/2136127002856079522",
-"t": 1798156723,
-"author": "",
-"lists": [],
-"snippet": "Yunkui Summit vs Mockingbird! (losers bracket)",
-"why": ""
 }
 ],
-"checked_week": 799,
-"checked_today": 146
+"checked_week": 800,
+"checked_today": 147
 }
