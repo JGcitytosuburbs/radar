@@ -1,5 +1,5 @@
 {
-"checked": 1798500914,
+"checked": 1798501815,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1873,7 +1873,7 @@
 },
 {
 "key": "schools",
-"count": 22
+"count": 23
 },
 {
 "key": "family",
@@ -1897,16 +1897,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yr6mgq",
-"t": 1797964077,
-"topics": []
-},
-{
-"id": "t3_1yr5jkk",
-"t": 1797964991,
-"topics": []
-},
 {
 "id": "t3_1yr44wl",
 "t": 1797964991,
@@ -6115,9 +6105,57 @@
 "id": "t3_1yvqaog",
 "t": 1798500864,
 "topics": []
+},
+{
+"id": "t3_1yvyyjj",
+"t": 1798501769,
+"topics": []
+},
+{
+"id": "https://www.youtube.com/watch?v=fvPctj8BMWQ",
+"t": 1798494132,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yvzxf7",
+"title": "AI is Changing this FOREVER",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yvzxf7/ai_is_changing_this_forever/",
+"t": 1798501772,
+"author": "",
+"lists": [],
+"snippet": "Hate me for using AI if you want, but my clients want every advantage possible in this market. Both for saving money, and for not missing\u2026",
+"why": ""
+},
+{
+"id": "t3_1yvyr5j",
+"title": "Mortgage payment",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yvyr5j/mortgage_payment/",
+"t": 1798501772,
+"author": "",
+"lists": [],
+"snippet": "We both make a combine income of 140k. No car payments, basic monthly credit bills, car Insurance. Our rent is currently 1700. Would a 2000-2500 ...",
+"why": ""
+},
+{
+"id": "t3_1yvyyjj",
+"title": "safest & nicest areas for young couple to build life within 30-45 mins from city?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yvyyjj/safest_nicest_areas_for_young_couple_to_build/",
+"t": 1798501769,
+"author": "",
+"lists": [],
+"snippet": "Looking to move to NY (or Chicago) in about a year and curious about safe, lively neighborhoods/suburbs around Manhattan.",
+"why": ""
+},
 {
 "id": "t3_1yvtepy",
 "title": "Can someome help me value this property ?",
@@ -6452,6 +6490,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi! My wife and I are moving from NYC to LA for a job but what makes it tricky is my job is in Long Beach and her's in DTLA.",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=fvPctj8BMWQ",
+"title": "HS Today: Chatham vs Randolph LIVE - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=fvPctj8BMWQ",
+"t": 1798494132,
+"author": "",
+"lists": [],
+"snippet": "New Jersey vs Cougars Randolph Boys Varsity Ice Hockey @ Chatham Chatham vs Randolph High School Boys Ice Hockey The Randolph varsity ice hockey ...",
 "why": ""
 },
 {
@@ -13269,56 +13319,8 @@
 "lists": [],
 "snippet": "I'm looking to move to Manhattan next year. I work in NJ right off a path station and want to reverse commute. How unreasonable is it to find a ...",
 "why": ""
-},
-{
-"id": "t3_1yteyp3",
-"title": "(Slight Vent) A water meter is the only thing between myself and my new construction home.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yteyp3/slight_vent_a_water_meter_is_the_only_thing/",
-"t": 1798229837,
-"author": "",
-"lists": [],
-"snippet": "Didn't know which flair was best to use but just venting, if that's allowed. Purchased a new build and I am being held up by the local public ...",
-"why": ""
-},
-{
-"id": "t3_1ytd1qt",
-"title": "Should I just Sell",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytd1qt/should_i_just_sell/",
-"t": 1798229837,
-"author": "",
-"lists": [],
-"snippet": "I bought a house in September 2026. After closing cost and down payment we spent $50k. We decided to start renovating and it's cost us around ...",
-"why": ""
-},
-{
-"id": "t3_1ytedcy",
-"title": "Dream home vs. financial freedom\u2026is the extra $90k worth it?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytedcy/dream_home_vs_financial_freedomis_the_extra_90k/video/",
-"t": 1798229837,
-"author": "",
-"lists": [],
-"snippet": "36 votes, 108 comments. My partner and I are currently trying to decide between two new construction homes, and we're really struggling with the\u2026",
-"why": ""
-},
-{
-"id": "t3_1ytaau1",
-"title": "I did it! Texas $340,000 with a 3.9 interest rate 30 year fixed",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytaau1/i_did_it_texas_340000_with_a_39_interest_rate_30/",
-"t": 1798229837,
-"author": "",
-"lists": [],
-"snippet": "43 votes, 38 comments. I'm happy that I just signed an offer two days ago with a new ground up house for $340000 with an interest rate for 3.9 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 154
+"checked_today": 156
 }
