@@ -1,5 +1,5 @@
 {
-"checked": 1798466983,
+"checked": 1798467883,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1839,16 +1839,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqgxwj",
-"t": 1797895704,
-"topics": []
-},
-{
-"id": "t3_1yqje15",
-"t": 1797895704,
-"topics": []
-},
 {
 "id": "t3_1yqkzvt",
 "t": 1797896899,
@@ -6066,9 +6056,43 @@
 "id": "t3_1yuzybi",
 "t": 1798426692,
 "topics": []
+},
+{
+"id": "t3_1yvjvoz",
+"t": 1798467833,
+"topics": []
+},
+{
+"id": "t3_1yvjhgd",
+"t": 1798467833,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvjvoz",
+"title": "Alone on Nye",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvjvoz/alone_on_nye/",
+"t": 1798467833,
+"author": "",
+"lists": [],
+"snippet": "Don't really feel like being alone this year on nye everyone has families , new borns, busy with life and moved away.",
+"why": ""
+},
+{
+"id": "t3_1yvjhgd",
+"title": "Places to stay in NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvjhgd/places_to_stay_in_nj/",
+"t": 1798467833,
+"author": "",
+"lists": [],
+"snippet": "Short term rentals month to month pet friendly on short notice in NJ.",
+"why": ""
+},
 {
 "id": "t3_1yvdfp7",
 "title": "LEASE TAKEOVER - Multi-Room Studio, UWS, $3350/month",
@@ -13244,32 +13268,8 @@
 "lists": [],
 "snippet": "Yunkui Summit vs Mockingbird! (losers bracket)",
 "why": ""
-},
-{
-"id": "t3_1ysy1x7",
-"title": "Moving for a job in Tewksbury. Where should I live?",
-"sub": "Somerville",
-"where": "r/Somerville",
-"url": "https://www.reddit.com/r/Somerville/comments/1ysy1x7/moving_for_a_job_in_tewksbury_where_should_i_live/",
-"t": 1798155184,
-"author": "",
-"lists": [],
-"snippet": "Comments Section ; Tewksbury Discontinues Use of Flock \u00b7 202. 11 ; Moving from Maryland to the Parsippany or Morristown area? 3. 44 ; Moving to Rahway. 6.",
-"why": ""
-},
-{
-"id": "t3_1ysvd7p",
-"title": "Wasabi Fenway Bowl Matchup Preview Thread: James Madison vs Pittsburgh",
-"sub": "CFB",
-"where": "r/CFB",
-"url": "https://www.reddit.com/r/CFB/comments/1ysvd7p/wasabi_fenway_bowl_matchup_preview_thread_james/",
-"t": 1798148232,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh When: Saturday, December 26, 02:00 PM Eastern Where: Fenway Park, Boston, MA Watch: ESPN Odds: James Madison by 3.5 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 145
+"checked_today": 146
 }
