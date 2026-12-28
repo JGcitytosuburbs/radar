@@ -1,5 +1,5 @@
 {
-"checked": 1798482357,
+"checked": 1798483262,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1839,11 +1839,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqsfyg",
-"t": 1797924165,
-"topics": []
-},
 {
 "id": "t3_1yqs62r",
 "t": 1797924165,
@@ -6070,9 +6065,26 @@
 "id": "t3_1yvqiz4",
 "t": 1798482309,
 "topics": []
+},
+{
+"id": "t3_1yvnp9e",
+"t": 1798483211,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvnp9e",
+"title": "Street cleaning question",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yvnp9e/street_cleaning_question/",
+"t": 1798483211,
+"author": "",
+"lists": [],
+"snippet": "Today isn't a holiday, so unless you see a Nixle alert, I'd move the car. The ticket is $50.",
+"why": ""
+},
 {
 "id": "t3_1yvqvxr",
 "title": "Tailor",
@@ -13260,20 +13272,8 @@
 "lists": [],
 "snippet": "Merry Christmas JC! Does anyone have The Witcher 3 on a Switch 1 cartridge I could borrow for a few minutes? I have a Switch 2, and popping in ...",
 "why": ""
-},
-{
-"id": "t3_1yt3yhp",
-"title": "NJJ Editorial -- \"We're all in this together\"",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yt3yhp/njj_editorial_were_all_in_this_together/",
-"t": 1798182410,
-"author": "",
-"lists": [],
-"snippet": "We are all against cronyism, grift, litter, fraud, and that grfiting frauding overgrown-crony piece of litter Trump, even the Republicans. We are all ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 149
 }
