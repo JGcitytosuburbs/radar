@@ -1,5 +1,5 @@
 {
-"checked": 1798486932,
+"checked": 1798487840,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1853,16 +1853,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqqdxr",
-"t": 1797945123,
-"topics": []
-},
-{
-"id": "t3_1yqmnej",
-"t": 1797945123,
-"topics": []
-},
 {
 "id": "t3_1yqs1vt",
 "t": 1797945125,
@@ -6086,9 +6076,43 @@
 "id": "t3_1yvsqzd",
 "t": 1798485990,
 "topics": []
+},
+{
+"id": "t3_1yvu77c",
+"t": 1798487792,
+"topics": []
+},
+{
+"id": "t3_1yvtyvu",
+"t": 1798487792,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvu77c",
+"title": "Looking for handyman recommendation",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yvu77c/looking_for_handyman_recommendation/",
+"t": 1798487792,
+"author": "",
+"lists": [],
+"snippet": "Title says it all! Anyone have a line on a dependable & quality handyman to help with simple house projects?",
+"why": ""
+},
+{
+"id": "t3_1yvtyvu",
+"title": "Disgusting gypsy grill nwk ave",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yvtyvu/disgusting_gypsy_grill_nwk_ave/",
+"t": 1798487792,
+"author": "",
+"lists": [],
+"snippet": "Disgusting mess punctuated by hair entwined in the rice. All this for $22.00. forced puked what was halfway between throat and esophagus.",
+"why": ""
+},
 {
 "id": "t3_1yvtwtu",
 "title": "Principal Payments",
@@ -13264,32 +13288,8 @@
 "lists": [],
 "snippet": "Our James Madison vs. Pitt prediction and picks for the Fenway Bowl back the Dukes to win decisively against the Panthers on Dec. 26.",
 "why": ""
-},
-{
-"id": "https://thegruelingtruth.com/college-football/ncaa-bowl-james-madison-vs-pittsburgh-2026-fenway-bowl/",
-"title": "Fenway Bowl James Madison vs Pitt | Preview and Prediction - The Grueling Truth",
-"sub": "",
-"where": "thegruelingtruth.com",
-"url": "https://thegruelingtruth.com/college-football/ncaa-bowl-james-madison-vs-pittsburgh-2026-fenway-bowl/",
-"t": 1798202576,
-"author": "",
-"lists": [],
-"snippet": "NCAA FB 2026 James Madison vs. Pittsburgh 2026 Fenway Bowl Preview: Prediction, Betting Odds & 4 Prop Bets.",
-"why": ""
-},
-{
-"id": "https://www.on3.com/college/basketball/scoreboard/22967/",
-"title": "College Basketball - James Madison vs Troy - On3",
-"sub": "",
-"where": "on3.com",
-"url": "https://www.on3.com/college/basketball/scoreboard/22967/",
-"t": 1798197099,
-"author": "",
-"lists": [],
-"snippet": "Box score, team stats and play-by-play for James Madison vs Troy.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 148
 }
