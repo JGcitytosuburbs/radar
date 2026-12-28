@@ -1,8 +1,22 @@
 {
-"checked": 1798416661,
+"checked": 1798423987,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yv5njs",
+"title": "ISO UES Studio or 1-bed",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yv5njs/iso_ues_studio_or_1bed/",
+"t": 1798423948,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi hi! I'm putting some feelers out to see if anyone is looking to transfer their lease in the UES sometime between January and March, ...",
+"why": ""
+},
 {
 "id": "t3_1yv1kr9",
 "title": "Relocating from Boston",
@@ -1770,7 +1784,7 @@
 },
 {
 "key": "commute",
-"count": 29
+"count": 30
 },
 {
 "key": "schools",
@@ -1798,38 +1812,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yq8wye",
-"t": 1797871977,
-"topics": []
-},
-{
-"id": "t3_1yqaues",
-"t": 1797872892,
-"topics": []
-},
-{
-"id": "t3_1yqatli",
-"t": 1797872892,
-"topics": [
-"commute"
-]
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/girls-basketball-results-recaps-for-monday-dec-21.html",
-"t": 1797863540,
-"topics": []
-},
-{
-"id": "t3_1yq5z0g",
-"t": 1797872922,
-"topics": []
-},
-{
-"id": "t3_1yq8np5",
-"t": 1797873812,
-"topics": []
-},
 {
 "id": "t3_1yqa9rn",
 "t": 1797873812,
@@ -1967,11 +1949,6 @@
 {
 "id": "https://www.nj.com/highschoolsports/2026/12/nj-girls-ice-hockey-weekly-stat-leaders-dec-14-20.html",
 "t": 1797866865,
-"topics": []
-},
-{
-"id": "t3_1ypt4gz",
-"t": 1797812839,
 "topics": []
 },
 {
@@ -6028,9 +6005,132 @@
 "id": "t3_1yv687e",
 "t": 1798416615,
 "topics": []
+},
+{
+"id": "t3_1yv7qss",
+"t": 1798423937,
+"topics": []
+},
+{
+"id": "t3_1yv7o8n",
+"t": 1798423937,
+"topics": []
+},
+{
+"id": "t3_1yutcdr",
+"t": 1798423939,
+"topics": []
+},
+{
+"id": "t3_1yv7ft0",
+"t": 1798423941,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yv6ygp",
+"t": 1798423941,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yv79c5",
+"t": 1798423941,
+"topics": []
+},
+{
+"id": "t3_1yv5njs",
+"t": 1798423948,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yv68bl",
+"title": "Livibly - Scam?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yv68bl/livibly_scam/",
+"t": 1798423948,
+"author": "",
+"lists": [],
+"snippet": "Has anyone used livibly for a short term rental before? Moving down from Boston and need a place temporarily for 2 months. They are asking for my\u2026",
+"why": ""
+},
+{
+"id": "t3_1yv7ft0",
+"title": "PATH Frustration",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yv7ft0/path_frustration/",
+"t": 1798423941,
+"author": "",
+"lists": [],
+"snippet": "18 votes, 22 comments. It's Sunday night and I'm in WTC waiting for my train to leave and the PATH is running 20 minute headways to Newark ...",
+"why": ""
+},
+{
+"id": "t3_1yv6ygp",
+"title": "Climbing Mt. Everest aka Exchange Place",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yv6ygp/climbing_mt_everest_aka_exchange_place/",
+"t": 1798423941,
+"author": "",
+"lists": [],
+"snippet": "Just left the path station at exchange, there's an attendant at the station\u2026 if the up escalator is out and there's 2 down escalators running wtf\u2026",
+"why": ""
+},
+{
+"id": "t3_1yv79c5",
+"title": "pulaski skyway???",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yv79c5/pulaski_skyway/",
+"t": 1798423941,
+"author": "",
+"lists": [],
+"snippet": "like why is the pulaski skyway backed up?? and why was there cops going car by car? after 20 minutes with no movement i ended up on the turnpike.",
+"why": ""
+},
+{
+"id": "t3_1yutcdr",
+"title": "Crazy guy yelling downtown Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yutcdr/crazy_guy_yelling_downtown_hoboken/",
+"t": 1798423939,
+"author": "",
+"lists": [],
+"snippet": "Anyone else hear a lunatic yelling near Newark and Bloomfield around 3:45am? Sounded like he was banging on cars and screaming.",
+"why": ""
+},
+{
+"id": "t3_1yv7qss",
+"title": "Highway passing lane campers are infuriating",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yv7qss/highway_passing_lane_campers_are_infuriating/",
+"t": 1798423937,
+"author": "",
+"lists": [],
+"snippet": "13 votes, 12 comments. Is there any way to get this to end? A law? Enforcement of a law? Visited Italy and on the autostrada they drive so fast ...",
+"why": ""
+},
+{
+"id": "t3_1yv7o8n",
+"title": "Update on Marley",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yv7o8n/update_on_marley/",
+"t": 1798423937,
+"author": "",
+"lists": [],
+"snippet": "Thank you everyone for all the help and kind words it means so much to me truly. I was and still am going through a hard time and I just wanted my son ...",
+"why": ""
+},
 {
 "id": "t3_1yv5moh",
 "title": "NJJ Video Update -- \"The Journal\" Management Partially Tapes Off Falling-Window Area by JSQ ...",
@@ -6569,6 +6669,18 @@
 "author": "",
 "lists": [],
 "snippet": "We have all sorts of arts and craft activities, board games, and a nice area to just hang out! We want this place to be affordable so it's just starts ...",
+"why": ""
+},
+{
+"id": "https://sports.yahoo.com/college-football/articles/espn-faces-backlash-over-blunder-125837396.html",
+"title": "ESPN Faces Backlash Over Blunder During College Football Bowl Game - Yahoo Sports",
+"sub": "",
+"where": "sports.yahoo.com",
+"url": "https://sports.yahoo.com/college-football/articles/espn-faces-backlash-over-blunder-125837396.html",
+"t": 1798410721,
+"author": "",
+"lists": [],
+"snippet": "How to Watch James Madison vs Pittsburgh for Free: Fenway Bowl Live Stream, TV Channel ... How to watch James Madison vs. Pittsburgh: Live stream Fenway ...",
 "why": ""
 },
 {
@@ -7160,6 +7272,18 @@
 "why": ""
 },
 {
+"id": "https://www.disneyplus.com/en-ai/browse/entity-4180080f-3a9f-461f-a340-a4cbc7e4a90a",
+"title": "Watch James Madison vs. Pittsburgh | Disney+",
+"sub": "",
+"where": "disneyplus.com",
+"url": "https://www.disneyplus.com/en-ai/browse/entity-4180080f-3a9f-461f-a340-a4cbc7e4a90a",
+"t": 1798381988,
+"author": "",
+"lists": [],
+"snippet": "The best teams in college football compete to showcase talent and athleticism in the bowl games. James Madison vs. Pittsburgh. DETAILS ...",
+"why": ""
+},
+{
 "id": "t3_1yu25tt",
 "title": "Attorney General James Sues New York City Landlord for Charging Illegal Fees and ...",
 "sub": "NYCapartments",
@@ -7169,6 +7293,18 @@
 "author": "",
 "lists": [],
 "snippet": "NEW YORK \u2013 New York Attorney General Letitia James today sued New York City property management company Bettina Equities and its owners, ...",
+"why": ""
+},
+{
+"id": "https://sports.yahoo.com/college-football/articles/just-laughing-stock-anyone-acc-140536671.html",
+"title": "'It's Just a Laughing Stock,' 'Is Anyone in the ACC Aware of This?' \u2014 CFB Fans React to ...",
+"sub": "",
+"where": "sports.yahoo.com",
+"url": "https://sports.yahoo.com/college-football/articles/just-laughing-stock-anyone-acc-140536671.html",
+"t": 1798381213,
+"author": "",
+"lists": [],
+"snippet": "How to watch James Madison vs. Pittsburgh: Live stream Fenway Bowl, TV ... How to Watch James Madison vs Pittsburgh for Free: Fenway Bowl Live Stream, ...",
 "why": ""
 },
 {
@@ -7268,6 +7404,18 @@
 "why": ""
 },
 {
+"id": "https://www.disneyplus.com/en-au/browse/entity-061c22d4-d71c-4271-86fc-1001d95f1c46",
+"title": "Watch CFB Mini: James Madison vs Pittsburgh (Wasabi Fenway Bowl) | Disney+ Australia",
+"sub": "",
+"where": "disneyplus.com",
+"url": "https://www.disneyplus.com/en-au/browse/entity-061c22d4-d71c-4271-86fc-1001d95f1c46",
+"t": 1798376633,
+"author": "",
+"lists": [],
+"snippet": "CFB Bowl Mini featuring James Madison vs Pittsburgh. Duration: 10m. Release Date: 2026.",
+"why": ""
+},
+{
 "id": "https://www.on3.com/college/football/scoreboard/2011332/plays/",
 "title": "College Football Plays - James Madison vs Pittsburgh - On3",
 "sub": "",
@@ -7313,6 +7461,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Chatham varsity basketball team has an away non-conference game @ Tappan Zee (Orangeburg, NY) on Saturday, January 2 @ 1p.",
+"why": ""
+},
+{
+"id": "https://www.newsbreak.com/n/1IT8F6jy",
+"title": "Jonathan Tanner Miller December 27 Preview vs. the Blues - NewsBreak",
+"sub": "",
+"where": "newsbreak.com",
+"url": "https://www.newsbreak.com/n/1IT8F6jy",
+"t": 1798368635,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Pittsburgh Dec. 26 Fenway Bowl: TV, Stream. \u00a7 Filed Dispatch ...",
 "why": ""
 },
 {
@@ -13086,152 +13246,8 @@
 "lists": [],
 "snippet": "James Madison (9-3) will face Pittsburgh (6-6) in the Wasabi Fenway Bowl the day after Christmas. Matchup. James Madison vs. Pittsburgh. Bowl Game.",
 "why": ""
-},
-{
-"id": "https://vsin.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-december-26-2026/",
-"title": "James Madison vs. Pitt Prediction: Fenway Bowl December 26, 2026 - VSiN",
-"sub": "",
-"where": "vsin.com",
-"url": "https://vsin.com/college-football/james-madison-vs-pitt-prediction-fenway-bowl-december-26-2026/",
-"t": 1798127681,
-"author": "",
-"lists": [],
-"snippet": "A preview for the Fenway Bowl on Saturday, December 26 at 2 p.m. ET with a James Madison vs. Pitt prediction.",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/glen-ridge-high-school-glen-ridge-nj/gam8340c6fcb7?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"title": "Glen Ridge vs Montclair - Girls Junior Varsity Basketball 01/23/2027 | Live & On Demand",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/glen-ridge-high-school-glen-ridge-nj/gam8340c6fcb7?maxpreps=maxpreps&utm_campaign=team-home-carousel&utm_medium=referral&utm_source=maxpreps&utm_content=pre",
-"t": 1798125797,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs Glen Ridge. Sat, Jan 23, 2027 \u00b7 9:30 AM EST. Glen Ridge, NJ. Unlock this matchup, plus every game from your favorite teams all season ...",
-"why": ""
-},
-{
-"id": "t3_1ysi35b",
-"title": "We did it ! Munich, 800k, 3,79%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ysi35b/we_did_it_munich_800k_379/",
-"t": 1798124305,
-"author": "",
-"lists": [],
-"snippet": "209 votes, 93 comments. Bought on plan last year and got the keys a month ago. A room more for our 4 months son and a big terrace. 74sqm inside\u2026",
-"why": ""
-},
-{
-"id": "t3_1ysjkhw",
-"title": "Seriously don't know if I should rent apartment or buy a house",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ysjkhw/seriously_dont_know_if_i_should_rent_apartment_or/",
-"t": 1798124305,
-"author": "",
-"lists": [],
-"snippet": "Transaction costs and PMI can eat your equity if you sell within a few years. Renting gives you an easy exit.",
-"why": ""
-},
-{
-"id": "t3_1ysl6x0",
-"title": "Bank wire transfers",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ysl6x0/bank_wire_transfers/video/",
-"t": 1798124305,
-"author": "",
-"lists": [],
-"snippet": "11 votes, 71 comments. Hi we will be closing on our new home January 6th all cash my main concern is how safe is it to do a bank wire transfer ...",
-"why": ""
-},
-{
-"id": "t3_1ysjvaz",
-"title": "Finally!! Bavaria, Germany; 260k\u20ac, 4.23%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ysjvaz/finally_bavaria_germany_260k_423/",
-"t": 1798124305,
-"author": "",
-"lists": [],
-"snippet": "295 votes, 42 comments. Bottom appartment in a two family house. 180m2 living space, additional 130m2 of usable space, wintergarten, carport, ...",
-"why": ""
-},
-{
-"id": "t3_1yskt1g",
-"title": "touring stale listings in late december vs pausing til spring",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yskt1g/touring_stale_listings_in_late_december_vs/",
-"t": 1798124305,
-"author": "",
-"lists": [],
-"snippet": "my agent keeps sending me houses that have been sitting for 60 plus days and honestly most of them have weird layouts or super obvious deferred\u2026",
-"why": ""
-},
-{
-"id": "t3_1ysgj94",
-"title": "Loan assistant programs",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ysgj94/loan_assistant_programs/",
-"t": 1798124305,
-"author": "",
-"lists": [],
-"snippet": "Hi all! I'm looking to buy a home in either the Bay Area or Detroit (I know far apart but my parents are in the Bay and my partners are in ...",
-"why": ""
-},
-{
-"id": "t3_1ysimmg",
-"title": "We did it!!! Greater London, \u00a3450k, 4.86%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ysimmg/we_did_it_greater_london_450k_486/",
-"t": 1798124305,
-"author": "",
-"lists": [],
-"snippet": "164 votes, 25 comments. Me and Wifey fell in love with this 120year old late Victorian 2-bed cottage! It's been a long journey, but we finally ...",
-"why": ""
-},
-{
-"id": "t3_1ysljwm",
-"title": "23M I did it! SETX 150k 7.25%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ysljwm/23m_i_did_it_setx_150k_725/",
-"t": 1798124305,
-"author": "",
-"lists": [],
-"snippet": "And don't worry I've already changed the locks - I'd give these keys away. First house and finally moved out from my mom's place a month ago\u2026",
-"why": ""
-},
-{
-"id": "t3_1ysisr6",
-"title": "Looking for a Furnished Sublet Near Bryant Park | Jan 30 \u2013 Mid-May |",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ysisr6/looking_for_a_furnished_sublet_near_bryant_park/",
-"t": 1798122901,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm a student moving to NYC for a clinical rotation and looking for a furnished short-term rental: Dates: January 30 \u2013 mid-May 202\u2026",
-"why": ""
-},
-{
-"id": "t3_1yschwf",
-"title": "Looking For Roommate / Group In Murray Hill or Gramercy Park",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yschwf/looking_for_roommate_group_in_murray_hill_or/",
-"t": 1798122901,
-"author": "",
-"lists": [],
-"snippet": "I am a 23 year old moving to New York the weekend of 1/30 to start a new job in finance, open to joining a group or finding 1-2 people to find a\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 155
+"checked_today": 149
 }
