@@ -1,5 +1,5 @@
 {
-"checked": 1798500014,
+"checked": 1798500914,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1897,11 +1897,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yr6duz",
-"t": 1797964077,
-"topics": []
-},
 {
 "id": "t3_1yr6mgq",
 "t": 1797964077,
@@ -6115,9 +6110,38 @@
 "id": "t3_1yvz6n4",
 "t": 1798499973,
 "topics": []
+},
+{
+"id": "t3_1yvqaog",
+"t": 1798500864,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvtepy",
+"title": "Can someome help me value this property ?",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yvtepy/can_someome_help_me_value_this_property/",
+"t": 1798500875,
+"author": "",
+"lists": [],
+"snippet": "Duplex A was sold in the same neighborhood and in the same condition for $400k. It was 3 bedrooms 1.5 bathrooms each side, offering a total ...",
+"why": ""
+},
+{
+"id": "t3_1yvqaog",
+"title": "How's flooding today",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yvqaog/hows_flooding_today/",
+"t": 1798500864,
+"author": "",
+"lists": [],
+"snippet": "any updates on rt3/495 headin back to hobo would be appreciated too. Fluffynewbie. \u2022. in 17h. No flooding on route 3.",
+"why": ""
+},
 {
 "id": "t3_1yvykdi",
 "title": "Altered security deposit check to management company",
@@ -13293,32 +13317,8 @@
 "lists": [],
 "snippet": "43 votes, 38 comments. I'm happy that I just signed an offer two days ago with a new ground up house for $340000 with an interest rate for 3.9 ...",
 "why": ""
-},
-{
-"id": "t3_1ytcbt6",
-"title": "Any advice from first time home buyers who decided to rent it out for the first few years before ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytcbt6/any_advice_from_first_time_home_buyers_who/",
-"t": 1798229837,
-"author": "",
-"lists": [],
-"snippet": "I am considering buying close to my dream townhome, but there are a few changes I would want to make it fully mine including switching out ...",
-"why": ""
-},
-{
-"id": "t3_1ytc05w",
-"title": "We finally did it, Munich suburb, 960K, 3.55%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytc05w/we_finally_did_it_munich_suburb_960k_355/",
-"t": 1798229837,
-"author": "",
-"lists": [],
-"snippet": "362 votes, 106 comments. Merry Christmas everyone. Wish everyone a lovely holiday season! We have been chasing our dream of owning a house in ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 192
+"checked_today": 154
 }
