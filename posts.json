@@ -1,5 +1,5 @@
 {
-"checked": 1798490928,
+"checked": 1798491816,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1811,7 +1811,7 @@
 },
 {
 "key": "afford",
-"count": 29
+"count": 28
 },
 {
 "key": "schools",
@@ -1839,33 +1839,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yqq9aj",
-"t": 1797945132,
-"topics": []
-},
-{
-"id": "t3_1yquyv7",
-"t": 1797945132,
-"topics": [
-"afford"
-]
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/jv/12-28-2026/?c=5995d3fc-b066-477a-9858-66c4813adda0",
-"t": 1797934553,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/summit-vs-union/12-28-2026/?c=38972161-5828-47db-8d50-85e9d3654c6f",
-"t": 1797934553,
-"topics": []
-},
-{
-"id": "t3_1yqd8e0",
-"t": 1797946027,
-"topics": []
-},
 {
 "id": "t3_1yqbxh5",
 "t": 1797946027,
@@ -6066,9 +6039,94 @@
 "id": "t3_1yvttt0",
 "t": 1798489967,
 "topics": []
+},
+{
+"id": "t3_1yvuo97",
+"t": 1798491764,
+"topics": []
+},
+{
+"id": "t3_1yvurmo",
+"t": 1798491764,
+"topics": []
+},
+{
+"id": "t3_1yvvndc",
+"t": 1798491764,
+"topics": []
+},
+{
+"id": "t3_1yvvhn4",
+"t": 1798491768,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-dec-28.html",
+"t": 1798490023,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvvhn4",
+"title": "Info Request: Missing or Replaced Windows on East (NYC-facing) Side of Jared Kushner's ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yvvhn4/info_request_missing_or_replaced_windows_on_east/",
+"t": 1798491768,
+"author": "",
+"lists": [],
+"snippet": "Maybe it's nothing -- we in fact pray to God it's nothing! Replacing glass is no picnic & dangerous work to boot. -- NJJ Editorial Board.",
+"why": ""
+},
+{
+"id": "t3_1yvuo97",
+"title": "Anybody know any good places to go antiquing near Titusville / Pennington area?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvuo97/anybody_know_any_good_places_to_go_antiquing_near/",
+"t": 1798491764,
+"author": "",
+"lists": [],
+"snippet": "I'm fine driving an hour plus if needed. If anyone knows of multiple places that are relatively near each other, that would be great.",
+"why": ""
+},
+{
+"id": "t3_1yvurmo",
+"title": "I built a quick power outage map using live data from the electric companies.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvurmo/i_built_a_quick_power_outage_map_using_live_data/",
+"t": 1798491764,
+"author": "",
+"lists": [],
+"snippet": "Enough with the vibe coded slop already! Nobody cares!",
+"why": ""
+},
+{
+"id": "t3_1yvvndc",
+"title": "Best Massage / Spa in NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvvndc/best_massage_spa_in_nj/",
+"t": 1798491764,
+"author": "",
+"lists": [],
+"snippet": "Also if anyone knows any spas that also offer waxing that'd be great ! Right now I'm thinking of Milagro Spa in Red Bank if any have heard of it, ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-dec-28.html",
+"title": "Ice Hockey: Results and recaps for Dec. 28 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-dec-28.html",
+"t": 1798490023,
+"author": "",
+"lists": [],
+"snippet": "10 Chatham vs. Randolph, 8:30. Details. BOYS TOP 20 SCOREBOARD. No. 5 St. Joseph (Mont.) vs. Rice Memorial (VT); No. 7 Northern Highlands vs. New ...",
+"why": ""
+},
 {
 "id": "t3_1yvv5q0",
 "title": "First time considering a roommate in years. The game has changed. Advice?",
@@ -6307,6 +6365,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hello! Looking for a synth/keyboard player and/or a 2nd guitarist to join a newly formed group in Jersey City. We've currently have guitar, ...",
+"why": ""
+},
+{
+"id": "https://www.on3.com/high-school/scores/basketball/missouri/game/lees-summit-vs-raymore-peculiar-2027-01-26-2316125/",
+"title": "Raymore-Peculiar At Lee's Summit High School Basketball - On3",
+"sub": "",
+"where": "on3.com",
+"url": "https://www.on3.com/high-school/scores/basketball/missouri/game/lees-summit-vs-raymore-peculiar-2027-01-26-2316125/",
+"t": 1798484819,
+"author": "",
+"lists": [],
+"snippet": "Rosters. Rosters come from the On3 recruit database and may not list every player. Coaches and programs can send an updated roster to ...",
 "why": ""
 },
 {
@@ -13196,80 +13266,8 @@
 "lists": [],
 "snippet": "New York City The ultimate NYC forum. Discuss life in the five boroughs, Manhattan real estate, Brooklyn neighborhoods, Queens demographics, and ...",
 "why": ""
-},
-{
-"id": "t3_1yt2it6",
-"title": "Help me decide where to live: Mott Haven, Riverdale, or Harlem?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yt2it6/help_me_decide_where_to_live_mott_haven_riverdale/",
-"t": 1798209889,
-"author": "",
-"lists": [],
-"snippet": "TL;DR: Single teacher in my late 20s torn between Mott Haven for convenience, Riverdale for apartment amenities, and Harlem for a more active ...",
-"why": ""
-},
-{
-"id": "t3_1yt3aps",
-"title": "55 Broad St",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yt3aps/55_broad_st/",
-"t": 1798209889,
-"author": "",
-"lists": [],
-"snippet": "Looking to sign a lease at 55 Broad in a 1 bed on the 5th or 6th floor. Haven't seen updated reviews in a bit. Also considering 116 John and pearl ...",
-"why": ""
-},
-{
-"id": "t3_1yt3rk7",
-"title": "ISO: Roommate(s) to apartment hunt",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yt3rk7/iso_roommates_to_apartment_hunt/",
-"t": 1798209889,
-"author": "",
-"lists": [],
-"snippet": "Hey y'all, I'm looking for apartments in Brooklyn at the moment, currently living here so I'd like to stay within Flatbush, Bed-Stuy, ...",
-"why": ""
-},
-{
-"id": "t3_1yt3vyg",
-"title": "A very merry Christmas to everyone:",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yt3vyg/a_very_merry_christmas_to_everyone/",
-"t": 1798209886,
-"author": "",
-"lists": [],
-"snippet": "35 votes, 10 comments. You know, I posted something similar for Thanksgiving and everybody got angry at me because I attached a photo that I ...",
-"why": ""
-},
-{
-"id": "t3_1ytag0k",
-"title": "how's crime right now and what areas/spots should I actually avoid?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ytag0k/hows_crime_right_now_and_what_areasspots_should_i/",
-"t": 1798209884,
-"author": "",
-"lists": [],
-"snippet": "Are there specific neighborhoods, blocks, stations, or types of places I should avoid-and why (e.g., actual safety risks vs. just tourist traps, ...",
-"why": ""
-},
-{
-"id": "t3_1yt2cb2",
-"title": "Summer Housing for College Students",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yt2cb2/summer_housing_for_college_students/",
-"t": 1798209884,
-"author": "",
-"lists": [],
-"snippet": "I'm helping a few college students explore housing options for Summer 2027 when they will be interning in NYC. Please share advice or resources ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 161
 }
