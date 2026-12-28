@@ -1,5 +1,5 @@
 {
-"checked": 1798486032,
+"checked": 1798486932,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1742,20 +1742,6 @@
 "rent"
 ],
 "snippet": "Moving from out of state for Feb 1st- have the opportunity to sign a lease takeover in Chinatown for 8 months in a good building newly renovated\u2026",
-"why": ""
-},
-{
-"id": "t3_1ykt7bt",
-"title": "ISO Couples dance classes",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ykt7bt/iso_couples_dance_classes/",
-"t": 1797276581,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Looking for a dance studio in JC/Hoboken that has beginner dance classes at 8pm or later. Everywhere I've seen so far has 7pm latest, ...",
 "why": ""
 }
 ],
@@ -6103,6 +6089,18 @@
 }
 ],
 "held": [
+{
+"id": "t3_1yvtwtu",
+"title": "Principal Payments",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yvtwtu/principal_payments/",
+"t": 1798486890,
+"author": "",
+"lists": [],
+"snippet": "hi all! my husband and I just bought our first condo, and are planning on aggressively making additional payments towards the principal. is there ...",
+"why": ""
+},
 {
 "id": "t3_1yvtgex",
 "title": "Adult ADHD diagnosis?",
@@ -13290,20 +13288,8 @@
 "lists": [],
 "snippet": "Box score, team stats and play-by-play for James Madison vs Troy.",
 "why": ""
-},
-{
-"id": "https://scoregpt.app/ai-college-football-predictions/james-madison-vs-pittsburgh-2026-12-26",
-"title": "James Madison vs Pittsburgh Prediction & AI Score \u2014 26 Dec 2026 | ScoreGPT",
-"sub": "",
-"where": "scoregpt.app",
-"url": "https://scoregpt.app/ai-college-football-predictions/james-madison-vs-pittsburgh-2026-12-26",
-"t": 1798196953,
-"author": "",
-"lists": [],
-"snippet": "3 free AI predictions every week \u2014 no sign-up. The model panel: James Madison vs Pittsburgh. College Football Bowls \u00b7 26 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 146
 }
