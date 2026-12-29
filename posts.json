@@ -1,5 +1,5 @@
 {
-"checked": 1798579328,
+"checked": 1798580238,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1840,11 +1840,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrrvru",
-"t": 1798045316,
-"topics": []
-},
 {
 "id": "t3_1yrr6jt",
 "t": 1798045316,
@@ -6060,9 +6055,26 @@
 "id": "https://www.flowrestling.org/events/16560033/videos",
 "t": 1798577901,
 "topics": []
+},
+{
+"id": "t3_1ywnpv8",
+"t": 1798580190,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywnpv8",
+"title": "Dentist (Non-Judgmental)",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ywnpv8/dentist_nonjudgmental/",
+"t": 1798580190,
+"author": "",
+"lists": [],
+"snippet": "I love Dr Ahmed at Advanced Dental Group in Hoboken. I have complex dental issues and he's always kind (even when I've screwed up). Dr Arora is also ...",
+"why": ""
+},
 {
 "id": "t3_1ywqtr6",
 "title": "Looking for a sublet from February through April",
@@ -13250,20 +13262,8 @@
 "lists": [],
 "snippet": "Our Fenway Bowl prediction gives the Dukes a 77.4% win probability, but the best value is on the Panthers to cover at +11.5. James Madison vs.",
 "why": ""
-},
-{
-"id": "https://oddscrowd.com/insight/James-Madison-vs-Pittsburgh-Prediction-CFB-Fenway-Bowl-Odds-and-Best-Bets-1226",
-"title": "James Madison vs. Pittsburgh Prediction, CFB Fenway Bowl Odds & Best Bets (12/26)",
-"sub": "",
-"where": "oddscrowd.com",
-"url": "https://oddscrowd.com/insight/James-Madison-vs-Pittsburgh-Prediction-CFB-Fenway-Bowl-Odds-and-Best-Bets-1226",
-"t": 1798316440,
-"author": "",
-"lists": [],
-"snippet": "Seth Cromwell finishes drives, Corey Scott gets open downfield, and Pittsburgh's offense stays stuck. James Madison vs. Pittsburgh Predictions. Pick # ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 148
+"checked_today": 149
 }
