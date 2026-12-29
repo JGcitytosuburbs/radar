@@ -1,5 +1,5 @@
 {
-"checked": 1798563822,
+"checked": 1798564720,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1841,12 +1841,12 @@
 "count": 6
 },
 {
-"key": "coop",
+"key": "taxes",
 "count": 4
 },
 {
-"key": "taxes",
-"count": 4
+"key": "coop",
+"count": 3
 },
 {
 "key": "selling",
@@ -1854,16 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yruipb",
-"t": 1798038582,
-"topics": []
-},
-{
-"id": "t3_1yrtatd",
-"t": 1798038582,
-"topics": []
-},
 {
 "id": "t3_1yrufp2",
 "t": 1798038582,
@@ -1955,13 +1945,6 @@
 "id": "t3_1yrwbr1",
 "t": 1798043504,
 "topics": []
-},
-{
-"id": "t3_1yqpk0r",
-"t": 1797959147,
-"topics": [
-"coop"
-]
 },
 {
 "id": "t3_1yrwkdk",
@@ -6074,9 +6057,60 @@
 "id": "t3_1ywje96",
 "t": 1798563780,
 "topics": []
+},
+{
+"id": "t3_1ywj44g",
+"t": 1798564674,
+"topics": []
+},
+{
+"id": "t3_1yw1vkx",
+"t": 1798564674,
+"topics": []
+},
+{
+"id": "t3_1ywjyk0",
+"t": 1798564674,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywj44g",
+"title": "Signs Up",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywj44g/signs_up/",
+"t": 1798564674,
+"author": "",
+"lists": [],
+"snippet": "70 votes, 32 comments. Can't wait for the tote bag scalpers.",
+"why": ""
+},
+{
+"id": "t3_1yw1vkx",
+"title": "Windows Fall From \"The Journal\" in JSQ -- Management Silent Despite Nearly-Lethal Near-Miss",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yw1vkx/windows_fall_from_the_journal_in_jsq_management/",
+"t": 1798564674,
+"author": "",
+"lists": [],
+"snippet": "Original r/jerseycity thread with eyewitness reports and eyewitness photographs, including woman who was nearly killed by falling windowpane -\u2026",
+"why": ""
+},
+{
+"id": "t3_1ywjyk0",
+"title": "Any recent reviews for The One in JC?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywjyk0/any_recent_reviews_for_the_one_in_jc/",
+"t": 1798564674,
+"author": "",
+"lists": [],
+"snippet": "I saw some reviews regarding elevator issues and water pipes bursting a few years back. Curious if there's any other issues I should be aware of.",
+"why": ""
+},
 {
 "id": "t3_1ywje96",
 "title": "[Room Available] Largest bedroom + private access to largest bathroom \u2013 Crown Heights",
@@ -13240,44 +13274,8 @@
 "lists": [],
 "snippet": "Total longshot, but I lost my keys last night. Somewhere along Cole's, Newark down to Jersey, or Jersey down across the bridge to the park ...",
 "why": ""
-},
-{
-"id": "t3_1yu4dy7",
-"title": "Local high schools",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yu4dy7/local_high_schools/",
-"t": 1798309225,
-"author": "",
-"lists": [],
-"snippet": "My daughter is in 7th grade and we're starting to check out high schools. She's always been in public school, but we aren't ruling out private ...",
-"why": ""
-},
-{
-"id": "t3_1yu4038",
-"title": "Splitting rides during PATH outages",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yu4038/splitting_rides_during_path_outages/",
-"t": 1798309225,
-"author": "",
-"lists": [],
-"snippet": "I remember seeing a comment here during the last PATH shutdown about someone yelling out at the station asking if anyone wanted to split an Uber ...",
-"why": ""
-},
-{
-"id": "t3_1yu4eh1",
-"title": "NJJ On The Spot -- JSQ Path Plaza Refuse Receptacle Removal Caught On Video",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yu4eh1/njj_on_the_spot_jsq_path_plaza_refuse_receptacle/",
-"t": 1798309225,
-"author": "",
-"lists": [],
-"snippet": "https://youtu.be/2gh0Awtg8-c The working gentlemen said the removal was because residents of The Journal and Journal Squared were complaining ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 158
+"checked_today": 161
 }
