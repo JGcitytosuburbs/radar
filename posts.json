@@ -1,5 +1,5 @@
 {
-"checked": 1798585644,
+"checked": 1798586559,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1844,7 +1844,7 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 28
 },
 {
 "key": "family",
@@ -1868,11 +1868,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ys0mdc",
-"t": 1798058845,
-"topics": []
-},
 {
 "id": "t3_1ys2707",
 "t": 1798058845,
@@ -6092,9 +6087,28 @@
 "id": "t3_1ywt3t1",
 "t": 1798585605,
 "topics": []
+},
+{
+"id": "https://www.youtube.com/watch?v=KvAKReClQxw",
+"t": 1798580160,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yuawgb",
+"title": "RIP Squirrels of Lincoln Park",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuawgb/rip_squirrels_of_lincoln_park/video/",
+"t": 1798586514,
+"author": "",
+"lists": [],
+"snippet": "50 votes, 38 comments. Does anyone, who walks Lincoln Park with dogs or kids, notice a large amount of dead squirrels lying everywhere lately?",
+"why": ""
+},
 {
 "id": "t3_1yws5fb",
 "title": "Lease takeover: private room in renovated 2BR/1BA, Two Bridges/Chinatown, W/D in unit ...",
@@ -6369,6 +6383,18 @@
 "author": "",
 "lists": [],
 "snippet": "I love Dr Ahmed at Advanced Dental Group in Hoboken. I have complex dental issues and he's always kind (even when I've screwed up). Dr Arora is also ...",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=KvAKReClQxw",
+"title": "Chatham vs Madison Varsity Basketball LIVE - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=KvAKReClQxw",
+"t": 1798580160,
+"author": "",
+"lists": [],
+"snippet": "Chatham vs Madison - 2026 New Jersey High School Basketball Live Stream : Chatham Cougars High School : Madison Dodgers High School ...",
 "why": ""
 },
 {
@@ -7212,6 +7238,18 @@
 "why": ""
 },
 {
+"id": "https://www.athletic.net/TrackAndField/meet/628512/results/f/1/shot",
+"title": "Madison vs. Hudson 2026 - Womens Middle School Shot Put Results - Track & Field Meet",
+"sub": "",
+"where": "athletic.net",
+"url": "https://www.athletic.net/TrackAndField/meet/628512/results/f/1/shot",
+"t": 1798557044,
+"author": "",
+"lists": [],
+"snippet": "Womens Middle School Shot Put results from Madison vs. Hudson 2026 on April 21, 2026 at Adrian Madison MS/HS, Adrian, MI.",
+"why": ""
+},
+{
 "id": "https://www.nfhsnetwork.com/events/tbd-future-high-school-sugarland-tx/gam4b8ece0b08?referrer_name=scorebooklive&utm_campaign=scorebooklive&utm_medium=referral&utm_source=scorebooklive",
 "title": "Westfield vs Harlingen - Girls Varsity Basketball 12/29/2026 | Live & On Demand",
 "sub": "",
@@ -7281,6 +7319,18 @@
 "author": "",
 "lists": [],
 "snippet": "Get real-time NWSL coverage and scores as the Denver Summit take on the Kansas City Current at 2:00pm EDT on August 14, 2027.",
+"why": ""
+},
+{
+"id": "https://vblineup.com/women-lovb2027/matches/lovb-madison-vs-lovb-miami-2027-04-10",
+"title": "LOVB Madison vs LOVB Miami - VBLineup",
+"sub": "",
+"where": "vblineup.com",
+"url": "https://vblineup.com/women-lovb2027/matches/lovb-madison-vs-lovb-miami-2027-04-10",
+"t": 1798549302,
+"author": "",
+"lists": [],
+"snippet": "LOVB Madison vs LOVB Miami. Sat, Apr 10 \u00b7 17:00 PDTUpcomingRegular season \u00b7 Round 17. MadisonLOVB Madison. 17:00. MiamiLOVB Miami. Squad \u2192 \u00b7 Squad ...",
 "why": ""
 },
 {
@@ -13246,56 +13296,8 @@
 "lists": [],
 "snippet": "As the video description starts, you'll have to turn your screen or your head sideways after the introductory remarks, or else leave it as it\u2026",
 "why": ""
-},
-{
-"id": "t3_1yuc84k",
-"title": "Lush Newport Centre Boxing Day Sale!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yuc84k/lush_newport_centre_boxing_day_sale/",
-"t": 1798326607,
-"author": "",
-"lists": [],
-"snippet": "unbeknownst to me, Lush is still having their boxing day sale given their store closure. they have lots of good stuff! I got my son a ton of bath\u2026",
-"why": ""
-},
-{
-"id": "t3_1yubzgy",
-"title": "What's goin on at RT 22 East in Union?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yubzgy/whats_goin_on_at_rt_22_east_in_union/",
-"t": 1798326603,
-"author": "",
-"lists": [],
-"snippet": "Past Krispy Kreme it's bumper to bumper traffic. I see signs indicating to go to the right lane with a lot of cop cars up ahead when I passed\u2026",
-"why": ""
-},
-{
-"id": "t3_1yub8qx",
-"title": "Rehoming Such a Lovely Cat",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yub8qx/rehoming_such_a_lovely_cat/",
-"t": 1798326603,
-"author": "",
-"lists": [],
-"snippet": "What a beauty. Tabbies are the best.",
-"why": ""
-},
-{
-"id": "https://www.athletic.net/TrackAndField/meet/492271/results",
-"title": "Summit vs Notre Dame @ Summit 2023 - Results - Track & Field Meet - Athletic.net",
-"sub": "",
-"where": "athletic.net",
-"url": "https://www.athletic.net/TrackAndField/meet/492271/results",
-"t": 1798326441,
-"author": "",
-"lists": [],
-"snippet": "Summit vs Notre Dame @ Summit 2023 track & field meet on April 4, 2023 at Summit, Fontana, CA. Results, team scores, entries and meet info on ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 146
+"checked_today": 141
 }
