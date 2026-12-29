@@ -1,8 +1,22 @@
 {
-"checked": 1798582942,
+"checked": 1798583841,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ywgzci",
+"title": "1 bed in Union City (NJ) $2400 - available Jan 25",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ywgzci/1_bed_in_union_city_nj_2400_available_jan_25/",
+"t": 1798583787,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hi there, I'm renting out my 1 bdr apt in Union City, NJ. 10 min bus to NYC/midtown. It's been my home for 8 years and truly the best location, ...",
+"why": ""
+},
 {
 "id": "t3_1ywp8d8",
 "title": "Moving to Jersey?",
@@ -1812,7 +1826,7 @@
 },
 {
 "key": "commute",
-"count": 29
+"count": 30
 },
 {
 "key": "schools",
@@ -1840,11 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrz9oo",
-"t": 1798054979,
-"topics": []
-},
 {
 "id": "t3_1ys0qrj",
 "t": 1798054981,
@@ -6063,6 +6072,13 @@
 "t": 1798572706,
 "topics": [
 "schools"
+]
+},
+{
+"id": "t3_1ywgzci",
+"t": 1798583787,
+"topics": [
+"commute"
 ]
 }
 ],
@@ -13269,5 +13285,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 153
+"checked_today": 138
 }
