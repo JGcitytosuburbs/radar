@@ -1,5 +1,5 @@
 {
-"checked": 1798524110,
+"checked": 1798525007,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1854,16 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrb7k7",
-"t": 1797985735,
-"topics": []
-},
-{
-"id": "t3_1yre25h",
-"t": 1797985735,
-"topics": []
-},
 {
 "id": "t3_1yreq1i",
 "t": 1797986616,
@@ -6078,9 +6068,43 @@
 "id": "t3_1yw5p0r",
 "t": 1798522206,
 "topics": []
+},
+{
+"id": "t3_1yw6ali",
+"t": 1798524962,
+"topics": []
+},
+{
+"id": "t3_1yw65h2",
+"t": 1798524962,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yw6ali",
+"title": "Working Fire (65 Williams Ave )",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yw6ali/working_fire_65_williams_ave/",
+"t": 1798524962,
+"author": "",
+"lists": [],
+"snippet": "Rescue 1 sheltering in place on 2nd floor with 1 Vic. Reporting smoke pushing from the floor.",
+"why": ""
+},
+{
+"id": "t3_1yw65h2",
+"title": "Fruits and Produce",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yw65h2/fruits_and_produce/",
+"t": 1798524962,
+"author": "",
+"lists": [],
+"snippet": "Closer in, the Indian grocery stores on Newark Ave near Journal Square are good for mangoes, pomegranates and herbs, and turnover is high. For ...",
+"why": ""
+},
 {
 "id": "t3_1yw6ibe",
 "title": "Experiences with new Lennar homes? DFW",
@@ -13256,32 +13280,8 @@
 "lists": [],
 "snippet": "Looking to take sewing classes in the new year and I've heard great things about Galastella but they don't seem to have classes posted for the ...",
 "why": ""
-},
-{
-"id": "t3_1ytudq8",
-"title": "Rehoming",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytudq8/rehoming/",
-"t": 1798276936,
-"author": "",
-"lists": [],
-"snippet": "Looking for recommendations for rehoming a Siberian Husky in Jersey City/North Jersey. Open to local rescues, shelters, or a responsible ...",
-"why": ""
-},
-{
-"id": "t3_1ytu23m",
-"title": "23F looking to make new friends in NJ!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytu23m/23f_looking_to_make_new_friends_in_nj/",
-"t": 1798276936,
-"author": "",
-"lists": [],
-"snippet": "Just looking to meet some girls and make genuine friendships! Feel free to DM me and share your IG so it's easier to connect :).",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 186
+"checked_today": 188
 }
