@@ -1,5 +1,5 @@
 {
-"checked": 1798526811,
+"checked": 1798527726,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1835,16 +1835,16 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "commute",
-"count": 32
-},
-{
 "key": "afford",
 "count": 32
 },
 {
+"key": "commute",
+"count": 31
+},
+{
 "key": "schools",
-"count": 23
+"count": 24
 },
 {
 "key": "family",
@@ -1868,18 +1868,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yre62r",
-"t": 1797986616,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yrfhcq",
-"t": 1797988787,
-"topics": []
-},
 {
 "id": "t3_1yrexpz",
 "t": 1797989323,
@@ -6092,9 +6080,45 @@
 "id": "t3_1yvw73t",
 "t": 1798525857,
 "topics": []
+},
+{
+"id": "t3_1yw7rlk",
+"t": 1798527676,
+"topics": []
+},
+{
+"id": "t3_1yw8boe",
+"t": 1798527676,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yw7rlk",
+"title": "Spots in NJ to watch New Year's fireworks??",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw7rlk/spots_in_nj_to_watch_new_years_fireworks/",
+"t": 1798527676,
+"author": "",
+"lists": [],
+"snippet": "Just moved to the Northeast side of Jersey not too long ago and was thinking about heading into Manhattan for New Year's fireworks\u2026",
+"why": ""
+},
+{
+"id": "t3_1yw8boe",
+"title": "This is a high school?!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw8boe/this_is_a_high_school/",
+"t": 1798527676,
+"author": "",
+"lists": [],
+"snippet": "Did you attend any of the schools in this facility that is totally not a prison? Please tell me something positive about it because my head ...",
+"why": ""
+},
 {
 "id": "t3_1yvw73t",
 "title": "One bedroom rentals Mercer or Southern Middlesex county",
@@ -6500,7 +6524,7 @@
 "t": 1798513147,
 "author": "",
 "lists": [],
-"snippet": "Me and my partner are thinking about buying a 1br apt next year in Hoboken. Is 500k budget unrealistic? The only thing I would want the apartment ...",
+"snippet": "... ahead not buying. PRS1227. \u2022. in 40m. The realtor may or may not have off market units to show. I found my place and it was in Zillow, not my realtor.",
 "why": ""
 },
 {
@@ -13270,32 +13294,8 @@
 "lists": [],
 "snippet": "In the Communipaw neighborhood and all I hear is blasting music, bass, loud cars, police sirens. It's 3:30 am after Christmas what the hell is ...",
 "why": ""
-},
-{
-"id": "t3_1ytv5ys",
-"title": "Anyone successfully got their neighbors to stop making noise at night?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytv5ys/anyone_successfully_got_their_neighbors_to_stop/",
-"t": 1798276940,
-"author": "",
-"lists": [],
-"snippet": "I have neighbors who do their laundry at 3 am. Unfortunately my room is sharing a wall with their laundry room. So I hear their machine when it's ...",
-"why": ""
-},
-{
-"id": "t3_1yts4wm",
-"title": "Looking for feedback about Metropolis towers at Marin blvd",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yts4wm/looking_for_feedback_about_metropolis_towers_at/",
-"t": 1798276940,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm planning to rent a 2B2B apartment at Metropolis Tower for a one-year lease and was hoping to get some honest feedback from ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 190
+"checked_today": 192
 }
