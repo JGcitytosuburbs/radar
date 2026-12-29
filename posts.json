@@ -1,5 +1,5 @@
 {
-"checked": 1798581134,
+"checked": 1798582045,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1816,11 +1816,11 @@
 },
 {
 "key": "schools",
-"count": 27
+"count": 28
 },
 {
 "key": "family",
-"count": 13
+"count": 14
 },
 {
 "key": "towns",
@@ -1840,51 +1840,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrr6jt",
-"t": 1798045316,
-"topics": []
-},
-{
-"id": "t3_1yrxc7s",
-"t": 1798046217,
-"topics": []
-},
-{
-"id": "t3_1yrwij5",
-"t": 1798046223,
-"topics": []
-},
-{
-"id": "t3_1yrxboz",
-"t": 1798046223,
-"topics": []
-},
-{
-"id": "t3_1yrxhwf",
-"t": 1798046223,
-"topics": []
-},
-{
-"id": "t3_1yrx7ja",
-"t": 1798049113,
-"topics": []
-},
-{
-"id": "t3_1yrxunp",
-"t": 1798049113,
-"topics": []
-},
-{
-"id": "https://m.youtube.com/watch?v=51IJPcBjews",
-"t": 1797989899,
-"topics": []
-},
-{
-"id": "t3_1yreqj9",
-"t": 1798054979,
-"topics": []
-},
 {
 "id": "t3_1yrz9oo",
 "t": 1798054979,
@@ -6060,9 +6015,166 @@
 "id": "t3_1ywnpv8",
 "t": 1798580190,
 "topics": []
+},
+{
+"id": "t3_1ywrx1s",
+"t": 1798581995,
+"topics": []
+},
+{
+"id": "t3_1ywnp7x",
+"t": 1798581995,
+"topics": []
+},
+{
+"id": "t3_1ywrarc",
+"t": 1798581995,
+"topics": []
+},
+{
+"id": "t3_1ywr9mu",
+"t": 1798581995,
+"topics": []
+},
+{
+"id": "t3_1ywqyx3",
+"t": 1798581995,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1ywi602",
+"t": 1798581999,
+"topics": []
+},
+{
+"id": "t3_1ywrbio",
+"t": 1798582005,
+"topics": []
+},
+{
+"id": "https://www.flowrestling.org/video/16714771",
+"t": 1798573906,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam71837b4b8c",
+"t": 1798572706,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ywrbio",
+"title": "A Graduate Student Moving - Renting vs. Leasing",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywrbio/a_graduate_student_moving_renting_vs_leasing/",
+"t": 1798582005,
+"author": "",
+"lists": [],
+"snippet": "Hello all, I'm a grad student and will be attending a university in NYC in fall 2027. I'm trying to decide if it would be more appropriate to join ...",
+"why": ""
+},
+{
+"id": "t3_1ywr1u4",
+"title": "Buying a condo and the engineering report flagged the basement. How worried should I be?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywr1u4/buying_a_condo_and_the_engineering_report_flagged/",
+"t": 1798582003,
+"author": "",
+"lists": [],
+"snippet": "I'm considering a second-floor unit in a three-story, six-unit condo building from around 1900 in the Northeast. A visual structural inspection ...",
+"why": ""
+},
+{
+"id": "t3_1ywrq2k",
+"title": "Estimation sheet review",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywrq2k/estimation_sheet_review/",
+"t": 1798582003,
+"author": "",
+"lists": [],
+"snippet": "Hello everyone, My partner and I are reviewing our loan estimation sheet and I would love someone else to review. I see that the origination fees ...",
+"why": ""
+},
+{
+"id": "t3_1ywi602",
+"title": "$2 tenders $8 margs + trivia",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywi602/2_tenders_8_margs_trivia/",
+"t": 1798581999,
+"author": "",
+"lists": [],
+"snippet": "New here but wanted to promo my new trivia night at Wingbar on Bergen Ave if anyone's free tonight! We've got $2 tenders and $8 margs all night ...",
+"why": ""
+},
+{
+"id": "t3_1ywrx1s",
+"title": "Planning a Spring Break Trip with friends, Best Place to go?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywrx1s/planning_a_spring_break_trip_with_friends_best/",
+"t": 1798581995,
+"author": "",
+"lists": [],
+"snippet": "Me and my friends have been wanting to visit New Jersey for awhile. We've previously went on trips to Miami, Vegas, and Dallas. We're looking for\u2026",
+"why": ""
+},
+{
+"id": "t3_1ywnp7x",
+"title": "Crystal Lake stars at the real Friday the 13th diner in Blairstown",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywnp7x/crystal_lake_stars_at_the_real_friday_the_13th/",
+"t": 1798581995,
+"author": "",
+"lists": [],
+"snippet": "Joy Suprano and Cameron Scoggins from Crystal Lake visit the Blairstown Diner, the real diner from the original Friday the 13th, ...",
+"why": ""
+},
+{
+"id": "t3_1ywrarc",
+"title": "Wife jumps on attacker to save husband in N.J. train station stabbing",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywrarc/wife_jumps_on_attacker_to_save_husband_in_nj/",
+"t": 1798581995,
+"author": "",
+"lists": [],
+"snippet": "51 votes, 17 comments. A trip through Princeton Junction train station turned violent on Dec. 27, leaving a man with life-threatening stab wounds.",
+"why": ""
+},
+{
+"id": "t3_1ywr9mu",
+"title": "Left a sweater at EWR around gate C70 today - hoping for a miracle",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywr9mu/left_a_sweater_at_ewr_around_gate_c70_today/",
+"t": 1798581995,
+"author": "",
+"lists": [],
+"snippet": "78 votes, 16 comments. Tagged as dumbass because I feel like a huge dumbass. I left a gray pullover knit ladies sweater size medium petite at ...",
+"why": ""
+},
+{
+"id": "t3_1ywqyx3",
+"title": "Cape May this week?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywqyx3/cape_may_this_week/",
+"t": 1798581995,
+"author": "",
+"lists": [],
+"snippet": "Has anyone been to Cape May this time of year? I'm debating making a spur of the moment overnight trip with my kids this week!",
+"why": ""
+},
 {
 "id": "t3_1ywnpv8",
 "title": "Dentist (Non-Judgmental)",
@@ -6472,6 +6584,42 @@
 "why": ""
 },
 {
+"id": "https://www.flowrestling.org/video/16714771",
+"title": "121 lbs R-16 - Malik Hoskins, Sunnyside-AZ vs Sean Kenny, Christian Brothers Acad.-NJ",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/video/16714771",
+"t": 1798573906,
+"author": "",
+"lists": [],
+"snippet": "120 lbs Quarterfinal - Connor Maddox, Westfield vs Sean Kenny, Christian Brothers Academy. 10:20. 120 lbs Quarterfinal - Connor Maddox, Westfield vs ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam71837b4b8c",
+"title": "Montclair vs RHS - Girls Varsity Soccer 12/29/2026 | Live & On Demand - NFHS Network",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam71837b4b8c",
+"t": 1798572706,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs RHS - Girls Varsity Soccer 12/29/2026 | Watch Live & On Demand. Rim of the World High School vs. Montclair High School. Dec 29, 2026 ...",
+"why": ""
+},
+{
+"id": "https://www.nytimes.com/athletic/football/game/denver-summit-vs-san-diego-wave/iMKUmlFjRm8dukWa/",
+"title": "Denver Summit vs San Diego Wave Box Score - April 30, 2027 - The Athletic",
+"sub": "",
+"where": "nytimes.com",
+"url": "https://www.nytimes.com/athletic/football/game/denver-summit-vs-san-diego-wave/iMKUmlFjRm8dukWa/",
+"t": 1798571627,
+"author": "",
+"lists": [],
+"snippet": "Get real-time NWSL coverage and scores as the Denver Summit take on the San Diego Wave at 10:00pm EDT on April 30, 2027.",
+"why": ""
+},
+{
 "id": "t3_1ywg7uu",
 "title": "Best way to find a strong buyer's advocate/agent?",
 "sub": "RealEstate",
@@ -6865,6 +7013,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi everyone! Does anyone have a recommendation for someone to make major alterations to a wedding dress? I want to turn my grandmas dress into a\u2026",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/tbd-future-high-school-sugarland-tx/gam4b8ece0b08?referrer_name=scorebooklive&utm_campaign=scorebooklive&utm_medium=referral&utm_source=scorebooklive",
+"title": "Westfield vs Harlingen - Girls Varsity Basketball 12/29/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/tbd-future-high-school-sugarland-tx/gam4b8ece0b08?referrer_name=scorebooklive&utm_campaign=scorebooklive&utm_medium=referral&utm_source=scorebooklive",
+"t": 1798556731,
+"author": "",
+"lists": [],
+"snippet": "Watch the Westfield vs Harlingen - Girls Varsity Basketball 12/29/2026 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -10688,11 +10848,11 @@
 "title": "Living in Jersey city vs Queens?",
 "sub": "movingtoNYC",
 "where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yv1dma/living_in_jersey_city_vs_queens/",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yv1dma/living_in_jersey_city_vs_queens/video/",
 "t": 1798413636,
 "author": "",
 "lists": [],
-"snippet": "Which do you think would be better for a single woman in her 20's with a job in midtown manhattan? Which has a better quality of life?",
+"snippet": "18 votes, 76 comments. Which do you think would be better for a single woman in her 20's with a job in midtown manhattan?",
 "why": ""
 },
 {
@@ -13106,164 +13266,8 @@
 "lists": [],
 "snippet": "18 votes, 19 comments. hi all! i'm a 23 f who just got a job offer in fine jewelry! my salary is 65k and im looking to move. i'm from nyc, ...",
 "why": ""
-},
-{
-"id": "t3_1yu89b2",
-"title": "Flooding basement",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yu89b2/flooding_basement/",
-"t": 1798319963,
-"author": "",
-"lists": [],
-"snippet": "So every heavy rain our basement floods. Building needs a sub pump. They send a plumber, plumber can't do anything since it's not a plumbing ...",
-"why": ""
-},
-{
-"id": "t3_1yu9iva",
-"title": "LF a room in/around Sunnyside (or near the 7 train) for Jan 1",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yu9iva/lf_a_room_inaround_sunnyside_or_near_the_7_train/",
-"t": 1798319963,
-"author": "",
-"lists": [],
-"snippet": "Moving for a new job starting in January and the 1st is way too close for comfort. Looking for something asap. I'm quiet, and keep to myself.",
-"why": ""
-},
-{
-"id": "t3_1yu96z4",
-"title": "Lease/rent for 1500k or less jersey city",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yu96z4/leaserent_for_1500k_or_less_jersey_city/",
-"t": 1798319956,
-"author": "",
-"lists": [],
-"snippet": "28F looking to move to jersey city in the new year! Please let me know if anyone has any options!",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/college-football/events/0731f054-e2b4-4d87-a8f9-2256bd922b92/",
-"title": "LSU vs Iowa State: Third Quarter College Football Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/college-football/events/0731f054-e2b4-4d87-a8f9-2256bd922b92/",
-"t": 1798319716,
-"author": "",
-"lists": [],
-"snippet": "Similar events. Houston @ Oregon - Moneyline (3-Way) \u00b7 December 30 Louisville vs Auburn College Football game \u00b7 James Madison vs Pittsburgh: Third ...",
-"why": ""
-},
-{
-"id": "https://www.coinbase.com/predictions/event/KXNCAAFTOTAL-26DEC26JMUPITT",
-"title": "James Madison vs Pittsburgh: Total Points | Prediction Markets - Coinbase",
-"sub": "",
-"where": "coinbase.com",
-"url": "https://www.coinbase.com/predictions/event/KXNCAAFTOTAL-26DEC26JMUPITT",
-"t": 1798319541,
-"author": "",
-"lists": [],
-"snippet": "Live odds for \u201cJames Madison vs Pittsburgh: Total Points\u201d: Over 31.5 points leads at 99%. Trade on the future with Coinbase Predictions.",
-"why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/26-point-outing-pushes-madison-boys-basketball-past-new-providence.html",
-"title": "26-point outing pushes Madison boys basketball past New Providence - nj.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/26-point-outing-pushes-madison-boys-basketball-past-new-providence.html",
-"t": 1798319223,
-"author": "",
-"lists": [],
-"snippet": "26, 2026, 4:02 p.m.. Boys Basketball: MCT Semifinal - Chatham vs. Madison, February 14, 2026 Cruz Cassett (13) of Madison makes a pass during the ...",
-"why": ""
-},
-{
-"id": "t3_1yu92cn",
-"title": "NJ Discord for Events and Socializing",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yu92cn/nj_discord_for_events_and_socializing/",
-"t": 1798319047,
-"author": "",
-"lists": [],
-"snippet": "The server is 21+ but we encourage people of all different backgrounds and interests to join. We've hosted everything from dinners and caf\u00e9 meetups to ...",
-"why": ""
-},
-{
-"id": "t3_1yu8ejg",
-"title": "My mom gave out Christmas cash in old money holder envelopes from our long defunct local bank",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yu8ejg/my_mom_gave_out_christmas_cash_in_old_money/",
-"t": 1798319047,
-"author": "",
-"lists": [],
-"snippet": "They found a stack of these in a box of my grandmother's old papers (she passed in 2019)-I remember getting cash from my grandmother as a kid in\u2026",
-"why": ""
-},
-{
-"id": "https://www.vavel.com/en-us/ncaa/college-football/2026/12/26/1285166-james-madison-vs-pittsburgh-live-dukes-and-panthers-score-updates-in-wasabi-fenway-bowl.html",
-"title": "James Madison vs Pittsburgh LIVE, Dukes and Panthers Score Updates in Wasabi Fenway ...",
-"sub": "",
-"where": "vavel.com",
-"url": "https://www.vavel.com/en-us/ncaa/college-football/2026/12/26/1285166-james-madison-vs-pittsburgh-live-dukes-and-panthers-score-updates-in-wasabi-fenway-bowl.html",
-"t": 1798318174,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh LIVE, Dukes and Panthers Score Updates in Wasabi Fenway Bowl (. James Madison vs Pittsburgh LIVE, Dukes and Panthers ...",
-"why": ""
-},
-{
-"id": "t3_1yu7wn1",
-"title": "Moving out of a toxic household in NYC on a $93k salary, how much should I save?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yu7wn1/moving_out_of_a_toxic_household_in_nyc_on_a_93k/",
-"t": 1798318152,
-"author": "",
-"lists": [],
-"snippet": "Hi! I am born and raised in nyc and am looking to move out of a toxic household. Right now I live with my family in the Bronx, ...",
-"why": ""
-},
-{
-"id": "https://www.sportsbettingdime.com/news/college-football/james-madison-vs-pitt-player-props-fenway-bowl/",
-"title": "James Madison vs Pitt Player Props & Best Prop Bets for the Fenway Bowl - Sports Betting Dime",
-"sub": "",
-"where": "sportsbettingdime.com",
-"url": "https://www.sportsbettingdime.com/news/college-football/james-madison-vs-pitt-player-props-fenway-bowl/",
-"t": 1798317443,
-"author": "",
-"lists": [],
-"snippet": "See James Madison vs Pitt player props and Fenway Bowl touchdown picks, including the target prices for Seth Cromwell, JC Evans and Malik Knight.",
-"why": ""
-},
-{
-"id": "https://www.realapp.com/zxOT2IEF403",
-"title": "James Madison vs Pitt Live Score & Player Stats - Dec 26, 2026 | Real Sports App",
-"sub": "",
-"where": "realapp.com",
-"url": "https://www.realapp.com/zxOT2IEF403",
-"t": 1798316582,
-"author": "",
-"lists": [],
-"snippet": "Live: James Madison Dukes @ Pitt Panthers. 67.4k views. Follow the College Football live score, box score, player stats and play-by-play on Real.",
-"why": ""
-},
-{
-"id": "https://www.dimers.com/cfb/news/james-madison-vs-pittsburgh-prediction-12-26-2026-ac",
-"title": "James Madison vs. Pittsburgh prediction favors Dukes in Fenway Bowl 2026 - Dimers",
-"sub": "",
-"where": "dimers.com",
-"url": "https://www.dimers.com/cfb/news/james-madison-vs-pittsburgh-prediction-12-26-2026-ac",
-"t": 1798316471,
-"author": "",
-"lists": [],
-"snippet": "Our Fenway Bowl prediction gives the Dukes a 77.4% win probability, but the best value is on the Panthers to cover at +11.5. James Madison vs.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 147
+"checked_today": 153
 }
