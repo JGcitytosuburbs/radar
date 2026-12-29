@@ -1,5 +1,5 @@
 {
-"checked": 1798521353,
+"checked": 1798522258,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1744,49 +1744,6 @@
 ],
 "snippet": "Hi everyone! I'm a 22F transferring to a university in New York I'm trying to figure out the most affordable housing options for students on a ...",
 "why": ""
-},
-{
-"id": "t3_1ykxjw3",
-"title": "Moving for work in Lyons",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ykxjw3/moving_for_work_in_lyons/",
-"t": 1797312588,
-"author": "",
-"lists": [
-"nj"
-],
-"snippet": "Of the Plainfields, I prefer South Plainfield and there's a few apartment complexes in town near 287. Somerville has a great downtown area, as does ...",
-"why": ""
-},
-{
-"id": "t3_1yl41g9",
-"title": "Where to live single mid 30's, grandma hobbies + access to NYC",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yl41g9/where_to_live_single_mid_30s_grandma_hobbies/",
-"t": 1797312588,
-"author": "",
-"lists": [
-"best",
-"nj"
-],
-"snippet": "I recently received an offer for a job in Hudson Yards (2x/week) and will need to travel via Amtrak to Central PA 1-2 times/ month.",
-"why": "Choosing where to live"
-},
-{
-"id": "t3_1yl60w3",
-"title": "BE CAREFUL WITH THIS PERSON",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yl60w3/be_careful_with_this_person/",
-"t": 1797312558,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "14 votes, 20 comments. She's looking for a place to live. She went into my room and tried to steal shit until she saw a camera Camera footage.",
-"why": ""
 }
 ],
 "moves": [
@@ -1873,7 +1830,7 @@
 },
 {
 "key": "schools",
-"count": 24
+"count": 23
 },
 {
 "key": "family",
@@ -1897,38 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrdu7p",
-"t": 1797984812,
-"topics": []
-},
-{
-"id": "t3_1yrdmsd",
-"t": 1797984812,
-"topics": []
-},
-{
-"id": "t3_1yrdc6e",
-"t": 1797984812,
-"topics": []
-},
-{
-"id": "t3_1yrensl",
-"t": 1797984812,
-"topics": []
-},
-{
-"id": "t3_1yrdox2",
-"t": 1797984812,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam138d6dfa76",
-"t": 1797982117,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1yrb7k7",
 "t": 1797985735,
@@ -6123,9 +6048,147 @@
 "id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam0022850826",
 "t": 1798503669,
 "topics": []
+},
+{
+"id": "t3_1yw5xo0",
+"t": 1798522204,
+"topics": []
+},
+{
+"id": "t3_1yw7bqs",
+"t": 1798522204,
+"topics": []
+},
+{
+"id": "t3_1yw4q30",
+"t": 1798522204,
+"topics": []
+},
+{
+"id": "t3_1yw4enb",
+"t": 1798522204,
+"topics": []
+},
+{
+"id": "t3_1yw54so",
+"t": 1798522204,
+"topics": []
+},
+{
+"id": "t3_1yw5p0r",
+"t": 1798522206,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yw5ymx",
+"title": "Florida buyer: Our agent changed an executed seller compensation agreement from 3% to 2 ...",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yw5ymx/florida_buyer_our_agent_changed_an_executed/",
+"t": 1798522217,
+"author": "",
+"lists": [],
+"snippet": "We're purchasing a home in Florida, and I'm looking for some insight from real estate professionals, brokers, or anyone familiar with Florida ...",
+"why": ""
+},
+{
+"id": "t3_1yw1qb3",
+"title": "Co-own two paid-off houses with my siblings in WA, but my brother won't cooperate. What ...",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yw1qb3/coown_two_paidoff_houses_with_my_siblings_in_wa/",
+"t": 1798522217,
+"author": "",
+"lists": [],
+"snippet": "I'm a US citizen living overseas. I own a third of one house and half of another in Washington state. Both are mortgage-free. My brother lives in ...",
+"why": ""
+},
+{
+"id": "t3_1yw10xu",
+"title": "Closing date pushed back because estate heir is in prison",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yw10xu/closing_date_pushed_back_because_estate_heir_is/",
+"t": 1798522217,
+"author": "",
+"lists": [],
+"snippet": "30 votes, 39 comments. Up until today, the process was going smoothly. We did our part and sent all paperwork and money as quickly as possible.",
+"why": ""
+},
+{
+"id": "t3_1yw5p0r",
+"title": "Robongi",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yw5p0r/robongi/",
+"t": 1798522206,
+"author": "",
+"lists": [],
+"snippet": "This place used to be a vibe. They removed all the goofy shit off the walls. The good just doesn't slap anymore. The garlic broccoli used to be\u2026",
+"why": ""
+},
+{
+"id": "t3_1yw5xo0",
+"title": "Looking for gaming buddies/friends",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw5xo0/looking_for_gaming_buddiesfriends/",
+"t": 1798522204,
+"author": "",
+"lists": [],
+"snippet": "32 M. looking for some people to connect with and game (or chill on discord, or whatever app) at night after work. Need to make new friends!",
+"why": ""
+},
+{
+"id": "t3_1yw7bqs",
+"title": "November 30th pics from Ventnor City",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw7bqs/november_30th_pics_from_ventnor_city/",
+"t": 1798522204,
+"author": "",
+"lists": [],
+"snippet": "A true hidden gem. Drove 2 hours from North Jersey. Great views of Atlantic City to the North and to Ocean City to the South.",
+"why": ""
+},
+{
+"id": "t3_1yw4q30",
+"title": "looking for job!!! Elizabeth/hillside NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw4q30/looking_for_job_elizabethhillside_nj/",
+"t": 1798522204,
+"author": "",
+"lists": [],
+"snippet": "Looking for work in Elizabeth / Hillside, NJ Hey everyone! I'm currently looking for a job in the Elizabeth, Hillside, Union, or surrounding ...",
+"why": ""
+},
+{
+"id": "t3_1yw4enb",
+"title": "The Turnpike shootout: the Assata Shakur case",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw4enb/the_turnpike_shootout_the_assata_shakur_case/",
+"t": 1798522204,
+"author": "",
+"lists": [],
+"snippet": "NJ true crime from the public record \u2014 the 1973 Turnpike stop, trial, escape, and Cuba. Keep it civil.",
+"why": ""
+},
+{
+"id": "t3_1yw54so",
+"title": "Hanover Dispatcher Ends His Career",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw54so/hanover_dispatcher_ends_his_career/",
+"t": 1798522204,
+"author": "",
+"lists": [],
+"snippet": "On New Year's Day 2026, police in Hanover Township, New Jersey, responded to a single-vehicle crash that completely blocked both eastbound lanes of ...",
+"why": ""
+},
 {
 "id": "t3_1yw1pe8",
 "title": "1950s Clam Broth House menu",
@@ -13217,116 +13280,8 @@
 "lists": [],
 "snippet": "\"A beautiful sight, We're happy tonight...\"",
 "why": ""
-},
-{
-"id": "t3_1ytqtqp",
-"title": "shows or events over break",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytqtqp/shows_or_events_over_break/",
-"t": 1798276936,
-"author": "",
-"lists": [],
-"snippet": "any cool shows or event happening over the holiday break? specifically for ages 17-25 lolll?",
-"why": ""
-},
-{
-"id": "t3_1ytrapa",
-"title": "Merry Christmas from the shore. (North Wildwood)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytrapa/merry_christmas_from_the_shore_north_wildwood/",
-"t": 1798276936,
-"author": "",
-"lists": [],
-"snippet": "My planet Arrakis is so beautiful when the sun is low. Rolling over the sands, you can see spice in the air.",
-"why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/mo/fenton/organization/7050/rockwood-summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjJmNjU3YjA2MGE2ZjA0YzAzMjM5MjE%3D&ot=TEAM&oi=94875",
-"title": "Highlight - Watch - Rockwood Summit vs Edwardsville \u2022 Game Recap \u2022 Dec 23, 2026 - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/mo/fenton/organization/7050/rockwood-summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjJmNjU3YjA2MGE2ZjA0YzAzMjM5MjE%3D&ot=TEAM&oi=94875",
-"t": 1798276406,
-"author": "",
-"lists": [],
-"snippet": "Watch - Rockwood Summit vs Edwardsville \u2022 Game Recap \u2022 Dec 23, 2026 on - Wed, Dec 23, 2026 @ 3:30 PM. Located in Fenton, MO.",
-"why": ""
-},
-{
-"id": "https://www.directv.com/insider/james-madison-dukes-vs-pittsburgh-panthers/",
-"title": "James Madison vs. Pittsburgh Watch Guide | DIRECTV Insider",
-"sub": "",
-"where": "directv.com",
-"url": "https://www.directv.com/insider/james-madison-dukes-vs-pittsburgh-panthers/",
-"t": 1798273958,
-"author": "",
-"lists": [],
-"snippet": "James Madison Dukes vs. Pittsburgh Panthers \u2013 Where to Watch, Streaming, Channels & Preview \u00b7 How to Watch James Madison vs. Pittsburgh on December 26, ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/riverside-high-school-leesburg-va/softball/video/live-and-upcoming?gender=girls&level=junior+varsity",
-"title": "Softball Live and Upcoming Games - Riverside High School - Leesburg, VA - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/riverside-high-school-leesburg-va/softball/video/live-and-upcoming?gender=girls&level=junior+varsity",
-"t": 1798269865,
-"author": "",
-"lists": [],
-"snippet": "Riverside High School Girls Junior Varsity Softball Live and Upcoming Games \u00b7 Madison vs. Riverside \u00b7 Tuscarora vs. Riverside \u00b7 Westfield vs. Riverside.",
-"why": ""
-},
-{
-"id": "t3_1ytpx2l",
-"title": "We did it! Albuquerque $335K 7.25%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytpx2l/we_did_it_albuquerque_335k_725/",
-"t": 1798265369,
-"author": "",
-"lists": [],
-"snippet": "Closed at the end of November but we're moving slowly over a month since we're middle-aged and not as robust as we used to be. Cooked Christmas\u2026",
-"why": ""
-},
-{
-"id": "t3_1ytorcf",
-"title": "Closed just in time for Christmas \u2764\ufe0f MI $172K, 7%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytorcf/closed_just_in_time_for_christmas_mi_172k_7/",
-"t": 1798265369,
-"author": "",
-"lists": [],
-"snippet": "599 votes, 22 comments. Got the Christmas tree up 3 days before today, haha. So excited to buy our first home together with my fiance and before ...",
-"why": ""
-},
-{
-"id": "t3_1yto9ae",
-"title": "New Rochelle 540k 7% duplex. Our first family home Went under contract in August ...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yto9ae/new_rochelle_540k_7_duplex_our_first_family_home/",
-"t": 1798265369,
-"author": "",
-"lists": [],
-"snippet": "Congratulations, that is a great price for a two family home here in NY, if you're renting the second unit, use a real estate agent.",
-"why": ""
-},
-{
-"id": "t3_1ytm5xf",
-"title": "I did it. Gatineau 400k at 3.65%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytm5xf/i_did_it_gatineau_400k_at_365/",
-"t": 1798265369,
-"author": "",
-"lists": [],
-"snippet": "239 votes, 26 comments. Just turned 39 and felt like I would never be able to buy a House but I did it.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 180
+"checked_today": 186
 }
