@@ -1,5 +1,5 @@
 {
-"checked": 1798544866,
+"checked": 1798545772,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1702,34 +1702,6 @@
 ],
 "snippet": "Hi, looking for advice on where and when to start looking for apartments. I will be moving to NY in mid June, as my new job starts July 1st.",
 "why": ""
-},
-{
-"id": "t3_1yl7pxv",
-"title": "Looking for 1BR in BK, Jan Move-In",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yl7pxv/looking_for_1br_in_bk_jan_movein/",
-"t": 1797335341,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi! I'm 33 years old and I'm looking to move into a 1BR apt ideally in Fort Greene, Clinton Hill, or Greenpoint, with a max budget of $3200. My\u2026",
-"why": ""
-},
-{
-"id": "t3_1yl4qns",
-"title": "Queens Native Looking for Long Term Apartment in Forrest Hills/ Briarwood/ Rego Park Areas",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yl4qns/queens_native_looking_for_long_term_apartment_in/",
-"t": 1797335341,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hey everyone! I'm helping my sister find an apartment in Forest Hills or Rego Park. We're both born and raised in Queens, and she's hoping to ...",
-"why": ""
 }
 ],
 "moves": [
@@ -1840,11 +1812,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrfsx3",
-"t": 1797990232,
-"topics": []
-},
 {
 "id": "t3_1yrfe78",
 "t": 1797990232,
@@ -6064,9 +6031,26 @@
 "id": "t3_1yw15cf",
 "t": 1798542113,
 "topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-dec-29.html",
+"t": 1798545095,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-dec-29.html",
+"title": "Ice Hockey: Results and recaps for Dec. 29 - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-dec-29.html",
+"t": 1798545095,
+"author": "",
+"lists": [],
+"snippet": "6 Westfield vs. Middletown South at Navesink Country Club, 2. Details. Ramapo at No. 14 Passaic Tech, 7:30. Details. No. 3 St. Augustine at No. 1 Don ...",
+"why": ""
+},
 {
 "id": "t3_1yw15cf",
 "title": "Neighborhood Advice/Preference",
@@ -13254,20 +13238,8 @@
 "lists": [],
 "snippet": "Round 2 - Rion Tribble, Green Canyon vs Eli Gunderson, Herriman \u00b7 138 lbs Champ. Round 1 - Xander Crawford, Westfield vs Eli Gunderson, Herriman.",
 "why": ""
-},
-{
-"id": "https://x.com/theblockspot/status/2136826384798617638",
-"title": "Sam Block on X: \"Today's Football Slate: \u2022 Virginia vs Northwestern at 12 \u2022 James Madison vs Pitt at 2",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/theblockspot/status/2136826384798617638",
-"t": 1798294106,
-"author": "",
-"lists": [],
-"snippet": "Today's Football Slate: \u2022 Virginia vs Northwestern at 12 \u2022 James Madison vs Pitt at 2 \u2022 Illinois vs North Carolina at 3:30 \u2022 Bengals vs Colts at ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 154
+"checked_today": 155
 }
