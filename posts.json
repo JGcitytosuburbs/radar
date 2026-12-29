@@ -1,8 +1,36 @@
 {
-"checked": 1798560205,
+"checked": 1798561107,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ywiopb",
+"title": "ISO 2bed Apt $4000, 1/15-2/1 Move-In",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywiopb/iso_2bed_apt_4000_11521_movein/",
+"t": 1798561069,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi! My friend and I are looking for a 2bed apartment for under $4000 total, but would be open to a 3rd roommate in a 3bed, as well.",
+"why": ""
+},
+{
+"id": "t3_1ywidk6",
+"title": "Looking for studio/1BR in Brooklyn",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywidk6/looking_for_studio1br_in_brooklyn/",
+"t": 1798561069,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi I am a 30 something female looking for a studio or 1 bedroom apartment for around $2400. Mostly interested in fort Greene, Clinton hill, ...",
+"why": ""
+},
 {
 "id": "t3_1ywc8ft",
 "title": "What are the snobbiest towns in NJ?",
@@ -1793,12 +1821,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
-"count": 31
-},
-{
 "key": "commute",
 "count": 30
+},
+{
+"key": "afford",
+"count": 29
 },
 {
 "key": "schools",
@@ -1826,70 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrizb6",
-"t": 1797999268,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yrfrjk",
-"t": 1797999268,
-"topics": []
-},
-{
-"id": "t3_1yrjleu",
-"t": 1798007380,
-"topics": []
-},
-{
-"id": "t3_1yrdp85",
-"t": 1798007380,
-"topics": []
-},
-{
-"id": "t3_1yrkhuj",
-"t": 1798008276,
-"topics": []
-},
-{
-"id": "t3_1yrjp4x",
-"t": 1798008276,
-"topics": []
-},
-{
-"id": "t3_1yrlpfi",
-"t": 1798012795,
-"topics": []
-},
-{
-"id": "t3_1yrkn38",
-"t": 1798016399,
-"topics": [
-"afford"
-]
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/chatham-girls-basketball-upends-no-17-arts-in-defensive-battle.html",
-"t": 1798010629,
-"topics": []
-},
-{
-"id": "t3_1yrp7uz",
-"t": 1798021823,
-"topics": []
-},
-{
-"id": "t3_1yrrhg3",
-"t": 1798028131,
-"topics": []
-},
-{
-"id": "t3_1yrt3gd",
-"t": 1798036252,
-"topics": []
-},
 {
 "id": "t3_1yrtle2",
 "t": 1798038582,
@@ -6050,9 +6014,189 @@
 "id": "t3_1ywgp2l",
 "t": 1798560161,
 "topics": []
+},
+{
+"id": "t3_1ywfcoq",
+"t": 1798561062,
+"topics": []
+},
+{
+"id": "t3_1ywcx62",
+"t": 1798561062,
+"topics": []
+},
+{
+"id": "t3_1ywcmcu",
+"t": 1798561062,
+"topics": []
+},
+{
+"id": "t3_1ywgcyy",
+"t": 1798561069,
+"topics": []
+},
+{
+"id": "t3_1yw839l",
+"t": 1798561069,
+"topics": []
+},
+{
+"id": "t3_1yw7lj0",
+"t": 1798561069,
+"topics": []
+},
+{
+"id": "t3_1ywiopb",
+"t": 1798561069,
+"topics": []
+},
+{
+"id": "t3_1ywa0eb",
+"t": 1798561069,
+"topics": []
+},
+{
+"id": "t3_1ywidk6",
+"t": 1798561069,
+"topics": []
+},
+{
+"id": "t3_1yw8k4u",
+"t": 1798561069,
+"topics": []
+},
+{
+"id": "t3_1ywcnoh",
+"t": 1798561069,
+"topics": []
+},
+{
+"id": "t3_1yw97js",
+"t": 1798561069,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywgcyy",
+"title": "ISO room in Crown Heights, Prospect Heights or Bedstuy from Feb 1st (<$1350)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywgcyy/iso_room_in_crown_heights_prospect_heights_or/",
+"t": 1798561069,
+"author": "",
+"lists": [],
+"snippet": "My name is Kamara! I'm a 24M Brooklyn native looking for a room in Crown Heights, Prospect Heights or Bedstuy for Feb 1st or sooner/later. I am\u2026",
+"why": ""
+},
+{
+"id": "t3_1yw839l",
+"title": "Brooklyn Neighborhoods?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yw839l/brooklyn_neighborhoods/",
+"t": 1798561069,
+"author": "",
+"lists": [],
+"snippet": "Carroll Gardens is a good option as well. If your starting position is Park slope or williamsburg i probably wouldnt recommend fort greene or clinton ...",
+"why": ""
+},
+{
+"id": "t3_1yw7lj0",
+"title": "r/NYCapartments on Reddit: Room for Rent in Flushing, Queens, New York, USA",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yw7lj0/room_for_rent_in_flushing_queens_new_york_usa/",
+"t": 1798561069,
+"author": "",
+"lists": [],
+"snippet": "Room for Rent in Flushing \u2013 $1100/Month (All Utilities Included) Private Bedroom in a 2-Bedroom Apartment | Available Now A private bedroom is\u2026",
+"why": ""
+},
+{
+"id": "t3_1ywa0eb",
+"title": "Thin walls",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywa0eb/thin_walls/",
+"t": 1798561069,
+"author": "",
+"lists": [],
+"snippet": "Hey guys I hope you're having a good day / night How do you guys deal with thin walls people from upstairs in my apartment , well up above me are\u2026",
+"why": ""
+},
+{
+"id": "t3_1yw8k4u",
+"title": "Seeking Under $2.1k, 1br or studio",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yw8k4u/seeking_under_21k_1br_or_studio/",
+"t": 1798561069,
+"author": "",
+"lists": [],
+"snippet": "At $2.1k with laundry in-building, I'd focus on upper Manhattan (Inwood/Washington Heights), Jackson Heights/Elmhurst, and parts of the Bronx near ...",
+"why": ""
+},
+{
+"id": "t3_1ywcnoh",
+"title": "26 male looking for guys to live with in Manhattan around April/May 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywcnoh/26_male_looking_for_guys_to_live_with_in/",
+"t": 1798561069,
+"author": "",
+"lists": [],
+"snippet": "Planning a move to Manhattan for work. Currently based on the west coast. I work in finance and am into college sports, lifting heavy things, ...",
+"why": ""
+},
+{
+"id": "t3_1yw97js",
+"title": "r/NYCapartments on Reddit: [Sublet] Furnished Studio in Crown Heights, Brooklyn",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yw97js/sublet_furnished_studio_in_crown_heights_brooklyn/",
+"t": 1798561069,
+"author": "",
+"lists": [],
+"snippet": "Available January 15, 2027 (flexible move-in) through July 31, 2027. Hi everyone! \u00b7 Rent Gross monthly rent \u2014 $3,225 \u00b7 Apartment Entire furnished ...",
+"why": ""
+},
+{
+"id": "t3_1ywfcoq",
+"title": "Woodworking shops willing to teach?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywfcoq/woodworking_shops_willing_to_teach/",
+"t": 1798561062,
+"author": "",
+"lists": [],
+"snippet": "Hey all, looking to get into woodworking but don't know of any classes or shops willing to teach. There's DIY Joint, but I don't have the $700 to\u2026",
+"why": ""
+},
+{
+"id": "t3_1ywcx62",
+"title": "Old map of what's now the area by the Holland Tunnel",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywcx62/old_map_of_whats_now_the_area_by_the_holland/",
+"t": 1798561062,
+"author": "",
+"lists": [],
+"snippet": "Very cool map! But this is downtown, Railroad Ave to Second St - not by the tunnel. Can you add photos of more of these pages?",
+"why": ""
+},
+{
+"id": "t3_1ywcmcu",
+"title": "Burglary at 7 Heaven Mart",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywcmcu/burglary_at_7_heaven_mart/",
+"t": 1798561062,
+"author": "",
+"lists": [],
+"snippet": "36 votes, 10 comments. At approximately 4:08am, two masked individuals forcibly made entry into a convenience store on University Place Boulevard ...",
+"why": ""
+},
 {
 "id": "t3_1ywgp2l",
 "title": "Is 83k enough to move to NYC?",
@@ -12262,11 +12406,11 @@
 "title": "RIP Squirrels of Lincoln Park",
 "sub": "jerseycity",
 "where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yuawgb/rip_squirrels_of_lincoln_park/",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuawgb/rip_squirrels_of_lincoln_park/video/",
 "t": 1798323020,
 "author": "",
 "lists": [],
-"snippet": "Does anyone, who walks Lincoln Park with dogs or kids, notice a large amount of dead squirrels lying everywhere lately? This is mostly by the\u2026",
+"snippet": "50 votes, 38 comments. Does anyone, who walks Lincoln Park with dogs or kids, notice a large amount of dead squirrels lying everywhere lately?",
 "why": ""
 },
 {
@@ -13132,128 +13276,8 @@
 "lists": [],
 "snippet": "Search to see if there's a wildlife rescue center nearby? And call them for advice. I don't think nj has many game wardens, but this is something they ...",
 "why": ""
-},
-{
-"id": "t3_1yu2ze2",
-"title": "I priced the same 15 groceries at 14 North Jersey chains. ShopRite came in 6th, behind Lidl ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yu2ze2/i_priced_the_same_15_groceries_at_14_north_jersey/",
-"t": 1798309221,
-"author": "",
-"lists": [],
-"snippet": "90 votes, 22 comments. I've been building a grocery price tracker and ran it on North Jersey this week. How it works: Prices come from each ...",
-"why": ""
-},
-{
-"id": "t3_1yu2y9a",
-"title": "What to do today",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yu2y9a/what_to_do_today/",
-"t": 1798309221,
-"author": "",
-"lists": [],
-"snippet": "Theyre more pricey, but zoellers are solid af. Mines pretty old, but full brass housing and all. A few years ago, It ran 24hrs a day for 2 days ...",
-"why": ""
-},
-{
-"id": "t3_1yu1z6m",
-"title": "43 Birthday bar/food scene suggestions?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yu1z6m/43_birthday_barfood_scene_suggestions/",
-"t": 1798309221,
-"author": "",
-"lists": [],
-"snippet": "Merry Christmas, all! I'd like to take my good friend out for her upcoming birthday today but maybe want to try something new with a guaranteed ...",
-"why": ""
-},
-{
-"id": "https://athlonsports.com/college-football/how-to-watch-james-madison-vs-pittsburgh-for-free-fenway-bowl-live-stream-tv-channel",
-"title": "How to Watch James Madison vs Pittsburgh for Free: Fenway Bowl Live Stream, TV Channel",
-"sub": "",
-"where": "athlonsports.com",
-"url": "https://athlonsports.com/college-football/how-to-watch-james-madison-vs-pittsburgh-for-free-fenway-bowl-live-stream-tv-channel",
-"t": 1798308817,
-"author": "",
-"lists": [],
-"snippet": "Find out to watch James Madison vs Pittsburgh for free, including TV channel and live stream options for Fenway Bowl.",
-"why": ""
-},
-{
-"id": "https://lufkindailynews.com/news_reuters/national/james-madison-vs-pitt-fenway-bowl-odds-prediction/article_5feec388-1530-544b-be7e-f886b890965b.html",
-"title": "James Madison vs. Pitt: Fenway Bowl Odds, Prediction | National | lufkindailynews.com",
-"sub": "",
-"where": "lufkindailynews.com",
-"url": "https://lufkindailynews.com/news_reuters/national/james-madison-vs-pitt-fenway-bowl-odds-prediction/article_5feec388-1530-544b-be7e-f886b890965b.html",
-"t": 1798307418,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pitt: Fenway Bowl Odds, Prediction ... The Fenway Bowl is a matchup between one of the top teams in the Group of 5 and an ACC opponent ...",
-"why": ""
-},
-{
-"id": "https://www.sfchronicle.com/sports/article/sportscal-22597037.php",
-"title": "Bay Area sports calendar, Dec. 26-27 - San Francisco Chronicle",
-"sub": "",
-"where": "sfchronicle.com",
-"url": "https://www.sfchronicle.com/sports/article/sportscal-22597037.php",
-"t": 1798305805,
-"author": "",
-"lists": [],
-"snippet": "SATURDAY ; COLLEGE FOOTBALL ; 9a Pinstripe Bowl: Virginia vs. Northwestern KGO (7) KXTV (10) (1050) ; 11a Fenway Bowl: James Madison vs. Pittsburgh ESPN.",
-"why": ""
-},
-{
-"id": "https://www.profootballnetwork.com/cfb/pittsburgh-james-madison-fenway-bowl-prediction-2026/",
-"title": "Pittsburgh vs. James Madison Prediction: Can the Panthers Overcome Their Offensive ...",
-"sub": "",
-"where": "profootballnetwork.com",
-"url": "https://www.profootballnetwork.com/cfb/pittsburgh-james-madison-fenway-bowl-prediction-2026/",
-"t": 1798305020,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh Fenway Bowl Preview. Date: Saturday, Dec. 26, 2026; Kickoff: 2 p.m. ET; Location: Fenway Park, Boston, Mass. TV: ESPN ...",
-"why": ""
-},
-{
-"id": "https://www.rotowire.com/cfootball/article/college-football-dfs-draftkings-picks-and-strategy-for-saturday-december-26-153738",
-"title": "College Football DFS DraftKings CFB DFS December 26 2026 | RotoWire",
-"sub": "",
-"where": "rotowire.com",
-"url": "https://www.rotowire.com/cfootball/article/college-football-dfs-draftkings-picks-and-strategy-for-saturday-december-26-153738",
-"t": 1798304819,
-"author": "",
-"lists": [],
-"snippet": "2 p.m. ET: James Madison vs. Pittsburgh in the Fenway Bowl. 3:30 p.m. ET: Illinois vs. North Carolina in the Duke's Mayo Bowl. 5:30 p.m. ET ...",
-"why": ""
-},
-{
-"id": "https://x.com/roadtocfb/status/2136821502016414047",
-"title": "Road to CFB on X: \"BIG day of college football bowls: - James Madison vs Pitt (2) - X",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/roadtocfb/status/2136821502016414047",
-"t": 1798304680,
-"author": "",
-"lists": [],
-"snippet": "BIG day of college football bowls: - Virginia vs Northwestern (12) - James Madison vs Pitt (2) - Illinois vs UNC (3:30) - Marshall vs Central ...",
-"why": ""
-},
-{
-"id": "https://www.cbssports.com/betting/news/james-madison-pittsburgh-odds-prediction-time-2026-fenway-bowl-picks/amp/",
-"title": "James Madison vs. Pittsburgh odds, prediction, time: 2026 Fenway Bowl picks from proven model",
-"sub": "",
-"where": "cbssports.com",
-"url": "https://www.cbssports.com/betting/news/james-madison-pittsburgh-odds-prediction-time-2026-fenway-bowl-picks/amp/",
-"t": 1798303035,
-"author": "",
-"lists": [],
-"snippet": "Learn more. James Madison vs. Pittsburgh odds, prediction, time: 2026 Fenway Bowl picks from proven model.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 162
+"checked_today": 160
 }
