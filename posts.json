@@ -1,8 +1,22 @@
 {
-"checked": 1798559303,
+"checked": 1798560205,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ywc8ft",
+"title": "What are the snobbiest towns in NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywc8ft/what_are_the_snobbiest_towns_in_nj/",
+"t": 1798560155,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "11 votes, 106 comments. This person originally posted about moving to a very wealthy district with a top school vs living in a good school ...",
+"why": ""
+},
 {
 "id": "t3_1yw4dc7",
 "title": "Agent showed us spot but is now requesting one month rent finder fee",
@@ -1780,15 +1794,15 @@
 "topics": [
 {
 "key": "afford",
-"count": 32
-},
-{
-"key": "commute",
 "count": 31
 },
 {
+"key": "commute",
+"count": 30
+},
+{
 "key": "schools",
-"count": 25
+"count": 27
 },
 {
 "key": "family",
@@ -1808,86 +1822,10 @@
 },
 {
 "key": "selling",
-"count": 3
+"count": 2
 }
 ],
 "seen": [
-{
-"id": "t3_1yrgyhv",
-"t": 1797991135,
-"topics": [
-"selling"
-]
-},
-{
-"id": "t3_1yrftw2",
-"t": 1797991135,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yrfcm8",
-"t": 1797991135,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yr4swk",
-"t": 1797992030,
-"topics": []
-},
-{
-"id": "t3_1yrhyw1",
-"t": 1797995648,
-"topics": []
-},
-{
-"id": "t3_1yrf008",
-"t": 1797995648,
-"topics": []
-},
-{
-"id": "t3_1yrbeyp",
-"t": 1797995648,
-"topics": []
-},
-{
-"id": "t3_1yrhv6u",
-"t": 1797995648,
-"topics": []
-},
-{
-"id": "t3_1yrh3sm",
-"t": 1797998347,
-"topics": []
-},
-{
-"id": "t3_1yri5vv",
-"t": 1797999262,
-"topics": []
-},
-{
-"id": "t3_1yrgtmd",
-"t": 1797999262,
-"topics": []
-},
-{
-"id": "t3_1yr95pv",
-"t": 1797999262,
-"topics": []
-},
-{
-"id": "t3_1yrgvbp",
-"t": 1797999262,
-"topics": []
-},
-{
-"id": "t3_1yrh604",
-"t": 1797999262,
-"topics": []
-},
 {
 "id": "t3_1yrizb6",
 "t": 1797999268,
@@ -6038,9 +5976,239 @@
 "id": "t3_1yweyxj",
 "t": 1798558354,
 "topics": []
+},
+{
+"id": "t3_1ywh3k8",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1yw98wc",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1ywaci5",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1ywc8ft",
+"t": 1798560155,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yw0e32",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1ywf6pe",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1ywginl",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1ywa4c1",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1ywej4d",
+"t": 1798560155,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1ywh20n",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1yvqmrn",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1ywcdx5",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1ywglpp",
+"t": 1798560155,
+"topics": []
+},
+{
+"id": "t3_1ywgp2l",
+"t": 1798560161,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywgp2l",
+"title": "Is 83k enough to move to NYC?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ywgp2l/is_83k_enough_to_move_to_nyc/",
+"t": 1798560161,
+"author": "",
+"lists": [],
+"snippet": "21 votes, 109 comments. I'm 22 and graduating this June with a job offer in Manhattan for $83k base + a $3k relocation bonus. I'm completely fine\u2026",
+"why": ""
+},
+{
+"id": "t3_1ywh3k8",
+"title": "Top 12 NJ arts events of the week: First Nights, New Year's Eve shows, and more",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywh3k8/top_12_nj_arts_events_of_the_week_first_nights/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "'Salute to Vienna,' 'Pass the Mic,' 'Broadway Through the Ages' etc.",
+"why": ""
+},
+{
+"id": "t3_1yw98wc",
+"title": "Restaurants within 30 minutes of Piscataway?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw98wc/restaurants_within_30_minutes_of_piscataway/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "I love all cuisines and I am open to anything from casual holes in the wall to formal dining.",
+"why": ""
+},
+{
+"id": "t3_1ywaci5",
+"title": "Book clubs",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywaci5/book_clubs/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "I recently moved to Bergen County and am looking for a book club that meets in person every month. I am already part of a silent book club, but\u2026",
+"why": ""
+},
+{
+"id": "t3_1yw0e32",
+"title": "Kl0zur3",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw0e32/kl0zur3/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "r/newjersey 24m ago. u/OkCoffee9694. Locked post. Stickied post. Archived post. Join. Hero \u00b7 Kl0zur3 \u00b7 r/SpotifyHub \u2022 25 min. ago.",
+"why": ""
+},
+{
+"id": "t3_1ywf6pe",
+"title": "He leads a beachfront New Jersey town of 3000 people. Voters sent him to Congress.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywf6pe/he_leads_a_beachfront_new_jersey_town_of_3000/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "Zack Mullock, unexpectedly elected in a conservative district, wants the new Democratic Congress to take \"bold action.\"",
+"why": ""
+},
+{
+"id": "t3_1ywginl",
+"title": "Tree Removal",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywginl/tree_removal/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "How backlogged tree removal companies are/will be in the next week or two? I have 5 Leyland Cypress' to be removed as they were toppling over\u2026",
+"why": ""
+},
+{
+"id": "t3_1ywa4c1",
+"title": "Need help getting my BF a new ID",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywa4c1/need_help_getting_my_bf_a_new_id/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "If he was born in NJ, he can use the combination of a voter registration card and a bank statement to get a birth certificate. He could also use a ...",
+"why": ""
+},
+{
+"id": "t3_1ywej4d",
+"title": "Happy birthday to actor and Ocean County legend Michael Cudlitz. 1982 graduate of Lakewood HS",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywej4d/happy_birthday_to_actor_and_ocean_county_legend/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "And Mighty Ducks three where he was playing a high school Senior despite being 32 at the time.",
+"why": ""
+},
+{
+"id": "t3_1ywh20n",
+"title": "Teterboro Airport could expand with construction of new hangers. Neighbors aren't happy.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywh20n/teterboro_airport_could_expand_with_construction/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "What is not mentioned in the article is Signature Aviation, who at the center of this environmental debacle, also operates deportation flights ...",
+"why": ""
+},
+{
+"id": "t3_1yvqmrn",
+"title": "Love NJ Patch ledes",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvqmrn/love_nj_patch_ledes/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "PS if this is removed again, please explain why as I read the community posting rules \u200d\u2640\ufe0f)",
+"why": ""
+},
+{
+"id": "t3_1ywcdx5",
+"title": "hesaa still down",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywcdx5/hesaa_still_down/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "HESAA has been down for weeks. Has anyone submitted their payment via other methods?",
+"why": ""
+},
+{
+"id": "t3_1ywglpp",
+"title": "How was the storm in your area? Any significant damage?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywglpp/how_was_the_storm_in_your_area_any_significant/",
+"t": 1798560155,
+"author": "",
+"lists": [],
+"snippet": "In the south the storm was no where near what they were predicting. No downpours etc. Just wind, showers to a moderate rain most of the day.",
+"why": ""
+},
 {
 "id": "t3_1yweyxj",
 "title": "Wedding dress major alterations - repurposing old dress",
@@ -13084,164 +13252,8 @@
 "lists": [],
 "snippet": "Learn more. James Madison vs. Pittsburgh odds, prediction, time: 2026 Fenway Bowl picks from proven model.",
 "why": ""
-},
-{
-"id": "https://www.sportsline.com/insiders/james-madison-vs-pittsburgh-odds-picks-time-2026-fenway-bowl-prediction-from-proven-model/",
-"title": "James Madison vs. Pittsburgh odds, picks, time: 2026 Fenway Bowl prediction from proven model",
-"sub": "",
-"where": "sportsline.com",
-"url": "https://www.sportsline.com/insiders/james-madison-vs-pittsburgh-odds-picks-time-2026-fenway-bowl-prediction-from-proven-model/",
-"t": 1798302312,
-"author": "",
-"lists": [],
-"snippet": "If you click and sign up, place a wager or make a trade, we may receive compensation at no cost to you. James Madison vs. Pittsburgh odds, picks, time ...",
-"why": ""
-},
-{
-"id": "https://sports.yahoo.com/college-football/articles/poll-silliest-bowl-game-130000325.html",
-"title": "Poll: What's Silliest Bowl Game? - Yahoo Sports",
-"sub": "",
-"where": "sports.yahoo.com",
-"url": "https://sports.yahoo.com/college-football/articles/poll-silliest-bowl-game-130000325.html",
-"t": 1798301501,
-"author": "",
-"lists": [],
-"snippet": "Wasabi Fenway Bowl (James Madison vs. Pittsburgh) Duke's Mayo Bowl (Illinois vs. North Carolina) 68 Ventures Bowl (Marshall vs. Central Michigan)",
-"why": ""
-},
-{
-"id": "https://nationalcraftshowdirectory.com/faq?_evDiscoveryPath=/event/45397907t-fenway-bowl-james-madison-vs-pittsburgh",
-"title": "National Events Show Directory Events - Fenway Bowl: James Madison vs Pittsburgh",
-"sub": "",
-"where": "nationalcraftshowdirectory.com",
-"url": "https://nationalcraftshowdirectory.com/faq?_evDiscoveryPath=/event/45397907t-fenway-bowl-james-madison-vs-pittsburgh",
-"t": 1798301008,
-"author": "",
-"lists": [],
-"snippet": "Fenway Bowl: James Madison vs Pittsburgh. Dec 26, 2026 at 2:00 PM. Fenway Park, Boston. Get tickets Get tickets. Fenway Bowl: James Madison vs ...",
-"why": ""
-},
-{
-"id": "https://www.masslive.com/tv/2026/12/how-to-watch-pittsburgh-vs-james-madison-football-in-fenway-bowl-for-free-today.html",
-"title": "How to watch Pittsburgh vs. James Madison football in Fenway Bowl for free today",
-"sub": "",
-"where": "masslive.com",
-"url": "https://www.masslive.com/tv/2026/12/how-to-watch-pittsburgh-vs-james-madison-football-in-fenway-bowl-for-free-today.html",
-"t": 1798300981,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh. When: Saturday, Dec. 26, 2026. Where: Fenway Park, Boston. Time: 2 p.m. ET. Channel: ESPN. More sports, gear, and ...",
-"why": ""
-},
-{
-"id": "https://www.sportsbettingdime.com/news/college-football/james-madison-pitt-prediction-spread-fenway-bowl-picks/",
-"title": "James Madison vs Pitt Prediction, Spread & Fenway Bowl Picks - Sports Betting Dime",
-"sub": "",
-"where": "sportsbettingdime.com",
-"url": "https://www.sportsbettingdime.com/news/college-football/james-madison-pitt-prediction-spread-fenway-bowl-picks/",
-"t": 1798300965,
-"author": "",
-"lists": [],
-"snippet": "Get my James Madison vs Pitt prediction, Fenway Bowl spread targets, and odds, plus how the Dukes can attack Pittsburgh's pass defense here.",
-"why": ""
-},
-{
-"id": "https://www.masslive.com/betting/2026/12/experts-release-james-madison-vs-pittsburgh-predictions-dukes-chase-a-10th-win-at-fenway-park.html",
-"title": "Experts release James Madison vs. Pittsburgh predictions: Dukes chase a 10th win at Fenway Park",
-"sub": "",
-"where": "masslive.com",
-"url": "https://www.masslive.com/betting/2026/12/experts-release-james-madison-vs-pittsburgh-predictions-dukes-chase-a-10th-win-at-fenway-park.html",
-"t": 1798300300,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh predictions for Saturday's Fenway Bowl, with DraftKings odds, the Dimers model's projected score and players to ...",
-"why": ""
-},
-{
-"id": "https://www.newsbreak.com/western-iowa-today-500235/5092027515263-saturday-december-26-college-football-bowl-schedule",
-"title": "Saturday, December 26, College Football Bowl Schedule - NewsBreak",
-"sub": "",
-"where": "newsbreak.com",
-"url": "https://www.newsbreak.com/western-iowa-today-500235/5092027515263-saturday-december-26-college-football-bowl-schedule",
-"t": 1798299427,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh: 2:30 p.m. Dukes Mayo Bowl: Illinois vs North Carolina: 4:30 p.m. 68 Ventures Bowl: Marshall vs Central Michigan. 6:30 ...",
-"why": ""
-},
-{
-"id": "https://www.espn.com/watch?appName=espnPlay&bucketId=6200&id=d2ab3aac-20ca-4d6d-b84c-02db482df5e3&playertech=brightcove&roadblock=false&rb=true",
-"title": "Live Sports, Game Replays, Video Highlights - ESPN",
-"sub": "",
-"where": "espn.com",
-"url": "https://www.espn.com/watch?appName=espnPlay&bucketId=6200&id=d2ab3aac-20ca-4d6d-b84c-02db482df5e3&playertech=brightcove&roadblock=false&rb=true",
-"t": 1798298429,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh. NCAA Football ; Marshall vs. Central Michigan. NCAA Football ; Tampa Bay Lightning vs. Florida Panthers. NHL.",
-"why": ""
-},
-{
-"id": "https://x.com/gameonpaper/status/2136843220718084182/photo/1",
-"title": "Game on Paper - X",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/gameonpaper/status/2136843220718084182/photo/1",
-"t": 1798298112,
-"author": "",
-"lists": [],
-"snippet": "Fenway Bowl: James Madison vs. Pitt Game on Paper projection: James Madison by 3.8 Full game preview: gameonpaper.com/game/401874418.",
-"why": ""
-},
-{
-"id": "https://www.midfloridanewspapers.com/highlands_news-sun/sports-on-tv-saturday-dec-26/article_e246255b-88a6-44c1-a425-c04fa9b28bf9.html",
-"title": "Sports on TV: Saturday, Dec. 26 | Highlands News-Sun | midfloridanewspapers.com",
-"sub": "",
-"where": "midfloridanewspapers.com",
-"url": "https://www.midfloridanewspapers.com/highlands_news-sun/sports-on-tv-saturday-dec-26/article_e246255b-88a6-44c1-a425-c04fa9b28bf9.html",
-"t": 1798298019,
-"author": "",
-"lists": [],
-"snippet": "ABC \u2014 Bad Boy Mowers Pinstripe Bowl: Virginia vs. Northwestern, New York. 2 p.m.. ESPN \u2014 Wasabi Fenway Bowl: James Madison vs. Pittsburgh, Boston.",
-"why": ""
-},
-{
-"id": "https://www.wsn.com/promos/thescore-bet-promo-code-ncaa-football-james-madison-vs-pitt-12-26-2026/",
-"title": "theScore Bet Promo Code: Up to $1,000 Bet Reset - James Madison vs. Pitt (December 26)",
-"sub": "",
-"where": "wsn.com",
-"url": "https://www.wsn.com/promos/thescore-bet-promo-code-ncaa-football-james-madison-vs-pitt-12-26-2026/",
-"t": 1798298006,
-"author": "",
-"lists": [],
-"snippet": "See the theScore Bet promo code offer for James Madison vs. Pitt at Fenway Park: lose your first bet and get up to $1000 back in bonus bets.",
-"why": ""
-},
-{
-"id": "t3_1yu1p0h",
-"title": "Best Pork Roll Egg & Cheese off 95",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yu1p0h/best_pork_roll_egg_cheese_off_95/",
-"t": 1798297647,
-"author": "",
-"lists": [],
-"snippet": "Tomorrow morning I will be passing through New Jersey on I-95. Where can I find the best pork roll egg & cheese conveniently close to 95 on a ...",
-"why": ""
-},
-{
-"id": "t3_1yu05ww",
-"title": "A flood watch is now in effect across all of New Jersey's 21 counties as another coastal ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yu05ww/a_flood_watch_is_now_in_effect_across_all_of_new/",
-"t": 1798297647,
-"author": "",
-"lists": [],
-"snippet": "Man, this winter is turning out to be exactly as predicted. I'm also looking at weather predictions a week out and seeing temps in the high 40's and ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 162
 }
