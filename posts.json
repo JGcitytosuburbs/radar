@@ -1,8 +1,22 @@
 {
-"checked": 1798541272,
+"checked": 1798542159,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yw4dc7",
+"title": "Agent showed us spot but is now requesting one month rent finder fee",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yw4dc7/agent_showed_us_spot_but_is_now_requesting_one/",
+"t": 1798542113,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "My wife and I are looking to move to New York and we had found a place on StreetEasy. We both got to tour the apartment and thought the agent was\u2026",
+"why": ""
+},
 {
 "id": "t3_1yvyyoa",
 "title": "safest & nicest areas for young couple to build life within 30-45 mins from city?",
@@ -1826,16 +1840,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrf6t2",
-"t": 1797989323,
-"topics": []
-},
-{
-"id": "t3_1yrexb2",
-"t": 1797990232,
-"topics": []
-},
 {
 "id": "t3_1yrfsx3",
 "t": 1797990232,
@@ -6050,9 +6054,31 @@
 "id": "t3_1ywayz4",
 "t": 1798541224,
 "topics": []
+},
+{
+"id": "t3_1yw4dc7",
+"t": 1798542113,
+"topics": []
+},
+{
+"id": "t3_1yw15cf",
+"t": 1798542113,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yw15cf",
+"title": "Neighborhood Advice/Preference",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yw15cf/neighborhood_advicepreference/",
+"t": 1798542113,
+"author": "",
+"lists": [],
+"snippet": "To the right of Jackie Robinson Park in Harlem, 156 and Riverside Drive, or Crown Heights/border of Clinton Hill/Bed Stuy. Thinking safety, ...",
+"why": ""
+},
 {
 "id": "t3_1ywagf2",
 "title": "Renal cat food available",
@@ -6135,6 +6161,18 @@
 "author": "",
 "lists": [],
 "snippet": "We closed on a new construction home on Dec 7 and our basement is flooded. Water is coming from under and we got around 2 inches of water in the\u2026",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/welcome/matches/009a67f0-ab6e-4d0a-9b5f-4c1e1759a7fb",
+"title": "Watch Winthrop vs High Point - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/welcome/matches/009a67f0-ab6e-4d0a-9b5f-4c1e1759a7fb",
+"t": 1798534991,
+"author": "",
+"lists": [],
+"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs High Point. On Demand. Aired Sun ...",
 "why": ""
 },
 {
@@ -6231,6 +6269,18 @@
 "author": "",
 "lists": [],
 "snippet": "Closer in, the Indian grocery stores on Newark Ave near Journal Square are good for mangoes, pomegranates and herbs, and turnover is high. For ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/mhsaa-mi/gamb0e0939f67",
+"title": "Adrian Madison vs LCS - Girls Junior Varsity Basketball 01/05/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/mhsaa-mi/gamb0e0939f67",
+"t": 1798524734,
+"author": "",
+"lists": [],
+"snippet": "Watch the Adrian Madison vs LCS - Girls Junior Varsity Basketball 01/05/2027 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -13216,44 +13266,8 @@
 "lists": [],
 "snippet": "Slippery Stairs - South Padre Island, TX. Other Events ; James Madison vs. Pittsburgh. NCAA Football ; Marshall vs. Central Michigan. NCAA Football.",
 "why": ""
-},
-{
-"id": "t3_1ytun9x",
-"title": "How common/bad are these cracks?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytun9x/how_commonbad_are_these_cracks/",
-"t": 1798290053,
-"author": "",
-"lists": [],
-"snippet": "I noticed this long crack running across the living room space stretching all the way to the kitchen area running under the island section.",
-"why": ""
-},
-{
-"id": "t3_1ytufwr",
-"title": "We did it! Central, Singapore. USD 793k. 1.88%.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytufwr/we_did_it_central_singapore_usd_793k_188/",
-"t": 1798290053,
-"author": "",
-"lists": [],
-"snippet": "89 votes, 12 comments. 1001 sqft, 3 bedroom, 2 bathrooms HDB resale (public housing in Singapore), 10min walk from the MRT station (subway)",
-"why": ""
-},
-{
-"id": "t3_1ytymsm",
-"title": "Question about the HOA stuff. Maybe it won't be so bad?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytymsm/question_about_the_hoa_stuff_maybe_it_wont_be_so/",
-"t": 1798290053,
-"author": "",
-"lists": [],
-"snippet": "For my past I had been renting rooms from people in more of my youth. I then eventually got in an apartment in my 30s.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 196
+"checked_today": 198
 }
