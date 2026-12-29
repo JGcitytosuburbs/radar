@@ -1,5 +1,5 @@
 {
-"checked": 1798513195,
+"checked": 1798514101,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1822,7 +1822,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 32
+"count": 31
 },
 {
 "key": "afford",
@@ -1854,28 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yratp0",
-"t": 1797978320,
-"topics": []
-},
-{
-"id": "t3_1yrbghn",
-"t": 1797978320,
-"topics": []
-},
-{
-"id": "t3_1yrbkbi",
-"t": 1797978320,
-"topics": []
-},
-{
-"id": "t3_1yr9fni",
-"t": 1797978327,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1yrcc36",
 "t": 1797981513,
@@ -6078,9 +6056,89 @@
 "id": "t3_1yw4jul",
 "t": 1798513155,
 "topics": []
+},
+{
+"id": "t3_1yw1glt",
+"t": 1798514053,
+"topics": []
+},
+{
+"id": "t3_1yw2pto",
+"t": 1798514053,
+"topics": []
+},
+{
+"id": "t3_1yw1zug",
+"t": 1798514053,
+"topics": []
+},
+{
+"id": "t3_1yw1j4d",
+"t": 1798514053,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yto2xk",
+"title": "What are the first things you should do after buying your first home?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yto2xk/what_are_the_first_things_you_should_do_after/video/",
+"t": 1798514057,
+"author": "",
+"lists": [],
+"snippet": "166 votes, 148 comments. My wife and I are closing on our first home in a few weeks, and we couldn't be more excited! The house passed inspection, ...",
+"why": ""
+},
+{
+"id": "t3_1yw1glt",
+"title": "What's that sound",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yw1glt/whats_that_sound/",
+"t": 1798514053,
+"author": "",
+"lists": [],
+"snippet": "Honking of a freight train? Goes right beside my apartment but this is the first time I've heard it these many times.",
+"why": ""
+},
+{
+"id": "t3_1yw2pto",
+"title": "Found Keys",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yw2pto/found_keys/",
+"t": 1798514053,
+"author": "",
+"lists": [],
+"snippet": "Found a set of keys on Grand, sidewalk across the road from 99 Ranch by the bike lane. Has a Base membership tag on it. DM if you think they are\u2026",
+"why": ""
+},
+{
+"id": "t3_1yw1zug",
+"title": "Looking for a 1:1 soccer coach",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yw1zug/looking_for_a_11_soccer_coach/",
+"t": 1798514053,
+"author": "",
+"lists": [],
+"snippet": "Looking for a coach or experienced player for 1:1 training sessions in the area. Please DM me with experience, rate, and availability if you're\u2026",
+"why": ""
+},
+{
+"id": "t3_1yw1j4d",
+"title": "Endless train horn?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yw1j4d/endless_train_horn/",
+"t": 1798514053,
+"author": "",
+"lists": [],
+"snippet": "Hearing a series of looooong train(?) horns that started around 7:15. (I'm near Fairmount & Baldwin. Could be PATH, lightrail, (or maybe some ...",
+"why": ""
+},
 {
 "id": "t3_1yw3hb6",
 "title": "Rent nyc",
@@ -13220,68 +13278,8 @@
 "lists": [],
 "snippet": "I have a hankering for Hot Chocolate. Where do you get your favorite?",
 "why": ""
-},
-{
-"id": "t3_1ytpqwh",
-"title": "$18.20 for McShaker Fries at McDonalds",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytpqwh/1820_for_mcshaker_fries_at_mcdonalds/",
-"t": 1798253843,
-"author": "",
-"lists": [],
-"snippet": "Lol, a McDonalds outlet in Jersey City's charging $18.20 for McShaker Fries!!! Upvote 0. Downvote 2 Go to comments",
-"why": ""
-},
-{
-"id": "https://x.com/_TJKC_/status/2136638469200089232",
-"title": "Thom J. K. Cunningham on X: \"James Madison vs. Pittsburgh #CollegeFootball Fenway ...",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/_TJKC_/status/2136638469200089232",
-"t": 1798252479,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh #CollegeFootball Fenway Bowl Game Preview lineups.com/articles/james\u2026",
-"why": ""
-},
-{
-"id": "t3_1ytmtla",
-"title": "Where y'all at",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ytmtla/where_yall_at/",
-"t": 1798251433,
-"author": "",
-"lists": [],
-"snippet": "Comments Section \u00b7 Wanted it to work \u00b7 \u201cJust wanted to let you know\u201d \u00b7 Did you guys know? \u00b7 You dirty bastards \u00b7 Yes you \u00b7 You need me \u00b7 Wonder what's going ...",
-"why": ""
-},
-{
-"id": "https://www.ctpost.com/sports/article/weekend-time-schedule-22597713.php",
-"title": "Weekend Time Schedule - CTPost",
-"sub": "",
-"where": "ctpost.com",
-"url": "https://www.ctpost.com/sports/article/weekend-time-schedule-22597713.php",
-"t": 1798251175,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh at Boston, 2 p.m.. Duke's Mayo Bowl. Advertisement. Article continues below this ad. Illinois vs. North Carolina at ...",
-"why": ""
-},
-{
-"id": "https://www.365scores.com/en-us/a.-football/match/ncaaf-(fbs)-382/james-madison-pittsburgh-6753-14472-382",
-"title": "James Madison vs Pittsburgh: Scores, Results Lineups, H2H & Odds",
-"sub": "",
-"where": "365scores.com",
-"url": "https://www.365scores.com/en-us/a.-football/match/ncaaf-(fbs)-382/james-madison-pittsburgh-6753-14472-382",
-"t": 1798250816,
-"author": "",
-"lists": [],
-"snippet": "Follow James Madison Vs Pittsburgh. Get Ready with Results, Predictions, Lineups, H2H, Stats, Odds & Winning Tips!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 167
+"checked_today": 171
 }
