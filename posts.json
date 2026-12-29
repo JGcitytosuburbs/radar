@@ -1,5 +1,5 @@
 {
-"checked": 1798540381,
+"checked": 1798541272,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1716,20 +1716,6 @@
 ],
 "snippet": "Hey everyone! I'm helping my sister find an apartment in Forest Hills or Rego Park. We're both born and raised in Queens, and she's hoping to ...",
 "why": ""
-},
-{
-"id": "t3_1ylbx6j",
-"title": "Where to rent on a 2k max budget as a 24yr old moving in March",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ylbx6j/where_to_rent_on_a_2k_max_budget_as_a_24yr_old/",
-"t": 1797331160,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi everyone, I'm moving to NYC for work around the end of March, and I'm a bit lost on where to look. I'll be taking home around $5k a month and ...",
-"why": ""
 }
 ],
 "moves": [
@@ -1840,16 +1826,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrgr9v",
-"t": 1797989323,
-"topics": []
-},
-{
-"id": "t3_1yrgizr",
-"t": 1797989323,
-"topics": []
-},
 {
 "id": "t3_1yrf6t2",
 "t": 1797989323,
@@ -6064,9 +6040,43 @@
 "id": "https://get.nfhsnetwork.com/events/atascadero-high-school-atascadero-ca/gam24b2c71efc",
 "t": 1798512649,
 "topics": []
+},
+{
+"id": "t3_1ywagf2",
+"t": 1798541224,
+"topics": []
+},
+{
+"id": "t3_1ywayz4",
+"t": 1798541224,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywagf2",
+"title": "Renal cat food available",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywagf2/renal_cat_food_available/",
+"t": 1798541224,
+"author": "",
+"lists": [],
+"snippet": "I also have some other cat food I need to get rid of, if anyone can recommend a good place to donate it. Did the animal shelter ever get their ...",
+"why": ""
+},
+{
+"id": "t3_1ywayz4",
+"title": "Fire Trucks on Monmouth and Pavonia?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywayz4/fire_trucks_on_monmouth_and_pavonia/",
+"t": 1798541224,
+"author": "",
+"lists": [],
+"snippet": "Saw about 4 or 5 fire trucks with lights flashing and a couple of them backing up onto Monmouth around 3:30 AM. Curious if anyone knows what's ...",
+"why": ""
+},
 {
 "id": "t3_1yw9hfp",
 "title": "Basement flooding",
@@ -13242,32 +13252,8 @@
 "lists": [],
 "snippet": "For my past I had been renting rooms from people in more of my youth. I then eventually got in an apartment in my 30s.",
 "why": ""
-},
-{
-"id": "https://westerniowatoday.com/2026/12/26/saturday-december-26-college-football-bowl-schedule/",
-"title": "Saturday, December 26, College Football Bowl Schedule - 96.5 KSOM",
-"sub": "",
-"where": "westerniowatoday.com",
-"url": "https://westerniowatoday.com/2026/12/26/saturday-december-26-college-football-bowl-schedule/",
-"t": 1798289533,
-"author": "",
-"lists": [],
-"snippet": "11:00 a.m. Pinstripe Bowl: Virginia vs Northwestern 1:00 p.m. Fenway Bowl: James Madison vs Pittsburgh: 2:30 p...",
-"why": ""
-},
-{
-"id": "https://keithparnell.com/football/college-football/games/james-madison-vs-pittsburgh-2026-12-26/",
-"title": "James Madison vs. Pittsburgh: Time, TV and Preview (Dec. 26, 2026) | KP Sports",
-"sub": "",
-"where": "keithparnell.com",
-"url": "https://keithparnell.com/football/college-football/games/james-madison-vs-pittsburgh-2026-12-26/",
-"t": 1798289327,
-"author": "",
-"lists": [],
-"snippet": "James Madison Dukes vs. Pittsburgh Panthers, Dec. 26, 2026 at 2:00 PM ET at Fenway Park, Boston, MA on ESPN. Records, standings, and live score.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 194
+"checked_today": 196
 }
