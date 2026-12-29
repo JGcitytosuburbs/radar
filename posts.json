@@ -1,5 +1,5 @@
 {
-"checked": 1798586559,
+"checked": 1798587448,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1868,21 +1868,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ys2707",
-"t": 1798058845,
-"topics": []
-},
-{
-"id": "t3_1ys02pt",
-"t": 1798058851,
-"topics": []
-},
-{
-"id": "t3_1yrysz4",
-"t": 1798058851,
-"topics": []
-},
 {
 "id": "t3_1ys0eia",
 "t": 1798058851,
@@ -6094,9 +6079,60 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ywnxcc",
+"t": 1798587401,
+"topics": []
+},
+{
+"id": "t3_1ywtp4q",
+"t": 1798587401,
+"topics": []
+},
+{
+"id": "t3_1ywqq6l",
+"t": 1798587401,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywnxcc",
+"title": "The Hoboken Residents Who Made Headlines in 2026",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ywnxcc/the_hoboken_residents_who_made_headlines_in_2026/",
+"t": 1798587401,
+"author": "",
+"lists": [],
+"snippet": "Top Hoboken stories include a firefighter's heart transplant comeback, benches restored after protests, and a student heading to a national ...",
+"why": ""
+},
+{
+"id": "t3_1ywtp4q",
+"title": "I have a lot of toys (ideal for 2-3 year olds) to donate. What's the best way?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ywtp4q/i_have_a_lot_of_toys_ideal_for_23_year_olds_to/",
+"t": 1798587401,
+"author": "",
+"lists": [],
+"snippet": "Have posted on fb marketplace already.",
+"why": ""
+},
+{
+"id": "t3_1ywqq6l",
+"title": "Looking to rent a monthly parking spot near 1st & Bloomfield",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ywqq6l/looking_to_rent_a_monthly_parking_spot_near_1st/",
+"t": 1798587401,
+"author": "",
+"lists": [],
+"snippet": "Looking to rent a monthly parking spot near 1st & Bloomfield, ideally starting before Jan 7. SUV (Audi Q5), 24/7 access preferred. Garage, lot or\u2026",
+"why": ""
+},
 {
 "id": "t3_1yuawgb",
 "title": "RIP Squirrels of Lincoln Park",
@@ -13260,44 +13296,8 @@
 "lists": [],
 "snippet": "Hey folks. Looking for some advice here. I own 5 acres of land in rural southeast US. Land is already set with utilities but needs septic.",
 "why": ""
-},
-{
-"id": "https://www.aol.com/articles/pittsburgh-vs-james-madison-prediction-170011000.html",
-"title": "Pittsburgh vs. James Madison Prediction: Can the Panthers Overcome Their Offensive ...",
-"sub": "",
-"where": "aol.com",
-"url": "https://www.aol.com/articles/pittsburgh-vs-james-madison-prediction-170011000.html",
-"t": 1798327131,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh Fenway Bowl Preview. Date: Saturday, Dec. 26, 2026. Kickoff: 2 p.m. ET. Location: Fenway Park, Boston, Mass. TV: ESPN.",
-"why": ""
-},
-{
-"id": "t3_1yuaiok",
-"title": "Thinking about moving to NYC. Born and raised in Rockland, spent last 10 years in South ...",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yuaiok/thinking_about_moving_to_nyc_born_and_raised_in/",
-"t": 1798326610,
-"author": "",
-"lists": [],
-"snippet": "NYC was always a preffered destination of mine, and I always had a goal to eventually move there. South Florida always intrigued me, so moved there in ...",
-"why": ""
-},
-{
-"id": "t3_1yubasw",
-"title": "CUNJ Speech Saturday -- William Pitt's \"On the Right of Taxing America\" (1766) -- 12-26-26",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yubasw/cunj_speech_saturday_william_pitts_on_the_right/",
-"t": 1798326607,
-"author": "",
-"lists": [],
-"snippet": "As the video description starts, you'll have to turn your screen or your head sideways after the introductory remarks, or else leave it as it\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 143
 }
