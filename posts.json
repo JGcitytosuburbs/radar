@@ -1,5 +1,5 @@
 {
-"checked": 1798506020,
+"checked": 1798507786,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1744,34 +1744,6 @@
 ],
 "snippet": "14 votes, 20 comments. She's looking for a place to live. She went into my room and tried to steal shit until she saw a camera Camera footage.",
 "why": ""
-},
-{
-"id": "t3_1yl0yh0",
-"title": "Lease reassignment: Spacious 2BR/1BA Apt Steps from Central Park in Amenities Building, Jan 1",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yl0yh0/lease_reassignment_spacious_2br1ba_apt_steps_from/",
-"t": 1797297863,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hello! My husband and I are looking for someone to take over our spacious 2BR/1BA apartment in South Harlem. We have a baby on the way and are ...",
-"why": ""
-},
-{
-"id": "t3_1yksgfi",
-"title": "Looking for apartment",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yksgfi/looking_for_apartment/",
-"t": 1797297863,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi all- I'm going to be looking for a lease takeover in March or April if anyone knows of anything that will be coming up.",
-"why": ""
 }
 ],
 "moves": [
@@ -1858,7 +1830,7 @@
 },
 {
 "key": "schools",
-"count": 24
+"count": 25
 },
 {
 "key": "family",
@@ -1882,36 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yr2bst",
-"t": 1797970403,
-"topics": []
-},
-{
-"id": "t3_1yr6n9d",
-"t": 1797970403,
-"topics": []
-},
-{
-"id": "t3_1yr988u",
-"t": 1797970403,
-"topics": []
-},
-{
-"id": "t3_1yr69ji",
-"t": 1797970403,
-"topics": []
-},
-{
-"id": "t3_1yr6n9a",
-"t": 1797971299,
-"topics": []
-},
-{
-"id": "t3_1yrabup",
-"t": 1797973103,
-"topics": []
-},
 {
 "id": "t3_1yr830t",
 "t": 1797973110,
@@ -6104,9 +6046,161 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yw239s",
+"t": 1798507733,
+"topics": []
+},
+{
+"id": "t3_1yw26nw",
+"t": 1798507733,
+"topics": []
+},
+{
+"id": "t3_1yw1363",
+"t": 1798507733,
+"topics": []
+},
+{
+"id": "t3_1yw0s0v",
+"t": 1798507733,
+"topics": []
+},
+{
+"id": "t3_1yvn8x6",
+"t": 1798507736,
+"topics": []
+},
+{
+"id": "https://www.youtube.com/watch?v=EiLa9nPH8W4",
+"t": 1798494324,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yw2edy",
+"title": "First time buyer on fence with auction",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yw2edy/first_time_buyer_on_fence_with_auction/",
+"t": 1798507742,
+"author": "",
+"lists": [],
+"snippet": "Looking for some advice for potential homes to buy. There is currently a home on market for auction that my wife and I are interested in and at a\u2026",
+"why": ""
+},
+{
+"id": "t3_1yw1rjy",
+"title": "Regretting buy after new neighbors moved in",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yw1rjy/regretting_buy_after_new_neighbors_moved_in/",
+"t": 1798507742,
+"author": "",
+"lists": [],
+"snippet": "My partner and I bought our first home this year, moved in in spring. It is a new appartment on an 8th floor, no prior owners, ...",
+"why": ""
+},
+{
+"id": "t3_1yw0u4g",
+"title": "Got the Keys! Santa Teresa NM 299k 4.9%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yw0u4g/got_the_keys_santa_teresa_nm_299k_49/",
+"t": 1798507742,
+"author": "",
+"lists": [],
+"snippet": "I thought about buying a house out there, but im currently under contract buying a resale at East El Paso. Made more sense since its closer to ...",
+"why": ""
+},
+{
+"id": "t3_1yw1foc",
+"title": "Loan estimate review",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yw1foc/loan_estimate_review/",
+"t": 1798507742,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! First time homebuyer here, and we're currently under contract and working through inspections. I've received my Loan Estimate and\u2026",
+"why": ""
+},
+{
+"id": "t3_1yvqqbd",
+"title": "Is this roof an issue?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yvqqbd/is_this_roof_an_issue/",
+"t": 1798507742,
+"author": "",
+"lists": [],
+"snippet": "Looking at buying a ~1790 house in rural NH for my wife, our dog, and two cats, and hopefully soon-to-be growing family (years of medical issues ...",
+"why": ""
+},
+{
+"id": "t3_1yvn8x6",
+"title": "Incessant Beeping Sound",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yvn8x6/incessant_beeping_sound/",
+"t": 1798507736,
+"author": "",
+"lists": [],
+"snippet": "Monroe somewhere between 2nd/3rd or around there? It beeps 3 beeps, three times in a row every 30 seconds. Not an alarm.",
+"why": ""
+},
+{
+"id": "t3_1yw239s",
+"title": "Recommendations for whole home remodel?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw239s/recommendations_for_whole_home_remodel/",
+"t": 1798507733,
+"author": "",
+"lists": [],
+"snippet": "525K subscribers in the newjersey community. News, discussion, and current events for the state of New Jersey.",
+"why": ""
+},
+{
+"id": "t3_1yw26nw",
+"title": "Middlesex Community College debt forgiveness",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw26nw/middlesex_community_college_debt_forgiveness/",
+"t": 1798507733,
+"author": "",
+"lists": [],
+"snippet": "hey guys my girlfriend is in a bit of a predicament. a lot has happened with her during her first couple of semesters where she couldn't go to ...",
+"why": ""
+},
+{
+"id": "t3_1yw1363",
+"title": "Assata Shakur case (1973)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw1363/assata_shakur_case_1973/",
+"t": 1798507733,
+"author": "",
+"lists": [],
+"snippet": "[Assata Shakur Wiki]( https://en.wikipedia.org/wiki/Assata_Shakur ) According to official records and reports, Assata Shakur was convicted in 1977 ...",
+"why": ""
+},
+{
+"id": "t3_1yw0s0v",
+"title": "Night sky explosion",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw0s0v/night_sky_explosion/",
+"t": 1798507733,
+"author": "",
+"lists": [],
+"snippet": "98 votes, 40 comments. Was on 206 in Mount Olive facing East. Quite a light show. Must be some power plant explosion?",
+"why": ""
+},
 {
 "id": "t3_1yw072a",
 "title": "Downtown Brooklyn high-floor studio sublet \u2014 $3400/mo, flexible Jan 2027 move-in ...",
@@ -6600,6 +6694,18 @@
 "why": ""
 },
 {
+"id": "https://www.youtube.com/watch?v=EiLa9nPH8W4",
+"title": "Live Boys Soccer : Montclair vs San Pasqual - 6:00 PM - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=EiLa9nPH8W4",
+"t": 1798494324,
+"author": "",
+"lists": [],
+"snippet": "Montclair Boys Varsity Soccer @ San Pasqual Montclair vs San Pasqual California High School Boys Soccer Cavaliers vs Golden Eagles The Montclair ...",
+"why": ""
+},
+{
 "id": "https://www.youtube.com/watch?v=fvPctj8BMWQ",
 "title": "HS Today: Chatham vs Randolph LIVE - YouTube",
 "sub": "",
@@ -7020,6 +7126,18 @@
 "why": ""
 },
 {
+"id": "https://www.athletic.net/TrackAndField/meet/492271/results/f/1/discus",
+"title": "Summit vs Notre Dame @ Summit 2023 - Womens Varsity Discus Results - Track & Field Meet",
+"sub": "",
+"where": "athletic.net",
+"url": "https://www.athletic.net/TrackAndField/meet/492271/results/f/1/discus",
+"t": 1798483158,
+"author": "",
+"lists": [],
+"snippet": "Womens Varsity Discus results from Summit vs Notre Dame @ Summit 2023 on April 4, 2023 at Summit, Fontana, CA.",
+"why": ""
+},
+{
 "id": "https://www.nj.com/highschoolsports/2026/12/girls-ice-hockey-top-5-dec-28-newcomer-joins-as-2026-comes-to-a-close.html",
 "title": "Girls Ice Hockey Top 5, Dec. 28: Newcomer joins as 2026 comes to a close - NJ.com",
 "sub": "",
@@ -7209,6 +7327,18 @@
 "author": "",
 "lists": [],
 "snippet": "If everyone living in a group home and their legal reps want cameras in common areas, should the organization running the home be able to say no?",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=gPyadbA5u-Q",
+"title": "LIVE Rockwood Summit vs Webster Groves | High School Girls Basketball - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=gPyadbA5u-Q",
+"t": 1798476102,
+"author": "",
+"lists": [],
+"snippet": "Rockwood Summit Girls Varsity Basketball @ Webster Groves Rockwood Summit vs Webster Groves - 2026 Missouri High School Girls Basketball LOCATION: ...",
 "why": ""
 },
 {
@@ -13150,164 +13280,8 @@
 "lists": [],
 "snippet": "Watch the M'field Summit vs Arlington High - Boys Junior Varsity Soccer 01/19/2027 live and on demand online on the NFHS Network.",
 "why": ""
-},
-{
-"id": "https://www.pmg-ky2.com/ap/ap_sports/weekend-time-schedule/article_cc451f5f-447c-54f4-9391-0fa60191cfc2.html",
-"title": "Weekend Time Schedule | Ap Sports | pmg-ky2.com",
-"sub": "",
-"where": "pmg-ky2.com",
-"url": "https://www.pmg-ky2.com/ap/ap_sports/weekend-time-schedule/article_cc451f5f-447c-54f4-9391-0fa60191cfc2.html",
-"t": 1798247809,
-"author": "",
-"lists": [],
-"snippet": "COLLEGE FOOTBALL. Pinstripe Bowl. Virginia vs. Northwestern at New York, noon. Fenway Bowl. James Madison vs. Pittsburgh at Boston, 2 p.m.. Duke's ...",
-"why": ""
-},
-{
-"id": "https://www.disneyplus.com/hu-hu/browse/entity-4180080f-3a9f-461f-a340-a4cbc7e4a90a",
-"title": "James Madison vs. Pittsburgh megtekint\u00e9se - Disney+",
-"sub": "",
-"where": "disneyplus.com",
-"url": "https://www.disneyplus.com/hu-hu/browse/entity-4180080f-3a9f-461f-a340-a4cbc7e4a90a",
-"t": 1798246736,
-"author": "",
-"lists": [],
-"snippet": "The best teams in college football compete to showcase talent and athleticism in the bowl games. James Madison vs. Pittsburgh. R\u00c9SZLETEK ...",
-"why": ""
-},
-{
-"id": "https://baytobaynews.com/stories/weekend-time-schedule,375028",
-"title": "Weekend Time Schedule | Bay to Bay News - BaytoBayNews.com",
-"sub": "",
-"where": "baytobaynews.com",
-"url": "https://baytobaynews.com/stories/weekend-time-schedule,375028",
-"t": 1798246290,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh at Boston, 2 p.m.. Duke's Mayo Bowl. Illinois vs. North Carolina at Charlotte, N.C., 3:30 p.m.. 68 Ventures Bowl.",
-"why": ""
-},
-{
-"id": "t3_1ytm3aa",
-"title": "Best Christmas lights in Hoboken?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ytm3aa/best_christmas_lights_in_hoboken/",
-"t": 1798245773,
-"author": "",
-"lists": [],
-"snippet": "Family is in town and don't want to go all the way to dyker heights as originally planned, so looking for some places to walk by here. Any\u2026",
-"why": ""
-},
-{
-"id": "t3_1ytmayi",
-"title": "ICE was taking people in NJ on Christmas today",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytmayi/ice_was_taking_people_in_nj_on_christmas_today/",
-"t": 1798243918,
-"author": "",
-"lists": [],
-"snippet": "80 votes, 15 comments. ICE was in Elizabeth and Newark today (Christmas Day). According to iceout.org , NJ was one of the only states hit today.",
-"why": ""
-},
-{
-"id": "t3_1ytm48b",
-"title": "new jersey's rent control caps are insane",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytm48b/new_jerseys_rent_control_caps_are_insane/",
-"t": 1798243918,
-"author": "",
-"lists": [],
-"snippet": "How do you increase housing supply when there are no open lots in a town and everything is privately owned.....you have nowhere to build new ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-teaneck/1-2-2027/?c=91a562d2-5321-4478-a7b4-ecafd28ad70d",
-"title": "Montclair vs Teaneck | Basketball | 01/02/2027 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/game/montclair-vs-teaneck/1-2-2027/?c=91a562d2-5321-4478-a7b4-ecafd28ad70d",
-"t": 1798241413,
-"author": "",
-"lists": [],
-"snippet": "The Montclair varsity basketball team has an away non-conference game @ Teaneck (NJ) on Saturday, January 2 @ 12:30p.",
-"why": ""
-},
-{
-"id": "t3_1ytl2uh",
-"title": "Need new housing before breaking up with my boyfriend",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ytl2uh/need_new_housing_before_breaking_up_with_my/",
-"t": 1798241138,
-"author": "",
-"lists": [],
-"snippet": "I currently live with my bf of 4 years and I'm planning on ending things in the next few months. We've lived together for about a year and a half ...",
-"why": ""
-},
-{
-"id": "t3_1ytlu2y",
-"title": "ISO roommate forest hills queens",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ytlu2y/iso_roommate_forest_hills_queens/",
-"t": 1798241138,
-"author": "",
-"lists": [],
-"snippet": "master room, huuuuuge kitchen, living room. dishwasher laundry in building and gym! 1550$ Looking for a woman / non binary person lgbt friendly!",
-"why": ""
-},
-{
-"id": "t3_1ytlbci",
-"title": "Moving sale: perfume",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytlbci/moving_sale_perfume/",
-"t": 1798240242,
-"author": "",
-"lists": [],
-"snippet": "Maison Margiela Replica mini set: 7ml *4; used; above 3/4 full for all, check it in the picture. $10 Loewe Solo: 100ml; with the original box; ...",
-"why": ""
-},
-{
-"id": "t3_1ytiz2q",
-"title": "Moving in Feb, Looking for neighborhood recs",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ytiz2q/moving_in_feb_looking_for_neighborhood_recs/",
-"t": 1798239328,
-"author": "",
-"lists": [],
-"snippet": "TLDR: Early 30s, South Asian. No Roommates. Cyclist. Cinephile. Queens reccomendations? Background: I wanted to move to NY in 2025 but I wussed ...",
-"why": ""
-},
-{
-"id": "t3_1ytl783",
-"title": "r/newjersey on Reddit: What jobs pay in each New Jersey county, from $924 a week in Cape ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytl783/what_jobs_pay_in_each_new_jersey_county_from_924/",
-"t": 1798239321,
-"author": "",
-"lists": [],
-"snippet": "The average job in Somerset County pays about $2020 a week. In Cape May County it's $924, less than half. The state average is $1620. After\u2026",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7379681-madison-vs-new-providence/preview",
-"title": "Preview - Madison vs New Providence Boys Basketball - Dec 26, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7379681-madison-vs-new-providence/preview",
-"t": 1798236768,
-"author": "",
-"lists": [],
-"snippet": "View the preview from the Madison vs New Providence New Jersey game on Dec 26, 2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 160
+"checked_today": 166
 }
