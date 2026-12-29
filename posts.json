@@ -1,8 +1,23 @@
 {
-"checked": 1798518039,
+"checked": 1798520446,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yw4dxw",
+"title": "Where to live in Hoboken as 30 YO couple who do not have to commute into NYC everyday?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yw4dxw/where_to_live_in_hoboken_as_30_yo_couple_who_do/",
+"t": 1798520398,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "There are so many apartments and condos in the area. Can someone suggest a good building for 2 Bed with a budget of ~$5k?",
+"why": "Asking about Hoboken"
+},
 {
 "id": "t3_1yvrbzq",
 "title": "How do I find people to live with as a non-student?",
@@ -1850,15 +1865,15 @@
 "topics": [
 {
 "key": "commute",
-"count": 31
+"count": 32
 },
 {
 "key": "afford",
-"count": 31
+"count": 32
 },
 {
 "key": "schools",
-"count": 25
+"count": 24
 },
 {
 "key": "family",
@@ -1866,7 +1881,11 @@
 },
 {
 "key": "towns",
-"count": 5
+"count": 6
+},
+{
+"key": "coop",
+"count": 4
 },
 {
 "key": "taxes",
@@ -1875,35 +1894,9 @@
 {
 "key": "selling",
 "count": 3
-},
-{
-"key": "coop",
-"count": 3
 }
 ],
 "seen": [
-{
-"id": "t3_1yr9gol",
-"t": 1797981524,
-"topics": []
-},
-{
-"id": "t3_1yredsq",
-"t": 1797983904,
-"topics": []
-},
-{
-"id": "t3_1yrdev4",
-"t": 1797983904,
-"topics": []
-},
-{
-"id": "https://www.youtube.com/watch?v=HII88bLQHnU",
-"t": 1797979462,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1yrdu7p",
 "t": 1797984812,
@@ -6105,9 +6098,58 @@
 "id": "t3_1yw3rv7",
 "t": 1798517999,
 "topics": []
+},
+{
+"id": "t3_1yw4dxw",
+"t": 1798520398,
+"topics": [
+"commute",
+"towns",
+"coop",
+"afford"
+]
+},
+{
+"id": "t3_1yw1pe8",
+"t": 1798520398,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/strong-4th-quarter-powers-no-13-lenape-girls-basketball-past-mainland.html",
+"t": 1798518714,
+"topics": []
+},
+{
+"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam0022850826",
+"t": 1798503669,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yw1pe8",
+"title": "1950s Clam Broth House menu",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yw1pe8/1950s_clam_broth_house_menu/",
+"t": 1798520398,
+"author": "",
+"lists": [],
+"snippet": "89 votes, 11 comments. Hoboken institution dating back to 1899. Sadly closed, but the sign luckily still exists. My grandfather used to frequent ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/strong-4th-quarter-powers-no-13-lenape-girls-basketball-past-mainland.html",
+"title": "Strong 4th quarter powers No. 13 Lenape girls basketball past Mainland - NJ.com",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/strong-4th-quarter-powers-no-13-lenape-girls-basketball-past-mainland.html",
+"t": 1798518714,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 28, 2026, 7:27 p.m.. Girls Basketball: NJSIAA Group 4 Final - Westfield vs. Lenape, March 14, El-Anita Joe-Samuel (21) of Lenape ...",
+"why": ""
+},
 {
 "id": "t3_1yw3rv7",
 "title": "Spacious Downtown Brooklyn 681 sqft 1 bed apartment $4405/month",
@@ -6313,6 +6355,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/tx/basketball/game/conroe-vs-westfield-houston/12-29-2026/?c=d0c83564-f637-477f-ac9a-7b97f4e07d65",
+"title": "Westfield vs Conroe | Basketball | 12/29/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/tx/basketball/game/conroe-vs-westfield-houston/12-29-2026/?c=d0c83564-f637-477f-ac9a-7b97f4e07d65",
+"t": 1798511066,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Westfield (Houston, TX) vs Conroe (TX) Tournament Basketball Game on Tue, 12/29/2026.",
+"why": ""
+},
+{
 "id": "t3_1yw2epf",
 "title": "RedFin Success?",
 "sub": "NYCapartments",
@@ -6502,6 +6556,30 @@
 "author": "",
 "lists": [],
 "snippet": "Women's clothing. Dresses and skirts. Jackets and coats. Vintage and unique pieces. Shoes and accessories. Clothing should be clean and in wearable ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/illinois/basketball/games/7439309-madison-vs-midwest-central",
+"title": "Madison vs Midwest Central Boys Basketball - Dec 28, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/illinois/basketball/games/7439309-madison-vs-midwest-central",
+"t": 1798505638,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Midwest Central Illinois game on Dec 28, 2026.",
+"why": ""
+},
+{
+"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam0022850826",
+"title": "Montclair vs W. Essex Reg. - Girls Varsity Lacrosse 04/16/2027 | Live & On Demand",
+"sub": "",
+"where": "get.nfhsnetwork.com",
+"url": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam0022850826",
+"t": 1798503669,
+"author": "",
+"lists": [],
+"snippet": "Watch the Montclair vs W. Essex Reg. - Girls Varsity Lacrosse 04/16/2027 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -6925,6 +7003,18 @@
 "why": ""
 },
 {
+"id": "https://www.nytimes.com/athletic/football/game/denver-summit-vs-gotham-fc/4nKGR1eodaT8fE82/",
+"title": "Denver Summit vs Gotham FC Box Score - May 21, 2027 - The Athletic",
+"sub": "",
+"where": "nytimes.com",
+"url": "https://www.nytimes.com/athletic/football/game/denver-summit-vs-gotham-fc/4nKGR1eodaT8fE82/",
+"t": 1798496799,
+"author": "",
+"lists": [],
+"snippet": "Get real-time NWSL coverage and scores as the Denver Summit take on the Gotham FC at 8:00pm EDT on May 21, 2027. The Athletic brings you the ...",
+"why": ""
+},
+{
 "id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7435258-madison-vs-chatham",
 "title": "Madison vs Chatham Girls Basketball - Dec 29, 2026 - High School On SI",
 "sub": "",
@@ -6982,6 +7072,18 @@
 "author": "",
 "lists": [],
 "snippet": "New Jersey vs Cougars Randolph Boys Varsity Ice Hockey @ Chatham Chatham vs Randolph High School Boys Ice Hockey The Randolph varsity ice hockey ...",
+"why": ""
+},
+{
+"id": "https://www.nytimes.com/athletic/football/game/denver-summit-vs-san-diego-wave/wHCcvNWxqQ7ACveD/",
+"title": "Denver Summit vs San Diego Wave Box Score - May 29, 2027 - The Athletic",
+"sub": "",
+"where": "nytimes.com",
+"url": "https://www.nytimes.com/athletic/football/game/denver-summit-vs-san-diego-wave/wHCcvNWxqQ7ACveD/",
+"t": 1798493057,
+"author": "",
+"lists": [],
+"snippet": "Get real-time NWSL coverage and scores as the Denver Summit take on the San Diego Wave at 8:45pm EDT on May 29, 2027. The Athletic brings you the ...",
 "why": ""
 },
 {
@@ -7282,6 +7384,18 @@
 "author": "",
 "lists": [],
 "snippet": "hi all! my husband and I just bought our first condo, and are planning on aggressively making additional payments towards the principal. is there ...",
+"why": ""
+},
+{
+"id": "https://www.athletic.net/TrackAndField/meet/633323/results/m/1/4x400m",
+"title": "Madison vs Sand Creek & LCS 2026 - Mens Varsity 4x400 Relay Results - Athletic.net",
+"sub": "",
+"where": "athletic.net",
+"url": "https://www.athletic.net/TrackAndField/meet/633323/results/m/1/4x400m",
+"t": 1798486353,
+"author": "",
+"lists": [],
+"snippet": "Mens Varsity 4x400 Relay results from Madison vs Sand Creek & LCS 2026 on April 8, 2026 at Adrian Madison MS/HS, Adrian, MI.",
 "why": ""
 },
 {
@@ -13211,104 +13325,8 @@
 "lists": [],
 "snippet": "239 votes, 26 comments. Just turned 39 and felt like I would never be able to buy a House but I did it.",
 "why": ""
-},
-{
-"id": "t3_1ytryy8",
-"title": "How will affect Housing Market?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytryy8/how_will_affect_housing_market/",
-"t": 1798265369,
-"author": "",
-"lists": [],
-"snippet": "not sure if this will affect the housing market and ruin my plans for a \"dream home\". six months ago when something like this happened it ...",
-"why": ""
-},
-{
-"id": "t3_1yts47s",
-"title": "We did it! Central Japan 336K USD, 3.4%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yts47s/we_did_it_central_japan_336k_usd_34/",
-"t": 1798265369,
-"author": "",
-"lists": [],
-"snippet": "491 votes, 40 comments. Model home sat disused after company built a more modern show house, condition of sale is we are left to deal with all ...",
-"why": ""
-},
-{
-"id": "t3_1ytqtu2",
-"title": "Besides calling parking enforcement, is there any other recourse when someone blocks ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytqtu2/besides_calling_parking_enforcement_is_there_any/",
-"t": 1798265365,
-"author": "",
-"lists": [],
-"snippet": "Parking enforcement obviously isn't going to do anything (called them several times over the last few hours), so was wondering what people ...",
-"why": ""
-},
-{
-"id": "t3_1ytq85x",
-"title": "PSA: attempted robbery on Monroe st - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ytq85x/psa_attempted_robbery_on_monroe_st/",
-"t": 1798265363,
-"author": "",
-"lists": [],
-"snippet": "PSA for all Hoboken residents We just had someone attempt to break into our apartment building in broad daylight, and we wanted to share this ...",
-"why": ""
-},
-{
-"id": "https://x.com/MrSeanHiggs/status/2136685551398855111",
-"title": "James Madison vs Pittsburgh Fenway Bowl Pick + Prediction | Sean's CFB P...",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/MrSeanHiggs/status/2136685551398855111",
-"t": 1798261875,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh Fenway Bowl Pick + Prediction | Sean's CFB P... youtu.be/Kxf_3xSYL2c?si\u2026",
-"why": ""
-},
-{
-"id": "https://www.dimers.com/cfb/news/college-football-best-bets-12-26-2026-ac",
-"title": "College football picks today: Saturday's best bets include Minnesota vs. UCF play [12/26/2026]",
-"sub": "",
-"where": "dimers.com",
-"url": "https://www.dimers.com/cfb/news/college-football-best-bets-12-26-2026-ac",
-"t": 1798261640,
-"author": "",
-"lists": [],
-"snippet": "Today's college football picks for December 26, 2026 are here, with Minnesota vs. UCF and James Madison vs. Pittsburgh among the top plays ...",
-"why": ""
-},
-{
-"id": "https://theday.com/news/946283/saturday-on-the-air/",
-"title": "Saturday On The Air | The Day",
-"sub": "",
-"where": "theday.com",
-"url": "https://theday.com/news/946283/saturday-on-the-air/",
-"t": 1798259622,
-"author": "",
-"lists": [],
-"snippet": "Noon, Ch. 8 \u2014 NCAA: Virginia vs. Northwestern in Pinstripe Bowl from New York. 2 p.m., ESPN \u2014 NCAA: James Madison vs. Pittsburgh in Fenway ...",
-"why": ""
-},
-{
-"id": "https://sportsradio1330.iheart.com/content/2026-12-25-james-madison-vs-pittsburgh-dec-26-fenway-bowl-tv-stream/",
-"title": "James Madison vs. Pittsburgh Dec. 26 Fenway Bowl: TV, Stream | FOX Sports 1330 AM",
-"sub": "",
-"where": "sportsradio1330.iheart.com",
-"url": "https://sportsradio1330.iheart.com/content/2026-12-25-james-madison-vs-pittsburgh-dec-26-fenway-bowl-tv-stream/",
-"t": 1798259346,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh Dec. 26 Fenway Bowl: TV, Stream. Dec 25, 2026. NCAA Football - Eastern Michigan vs Northwestern - September 16, 2006.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 176
+"checked_today": 180
 }
