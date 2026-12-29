@@ -1,5 +1,5 @@
 {
-"checked": 1798574661,
+"checked": 1798575343,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1807,12 +1807,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "commute",
+"key": "afford",
 "count": 30
 },
 {
-"key": "afford",
-"count": 30
+"key": "commute",
+"count": 29
 },
 {
 "key": "schools",
@@ -1840,25 +1840,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrwevy",
-"t": 1798043504,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yrwbr1",
-"t": 1798043504,
-"topics": []
-},
-{
-"id": "t3_1yrwkdk",
-"t": 1798045310,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1yrw0n2",
 "t": 1798045310,
@@ -6060,9 +6041,62 @@
 "id": "t3_1ywmbbw",
 "t": 1798574620,
 "topics": []
+},
+{
+"id": "t3_1ywp88i",
+"t": 1798575294,
+"topics": []
+},
+{
+"id": "t3_1ywp7p6",
+"t": 1798575294,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1ywj1ye",
+"t": 1798575294,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywp88i",
+"title": "Moving to Jersey?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywp88i/moving_to_jersey/",
+"t": 1798575294,
+"author": "",
+"lists": [],
+"snippet": "Hey I'm thinking about moving to Jersey next year I would be moving with 1 small dog, 2 cats, my mom(54),and me(21) I was wondering what areas ...",
+"why": ""
+},
+{
+"id": "t3_1ywp7p6",
+"title": "Superintendent Opposes Two New Jersey City Charter Schools Supported by Mayor ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywp7p6/superintendent_opposes_two_new_jersey_city/",
+"t": 1798575294,
+"author": "",
+"lists": [],
+"snippet": "Don't downdoot the messenger -- this one is from the NJJ's archrival, the Jersey City Times. If you hate us, you should like them, naturally, ...",
+"why": ""
+},
+{
+"id": "t3_1ywj1ye",
+"title": "All Night Bass by Pershing",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywj1ye/all_night_bass_by_pershing/",
+"t": 1798575294,
+"author": "",
+"lists": [],
+"snippet": "I live in an old house near St. Nicholas Church. Since essentially mid-November, there has been a subwoofer going from 11pm-7am every single ...",
+"why": ""
+},
 {
 "id": "t3_1ywoezo",
 "title": "Sublet apartment now to get a better deal, or wait until April?",
@@ -13226,44 +13260,8 @@
 "lists": [],
 "snippet": "Availability:** * Move in as early as February 26th * Move out by March 31st/April 1st * Slightly flexible on both ends **The Apartment:** * $360\u2026",
 "why": ""
-},
-{
-"id": "t3_1yu5lao",
-"title": "Several HPD Violations in New Apartment- What are our rights?!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yu5lao/several_hpd_violations_in_new_apartment_what_are/",
-"t": 1798312918,
-"author": "",
-"lists": [],
-"snippet": "For one, we did not sign up for electric heating or stove (I don't think I would have signed a lease with electric heating) and second, I might be ...",
-"why": ""
-},
-{
-"id": "t3_1yu3e19",
-"title": "Just purchased a row home and dealing with excessively loud neighbors. What are my options?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yu3e19/just_purchased_a_row_home_and_dealing_with/",
-"t": 1798312916,
-"author": "",
-"lists": [],
-"snippet": "However, this feels excessive. Here are the issues: Frequent, aggressive screaming and cursing, including at their children. Between the yelling and ...",
-"why": ""
-},
-{
-"id": "t3_1yu38te",
-"title": "How do you even start to prepare for home ownership?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yu38te/how_do_you_even_start_to_prepare_for_home/",
-"t": 1798312916,
-"author": "",
-"lists": [],
-"snippet": "I am 28 and have a goal of owning my own house and small piece of land someday. However, this seems just plain impossible. I take home about 3900 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 155
+"checked_today": 154
 }
