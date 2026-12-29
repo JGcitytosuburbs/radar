@@ -1,5 +1,5 @@
 {
-"checked": 1798557512,
+"checked": 1798558402,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1812,11 +1812,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrfqjl",
-"t": 1797991135,
-"topics": []
-},
 {
 "id": "t3_1yrgyhv",
 "t": 1797991135,
@@ -6038,9 +6033,26 @@
 "id": "https://www.nfhsnetwork.com/events/atascadero-high-school-atascadero-ca/gam24b2c71efc",
 "t": 1798507073,
 "topics": []
+},
+{
+"id": "t3_1yweyxj",
+"t": 1798558354,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yweyxj",
+"title": "Wedding dress major alterations - repurposing old dress",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yweyxj/wedding_dress_major_alterations_repurposing_old/",
+"t": 1798558354,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! Does anyone have a recommendation for someone to make major alterations to a wedding dress? I want to turn my grandmas dress into a\u2026",
+"why": ""
+},
 {
 "id": "t3_1ywg4cw",
 "title": "We finally did it - Phoenix, Arizona 350,000 3.25%",
@@ -13227,18 +13239,6 @@
 "author": "",
 "lists": [],
 "snippet": "Man, this winter is turning out to be exactly as predicted. I'm also looking at weather predictions a week out and seeing temps in the high 40's and ...",
-"why": ""
-},
-{
-"id": "t3_1ytxr2z",
-"title": "ICE in Teaneck, NJ abducted a little girl from a school bus stop (1/29/26)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytxr2z/ice_in_teaneck_nj_abducted_a_little_girl_from_a/",
-"t": 1798297647,
-"author": "",
-"lists": [],
-"snippet": "These scumbags make me sick. Im honestly not sure I could control myself if I saw Ice abducting children or anyone else for that matter.",
 "why": ""
 }
 ],
