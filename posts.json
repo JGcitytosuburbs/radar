@@ -1,5 +1,5 @@
 {
-"checked": 1798516804,
+"checked": 1798518039,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1882,16 +1882,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrdmyp",
-"t": 1797981517,
-"topics": []
-},
-{
-"id": "t3_1yrbp7x",
-"t": 1797981519,
-"topics": []
-},
 {
 "id": "t3_1yr9gol",
 "t": 1797981524,
@@ -6105,9 +6095,43 @@
 "id": "t3_1yvs6ws",
 "t": 1798516758,
 "topics": []
+},
+{
+"id": "t3_1yw27aw",
+"t": 1798517993,
+"topics": []
+},
+{
+"id": "t3_1yw3rv7",
+"t": 1798517999,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yw3rv7",
+"title": "Spacious Downtown Brooklyn 681 sqft 1 bed apartment $4405/month",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yw3rv7/spacious_downtown_brooklyn_681_sqft_1_bed/",
+"t": 1798517999,
+"author": "",
+"lists": [],
+"snippet": "Downtown Brooklyn 1-bed apt for $4405 in the Brooklyner. Available 2/7/2027 and will be through 6/30/2027 if choosing to do a lease takeover.",
+"why": ""
+},
+{
+"id": "t3_1yw27aw",
+"title": "so what's the deal with the falling window thing at jsq target?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yw27aw/so_whats_the_deal_with_the_falling_window_thing/",
+"t": 1798517993,
+"author": "",
+"lists": [],
+"snippet": "so is it safe to walk to target rn? or am i at risk of being killed by negligent developers? just wanna know cause if it really is raining glass out ...",
+"why": ""
+},
 {
 "id": "t3_1yvs6ws",
 "title": "Harlem (between 125st and 135st) for someone that has never lived in NYC? :)",
@@ -11441,11 +11465,11 @@
 "title": "Top 5 grocery stores I'd rather see across from JSQ than a WholeFoods",
 "sub": "jerseycity",
 "where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yuaiwv/top_5_grocery_stores_id_rather_see_across_from/",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yuaiwv/top_5_grocery_stores_id_rather_see_across_from/video/",
 "t": 1798323020,
 "author": "",
 "lists": [],
-"snippet": "Garden Farm Market A mega Patel's Aldi Lidl Pathmark They just fit the character and vibe of JSQ so much more\u2026",
+"snippet": "26 votes, 44 comments. Garden Farm Market A mega Patel's Aldi Lidl Pathmark They just fit the character and vibe of JSQ so much more\u2026",
 "why": ""
 },
 {
@@ -13283,32 +13307,8 @@
 "lists": [],
 "snippet": "James Madison vs. Pittsburgh Dec. 26 Fenway Bowl: TV, Stream. Dec 25, 2026. NCAA Football - Eastern Michigan vs Northwestern - September 16, 2006.",
 "why": ""
-},
-{
-"id": "https://www.newstimes.com/sports/article/weekend-time-schedule-22597713.php",
-"title": "Weekend Time Schedule - NewsTimes",
-"sub": "",
-"where": "newstimes.com",
-"url": "https://www.newstimes.com/sports/article/weekend-time-schedule-22597713.php",
-"t": 1798258491,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pittsburgh at Boston, 2 p.m.. More For You. UConn names Jason Butikofer interim athletic director \u00b7 Butikofer, who has served as the ...",
-"why": ""
-},
-{
-"id": "https://www.altoonamirror.com/sports/2026/12/james-madison-vs-pitt-football-preview/",
-"title": "James Madison vs. Pitt football preview - Altoona Mirror",
-"sub": "",
-"where": "altoonamirror.com",
-"url": "https://www.altoonamirror.com/sports/2026/12/james-madison-vs-pitt-football-preview/",
-"t": 1798256887,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pitt Wasabi Fenway Bowl SATURDAY Kickoff: 2 p.m. Where: Fenway Park, Boston Capacity: 39213 TV: ESPN Radio: WBFD-FM 98.7 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 174
+"checked_today": 176
 }
