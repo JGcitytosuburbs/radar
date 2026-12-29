@@ -1,5 +1,5 @@
 {
-"checked": 1798501815,
+"checked": 1798502717,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1897,21 +1897,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yr44wl",
-"t": 1797964991,
-"topics": []
-},
-{
-"id": "t3_1yr5uvz",
-"t": 1797964991,
-"topics": []
-},
-{
-"id": "t3_1yr67xs",
-"t": 1797965887,
-"topics": []
-},
 {
 "id": "t3_1yr76l3",
 "t": 1797965887,
@@ -6117,9 +6102,60 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yvyuqt",
+"t": 1798502666,
+"topics": []
+},
+{
+"id": "t3_1yw05n1",
+"t": 1798502666,
+"topics": []
+},
+{
+"id": "t3_1yvzf2s",
+"t": 1798502666,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvyuqt",
+"title": "dmv address change question",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvyuqt/dmv_address_change_question/",
+"t": 1798502666,
+"author": "",
+"lists": [],
+"snippet": "i have to update my address and i'm being told to do it online. except this message keeps appearing and im definitely putting the information in\u2026",
+"why": ""
+},
+{
+"id": "t3_1yw05n1",
+"title": "Route 22 Hwy in Union is a death trap",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw05n1/route_22_hwy_in_union_is_a_death_trap/",
+"t": 1798502666,
+"author": "",
+"lists": [],
+"snippet": "63 votes, 19 comments. I am sure many of you have had the opportunity to drive in this suicide road also known as Union route 22 in NJ.",
+"why": ""
+},
+{
+"id": "t3_1yvzf2s",
+"title": "Home organizer recommendations for aging parents in North Jersey (Essex County)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvzf2s/home_organizer_recommendations_for_aging_parents/",
+"t": 1798502666,
+"author": "",
+"lists": [],
+"snippet": "Hi! Looking for recommendations for a home organizer in the Essex County area who has experience working with aging adults and more significant\u2026",
+"why": ""
+},
 {
 "id": "t3_1yvzxf7",
 "title": "AI is Changing this FOREVER",
@@ -13283,44 +13319,8 @@
 "lists": [],
 "snippet": "Each year, the NYC Rent Guidelines Board publishes public PDFs of buildings containing rent-stabilized buildings , but they're only available as\u2026",
 "why": ""
-},
-{
-"id": "t3_1yt8vo1",
-"title": "Seeking a month-to-month lease or flexible sublet for January with possibility to extend",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yt8vo1/seeking_a_monthtomonth_lease_or_flexible_sublet/",
-"t": 1798229840,
-"author": "",
-"lists": [],
-"snippet": "Hello! My name is Joseph, and I'm a recent college graduate! I'm a 22 year old trans guy with a love of plants, terrarium building, art, ...",
-"why": ""
-},
-{
-"id": "t3_1ytbq2c",
-"title": "Asset qualification to rent vs 40x rule",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ytbq2c/asset_qualification_to_rent_vs_40x_rule/",
-"t": 1798229840,
-"author": "",
-"lists": [],
-"snippet": "A million is not significant, not in nyc. If it's all cash, perhaps some smaller landlords would be ok. But if it's tied to some type of retirement ...",
-"why": ""
-},
-{
-"id": "t3_1yt5a3e",
-"title": "Possible to find a room reasonable distance to path for ~2k?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yt5a3e/possible_to_find_a_room_reasonable_distance_to/",
-"t": 1798229840,
-"author": "",
-"lists": [],
-"snippet": "I'm looking to move to Manhattan next year. I work in NJ right off a path station and want to reverse commute. How unreasonable is it to find a ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 158
 }
