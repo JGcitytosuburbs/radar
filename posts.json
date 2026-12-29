@@ -1,8 +1,22 @@
 {
-"checked": 1798577463,
+"checked": 1798578428,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ywp8d8",
+"title": "Moving to Jersey?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ywp8d8/moving_to_jersey/",
+"t": 1798578417,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hey I'm thinking about moving to Jersey next year. I would be moving with 1 small dog, 2 cats, my mom(54),and me(21) I was wondering what areas ...",
+"why": ""
+},
 {
 "id": "t3_1ywiopb",
 "title": "ISO 2bed Apt $4000, 1/15-2/1 Move-In",
@@ -170,7 +184,7 @@
 "lists": [
 "nj"
 ],
-"snippet": "I'm looking to move to jersey towards the end of 2027. Where are the best, affordable places for me to live? Bonus points for safe areas.",
+"snippet": "Are you looking to purchase or to rent? Do you have a car? Do you need to be close to a train station? Do you have pets?",
 "why": ""
 },
 {
@@ -1794,7 +1808,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 30
+"count": 31
 },
 {
 "key": "commute",
@@ -1826,31 +1840,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrw0n2",
-"t": 1798045310,
-"topics": []
-},
-{
-"id": "t3_1yrvgs8",
-"t": 1798045310,
-"topics": []
-},
-{
-"id": "t3_1yrxgwy",
-"t": 1798045310,
-"topics": []
-},
-{
-"id": "t3_1yrvyy4",
-"t": 1798045310,
-"topics": []
-},
-{
-"id": "t3_1yrwdqn",
-"t": 1798045310,
-"topics": []
-},
 {
 "id": "t3_1yr7n5l",
 "t": 1798045316,
@@ -6044,9 +6033,120 @@
 "id": "t3_1ywj1ye",
 "t": 1798575294,
 "topics": []
+},
+{
+"id": "t3_1ywq2hk",
+"t": 1798578375,
+"topics": []
+},
+{
+"id": "t3_1ywqago",
+"t": 1798578375,
+"topics": []
+},
+{
+"id": "t3_1ywquus",
+"t": 1798578379,
+"topics": []
+},
+{
+"id": "t3_1ywqtr6",
+"t": 1798578386,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ywp8d8",
+"t": 1798578417,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywqtr6",
+"title": "Looking for a sublet from February through April",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywqtr6/looking_for_a_sublet_from_february_through_april/",
+"t": 1798578386,
+"author": "",
+"lists": [],
+"snippet": "Budget is between 2500-3250. Looking for a studio/ 1BR.",
+"why": ""
+},
+{
+"id": "t3_1ywoxjx",
+"title": "Go the Keys - we did it! Ireland, 400k, 3.2%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywoxjx/go_the_keys_we_did_it_ireland_400k_32/",
+"t": 1798578384,
+"author": "",
+"lists": [],
+"snippet": "118 votes, 11 comments. Finally got the keys before starting a new year!",
+"why": ""
+},
+{
+"id": "t3_1ywqdqk",
+"title": "The previous owner asked if he could come over to see the first snowfall from our living room",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywqdqk/the_previous_owner_asked_if_he_could_come_over_to/",
+"t": 1798578384,
+"author": "",
+"lists": [],
+"snippet": "I have been at my home 5 years and one of the purest joys of ownership has been watching snow fall down the street through a set of corner windows.",
+"why": ""
+},
+{
+"id": "t3_1ywqdml",
+"title": "Did anyone intentionally buy a house smaller than the apartment they were renting?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywqdml/did_anyone_intentionally_buy_a_house_smaller_than/",
+"t": 1798578384,
+"author": "",
+"lists": [],
+"snippet": "Everyone keeps telling me I'll regret going smaller but having a driveway, a little backyard and nobody living above me sounds like a massive upgrade ...",
+"why": ""
+},
+{
+"id": "t3_1ywquus",
+"title": "NJJ Tuesday Edition -- Anonymous \"Spaghetti Country\" Songwriter Donates Christmas Song to JC",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywquus/njj_tuesday_edition_anonymous_spaghetti_country/",
+"t": 1798578379,
+"author": "",
+"lists": [],
+"snippet": "Reportedly motivated by an inebriated burst of civic generosity, a local Western musician of Italian heritage has told NJJ the details of his gift ...",
+"why": ""
+},
+{
+"id": "t3_1ywq2hk",
+"title": "What's going on in Nanunet? Train stopped for 10 mins, stuck on 26 mins.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywq2hk/whats_going_on_in_nanunet_train_stopped_for_10/",
+"t": 1798578375,
+"author": "",
+"lists": [],
+"snippet": "I've been waiting for a River Edge one for hours. The last one was at like 12:53 and now this one is running late for no reason.",
+"why": ""
+},
+{
+"id": "t3_1ywqago",
+"title": "DMV out of state transfer question",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywqago/dmv_out_of_state_transfer_question/",
+"t": 1798578375,
+"author": "",
+"lists": [],
+"snippet": "Hello! I moved from FL to NJ a while ago and although I spend time in both it makes more sense for me to have a NJ license again. With that being\u2026",
+"why": ""
+},
 {
 "id": "t3_1ywp88i",
 "title": "Moving to Jersey?",
@@ -10528,11 +10628,11 @@
 "title": "Worried about AI Taking My Job - Should I Still Try and Buy a House?",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yuzwon/worried_about_ai_taking_my_job_should_i_still_try/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yuzwon/worried_about_ai_taking_my_job_should_i_still_try/video/",
 "t": 1798413639,
 "author": "",
 "lists": [],
-"snippet": "21 votes, 56 comments. My partner and I are early 20s, recent college grads, both software engineers in the Northeast USA. We make about 200k\u2026",
+"snippet": "127 votes, 227 comments. My partner and I are early 20s, recent college grads, both software engineers in the Northeast USA. We make about 200k\u2026",
 "why": ""
 },
 {
@@ -13162,92 +13262,8 @@
 "lists": [],
 "snippet": "Please be careful with your dogs and children around those little parks by ps16. There tons of dead squirrels inside trees and on the grounds.",
 "why": ""
-},
-{
-"id": "t3_1yu7bsk",
-"title": "How's the PATH commute? Is ferry a better option?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yu7bsk/hows_the_path_commute_is_ferry_a_better_option/",
-"t": 1798316353,
-"author": "",
-"lists": [],
-"snippet": "I currently live in LIC with a roommate, but I'm hoping to get my own place and have been considering Journal Square in Jersey City as one of my\u2026",
-"why": ""
-},
-{
-"id": "t3_1yu8kb5",
-"title": "How do I legally control squirrels in this state?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yu8kb5/how_do_i_legally_control_squirrels_in_this_state/",
-"t": 1798316348,
-"author": "",
-"lists": [],
-"snippet": "I have a major squirrel problem on my property thanks to the neighborhood asshole feeding them peanuts. It's attracted rats and mice, ...",
-"why": ""
-},
-{
-"id": "https://247sports.com/article/pitt-volleyball-keegan-cook-dan-fisher-294841242/",
-"title": "Keegan Cook joins Pitt Volleyball as top assistant/GM without many moves to make",
-"sub": "",
-"where": "247sports.com",
-"url": "https://247sports.com/article/pitt-volleyball-keegan-cook-dan-fisher-294841242/",
-"t": 1798316011,
-"author": "",
-"lists": [],
-"snippet": "Few players expected to depart as Pitt finalizes roster for 2027 season. James Santelli 7 hrs 3. Fenway Bowl Picks: James Madison vs.",
-"why": ""
-},
-{
-"id": "https://www.prizepicks.com/playbook-article/james-madison-vs-pittsburgh-prediction-picks-fenway-bowl-december-24",
-"title": "James Madison vs. Pittsburgh Prediction, Christmas Eve Picks - 12/24/26 - PrizePicks",
-"sub": "",
-"where": "prizepicks.com",
-"url": "https://www.prizepicks.com/playbook-article/james-madison-vs-pittsburgh-prediction-picks-fenway-bowl-december-24",
-"t": 1798315328,
-"author": "",
-"lists": [],
-"snippet": "Our James Madison vs. Pittsburgh prediction and picks for the Fenway Bowl on Saturday, December 26, are headlined by JC Evans and Blue Hicks.",
-"why": ""
-},
-{
-"id": "https://www.newsbreak.com/cbs-sports-1740733/5092398902032-james-madison-vs-pittsburgh-odds-prediction-time-2026-fenway-bowl-picks-from-proven-model",
-"title": "James Madison vs. Pittsburgh odds, prediction, time: 2026 Fenway Bowl picks from proven model",
-"sub": "",
-"where": "newsbreak.com",
-"url": "https://www.newsbreak.com/cbs-sports-1740733/5092398902032-james-madison-vs-pittsburgh-odds-prediction-time-2026-fenway-bowl-picks-from-proven-model",
-"t": 1798314825,
-"author": "",
-"lists": [],
-"snippet": "Pittsburgh vs. James Madison odds. James Madison vs. Pittsburgh spread. James Madison -8. James Madison vs.",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=HUhAFCG_pNY",
-"title": "Pittsburgh vs James Madison LIVE | College Football LIVE | NCAAF LIVE - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=HUhAFCG_pNY",
-"t": 1798314822,
-"author": "",
-"lists": [],
-"snippet": "... Madison vs Pittsburgh James Madison vs Pittsburgh College Football College Football College Football LIVE NCAAF LIVE NCAAF NCAA Football NCAA ...",
-"why": ""
-},
-{
-"id": "https://x.com/rsd4444/status/2136893631751688422",
-"title": "Dr. Steve (not a doctor) on X: \"College football is back in full swing! Today's bowl game lineup",
-"sub": "",
-"where": "x.com",
-"url": "https://x.com/rsd4444/status/2136893631751688422",
-"t": 1798314519,
-"author": "",
-"lists": [],
-"snippet": "Today's bowl game lineup: 2:00 PM James Madison vs. Pittsburgh 5:30 PM Marshall vs. Central Michigan 7:30 PM Minnesota vs. UCF ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 149
+"checked_today": 150
 }
