@@ -1,8 +1,22 @@
 {
-"checked": 1798502717,
+"checked": 1798506020,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yvzq5o",
+"title": "live in NJ, commute to NYC easy",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yvzq5o/live_in_nj_commute_to_nyc_easy/",
+"t": 1798505980,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "We have a furnished room available in RAHWAY from Feb 3rd about ~$1K with shared utilities (2 other guys) 40 mins from Penn Station in-unit ...",
+"why": ""
+},
 {
 "id": "t3_1yvytt9",
 "title": "Looking for studio, 1bed, or room close to Prospect Park",
@@ -1758,35 +1772,6 @@
 ],
 "snippet": "Hi all- I'm going to be looking for a lease takeover in March or April if anyone knows of anything that will be coming up.",
 "why": ""
-},
-{
-"id": "t3_1yl0goz",
-"title": "Struggling w/ Apartment Search on StreetEasy",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yl0goz/struggling_w_apartment_search_on_streeteasy/",
-"t": 1797294246,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "I am looking to relocate to Manhattan. I have been looking for a 1BR in East Village for <$4K for several weeks now. I find a couple of promising\u2026",
-"why": ""
-},
-{
-"id": "t3_1yl1oem",
-"title": "Advice on where to move in NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yl1oem/advice_on_where_to_move_in_nj/",
-"t": 1797294239,
-"author": "",
-"lists": [
-"best",
-"nj"
-],
-"snippet": "Hello, This is gonna be rough lol. I am looking for suggestions on areas I should consider moving to in NJ, and I think I might be asking for to ...",
-"why": "Moving to New Jersey"
 }
 ],
 "moves": [
@@ -1865,7 +1850,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 31
+"count": 32
 },
 {
 "key": "afford",
@@ -1873,11 +1858,11 @@
 },
 {
 "key": "schools",
-"count": 23
+"count": 24
 },
 {
 "key": "family",
-"count": 15
+"count": 14
 },
 {
 "key": "taxes",
@@ -1897,38 +1882,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yr76l3",
-"t": 1797965887,
-"topics": []
-},
-{
-"id": "t3_1yr5ipi",
-"t": 1797965887,
-"topics": []
-},
-{
-"id": "t3_1yr7cmf",
-"t": 1797967696,
-"topics": []
-},
-{
-"id": "t3_1yr6byh",
-"t": 1797967696,
-"topics": []
-},
-{
-"id": "t3_1yr7a7d",
-"t": 1797970397,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yr5gwo",
-"t": 1797970403,
-"topics": []
-},
 {
 "id": "t3_1yr2bst",
 "t": 1797970403,
@@ -6117,9 +6070,91 @@
 "id": "t3_1yvzf2s",
 "t": 1798502666,
 "topics": []
+},
+{
+"id": "t3_1yw0um9",
+"t": 1798505974,
+"topics": []
+},
+{
+"id": "t3_1yw0sre",
+"t": 1798505974,
+"topics": []
+},
+{
+"id": "t3_1yw072a",
+"t": 1798505980,
+"topics": []
+},
+{
+"id": "t3_1yvzq5o",
+"t": 1798505980,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yvxt1i",
+"t": 1798505980,
+"topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7435258-madison-vs-chatham",
+"t": 1798495549,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yw072a",
+"title": "Downtown Brooklyn high-floor studio sublet \u2014 $3400/mo, flexible Jan 2027 move-in ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yw072a/downtown_brooklyn_highfloor_studio_sublet_3400mo/",
+"t": 1798505980,
+"author": "",
+"lists": [],
+"snippet": "Hi all \u2014 subletting my high-floor studio in Downtown Brooklyn, right across from NYU Tandon near Gold St & Prince St. Rent: $3400/month Move-in\u2026",
+"why": ""
+},
+{
+"id": "t3_1yvxt1i",
+"title": "Is Settle Living/June etc really that bad?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yvxt1i/is_settle_livingjune_etc_really_that_bad/",
+"t": 1798505980,
+"author": "",
+"lists": [],
+"snippet": "Haven't seen many positive reviews of Settle living and June homes on reddit, but I'm wondering how bad it could really be for a short term ...",
+"why": ""
+},
+{
+"id": "t3_1yw0um9",
+"title": "Looking for a hair colorist specializing in dark brunette hair in NYC/NJ (no bleach)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yw0um9/looking_for_a_hair_colorist_specializing_in_dark/",
+"t": 1798505974,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm Indian and have naturally black hair. I'm planning to color my hair and looking for an experienced hairstylist in New York City ...",
+"why": ""
+},
+{
+"id": "t3_1yw0sre",
+"title": "CLEANING OUT YOUR CLOSET? I'D LOVE TO HELP!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yw0sre/cleaning_out_your_closet_id_love_to_help/",
+"t": 1798505974,
+"author": "",
+"lists": [],
+"snippet": "Women's clothing. Dresses and skirts. Jackets and coats. Vintage and unique pieces. Shoes and accessories. Clothing should be clean and in wearable ...",
+"why": ""
+},
 {
 "id": "t3_1yvyuqt",
 "title": "dmv address change question",
@@ -6154,6 +6189,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi! Looking for recommendations for a home organizer in the Essex County area who has experience working with aging adults and more significant\u2026",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/madison-high-school-rexburg-id/gam86cb99a36f",
+"title": "Madison vs Green River - Girls Freshman Basketball 12/28/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/madison-high-school-rexburg-id/gam86cb99a36f",
+"t": 1798502619,
+"author": "",
+"lists": [],
+"snippet": "Watch the Madison vs Green River - Girls Freshman Basketball 12/28/2026 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -6262,6 +6309,18 @@
 "author": "",
 "lists": [],
 "snippet": "If you are having a NYE party and would like to add live music solo guitar looper I am available. Please DM me for specifics/details. Thanks.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/il/basketball/game/madison-vs-midwest-central-manito/12-28-2026/?c=96a5794d-4be7-4234-8184-1e787cde1ee4",
+"title": "Madison vs Midwest Central | Basketball | 12/28/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/il/basketball/game/madison-vs-midwest-central-manito/12-28-2026/?c=96a5794d-4be7-4234-8184-1e787cde1ee4",
+"t": 1798499254,
+"author": "",
+"lists": [],
+"snippet": "The Madison varsity basketball team is at their neutral tournament game vs. Midwest Central (Manito, IL). Tomahawk. More league games.",
 "why": ""
 },
 {
@@ -6502,6 +6561,18 @@
 "author": "",
 "lists": [],
 "snippet": "Looking for recommendations for a great esthetician or med spa for bridal skincare! Preferably Union, Essex, Hudson, or Passaic County, ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7435258-madison-vs-chatham",
+"title": "Madison vs Chatham Girls Basketball - Dec 29, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7435258-madison-vs-chatham",
+"t": 1798495549,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Chatham New Jersey game on Dec 29, 2026.",
 "why": ""
 },
 {
@@ -13235,92 +13306,8 @@
 "lists": [],
 "snippet": "View the preview from the Madison vs New Providence New Jersey game on Dec 26, 2026.",
 "why": ""
-},
-{
-"id": "t3_1ytje7u",
-"title": "Moving Sale \u2013 Jersey City: Everything Must Go! IKEA Furniture, HP Monitors, Nespresso ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytje7u/moving_sale_jersey_city_everything_must_go_ikea/",
-"t": 1798236617,
-"author": "",
-"lists": [],
-"snippet": "Happy Holiday guys! I'm relocating out of state soon and selling a bunch of furniture, electronics, and household items at affordable prices\u2026",
-"why": ""
-},
-{
-"id": "t3_1ytk9xf",
-"title": "LEASE TAKEOVER | UPPER WEST SIDE, NYC | JAN/FEB 2027",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ytk9xf/lease_takeover_upper_west_side_nyc_janfeb_2027/",
-"t": 1798235676,
-"author": "",
-"lists": [],
-"snippet": "Lease ends: September 2027. Monthly rent: $5,495. Amenities: $95/month (optional). Apartment & Location: Modern, bright apartment with beautiful ...",
-"why": ""
-},
-{
-"id": "t3_1ytiz09",
-"title": "Sun direction",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ytiz09/sun_direction/",
-"t": 1798235676,
-"author": "",
-"lists": [],
-"snippet": "Hi! I read a post about having floor to ceiling windows. That looked really great on paper, but living in it was like living in a glass hot house ...",
-"why": ""
-},
-{
-"id": "t3_1ytiwjw",
-"title": "sunny, quiet, rent-stabilized 1BR in chinatown/LES for $2575! 2 min walk to the F train",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ytiwjw/sunny_quiet_rentstabilized_1br_in_chinatownles/",
-"t": 1798235676,
-"author": "",
-"lists": [],
-"snippet": "sadly i'm leaving my awesome one bedroom on the chinatown LES border to shorten my commute to my art studio in Brooklyn. i've really loved living\u2026",
-"why": ""
-},
-{
-"id": "t3_1ytjncf",
-"title": "Chinese food? - newjersey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytjncf/chinese_food/video/",
-"t": 1798235665,
-"author": "",
-"lists": [],
-"snippet": "Real conversation voiced by AI. Upvote 32. Downvote 52 Go to comments. Share \u00b7 Best Chinese food? r/federalway. \u2022 2mo ago. Best Chinese food?",
-"why": ""
-},
-{
-"id": "https://cfb.app/26/james-madison-vs-pittsburgh",
-"title": "James Madison vs Pittsburgh 2026 - CFB APP",
-"sub": "",
-"where": "cfb.app",
-"url": "https://cfb.app/26/james-madison-vs-pittsburgh",
-"t": 1798232661,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh game preview: kickoff time, venue, and the live score, stats, and public picks once the 2026 game starts.",
-"why": ""
-},
-{
-"id": "t3_1ytdeio",
-"title": "I put all NYC rent-stabilized buildings into a searchable Google Sheet (with coordinates)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ytdeio/i_put_all_nyc_rentstabilized_buildings_into_a/",
-"t": 1798229840,
-"author": "",
-"lists": [],
-"snippet": "Each year, the NYC Rent Guidelines Board publishes public PDFs of buildings containing rent-stabilized buildings , but they're only available as\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 158
+"checked_today": 160
 }
