@@ -1,5 +1,5 @@
 {
-"checked": 1798578428,
+"checked": 1798579328,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1840,11 +1840,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yr7n5l",
-"t": 1798045316,
-"topics": []
-},
 {
 "id": "t3_1yrrvru",
 "t": 1798045316,
@@ -6060,6 +6055,11 @@
 "id": "t3_1ywp8d8",
 "t": 1798578417,
 "topics": []
+},
+{
+"id": "https://www.flowrestling.org/events/16560033/videos",
+"t": 1798577901,
+"topics": []
 }
 ],
 "held": [
@@ -6145,6 +6145,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hello! I moved from FL to NJ a while ago and although I spend time in both it makes more sense for me to have a NJ license again. With that being\u2026",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/events/16560033/videos",
+"title": "60th Annual Gary Vittorio Classic - Videos - FloWrestling",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/events/16560033/videos",
+"t": 1798577901,
+"author": "",
+"lists": [],
+"snippet": "... Morristown vs Joe DiPompeo, Mountain Lakes. 7:20. Dec 29, 2026. 175 lbs 1st Place Match - Evan Curnow, Morristown vs Joe DiPompeo, Mountain Lakes.",
 "why": ""
 },
 {
@@ -7081,6 +7093,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Montclair varsity soccer team has an away tournament match @ Birmingham (Lake Balboa, CA) today @ 11a. West Valley. More league games.",
+"why": ""
+},
+{
+"id": "https://masshshockey.com/games/65471",
+"title": "Cape Tech/Chatham vs Avon/Holbrook 3-6, Jan 21, 2004 - Mass High School Hockey",
+"sub": "",
+"where": "masshshockey.com",
+"url": "https://masshshockey.com/games/65471",
+"t": 1798531130,
+"author": "",
+"lists": [],
+"snippet": "All-time series ... Cape Tech/Chatham leads 10-8-3 in 21 meetings since 1975-76. ... Something wrong? A wrong score, date, time or rink: tell us and we ...",
 "why": ""
 },
 {
@@ -13238,32 +13262,8 @@
 "lists": [],
 "snippet": "Seth Cromwell finishes drives, Corey Scott gets open downfield, and Pittsburgh's offense stays stuck. James Madison vs. Pittsburgh Predictions. Pick # ...",
 "why": ""
-},
-{
-"id": "t3_1yu7wo4",
-"title": "**Short Term Sublease*** Greenpoint Jan 15- Feb 16",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yu7wo4/short_term_sublease_greenpoint_jan_15_feb_16/",
-"t": 1798316360,
-"author": "",
-"lists": [],
-"snippet": "1 bed in a 2 bed 1 bath apartment in greenpoint! Room is fully furnished with a queen bed, makeup vanity, dresser.",
-"why": ""
-},
-{
-"id": "t3_1yu79lc",
-"title": "Possible rodent poisoning in the area",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yu79lc/possible_rodent_poisoning_in_the_area/",
-"t": 1798316353,
-"author": "",
-"lists": [],
-"snippet": "Please be careful with your dogs and children around those little parks by ps16. There tons of dead squirrels inside trees and on the grounds.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 150
+"checked_today": 148
 }
