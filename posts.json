@@ -1,5 +1,5 @@
 {
-"checked": 1798548488,
+"checked": 1798549377,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1788,7 +1788,7 @@
 },
 {
 "key": "schools",
-"count": 24
+"count": 25
 },
 {
 "key": "family",
@@ -1812,21 +1812,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrfe78",
-"t": 1797990232,
-"topics": []
-},
-{
-"id": "t3_1yrfdo4",
-"t": 1797990232,
-"topics": []
-},
-{
-"id": "t3_1yrfpbo",
-"t": 1797991135,
-"topics": []
-},
 {
 "id": "t3_1yrfqjl",
 "t": 1797991135,
@@ -6036,6 +6021,23 @@
 "id": "https://www.nj.com/highschoolsports/2026/12/ice-hockey-results-and-recaps-for-dec-29.html",
 "t": 1798545095,
 "topics": []
+},
+{
+"id": "https://www.statisnostics.com/city-rankings/compare?cities=3442510,1718992",
+"t": 1798530901,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/barstow-vs-montclair/freshman/12-29-2026/?c=444402aa-13d3-4421-8d24-043cfc17c2ef",
+"t": 1798523568,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/atascadero-high-school-atascadero-ca/gam24b2c71efc",
+"t": 1798507073,
+"topics": []
 }
 ],
 "held": [
@@ -6193,6 +6195,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Montclair varsity soccer team has an away tournament match @ Birmingham (Lake Balboa, CA) today @ 11a. West Valley. More league games.",
+"why": ""
+},
+{
+"id": "https://www.statisnostics.com/city-rankings/compare?cities=3442510,1718992",
+"title": "Madison vs Deerfield: Which City Is Better? (2026) - StatisNostics",
+"sub": "",
+"where": "statisnostics.com",
+"url": "https://www.statisnostics.com/city-rankings/compare?cities=3442510,1718992",
+"t": 1798530901,
+"author": "",
+"lists": [],
+"snippet": "Madison, NJ (A+) vs. Deerfield, IL (A+): Madison scores highest overall. Compare 120 data points side by side: cost of living, safety, schools, ...",
 "why": ""
 },
 {
@@ -6361,6 +6375,30 @@
 "author": "",
 "lists": [],
 "snippet": "House has been listed for just under a month. It was originally $339k, but they lowered it $10k already. Sellers want/need to be out by end of January ...",
+"why": ""
+},
+{
+"id": "https://www.aol.com/articles/joplin-comeback-attempt-falls-short-040830000.html",
+"title": "Joplin's comeback attempt falls short against Huntsville - AOL.com",
+"sub": "",
+"where": "aol.com",
+"url": "https://www.aol.com/articles/joplin-comeback-attempt-falls-short-040830000.html",
+"t": 1798523866,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Coppin State Preview: Dukes Put Three-Game Winning Streak on Line vs. Reeling Eagles \u00b7 Eagles Wire. Marvin Harrison Jr. returns to ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/barstow-vs-montclair/freshman/12-29-2026/?c=444402aa-13d3-4421-8d24-043cfc17c2ef",
+"title": "Montclair vs Barstow | Basketball | 12/29/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/barstow-vs-montclair/freshman/12-29-2026/?c=444402aa-13d3-4421-8d24-043cfc17c2ef",
+"t": 1798523568,
+"author": "",
+"lists": [],
+"snippet": "The Montclair freshman basketball team has an away non-conference game @ Barstow (CA) today @ 11a. Scorekeeper. Barstow. No Scorekeeper.",
 "why": ""
 },
 {
@@ -6913,6 +6951,18 @@
 "author": "",
 "lists": [],
 "snippet": "98 votes, 40 comments. Was on 206 in Mount Olive facing East. Quite a light show. Must be some power plant explosion?",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/atascadero-high-school-atascadero-ca/gam24b2c71efc",
+"title": "Montclair vs Atascadero - Boys Varsity Basketball 12/28/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/atascadero-high-school-atascadero-ca/gam24b2c71efc",
+"t": 1798507073,
+"author": "",
+"lists": [],
+"snippet": "Watch the Montclair vs Atascadero - Boys Varsity Basketball 12/28/2026 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -13190,56 +13240,8 @@
 "lists": [],
 "snippet": "Broke this thing but it seems cosmetic. Not sure if it needs repaired or how much that will be.",
 "why": ""
-},
-{
-"id": "t3_1yty3iw",
-"title": "We made it ! Switzerland, Fribourg canton, 1.38m, 1.7%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yty3iw/we_made_it_switzerland_fribourg_canton_138m_17/",
-"t": 1798296725,
-"author": "",
-"lists": [],
-"snippet": "Wow such a great price for this property. 1.7% rate, haven't seen that since 2019.",
-"why": ""
-},
-{
-"id": "https://www.si.com/betting/james-madison-vs-pitt-prediction-odds-and-key-players-for-college-football-fenway-bowl-2026",
-"title": "James Madison vs. Pitt Prediction, Odds and Key Players for College Football Fenway Bowl",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/betting/james-madison-vs-pitt-prediction-odds-and-key-players-for-college-football-fenway-bowl-2026",
-"t": 1798296009,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pitt Odds, Spread and Total \u00b7 James Madison: -198 \u00b7 Pitt: +164.",
-"why": ""
-},
-{
-"id": "https://cjsportsradio.com/2026/12/26/holiday-time-means-tournament-showcase-time-for-gmc-somerset-county-girls-basketball-teams/",
-"title": "Holiday time means tournament, showcase time for GMC, Somerset County girls' basketball teams",
-"sub": "",
-"where": "cjsportsradio.com",
-"url": "https://cjsportsradio.com/2026/12/26/holiday-time-means-tournament-showcase-time-for-gmc-somerset-county-girls-basketball-teams/",
-"t": 1798295606,
-"author": "",
-"lists": [],
-"snippet": "Saturday: Union Catholic vs. Pascack Valley, 10 am \u00b7 Saturday: Westfield vs. Union City, 11:30 am \u00b7 Franklin vs. St. John Vianney, 1 pm \u00b7 Saturday: ...",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/people/0DvBDRX1muZK91yoD-eli-gunderson/videos",
-"title": "Eli Gunderson - FloWrestling",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/people/0DvBDRX1muZK91yoD-eli-gunderson/videos",
-"t": 1798295522,
-"author": "",
-"lists": [],
-"snippet": "Round 2 - Rion Tribble, Green Canyon vs Eli Gunderson, Herriman \u00b7 138 lbs Champ. Round 1 - Xander Crawford, Westfield vs Eli Gunderson, Herriman.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 154
+"checked_today": 157
 }
