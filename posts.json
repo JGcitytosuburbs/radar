@@ -1,5 +1,5 @@
 {
-"checked": 1798508683,
+"checked": 1798509591,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1854,16 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yr830t",
-"t": 1797973110,
-"topics": []
-},
-{
-"id": "t3_1yr9uq5",
-"t": 1797973110,
-"topics": []
-},
 {
 "id": "t3_1yr8yt9",
 "t": 1797974908,
@@ -6078,9 +6068,43 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yw2epf",
+"t": 1798509549,
+"topics": []
+},
+{
+"id": "t3_1yw1757",
+"t": 1798509549,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yw2epf",
+"title": "RedFin Success?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yw2epf/redfin_success/",
+"t": 1798509549,
+"author": "",
+"lists": [],
+"snippet": "Has anyone used Redfin for rentals and actually had success? I see a lot of really nice apartments that seem too good to be true on there...",
+"why": ""
+},
+{
+"id": "t3_1yw1757",
+"title": "Harlem unit still available, now $2495!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yw1757/harlem_unit_still_available_now_2495/",
+"t": 1798509549,
+"author": "",
+"lists": [],
+"snippet": "hey how can i reach out for the unit ?",
+"why": ""
+},
 {
 "id": "t3_1yw2edy",
 "title": "First time buyer on fence with auction",
@@ -13256,32 +13280,8 @@
 "lists": [],
 "snippet": "Was curious about this. Figured I'd ask in here considering we have the highest driving age...",
 "why": ""
-},
-{
-"id": "t3_1ytnku3",
-"title": "Internet out?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytnku3/internet_out/",
-"t": 1798248724,
-"author": "",
-"lists": [],
-"snippet": "Anyone in Morris county w.o internet ? The weather wasn't even bad.",
-"why": ""
-},
-{
-"id": "https://get.nfhsnetwork.com/events/mansfield-summit-high-school-arlington-tx/gam3d543cfdef",
-"title": "M'field Summit vs Arlington High - Boys Junior Varsity Soccer 01/19/2027 - NFHS Network",
-"sub": "",
-"where": "get.nfhsnetwork.com",
-"url": "https://get.nfhsnetwork.com/events/mansfield-summit-high-school-arlington-tx/gam3d543cfdef",
-"t": 1798248075,
-"author": "",
-"lists": [],
-"snippet": "Watch the M'field Summit vs Arlington High - Boys Junior Varsity Soccer 01/19/2027 live and on demand online on the NFHS Network.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 166
+"checked_today": 167
 }
