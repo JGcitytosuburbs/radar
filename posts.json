@@ -1,8 +1,36 @@
 {
-"checked": 1798516063,
+"checked": 1798516804,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yvrbzq",
+"title": "How do I find people to live with as a non-student?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yvrbzq/how_do_i_find_people_to_live_with_as_a_nonstudent/",
+"t": 1798516758,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Since you'd only be here a semester, look at sublets and short-term room rentals instead of a standard lease, because most regular leases run 12 ...",
+"why": ""
+},
+{
+"id": "t3_1yw5p57",
+"title": "Which neighborhoods in Queens to consider?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yw5p57/which_neighborhoods_in_queens_to_consider/",
+"t": 1798516758,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "For a 21yo M, working 3d a week in Midtown Manhattan, with a commute less than an hour, and in the $2000-$2500 range for a studio or 1BR? Ideally\u2026",
+"why": ""
+},
 {
 "id": "t3_1yvzq5o",
 "title": "live in NJ, commute to NYC easy",
@@ -1837,11 +1865,11 @@
 "count": 13
 },
 {
-"key": "taxes",
-"count": 4
+"key": "towns",
+"count": 5
 },
 {
-"key": "towns",
+"key": "taxes",
 "count": 4
 },
 {
@@ -1854,23 +1882,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrcc36",
-"t": 1797981513,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yrcne1",
-"t": 1797981513,
-"topics": []
-},
-{
-"id": "t3_1yrda3r",
-"t": 1797981513,
-"topics": []
-},
 {
 "id": "t3_1yrdmyp",
 "t": 1797981517,
@@ -6076,9 +6087,51 @@
 "id": "t3_1yw1j4d",
 "t": 1798514053,
 "topics": []
+},
+{
+"id": "t3_1yvrbzq",
+"t": 1798516758,
+"topics": []
+},
+{
+"id": "t3_1yw5p57",
+"t": 1798516758,
+"topics": [
+"commute",
+"towns"
+]
+},
+{
+"id": "t3_1yvs6ws",
+"t": 1798516758,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yvs6ws",
+"title": "Harlem (between 125st and 135st) for someone that has never lived in NYC? :)",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yvs6ws/harlem_between_125st_and_135st_for_someone_that/",
+"t": 1798516758,
+"author": "",
+"lists": [],
+"snippet": "I'm moving to NYC for work and study. I'm thinking about moving to Harlem or Mott Haven. Opinions? I don't have a clue about neighborhoods being\u2026",
+"why": ""
+},
+{
+"id": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-arkansas-state/315197",
+"title": "Predictions for James Madison vs Arkansas State - 31/12/2026 - Forebet",
+"sub": "",
+"where": "forebet.com",
+"url": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-arkansas-state/315197",
+"t": 1798515519,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Arkansas State ; 5. Marshall, 14 ; 6. Appalachian State, 14 ; 7. Coastal Carolina, 15 ; 8. South Alabama, 14 ...",
+"why": ""
+},
 {
 "id": "t3_1yto2xk",
 "title": "What are the first things you should do after buying your first home?",
@@ -6632,6 +6685,18 @@
 "why": ""
 },
 {
+"id": "https://www.youtube.com/watch?v=dJ5c5WPJ2js",
+"title": "LIVE Westfield vs Pioneer - High School Basketball - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=dJ5c5WPJ2js",
+"t": 1798498312,
+"author": "",
+"lists": [],
+"snippet": "Westfield vs Pioneer - 2026 Virginia High School Basketball Live Stream : Westfield Bulldogs High School : Pioneer Panthers High School ...",
+"why": ""
+},
+{
 "id": "t3_1yvyme0",
 "title": "Which investment would you rather purchase ? Both for rental as well as resale value",
 "sub": "FirstTimeHomeBuyer",
@@ -7085,6 +7150,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi everyone, My son lives alone in StuyTown (near 20th St in Manhattan) and works long hours, so I'm helping him look for a reliable cleaner to ...",
+"why": ""
+},
+{
+"id": "https://www.athletic.net/TrackAndField/meet/492271/results/m/1/hj",
+"title": "Summit vs Notre Dame @ Summit 2023 - Mens Varsity High Jump Results - Track & Field Meet",
+"sub": "",
+"where": "athletic.net",
+"url": "https://www.athletic.net/TrackAndField/meet/492271/results/m/1/hj",
+"t": 1798489566,
+"author": "",
+"lists": [],
+"snippet": "Mens Varsity High Jump results from Summit vs Notre Dame @ Summit 2023 on April 4, 2023 at Summit, Fontana, CA.",
 "why": ""
 },
 {
@@ -13230,56 +13307,8 @@
 "lists": [],
 "snippet": "James Madison vs. Pitt Wasabi Fenway Bowl SATURDAY Kickoff: 2 p.m. Where: Fenway Park, Boston Capacity: 39213 TV: ESPN Radio: WBFD-FM 98.7 ...",
 "why": ""
-},
-{
-"id": "https://www.stamfordadvocate.com/sports/article/weekend-time-schedule-22597713.php",
-"title": "Weekend Time Schedule - Stamford Advocate",
-"sub": "",
-"where": "stamfordadvocate.com",
-"url": "https://www.stamfordadvocate.com/sports/article/weekend-time-schedule-22597713.php",
-"t": 1798256386,
-"author": "",
-"lists": [],
-"snippet": "Virginia vs. Northwestern at New York, noon. Fenway Bowl. James Madison vs. Pittsburgh at Boston, 2 p.m.. More For You.",
-"why": ""
-},
-{
-"id": "t3_1ytphku",
-"title": "Co Signer vs Guarantor",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ytphku/co_signer_vs_guarantor/",
-"t": 1798255106,
-"author": "",
-"lists": [],
-"snippet": "I make around the 35x not 40x. I don't know anyone who could be my guarantor. I can have my mom co-sign but she makes less than half of what I do\u2026",
-"why": ""
-},
-{
-"id": "t3_1ytn1g7",
-"title": "[Listing] 1 Room Sublet in Central Park North/Harlem ($1800) - Available Jan 1",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ytn1g7/listing_1_room_sublet_in_central_park_northharlem/",
-"t": 1798255106,
-"author": "",
-"lists": [],
-"snippet": "A few things about the place: -Large basement garden apartment in an elevator building on West 113th st. between Frederick Douglass and Adam Clayton.",
-"why": ""
-},
-{
-"id": "t3_1ytpe65",
-"title": "Where is the best Hot Chocolate in the area?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytpe65/where_is_the_best_hot_chocolate_in_the_area/",
-"t": 1798253843,
-"author": "",
-"lists": [],
-"snippet": "I have a hankering for Hot Chocolate. Where do you get your favorite?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 171
+"checked_today": 174
 }
