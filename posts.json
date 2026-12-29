@@ -1,5 +1,5 @@
 {
-"checked": 1798512296,
+"checked": 1798513195,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1826,7 +1826,7 @@
 },
 {
 "key": "afford",
-"count": 30
+"count": 31
 },
 {
 "key": "schools",
@@ -1834,7 +1834,7 @@
 },
 {
 "key": "family",
-"count": 14
+"count": 13
 },
 {
 "key": "taxes",
@@ -1854,48 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yr8yt9",
-"t": 1797974908,
-"topics": []
-},
-{
-"id": "t3_1yr64ga",
-"t": 1797974908,
-"topics": []
-},
-{
-"id": "t3_1yrc5vn",
-"t": 1797976713,
-"topics": []
-},
-{
-"id": "t3_1yrbwgl",
-"t": 1797976713,
-"topics": []
-},
-{
-"id": "t3_1yrb8ug",
-"t": 1797976713,
-"topics": []
-},
-{
-"id": "t3_1yrb6hm",
-"t": 1797978318,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yrbb6f",
-"t": 1797978320,
-"topics": []
-},
-{
-"id": "t3_1yrbsu9",
-"t": 1797978320,
-"topics": []
-},
 {
 "id": "t3_1yratp0",
 "t": 1797978320,
@@ -6078,9 +6036,147 @@
 "id": "t3_1yw1757",
 "t": 1798509549,
 "topics": []
+},
+{
+"id": "t3_1yw36gn",
+"t": 1798513145,
+"topics": []
+},
+{
+"id": "t3_1yw3kwz",
+"t": 1798513145,
+"topics": []
+},
+{
+"id": "t3_1yvayle",
+"t": 1798513145,
+"topics": []
+},
+{
+"id": "t3_1yw419z",
+"t": 1798513145,
+"topics": []
+},
+{
+"id": "t3_1yw1czy",
+"t": 1798513147,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yvqsjg",
+"t": 1798513147,
+"topics": []
+},
+{
+"id": "t3_1yw3hb6",
+"t": 1798513155,
+"topics": []
+},
+{
+"id": "t3_1yw4jul",
+"t": 1798513155,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yw3hb6",
+"title": "Rent nyc",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yw3hb6/rent_nyc/",
+"t": 1798513155,
+"author": "",
+"lists": [],
+"snippet": "Whats the max I should be paying for rent making 150k in NYC? Need to move out of my boyfriends I feel stuck depending on him but I also take care ...",
+"why": ""
+},
+{
+"id": "t3_1yw4jul",
+"title": "How do people rent an apartment or a room in the US when they first arrive and have no ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yw4jul/how_do_people_rent_an_apartment_or_a_room_in_the/",
+"t": 1798513155,
+"author": "",
+"lists": [],
+"snippet": "Do landlords usually accept alternatives such as: Paying several months of rent upfront? Providing bank statements or proof of savings? Showing proof ...",
+"why": ""
+},
+{
+"id": "t3_1yw1czy",
+"title": "Real estate in Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yw1czy/real_estate_in_hoboken/",
+"t": 1798513147,
+"author": "",
+"lists": [],
+"snippet": "Me and my partner are thinking about buying a 1br apt next year in Hoboken. Is 500k budget unrealistic? The only thing I would want the apartment ...",
+"why": ""
+},
+{
+"id": "t3_1yvqsjg",
+"title": "Window Winterization",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yvqsjg/window_winterization/",
+"t": 1798513147,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have a recommendation for a handyman or company that can winterize our windows? Our windows are pretty old and big so I'm worried I ...",
+"why": ""
+},
+{
+"id": "t3_1yw36gn",
+"title": "How are yall holding up with all the flooding?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw36gn/how_are_yall_holding_up_with_all_the_flooding/",
+"t": 1798513145,
+"author": "",
+"lists": [],
+"snippet": "I'm from PA but go to college in NJ and am home for the holiday.. how are yall holding up?",
+"why": ""
+},
+{
+"id": "t3_1yw3kwz",
+"title": "Being homeless in Ocean county nj vs Cumberland county nj",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw3kwz/being_homeless_in_ocean_county_nj_vs_cumberland/",
+"t": 1798513145,
+"author": "",
+"lists": [],
+"snippet": "I was living in bayville NJ before my mother died before Christmas. Now I'm living in Cumberland county nj Millville NJ with my sister her ...",
+"why": ""
+},
+{
+"id": "t3_1yvayle",
+"title": "Eventbrite upcoming events in New Jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yvayle/eventbrite_upcoming_events_in_new_jersey/",
+"t": 1798513145,
+"author": "",
+"lists": [],
+"snippet": "Looking for something to do in New Jersey? Whether you're a local, new in town or just cruising through we've got loads of great tips and events.",
+"why": ""
+},
+{
+"id": "t3_1yw419z",
+"title": "The interior of one of the Gateway Hudson River tunnel tubes. The small orange train is ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yw419z/the_interior_of_one_of_the_gateway_hudson_river/",
+"t": 1798513145,
+"author": "",
+"lists": [],
+"snippet": "Obviously that track isn't the final one that Amtrak/NJTransit is going to operate on. But is this tunnel intended to support one track or two in ...",
+"why": ""
+},
 {
 "id": "t3_1yw2epf",
 "title": "RedFin Success?",
@@ -13184,104 +13280,8 @@
 "lists": [],
 "snippet": "Follow James Madison Vs Pittsburgh. Get Ready with Results, Predictions, Lineups, H2H, Stats, Odds & Winning Tips!",
 "why": ""
-},
-{
-"id": "t3_1ytnis1",
-"title": "Personal trainer looking to take on more clients!",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytnis1/personal_trainer_looking_to_take_on_more_clients/",
-"t": 1798249630,
-"author": "",
-"lists": [],
-"snippet": "Personal trainer looking to take on more clients! DM for my rate and website! Upvote 1. Downvote 2 Go to comments",
-"why": ""
-},
-{
-"id": "https://www.flowrestling.org/people/0DQuDrkRkrnWb2tUu-najon-gillespie/videos",
-"title": "Najon Gillespie - FloWrestling",
-"sub": "",
-"where": "flowrestling.org",
-"url": "https://www.flowrestling.org/people/0DQuDrkRkrnWb2tUu-najon-gillespie/videos",
-"t": 1798248865,
-"author": "",
-"lists": [],
-"snippet": "285 Boys Quarterfinal - Najon Gillespie, Madison vs Adam Ballesteros, Mira Mesa ... Round 3 - Najon Gillespie, Madison vs Davari Fladger, Slam Academy ...",
-"why": ""
-},
-{
-"id": "t3_1yto2xk",
-"title": "What are the first things you should do after buying your first home?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yto2xk/what_are_the_first_things_you_should_do_after/video/",
-"t": 1798248732,
-"author": "",
-"lists": [],
-"snippet": "166 votes, 148 comments. My wife and I are closing on our first home in a few weeks, and we couldn't be more excited! The house passed inspection, ...",
-"why": ""
-},
-{
-"id": "t3_1ytn3ta",
-"title": "Following up from before...",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ytn3ta/following_up_from_before/",
-"t": 1798248732,
-"author": "",
-"lists": [],
-"snippet": "My parents and I started deep cleaning yesterday. My stepmom SCRUBBED the bathroom clean, it smelled great, looked great, etc.",
-"why": ""
-},
-{
-"id": "t3_1ytlo7d",
-"title": "Where would you live in NYC as a 30 yo single F making $150K?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ytlo7d/where_would_you_live_in_nyc_as_a_30_yo_single_f/",
-"t": 1798248730,
-"author": "",
-"lists": [],
-"snippet": "Hey guys! I've lived in Greenwich Village in a 2 bd 1 bath for the past four years in a street facing room off the kitchen\u2026and with my roommate\u2026",
-"why": ""
-},
-{
-"id": "t3_1ytmeh0",
-"title": "Moving for diversity",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ytmeh0/moving_for_diversity/",
-"t": 1798248730,
-"author": "",
-"lists": [],
-"snippet": "Where would you live NYC as family of 5 - 2 kids college. 1 entering kindergarten. 3 / 4 bedroom ideal. White family with a black child.",
-"why": ""
-},
-{
-"id": "t3_1ytnw9e",
-"title": "Anyone out there dealing with the viral respiratory infection from hell?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytnw9e/anyone_out_there_dealing_with_the_viral/",
-"t": 1798248724,
-"author": "",
-"lists": [],
-"snippet": "I am on day 5 of dealing with a fever. The fever was steady between 103 and 104 on day 3 of this shit. Before and since its been a steady 101.",
-"why": ""
-},
-{
-"id": "t3_1ytn0sk",
-"title": "Parents - When Did You Start Teaching Your Kids To Drive?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytn0sk/parents_when_did_you_start_teaching_your_kids_to/",
-"t": 1798248724,
-"author": "",
-"lists": [],
-"snippet": "Was curious about this. Figured I'd ask in here considering we have the highest driving age...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 160
+"checked_today": 167
 }
