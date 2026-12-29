@@ -1,5 +1,5 @@
 {
-"checked": 1798562918,
+"checked": 1798563822,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1854,16 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yrtle2",
-"t": 1798038582,
-"topics": []
-},
-{
-"id": "t3_1yrt286",
-"t": 1798038582,
-"topics": []
-},
 {
 "id": "t3_1yruipb",
 "t": 1798038582,
@@ -6074,9 +6064,55 @@
 "id": "t3_1yw97js",
 "t": 1798561069,
 "topics": []
+},
+{
+"id": "t3_1ywi0qx",
+"t": 1798563769,
+"topics": []
+},
+{
+"id": "t3_1ywje96",
+"t": 1798563780,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywje96",
+"title": "[Room Available] Largest bedroom + private access to largest bathroom \u2013 Crown Heights",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywje96/room_available_largest_bedroom_private_access_to/",
+"t": 1798563780,
+"author": "",
+"lists": [],
+"snippet": "Looking for someone to move in ASAP! We're offering the largest bedroom in our 3-bedroom Crown Heights apartment. It has private access to the\u2026",
+"why": ""
+},
+{
+"id": "t3_1ywjrjp",
+"title": "Simple question(United States)",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywjrjp/simple_questionunited_states/",
+"t": 1798563778,
+"author": "",
+"lists": [],
+"snippet": "I got pre approved for a loan that is over what I'm going to spend on a house. Do I need to look for other lenders to get pre approved, ...",
+"why": ""
+},
+{
+"id": "t3_1ywi0qx",
+"title": "What is your experience with TikTok Shop and Whatnot Auctions?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywi0qx/what_is_your_experience_with_tiktok_shop_and/",
+"t": 1798563769,
+"author": "",
+"lists": [],
+"snippet": "Hello, I'm Gavin Schweiger, a reporter with NJ.com and The Star-Ledger. I've recently become interested in the amount of TikTok Shop live ...",
+"why": ""
+},
 {
 "id": "t3_1ywhitu",
 "title": "I did it! Netherlands, 865k, 4.22% (circa 2.7% after-tax discount), 4-storey listed townhouse house",
@@ -6411,6 +6447,18 @@
 "author": "",
 "lists": [],
 "snippet": "Old home is nearly 100 years old. Partially finished basement. No central air but does have baseboard heating and some AC units that look like ...",
+"why": ""
+},
+{
+"id": "https://www.nytimes.com/athletic/football/game/denver-summit-vs-kansas-city-current/4EkFtyn65INPpurB/",
+"title": "Denver Summit vs Kansas City Current Box Score - August 14, 2027 - The Athletic",
+"sub": "",
+"where": "nytimes.com",
+"url": "https://www.nytimes.com/athletic/football/game/denver-summit-vs-kansas-city-current/4EkFtyn65INPpurB/",
+"t": 1798554229,
+"author": "",
+"lists": [],
+"snippet": "Get real-time NWSL coverage and scores as the Denver Summit take on the Kansas City Current at 2:00pm EDT on August 14, 2027.",
 "why": ""
 },
 {
@@ -13228,56 +13276,8 @@
 "lists": [],
 "snippet": "https://youtu.be/2gh0Awtg8-c The working gentlemen said the removal was because residents of The Journal and Journal Squared were complaining ...",
 "why": ""
-},
-{
-"id": "t3_1yu3sqb",
-"title": "FREE Mepoco canister set- Paulus Hook",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yu3sqb/free_mepoco_canister_set_paulus_hook/",
-"t": 1798309225,
-"author": "",
-"lists": [],
-"snippet": "Full set of canisters and spice jars. FREE. Pick up today in Paulus Hook. Comment here or DM me. Seriously, free.",
-"why": ""
-},
-{
-"id": "t3_1yu1vh9",
-"title": "Moving sales: Instant Pot Mini Air Fryer",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yu1vh9/moving_sales_instant_pot_mini_air_fryer/",
-"t": 1798309225,
-"author": "",
-"lists": [],
-"snippet": "Instant Pot 2QT mini air fryer, used for about one year. $18, available for pickup today or December 28. Location: close to Grove St station.",
-"why": ""
-},
-{
-"id": "t3_1ytebz6",
-"title": "Found Keys - Owner is member of Newport swim & fitness",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ytebz6/found_keys_owner_is_member_of_newport_swim_fitness/",
-"t": 1798309225,
-"author": "",
-"lists": [],
-"snippet": "Edit: turned the keys over to the Hoboken police department (201) 420-2100 since we need to head out of town.",
-"why": ""
-},
-{
-"id": "t3_1yu6cas",
-"title": "Any good Boxing Day deals today?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yu6cas/any_good_boxing_day_deals_today/",
-"t": 1798309221,
-"author": "",
-"lists": [],
-"snippet": "Be the first to comment. Nobody's responded to this post yet. Add your thoughts and get the conversation going.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 159
+"checked_today": 158
 }
