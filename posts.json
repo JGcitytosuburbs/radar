@@ -1,5 +1,5 @@
 {
-"checked": 1798658118,
+"checked": 1798659020,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1912,21 +1912,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yswuvg",
-"t": 1798159433,
-"topics": []
-},
-{
-"id": "t3_1yswd21",
-"t": 1798159433,
-"topics": []
-},
-{
-"id": "t3_1ysv11n",
-"t": 1798159433,
-"topics": []
-},
 {
 "id": "t3_1ysuxe3",
 "t": 1798159433,
@@ -6157,9 +6142,60 @@
 "id": "t3_1yxep1u",
 "t": 1798658065,
 "topics": []
+},
+{
+"id": "t3_1yxf3ta",
+"t": 1798658970,
+"topics": []
+},
+{
+"id": "t3_1yxhmqj",
+"t": 1798658972,
+"topics": []
+},
+{
+"id": "t3_1yxhkcv",
+"t": 1798658972,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yxhmqj",
+"title": "Daycares/Nannies and potty training\u2026",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxhmqj/daycaresnannies_and_potty_training/",
+"t": 1798658972,
+"author": "",
+"lists": [],
+"snippet": "Daycares and nannies want parents to take 2-weeks to a month off from work to full train a child so they don't have to/their job of sittervising is ...",
+"why": ""
+},
+{
+"id": "t3_1yxhkcv",
+"title": "Fireworks on NYE",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxhkcv/fireworks_on_nye/",
+"t": 1798658972,
+"author": "",
+"lists": [],
+"snippet": "Are there any fireworks over the Hudson this year? Is the waterfront by exchange place a good spot to see fireworks?",
+"why": ""
+},
+{
+"id": "t3_1yxf3ta",
+"title": "White Mana Burger",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yxf3ta/white_mana_burger/",
+"t": 1798658970,
+"author": "",
+"lists": [],
+"snippet": "Why is this in r/Hoboken when it isn't located in Hoboken?",
+"why": ""
+},
 {
 "id": "t3_1yxb0zo",
 "title": "r/newjersey on Reddit: TIL the Short Line Railroad in Monopoly was not a real class 1 ...",
@@ -13323,44 +13359,8 @@
 "lists": [],
 "snippet": "Here we go. Let's get the weekly we're all so sick thread going. One of the realest KvS moments \u00b7 r/kennyvsspenny. \u2022 17d ago ...",
 "why": ""
-},
-{
-"id": "t3_1yv3yoq",
-"title": "CCTV footage yesterday's American Dream Mall shooting: a masked gunman fired a shot ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv3yoq/cctv_footage_yesterdays_american_dream_mall/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "201 votes, 48 comments. I'm not sure the guy has ever fired a gun before.",
-"why": ""
-},
-{
-"id": "t3_1yv2wzk",
-"title": "Paterson Great Falls 12/27/2026",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv2wzk/paterson_great_falls_12272026/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "Literally every time I see a picture of these falls I think to myself in my head \u201coh shit, this is in Jersey??\u201d",
-"why": ""
-},
-{
-"id": "t3_1yv389t",
-"title": "18+ nye events",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv389t/18_nye_events/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "looking for something for my friends to go to, we're 20 so we can't drink but we wanna do something for new years. does anyone know anything that\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 172
+"checked_today": 175
 }
