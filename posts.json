@@ -1,8 +1,23 @@
 {
-"checked": 1798651751,
+"checked": 1798652653,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yx7503",
+"title": "1 Bedroom in Journal Square or Jersey City for easy commute to NYC",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yx7503/1_bedroom_in_journal_square_or_jersey_city_for/",
+"t": 1798652600,
+"author": "",
+"lists": [
+"best",
+"nj"
+],
+"snippet": "We have a budget of ~3.2k, willing to be a bit flexible for a particularly good fit. She works fully remotely so a coworking space in the building or ...",
+"why": "Asking about Jersey City"
+},
 {
 "id": "t3_1yxde7v",
 "title": "Looking for Studio/1 Bed in Greenpoint, WB or Fort Greene March/April",
@@ -1879,11 +1894,11 @@
 "topics": [
 {
 "key": "commute",
-"count": 33
+"count": 34
 },
 {
 "key": "afford",
-"count": 31
+"count": 32
 },
 {
 "key": "schools",
@@ -1911,21 +1926,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ysorj8",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1ysnjpw",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1ysnxa2",
-"t": 1798144546,
-"topics": []
-},
 {
 "id": "t3_1ysn7d7",
 "t": 1798144546,
@@ -6151,9 +6151,63 @@
 "id": "t3_1yxd7sj",
 "t": 1798649908,
 "topics": []
+},
+{
+"id": "t3_1yx7503",
+"t": 1798652600,
+"topics": [
+"commute",
+"afford"
+]
+},
+{
+"id": "t3_1yxfeq2",
+"t": 1798652602,
+"topics": []
+},
+{
+"id": "t3_1yxfdcs",
+"t": 1798652602,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yxf5lz",
+"title": "If Florida consolidates before us, I'm going to riot",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxf5lz/if_florida_consolidates_before_us_im_going_to_riot/",
+"t": 1798652602,
+"author": "",
+"lists": [],
+"snippet": "US should do like China and have a prefecture system between county and state level. It could mean that most metro areas finally have a single\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxfeq2",
+"title": "How does this work in NJ?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxfeq2/how_does_this_work_in_nj/",
+"t": 1798652602,
+"author": "",
+"lists": [],
+"snippet": "Wow. Sound like restrictions you'd have on a golf cart along the beach... and the golf cart would be sooo much cooler.",
+"why": ""
+},
+{
+"id": "t3_1yxfdcs",
+"title": "Project was supposed to project Carteret, Woodbridge from floods. Feds stripped millions away.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxfdcs/project_was_supposed_to_project_carteret/",
+"t": 1798652602,
+"author": "",
+"lists": [],
+"snippet": "The money has been reshuffled to a project in Florida, leaving the NJ project stalled indefinitely.",
+"why": ""
+},
 {
 "id": "t3_1yxdknj",
 "title": "We did it! Northern MI (USA) $340k, 7.1% VA",
@@ -13317,44 +13371,8 @@
 "lists": [],
 "snippet": "Visit NJ The official state site for tourism, events, accommodations, attractions, activities, dining and more NJ Stage For stage and theater ...",
 "why": ""
-},
-{
-"id": "t3_1yuxsel",
-"title": "Cleaning Service?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yuxsel/cleaning_service/",
-"t": 1798397320,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm Anelize, owner of Anelize Cleaning. If you're still looking for a cleaner, I'd be happy to provide a quote for the initial deep cleaning and ...",
-"why": ""
-},
-{
-"id": "t3_1yuyusb",
-"title": "NYE suggestions for 35yo singles - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yuyusb/nye_suggestions_for_35yo_singles/",
-"t": 1798397320,
-"author": "",
-"lists": [],
-"snippet": "Howdy folks. What the title suggests. Looking for something fun to do on NYE for a few 35 year old singles where we wouldn't be surrounded by a ...",
-"why": ""
-},
-{
-"id": "t3_1yux88c",
-"title": "1 Bed 1 Bath Lease Takeover | Sunset Park, Brooklyn, 4th Ave & 36th St",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yux88c/1_bed_1_bath_lease_takeover_sunset_park_brooklyn/",
-"t": 1798395455,
-"author": "",
-"lists": [],
-"snippet": "The Apartment 1 Bed 1 Bath apartment with office ~850 SF, top floor 3rd floor walk up Sunset Park Brooklyn, 4th Ave & 36th st Huge kitchen, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 151
+"checked_today": 154
 }
