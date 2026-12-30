@@ -1,8 +1,22 @@
 {
-"checked": 1798588355,
+"checked": 1798589254,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1ywta2r",
+"title": "What's it like living around lower Kips Bay?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ywta2r/whats_it_like_living_around_lower_kips_bay/",
+"t": 1798589210,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi all, I'm an early 30s M moving to NYC in a couple of months and I managed to find an apartment in Kips Bay between 3rd and 23rd-27th.",
+"why": ""
+},
 {
 "id": "t3_1ywsmyv",
 "title": "ISO 1 bedroom in brooklyn",
@@ -1868,41 +1882,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ys0eia",
-"t": 1798058851,
-"topics": []
-},
-{
-"id": "t3_1yrtpvu",
-"t": 1798058851,
-"topics": []
-},
-{
-"id": "t3_1ys2mu9",
-"t": 1798060687,
-"topics": []
-},
-{
-"id": "t3_1ys28e5",
-"t": 1798060687,
-"topics": []
-},
-{
-"id": "t3_1ys39fc",
-"t": 1798060687,
-"topics": []
-},
-{
-"id": "t3_1ys3csa",
-"t": 1798060687,
-"topics": []
-},
-{
-"id": "t3_1ys2qoz",
-"t": 1798060687,
-"topics": []
-},
 {
 "id": "t3_1ys2zat",
 "t": 1798060692,
@@ -6094,9 +6073,116 @@
 "id": "t3_1ywqq6l",
 "t": 1798587401,
 "topics": []
+},
+{
+"id": "t3_1ywtmgm",
+"t": 1798589204,
+"topics": []
+},
+{
+"id": "t3_1ywubjt",
+"t": 1798589204,
+"topics": []
+},
+{
+"id": "t3_1ywt8o6",
+"t": 1798589204,
+"topics": []
+},
+{
+"id": "t3_1ywta2r",
+"t": 1798589210,
+"topics": []
+},
+{
+"id": "t3_1ywuk4m",
+"t": 1798589215,
+"topics": []
+},
+{
+"id": "t3_1ywufmx",
+"t": 1798589215,
+"topics": []
+},
+{
+"id": "t3_1ywtdhs",
+"t": 1798589215,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywuk4m",
+"title": "Modeling: Why can't I move out?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywuk4m/modeling_why_cant_i_move_out/",
+"t": 1798589215,
+"author": "",
+"lists": [],
+"snippet": "They literally live like pigs. I'm not even trying to be dramatic, but it's giving college frat house rather than professional model housing. The ...",
+"why": ""
+},
+{
+"id": "t3_1ywufmx",
+"title": "URGENT: private room available ASAP in Clinton Hill \u2014 Jan 1 move-in",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywufmx/urgent_private_room_available_asap_in_clinton/",
+"t": 1798589215,
+"author": "",
+"lists": [],
+"snippet": "hi! our confirmed tenant fell through last minute, so we urgently need someone for a private downstairs bedroom in our 4 bed / 1.5 bath apartment ...",
+"why": ""
+},
+{
+"id": "t3_1ywtdhs",
+"title": "7 months left in lease - need taken over by Feb 1st",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1ywtdhs/7_months_left_in_lease_need_taken_over_by_feb_1st/",
+"t": 1798589215,
+"author": "",
+"lists": [],
+"snippet": "Company is relocating me across the country, roommate and unfortunately have to break one of our fav NYC leases we've had. Massive 2bd/2br in\u2026",
+"why": ""
+},
+{
+"id": "t3_1ywtmgm",
+"title": "r/newjersey on Reddit: Can anyone recommend a strolling / close up magician I can hire to ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywtmgm/can_anyone_recommend_a_strolling_close_up/",
+"t": 1798589204,
+"author": "",
+"lists": [],
+"snippet": "Can anyone recommend a strolling / close up magician I can hire to perform during a wedding cocktail hour? Advice.",
+"why": ""
+},
+{
+"id": "t3_1ywubjt",
+"title": "Men's eyebrows central jersey",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywubjt/mens_eyebrows_central_jersey/",
+"t": 1798589204,
+"author": "",
+"lists": [],
+"snippet": "Does anyone have recommendations for threading & wax male eyebrows? Specifically in the middlesex or Monmouth county area.",
+"why": ""
+},
+{
+"id": "t3_1ywt8o6",
+"title": "Meanwhile in Wayne\u2026",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywt8o6/meanwhile_in_wayne/",
+"t": 1798589204,
+"author": "",
+"lists": [],
+"snippet": "Ryerson Ave area? Man, I don't miss Hoffman Grove and needing to monitor all those NWS/NOAA flood level website pages.",
+"why": ""
+},
 {
 "id": "t3_1ywnxcc",
 "title": "The Hoboken Residents Who Made Headlines in 2026",
@@ -6395,6 +6481,18 @@
 "author": "",
 "lists": [],
 "snippet": "Has anyone been to Cape May this time of year? I'm debating making a spur of the moment overnight trip with my kids this week!",
+"why": ""
+},
+{
+"id": "https://www.dallasnews.com/high-school-sports/girls-basketball/game/2026/176040/mansfield-summit-vs-mansfield-legacy/",
+"title": "Mansfield Summit 0, Mansfield Legacy 0 - Girls' Basketball Game Summary | Dallas News",
+"sub": "",
+"where": "dallasnews.com",
+"url": "https://www.dallasnews.com/high-school-sports/girls-basketball/game/2026/176040/mansfield-summit-vs-mansfield-legacy/",
+"t": 1798580805,
+"author": "",
+"lists": [],
+"snippet": "1, 2, 3, 4, T. SUM, \u2014, \u2014, \u2014, \u2014, \u2014. ML, \u2014, \u2014, \u2014, \u2014, \u2014. home team logo. Mansfield Legacy. Lady Broncos. Mansfield Summit: Scoring.",
 "why": ""
 },
 {
@@ -13212,92 +13310,8 @@
 "lists": [],
 "snippet": "Manhattan: Open to considering Manhattan if we come across an apartment that fits our budget! We're hoping to find a 3-bedroom apartment and someone ...",
 "why": ""
-},
-{
-"id": "t3_1yudwsg",
-"title": "Double parking camera ticket christopher columbus",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yudwsg/double_parking_camera_ticket_christopher_columbus/",
-"t": 1798330224,
-"author": "",
-"lists": [],
-"snippet": "I was trying to search this but didn't find anything. I know recently there was discussion about the automated parking violations in downtown via\u2026",
-"why": ""
-},
-{
-"id": "t3_1yudfzi",
-"title": "Looking to play catch with someone",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yudfzi/looking_to_play_catch_with_someone/",
-"t": 1798330224,
-"author": "",
-"lists": [],
-"snippet": "Hi! I (23m) am new to the area and love to play baseball! I don't know anybody here but I signed up for a league in the spring and am hoping to ...",
-"why": ""
-},
-{
-"id": "t3_1yu9w6l",
-"title": "Got the keys! $925,000 in cash, Silver Spring, MD",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yu9w6l/got_the_keys_925000_in_cash_silver_spring_md/",
-"t": 1798329316,
-"author": "",
-"lists": [],
-"snippet": "502 votes, 173 comments. Congrats !! Try Vace , you may like their pizza as well. Welcome to MoCO.",
-"why": ""
-},
-{
-"id": "t3_1yudd6v",
-"title": "Yarn Winding Services (preferably in North Jersey)",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yudd6v/yarn_winding_services_preferably_in_north_jersey/",
-"t": 1798329308,
-"author": "",
-"lists": [],
-"snippet": "Hi! I'm located in Hudson County but can happily get to Montclair, Sayreville, and anywhere in that triangulation. I'm looking for a yarn shop ...",
-"why": ""
-},
-{
-"id": "t3_1yucxsb",
-"title": "Hello I'm looking for a blackout tattoo artist in New Jersey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yucxsb/hello_im_looking_for_a_blackout_tattoo_artist_in/",
-"t": 1798329308,
-"author": "",
-"lists": [],
-"snippet": "I have my bicep and some shoulder blacked out that I'm looking to finish I found a guy I really like but he's trying to charge 3.5k for a six ...",
-"why": ""
-},
-{
-"id": "t3_1ytzr8p",
-"title": "became the first female Major League Baseball umpire when she debuted on August 9 ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ytzr8p/happy_birthday_to_mlb_umpire_and_passaic_county/",
-"t": 1798329308,
-"author": "",
-"lists": [],
-"snippet": "Hopefully she gets better at being an umpire. She is pretty atrocious and is now probably the worst umpire in the league since C.B. Bucknor ...",
-"why": ""
-},
-{
-"id": "t3_1yu3vjh",
-"title": "Need some advice regarding new home build",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yu3vjh/need_some_advice_regarding_new_home_build/",
-"t": 1798328420,
-"author": "",
-"lists": [],
-"snippet": "Hey folks. Looking for some advice here. I own 5 acres of land in rural southeast US. Land is already set with utilities but needs septic.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 146
 }
