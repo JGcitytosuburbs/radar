@@ -1,5 +1,5 @@
 {
-"checked": 1798653558,
+"checked": 1798654463,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1880,7 +1880,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 34
+"count": 35
 },
 {
 "key": "afford",
@@ -1912,11 +1912,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.kennytruong.com/blog/montclair-vs-piedmont-oakland-hills",
-"t": 1798095265,
-"topics": []
-},
 {
 "id": "t3_1ysxnof",
 "t": 1798159429,
@@ -6157,9 +6152,40 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yx0qyt",
+"t": 1798654452,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yx0qyt",
+"title": "Looking for a place in NJ closer to path $1400 max (female roommates)| Mid-Jan/Early Feb move-in",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yx0qyt/looking_for_a_place_in_nj_closer_to_path_1400_max/",
+"t": 1798654452,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm a female working professional relocating to the NYC area and looking for accommodation with an easy commute to Midtown Manhattan\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxf3sq",
+"title": "I'm buying my first house and I have one thing to say.",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yxf3sq/im_buying_my_first_house_and_i_have_one_thing_to/",
+"t": 1798654420,
+"author": "",
+"lists": [],
+"snippet": "Can't recommend this enough!!! Most first time homebuyers, let alone seasoned homebuyers aren't even made aware of this inspection, ...",
+"why": ""
+},
 {
 "id": "t3_1yxfy7p",
 "title": "Flatbush 1BR with 23-ft Private Balcony | No Fee | Available Now",
@@ -7129,7 +7155,7 @@
 "t": 1798619639,
 "author": "",
 "lists": [],
-"snippet": "Hi everyone! I'm a female working professional relocating to the NYC area and looking for accommodation with an easy commute to Midtown Manhattan\u2026",
+"snippet": "I'm primarily considering New Jersey to save on NYC resident income tax, but I'm equally open to Brooklyn, Queens, or Manhattan if the rent is cheaper ...",
 "why": ""
 },
 {
@@ -13335,32 +13361,8 @@
 "lists": [],
 "snippet": "Mansfield Summit. Mansfield Summit. January 19, 2027 at 5:00PM. 1, 2, 3, 4, T. SUM, \u2014, \u2014, \u2014, \u2014, \u2014. JOS, \u2014, \u2014, \u2014, \u2014, \u2014. home team logo. Joshua.",
 "why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7428190-summit-vs-johnson/preview",
-"title": "Preview - Summit vs Johnson Girls Basketball - Dec 28, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7428190-summit-vs-johnson/preview",
-"t": 1798404025,
-"author": "",
-"lists": [],
-"snippet": "View the preview from the Summit vs Johnson New Jersey game on Dec 28, 2026.",
-"why": ""
-},
-{
-"id": "https://www.mcubed.net/ncaaf/series/jamesmad/nd1_massanuttenmilitaryacademy.shtml",
-"title": "NCAA Football : Series Records : James Madison vs. Massanutten Military Academy",
-"sub": "",
-"where": "mcubed.net",
-"url": "https://www.mcubed.net/ncaaf/series/jamesmad/nd1_massanuttenmilitaryacademy.shtml",
-"t": 1798400979,
-"author": "",
-"lists": [],
-"snippet": "NCAA Football : Series Records : James Madison vs. Massanutten Military Academy A L L G A M E S H O M E G A M E S ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 162
+"checked_today": 163
 }
