@@ -1,5 +1,5 @@
 {
-"checked": 1798599182,
+"checked": 1798600084,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1821,11 +1821,11 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
-"count": 30
+"key": "commute",
+"count": 31
 },
 {
-"key": "commute",
+"key": "afford",
 "count": 30
 },
 {
@@ -1854,46 +1854,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ys6jy2",
-"t": 1798073338,
-"topics": []
-},
-{
-"id": "t3_1ys6fr4",
-"t": 1798073338,
-"topics": []
-},
-{
-"id": "t3_1ys68x2",
-"t": 1798073338,
-"topics": []
-},
-{
-"id": "t3_1ys4isr",
-"t": 1798073338,
-"topics": []
-},
-{
-"id": "t3_1ys5w6w",
-"t": 1798073340,
-"topics": []
-},
-{
-"id": "t3_1ys74a7",
-"t": 1798073342,
-"topics": []
-},
-{
-"id": "t3_1ys34td",
-"t": 1798073342,
-"topics": []
-},
-{
-"id": "t3_1ys4l87",
-"t": 1798073342,
-"topics": []
-},
 {
 "id": "t3_1ys41zu",
 "t": 1798073342,
@@ -6078,9 +6038,147 @@
 "id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-palmdale/12-30-2026/?c=792eb62c-0738-4aa8-b0d5-9956098a3237",
 "t": 1798588839,
 "topics": []
+},
+{
+"id": "t3_1ywxo7c",
+"t": 1798600031,
+"topics": []
+},
+{
+"id": "t3_1ywxzk0",
+"t": 1798600031,
+"topics": []
+},
+{
+"id": "t3_1ywxg4b",
+"t": 1798600031,
+"topics": []
+},
+{
+"id": "t3_1ywycyn",
+"t": 1798600031,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1ywyf2u",
+"t": 1798600035,
+"topics": []
+},
+{
+"id": "t3_1ywvmcs",
+"t": 1798600035,
+"topics": []
+},
+{
+"id": "t3_1ywx8cd",
+"t": 1798600035,
+"topics": []
+},
+{
+"id": "t3_1ywtdiu",
+"t": 1798600035,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywyf2u",
+"title": "Pediatric Occupational Therapist Recommendation?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywyf2u/pediatric_occupational_therapist_recommendation/",
+"t": 1798600035,
+"author": "",
+"lists": [],
+"snippet": "Basically the title. Or if someone is a Speech/ Occupational Therapist or student willing to do a few hours a week with our 1-year-old, please\u2026",
+"why": ""
+},
+{
+"id": "t3_1ywvmcs",
+"title": "The pieces of glass under The Journal bldg",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywvmcs/the_pieces_of_glass_under_the_journal_bldg/",
+"t": 1798600035,
+"author": "",
+"lists": [],
+"snippet": "Calling someone out for spamming is one thing, but saying someone living in a basement is that? I knew someone who lived in a basement and was ...",
+"why": ""
+},
+{
+"id": "t3_1ywx8cd",
+"title": "Avoid 9 Homestead Pl & CMPND",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywx8cd/avoid_9_homestead_pl_cmpnd/",
+"t": 1798600035,
+"author": "",
+"lists": [],
+"snippet": "TLDR: Luxury prices for no luxury, from poor building quality to poor management. After living there for a year, I wholeheartedly regret moving ...",
+"why": ""
+},
+{
+"id": "t3_1ywtdiu",
+"title": "Scavenger Hunt for Shattered \"The Journal\" Windowpane Glass Bits (JSQ PATH Plaza)",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywtdiu/njj_weeknight_activty_scavenger_hunt_for/",
+"t": 1798600035,
+"author": "",
+"lists": [],
+"snippet": "Fun for all ages! Still plenty to be found! What? Scared of more windows falling? Not sure why you would be! It's all fine & being handled, ...",
+"why": ""
+},
+{
+"id": "t3_1ywxo7c",
+"title": "Is Bill Bozza Unstoppable? Top 20 ends tomorrow 12/31/26 10pm est",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywxo7c/is_bill_bozza_unstoppable_top_20_ends_tomorrow/",
+"t": 1798600031,
+"author": "",
+"lists": [],
+"snippet": "So between YOUR AWESOME SUPPORT \u2764\ufe0f\u270c\ufe0f. My ama went insane 426k !!! Over 100 messages of people thanking me \u2026\u2026. We're already in top 20 round ...",
+"why": ""
+},
+{
+"id": "t3_1ywxzk0",
+"title": "Perth Amboy in the Winter",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywxzk0/perth_amboy_in_the_winter/",
+"t": 1798600031,
+"author": "",
+"lists": [],
+"snippet": "I can hear the needles crunching & crushing under my flip flops.",
+"why": ""
+},
+{
+"id": "t3_1ywxg4b",
+"title": "Perona Farm feedback",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywxg4b/perona_farm_feedback/",
+"t": 1798600031,
+"author": "",
+"lists": [],
+"snippet": "Looking for feedback on Perona Farms (the Barn)! Thank you! Upvote 2. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
+"why": ""
+},
+{
+"id": "t3_1ywycyn",
+"title": "NJ Transit Customer Advocate",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywycyn/nj_transit_customer_advocate/",
+"t": 1798600031,
+"author": "",
+"lists": [],
+"snippet": "Dear New Jersey, To anyone who has had the unfortunate pleasure of experiencing Newark Penn Station and its waiting areas and bathrooms, ...",
+"why": ""
+},
 {
 "id": "t3_1ywukb1",
 "title": "What was the biggest sacrifice you made to buy your first home? Was it worth it?",
@@ -13183,102 +13281,6 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Madison vs Lebo Kansas game on Jan 5, 2027.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/inter-state/basketball/girls/game/green-canyon-wolfpack-north-logan-ut-vs-madison-rexburg-id/12-28-2026/?c=93d95dd5-cdac-4524-96d2-3a3185e254c7",
-"title": "Madison vs Green Canyon | Basketball | 12/28/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/inter-state/basketball/girls/game/green-canyon-wolfpack-north-logan-ut-vs-madison-rexburg-id/12-28-2026/?c=93d95dd5-cdac-4524-96d2-3a3185e254c7",
-"t": 1798350020,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has a neutral tournament game vs. Green Canyon (North Logan, UT) on Monday, December 28 @ 6p.",
-"why": ""
-},
-{
-"id": "https://www.facebook.com/espnfans.mexico/videos/se-calentaron-los-%C3%A1nimos-entre-la-universidad-de-james-madison-y-pittsburgh/1632717605274417/",
-"title": "James Madison vs Pittsburgh Brawl at Wasabi Fenway Bowl | ESPN Fans - Facebook",
-"sub": "",
-"where": "facebook.com",
-"url": "https://www.facebook.com/espnfans.mexico/videos/se-calentaron-los-%C3%A1nimos-entre-la-universidad-de-james-madison-y-pittsburgh/1632717605274417/",
-"t": 1798345846,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Pittsburgh Brawl at Wasabi Fenway Bowl. Summarized by AI from the post below.",
-"why": ""
-},
-{
-"id": "t3_1yuh9cc",
-"title": "ISO 1 to apply to huge Crown Heights 4B2BA 1/1 $4600/mo (ASAP)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yuh9cc/iso_1_to_apply_to_huge_crown_heights_4b2ba_11/",
-"t": 1798340949,
-"author": "",
-"lists": [],
-"snippet": "Posting on behalf of my friend Carolyn. Looking for one more to apply to huge 4B2BA in crown heights, located on Schenectady and St. Marks.",
-"why": ""
-},
-{
-"id": "t3_1yug00q",
-"title": "Suggestions for Jersey living",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yug00q/suggestions_for_jersey_living/",
-"t": 1798340943,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone, Hope you are doing well. I'm looking to build a social circle and want to make friends in their 30s and 40s who are qualified ...",
-"why": ""
-},
-{
-"id": "t3_1yugj35",
-"title": "Are you from Idaho?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yugj35/are_you_from_idaho/",
-"t": 1798340943,
-"author": "",
-"lists": [],
-"snippet": "Last year, we fell short of five states: Alaska, Hawaii, South Dakota, West Virginia, and Wyoming. (We allow seeing plates in other states, we just ...",
-"why": ""
-},
-{
-"id": "t3_1yugty5",
-"title": "LOST/ STOLEN IPAD WILL GIVE REWARD.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yugty5/lost_stolen_ipad_will_give_reward/",
-"t": 1798340943,
-"author": "",
-"lists": [],
-"snippet": "STOLEN iPAD \u2013 PLEASE HELP! My iPad was stolen, and I am currently able to track its location through Apple's Find My to Bergen Ave in Jersey city.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7401158-madison-vs-sparta",
-"title": "Madison vs Sparta Girls Basketball - Dec 27, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7401158-madison-vs-sparta",
-"t": 1798340406,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs Sparta New Jersey game on Dec 27, 2026.",
-"why": ""
-},
-{
-"id": "t3_1yug019",
-"title": "Loving this gorgeous winter thus far",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yug019/loving_this_gorgeous_winter_thus_far/",
-"t": 1798340037,
-"author": "",
-"lists": [],
-"snippet": "Apart from some occasional heavy rain, as my first year moving to Jersey City this winter weather-wise thus far has treated me pretty well.",
 "why": ""
 }
 ],
