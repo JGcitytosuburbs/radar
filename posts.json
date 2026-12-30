@@ -1,5 +1,5 @@
 {
-"checked": 1798594673,
+"checked": 1798595569,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1836,7 +1836,7 @@
 "topics": [
 {
 "key": "afford",
-"count": 31
+"count": 30
 },
 {
 "key": "commute",
@@ -1868,28 +1868,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ys3ueg",
-"t": 1798060699,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1ys0o1a",
-"t": 1798062513,
-"topics": []
-},
-{
-"id": "t3_1ys3ptt",
-"t": 1798063392,
-"topics": []
-},
-{
-"id": "t3_1ys6jud",
-"t": 1798073338,
-"topics": []
-},
 {
 "id": "t3_1ys6jy2",
 "t": 1798073338,
@@ -6094,9 +6072,89 @@
 "id": "t3_1ywvyir",
 "t": 1798594621,
 "topics": []
+},
+{
+"id": "t3_1ywurir",
+"t": 1798595524,
+"topics": []
+},
+{
+"id": "t3_1ywwssq",
+"t": 1798595524,
+"topics": []
+},
+{
+"id": "t3_1ywvmpk",
+"t": 1798595524,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-palmdale/12-30-2026/?c=792eb62c-0738-4aa8-b0d5-9956098a3237",
+"t": 1798588839,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywukb1",
+"title": "What was the biggest sacrifice you made to buy your first home? Was it worth it?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywukb1/what_was_the_biggest_sacrifice_you_made_to_buy/",
+"t": 1798595528,
+"author": "",
+"lists": [],
+"snippet": "My wife and I are closing on our first home in January, and I've made the difficult decision to sell my dream car, a 1999 BMW Z3 Coupe, ...",
+"why": ""
+},
+{
+"id": "t3_1ywtucu",
+"title": "Got the keys! Managua, Nicaragua- $93k Cash",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywtucu/got_the_keys_managua_nicaragua_93k_cash/",
+"t": 1798595528,
+"author": "",
+"lists": [],
+"snippet": "Years of saving has paid off! The house is 3 bedrooms, 2 bathrooms with an enclosed catio for my cats.",
+"why": ""
+},
+{
+"id": "t3_1ywurir",
+"title": "Jersey City shop owners, how much of the work was already lined up by the time you put ...",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywurir/jersey_city_shop_owners_how_much_of_the_work_was/",
+"t": 1798595524,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone, I'm Yash. I'm based in NJ and I built ZoneLark to track commercial projects around the state. We only cover New Jersey right now.",
+"why": ""
+},
+{
+"id": "t3_1ywwssq",
+"title": "I built an app that shows what's up at Jersey City and Hoboken bars",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywwssq/i_built_an_app_that_shows_whats_up_at_jersey_city/",
+"t": 1798595524,
+"author": "",
+"lists": [],
+"snippet": "Hey r/jerseycity . I'm Matt. I live here in JC, after 7 years in Hoboken. My group chat used to have the same argument every week: \u201cis trivia at ...",
+"why": ""
+},
+{
+"id": "t3_1ywvmpk",
+"title": "All for safety but what is this",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1ywvmpk/all_for_safety_but_what_is_this/",
+"t": 1798595524,
+"author": "",
+"lists": [],
+"snippet": "17 votes, 48 comments. NYC gets nice heavy planters and we get rocks or those wooden janky planters downtown. Why god.",
+"why": ""
+},
 {
 "id": "t3_1ywwu0w",
 "title": "Seeking bagel place with vegan cream cheese",
@@ -6215,6 +6273,18 @@
 "author": "",
 "lists": [],
 "snippet": "Two matchups. One goal: defend home court. LOVB Madison vs. LOVB Omaha Feb. 28, 2025 | 7:00 PM LOVB Madison vs. LOVB Austin ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-palmdale/12-30-2026/?c=792eb62c-0738-4aa8-b0d5-9956098a3237",
+"title": "Montclair vs Palmdale | Soccer | 12/30/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/soccer/match/montclair-vs-palmdale/12-30-2026/?c=792eb62c-0738-4aa8-b0d5-9956098a3237",
+"t": 1798588839,
+"author": "",
+"lists": [],
+"snippet": "The Montclair varsity soccer team has an away tournament match @ Palmdale (CA) today @ 10:50a. Mt. Baldy. More league games.",
 "why": ""
 },
 {
@@ -6407,6 +6477,54 @@
 "author": "",
 "lists": [],
 "snippet": "A free web app that brings Jersey Shore beach cameras and ocean conditions together in one convenient place. Live beach cameras 7-day surf\u2026",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/video/16718227",
+"title": "144 lbs Cons. Round 4 - Luke Kaufman, Garrettsville Garfield vs Berkley Behrens, Marysville",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/video/16718227",
+"t": 1798585464,
+"author": "",
+"lists": [],
+"snippet": "Round 2 - Mark Taddeo, Summit vs Berkley Behrens, Marysville. 6:12. 144 lbs Champ. Round 2 - Mark Taddeo, Summit vs Berkley Behrens, Marysville.",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/video/16717986",
+"title": "144 lbs Cons. Round 4 - JayZahn Jones, Benedictine vs Mark Taddeo, Summit",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/video/16717986",
+"t": 1798585464,
+"author": "",
+"lists": [],
+"snippet": "Related Videos. 144 lbs Cons. Round 3 - Mark Taddeo, Summit vs Marshall Lutz, Elder. 1:15. 144 lbs Cons. Round 3 - Mark Taddeo, Summit vs Marshall ...",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/video/16712077",
+"title": "144 lbs Champ. Round 2 - Mark Taddeo, Summit vs Berkley Behrens, Marysville",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/video/16712077",
+"t": 1798585463,
+"author": "",
+"lists": [],
+"snippet": "144 lbs Champ. Round 2 - Mark Taddeo, Summit vs Berkley Behrens, Marysville.",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/video/16716721",
+"title": "157 lbs Cons. Round 3 - Ostap Korpan, Strongsville vs Liam McKeeman, Olentangy Liberty",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/video/16716721",
+"t": 1798584862,
+"author": "",
+"lists": [],
+"snippet": "144 lbs Cons. Round 1 - Joaquin Apple, Summit vs Ostap Korpan, Strongsville \u00b7 144 ...",
 "why": ""
 },
 {
@@ -13176,128 +13294,8 @@
 "lists": [],
 "snippet": "Hiiii Reddit we're back LOVE the NYC housing market!!! Officially was approved for a gorgeous 3bed 2bath in Bed Stuy but our 3rd roommate ...",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/nj/basketball/girls/game/hoboken-vs-union-city/jv/1-12-2027/?c=6a85f66b-d4e2-4e42-8cfc-5793e698ca46",
-"title": "Hoboken vs Union City | Basketball | 01/12/2027 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/nj/basketball/girls/game/hoboken-vs-union-city/jv/1-12-2027/?c=6a85f66b-d4e2-4e42-8cfc-5793e698ca46",
-"t": 1798336291,
-"author": "",
-"lists": [],
-"snippet": "The Hoboken JV basketball team has an away non-conference game @ Union City (NJ) on Tuesday, January 12 @ 6p.",
-"why": ""
-},
-{
-"id": "https://www.usatoday.com/picture-gallery/sports/ncaaf/2026/12/26/fenway-bowl-2026-james-madison-pittsburgh-photos/93382722007/",
-"title": "James Madison vs. Pitt 2026 Fenway Bowl photos at Fenway Park - USA Today",
-"sub": "",
-"where": "usatoday.com",
-"url": "https://www.usatoday.com/picture-gallery/sports/ncaaf/2026/12/26/fenway-bowl-2026-james-madison-pittsburgh-photos/93382722007/",
-"t": 1798336102,
-"author": "",
-"lists": [],
-"snippet": "See photos of the James Madison Dukes and Pittsburgh Panthers in the 2026 Fenway Bowl college football game at Fenway Park in Boston.",
-"why": ""
-},
-{
-"id": "t3_1yudujg",
-"title": "Columbus drive paving",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yudujg/columbus_drive_paving/",
-"t": 1798335630,
-"author": "",
-"lists": [],
-"snippet": "Does anyone know if there are any plans for Columbus Drive to be paved? It's definitely needed so I'm curious if anyone has any info.",
-"why": ""
-},
-{
-"id": "t3_1yufjxs",
-"title": "Car towed for \"Emergency No Parking\" while I was out of state\u2014no signs were up when I left ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yufjxs/car_towed_for_emergency_no_parking_while_i_was/",
-"t": 1798335630,
-"author": "",
-"lists": [],
-"snippet": "Looking for some advice from anyone who has dealt with this before. \u200bLast Saturday, I parked my car on the street right in front of my house.",
-"why": ""
-},
-{
-"id": "t3_1yueyey",
-"title": "Where to buy Calico Critters?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yueyey/where_to_buy_calico_critters/",
-"t": 1798335630,
-"author": "",
-"lists": [],
-"snippet": "Be the first to comment. Nobody's responded to this post yet. Add your thoughts and get the conversation going.",
-"why": ""
-},
-{
-"id": "t3_1yuf3ne",
-"title": "Pulaski closed",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yuf3ne/pulaski_closed/",
-"t": 1798335630,
-"author": "",
-"lists": [],
-"snippet": "What is happening on Pulaski skyway? I see a lot of police cars and ambulance.",
-"why": ""
-},
-{
-"id": "t3_1yufaq8",
-"title": "American dream mall rn",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yufaq8/american_dream_mall_rn/",
-"t": 1798335630,
-"author": "",
-"lists": [],
-"snippet": "20 votes, 15 comments. Any idea what's happening? Cops, ambulances, people running. We just ran out.",
-"why": ""
-},
-{
-"id": "t3_1yuedbq",
-"title": "These billboards are getting out of control",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yuedbq/these_billboards_are_getting_out_of_control/",
-"t": 1798335625,
-"author": "",
-"lists": [],
-"snippet": "I'm a meat eater, and I fully understand that the differences between what's meat and what's a pet largely comes down to cultural norms.",
-"why": ""
-},
-{
-"id": "t3_1yuee42",
-"title": "NJM has lost its mind with a 113% premium increase!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yuee42/njm_has_lost_its_mind_with_a_113_premium_increase/",
-"t": 1798335625,
-"author": "",
-"lists": [],
-"snippet": "11 votes, 28 comments. Just got an email from NJM that my auto insurance will be increasing by over 113% from $1309 to $2791.55.",
-"why": ""
-},
-{
-"id": "t3_1yueto8",
-"title": "Anyone finish their attic?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yueto8/anyone_finish_their_attic/",
-"t": 1798335625,
-"author": "",
-"lists": [],
-"snippet": "Our attic feels too me like a solid amount of space, and it's become my \"fantasy project\" to finish it. But the center where it's highest is only\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 141
 }
