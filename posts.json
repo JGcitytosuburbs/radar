@@ -1,5 +1,5 @@
 {
-"checked": 1798659020,
+"checked": 1798663980,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1787,21 +1787,6 @@
 ],
 "snippet": "I'm looking to relocate within Northern NJ and would love some leads on affordable apartments, particularly those rented directly by private\u2026",
 "why": ""
-},
-{
-"id": "t3_1ymiyvy",
-"title": "Film professionals moving to NJ for work",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ymiyvy/film_professionals_moving_to_nj_for_work/",
-"t": 1797453735,
-"author": "",
-"lists": [
-"best",
-"nj"
-],
-"snippet": "My husband and I have been working in the film industry in Atlanta for over a decade now and are looking at moving up north to work in NJ/NYC\u2026",
-"why": "Moving to New Jersey"
 }
 ],
 "moves": [
@@ -1880,11 +1865,11 @@
 "topics": [
 {
 "key": "commute",
-"count": 34
+"count": 33
 },
 {
 "key": "afford",
-"count": 33
+"count": 32
 },
 {
 "key": "schools",
@@ -1912,45 +1897,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ysuxe3",
-"t": 1798159433,
-"topics": []
-},
-{
-"id": "t3_1ysvewj",
-"t": 1798159435,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yswrdt",
-"t": 1798159435,
-"topics": []
-},
-{
-"id": "t3_1ysvsfy",
-"t": 1798159435,
-"topics": []
-},
-{
-"id": "t3_1ystbxx",
-"t": 1798159435,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ysphfo",
-"t": 1798159440,
-"topics": []
-},
-{
-"id": "t3_1ysvr22",
-"t": 1798159440,
-"topics": []
-},
 {
 "id": "t3_1yswb5z",
 "t": 1798159440,
@@ -6157,9 +6103,140 @@
 "id": "t3_1yxhkcv",
 "t": 1798658972,
 "topics": []
+},
+{
+"id": "t3_1yxjfry",
+"t": 1798663941,
+"topics": []
+},
+{
+"id": "t3_1yxi9c9",
+"t": 1798663941,
+"topics": []
+},
+{
+"id": "t3_1yxil60",
+"t": 1798663941,
+"topics": []
+},
+{
+"id": "t3_1yxhptm",
+"t": 1798663941,
+"topics": []
+},
+{
+"id": "t3_1yxhxkp",
+"t": 1798663941,
+"topics": []
+},
+{
+"id": "t3_1yxhrux",
+"t": 1798663941,
+"topics": []
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/no-6-westfield-boys-ice-hockey-ekes-past-no-17-catholic-at-mike-reynolds-king-of-the-hill-tourney.html",
+"t": 1798659880,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yxjfry",
+"title": "Entire Bushwick 1-bed apt for $3,050 only 1 block from L train",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxjfry/entire_bushwick_1bed_apt_for_3050_only_1_block/",
+"t": 1798663941,
+"author": "",
+"lists": [],
+"snippet": "Available 1/1, end date is flexible. Viewing available tomorrow (12/31) starting at 11am!** Entire furnished 1-bedroom apartment in\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxi9c9",
+"title": "Moving to New York City.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxi9c9/moving_to_new_york_city/",
+"t": 1798663941,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, I'm thinking of moving to NYC for a new start in the big city. I would prefer to live in either manhattan or Brooklyn near ...",
+"why": ""
+},
+{
+"id": "t3_1yxil60",
+"title": "[ISO] A furnished bedroom, under 1500 preferably in Bushwick or Bedstuy, also open to ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxil60/iso_a_furnished_bedroom_under_1500_preferably_in/",
+"t": 1798663941,
+"author": "",
+"lists": [],
+"snippet": "I work in my lab in downtown brooklyn, so I'd prefer to be accessible by subway to there. Please DM me if you are offering or know of a room that ...",
+"why": ""
+},
+{
+"id": "t3_1yxhptm",
+"title": "Park Ave doormen Xmas tipping",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxhptm/park_ave_doormen_xmas_tipping/",
+"t": 1798663941,
+"author": "",
+"lists": [],
+"snippet": "this is interesting. i remember in the past u/tmm224 giving a post here and there about what building staff can get as cash tips and was somewhat\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxhxkp",
+"title": "NYC Apartment Hunt + Help",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxhxkp/nyc_apartment_hunt_help/",
+"t": 1798663941,
+"author": "",
+"lists": [],
+"snippet": "Hello all!! Me (22M) and my girlfriend (21F) are graduating college this spring and have decided we want to move to the city to experience it all\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxhrux",
+"title": "Pre-war 1 bed, Hamilton Heights!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxhrux/prewar_1_bed_hamilton_heights/",
+"t": 1798663941,
+"author": "",
+"lists": [],
+"snippet": "Large one-bedroom, 157th 1 Train, elevator building, laundry in the basement, 12-month lease. $3000, please DM if you're interested.",
+"why": ""
+},
+{
+"id": "t3_1ywzj9a",
+"title": "Renovations, smells, & cleaning - buying from elderly family member",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywzj9a/renovations_smells_cleaning_buying_from_elderly/",
+"t": 1798663939,
+"author": "",
+"lists": [],
+"snippet": "Hi! My husband and I are buying our first home! \u2764\ufe0f And to make it even more special \u2014 it's my grandparents home. My grandpa has (unfortunately) ...",
+"why": ""
+},
+{
+"id": "https://www.nj.com/highschoolsports/2026/12/no-6-westfield-boys-ice-hockey-ekes-past-no-17-catholic-at-mike-reynolds-king-of-the-hill-tourney.html",
+"title": "No. 6 Westfield boys ice hockey ekes past No. 17 Catholic at Mike Reynolds King of the Hill tourney",
+"sub": "",
+"where": "nj.com",
+"url": "https://www.nj.com/highschoolsports/2026/12/no-6-westfield-boys-ice-hockey-ekes-past-no-17-catholic-at-mike-reynolds-king-of-the-hill-tourney.html",
+"t": 1798659880,
+"author": "",
+"lists": [],
+"snippet": "Published: Dec. 30, 2026, 2:36 p.m.. Boys Hockey: Westfield vs Governor Livingston-New Providence on January 14, 2026 Liam Duffy (88) of Westfield ...",
+"why": ""
+},
 {
 "id": "t3_1yxhmqj",
 "title": "Daycares/Nannies and potty training\u2026",
@@ -6266,6 +6343,18 @@
 "author": "",
 "lists": [],
 "snippet": "It's the most wonderful time of the year, and all we want for 2027 is to rescue more cats in our local communities! As we look ahead to the new ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/virginia/basketball/games/7508758-westfield-vs-centreville",
+"title": "Westfield vs Centreville Boys Basketball - Jan 15, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/virginia/basketball/games/7508758-westfield-vs-centreville",
+"t": 1798655725,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Westfield vs Centreville Virginia game on Jan 15, 2027.",
 "why": ""
 },
 {
@@ -6410,6 +6499,18 @@
 "author": "",
 "lists": [],
 "snippet": "Hi! Just moved apartments and am looking for recommendations on a good cleaning service or cleaner every week or other week.",
+"why": ""
+},
+{
+"id": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/georgia-tech-vs-virginia-jan-03-2027/",
+"title": "Georgia Tech vs Virginia Women's College Basketball Prediction Market - Robinhood",
+"sub": "",
+"where": "robinhood.com",
+"url": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/georgia-tech-vs-virginia-jan-03-2027/",
+"t": 1798652978,
+"author": "",
+"lists": [],
+"snippet": "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract. Similar events. James Madison vs ...",
 "why": ""
 },
 {
@@ -6650,6 +6751,18 @@
 "author": "",
 "lists": [],
 "snippet": "I would like to upgrade my license after turning 21 and the webpage are putting me in a loop. My theory is that the license duplicate page is\u2026",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/tennessee/girls-basketball/games/7469547-summit-vs-martin-luther-king-jr-magnet",
+"title": "Summit vs Martin Luther King Jr. Magnet Girls Basketball - Jan 28, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/tennessee/girls-basketball/games/7469547-summit-vs-martin-luther-king-jr-magnet",
+"t": 1798649789,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Summit vs Martin Luther King Jr. Magnet Tennessee game on Jan 28, 2027.",
 "why": ""
 },
 {
@@ -7082,6 +7195,18 @@
 "author": "",
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Madison vs Hughes Tennessee game on Jan 21, 2027.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/in/basketball/game/henryville-vs-madison/12-29-2026/?c=3cc5f74f-8222-49a6-8eac-ec412bc739f8",
+"title": "Madison vs Henryville | Basketball | 12/29/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/in/basketball/game/henryville-vs-madison/12-29-2026/?c=3cc5f74f-8222-49a6-8eac-ec412bc739f8",
+"t": 1798620422,
+"author": "",
+"lists": [],
+"snippet": "On 12/29, the Madison varsity basketball team lost their away non-conference game against Henryville (IN) by a score of 85-62.",
 "why": ""
 },
 {
@@ -13215,152 +13340,8 @@
 "lists": [],
 "snippet": "First up, a texture art workshop on Jan 23! Hi all! I'm an artist, back in Jersey City, and I'd love to host a monthly art meetup where we create\u2026",
 "why": ""
-},
-{
-"id": "t3_1yv4ktw",
-"title": "RPM Winter league JC",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yv4ktw/rpm_winter_league_jc/",
-"t": 1798413634,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I've signed up for the upcoming winter league at RPM Jersey City and would love to connect with anyone else taking part.",
-"why": ""
-},
-{
-"id": "t3_1yv3f24",
-"title": "Police are pulling over a lot of cars on 440.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yv3f24/police_are_pulling_over_a_lot_of_cars_on_440/",
-"t": 1798413634,
-"author": "",
-"lists": [],
-"snippet": "Why have the police been pulling over so many drivers on 440 over the last few months, especially near Stevens Ford?",
-"why": ""
-},
-{
-"id": "t3_1yv2fng",
-"title": "Looking for a part time job",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yv2fng/looking_for_a_part_time_job/",
-"t": 1798413634,
-"author": "",
-"lists": [],
-"snippet": "On that note tho, dos anyone know any places that are hiring 17 year olds (specifically family-owned businesses)? its hard to find postings online for ...",
-"why": ""
-},
-{
-"id": "t3_1yv2qzj",
-"title": "NJJ ALERT: Kushner \"KRE\" Management Company Accused of Suppressing Reports of ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yv2qzj/njj_alert_kushner_kre_management_company_accused/",
-"t": 1798413634,
-"author": "",
-"lists": [],
-"snippet": "Evidence: Watch how fast this post gets removed. It's NOT subreddit moderation removing my posts on this issue! It's \"heavy user reporting\" ...",
-"why": ""
-},
-{
-"id": "t3_1yv22jc",
-"title": "NJ has for-profit ICE detention centers in Elizabeth and at Delaney Hall in Newark, and I'm ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yv22jc/nj_has_forprofit_ice_detention_centers_in/",
-"t": 1798413634,
-"author": "",
-"lists": [],
-"snippet": "The state's own budget office puts that ICE contract at about $20 million a year. Delaney Hall is just as bad. It's run by GEO Group on a $1 billion, ...",
-"why": ""
-},
-{
-"id": "t3_1yuz39o",
-"title": "Rec runs",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yuz39o/rec_runs/",
-"t": 1798413634,
-"author": "",
-"lists": [],
-"snippet": "Anyone would to play some flag football out here in Barry lanes or Lincoln park ??",
-"why": ""
-},
-{
-"id": "t3_1yuzt3s",
-"title": "Power outage",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yuzt3s/power_outage/",
-"t": 1798413632,
-"author": "",
-"lists": [],
-"snippet": "Not home currently, but I live on 4th and Willow. Have been getting texts from Verizon about commercial outages on and off all day.",
-"why": ""
-},
-{
-"id": "t3_1yv2eew",
-"title": "r/Hoboken on Reddit: [Room Wanted] Quiet, clean professional seeking furnished private ...",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yv2eew/room_wanted_quiet_clean_professional_seeking/",
-"t": 1798413632,
-"author": "",
-"lists": [],
-"snippet": "Hi all, I'm a 39M project manager who lived in Hudson County for 5 years and am moving back from Brooklyn. I start a new full-time role on Jan 11 ...",
-"why": ""
-},
-{
-"id": "t3_1yv2q66",
-"title": "Escorting busses on Washington?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yv2q66/escorting_busses_on_washington/",
-"t": 1798413632,
-"author": "",
-"lists": [],
-"snippet": "Anyone know why the police are escorting several busses on Washington? Saw it two different times, both speeding.",
-"why": ""
-},
-{
-"id": "t3_1yv4wk3",
-"title": "Store in Verona (?) Bloomfield Avenue in the 80s-90s that used to post the consecutive days ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv4wk3/store_in_verona_bloomfield_avenue_in_the_80s90s/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "When I was a kid we used to go to Verona Park from Bergen County & we used to drive up Bloomfield Avenue & I remember seeing a sign saying how ...",
-"why": ""
-},
-{
-"id": "t3_1yv3jj8",
-"title": "Stately Jersey Shore home was almost demolished. Now it's restored and listed for $7.5M",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv3jj8/stately_jersey_shore_home_was_almost_demolished/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "It's on what may be the largest lot in town.",
-"why": ""
-},
-{
-"id": "t3_1yv44wn",
-"title": "Rsv",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv44wn/rsv/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "Here we go. Let's get the weekly we're all so sick thread going. One of the realest KvS moments \u00b7 r/kennyvsspenny. \u2022 17d ago ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 175
+"checked_today": 161
 }
