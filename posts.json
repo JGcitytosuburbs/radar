@@ -1,5 +1,5 @@
 {
-"checked": 1798606009,
+"checked": 1798606914,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1840,21 +1840,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam8413462d27",
-"t": 1798030170,
-"topics": []
-},
-{
-"id": "https://www.maxpreps.com/nj/chatham/chatham-cougars/basketball/girls/media/videos/?videoid=bb40e349-a175-4e8d-87c3-17ba65f6714e",
-"t": 1798023888,
-"topics": []
-},
-{
-"id": "t3_1ysbulk",
-"t": 1798086197,
-"topics": []
-},
 {
 "id": "t3_1ysb6nv",
 "t": 1798086197,
@@ -6063,9 +6048,60 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yx0i0k",
+"t": 1798606862,
+"topics": []
+},
+{
+"id": "t3_1ywyoec",
+"t": 1798606862,
+"topics": []
+},
+{
+"id": "t3_1yx11pj",
+"t": 1798606862,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yx0i0k",
+"title": "Seeking information about wholesale food licenses",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yx0i0k/seeking_information_about_wholesale_food_licenses/",
+"t": 1798606862,
+"author": "",
+"lists": [],
+"snippet": "Hi do you happen to know anything about or have you obtained a New Jersey wholesale food license which allows you to sell food to other businesses ...",
+"why": ""
+},
+{
+"id": "t3_1ywyoec",
+"title": "Northen nj: Looking for electrical helper/apprentice opportunity",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywyoec/northen_nj_looking_for_electrical/",
+"t": 1798606862,
+"author": "",
+"lists": [],
+"snippet": "Title: Northern NJ \u2013 Looking for Electrical Helper/Apprentice Opportunity I'm a career firefighter with 10 years of experience, NJ EMT and HAZMAT\u2026",
+"why": ""
+},
+{
+"id": "t3_1yx11pj",
+"title": "North Jersey NYE Plans?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yx11pj/north_jersey_nye_plans/",
+"t": 1798606862,
+"author": "",
+"lists": [],
+"snippet": "33F single in the Ridgewood area, looking for places to go for NYE but still not used to Jersey. Any recommendations welcome\u2026",
+"why": ""
+},
 {
 "id": "t3_1ywxd6n",
 "title": "Our offer was accepted, onto the fun stuff!",
@@ -13229,44 +13265,8 @@
 "lists": [],
 "snippet": "Found a relatively new build in our area of choice that checks our boxes and is within our budget. Sellers had to move for work, and the process\u2026",
 "why": ""
-},
-{
-"id": "t3_1yuk7e6",
-"title": "E 45",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yuk7e6/e_45/",
-"t": 1798357892,
-"author": "",
-"lists": [],
-"snippet": "How is it living in this area? Is the noise going to be unbearable? Is it safe walking home at night? I know it's a ~10 min walk from grand ...",
-"why": ""
-},
-{
-"id": "t3_1yul67v",
-"title": "Does NYC start to feel smaller and not so big after you get familiar with it?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yul67v/does_nyc_start_to_feel_smaller_and_not_so_big/",
-"t": 1798357892,
-"author": "",
-"lists": [],
-"snippet": "Not knowing where I was when I visited and feeling the cities energy definitely made it feel more intense. Everything I did was a first and I had\u2026",
-"why": ""
-},
-{
-"id": "t3_1yuk6a9",
-"title": "2-3 spots left for beginners' spanish class for women, Tuesday, 5pm, JSQ, $24",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yuk6a9/23_spots_left_for_beginners_spanish_class_for/",
-"t": 1798357890,
-"author": "",
-"lists": [],
-"snippet": "Hey ladies I have 2-3 more spots open for a women's group class on Tuesdays at 5pm, starting on Jan 5. is anyone interested and available ?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 137
+"checked_today": 138
 }
