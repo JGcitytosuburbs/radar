@@ -1,5 +1,5 @@
 {
-"checked": 1798655364,
+"checked": 1798656312,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1888,7 +1888,7 @@
 },
 {
 "key": "schools",
-"count": 30
+"count": 29
 },
 {
 "key": "family",
@@ -1912,23 +1912,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ysucfq",
-"t": 1798159429,
-"topics": []
-},
-{
-"id": "t3_1ystsau",
-"t": 1798159429,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1ystv4h",
-"t": 1798159429,
-"topics": []
-},
 {
 "id": "t3_1ysuy7m",
 "t": 1798159431,
@@ -6159,9 +6142,60 @@
 "id": "t3_1yxgxhc",
 "t": 1798655311,
 "topics": []
+},
+{
+"id": "t3_1yxg0ny",
+"t": 1798656264,
+"topics": []
+},
+{
+"id": "t3_1yxfdps",
+"t": 1798656264,
+"topics": []
+},
+{
+"id": "t3_1yxgbgp",
+"t": 1798656264,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yxg0ny",
+"title": "Dark Side of the Moo to remain open",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxg0ny/dark_side_of_the_moo_to_remain_open/",
+"t": 1798656264,
+"author": "",
+"lists": [],
+"snippet": "THERE IS A GOD AND THEY DO LOVE US.",
+"why": ""
+},
+{
+"id": "t3_1yxfdps",
+"title": "Ski and Snowboard groups",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxfdps/ski_and_snowboard_groups/",
+"t": 1798656264,
+"author": "",
+"lists": [],
+"snippet": "Anyone down for day trips to mountains (especially Epic pass) or know any groups that organize shuttles?",
+"why": ""
+},
+{
+"id": "t3_1yxgbgp",
+"title": "Help Purrfect Catpanion Rescue More Cats in 2027",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxgbgp/help_purrfect_catpanion_rescue_more_cats_in_2027/",
+"t": 1798656264,
+"author": "",
+"lists": [],
+"snippet": "It's the most wonderful time of the year, and all we want for 2027 is to rescue more cats in our local communities! As we look ahead to the new ...",
+"why": ""
+},
 {
 "id": "t3_1yxggsk",
 "title": "Help Purrfect Catpanion Rescue More Cats in 2027!",
@@ -13325,44 +13359,8 @@
 "lists": [],
 "snippet": "It's run for profit by a private company called CoreCivic. The state's own budget office puts that ICE contract at about $20 million a year. Delaney ...",
 "why": ""
-},
-{
-"id": "t3_1yv1g20",
-"title": "Stone crab Monmouth County",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv1g20/stone_crab_monmouth_county/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "Does anyone know of any fisheries that are currently selling stone crab?",
-"why": ""
-},
-{
-"id": "t3_1yv1lb2",
-"title": "Found a Tissot in Morristown, NJ this weekend. Is it yours?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv1lb2/found_a_tissot_in_morristown_nj_this_weekend_is/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "Comments Section ; New England. Not for the faint of heart. \u00b7 59. 25 ; Moving to Morristown. 2. 35 ; Anyone living in Titusville, Pa? 5. 6 ...",
-"why": ""
-},
-{
-"id": "t3_1yv0o8c",
-"title": "To the people looking for a Third Space",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv0o8c/to_the_people_looking_for_a_third_space/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "We have all sorts of arts and craft activities, board games, and a nice area to just hang out! We want this place to be affordable so it's just starts ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 166
+"checked_today": 169
 }
