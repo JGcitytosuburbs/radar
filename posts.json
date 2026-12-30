@@ -1,5 +1,5 @@
 {
-"checked": 1798656312,
+"checked": 1798657210,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1884,7 +1884,7 @@
 },
 {
 "key": "afford",
-"count": 32
+"count": 33
 },
 {
 "key": "schools",
@@ -1912,11 +1912,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ysuy7m",
-"t": 1798159431,
-"topics": []
-},
 {
 "id": "t3_1ysukf4",
 "t": 1798159431,
@@ -6157,9 +6152,28 @@
 "id": "t3_1yxgbgp",
 "t": 1798656264,
 "topics": []
+},
+{
+"id": "t3_1yxhfu8",
+"t": 1798657170,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yxhfu8",
+"title": "Looking for a 1+ BR w/ flexible January move-in date",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxhfu8/looking_for_a_1_br_w_flexible_january_movein_date/",
+"t": 1798657170,
+"author": "",
+"lists": [],
+"snippet": "Hi! My boyfriend and I are looking for a 1+ BR with a flexible move-in date anytime until Jan 31st. We have a small 10lb adult dog and our budget ...",
+"why": ""
+},
 {
 "id": "t3_1yxg0ny",
 "title": "Dark Side of the Moo to remain open",
@@ -13347,20 +13361,8 @@
 "lists": [],
 "snippet": "I received a warning about a license suspension over an unpaid parking ticket. I paid it. But today received a letter saying my license will be\u2026",
 "why": ""
-},
-{
-"id": "t3_1yv20fs",
-"title": "NJ has for-profit ICE detention centers in Elizabeth and at Delaney Hall in Newark, and I'm ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv20fs/nj_has_forprofit_ice_detention_centers_in/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "It's run for profit by a private company called CoreCivic. The state's own budget office puts that ICE contract at about $20 million a year. Delaney ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 169
+"checked_today": 170
 }
