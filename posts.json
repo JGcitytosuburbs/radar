@@ -1,8 +1,51 @@
 {
-"checked": 1798608730,
+"checked": 1798619694,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yx459w",
+"title": "ISO Studio or 1BD, UES, Feb/March move-in",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yx459w/iso_studio_or_1bd_ues_febmarch_movein/",
+"t": 1798619652,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I (30F) am moving to NYC with my company and am on the hunt for a studio or 1bd sublease. I'm specifically interested in the UES, ideally west of ...",
+"why": ""
+},
+{
+"id": "t3_1yx17wm",
+"title": "Looking for a apartment for may 2027( FIT STUDENT)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yx17wm/looking_for_a_apartment_for_may_2027_fit_student/",
+"t": 1798619652,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "20 years old male gay Hi I'm a transfer from a big 10 university won't name it because idk who is reading but I'm looking for a sublease in the ...",
+"why": ""
+},
+{
+"id": "t3_1ywzb02",
+"title": "Realtor recommendations (Kew Gardens)",
+"sub": "AskNYC_Coops",
+"where": "r/AskNYC_Coops",
+"url": "https://www.reddit.com/r/AskNYC_Coops/comments/1ywzb02/realtor_recommendations_kew_gardens/",
+"t": 1798603704,
+"author": "",
+"lists": [
+"best",
+"agent"
+],
+"snippet": "KevinRealtorNYC. \u2022. in 4h. Brooklyn agent here, not a Kew Gardens specialist, so I won't throw a name at you. A few things that help on a $450K co-op ...",
+"why": "Asking for an agent"
+},
 {
 "id": "t3_1ywta2r",
 "title": "What's it like living around lower Kips Bay?",
@@ -1716,20 +1759,6 @@
 ],
 "snippet": "I am also open to additional deposits/upfront rent payments or any specific lease terms that make this easier, I do not have a guarantor. I'm looking ...",
 "why": ""
-},
-{
-"id": "t3_1yltman",
-"title": "Luxury 1BR/1BA with Large Private Terrace | Downtown Jersey City | Feb 1",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yltman/lease_takeover_3750mo_luxury_1br1ba_with_large/",
-"t": 1797406209,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi everyone! I'm relocating for work and looking for someone to take over my apartment at The Oakman, a luxury condominium building in downtown\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1808,7 +1837,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 30
+"count": 32
 },
 {
 "key": "afford",
@@ -1816,7 +1845,7 @@
 },
 {
 "key": "schools",
-"count": 28
+"count": 29
 },
 {
 "key": "family",
@@ -1827,11 +1856,11 @@
 "count": 6
 },
 {
-"key": "taxes",
+"key": "coop",
 "count": 4
 },
 {
-"key": "coop",
+"key": "taxes",
 "count": 3
 },
 {
@@ -1840,95 +1869,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ysb6nv",
-"t": 1798086197,
-"topics": []
-},
-{
-"id": "t3_1ysarjr",
-"t": 1798086197,
-"topics": []
-},
-{
-"id": "t3_1ysaa78",
-"t": 1798086199,
-"topics": []
-},
-{
-"id": "t3_1ys8f08",
-"t": 1798086199,
-"topics": []
-},
-{
-"id": "t3_1ysa82p",
-"t": 1798086199,
-"topics": []
-},
-{
-"id": "t3_1ys8g82",
-"t": 1798086201,
-"topics": []
-},
-{
-"id": "https://www.youtube.com/watch?v=YcQeSz1LnwA",
-"t": 1798043769,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yseeu4",
-"t": 1798096831,
-"topics": []
-},
-{
-"id": "t3_1yscrtv",
-"t": 1798096831,
-"topics": []
-},
-{
-"id": "t3_1ysca4b",
-"t": 1798096831,
-"topics": []
-},
-{
-"id": "t3_1ysc255",
-"t": 1798096831,
-"topics": []
-},
-{
-"id": "t3_1ysf1u9",
-"t": 1798096831,
-"topics": []
-},
-{
-"id": "t3_1ysc90z",
-"t": 1798096831,
-"topics": []
-},
-{
-"id": "t3_1ysa6oe",
-"t": 1798096836,
-"topics": [
-"taxes"
-]
-},
-{
-"id": "t3_1ysbn54",
-"t": 1798096836,
-"topics": []
-},
-{
-"id": "t3_1ysdlys",
-"t": 1798096842,
-"topics": []
-},
-{
-"id": "t3_1ys8jgx",
-"t": 1798096842,
-"topics": []
-},
 {
 "id": "t3_1ys4g87",
 "t": 1798096842,
@@ -6063,9 +6003,308 @@
 "id": "t3_1yx11pj",
 "t": 1798606862,
 "topics": []
+},
+{
+"id": "t3_1yx0qt6",
+"t": 1798619639,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yx2ciz",
+"t": 1798619641,
+"topics": []
+},
+{
+"id": "t3_1yx1qqo",
+"t": 1798619641,
+"topics": []
+},
+{
+"id": "t3_1yx1uxx",
+"t": 1798619641,
+"topics": []
+},
+{
+"id": "t3_1yx15ul",
+"t": 1798619641,
+"topics": []
+},
+{
+"id": "t3_1yx1m43",
+"t": 1798619641,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yx19cv",
+"t": 1798619641,
+"topics": []
+},
+{
+"id": "t3_1yx2anm",
+"t": 1798619652,
+"topics": []
+},
+{
+"id": "t3_1yx459w",
+"t": 1798619652,
+"topics": []
+},
+{
+"id": "t3_1yx04w2",
+"t": 1798619652,
+"topics": []
+},
+{
+"id": "t3_1yx1u2h",
+"t": 1798619652,
+"topics": []
+},
+{
+"id": "t3_1yx1cmj",
+"t": 1798619652,
+"topics": []
+},
+{
+"id": "t3_1yx17wm",
+"t": 1798619652,
+"topics": []
+},
+{
+"id": "t3_1ywzb02",
+"t": 1798603704,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1yw6rml",
+"t": 1798588208,
+"topics": []
+},
+{
+"id": "https://fan.hudl.com/usa/nj/montclair/organization/1419/montclair-high-school/team/133884/girls-varsity-soccer/video",
+"t": 1798603081,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.si.com/high-school/stats/california/soccer/games/6280617-montclair-vs-birmingham",
+"t": 1798596611,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yx2anm",
+"title": "ISO a home for me & my 9' x 12' rug | ~January 15 move-in ($2,500 max)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yx2anm/iso_a_home_for_me_my_9_x_12_rug_january_15_movein/",
+"t": 1798619652,
+"author": "",
+"lists": [],
+"snippet": "I'm moving out of my Williamsburg home, where I've been living for the past 5+ years as the sole leaseholder and occupant.",
+"why": ""
+},
+{
+"id": "t3_1yx04w2",
+"title": "1BR in Elevator Building - 3 Month Lease Takeover (Feb 5 - May 4)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yx04w2/3575_upper_east_side_1br_in_elevator_building_3/",
+"t": 1798619652,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone, we are looking for someone to take over the remaining 3 months of our lease in the Upper East Side starting February 5 through May 4\u2026",
+"why": ""
+},
+{
+"id": "t3_1yx1u2h",
+"title": "Unfurnished Room available for month of January in EV/Alphabet City",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yx1u2h/unfurnished_room_available_for_month_of_january/",
+"t": 1798619652,
+"author": "",
+"lists": [],
+"snippet": "Looking to fill an unfurnished room in the Alphabet City/EV 2bed 1ba apartment for the month of January 2027. Flexible start date, must move out ...",
+"why": ""
+},
+{
+"id": "t3_1yx1cmj",
+"title": "hudson valley",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yx1cmj/hudson_valley/",
+"t": 1798619652,
+"author": "",
+"lists": [],
+"snippet": "looking for a 3rd roommate in poughkeepsie preferably male dm for more info serious inquiries only.",
+"why": ""
+},
+{
+"id": "t3_1yx3atm",
+"title": "Got The Keys! Bay Area, 800K, 5.625%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yx3atm/got_the_keys_bay_area_800k_5625/",
+"t": 1798619650,
+"author": "",
+"lists": [],
+"snippet": "Congratulations!! I love Richmond Annex. Love hanging out at Banter and checking out some vinyl at Down Home. Plus you've got BART. Well done!!!",
+"why": ""
+},
+{
+"id": "t3_1ywz9f5",
+"title": "Am I good to go?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywz9f5/am_i_good_to_go/",
+"t": 1798619650,
+"author": "",
+"lists": [],
+"snippet": "Looking at buying a new build townhome unit in central Florida. They're going for ~$265k and the builder rate will be 5.5% after my 3.5% down ...",
+"why": ""
+},
+{
+"id": "t3_1yx4daa",
+"title": "nice house I'd like to buy for me and Mom",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yx4daa/nice_house_id_like_to_buy_for_me_and_mom/",
+"t": 1798619650,
+"author": "",
+"lists": [],
+"snippet": "The mortgage payment is almost 2K so it would be a profit of 1K.. Expensive house is slightly over 5K per month. I'd definitely rent out to traveling ...",
+"why": ""
+},
+{
+"id": "t3_1ywxbb5",
+"title": "Should I buy a house?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywxbb5/should_i_buy_a_house/",
+"t": 1798619650,
+"author": "",
+"lists": [],
+"snippet": "Context: I'm a single parent, my earning potential is really limited by my lack of childcare. I have an opportunity to buy a house but I would ...",
+"why": ""
+},
+{
+"id": "t3_1yx1szs",
+"title": "Advice on putting in an offer!",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yx1szs/advice_on_putting_in_an_offer/",
+"t": 1798619650,
+"author": "",
+"lists": [],
+"snippet": "The house was originally listed at $450k and after 4 months it's now down to $420K. I've look at recent sales around the neighborhood and it's ...",
+"why": ""
+},
+{
+"id": "t3_1yx07yz",
+"title": "We did it!!! Central Texas, $343k, 4.875%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yx07yz/we_did_it_central_texas_343k_4875/",
+"t": 1798619650,
+"author": "",
+"lists": [],
+"snippet": "Congratulations! Contact your electric company and schedule a home energy audit.",
+"why": ""
+},
+{
+"id": "t3_1yx2ciz",
+"title": "State jobs are not what they used to be.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yx2ciz/state_jobs_are_not_what_they_used_to_be/",
+"t": 1798619641,
+"author": "",
+"lists": [],
+"snippet": "Between the complicated pay step scale and already stagnant wages, I will go on the record to say most state employees are making poverty wages. Job ...",
+"why": ""
+},
+{
+"id": "t3_1yx1qqo",
+"title": "How do I report someone for Hockey Terrorism",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yx1qqo/how_do_i_report_someone_for_hockey_terrorism/",
+"t": 1798619641,
+"author": "",
+"lists": [],
+"snippet": "Greg Fargo and Pascal Daoust are Hockey terrorists and must be exiled from the state.",
+"why": ""
+},
+{
+"id": "t3_1yx1uxx",
+"title": "Spanish Lessons - Rowan University",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yx1uxx/spanish_lessons_rowan_university/",
+"t": 1798619641,
+"author": "",
+"lists": [],
+"snippet": "I'm trying really hard to learn Spanish on my own, but I think I would benefit from some form of instruction. I saw the Ed2Go Rowan University class, ...",
+"why": ""
+},
+{
+"id": "t3_1yx15ul",
+"title": "Bergen County Influencers",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yx15ul/bergen_county_influencers/",
+"t": 1798619641,
+"author": "",
+"lists": [],
+"snippet": "Can you recommend a (preferably) Bergen County influencer that likes talking about food?",
+"why": ""
+},
+{
+"id": "t3_1yx1m43",
+"title": "Newark PATH riders: would you check this free map I built?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yx1m43/newark_path_riders_would_you_check_this_free_map/",
+"t": 1798619641,
+"author": "",
+"lists": [],
+"snippet": "It shows the next PATH trains from Newark Penn and Harrison using live arrival data. Times are estimates. NJ Transit trains, light rail and buses are ...",
+"why": ""
+},
+{
+"id": "t3_1yx19cv",
+"title": "Seeking legal advice for Rent agreement",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yx19cv/seeking_legal_advice_for_rent_agreement/",
+"t": 1798619641,
+"author": "",
+"lists": [],
+"snippet": "Hi. I am a F-1 student visa holder living in Harrison. I had signed an year lease with my owner. I have decided to withdraw out of my program and ...",
+"why": ""
+},
+{
+"id": "t3_1yx0qt6",
+"title": "Looking for a place in NJ closer to path $1300 max (female roommates)| Mid-Jan/Early Feb move-in",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yx0qt6/looking_for_a_place_in_nj_closer_to_path_1300_max/",
+"t": 1798619639,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm a female working professional relocating to the NYC area and looking for accommodation with an easy commute to Midtown Manhattan\u2026",
+"why": ""
+},
 {
 "id": "t3_1yx0i0k",
 "title": "Seeking information about wholesale food licenses",
@@ -6100,6 +6339,18 @@
 "author": "",
 "lists": [],
 "snippet": "33F single in the Ridgewood area, looking for places to go for NYE but still not used to Jersey. Any recommendations welcome\u2026",
+"why": ""
+},
+{
+"id": "https://www.livenation.com/fr-ca/event/vv17jZ_oGkn8ke3c/lovb-madison-vs-lovb-miami",
+"title": "LOVB Madison vs LOVB Miami - Live Nation",
+"sub": "",
+"where": "livenation.com",
+"url": "https://www.livenation.com/fr-ca/event/vv17jZ_oGkn8ke3c/lovb-madison-vs-lovb-miami",
+"t": 1798606762,
+"author": "",
+"lists": [],
+"snippet": "Obtiens des billets pour LOVB Madison vs LOVB Miami \u00e0 Veterans Memorial Coliseum at Alliant Energy Center le samedi 10 avril 2027 \u00e0 19 h 00.",
 "why": ""
 },
 {
@@ -6244,6 +6495,18 @@
 "author": "",
 "lists": [],
 "snippet": "I'm sorry I don't understand. Maybe shortcut means something other than what you think it means? Because taking a shortcut isn't a bad thing or a\u2026",
+"why": ""
+},
+{
+"id": "https://fan.hudl.com/usa/nj/montclair/organization/1419/montclair-high-school/team/133884/girls-varsity-soccer/video",
+"title": "Girls' Varsity Soccer | Montclair High School | Video - Hudl - Fan",
+"sub": "",
+"where": "fan.hudl.com",
+"url": "https://fan.hudl.com/usa/nj/montclair/organization/1419/montclair-high-school/team/133884/girls-varsity-soccer/video",
+"t": 1798603081,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs Ridgewood Game Highlights - Nov. 9, 2021. 225 Views. Thumbnail Image. Nov 5, 2021. 1:19. Montclair vs North Bergen Game Highlights - Nov.",
 "why": ""
 },
 {
@@ -6400,6 +6663,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Arkansas St.: Spread. Arkansas St. wins by over 1.5 points0\u00a2. James Madison wins by over 12.5 points0\u00a2. James Madison wins by over ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/california/soccer/games/6280617-montclair-vs-birmingham",
+"title": "Montclair vs Birmingham Boys Soccer - Dec 29, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/california/soccer/games/6280617-montclair-vs-birmingham",
+"t": 1798596611,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Montclair vs Birmingham California game on Dec 29, 2026.",
 "why": ""
 },
 {
@@ -6628,6 +6903,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Montclair varsity soccer team has an away tournament match @ Palmdale (CA) today @ 10:50a. Mt. Baldy. More league games.",
+"why": ""
+},
+{
+"id": "t3_1yw6rml",
+"title": "explaining credit history to broker (NYC)",
+"sub": "Renters",
+"where": "r/Renters",
+"url": "https://www.reddit.com/r/Renters/comments/1yw6rml/explaining_credit_history_to_broker_nyc/",
+"t": 1798588208,
+"author": "",
+"lists": [],
+"snippet": "explaining credit history to broker (NYC). requesting to tour an apartment, provided the broker my spouse & i's combined income (meets 40x rent ...",
 "why": ""
 },
 {
@@ -8787,7 +9074,7 @@
 "t": 1798513147,
 "author": "",
 "lists": [],
-"snippet": "... ahead not buying. PRS1227. \u2022. in 40m. The realtor may or may not have off market units to show. I found my place and it was in Zillow, not my realtor.",
+"snippet": "Need Hoboken delivery recs to impress NYC friends. 8. 76 ...",
 "why": ""
 },
 {
@@ -13013,260 +13300,8 @@
 "lists": [],
 "snippet": "... Summit vs. Woodland Park. Jan 19, 2027 | 3:30 PM PST. Woodland Park, CO \u00b7 Varsity Boys Basketball. Summit High School logo Woodland Park High School ...",
 "why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield",
-"title": "Montclair vs Plainfield Boys Basketball - Dec 28, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield",
-"t": 1798367013,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Montclair vs Plainfield New Jersey game on Dec 28, 2026.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/north-carolina/girls-basketball/games/7426398-madison-vs-north-davidson",
-"title": "Madison vs North Davidson Girls Basketball - Dec 28, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/north-carolina/girls-basketball/games/7426398-madison-vs-north-davidson",
-"t": 1798366943,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Madison vs North Davidson North Carolina game on Dec 28, 2026.",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/b6603372-1f41-40e7-994a-ec89e8ade1c8",
-"title": "Watch Georgia vs Georgia Southern - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/b6603372-1f41-40e7-994a-ec89e8ade1c8",
-"t": 1798365133,
-"author": "",
-"lists": [],
-"snippet": "Catch college basketball's top regional rivalries and conference matchups. Read more +. James Madison vs Georgia Southern. On Demand. Aired Tue ...",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/1-2-2027/?c=ed7b161b-caec-44aa-8ee9-5481fdc0e66a",
-"title": "Nogales vs Montclair | Basketball | 01/02/2027 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/1-2-2027/?c=ed7b161b-caec-44aa-8ee9-5481fdc0e66a",
-"t": 1798360895,
-"author": "",
-"lists": [],
-"snippet": "The Nogales varsity basketball team has an away non-conference game @ Montclair (CA) on Saturday, January 2 @ 1p.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/jv/1-2-2027/?c=ab1b9e14-994f-4999-9bab-391c7da44e76",
-"title": "Nogales vs Montclair | Basketball | 01/02/2027 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/jv/1-2-2027/?c=ab1b9e14-994f-4999-9bab-391c7da44e76",
-"t": 1798360894,
-"author": "",
-"lists": [],
-"snippet": "The Nogales JV basketball team has an away non-conference game @ Montclair (CA) on Saturday, January 2 @ 11:30a.",
-"why": ""
-},
-{
-"id": "https://www.fubo.tv/welcome/matches/bde7ca4b-25bf-47d4-9e67-1c48884a7129",
-"title": "Watch James Madison vs Notre Dame (Md.) - Fubo",
-"sub": "",
-"where": "fubo.tv",
-"url": "https://www.fubo.tv/welcome/matches/bde7ca4b-25bf-47d4-9e67-1c48884a7129",
-"t": 1798360186,
-"author": "",
-"lists": [],
-"snippet": "Watch the James Madison vs Notre Dame (Md.) game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/freshman/1-2-2027/?c=ef3ae638-6540-48e2-b3af-224ae074647a",
-"title": "Nogales vs Montclair | Basketball | 01/02/2027 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-nogales-la-puente/freshman/1-2-2027/?c=ef3ae638-6540-48e2-b3af-224ae074647a",
-"t": 1798358560,
-"author": "",
-"lists": [],
-"snippet": "The Nogales freshman basketball team has an away non-conference game @ Montclair (CA) on Saturday, January 2 @ 10a.",
-"why": ""
-},
-{
-"id": "t3_1yu7lij",
-"title": "***Short Term Sublet** in Greenpoint January 15-February 16",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yu7lij/short_term_sublet_in_greenpoint_january/",
-"t": 1798357897,
-"author": "",
-"lists": [],
-"snippet": "1 bed in a 2 bed 1 bath apartment in greenpoint! Room will be fully furnished (happy to send pics upon request). $1600! Private entrance right by ...",
-"why": ""
-},
-{
-"id": "t3_1yukqfz",
-"title": "Need a room ASAP",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yukqfz/need_a_room_asap/",
-"t": 1798357897,
-"author": "",
-"lists": [],
-"snippet": "Hi, me (33F) and my cat (very good clean girl, gets along with other animals) are looking for a room! I work a 9-5 in healthcare in Manhattan and ...",
-"why": ""
-},
-{
-"id": "t3_1yujow4",
-"title": "East Williamsburg w/ Private Deck (Jan 1)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yujow4/2650month_utilities_williamsburg_east/",
-"t": 1798357897,
-"author": "",
-"lists": [],
-"snippet": "1 room open in a sunny, spacious 2BR/1BA Info: 5-min walk to Montrose L (within 10 min walk of J, M, Z, and G), huge private deck for our unit, ...",
-"why": ""
-},
-{
-"id": "t3_1yulnq2",
-"title": "$1200 room for rent in crown heights available immediately",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yulnq2/1200_room_for_rent_in_crown_heights_available/",
-"t": 1798357897,
-"author": "",
-"lists": [],
-"snippet": "two quite Roomate's who are usually at work In unit washer and dryer Modern building with electronic doorman Furniture is ai from original ...",
-"why": ""
-},
-{
-"id": "t3_1yuhvrc",
-"title": "Incoming PhD student in NYC with 100k in savings, what do I do?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yuhvrc/incoming_phd_student_in_nyc_with_100k_in_savings/",
-"t": 1798357897,
-"author": "",
-"lists": [],
-"snippet": "I lived in poverty and was financially abused most of my life (told by my father I had to buy my own food as a kid and was not allowed to hold ...",
-"why": ""
-},
-{
-"id": "t3_1yuhon0",
-"title": "ISO 1 to apply to huge Crown Heights 4B2BA 1/1 $1150/mo (ASAP)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yuhon0/iso_1_to_apply_to_huge_crown_heights_4b2ba_11/",
-"t": 1798357897,
-"author": "",
-"lists": [],
-"snippet": "A tour of a newly renovated apartment showcases its kitchen, bathroom, and bedrooms. Posting on behalf of my friend Carolyn. Looking for ...",
-"why": ""
-},
-{
-"id": "t3_1yuj9qg",
-"title": "Looking for 3rd Roommate - March 1",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yuj9qg/looking_for_3rd_roommate_march_1/",
-"t": 1798357897,
-"author": "",
-"lists": [],
-"snippet": "My friend (21M) and I (23F) are looking to move into a new apartment in March and are hoping to find roommates! We're looking in Bushwick or\u2026",
-"why": ""
-},
-{
-"id": "t3_1yuicr3",
-"title": "Have reason to believe our apartment should be rent stabilized (but paying market rate)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yuicr3/seeking_advice_have_reason_to_believe_our/",
-"t": 1798357897,
-"author": "",
-"lists": [],
-"snippet": "We moved into our apartment on the Upper East Side in 2023 and have been paying market rate since. We recently got the official DHCR rent history\u2026",
-"why": ""
-},
-{
-"id": "t3_1yuhsgr",
-"title": "[Listing] UES, 1 Bed / 1 Bath - Studio",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yuhsgr/listing_ues_1_bed_1_bath_studio/",
-"t": 1798357897,
-"author": "",
-"lists": [],
-"snippet": "14 votes, 13 comments. I have a studio in UES that is available 1/15; duration is negotiable, need someone to fill it at least 2 months.",
-"why": ""
-},
-{
-"id": "t3_1yuk9g1",
-"title": "Renting out Starter home?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yuk9g1/renting_out_starter_home/",
-"t": 1798357894,
-"author": "",
-"lists": [],
-"snippet": "Hello, I need advice on what I should do. I currently live in a very low cost of living area (West Texas), and I want to start building equity.",
-"why": ""
-},
-{
-"id": "t3_1yufc91",
-"title": "We did it! Omg! North Carolina. $313k. 7%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yufc91/we_did_it_omg_north_carolina_313k_7/",
-"t": 1798357894,
-"author": "",
-"lists": [],
-"snippet": "683 votes, 83 comments. So glad to be in a home (finally!!!!!). The noisy apartment days are over :) Now me, my wife, and our little kitty can ...",
-"why": ""
-},
-{
-"id": "t3_1yugcxe",
-"title": "Seller buried their pet in backyard knowing they were going to sell",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yugcxe/seller_buried_their_pet_in_backyard_knowing_they/",
-"t": 1798357894,
-"author": "",
-"lists": [],
-"snippet": "In the listing there are photos showcasing the backyard and lanai. There was a shovel, some bag and a dug up hole with pile of dirt next to it\u2026",
-"why": ""
-},
-{
-"id": "t3_1yuhbj7",
-"title": "Inspection Help PLS :(",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yuhbj7/inspection_help_pls/",
-"t": 1798357894,
-"author": "",
-"lists": [],
-"snippet": "1. Foundation, grading & drainage. Concrete spalling on the right side of the foundation. \u00b7 2. Roof Previous roof repairs and minor shingle damage. \u00b7 3.",
-"why": ""
-},
-{
-"id": "t3_1yuj4ht",
-"title": "Seller Concessions",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yuj4ht/seller_concessions/",
-"t": 1798357894,
-"author": "",
-"lists": [],
-"snippet": "Found a relatively new build in our area of choice that checks our boxes and is within our budget. Sellers had to move for work, and the process\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 132
+"checked_today": 139
 }
