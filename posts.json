@@ -1,8 +1,78 @@
 {
-"checked": 1798649047,
+"checked": 1798649950,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yxde7v",
+"title": "Looking for Studio/1 Bed in Greenpoint, WB or Fort Greene March/April",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxde7v/looking_for_studio1_bed_in_greenpoint_wb_or_fort/",
+"t": 1798649908,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Need it to be either a 12 month lease or have the option to renew with the landlord, under $4k/month. Please message if you have any leads!",
+"why": ""
+},
+{
+"id": "t3_1yx8hvk",
+"title": "No budget ideal neighborhood",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yx8hvk/no_budget_ideal_neighborhood/",
+"t": 1798649903,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "25F, looking for a one-bedroom in NYC with no set budget. I currently live in a luxury high-rise apartment in Miami with 24/7 concierge and ...",
+"why": ""
+},
+{
+"id": "t3_1ywtx2g",
+"title": "Help me pick a neighborhood",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ywtx2g/help_me_pick_a_neighborhood/",
+"t": 1798649903,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi I am 22F and moving to NYC this summer. I start early August and will make 80k. What should my timeline for apartment hunting/move in look like ...",
+"why": ""
+},
+{
+"id": "t3_1yx63t6",
+"title": "$6-8k budget NYC help",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yx63t6/68k_budget_nyc_help/",
+"t": 1798649903,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I'm a 25 year old woman looking for a 2-bedroom, 2-bathroom luxury apartment in NYC. I'm unsure which borough or neighborhood would best fit my\u2026",
+"why": ""
+},
+{
+"id": "t3_1yx2ftq",
+"title": "A Graduate Student Moving - Renting vs. Leasing",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yx2ftq/a_graduate_student_moving_renting_vs_leasing/",
+"t": 1798649903,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hello all, I'm a grad student and will be attending a university in NYC in fall 2027. I'm trying to decide if it would be more appropriate to join ...",
+"why": ""
+},
 {
 "id": "t3_1yxa9up",
 "title": "ISO studio/1br apartment",
@@ -1826,16 +1896,16 @@
 "count": 33
 },
 {
+"key": "afford",
+"count": 31
+},
+{
 "key": "schools",
 "count": 29
 },
 {
-"key": "afford",
-"count": 29
-},
-{
 "key": "family",
-"count": 14
+"count": 15
 },
 {
 "key": "towns",
@@ -1843,7 +1913,7 @@
 },
 {
 "key": "coop",
-"count": 4
+"count": 5
 },
 {
 "key": "taxes",
@@ -1855,113 +1925,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ysp4nj",
-"t": 1798144542,
-"topics": []
-},
-{
-"id": "t3_1ysnln2",
-"t": 1798144542,
-"topics": []
-},
-{
-"id": "t3_1yrxj8k",
-"t": 1798144542,
-"topics": []
-},
-{
-"id": "t3_1ysnnrv",
-"t": 1798144542,
-"topics": []
-},
-{
-"id": "t3_1ysn21d",
-"t": 1798144542,
-"topics": []
-},
-{
-"id": "t3_1ysmkqb",
-"t": 1798144542,
-"topics": []
-},
-{
-"id": "t3_1ysps09",
-"t": 1798144544,
-"topics": []
-},
-{
-"id": "t3_1yspgg6",
-"t": 1798144544,
-"topics": []
-},
-{
-"id": "t3_1ysni9n",
-"t": 1798144544,
-"topics": []
-},
-{
-"id": "t3_1ystv1m",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1yssvet",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1ysrhxf",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1ysrej5",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1ysqv6m",
-"t": 1798144546,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ysqqrq",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1ysrseu",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1ysqn3v",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1ysort7",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1ysogog",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1yspaop",
-"t": 1798144546,
-"topics": []
-},
-{
-"id": "t3_1ysoty1",
-"t": 1798144546,
-"topics": []
-},
 {
 "id": "t3_1ysorj8",
 "t": 1798144546,
@@ -6087,9 +6050,316 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1yxbjzx",
+"t": 1798649896,
+"topics": []
+},
+{
+"id": "t3_1yxbydy",
+"t": 1798649896,
+"topics": []
+},
+{
+"id": "t3_1yxdeuz",
+"t": 1798649896,
+"topics": []
+},
+{
+"id": "t3_1yxa45n",
+"t": 1798649896,
+"topics": []
+},
+{
+"id": "t3_1yxe08i",
+"t": 1798649896,
+"topics": []
+},
+{
+"id": "t3_1yxd9iv",
+"t": 1798649896,
+"topics": []
+},
+{
+"id": "t3_1yxbomz",
+"t": 1798649896,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yxcgca",
+"t": 1798649896,
+"topics": []
+},
+{
+"id": "t3_1yxcd6o",
+"t": 1798649896,
+"topics": []
+},
+{
+"id": "t3_1yxdl8d",
+"t": 1798649901,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yx8hvk",
+"t": 1798649903,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1ywtx2g",
+"t": 1798649903,
+"topics": []
+},
+{
+"id": "t3_1yx63t6",
+"t": 1798649903,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yx2ftq",
+"t": 1798649903,
+"topics": []
+},
+{
+"id": "t3_1yx5z2b",
+"t": 1798649903,
+"topics": []
+},
+{
+"id": "t3_1yx6ty4",
+"t": 1798649903,
+"topics": []
+},
+{
+"id": "t3_1yxe7j2",
+"t": 1798649908,
+"topics": []
+},
+{
+"id": "t3_1yxdhmc",
+"t": 1798649908,
+"topics": []
+},
+{
+"id": "t3_1yxde7v",
+"t": 1798649908,
+"topics": []
+},
+{
+"id": "t3_1yxczc7",
+"t": 1798649908,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1yxd7sj",
+"t": 1798649908,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yxe7j2",
+"title": "JANUARY SUBLET | Sunny, Fully Furnished 1BR | Bed-Stuy, Brooklyn - REPOSTING- : r ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxe7j2/january_sublet_sunny_fully_furnished_1br_bedstuy/",
+"t": 1798649908,
+"author": "",
+"lists": [],
+"snippet": "JANUARY SUBLET | Sunny, Fully Furnished 1BR | Bed-Stuy, Brooklyn - REPOSTING-.",
+"why": ""
+},
+{
+"id": "t3_1yxdhmc",
+"title": "Advice on renting out apartment in GP while traveling?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxdhmc/advice_on_renting_out_apartment_in_gp_while/",
+"t": 1798649908,
+"author": "",
+"lists": [],
+"snippet": "Hi, everyone! My husband and I just bought our first apartment in Greenpoint and travel quite a bit, usually for a week to ten days at a time. We\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxczc7",
+"title": "Any Experience with Venture NY Property Management?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxczc7/any_experience_with_venture_ny_property_management/",
+"t": 1798649908,
+"author": "",
+"lists": [],
+"snippet": "Looking specifically for the perspective of board members. I'm a board member of a small condo building and we're looking for a new management\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxd7sj",
+"title": "Roommate for the first time in years?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxd7sj/roommate_for_the_first_time_in_years/",
+"t": 1798649908,
+"author": "",
+"lists": [],
+"snippet": "I am a 35/F with an 11-year-old dog (she rules) considering a roommate for the first time in a decade; a 2bd2ba sounds dreamy (proper living room\u2026",
+"why": ""
+},
+{
+"id": "t3_1yx5z2b",
+"title": "Moving to nyc in June with a 130k salary. Liabilities ~17k. Where would you recommend I live?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yx5z2b/moving_to_nyc_in_june_with_a_130k_salary/",
+"t": 1798649903,
+"author": "",
+"lists": [],
+"snippet": "cheapest you can find (but safe and with a roommate) and pay off all your debt, then build your net worth. Me as someone earning your salary and ...",
+"why": ""
+},
+{
+"id": "t3_1yx6ty4",
+"title": "Humble me. Looking for something less than 2.5k a month on a 130k salary in Manhattan ...",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yx6ty4/humble_me_looking_for_something_less_than_25k_a/",
+"t": 1798649903,
+"author": "",
+"lists": [],
+"snippet": "In unit laundry, central air conditioning, Manhattan only, gym preferred, furnished preferred, doorman would be nice.",
+"why": ""
+},
+{
+"id": "t3_1yxdl8d",
+"title": "Daycare security guard with g*n?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxdl8d/daycare_security_guard_with_gn/",
+"t": 1798649901,
+"author": "",
+"lists": [],
+"snippet": "I live near Enos Jones park and every few days there has been a daycare group for very young children accompanied by an armed guard, ...",
+"why": ""
+},
+{
+"id": "t3_1yxbjzx",
+"title": "Best corned beef",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxbjzx/best_corned_beef/",
+"t": 1798649896,
+"author": "",
+"lists": [],
+"snippet": "On the search for the best corned beef hash.. The best I've had was from Cru Cafe in Newport RI.. it's outstanding. Big chunks of corned beef\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxbydy",
+"title": "Anybody here still battling the mysterious winter illness that is not Covid or the Flu",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxbydy/anybody_here_still_battling_the_mysterious_winter/",
+"t": 1798649896,
+"author": "",
+"lists": [],
+"snippet": "14 votes, 22 comments. I'm on day 19 and while I'm closer to 100% the lingering cough just won't go away and I'm still getting the occasional\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxdeuz",
+"title": "Looking for Small Business and/or Local Vendors for Sunday Pop-Ups!",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxdeuz/looking_for_small_business_andor_local_vendors/",
+"t": 1798649896,
+"author": "",
+"lists": [],
+"snippet": "I work for a dispensary looking to support small businesses and give our customers a fun, unique shopping experience! Every Sunday, we're opening ...",
+"why": ""
+},
+{
+"id": "t3_1yxa45n",
+"title": "move to berlin",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxa45n/move_to_berlin/",
+"t": 1798649896,
+"author": "",
+"lists": [],
+"snippet": "Yes. I haven't been to Berlin, but Munich was the cleanest city major I've ever been in and I appreciated how nice Germans were compared to the French ...",
+"why": ""
+},
+{
+"id": "t3_1yxe08i",
+"title": "ISO rooftop at exchange place NYE ticket",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxe08i/iso_rooftop_at_exchange_place_nye_ticket/",
+"t": 1798649896,
+"author": "",
+"lists": [],
+"snippet": "hiii, does anyone have an extra standing room ticket for rooftop at exchange place tomorrow night that they're looking to sell? they're sold out ...",
+"why": ""
+},
+{
+"id": "t3_1yxd9iv",
+"title": "2 bed 1.5 bath in Cliffside get to nyc in 30 min with traffic",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxd9iv/2_bed_15_bath_in_cliffside_get_to_nyc_in_30_min/",
+"t": 1798649896,
+"author": "",
+"lists": [],
+"snippet": "Sure it's a comfy large space , yup it's got a free shuttle to the nyc ferry allowing you to skip traffic and head to nyc in 30min!",
+"why": ""
+},
+{
+"id": "t3_1yxbomz",
+"title": "Creansicle (l) and Little Smudge share a snug indoor bunk when it's cold outside.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxbomz/creansicle_l_and_little_smudge_share_a_snug/",
+"t": 1798649896,
+"author": "",
+"lists": [],
+"snippet": "Creamsicle was an abandoned pet found by a local cat lover by a commuter rail station. Creamsicle was brought to where community cats were cared ...",
+"why": ""
+},
+{
+"id": "t3_1yxcgca",
+"title": "West Orange Farms - nonpayment scam",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxcgca/west_orange_farms_nonpayment_scam/",
+"t": 1798649896,
+"author": "",
+"lists": [],
+"snippet": "West Orange Farms is a cannabis cultivation located in Jersey city and licensed by the NJ Cannabis Regulatory Commission. I enjoy working at WOF, ...",
+"why": ""
+},
+{
+"id": "t3_1yxcd6o",
+"title": "Online License upgrade to horizontal website conflicts",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxcd6o/online_license_upgrade_to_horizontal_website/",
+"t": 1798649896,
+"author": "",
+"lists": [],
+"snippet": "I would like to upgrade my license after turning 21 and the webpage are putting me in a loop. My theory is that the license duplicate page is\u2026",
+"why": ""
+},
 {
 "id": "t3_1ywzy38",
 "title": "Best party nightclubs recommendations in Hoboken/NJ for a 25-year-old?",
@@ -13097,200 +13367,8 @@
 "lists": [],
 "snippet": "Trying to understand how an obscene property tax increase, AI cameras surveilling drivers to give them tickets (under the guise of street safety\u2026",
 "why": ""
-},
-{
-"id": "t3_1yuworc",
-"title": "Best way to find roommates in Hoboken as a woman in her late 20s?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yuworc/best_way_to_find_roommates_in_hoboken_as_a_woman/",
-"t": 1798395447,
-"author": "",
-"lists": [],
-"snippet": "28f, born and raised in northern nj and looking to move to the Hoboken area. Ideally I'd love to find one or two girls around my age with similar\u2026",
-"why": ""
-},
-{
-"id": "t3_1yuxe8f",
-"title": "High tide at Willowbrook Mall parking lot",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yuxe8f/high_tide_at_willowbrook_mall_parking_lot/",
-"t": 1798395445,
-"author": "",
-"lists": [],
-"snippet": "This is one of many flooded parking lots over on the AMC side of the Willowbrook mall area.",
-"why": ""
-},
-{
-"id": "t3_1yux8q7",
-"title": "Happy birthday to musician/writer and Middlesex County legend Lenny Kaye. Raised in ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yux8q7/happy_birthday_to_musicianwriter_and_middlesex/",
-"t": 1798395445,
-"author": "",
-"lists": [],
-"snippet": "Raised in North Brunswick; 1963 New Brunswick HS grad; known for his work with the Patti Smith Group, his contributions to music magazines, and his DJ ...",
-"why": ""
-},
-{
-"id": "t3_1yuwtgk",
-"title": "NJ Hall of Fame actor and Essex County legend John Amos was born in Newark on this ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yuwtgk/nj_hall_of_fame_actor_and_essex_county_legend/",
-"t": 1798395445,
-"author": "",
-"lists": [],
-"snippet": "RIP; proud to learn he was a NJ native. He was amazing as Chairman of the Joint Chiefs in The West Wing; so much gravitas, but could bring the ...",
-"why": ""
-},
-{
-"id": "t3_1yuwz0u",
-"title": "r/newjersey on Reddit: Happy anniversary to Bergen/Passaic County legends The Jonas Brothers",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yuwz0u/happy_anniversary_to_bergenpassaic_county_legends/",
-"t": 1798395445,
-"author": "",
-"lists": [],
-"snippet": "Happy anniversary to Bergen/Passaic County legends The Jonas Brothers; their first single, \"Mandy\", was released on this date in 2005.",
-"why": ""
-},
-{
-"id": "https://www.smugmug.com/gallery/n-m2XkB7/i-TxZJDft",
-"title": "Football: Madison vs. Marshall 8.25.17 - SmugMug",
-"sub": "",
-"where": "smugmug.com",
-"url": "https://www.smugmug.com/gallery/n-m2XkB7/i-TxZJDft",
-"t": 1798393957,
-"author": "",
-"lists": [],
-"snippet": "Owner Log In \u00b7 Report Content; Your Privacy Choices. \u00a9 2026 SmugMug, Inc. Football Madison vs Marshall-142.jpg. Football Madison vs Marshall-143.jpg.",
-"why": ""
-},
-{
-"id": "t3_1yuis9h",
-"title": "Gay man 34 looking for more than DTJC",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yuis9h/gay_man_34_looking_for_more_than_dtjc/",
-"t": 1798393557,
-"author": "",
-"lists": [],
-"snippet": "Hello\u2014 I moved back to.NJ to Downtown JC (Grove St) after growing up by the shore and ten years in other parts of the country.",
-"why": ""
-},
-{
-"id": "t3_1yuh0kg",
-"title": "East 10th & Ave B / Ave C \u2014 Thoughts on Area?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yuh0kg/east_10th_ave_b_ave_c_thoughts_on_area/",
-"t": 1798393557,
-"author": "",
-"lists": [],
-"snippet": "I am moving to Manhattan for the first time as a working professional in his late twenties (occasional commutes to Hudson Yards) and liked the vibes ...",
-"why": ""
-},
-{
-"id": "t3_1yuxld8",
-"title": "Broker in NJ",
-"sub": "carbuying",
-"where": "r/carbuying",
-"url": "https://www.reddit.com/r/carbuying/comments/1yuxld8/broker_in_nj/",
-"t": 1798393256,
-"author": "",
-"lists": [],
-"snippet": "Can anyone recommend an auto broker in NJ that deals mainly with bmw and audi? I want to get an M3 or M5 and trade in my Audi at the same time.",
-"why": ""
-},
-{
-"id": "t3_1yuirl7",
-"title": "How effective is the soundproofing in townhomes?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yuirl7/how_effective_is_the_soundproofing_in_townhomes/",
-"t": 1798392667,
-"author": "",
-"lists": [],
-"snippet": "15 votes, 34 comments. So I'm currently living in an apartment right now and my upstairs neighbors are so loud it's driving me insane.",
-"why": ""
-},
-{
-"id": "t3_1yulz28",
-"title": "Lease Takeover $1419 Hamilton Heights 1/15 Move-In",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yulz28/lease_takeover_1419_hamilton_heights_115_movein/",
-"t": 1798391761,
-"author": "",
-"lists": [],
-"snippet": "Private Room Lease Takeover in Hamilton Heights | Jan 15 \u2013 July 31 | Option to Renew Private bedroom available in a spacious 3 bed / 2 bath\u2026",
-"why": ""
-},
-{
-"id": "t3_1yuvvxb",
-"title": "ISO THIRD ROOMMATE BROOKLYN BEDSTUY ASAP PLS $1100 JAN 1ST MOVE IN",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yuvvxb/iso_third_roommate_brooklyn_bedstuy_asap_pls_1100/",
-"t": 1798391761,
-"author": "",
-"lists": [],
-"snippet": "Looking for a third roommate to join my friend Eli & I in our apartment (see last two slides for pics of us). It's a stunning three bed two bath\u2026",
-"why": ""
-},
-{
-"id": "t3_1yuv8wo",
-"title": "Roommate or Lease Takeover in Mott Haven, South Bronx | Jan 1 or Feb 1",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yuv8wo/roommate_or_lease_takeover_in_mott_haven_south/",
-"t": 1798391761,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! I'm a 23-year-old male looking for a roommate or a lease takeover in one of the newer luxury apartment buildings in Mott Haven, ...",
-"why": ""
-},
-{
-"id": "t3_1yuudcy",
-"title": "Dodgers in Jersey City",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yuudcy/dodgers_in_jersey_city/",
-"t": 1798391754,
-"author": "",
-"lists": [],
-"snippet": "131K subscribers in the jerseycity community. Home of the hit and run councilperson and zero traffic law enforcement. A community for redditors ...",
-"why": ""
-},
-{
-"id": "t3_1yuvtgg",
-"title": "Back to business....in search of a Cobb Salad - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yuvtgg/back_to_businessin_search_of_a_cobb_salad/",
-"t": 1798391752,
-"author": "",
-"lists": [],
-"snippet": "Now that we have power back....who has the best Cobb Salad in town? Upvote 1. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
-"why": ""
-},
-{
-"id": "t3_1yuvvj6",
-"title": "Give me a location in Jersey that would look amazing as a painting of a snowy landscape.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yuvvj6/give_me_a_location_in_jersey_that_would_look/",
-"t": 1798390776,
-"author": "",
-"lists": [],
-"snippet": "Im looking for a place to take reference pics when we get a really good snowfall for an upcoming painting. What do you think is a solid place ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 135
+"checked_today": 156
 }
