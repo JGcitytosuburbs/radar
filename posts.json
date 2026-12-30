@@ -1,5 +1,5 @@
 {
-"checked": 1798647241,
+"checked": 1798648146,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1823,7 +1823,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 32
+"count": 33
 },
 {
 "key": "schools",
@@ -1855,31 +1855,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yspe49",
-"t": 1798144542,
-"topics": []
-},
-{
-"id": "t3_1ysphvp",
-"t": 1798144542,
-"topics": []
-},
-{
-"id": "t3_1yspxpt",
-"t": 1798144542,
-"topics": []
-},
-{
-"id": "t3_1ys0p75",
-"t": 1798144542,
-"topics": []
-},
-{
-"id": "t3_1ysohg8",
-"t": 1798144542,
-"topics": []
-},
 {
 "id": "t3_1ysp4nj",
 "t": 1798144542,
@@ -6085,9 +6060,96 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1ywzy38",
+"t": 1798648095,
+"topics": []
+},
+{
+"id": "t3_1yxbft4",
+"t": 1798648095,
+"topics": []
+},
+{
+"id": "t3_1yx3i9c",
+"t": 1798648095,
+"topics": []
+},
+{
+"id": "t3_1yx3x4w",
+"t": 1798648095,
+"topics": []
+},
+{
+"id": "t3_1ywwvjj",
+"t": 1798648095,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1ywzy38",
+"title": "Best party nightclubs recommendations in Hoboken/NJ for a 25-year-old?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ywzy38/best_party_nightclubs_recommendations_in/",
+"t": 1798648095,
+"author": "",
+"lists": [],
+"snippet": "Hey everyone! Looking for recommendations for the best party spots in Hoboken or close by in jersey with a really good party vibe, great music, ...",
+"why": ""
+},
+{
+"id": "t3_1yxbft4",
+"title": "anyone know what the traffic is like driving into hoboken on nye?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yxbft4/anyone_know_what_the_traffic_is_like_driving_into/",
+"t": 1798648095,
+"author": "",
+"lists": [],
+"snippet": "we will not be taking public transportation so please don't suggest that. just want a head's up on the traffic situation if anyone has experience\u2026",
+"why": ""
+},
+{
+"id": "t3_1yx3i9c",
+"title": "Car going off by 12th And Willow",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yx3i9c/car_going_off_by_12th_and_willow/",
+"t": 1798648095,
+"author": "",
+"lists": [],
+"snippet": "Be the first to comment. Nobody's responded to this post yet. Add your thoughts and get the conversation going.",
+"why": ""
+},
+{
+"id": "t3_1yx3x4w",
+"title": "Window AC recommendations for a railroad-style apartment?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yx3x4w/window_ac_recommendations_for_a_railroadstyle/",
+"t": 1798648095,
+"author": "",
+"lists": [],
+"snippet": "I'm moving into a top-floor, one-bedroom apartment in Hoboken (approximately 600 sq. ft.) with no central AC. It has a railroad-style layout, ...",
+"why": ""
+},
+{
+"id": "t3_1ywwvjj",
+"title": "Nye",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1ywwvjj/nye/",
+"t": 1798648095,
+"author": "",
+"lists": [],
+"snippet": "How often will the path run nye/nyd? Upvote 0. Downvote 1 Go to comments. Share. Comments Section. Meat-Dimension.",
+"why": ""
+},
 {
 "id": "t3_1yxaapt",
 "title": "Got the keys! Turku, Finland. 287k 3.9%",
@@ -13227,68 +13289,8 @@
 "lists": [],
 "snippet": "Im looking for a place to take reference pics when we get a really good snowfall for an upcoming painting. What do you think is a solid place ...",
 "why": ""
-},
-{
-"id": "t3_1yuvv57",
-"title": "No More ICE - Roxbury Actions",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yuvv57/no_more_ice_roxbury_actions/",
-"t": 1798390776,
-"author": "",
-"lists": [],
-"snippet": "ICE is reportedly handing over the Roxbury warehouse to contractors to begin internal constructions and renovations for use as a detention center ...",
-"why": ""
-},
-{
-"id": "t3_1yuj852",
-"title": "Storage building tenant",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yuj852/storage_building_tenant/",
-"t": 1798390776,
-"author": "",
-"lists": [],
-"snippet": "Q: Is it ok to leave vehicles or trailers (single vehicle hauling or landscaping type) outside. A: One or two are ok. Full disclosure, I have more ...",
-"why": ""
-},
-{
-"id": "t3_1yuud5x",
-"title": "Dodgers in Jersey City",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yuud5x/dodgers_in_jersey_city/",
-"t": 1798390776,
-"author": "",
-"lists": [],
-"snippet": "Copying from my comment in the r/Jerseycity crosspost: Via Wikipedia: On April 19, 1956, the Dodgers played the Philadelphia Phillies in their ...",
-"why": ""
-},
-{
-"id": "t3_1yuw7rb",
-"title": "What is the late night transport between Harlem/Hoboken and downtown Manhattan like?",
-"sub": "AskIreland",
-"where": "r/AskIreland",
-"url": "https://www.reddit.com/r/AskIreland/comments/1yuw7rb/what_is_the_late_night_transport_between/",
-"t": 1798390161,
-"author": "",
-"lists": [],
-"snippet": "Comments Section \u00b7 NY Resident Season \u00b7 Feeling bad of moving to Hoboken \u00b7 New York on a budget - 3/4 night stay? \u00b7 Staying in Jamaica, Queens for my ...",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield/preview",
-"title": "Preview - Montclair vs Plainfield Boys Basketball - Dec 28, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield/preview",
-"t": 1798389334,
-"author": "",
-"lists": [],
-"snippet": "View the preview from the Montclair vs Plainfield New Jersey game on Dec 28, 2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 142
+"checked_today": 135
 }
