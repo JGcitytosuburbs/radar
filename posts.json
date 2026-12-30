@@ -1,5 +1,5 @@
 {
-"checked": 1798657210,
+"checked": 1798658118,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1880,7 +1880,7 @@
 "topics": [
 {
 "key": "commute",
-"count": 35
+"count": 34
 },
 {
 "key": "afford",
@@ -1912,18 +1912,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ysukf4",
-"t": 1798159431,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1ysxdvk",
-"t": 1798159433,
-"topics": []
-},
 {
 "id": "t3_1yswuvg",
 "t": 1798159433,
@@ -6159,9 +6147,43 @@
 "topics": [
 "afford"
 ]
+},
+{
+"id": "t3_1yxb0zo",
+"t": 1798658065,
+"topics": []
+},
+{
+"id": "t3_1yxep1u",
+"t": 1798658065,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yxb0zo",
+"title": "r/newjersey on Reddit: TIL the Short Line Railroad in Monopoly was not a real class 1 ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxb0zo/til_the_short_line_railroad_in_monopoly_was_not_a/",
+"t": 1798658065,
+"author": "",
+"lists": [],
+"snippet": "If you want to know why Atlantic City has failed, a BIG reason is the lack of transit options that have all been removed.",
+"why": ""
+},
+{
+"id": "t3_1yxep1u",
+"title": "NJ Cops Help ICE Detain Someone After a Car Crash",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yxep1u/nj_cops_help_ice_detain_someone_after_a_car_crash/",
+"t": 1798658065,
+"author": "",
+"lists": [],
+"snippet": "253 votes, 72 comments. Guy was charged with DUI, open container, and driving without a license. All for due process, but this is precisely the ...",
+"why": ""
+},
 {
 "id": "t3_1yxhfu8",
 "title": "Looking for a 1+ BR w/ flexible January move-in date",
@@ -13337,32 +13359,8 @@
 "lists": [],
 "snippet": "looking for something for my friends to go to, we're 20 so we can't drink but we wanna do something for new years. does anyone know anything that\u2026",
 "why": ""
-},
-{
-"id": "t3_1yv3b64",
-"title": "Sherrill Declares Another State Of Emergency",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv3b64/sherrill_declares_another_state_of_emergency/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "In addition to the rain, strong wind gusts of up to 60 mph are predicted for much of the state on Monday, particularly southeast of Interstate 95.",
-"why": ""
-},
-{
-"id": "t3_1yv243h",
-"title": "License Suspension Help",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yv243h/license_suspension_help/",
-"t": 1798413630,
-"author": "",
-"lists": [],
-"snippet": "I received a warning about a license suspension over an unpaid parking ticket. I paid it. But today received a letter saying my license will be\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 170
+"checked_today": 172
 }
