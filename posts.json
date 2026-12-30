@@ -1,5 +1,5 @@
 {
-"checked": 1798593918,
+"checked": 1798594673,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1868,21 +1868,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ys2zat",
-"t": 1798060692,
-"topics": []
-},
-{
-"id": "t3_1ys2d1l",
-"t": 1798060699,
-"topics": []
-},
-{
-"id": "t3_1ys1hyx",
-"t": 1798060699,
-"topics": []
-},
 {
 "id": "t3_1ys3ueg",
 "t": 1798060699,
@@ -6094,9 +6079,60 @@
 "id": "t3_1ywtdhs",
 "t": 1798589215,
 "topics": []
+},
+{
+"id": "t3_1ywwu0w",
+"t": 1798594621,
+"topics": []
+},
+{
+"id": "t3_1ywvm75",
+"t": 1798594621,
+"topics": []
+},
+{
+"id": "t3_1ywvyir",
+"t": 1798594621,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywwu0w",
+"title": "Seeking bagel place with vegan cream cheese",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywwu0w/seeking_bagel_place_with_vegan_cream_cheese/",
+"t": 1798594621,
+"author": "",
+"lists": [],
+"snippet": "I'm seeking a bagel place in Bergen, Essex, Passaic, Monmouth, or Union or Middlesex counties (closer to the coast or parkway for the latter ...",
+"why": ""
+},
+{
+"id": "t3_1ywvm75",
+"title": "Donate medical supplies",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywvm75/donate_medical_supplies/",
+"t": 1798594621,
+"author": "",
+"lists": [],
+"snippet": "We want to donate things like shower chairs, etc. I previously saw a post about this but can't find d it now. Please share organization name so ...",
+"why": ""
+},
+{
+"id": "t3_1ywvyir",
+"title": "Need Dog Boarding in Irvington",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1ywvyir/need_dog_boarding_in_irvington/",
+"t": 1798594621,
+"author": "",
+"lists": [],
+"snippet": "Not sure if this is allowed but I'll give it a try. Family is still out of town for the holidays and I go back to work tomorrow.",
+"why": ""
+},
 {
 "id": "t3_1ywuk4m",
 "title": "Modeling: Why can't I move out?",
@@ -13260,44 +13296,8 @@
 "lists": [],
 "snippet": "Our attic feels too me like a solid amount of space, and it's become my \"fantasy project\" to finish it. But the center where it's highest is only\u2026",
 "why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-arkansas-st-dec-30-2026/",
-"title": "James Madison vs Arkansas St. Women's College Basketball Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-arkansas-st-dec-30-2026/",
-"t": 1798335021,
-"author": "",
-"lists": [],
-"snippet": "Who will win the James Madison vs Arkansas St. women's college basketball game originally scheduled for Dec 31, 2026?",
-"why": ""
-},
-{
-"id": "https://sports.yahoo.com/college-football/articles/fenway-bowl-brawl-leads-three-011543300.html",
-"title": "Fenway Bowl Brawl Leads to Three Ejections After Pitt Loss to James Madison",
-"sub": "",
-"where": "sports.yahoo.com",
-"url": "https://sports.yahoo.com/college-football/articles/fenway-bowl-brawl-leads-three-011543300.html",
-"t": 1798334964,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs. Pitt during the Wasabi Fenway Bowl at Fenway Park.",
-"why": ""
-},
-{
-"id": "t3_1yuesmc",
-"title": "Got the keys! San Francisco 1.6 m in cash!",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yuesmc/got_the_keys_san_francisco_16_m_in_cash/",
-"t": 1798334730,
-"author": "",
-"lists": [],
-"snippet": "24 years old, VP of technology, been investing since college and it finally paid off. Granted I lived frugally for years and didn't spend money ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 139
+"checked_today": 137
 }
