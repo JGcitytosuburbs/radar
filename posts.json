@@ -1,8 +1,22 @@
 {
-"checked": 1798748199,
+"checked": 1798752961,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yydqki",
+"title": "Looking for apartment near BC college",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yydqki/looking_for_apartment_near_bc_college/",
+"t": 1798752922,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hello! I am currently ISO an apartment within a few miles from Brooklyn college, or close to the 2/3 trains for easy commuting to school. I am\u2026",
+"why": ""
+},
 {
 "id": "t3_1yy99cs",
 "title": "Studio or one bedroom NYC",
@@ -1830,35 +1844,6 @@
 ],
 "snippet": "I wanted a nice apartment for paying almost $4k in rent and this just seems amazing views wise. I work remote so I don't have a commute but I do ...",
 "why": ""
-},
-{
-"id": "t3_1yn5y8w",
-"title": "Looking for 1BR apartment in Jersey City- Journal Square/Downtown",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yn5y8w/looking_for_1br_apartment_in_jersey_city_journal/",
-"t": 1797542351,
-"author": "",
-"lists": [
-"nj",
-"rent"
-],
-"snippet": "Hi everyone! I'm looking for a clean, well-maintained 1-bedroom apartment in JC, preferably in Journal Square or downtown, with a move in date by ...",
-"why": ""
-},
-{
-"id": "t3_1yna0e6",
-"title": "Rent Stabilized housing",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yna0e6/rent_stabilized_housing/",
-"t": 1797539270,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Can you guys recommend any tips on finding rent stable apartments/housing. My max budget is 2200.",
-"why": ""
 }
 ],
 "moves": [
@@ -1941,7 +1926,7 @@
 },
 {
 "key": "schools",
-"count": 29
+"count": 30
 },
 {
 "key": "commute",
@@ -1949,7 +1934,7 @@
 },
 {
 "key": "family",
-"count": 11
+"count": 10
 },
 {
 "key": "taxes",
@@ -1969,45 +1954,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ytp7yj",
-"t": 1798312914,
-"topics": []
-},
-{
-"id": "t3_1ytzcg6",
-"t": 1798312914,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yu6frp",
-"t": 1798312918,
-"topics": []
-},
-{
-"id": "t3_1yu5lao",
-"t": 1798312918,
-"topics": []
-},
-{
-"id": "https://www.midfloridanewspapers.com/highlands_news-sun/sports-on-tv-saturday-dec-26/article_e246255b-88a6-44c1-a425-c04fa9b28bf9.html",
-"t": 1798298019,
-"topics": []
-},
-{
-"id": "t3_1yu8kb5",
-"t": 1798316348,
-"topics": []
-},
-{
-"id": "t3_1yu79lc",
-"t": 1798316353,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1yu7bsk",
 "t": 1798316353,
@@ -6183,9 +6129,107 @@
 "id": "t3_1yy9mtw",
 "t": 1798748156,
 "topics": []
+},
+{
+"id": "t3_1yyd8o6",
+"t": 1798752911,
+"topics": []
+},
+{
+"id": "t3_1yydbt5",
+"t": 1798752913,
+"topics": []
+},
+{
+"id": "t3_1yy9amy",
+"t": 1798752913,
+"topics": []
+},
+{
+"id": "t3_1yyb2b3",
+"t": 1798752913,
+"topics": []
+},
+{
+"id": "t3_1yxqadj",
+"t": 1798752915,
+"topics": []
+},
+{
+"id": "t3_1yydqki",
+"t": 1798752922,
+"topics": [
+"commute",
+"schools"
+]
+},
+{
+"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam022feab304",
+"t": 1798724963,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yxqadj",
+"title": "The TAPP turnstile lag at Journal Square",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxqadj/the_tapp_turnstile_lag_at_journal_square/",
+"t": 1798752915,
+"author": "",
+"lists": [],
+"snippet": "I swear the new TAPP readers take just half a second too long to register phones, and people panic and pull their hand back right before it beeps\u2026",
+"why": ""
+},
+{
+"id": "t3_1yydbt5",
+"title": "NYE fireworks",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yydbt5/nye_fireworks/",
+"t": 1798752913,
+"author": "",
+"lists": [],
+"snippet": "Where are fireworks tonight - LSP? Is Hoboken doing any road closures or restricting access only to residents?",
+"why": ""
+},
+{
+"id": "t3_1yy9amy",
+"title": "Water Pressure Northwest Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yy9amy/water_pressure_northwest_hoboken/",
+"t": 1798752913,
+"author": "",
+"lists": [],
+"snippet": "Veolia on X is not reporting anything (yet). Could your pipes be frozen?",
+"why": ""
+},
+{
+"id": "t3_1yyb2b3",
+"title": "Appliance repair recommendations?",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yyb2b3/appliance_repair_recommendations/",
+"t": 1798752913,
+"author": "",
+"lists": [],
+"snippet": "Looking to replace a glass stovetop and was wondering if anyone has recommendations for reliable workers in the area to replace it. Thanks.",
+"why": ""
+},
+{
+"id": "t3_1yyd8o6",
+"title": "Mpox Vaccine",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyd8o6/mpox_vaccine/",
+"t": 1798752911,
+"author": "",
+"lists": [],
+"snippet": "I'm trying to be a responsible person and have it administered, but I cannot find it anywhere. I've called 4-5 CVS and/or Walgreens pharmacies and ...",
+"why": ""
+},
 {
 "id": "t3_1yxu03w",
 "title": "1099 Property Exchange",
@@ -6544,6 +6588,18 @@
 "author": "",
 "lists": [],
 "snippet": "Is leaving NYC before 2 years too soon? A couple months in at a firm in NYC and thinking of changing markets for personal reasons. For clarity, I ...",
+"why": ""
+},
+{
+"id": "https://www.on3.com/college/football/scoreboard/28796/plays/",
+"title": "College Football Plays - James Madison vs UNC Wilmington - On3",
+"sub": "",
+"where": "on3.com",
+"url": "https://www.on3.com/college/football/scoreboard/28796/plays/",
+"t": 1798738298,
+"author": "",
+"lists": [],
+"snippet": "Box score, team stats and play-by-play for James Madison vs UNC Wilmington.",
 "why": ""
 },
 {
@@ -7144,6 +7200,18 @@
 "author": "",
 "lists": [],
 "snippet": "We thought about watching this over the ones at Central Park, Grand Army Plaza and Liberty Island as it might be bigger (?) and look nice from the ...",
+"why": ""
+},
+{
+"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam022feab304",
+"title": "Montclair vs Chaffey - Boys Junior Varsity Soccer 01/13/2027 | Live & On Demand",
+"sub": "",
+"where": "get.nfhsnetwork.com",
+"url": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam022feab304",
+"t": 1798724963,
+"author": "",
+"lists": [],
+"snippet": "Watch the Montclair vs Chaffey - Boys Junior Varsity Soccer 01/13/2027 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -13301,92 +13369,8 @@
 "lists": [],
 "snippet": "View pregame, in-game and post-game details from the Westfield (Houston, TX) vs Conroe (TX) Tournament Basketball Game on Tue, 12/29/2026.",
 "why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/events/newark-newark-oh/gama54b235382",
-"title": "Newark vs GMHS - Girls Varsity Volleyball 09/07/2027 | Live & On Demand - NFHS Network",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/events/newark-newark-oh/gama54b235382",
-"t": 1798510885,
-"author": "",
-"lists": [],
-"snippet": "Newark vs GMHS - Girls Varsity Volleyball 09/07/2027 | Watch Live & On Demand. Groveport Madison vs. Newark High School. Sep 7, 2027 | 4:00 PM PDT ...",
-"why": ""
-},
-{
-"id": "t3_1yw2epf",
-"title": "RedFin Success?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yw2epf/redfin_success/",
-"t": 1798509549,
-"author": "",
-"lists": [],
-"snippet": "Has anyone used Redfin for rentals and actually had success? I see a lot of really nice apartments that seem too good to be true on there...",
-"why": ""
-},
-{
-"id": "t3_1yw1757",
-"title": "Harlem unit still available, now $2495!",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yw1757/harlem_unit_still_available_now_2495/",
-"t": 1798509549,
-"author": "",
-"lists": [],
-"snippet": "hey how can i reach out for the unit ?",
-"why": ""
-},
-{
-"id": "t3_1yw2edy",
-"title": "First time buyer on fence with auction",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yw2edy/first_time_buyer_on_fence_with_auction/",
-"t": 1798507742,
-"author": "",
-"lists": [],
-"snippet": "Looking for some advice for potential homes to buy. There is currently a home on market for auction that my wife and I are interested in and at a\u2026",
-"why": ""
-},
-{
-"id": "t3_1yw1rjy",
-"title": "Regretting buy after new neighbors moved in",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yw1rjy/regretting_buy_after_new_neighbors_moved_in/",
-"t": 1798507742,
-"author": "",
-"lists": [],
-"snippet": "My partner and I bought our first home this year, moved in in spring. It is a new appartment on an 8th floor, no prior owners, ...",
-"why": ""
-},
-{
-"id": "t3_1yw0u4g",
-"title": "Got the Keys! Santa Teresa NM 299k 4.9%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yw0u4g/got_the_keys_santa_teresa_nm_299k_49/",
-"t": 1798507742,
-"author": "",
-"lists": [],
-"snippet": "I thought about buying a house out there, but im currently under contract buying a resale at East El Paso. Made more sense since its closer to ...",
-"why": ""
-},
-{
-"id": "t3_1yw1foc",
-"title": "Loan estimate review",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yw1foc/loan_estimate_review/",
-"t": 1798507742,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! First time homebuyer here, and we're currently under contract and working through inspections. I've received my Loan Estimate and\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 179
+"checked_today": 180
 }
