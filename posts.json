@@ -1,8 +1,23 @@
 {
-"checked": 1798755660,
+"checked": 1798756568,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yycdrn",
+"title": "Recommendations for Apartments",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yycdrn/recommendations_for_apartments/",
+"t": 1798756512,
+"author": "",
+"lists": [
+"nj",
+"rent"
+],
+"snippet": "Hey guys, I am looking for 1 bedroom apartment in Jersey City that would be a walk from the train station like Journal Square or Grove St. Any\u2026",
+"why": ""
+},
 {
 "id": "t3_1yydqki",
 "title": "Looking for apartment near BC college",
@@ -1921,12 +1936,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
+"key": "schools",
 "count": 32
 },
 {
-"key": "schools",
-"count": 32
+"key": "afford",
+"count": 31
 },
 {
 "key": "commute",
@@ -1954,13 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yu8fcz",
-"t": 1798319963,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yu9iva",
 "t": 1798319963,
@@ -6167,6 +6175,11 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yycdrn",
+"t": 1798756512,
+"topics": []
 }
 ],
 "held": [
@@ -13372,5 +13385,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 186
+"checked_today": 174
 }
