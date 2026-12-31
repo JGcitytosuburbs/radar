@@ -1,8 +1,23 @@
 {
-"checked": 1798702152,
+"checked": 1798713489,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yxxhe7",
+"title": "Family of 4 + 3 cats 8.5k per month rent",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yxxhe7/family_of_4_3_cats_85k_per_month_rent/",
+"t": 1798713443,
+"author": "",
+"lists": [
+"best",
+"nyc"
+],
+"snippet": "Any chance in hell we can get a nice 3 bed 2 bath in a safe part of manhattan or Brooklyn? We loved greenpoint when we visited.",
+"why": "Family choosing a town"
+},
 {
 "id": "t3_1yxq6v0",
 "title": "Buying a house in New Jersey with suspected asbestos pipe insulation \u2013 Are we being ...",
@@ -1870,7 +1885,7 @@
 },
 {
 "key": "commute",
-"count": 32
+"count": 31
 },
 {
 "key": "schools",
@@ -1898,23 +1913,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yt5a3e",
-"t": 1798229840,
-"topics": [
-"commute"
-]
-},
-{
-"id": "https://www.kansas.com/e-edition/edition-sports/article318729677.html",
-"t": 1798215644,
-"topics": []
-},
-{
-"id": "t3_1ytjncf",
-"t": 1798235665,
-"topics": []
-},
 {
 "id": "t3_1ytk9xf",
 "t": 1798235676,
@@ -6135,9 +6133,60 @@
 "id": "t3_1ywuevd",
 "t": 1798702114,
 "topics": []
+},
+{
+"id": "t3_1yxvlf9",
+"t": 1798713438,
+"topics": []
+},
+{
+"id": "t3_1yxudwg",
+"t": 1798713443,
+"topics": []
+},
+{
+"id": "t3_1yxxhe7",
+"t": 1798713443,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yxv6jw",
+"title": "Is it a tradition of eating pizza when buying a house?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yxv6jw/is_it_a_tradition_of_eating_pizza_when_buying_a/",
+"t": 1798713445,
+"author": "",
+"lists": [],
+"snippet": "Hi I'm just curious about this as I haven't seen anyone eating burgers or fries when posting about something here.",
+"why": ""
+},
+{
+"id": "t3_1yxudwg",
+"title": "Need a realistic perspective about moving to New York from Toronto on an o3 visa",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yxudwg/need_a_realistic_perspective_about_moving_to_new/",
+"t": 1798713443,
+"author": "",
+"lists": [],
+"snippet": "I am moving from Canada to nyc with my partner in the spring, he got a job there and I will be on an o3 visa, which means I cannot legally do work ...",
+"why": ""
+},
+{
+"id": "t3_1yxvlf9",
+"title": "PATH AI delay tracker",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yxvlf9/path_ai_delay_tracker/",
+"t": 1798713438,
+"author": "",
+"lists": [],
+"snippet": "This is part of a larger project to use AI to fix basic problems in NYC transit info. PATH station departure clocks and the app can freeze, ...",
+"why": ""
+},
 {
 "id": "t3_1ywuevd",
 "title": "Does anyone recognize or know of this individual? Keep an eye out around the neighborhood",
@@ -13301,44 +13350,8 @@
 "lists": [],
 "snippet": "For context: My partner and I are looking for a under $4k (ideally under $3.8 but have flexibility) 1b1b lease starting anytime between now and Feb 1, ...",
 "why": ""
-},
-{
-"id": "t3_1yvnxlg",
-"title": "NO FEE - Top Floor 2 Bedroom Apt Separate Kitchen ( better photos coming soon )",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yvnxlg/no_fee_top_floor_2_bedroom_apt_separate_kitchen/",
-"t": 1798474165,
-"author": "",
-"lists": [],
-"snippet": "Top Floor 2-Bedroom Apartment \u2013 NO FEE Spacious 2-bedroom apartment on 34th Ave - Queen-size bedrooms - Walkup building ( No Elevator ) ...",
-"why": ""
-},
-{
-"id": "t3_1yvknov",
-"title": "Chances of buying against cash investors?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yvknov/chances_of_buying_against_cash_investors/",
-"t": 1798474163,
-"author": "",
-"lists": [],
-"snippet": "Hello. We are FTHBs looking at a $250k SFH in a perfect spot in the DMV. The house itself needs exterior work but the interior is fine. The house\u2026",
-"why": ""
-},
-{
-"id": "t3_1yvm2hu",
-"title": "Does anyone not regret buying in a high HOA / club fee?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yvm2hu/does_anyone_not_regret_buying_in_a_high_hoa_club/",
-"t": 1798474163,
-"author": "",
-"lists": [],
-"snippet": "I have been looking at a few different townhomes, and am now in the talks with a townhome I really love, but the hoa is $385 per month and there ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 171
+"checked_today": 161
 }
