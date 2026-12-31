@@ -1,5 +1,5 @@
 {
-"checked": 1798686169,
+"checked": 1798687070,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1908,10 +1908,6 @@
 "count": 14
 },
 {
-"key": "towns",
-"count": 4
-},
-{
 "key": "taxes",
 "count": 4
 },
@@ -1922,33 +1918,13 @@
 {
 "key": "selling",
 "count": 2
+},
+{
+"key": "towns",
+"count": 2
 }
 ],
 "seen": [
-{
-"id": "t3_1yt1fv3",
-"t": 1798209884,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1yt2it6",
-"t": 1798209889,
-"topics": [
-"towns"
-]
-},
-{
-"id": "t3_1yt3aps",
-"t": 1798209889,
-"topics": []
-},
-{
-"id": "t3_1yt3rk7",
-"t": 1798209889,
-"topics": []
-},
 {
 "id": "https://www.city-data.com/forum/new-york-city/3542710-another-brutal-preventable-nyc-murder-mamdani.html",
 "t": 1798209897,
@@ -6164,9 +6140,77 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yxq8lr",
+"t": 1798687025,
+"topics": []
+},
+{
+"id": "t3_1yxrkwo",
+"t": 1798687025,
+"topics": []
+},
+{
+"id": "t3_1yxs6th",
+"t": 1798687025,
+"topics": []
+},
+{
+"id": "t3_1yxrbgh",
+"t": 1798687025,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yxq8lr",
+"title": "Fellow Mexicans of reddit. Where do you get your rosca.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxq8lr/fellow_mexicans_of_reddit_where_do_you_get_your/",
+"t": 1798687025,
+"author": "",
+"lists": [],
+"snippet": "Been going to Passaic for the past few years to get the rosca for the family but eveything there is mostly shutdown now or not worth the trip.",
+"why": ""
+},
+{
+"id": "t3_1yxrkwo",
+"title": "3D printing services + CAD",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxrkwo/3d_printing_services_cad/",
+"t": 1798687025,
+"author": "",
+"lists": [],
+"snippet": "Anyone need anything 3D printed? Open to taking requests and can provide a quote. Also can draw in CAD if custom designs are needed. Local pickup\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxs6th",
+"title": "Sketchy dudes around grove",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxs6th/sketchy_dudes_around_grove/",
+"t": 1798687025,
+"author": "",
+"lists": [],
+"snippet": "May be overreacting, but was walking down grove towards Newark and a guy hopped in front of us asking if we found his wallet (?) - walked and zig\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxrbgh",
+"title": "A friendly reminder to please think before you act.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxrbgh/a_friendly_reminder_to_please_think_before_you_act/",
+"t": 1798687025,
+"author": "",
+"lists": [],
+"snippet": "About 5 minutes ago I was on a Newark bound train from WTC, when the train in the tunnels that connect WTC to Exchange place, an elderly woman\u2026",
+"why": ""
+},
 {
 "id": "t3_1yxrwj8",
 "title": "[looking for room] looking for sublet Jan 1-April 1 Brooklyn/queens",
@@ -13318,56 +13362,8 @@
 "lists": [],
 "snippet": "Hey everyone! My wife and I are under contract on a 1967 split-level in Arkansas. She loves the inside, and I'm trying to get a better feel for ...",
 "why": ""
-},
-{
-"id": "t3_1yvf9ag",
-"title": "News 12 NJ Report On Falling \"The Journal\" Windows Needs Witnesses & Concerned Residents",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yvf9ag/news_12_nj_report_on_falling_the_journal_windows/",
-"t": 1798456365,
-"author": "",
-"lists": [],
-"snippet": "Their tipline email -- njdesk@news12.com If windows or pieces of windows fell near you from \"The Journal\" by the JSQ Target, please send the ...",
-"why": ""
-},
-{
-"id": "t3_1yvg6sv",
-"title": "\"His uncle was Sally the Bug.\"",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yvg6sv/his_uncle_was_sally_the_bug/",
-"t": 1798456365,
-"author": "",
-"lists": [],
-"snippet": "Recently, late in the afternoon, I approached the corner of Summit and Zabriskie. In my mind, a small crowd of young people were there and I ...",
-"why": ""
-},
-{
-"id": "t3_1yvdjz7",
-"title": "Double date activity in jc",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yvdjz7/double_date_activity_in_jc/",
-"t": 1798456365,
-"author": "",
-"lists": [],
-"snippet": "Any recommendations? Or lowkey bars where we could all each other speak? Lol.",
-"why": ""
-},
-{
-"id": "t3_1yvdtup",
-"title": "Me (27) and my partner (26) are looking for cool queer friends.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yvdtup/me_27_and_my_partner_26_are_looking_for_cool/",
-"t": 1798456365,
-"author": "",
-"lists": [],
-"snippet": "I'm a grad student studying anthropology and gender and sexuality studies in NY, my partner is a piercer at various parlors around town. If anyone in ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 159
+"checked_today": 155
 }
