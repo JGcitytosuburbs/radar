@@ -1,8 +1,36 @@
 {
-"checked": 1798684357,
+"checked": 1798686087,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yxrnr0",
+"title": "Looking for Studio/1 Beds in Brooklyn",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxrnr0/looking_for_studio1_beds_in_brooklyn/",
+"t": 1798686045,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "29M looking for a 1-year lease on studios or 1 beds in Clinton Hill, Fort Greene, Park Slope, or Prospect Heights. Budget is ~3200. Lease start\u2026",
+"why": ""
+},
+{
+"id": "t3_1yxsdmu",
+"title": "ISO alcove studio / 1 bed in manhattan below 70th st, move in 4.1.2027, 3400$ max",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxsdmu/iso_alcove_studio_1_bed_in_manhattan_below_70th/",
+"t": 1798686045,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "hello - my lease is up in east village on 3/31 and I am not looking to renew it. I am looking for a new spot, was wondering if anyone's lease is ...",
+"why": ""
+},
 {
 "id": "t3_1yxn59m",
 "title": "Commute from Yonkers to Jersey City",
@@ -1869,11 +1897,11 @@
 },
 {
 "key": "afford",
-"count": 31
+"count": 33
 },
 {
 "key": "schools",
-"count": 30
+"count": 31
 },
 {
 "key": "family",
@@ -1897,31 +1925,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yt2uq8",
-"t": 1798209882,
-"topics": []
-},
-{
-"id": "t3_1yt3kjx",
-"t": 1798209882,
-"topics": []
-},
-{
-"id": "t3_1yt1572",
-"t": 1798209882,
-"topics": []
-},
-{
-"id": "t3_1ytag0k",
-"t": 1798209884,
-"topics": []
-},
-{
-"id": "t3_1yt2cb2",
-"t": 1798209884,
-"topics": []
-},
 {
 "id": "t3_1yt1fv3",
 "t": 1798209884,
@@ -6130,9 +6133,52 @@
 "id": "t3_1yxn7gr",
 "t": 1798682714,
 "topics": []
+},
+{
+"id": "t3_1yxrwj8",
+"t": 1798686045,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yxrnr0",
+"t": 1798686045,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yxsdmu",
+"t": 1798686045,
+"topics": []
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/arroyo-grande-vs-montclair/12-30-2026/?c=3d1eaee8-1287-443f-a324-c3716c8dc225",
+"t": 1798675269,
+"topics": []
+},
+{
+"id": "https://www.nfhsnetwork.com/events/hammond-senior-high-school-na-ny/gam787332eb64",
+"t": 1798668435,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yxrwj8",
+"title": "[looking for room] looking for sublet Jan 1-April 1 Brooklyn/queens",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yxrwj8/looking_for_room_looking_for_sublet_jan_1april_1/",
+"t": 1798686045,
+"author": "",
+"lists": [],
+"snippet": "24nb looking for a room for rent Jan 1st-April 1st ( would like an option to possibly stay longer but no big deal) Budget is 1000. Would love an\u2026",
+"why": ""
+},
 {
 "id": "t3_1yxqdwk",
 "title": "Help!! Looking for Room.",
@@ -6482,6 +6528,54 @@
 "why": ""
 },
 {
+"id": "https://www.flowrestling.org/events/16705359-brecksville-invitational-holiday-tourn/videos?playing=16724828&limit=60",
+"title": "150 lbs Cons. Semi - Tommy Slack, Lake Catholic vs Taggart Wade, Saint Vincent Saint Mary",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/events/16705359-brecksville-invitational-holiday-tourn/videos?playing=16724828&limit=60",
+"t": 1798680484,
+"author": "",
+"lists": [],
+"snippet": "150 lbs 5th Place Match - Joaquin Apple, Summit vs Taggart Wade, Saint Vincent. 8:15. 150 lbs 5th Place Match - Joaquin Apple, Summit vs Taggart Wade, ...",
+"why": ""
+},
+{
+"id": "https://www.espn.com/watch/player?bucketId=6200&id=3bbb7e35-8b90-4a95-9e35-534ec655eaab&appName=NFLMobile",
+"title": "James Madison vs. Arkansas State - ESPN",
+"sub": "",
+"where": "espn.com",
+"url": "https://www.espn.com/watch/player?bucketId=6200&id=3bbb7e35-8b90-4a95-9e35-534ec655eaab&appName=NFLMobile",
+"t": 1798678689,
+"author": "",
+"lists": [],
+"snippet": "To stream this event on your phone, you need the ESPN App. James Madison vs. Arkansas State. ESPN+ \u2022 NCAA Women's Basketball.",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/glendora-high-school-glendora-ca/gam6fcca5dfc9",
+"title": "Summit vs Fairmont Prep - Girls Varsity Basketball 12/30/2026 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/glendora-high-school-glendora-ca/gam6fcca5dfc9",
+"t": 1798678150,
+"author": "",
+"lists": [],
+"snippet": "Summit vs Fairmont Prep - Girls Varsity Basketball 12/30/2026 | Watch Live & On Demand. Fairmont Preparatory Academy vs. Summit High School. Dec 30 ...",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ca/basketball/game/arroyo-grande-vs-montclair/12-30-2026/?c=3d1eaee8-1287-443f-a324-c3716c8dc225",
+"title": "Montclair vs Arroyo Grande | Basketball | 12/30/2026 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/basketball/game/arroyo-grande-vs-montclair/12-30-2026/?c=3d1eaee8-1287-443f-a324-c3716c8dc225",
+"t": 1798675269,
+"author": "",
+"lists": [],
+"snippet": "No result has been reported for the Montclair varsity basketball away tournament game @ Arroyo Grande (CA). Featured Game Video.",
+"why": ""
+},
+{
 "id": "https://www.nfhsnetwork.com/events/glendora-high-school-glendora-ca/gam306a3610c9",
 "title": "Summit vs Bonita - Girls Junior Varsity Basketball 12/30/2026 | Live & On Demand",
 "sub": "",
@@ -6731,6 +6825,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Arkansas State Prediction 31 December 2026. James Madison Dukes will play a home game against Arkansas State Red Wolves as part ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/hammond-senior-high-school-na-ny/gam787332eb64",
+"title": "Morristown vs St. Lawrence - Boys Junior Varsity Basketball 01/26/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/hammond-senior-high-school-na-ny/gam787332eb64",
+"t": 1798668435,
+"author": "",
+"lists": [],
+"snippet": "Morristown vs St. Lawrence - Boys Junior Varsity Basketball 01/26/2027 | Watch Live & On Demand. Saint Lawrence Central High School vs. Morristown ...",
 "why": ""
 },
 {
@@ -7007,6 +7113,18 @@
 "author": "",
 "lists": [],
 "snippet": "It's the most wonderful time of the year, and all we want for 2027 is to rescue more cats in our local communities! As we look ahead to the new ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/virginia/basketball/games/7508648-madison-vs-westfield",
+"title": "Madison vs Westfield Boys Basketball - Jan 12, 2027 - High School On SI - Sports Illustrated",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/virginia/basketball/games/7508648-madison-vs-westfield",
+"t": 1798655939,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Westfield Virginia game on Jan 12, 2027.",
 "why": ""
 },
 {
@@ -13248,92 +13366,8 @@
 "lists": [],
 "snippet": "I'm a grad student studying anthropology and gender and sexuality studies in NY, my partner is a piercer at various parlors around town. If anyone in ...",
 "why": ""
-},
-{
-"id": "t3_1yvb373",
-"title": "Do traffic lights grow back?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yvb373/do_traffic_lights_grow_back/",
-"t": 1798456365,
-"author": "",
-"lists": [],
-"snippet": "Cause, this has been missing for quite some time. The police department have been there, so has the fire department. But no one has replaced this\u2026",
-"why": ""
-},
-{
-"id": "t3_1yv9jls",
-"title": "Floating tree of hope",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yv9jls/floating_tree_of_hope/",
-"t": 1798456365,
-"author": "",
-"lists": [],
-"snippet": "Some more shots of the floating tree. Fingers crossed it's safe during tomorrow's storm!",
-"why": ""
-},
-{
-"id": "t3_1yv961c",
-"title": "Holland tunnel on New Year's",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yv961c/holland_tunnel_on_new_years/",
-"t": 1798456365,
-"author": "",
-"lists": [],
-"snippet": "I've never driven to the city on New Year's before and I'm trying to make plans and wondering how is the traffic usually on New Year's?",
-"why": ""
-},
-{
-"id": "t3_1yv9fvp",
-"title": "Protest against PATH fare hikes this Sunday at Grove Street?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yv9fvp/protest_against_path_fare_hikes_this_sunday_at/",
-"t": 1798456365,
-"author": "",
-"lists": [],
-"snippet": "PATH fares went from $3.00 to $3.25 in May 2026. On January 3, 2027, they're increasing again to $3.50. And that's not the end of it: another ...",
-"why": ""
-},
-{
-"id": "t3_1yv97hp",
-"title": "For people living at/near The Beacon, what do you do for grocery shopping?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yv97hp/for_people_living_atnear_the_beacon_what_do_you/",
-"t": 1798456365,
-"author": "",
-"lists": [],
-"snippet": "That shuttle setup works best if you split it up. Whole Foods is handy for a small top-up you can carry back, but for a full weekly shop the ShopRite ...",
-"why": ""
-},
-{
-"id": "t3_1yv9spu",
-"title": "Things to do in Jersey City this week | December 28 \u2013 January 3, 2027",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yv9spu/things_to_do_in_jersey_city_this_week_december_28/",
-"t": 1798456365,
-"author": "",
-"lists": [],
-"snippet": "We've put together over 40 events and activities this week, including family-friendly countdowns, New Year's Eve parties, waterfront dinners, ...",
-"why": ""
-},
-{
-"id": "t3_1yvb09m",
-"title": "where to drop off cardboard boxes? - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yvb09m/where_to_drop_off_cardboard_boxes/",
-"t": 1798456363,
-"author": "",
-"lists": [],
-"snippet": "with Christmas Eve and NYE both falling on Thursdays, we've been out of town for cardboard curbside pickup and are now swimming in boxes...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 155
+"checked_today": 159
 }
