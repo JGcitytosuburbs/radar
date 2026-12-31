@@ -1,5 +1,5 @@
 {
-"checked": 1798754759,
+"checked": 1798755660,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1926,7 +1926,7 @@
 },
 {
 "key": "schools",
-"count": 30
+"count": 32
 },
 {
 "key": "commute",
@@ -1954,16 +1954,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yu925b",
-"t": 1798319963,
-"topics": []
-},
-{
-"id": "t3_1yu89b2",
-"t": 1798319963,
-"topics": []
-},
 {
 "id": "t3_1yu8fcz",
 "t": 1798319963,
@@ -6163,6 +6153,20 @@
 "id": "t3_1yye5lb",
 "t": 1798754717,
 "topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/california/basketball/games/7519085-montclair-vs-arroyo-grande",
+"t": 1798750336,
+"topics": [
+"schools"
+]
+},
+{
+"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam35951a5354",
+"t": 1798724445,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
@@ -6251,6 +6255,18 @@
 "why": ""
 },
 {
+"id": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-troy/315299",
+"title": "Predictions for James Madison vs Troy - 02/01/2027 - Forebet",
+"sub": "",
+"where": "forebet.com",
+"url": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-troy/315299",
+"t": 1798753337,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Troy. 01/02/2027 12:00 PM. WWWWWL. 1. United States NCAA. WLLWLW. Home team. Away team. Prob. %. 12. Pred. Correct score.",
+"why": ""
+},
+{
 "id": "t3_1yxqadj",
 "title": "The TAPP turnstile lag at Journal Square",
 "sub": "jerseycity",
@@ -6308,6 +6324,30 @@
 "author": "",
 "lists": [],
 "snippet": "I'm trying to be a responsible person and have it administered, but I cannot find it anywhere. I've called 4-5 CVS and/or Walgreens pharmacies and ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/california/basketball/games/7519085-montclair-vs-arroyo-grande",
+"title": "Montclair vs Arroyo Grande Boys Basketball - Dec 30, 2026 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/california/basketball/games/7519085-montclair-vs-arroyo-grande",
+"t": 1798750336,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Montclair vs Arroyo Grande California game on Dec 30, 2026.",
+"why": ""
+},
+{
+"id": "https://www.aol.com/articles/james-madison-vs-arkansas-state-153514000.html",
+"title": "James Madison vs. Arkansas State Preview: Dukes and Red Wolves Put Winning Streaks on the Line",
+"sub": "",
+"where": "aol.com",
+"url": "https://www.aol.com/articles/james-madison-vs-arkansas-state-153514000.html",
+"t": 1798748528,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs. Arkansas State Preview: Dukes and Red Wolves Put Winning Streaks on the Line. 0. Share. Athlon Sports AI News Desk ...",
 "why": ""
 },
 {
@@ -6500,6 +6540,18 @@
 "author": "",
 "lists": [],
 "snippet": "Looking for a ramen place either in Bergen or Ocean county that is similar to now closed Batten Ramen in Fort Lee. Any suggestions?",
+"why": ""
+},
+{
+"id": "https://sports.betmgm.com/en/blog/ncaab/arkansas-state-james-madison-prediction-odds-picks-dec-31-college-basketball-jaa/",
+"title": "Arkansas State vs James Madison Prediction, Odds & Best Bets Today - NCAAB, Dec. 31",
+"sub": "",
+"where": "sports.betmgm.com",
+"url": "https://sports.betmgm.com/en/blog/ncaab/arkansas-state-james-madison-prediction-odds-picks-dec-31-college-basketball-jaa/",
+"t": 1798747538,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Arkansas State prediction, best bets, picks against the spread, betting odds, over/under & moneyline for Dec. 31, March Madness.",
 "why": ""
 },
 {
@@ -7295,6 +7347,18 @@
 "why": ""
 },
 {
+"id": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam35951a5354",
+"title": "Maplewood vs Lordstown - Boys Varsity Basketball 01/05/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/maplewood-cortland-oh/gam35951a5354",
+"t": 1798724445,
+"author": "",
+"lists": [],
+"snippet": "Maplewood vs Lordstown - Boys Varsity Basketball 01/05/2027 | Watch Live & On Demand. Lordstown High School vs. Maplewood High School. Jan 5, 2027 ...",
+"why": ""
+},
+{
 "id": "t3_1yxtxuj",
 "title": "Moving to East Harlem (3rd Ave & 118th St) \u2013 How safe is the area?",
 "sub": "movingtoNYC",
@@ -7496,6 +7560,18 @@
 "author": "",
 "lists": [],
 "snippet": "Morristown vs. Brown County. TEAM HIGHLIGHTS. Varsity Boys Basketball. Dec 30, 2026 | 2:30 PM PST | Nashville, IN. Explore More. Eagles Basketball ...",
+"why": ""
+},
+{
+"id": "https://www.versussportssimulator.com/CBB/simulations/James%20Madison-vs-William%20&%20Mary",
+"title": "James Madison vs William & Mary Prediction, Odds & Spread - Versus Sports Simulator",
+"sub": "",
+"where": "versussportssimulator.com",
+"url": "https://www.versussportssimulator.com/CBB/simulations/James%20Madison-vs-William%20&%20Mary",
+"t": 1798720293,
+"author": "",
+"lists": [],
+"snippet": "Dukes vs Tribe prediction from our College Basketball simulation model. View projected spread, win probability, and total, or run custom ...",
 "why": ""
 },
 {
@@ -13293,80 +13369,8 @@
 "lists": [],
 "snippet": "Found a set of keys on Grand, sidewalk across the road from 99 Ranch by the bike lane. Has a Base membership tag on it. DM if you think they are\u2026",
 "why": ""
-},
-{
-"id": "t3_1yw1zug",
-"title": "Looking for a 1:1 soccer coach",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yw1zug/looking_for_a_11_soccer_coach/",
-"t": 1798514053,
-"author": "",
-"lists": [],
-"snippet": "Looking for a coach or experienced player for 1:1 training sessions in the area. Please DM me with experience, rate, and availability if you're\u2026",
-"why": ""
-},
-{
-"id": "t3_1yw1j4d",
-"title": "Endless train horn?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yw1j4d/endless_train_horn/",
-"t": 1798514053,
-"author": "",
-"lists": [],
-"snippet": "Hearing a series of looooong train(?) horns that started around 7:15. (I'm near Fairmount & Baldwin. Could be PATH, lightrail, (or maybe some ...",
-"why": ""
-},
-{
-"id": "https://aipredict.io/basketball/h2h/james-madison-vs-notre-dame-md/",
-"title": "James Madison vs Notre Dame MD - AI Basketball Predictions Online - AIPredict.io",
-"sub": "",
-"where": "aipredict.io",
-"url": "https://aipredict.io/basketball/h2h/james-madison-vs-notre-dame-md/",
-"t": 1798513626,
-"author": "",
-"lists": [],
-"snippet": "Who will win James Madison vs Notre Dame MD? AI Basketball prediction with correct score tip, confidence % and match analysis.",
-"why": ""
-},
-{
-"id": "t3_1yw3hb6",
-"title": "Rent nyc",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yw3hb6/rent_nyc/",
-"t": 1798513155,
-"author": "",
-"lists": [],
-"snippet": "Whats the max I should be paying for rent making 150k in NYC? Need to move out of my boyfriends I feel stuck depending on him but I also take care ...",
-"why": ""
-},
-{
-"id": "t3_1yw4jul",
-"title": "How do people rent an apartment or a room in the US when they first arrive and have no ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yw4jul/how_do_people_rent_an_apartment_or_a_room_in_the/",
-"t": 1798513155,
-"author": "",
-"lists": [],
-"snippet": "Do landlords usually accept alternatives such as: Paying several months of rent upfront? Providing bank statements or proof of savings? Showing proof ...",
-"why": ""
-},
-{
-"id": "t3_1yw1czy",
-"title": "Real estate in Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yw1czy/real_estate_in_hoboken/",
-"t": 1798513147,
-"author": "",
-"lists": [],
-"snippet": "Need Hoboken delivery recs to impress NYC friends. 8. 76 ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 185
+"checked_today": 186
 }
