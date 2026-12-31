@@ -1,5 +1,5 @@
 {
-"checked": 1798759274,
+"checked": 1798760578,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1983,16 +1983,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yub8qx",
-"t": 1798326603,
-"topics": []
-},
-{
-"id": "t3_1yubasw",
-"t": 1798326607,
-"topics": []
-},
 {
 "id": "t3_1yuc84k",
 "t": 1798326607,
@@ -6194,9 +6184,43 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yygfhl",
+"t": 1798760530,
+"topics": []
+},
+{
+"id": "t3_1yyerxb",
+"t": 1798760530,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yygfhl",
+"title": "Car keyed. Cameras near 528 Adams? - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yygfhl/car_keyed_cameras_near_528_adams/",
+"t": 1798760530,
+"author": "",
+"lists": [],
+"snippet": "Hi - anyone one here live at 528 Adams? Wanted to see if cameras caught someone keying my car between Tuesday night and today afternoon that was\u2026",
+"why": ""
+},
+{
+"id": "t3_1yyerxb",
+"title": "Walking in Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yyerxb/walking_in_hoboken/",
+"t": 1798760530,
+"author": "",
+"lists": [],
+"snippet": "You have to look directly at them if you intend to cross (or are crossing). Too many people just walk directly into the crosswalk looking straight ...",
+"why": ""
+},
 {
 "id": "t3_1yyg1vv",
 "title": "Police activity at &pizza downtown.",
@@ -13372,32 +13396,8 @@
 "lists": [],
 "snippet": "A true hidden gem. Drove 2 hours from North Jersey. Great views of Atlantic City to the North and to Ocean City to the South.",
 "why": ""
-},
-{
-"id": "t3_1yw4q30",
-"title": "looking for job!!! Elizabeth/hillside NJ",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yw4q30/looking_for_job_elizabethhillside_nj/",
-"t": 1798522204,
-"author": "",
-"lists": [],
-"snippet": "Looking for work in Elizabeth / Hillside, NJ Hey everyone! I'm currently looking for a job in the Elizabeth, Hillside, Union, or surrounding ...",
-"why": ""
-},
-{
-"id": "t3_1yw4enb",
-"title": "The Turnpike shootout: the Assata Shakur case",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yw4enb/the_turnpike_shootout_the_assata_shakur_case/",
-"t": 1798522204,
-"author": "",
-"lists": [],
-"snippet": "NJ true crime from the public record \u2014 the 1973 Turnpike stop, trial, escape, and Cuba. Keep it civil.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 182
+"checked_today": 184
 }
