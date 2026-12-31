@@ -1,8 +1,22 @@
 {
-"checked": 1798757467,
+"checked": 1798758384,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yyf61o",
+"title": "Model looking for room to rent or studio in LES manhattan. Please message me for further details.",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yyf61o/model_looking_for_room_to_rent_or_studio_in_les/",
+"t": 1798758344,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "My budget is 1700 a month. My Credit is decent. I work and travel a lot so I'm barely home. I'm looking for a clean, quiet and non- smoking\u2026",
+"why": ""
+},
 {
 "id": "t3_1yycdrn",
 "title": "Recommendations for Apartments",
@@ -1936,20 +1950,20 @@
 "moves_checked": 1795469933,
 "topics": [
 {
+"key": "afford",
+"count": 32
+},
+{
 "key": "schools",
 "count": 32
 },
 {
-"key": "afford",
-"count": 31
-},
-{
 "key": "commute",
-"count": 26
+"count": 25
 },
 {
 "key": "family",
-"count": 9
+"count": 8
 },
 {
 "key": "taxes",
@@ -1969,40 +1983,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yu9iva",
-"t": 1798319963,
-"topics": []
-},
-{
-"id": "t3_1yu8zbw",
-"t": 1798316230,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yuaf3s",
-"t": 1798323016,
-"topics": []
-},
-{
-"id": "t3_1yu9wz3",
-"t": 1798323016,
-"topics": []
-},
-{
-"id": "t3_1yuawgb",
-"t": 1798323020,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yuaiwv",
-"t": 1798323020,
-"topics": []
-},
 {
 "id": "t3_1yuayks",
 "t": 1798323020,
@@ -6180,9 +6160,149 @@
 "id": "t3_1yycdrn",
 "t": 1798756512,
 "topics": []
+},
+{
+"id": "t3_1yyes25",
+"t": 1798758334,
+"topics": []
+},
+{
+"id": "t3_1yyezvh",
+"t": 1798758334,
+"topics": []
+},
+{
+"id": "t3_1yyf61o",
+"t": 1798758344,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yyezme",
+"t": 1798758344,
+"topics": []
+},
+{
+"id": "t3_1yyfufq",
+"t": 1798758344,
+"topics": []
+},
+{
+"id": "t3_1yyfi7d",
+"t": 1798758344,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yyezme",
+"title": "Looking for a furnished private room from January 3 ish to March 31, under 1600 (ideally ...",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yyezme/looking_for_a_furnished_private_room_from_january/",
+"t": 1798758344,
+"author": "",
+"lists": [],
+"snippet": "27 M, work as a PhD student in downtown Brooklyn. Clean, respectful, and communicative as a roommate. Currently living with my partner but we ...",
+"why": ""
+},
+{
+"id": "t3_1yyfufq",
+"title": "ROOM AVAILABLE | BED-STUY, BROOKLYN | January 16 \u2013 July 31, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yyfufq/room_available_bedstuy_brooklyn_private_rooftop/",
+"t": 1798758344,
+"author": "",
+"lists": [],
+"snippet": "ROOM AVAILABLE | BED-STUY, BROOKLYN | PRIVATE ROOFTOP $2150/month | January 16 \u2013 July 31, 2027 | Option to Renew Private bedroom available in a\u2026",
+"why": ""
+},
+{
+"id": "t3_1yyfi7d",
+"title": "Lease holder refuses a written agreement before renting me a room",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yyfi7d/lease_holder_refuses_a_written_agreement_before/",
+"t": 1798758344,
+"author": "",
+"lists": [],
+"snippet": "I came across a room listing, contacted the lady who posted it and scheduled a tour. She didn't clarify whether she owned the apartment or was ...",
+"why": ""
+},
+{
+"id": "t3_1yyg9up",
+"title": "Help me review my ARM options!",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yyg9up/help_me_review_my_arm_options/",
+"t": 1798758342,
+"author": "",
+"lists": [],
+"snippet": "Would you go with any of these ARMs right now or stick to a 30 year fixed? Im going to be maxing my budget to get into a very HCOL area. Thanks!",
+"why": ""
+},
+{
+"id": "t3_1yyfkhs",
+"title": "Loan/ pmi",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yyfkhs/loan_pmi/",
+"t": 1798758342,
+"author": "",
+"lists": [],
+"snippet": "Both of us have 800 credit scores, we have about 12% down. Rate is 7.5% with $120 pmi a month. That is through my bank everyone loves( credit ...",
+"why": ""
+},
+{
+"id": "t3_1yyexjd",
+"title": "Got approved for a 375k loan but...",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yyexjd/got_approved_for_a_375k_loan_but/",
+"t": 1798758342,
+"author": "",
+"lists": [],
+"snippet": "Buying locks in your price, and you can refinance if rates drop, but that costs money and isn't guaranteed. Waiting means more rent, and it's a bet ...",
+"why": ""
+},
+{
+"id": "t3_1yyft2z",
+"title": "Seller asking for inspection report",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yyft2z/seller_asking_for_inspection_report/",
+"t": 1798758342,
+"author": "",
+"lists": [],
+"snippet": "During our due diligence period, the inspection report came back with some serious issues. One of them being a big violation of code and ...",
+"why": ""
+},
+{
+"id": "t3_1yyes25",
+"title": "16 year old teen arrested in shooting at American Dream Mall in NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyes25/16_year_old_teen_arrested_in_shooting_at_american/",
+"t": 1798758334,
+"author": "",
+"lists": [],
+"snippet": "124 votes, 35 comments. A teen was arrested in connection with last weekend's shooting at the American Dream complex in North Jersey, reports say.",
+"why": ""
+},
+{
+"id": "t3_1yyezvh",
+"title": "Has anyone been to Hackettstown for the m&m drop?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyezvh/has_anyone_been_to_hackettstown_for_the_mm_drop/",
+"t": 1798758334,
+"author": "",
+"lists": [],
+"snippet": "Parking will be available on side streets and in municipal lots. The Hackettstown Parking Authority will allow free parking at all metered parking ...",
+"why": ""
+},
 {
 "id": "t3_1yyegxo",
 "title": "Furnished 1-bedroom sublet in prime West Village, January 6 to Feb 5, $4300 total",
@@ -7261,6 +7381,18 @@
 "author": "",
 "lists": [],
 "snippet": "I've noticed street cleaning coming early this week, before the usual window, at least in the Bergen/lafayette area. They're just coming down the\u2026",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/north-carolina/basketball/games/7530750-madison-vs-charles-d-owen",
+"title": "Madison vs Charles D. Owen Boys Basketball - Jan 8, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/north-carolina/basketball/games/7530750-madison-vs-charles-d-owen",
+"t": 1798729177,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Charles D. Owen North Carolina game on Jan 8, 2027.",
 "why": ""
 },
 {
@@ -13262,128 +13394,8 @@
 "lists": [],
 "snippet": "Game details \u00b7 2025\u201326. James Madison vs. Southern Miss. Final \u00b7 Checked Dec 28, 2026, 8:59 PM PST \u00b7 No live updates. James MadisonAway \u00b7 Sun Belt.",
 "why": ""
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/strong-4th-quarter-powers-no-13-lenape-girls-basketball-past-mainland.html",
-"title": "Strong 4th quarter powers No. 13 Lenape girls basketball past Mainland - NJ.com",
-"sub": "",
-"where": "nj.com",
-"url": "https://www.nj.com/highschoolsports/2026/12/strong-4th-quarter-powers-no-13-lenape-girls-basketball-past-mainland.html",
-"t": 1798518714,
-"author": "",
-"lists": [],
-"snippet": "Published: Dec. 28, 2026, 7:27 p.m.. Girls Basketball: NJSIAA Group 4 Final - Westfield vs. Lenape, March 14, El-Anita Joe-Samuel (21) of Lenape ...",
-"why": ""
-},
-{
-"id": "t3_1yw3rv7",
-"title": "Spacious Downtown Brooklyn 681 sqft 1 bed apartment $4405/month",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yw3rv7/spacious_downtown_brooklyn_681_sqft_1_bed/",
-"t": 1798517999,
-"author": "",
-"lists": [],
-"snippet": "Downtown Brooklyn 1-bed apt for $4405 in the Brooklyner. Available 2/7/2027 and will be through 6/30/2027 if choosing to do a lease takeover.",
-"why": ""
-},
-{
-"id": "t3_1yw27aw",
-"title": "so what's the deal with the falling window thing at jsq target?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yw27aw/so_whats_the_deal_with_the_falling_window_thing/",
-"t": 1798517993,
-"author": "",
-"lists": [],
-"snippet": "so is it safe to walk to target rn? or am i at risk of being killed by negligent developers? just wanna know cause if it really is raining glass out ...",
-"why": ""
-},
-{
-"id": "t3_1yvs6ws",
-"title": "Harlem (between 125st and 135st) for someone that has never lived in NYC? :)",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yvs6ws/harlem_between_125st_and_135st_for_someone_that/",
-"t": 1798516758,
-"author": "",
-"lists": [],
-"snippet": "I'm moving to NYC for work and study. I'm thinking about moving to Harlem or Mott Haven. Opinions? I don't have a clue about neighborhoods being\u2026",
-"why": ""
-},
-{
-"id": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-arkansas-state/315197",
-"title": "Predictions for James Madison vs Arkansas State - 31/12/2026 - Forebet",
-"sub": "",
-"where": "forebet.com",
-"url": "https://www.forebet.com/en/basketball/matches/ncaa/james-madison-arkansas-state/315197",
-"t": 1798515519,
-"author": "",
-"lists": [],
-"snippet": "James Madison vs Arkansas State ; 5. Marshall, 14 ; 6. Appalachian State, 14 ; 7. Coastal Carolina, 15 ; 8. South Alabama, 14 ...",
-"why": ""
-},
-{
-"id": "https://www.athletic.net/TrackAndField/meet/633323/results/f/1/lj",
-"title": "Madison vs Sand Creek & LCS 2026 - Womens Varsity Long Jump Results - Track & Field Meet",
-"sub": "",
-"where": "athletic.net",
-"url": "https://www.athletic.net/TrackAndField/meet/633323/results/f/1/lj",
-"t": 1798514503,
-"author": "",
-"lists": [],
-"snippet": "Womens Varsity Long Jump results from Madison vs Sand Creek & LCS 2026 on April 8, 2026 at Adrian Madison MS/HS, Adrian, MI.",
-"why": ""
-},
-{
-"id": "https://www.flohockey.tv/signup?redirect=%2Flive%2F169646&feature=Live",
-"title": "Stream Madison vs Green Bay - FloHockey",
-"sub": "",
-"where": "flohockey.tv",
-"url": "https://www.flohockey.tv/signup?redirect=%2Flive%2F169646&feature=Live",
-"t": 1798514366,
-"author": "",
-"lists": [],
-"snippet": "Stream Madison vs Green Bay. Watch AHL, ECHL, and more. Live or on-demand. Sign Up. Up Next On FloHockey. Live2026 Rockford IceHogs vs Milwaukee ...",
-"why": ""
-},
-{
-"id": "t3_1yto2xk",
-"title": "What are the first things you should do after buying your first home?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yto2xk/what_are_the_first_things_you_should_do_after/video/",
-"t": 1798514057,
-"author": "",
-"lists": [],
-"snippet": "166 votes, 148 comments. My wife and I are closing on our first home in a few weeks, and we couldn't be more excited! The house passed inspection, ...",
-"why": ""
-},
-{
-"id": "t3_1yw1glt",
-"title": "What's that sound",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yw1glt/whats_that_sound/",
-"t": 1798514053,
-"author": "",
-"lists": [],
-"snippet": "Honking of a freight train? Goes right beside my apartment but this is the first time I've heard it these many times.",
-"why": ""
-},
-{
-"id": "t3_1yw2pto",
-"title": "Found Keys",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yw2pto/found_keys/",
-"t": 1798514053,
-"author": "",
-"lists": [],
-"snippet": "Found a set of keys on Grand, sidewalk across the road from 99 Ranch by the bike lane. Has a Base membership tag on it. DM if you think they are\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 173
+"checked_today": 179
 }
