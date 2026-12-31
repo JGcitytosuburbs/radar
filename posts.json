@@ -1,5 +1,5 @@
 {
-"checked": 1798753853,
+"checked": 1798754759,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1930,11 +1930,11 @@
 },
 {
 "key": "commute",
-"count": 27
+"count": 26
 },
 {
 "key": "family",
-"count": 10
+"count": 9
 },
 {
 "key": "taxes",
@@ -1954,40 +1954,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yu7bsk",
-"t": 1798316353,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yu7wo4",
-"t": 1798316360,
-"topics": []
-},
-{
-"id": "t3_1yu7wn1",
-"t": 1798318152,
-"topics": []
-},
-{
-"id": "t3_1yu92cn",
-"t": 1798319047,
-"topics": []
-},
-{
-"id": "t3_1yu8ejg",
-"t": 1798319047,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yu96z4",
-"t": 1798319956,
-"topics": []
-},
 {
 "id": "t3_1yu925b",
 "t": 1798319963,
@@ -6167,9 +6133,123 @@
 "id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-ca/gam022feab304",
 "t": 1798724963,
 "topics": []
+},
+{
+"id": "t3_1yyd8zo",
+"t": 1798754707,
+"topics": []
+},
+{
+"id": "t3_1yydyb2",
+"t": 1798754707,
+"topics": []
+},
+{
+"id": "t3_1yydgv4",
+"t": 1798754707,
+"topics": []
+},
+{
+"id": "t3_1yyebve",
+"t": 1798754707,
+"topics": []
+},
+{
+"id": "t3_1yyegxo",
+"t": 1798754717,
+"topics": []
+},
+{
+"id": "t3_1yye5lb",
+"t": 1798754717,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yyegxo",
+"title": "Furnished 1-bedroom sublet in prime West Village, January 6 to Feb 5, $4300 total",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yyegxo/furnished_1bedroom_sublet_in_prime_west_village/",
+"t": 1798754717,
+"author": "",
+"lists": [],
+"snippet": "I'm subletting my one-bedroom at West 10th and Bleecker. It's about 700 sq ft and very quiet, with exposed brick and hardwood floors. \u2022 Available ...",
+"why": ""
+},
+{
+"id": "t3_1yye5lb",
+"title": "URGENTLY SEEKING ROOM or STUDIO",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yye5lb/urgently_seeking_room_or_studio/",
+"t": 1798754717,
+"author": "",
+"lists": [],
+"snippet": "I have to be out of my current space in ridgewood by the 3rd and havent found anywhere yet. Trying to find somewhere without a crazy move in fee ...",
+"why": ""
+},
+{
+"id": "t3_1yye2hi",
+"title": "I DID IT! Niagara Region, Ontario, 382K, 3.9 fixed 5 years",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yye2hi/i_did_it_niagara_region_ontario_382k_39_fixed_5/",
+"t": 1798754715,
+"author": "",
+"lists": [],
+"snippet": "165 votes, 25 comments. 27 year-old got the keys to the house with 5% down payment first time homebuyer, mortgage on my own.",
+"why": ""
+},
+{
+"id": "t3_1yyd8zo",
+"title": "Freehold Raceway Mall sees successful 2026 as other malls struggle or close",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyd8zo/freehold_raceway_mall_sees_successful_2026_as/",
+"t": 1798754707,
+"author": "",
+"lists": [],
+"snippet": "At Freehold Raceway Mall, new restaurants, new stores and new generations are returning to the classic in-person shopping scene.",
+"why": ""
+},
+{
+"id": "t3_1yydyb2",
+"title": "Dangerous driver",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yydyb2/dangerous_driver/",
+"t": 1798754707,
+"author": "",
+"lists": [],
+"snippet": "If you don't have a dash cam then just move on. Get a camera for next time.",
+"why": ""
+},
+{
+"id": "t3_1yydgv4",
+"title": "Have a Happy New Year, fellow Jerseyans. Stay strong in these tough times and let's work ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yydgv4/have_a_happy_new_year_fellow_jerseyans_stay/",
+"t": 1798754707,
+"author": "",
+"lists": [],
+"snippet": "2026 has been very rough to put it mildly. Regardless, keep your head held high as long as you live. Let's work towards a brighter future and ...",
+"why": ""
+},
+{
+"id": "t3_1yyebve",
+"title": "The unironic division between north and south Jersey is so stupid.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyebve/the_unironic_division_between_north_and_south/",
+"t": 1798754707,
+"author": "",
+"lists": [],
+"snippet": "There are clear cultural, linguistic, and sociopolitical differences between the three (I said THREE) regions of the state, to pretend otherwise ...",
+"why": ""
+},
 {
 "id": "t3_1yxqadj",
 "title": "The TAPP turnstile lag at Journal Square",
@@ -13285,92 +13365,8 @@
 "lists": [],
 "snippet": "Need Hoboken delivery recs to impress NYC friends. 8. 76 ...",
 "why": ""
-},
-{
-"id": "t3_1yvqsjg",
-"title": "Window Winterization",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yvqsjg/window_winterization/",
-"t": 1798513147,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have a recommendation for a handyman or company that can winterize our windows? Our windows are pretty old and big so I'm worried I ...",
-"why": ""
-},
-{
-"id": "t3_1yw36gn",
-"title": "How are yall holding up with all the flooding?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yw36gn/how_are_yall_holding_up_with_all_the_flooding/",
-"t": 1798513145,
-"author": "",
-"lists": [],
-"snippet": "I'm from PA but go to college in NJ and am home for the holiday.. how are yall holding up?",
-"why": ""
-},
-{
-"id": "t3_1yw3kwz",
-"title": "Being homeless in Ocean county nj vs Cumberland county nj",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yw3kwz/being_homeless_in_ocean_county_nj_vs_cumberland/",
-"t": 1798513145,
-"author": "",
-"lists": [],
-"snippet": "I was living in bayville NJ before my mother died before Christmas. Now I'm living in Cumberland county nj Millville NJ with my sister her ...",
-"why": ""
-},
-{
-"id": "t3_1yvayle",
-"title": "Eventbrite upcoming events in New Jersey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yvayle/eventbrite_upcoming_events_in_new_jersey/",
-"t": 1798513145,
-"author": "",
-"lists": [],
-"snippet": "Looking for something to do in New Jersey? Whether you're a local, new in town or just cruising through we've got loads of great tips and events.",
-"why": ""
-},
-{
-"id": "t3_1yw419z",
-"title": "The interior of one of the Gateway Hudson River tunnel tubes. The small orange train is ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yw419z/the_interior_of_one_of_the_gateway_hudson_river/",
-"t": 1798513145,
-"author": "",
-"lists": [],
-"snippet": "Obviously that track isn't the final one that Amtrak/NJTransit is going to operate on. But is this tunnel intended to support one track or two in ...",
-"why": ""
-},
-{
-"id": "https://get.nfhsnetwork.com/events/atascadero-high-school-atascadero-ca/gam24b2c71efc",
-"title": "Montclair vs Atascadero - Boys Varsity Basketball 12/28/2026 | Live & On Demand",
-"sub": "",
-"where": "get.nfhsnetwork.com",
-"url": "https://get.nfhsnetwork.com/events/atascadero-high-school-atascadero-ca/gam24b2c71efc",
-"t": 1798512649,
-"author": "",
-"lists": [],
-"snippet": "Watch the Montclair vs Atascadero - Boys Varsity Basketball 12/28/2026 live and on demand online on the NFHS Network.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/tx/basketball/game/conroe-vs-westfield-houston/12-29-2026/?c=d0c83564-f637-477f-ac9a-7b97f4e07d65",
-"title": "Westfield vs Conroe | Basketball | 12/29/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/tx/basketball/game/conroe-vs-westfield-houston/12-29-2026/?c=d0c83564-f637-477f-ac9a-7b97f4e07d65",
-"t": 1798511066,
-"author": "",
-"lists": [],
-"snippet": "View pregame, in-game and post-game details from the Westfield (Houston, TX) vs Conroe (TX) Tournament Basketball Game on Tue, 12/29/2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 179
+"checked_today": 185
 }
