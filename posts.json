@@ -1,5 +1,5 @@
 {
-"checked": 1798725488,
+"checked": 1798726385,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1879,7 +1879,7 @@
 },
 {
 "key": "family",
-"count": 14
+"count": 13
 },
 {
 "key": "taxes",
@@ -1899,18 +1899,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ytn0sk",
-"t": 1798248724,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1ytnku3",
-"t": 1798248724,
-"topics": []
-},
 {
 "id": "t3_1ytlo7d",
 "t": 1798248730,
@@ -6127,9 +6115,43 @@
 "id": "https://www.maxpreps.com/ca/basketball/game/montclair-vs-western-christian-upland/jv/12-30-2026/?c=7b25285c-6bb3-4ee8-9251-e9e6129cc3bd",
 "t": 1798700426,
 "topics": []
+},
+{
+"id": "t3_1yy3xsv",
+"t": 1798726339,
+"topics": []
+},
+{
+"id": "t3_1yy41sm",
+"t": 1798726339,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yy3xsv",
+"title": "Abandoned JCPD car",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yy3xsv/abandoned_jcpd_car/",
+"t": 1798726339,
+"author": "",
+"lists": [],
+"snippet": "My guess is that it's there to deter people from speeding, kinda like those decoy dog silhouettes used to keep geese away. LawyerSaidNoPosting.",
+"why": ""
+},
+{
+"id": "t3_1yy41sm",
+"title": "Fireworks Hudson",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yy41sm/fireworks_hudson/",
+"t": 1798726339,
+"author": "",
+"lists": [],
+"snippet": "We thought about watching this over the ones at Central Park, Grand Army Plaza and Liberty Island as it might be bigger (?) and look nice from the ...",
+"why": ""
+},
 {
 "id": "t3_1yxtxuj",
 "title": "Moving to East Harlem (3rd Ave & 118th St) \u2013 How safe is the area?",
@@ -13305,32 +13327,8 @@
 "lists": [],
 "snippet": "74 votes, 100 comments. I am 39F, rawdogging ADHD my entire life. I have impulsively spent SO much money for dopamine hits and struggle with ...",
 "why": ""
-},
-{
-"id": "t3_1yvpu4j",
-"title": "New to Jersey - things to do for female in her 30s?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yvpu4j/new_to_jersey_things_to_do_for_female_in_her_30s/",
-"t": 1798485978,
-"author": "",
-"lists": [],
-"snippet": "I moved to Middlesex County for work. I'm from Philly. What can I do after work to keep busy? I go to Orange Theory so I don't need any fitness\u2026",
-"why": ""
-},
-{
-"id": "t3_1yvsocr",
-"title": "How's the flooding/roads in North Jersey?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yvsocr/hows_the_floodingroads_in_north_jersey/",
-"t": 1798485978,
-"author": "",
-"lists": [],
-"snippet": "12 votes, 11 comments. I'm trying to decide if I should wait to drive back to west Hudson County from upstate NY (Albany).",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 170
+"checked_today": 172
 }
