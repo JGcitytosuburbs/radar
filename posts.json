@@ -1,8 +1,36 @@
 {
-"checked": 1798726385,
+"checked": 1798728311,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yxzao1",
+"title": "Who makes the best pignoli cookies around town? - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yxzao1/who_makes_the_best_pignoli_cookies_around_town/",
+"t": 1798728263,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Dom's Bakery Grand on Grand St is where I'd start. Their pignolis actually taste like almond paste, chewy in the middle instead of that dry sugar ...",
+"why": ""
+},
+{
+"id": "t3_1yxwcvj",
+"title": "Recommended areas between West Caldwell, NJ & Rockland County, NY?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yxwcvj/recommended_areas_between_west_caldwell_nj/",
+"t": 1798728258,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "New job in NJ starting soon, currently reside in NY, & have in-laws in Rockland. Starting to think about moving into NJ. Where do you recommend I\u2026",
+"why": ""
+},
 {
 "id": "t3_1yxxhe7",
 "title": "Family of 4 + 3 cats 8.5k per month rent",
@@ -1870,16 +1898,16 @@
 "count": 34
 },
 {
-"key": "schools",
-"count": 30
-},
-{
 "key": "commute",
 "count": 30
 },
 {
+"key": "schools",
+"count": 29
+},
+{
 "key": "family",
-"count": 13
+"count": 12
 },
 {
 "key": "taxes",
@@ -1899,24 +1927,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1ytlo7d",
-"t": 1798248730,
-"topics": []
-},
-{
-"id": "t3_1ytmeh0",
-"t": 1798248730,
-"topics": [
-"schools",
-"family"
-]
-},
-{
-"id": "t3_1ytnis1",
-"t": 1798249630,
-"topics": []
-},
 {
 "id": "https://www.pmg-ky2.com/ap/ap_sports/weekend-time-schedule/article_cc451f5f-447c-54f4-9391-0fa60191cfc2.html",
 "t": 1798247809,
@@ -6125,9 +6135,36 @@
 "id": "t3_1yy41sm",
 "t": 1798726339,
 "topics": []
+},
+{
+"id": "t3_1yxgxt0",
+"t": 1798728258,
+"topics": []
+},
+{
+"id": "t3_1yxwcvj",
+"t": 1798728258,
+"topics": []
+},
+{
+"id": "t3_1yxzao1",
+"t": 1798728263,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yxgxt0",
+"title": "where to find an accomodation in new jersey",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yxgxt0/where_to_find_an_accomodation_in_new_jersey/",
+"t": 1798728258,
+"author": "",
+"lists": [],
+"snippet": "which app is best for renting apartment hunting for cheap but safe places. if you know anyone who can help or want to rent a place or want a roommate.",
+"why": ""
+},
 {
 "id": "t3_1yy3xsv",
 "title": "Abandoned JCPD car",
@@ -13315,20 +13352,8 @@
 "lists": [],
 "snippet": "Mens Varsity 4x400 Relay results from Madison vs Sand Creek & LCS 2026 on April 8, 2026 at Adrian Madison MS/HS, Adrian, MI.",
 "why": ""
-},
-{
-"id": "t3_1yvtgex",
-"title": "Adult ADHD diagnosis?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yvtgex/adult_adhd_diagnosis/video/",
-"t": 1798485978,
-"author": "",
-"lists": [],
-"snippet": "74 votes, 100 comments. I am 39F, rawdogging ADHD my entire life. I have impulsively spent SO much money for dopamine hits and struggle with ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 172
+"checked_today": 175
 }
