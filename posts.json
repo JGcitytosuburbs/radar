@@ -1,5 +1,5 @@
 {
-"checked": 1798758384,
+"checked": 1798759274,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1950,12 +1950,12 @@
 "moves_checked": 1795469933,
 "topics": [
 {
-"key": "afford",
-"count": 32
+"key": "schools",
+"count": 33
 },
 {
-"key": "schools",
-"count": 32
+"key": "afford",
+"count": 31
 },
 {
 "key": "commute",
@@ -1974,32 +1974,15 @@
 "count": 4
 },
 {
-"key": "towns",
+"key": "selling",
 "count": 2
 },
 {
-"key": "selling",
-"count": 1
+"key": "towns",
+"count": 2
 }
 ],
 "seen": [
-{
-"id": "t3_1yuayks",
-"t": 1798323020,
-"topics": []
-},
-{
-"id": "t3_1yuak6p",
-"t": 1798323026,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yubzgy",
-"t": 1798326603,
-"topics": []
-},
 {
 "id": "t3_1yub8qx",
 "t": 1798326603,
@@ -6192,9 +6175,52 @@
 "id": "t3_1yyfi7d",
 "t": 1798758344,
 "topics": []
+},
+{
+"id": "t3_1yyg1vv",
+"t": 1798759228,
+"topics": []
+},
+{
+"id": "t3_1yyeyj4",
+"t": 1798759228,
+"topics": [
+"selling"
+]
+},
+{
+"id": "https://www.flowrestling.org/people/0DrO2tk11Itb610ep-collin-mcdonald-4906ffc23def/videos",
+"t": 1798737066,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yyg1vv",
+"title": "Police activity at &pizza downtown.",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yyg1vv/police_activity_at_pizza_downtown/",
+"t": 1798759228,
+"author": "",
+"lists": [],
+"snippet": "Several police outside &pizza jersey city and also few ambulances. Does anybody know what happened? Hope everything is ok.",
+"why": ""
+},
+{
+"id": "t3_1yyeyj4",
+"title": "Rooftop at exchange place",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yyeyj4/rooftop_at_exchange_place/",
+"t": 1798759228,
+"author": "",
+"lists": [],
+"snippet": "Looking to buy 2x standing tickets at the rooftop exchange place in jersey city for tonight. Anyone selling hmu ?!?! 1 upvote.",
+"why": ""
+},
 {
 "id": "t3_1yyezme",
 "title": "Looking for a furnished private room from January 3 ish to March 31, under 1600 (ideally ...",
@@ -7297,6 +7323,18 @@
 "author": "",
 "lists": [],
 "snippet": "Visit NJ The official state site for tourism, events, accommodations, attractions, activities, dining and more.",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/people/0DrO2tk11Itb610ep-collin-mcdonald-4906ffc23def/videos",
+"title": "Collin McDonald - FloWrestling",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/people/0DrO2tk11Itb610ep-collin-mcdonald-4906ffc23def/videos",
+"t": 1798737066,
+"author": "",
+"lists": [],
+"snippet": "Dec 29, 2026. 144 lbs Quarterfinal - Collin McDonald, Morristown vs Charles Foster, St. Benedict`s Prep School.",
 "why": ""
 },
 {
@@ -13358,44 +13396,8 @@
 "lists": [],
 "snippet": "NJ true crime from the public record \u2014 the 1973 Turnpike stop, trial, escape, and Cuba. Keep it civil.",
 "why": ""
-},
-{
-"id": "t3_1yw54so",
-"title": "Hanover Dispatcher Ends His Career",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yw54so/hanover_dispatcher_ends_his_career/",
-"t": 1798522204,
-"author": "",
-"lists": [],
-"snippet": "On New Year's Day 2026, police in Hanover Township, New Jersey, responded to a single-vehicle crash that completely blocked both eastbound lanes of ...",
-"why": ""
-},
-{
-"id": "t3_1yw1pe8",
-"title": "1950s Clam Broth House menu",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yw1pe8/1950s_clam_broth_house_menu/",
-"t": 1798520398,
-"author": "",
-"lists": [],
-"snippet": "89 votes, 11 comments. Hoboken institution dating back to 1899. Sadly closed, but the sign luckily still exists. My grandfather used to frequent ...",
-"why": ""
-},
-{
-"id": "https://collegebasketballdata.com/games/372212/preview",
-"title": "James Madison vs. Southern Miss | CBBD - College Basketball Data",
-"sub": "",
-"where": "collegebasketballdata.com",
-"url": "https://collegebasketballdata.com/games/372212/preview",
-"t": 1798520361,
-"author": "",
-"lists": [],
-"snippet": "Game details \u00b7 2025\u201326. James Madison vs. Southern Miss. Final \u00b7 Checked Dec 28, 2026, 8:59 PM PST \u00b7 No live updates. James MadisonAway \u00b7 Sun Belt.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 179
+"checked_today": 182
 }
