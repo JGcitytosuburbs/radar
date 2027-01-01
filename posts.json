@@ -1,5 +1,5 @@
 {
-"checked": 1798841656,
+"checked": 1798842557,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1934,15 +1934,15 @@
 "topics": [
 {
 "key": "schools",
-"count": 36
-},
-{
-"key": "commute",
-"count": 28
+"count": 35
 },
 {
 "key": "afford",
 "count": 28
+},
+{
+"key": "commute",
+"count": 27
 },
 {
 "key": "family",
@@ -1966,30 +1966,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7401158-madison-vs-sparta",
-"t": 1798340406,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yuis9h",
-"t": 1798393557,
-"topics": []
-},
-{
-"id": "t3_1yuh0kg",
-"t": 1798393557,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yuxe8f",
-"t": 1798395445,
-"topics": []
-},
 {
 "id": "t3_1yux8q7",
 "t": 1798395445,
@@ -6187,9 +6163,89 @@
 "id": "t3_1yz4ffh",
 "t": 1798841610,
 "topics": []
+},
+{
+"id": "t3_1yz3r13",
+"t": 1798842506,
+"topics": []
+},
+{
+"id": "t3_1yz1a5g",
+"t": 1798842506,
+"topics": []
+},
+{
+"id": "t3_1yz2qti",
+"t": 1798842506,
+"topics": []
+},
+{
+"id": "t3_1yz4gs1",
+"t": 1798842506,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yz14vx",
+"title": "2 options/scenarios...",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yz14vx/2_optionsscenarios/",
+"t": 1798842519,
+"author": "",
+"lists": [],
+"snippet": "If you HYPOTHETICALLY LOVED my house and wanted it... Would you be more keen on putting an offer in knowing we want a 3-6 month closing (so that ...",
+"why": ""
+},
+{
+"id": "t3_1yz3r13",
+"title": "Millville NJ E Mays Landing RD",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz3r13/millville_nj_e_mays_landing_rd/",
+"t": 1798842506,
+"author": "",
+"lists": [],
+"snippet": "I was living in ocean country dec before my mother died. I need a job but unfortunately I don't drive. Is it safe to walk around millville Nj I'm\u2026",
+"why": ""
+},
+{
+"id": "t3_1yz1a5g",
+"title": "Found in a box: 2008 NJ exotic entertainment directory (NSFW)",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz1a5g/found_in_a_box_2008_nj_exotic_entertainment/",
+"t": 1798842506,
+"author": "",
+"lists": [],
+"snippet": "124 votes, 26 comments. I checked the rules and I don't think this violates any...? I thought it was an interesting throwback to a different time\u2026",
+"why": ""
+},
+{
+"id": "t3_1yz2qti",
+"title": "The Brownstone in Paterson, NJ Reviews?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz2qti/the_brownstone_in_paterson_nj_reviews/",
+"t": 1798842506,
+"author": "",
+"lists": [],
+"snippet": "Has anyone recently had their wedding reception at The Brownstone in Paterson? I'd love honest feedback about the food, service, pricing, ...",
+"why": ""
+},
+{
+"id": "t3_1yz4gs1",
+"title": "Reposting: $10,000 reward for information leading to an arrest for break-in",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz4gs1/reposting_10000_reward_for_information_leading_to/",
+"t": 1798842506,
+"author": "",
+"lists": [],
+"snippet": "These two individuals broke into Sacred Heart Church in Jersey City early January 1st and damaged a 105 year old historic copper screen in the\u2026",
+"why": ""
+},
 {
 "id": "t3_1yz4tk9",
 "title": "How to gauge neighbors?",
@@ -6395,6 +6451,18 @@
 "why": ""
 },
 {
+"id": "https://www.flohockey.tv/video/16733481-replay-home-2026-atlanta-vs-greenville-dec-31-6-pm",
+"title": "Replay: Home - 2026 Atlanta vs Greenville | Dec 31 @ 6 PM - FloHockey",
+"sub": "",
+"where": "flohockey.tv",
+"url": "https://www.flohockey.tv/video/16733481-replay-home-2026-atlanta-vs-greenville-dec-31-6-pm",
+"t": 1798835494,
+"author": "",
+"lists": [],
+"snippet": "Madison vs Green Bay. LiveToday \u00b7 4:10 PM PST. Chicago vs Muskegon. LiveToday \u00b7 4:15 PM PST. BWC vs RHA Kelowna. LiveToday \u00b7 4:35 PM PST. Indy vs Fort ...",
+"why": ""
+},
+{
 "id": "https://www.flohockey.tv/video/16733480-replay-away-2026-atlanta-vs-greenville-dec-31-6-pm",
 "title": "Replay: Away - 2026 Atlanta vs Greenville | Dec 31 @ 6 PM - FloHockey",
 "sub": "",
@@ -6548,6 +6616,18 @@
 "author": "",
 "lists": [],
 "snippet": "Compare James Madison vs Troy odds from 10 bookmakers and find the best price. Win chances: James Madison 80%, Troy 20%. NCAA, Saturday, January 2 ...",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/people/0D6pMdRqIvEjUiseM-alexander-molina-f6dd593422f6/videos",
+"title": "Alexander Molina - FloWrestling",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/people/0D6pMdRqIvEjUiseM-alexander-molina-f6dd593422f6/videos",
+"t": 1798829329,
+"author": "",
+"lists": [],
+"snippet": "153 lbs Champ. Round 2 - Alexander Molina, Nebraska vs Justin Wiehn, Nebraska \u00b7 Cons. Round 1 - Alexander Molina, Madison vs Hunter Kuchta, Cedar ...",
 "why": ""
 },
 {
@@ -13305,92 +13385,8 @@
 "lists": [],
 "snippet": "I'm seeking a bagel place in Bergen, Essex, Passaic, Monmouth, or Union or Middlesex counties (closer to the coast or parkway for the latter ...",
 "why": ""
-},
-{
-"id": "t3_1ywvm75",
-"title": "Donate medical supplies",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywvm75/donate_medical_supplies/",
-"t": 1798594621,
-"author": "",
-"lists": [],
-"snippet": "We want to donate things like shower chairs, etc. I previously saw a post about this but can't find d it now. Please share organization name so ...",
-"why": ""
-},
-{
-"id": "t3_1ywvyir",
-"title": "Need Dog Boarding in Irvington",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywvyir/need_dog_boarding_in_irvington/",
-"t": 1798594621,
-"author": "",
-"lists": [],
-"snippet": "Not sure if this is allowed but I'll give it a try. Family is still out of town for the holidays and I go back to work tomorrow.",
-"why": ""
-},
-{
-"id": "https://masshshockey.com/schools/194/vs/64?gender=boys",
-"title": "Westfield vs Ludlow boys hockey rivalry - Mass High School Hockey",
-"sub": "",
-"where": "masshshockey.com",
-"url": "https://masshshockey.com/schools/194/vs/64?gender=boys",
-"t": 1798591682,
-"author": "",
-"lists": [],
-"snippet": "Westfield vs Ludlow. Westfield leads 30-3-2 in 35 games since 2000-01. boysgirls. Westfield record. 30-3-2. Goals. 181-69. Current streak. Westfield 2 ...",
-"why": ""
-},
-{
-"id": "https://www.nfhsnetwork.com/schools/sch6e35c5f36c/basketball/video/live-and-upcoming",
-"title": "Basketball Live and Upcoming Games - Phoenix Academy - High Point, NC",
-"sub": "",
-"where": "nfhsnetwork.com",
-"url": "https://www.nfhsnetwork.com/schools/sch6e35c5f36c/basketball/video/live-and-upcoming",
-"t": 1798591022,
-"author": "",
-"lists": [],
-"snippet": "Summit vs. Phoenix Academy. Jan 7, 2027 | 1:30 PM PST. High Point, NC \u00b7 Middle School Boys Basketball. Summit School logo Phoenix Academy logo. JAN 7 ...",
-"why": ""
-},
-{
-"id": "t3_1ywuk4m",
-"title": "Modeling: Why can't I move out?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ywuk4m/modeling_why_cant_i_move_out/",
-"t": 1798589215,
-"author": "",
-"lists": [],
-"snippet": "They literally live like pigs. I'm not even trying to be dramatic, but it's giving college frat house rather than professional model housing. The ...",
-"why": ""
-},
-{
-"id": "t3_1ywufmx",
-"title": "URGENT: private room available ASAP in Clinton Hill \u2014 Jan 1 move-in",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ywufmx/urgent_private_room_available_asap_in_clinton/",
-"t": 1798589215,
-"author": "",
-"lists": [],
-"snippet": "hi! our confirmed tenant fell through last minute, so we urgently need someone for a private downstairs bedroom in our 4 bed / 1.5 bath apartment ...",
-"why": ""
-},
-{
-"id": "t3_1ywtdhs",
-"title": "7 months left in lease - need taken over by Feb 1st",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ywtdhs/7_months_left_in_lease_need_taken_over_by_feb_1st/",
-"t": 1798589215,
-"author": "",
-"lists": [],
-"snippet": "Company is relocating me across the country, roommate and unfortunately have to break one of our fav NYC leases we've had. Massive 2bd/2br in\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 109
+"checked_today": 113
 }
