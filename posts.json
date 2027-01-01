@@ -1,8 +1,22 @@
 {
-"checked": 1798815427,
+"checked": 1798816322,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yybu22",
+"title": "Apartment Buildings near Path train stations",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yybu22/apartment_buildings_near_path_train_stations/",
+"t": 1798816277,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hey guys, I am looking for 1 bedroom apartment in Jersey City that would be a very short drive from the train station.",
+"why": ""
+},
 {
 "id": "t3_1yyjlgp",
 "title": "Looking for Studio Apt nyc",
@@ -1945,7 +1959,7 @@
 },
 {
 "key": "commute",
-"count": 26
+"count": 27
 },
 {
 "key": "family",
@@ -1969,16 +1983,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yuk0gf",
-"t": 1798357890,
-"topics": []
-},
-{
-"id": "t3_1yulca3",
-"t": 1798357890,
-"topics": []
-},
 {
 "id": "t3_1yuhldy",
 "t": 1798357890,
@@ -6184,9 +6188,33 @@
 "id": "t3_1yy41q6",
 "t": 1798814444,
 "topics": []
+},
+{
+"id": "t3_1yybu22",
+"t": 1798816277,
+"topics": [
+"commute"
+]
+},
+{
+"id": "t3_1yyutb4",
+"t": 1798816277,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yyutb4",
+"title": "Two (2nd Alarm) Fires to start of the new year for FDJC",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yyutb4/two_2nd_alarm_fires_to_start_of_the_new_year_for/",
+"t": 1798816277,
+"author": "",
+"lists": [],
+"snippet": "Long St Working Fire Transmitted 0434Hrs Arlington Working Fire Transmitted 0511Hrs.",
+"why": ""
+},
 {
 "id": "t3_1yy41q6",
 "title": "Bloomfield, 28 January, join us for an open and honest discussion of Democracy in New Jersey",
@@ -13374,20 +13402,8 @@
 "lists": [],
 "snippet": "70 votes, 32 comments. Can't wait for the tote bag scalpers.",
 "why": ""
-},
-{
-"id": "t3_1yw1vkx",
-"title": "Windows Fall From \"The Journal\" in JSQ -- Management Silent Despite Nearly-Lethal Near-Miss",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yw1vkx/windows_fall_from_the_journal_in_jsq_management/",
-"t": 1798564674,
-"author": "",
-"lists": [],
-"snippet": "Original r/jerseycity thread with eyewitness reports and eyewitness photographs, including woman who was nearly killed by falling windowpane -\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 134
+"checked_today": 136
 }
