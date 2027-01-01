@@ -1,5 +1,5 @@
 {
-"checked": 1798776502,
+"checked": 1798777374,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1969,13 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yucgo3",
-"t": 1798331126,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yucos8",
 "t": 1798331126,
@@ -6180,9 +6173,28 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yykyow",
+"t": 1798777333,
+"topics": [
+"afford"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yykyow",
+"title": "looking for room for feb 1!",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yykyow/looking_for_room_for_feb_1/",
+"t": 1798777333,
+"author": "",
+"lists": [],
+"snippet": "Budget is under 1500 a mo. Ideally in brooklyn. thanks xoxo. Upvote 0. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
+"why": ""
+},
 {
 "id": "t3_1yyjtmz",
 "title": "Tips for a full time freelancer that's apartment hunting?",
@@ -13370,20 +13382,8 @@
 "lists": [],
 "snippet": "James Madison vs Troy: Second Half \u00b7 Murray State vs UIC: Second Half \u00b7 December 30 Saint Louis vs Fordham Men's College Basketball game \u00b7 Nevada vs ...",
 "why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/texas/girls-basketball/games/7438009-westfield-vs-almeta-crawford",
-"title": "Westfield vs Almeta Crawford Girls Basketball - Dec 29, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/texas/girls-basketball/games/7438009-westfield-vs-almeta-crawford",
-"t": 1798530273,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Westfield vs Almeta Crawford Texas game on Dec 29, 2026.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 163
+"checked_today": 164
 }
