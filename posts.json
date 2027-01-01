@@ -1,5 +1,5 @@
 {
-"checked": 1798836240,
+"checked": 1798838057,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1967,26 +1967,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yuuwxj",
-"t": 1798388947,
-"topics": []
-},
-{
-"id": "t3_1yuv82t",
-"t": 1798388947,
-"topics": []
-},
-{
-"id": "t3_1yuvvj6",
-"t": 1798390776,
-"topics": []
-},
-{
-"id": "t3_1yuvv57",
-"t": 1798390776,
-"topics": []
-},
 {
 "id": "t3_1yuj852",
 "t": 1798390776,
@@ -6186,9 +6166,77 @@
 "topics": [
 "commute"
 ]
+},
+{
+"id": "t3_1yz35iv",
+"t": 1798838007,
+"topics": []
+},
+{
+"id": "t3_1yyzzre",
+"t": 1798838007,
+"topics": []
+},
+{
+"id": "t3_1yyybjy",
+"t": 1798838011,
+"topics": []
+},
+{
+"id": "t3_1yyw3am",
+"t": 1798838011,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yyybjy",
+"title": "Any cafes open today?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yyybjy/any_cafes_open_today/",
+"t": 1798838011,
+"author": "",
+"lists": [],
+"snippet": "What did the cafe employees say when you called them? ... Warehouse Cafe open today (so maybe other Lackawanna locations too?) ... Not about JC, but I ...",
+"why": ""
+},
+{
+"id": "t3_1yyw3am",
+"title": "White Mana open today?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yyw3am/white_mana_open_today/",
+"t": 1798838011,
+"author": "",
+"lists": [],
+"snippet": "Anyone know if they're open? Google says yes but I'm not convinced.",
+"why": ""
+},
+{
+"id": "t3_1yz35iv",
+"title": "What's the market like for nurses in NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz35iv/whats_the_market_like_for_nurses_in_nj/",
+"t": 1798838007,
+"author": "",
+"lists": [],
+"snippet": "I do not have hospital/bed side experience. I've worked outpatient and currently in hospice care (which I'm hoping to continue). Thanks for any advice ...",
+"why": ""
+},
+{
+"id": "t3_1yyzzre",
+"title": "Non-native species may compete with native species for nesting locations",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyzzre/nonnative_species_may_compete_with_native_species/",
+"t": 1798838007,
+"author": "",
+"lists": [],
+"snippet": "If you want to be technical, Quick Chek is actually based in NJ and Wawa is from PA. Wawa is an invasive species.",
+"why": ""
+},
 {
 "id": "t3_1yz2ay5",
 "title": "Furnished room in Williamsburg, $2000/month, available January 2027",
@@ -13340,56 +13388,8 @@
 "lists": [],
 "snippet": "I'm moving out of my room in a 2 bed/1 bath on Catherine St near Henry St and looking for someone to take over my lease. I'm the current tenant, ...",
 "why": ""
-},
-{
-"id": "t3_1ywt5ua",
-"title": "Room Available 4/1 in Harlem - $1503/mo (PhD Students & Postdocs Welcome)",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ywt5ua/room_available_41_in_harlem_1503mo_phd_students/",
-"t": 1798585605,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! We're two professional women in our 30s planning to renew the lease on our rent-stabilized 3BR/2BA apartment for another two years ...",
-"why": ""
-},
-{
-"id": "t3_1ywt3t1",
-"title": "A private room in a 2B2B Fresh Meadows, Queens.",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ywt3t1/a_private_room_in_a_2b2b_fresh_meadows_queens/",
-"t": 1798585605,
-"author": "",
-"lists": [],
-"snippet": "Hi everyone! I'm looking for someone to sublet a private room in Fresh Meadows, Queens. Rent: $1600/month Private bedroom and private bathroom, ...",
-"why": ""
-},
-{
-"id": "t3_1ywpjy3",
-"title": "Curious about first time home buyers in SC",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywpjy3/curious_about_first_time_home_buyers_in_sc/",
-"t": 1798585602,
-"author": "",
-"lists": [],
-"snippet": "It is big, you are right. I have a couple properties for sale and was hoping to see where folks are looking, what they are looking for... maybe I ...",
-"why": ""
-},
-{
-"id": "t3_1ywsyno",
-"title": "Home Inspectors - Southern California (Santa Clarita Specificall)",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywsyno/home_inspectors_southern_california_santa_clarita/",
-"t": 1798585602,
-"author": "",
-"lists": [],
-"snippet": "Hi! Does anyone have a home inspector they would highly recommend in So Cal/Santa Clarita area? Similarly, any you would say to stay away from?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 111
+"checked_today": 114
 }
