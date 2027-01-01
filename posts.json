@@ -1,5 +1,5 @@
 {
-"checked": 1798827893,
+"checked": 1798831857,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1801,35 +1801,6 @@
 ],
 "snippet": "Bit of a different post than what is usually posted here, but I've been smitten with the idea of living in a carriage house since I saw one listed ...",
 "why": ""
-},
-{
-"id": "t3_1yo09a1",
-"title": "Relocating to NJ",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yo09a1/relocating_to_nj/",
-"t": 1797621557,
-"author": "",
-"lists": [
-"best",
-"nj"
-],
-"snippet": "Moving to NJ and commuting near WTC 4 days a week. I have 2 kids in elementary school (decent school ratings are a must) and a car I need to keep\u2026",
-"why": "Moving to New Jersey"
-},
-{
-"id": "t3_1yo1jcu",
-"title": "Best NYC apartment hunting apps for finding legit listings in Queens?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yo1jcu/best_nyc_apartment_hunting_apps_for_finding_legit/",
-"t": 1797620013,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "I am moving to Queens soon for work and trying to figure out which apps actually have real, up to date listings. I keep seeing Zillow and random\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1912,7 +1883,7 @@
 },
 {
 "key": "afford",
-"count": 31
+"count": 30
 },
 {
 "key": "commute",
@@ -1940,23 +1911,6 @@
 }
 ],
 "seen": [
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/26-point-game-helps-guide-madison-boys-basketball-in-win-over-new-providence.html",
-"t": 1798377774,
-"topics": []
-},
-{
-"id": "https://www.nfhsnetwork.com/events/chatham-high-school-chatham-nj/gam774f83e424",
-"t": 1798374996,
-"topics": []
-},
-{
-"id": "t3_1yuu09a",
-"t": 1798385242,
-"topics": [
-"afford"
-]
-},
 {
 "id": "t3_1yuu3io",
 "t": 1798385242,
@@ -6161,9 +6115,96 @@
 "topics": [
 "coop"
 ]
+},
+{
+"id": "t3_1yyxb3x",
+"t": 1798831805,
+"topics": []
+},
+{
+"id": "t3_1yyy5r8",
+"t": 1798831810,
+"topics": []
+},
+{
+"id": "t3_1yz1itr",
+"t": 1798831810,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yyxaxl",
+"title": "We did it! Ilfov, Romania - \u20ac190k - 4.9%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yyxaxl/we_did_it_ilfov_romania_190k_49/",
+"t": 1798831814,
+"author": "",
+"lists": [],
+"snippet": "I've been following this subreddit for such a long time, looking at everyone's posts and imagining when I'd finally get to share my own.",
+"why": ""
+},
+{
+"id": "t3_1yyxrv9",
+"title": "Got the key! 160k at 3.02% - Sofia",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yyxrv9/got_the_key_160k_at_302_sofia/",
+"t": 1798831814,
+"author": "",
+"lists": [],
+"snippet": "68 votes, 13 comments. Expensive for a dog, but she seems worth it.",
+"why": ""
+},
+{
+"id": "t3_1yyt4mk",
+"title": "I did it! SAgaro, 120k 3.56%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yyt4mk/i_did_it_sagaro_120k_356/",
+"t": 1798831814,
+"author": "",
+"lists": [],
+"snippet": "Rented that apartment 3 years and was offered a good price by an owner. Decided to buy because I feel truly happy to live here.",
+"why": ""
+},
+{
+"id": "t3_1yyy5r8",
+"title": "I saw a transplant the other day",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yyy5r8/i_saw_a_transplant_the_other_day/",
+"t": 1798831810,
+"author": "",
+"lists": [],
+"snippet": "Makes me sick. Things have changed in the four and a half years (closer to five) since I moved here from Brooklyn. I didn't buy a historic ...",
+"why": ""
+},
+{
+"id": "t3_1yz1itr",
+"title": "How To Tell What Sort of Glass Glass Is; or, \"What Broke To Make That Shattered Mess?\"",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yz1itr/njj_science_how_to_tell_what_sort_of_glass_glass/",
+"t": 1798831810,
+"author": "",
+"lists": [],
+"snippet": "A canister of this shattered stuff now stands a college chance of being on Shelley Mayer's desk once she's back in the office, thanks to a friend ...",
+"why": ""
+},
+{
+"id": "t3_1yyxb3x",
+"title": "I love how walkable Hudson County is. I wish a lot of counties were this walkable",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyxb3x/i_love_how_walkable_hudson_county_is_i_wish_a_lot/",
+"t": 1798831805,
+"author": "",
+"lists": [],
+"snippet": "Trying to make a huge county like Burlington walkable would be quite something haha.",
+"why": ""
+},
 {
 "id": "t3_1yyv77u",
 "title": "Every DANG thing is upside down!?",
@@ -10285,11 +10326,11 @@
 "title": "Does anyone have Thai recommendations in Jersey City?",
 "sub": "jerseycity",
 "where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yxnqqz/does_anyone_have_thai_recommendations_in_jersey/",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yxnqqz/does_anyone_have_thai_recommendations_in_jersey/video/",
 "t": 1798682707,
 "author": "",
 "lists": [],
-"snippet": "Thai plates and Bay in JSQ are both pretty good.",
+"snippet": "23 votes, 53 comments. Thai plates and Bay in JSQ are both pretty good.",
 "why": ""
 },
 {
@@ -13291,80 +13332,8 @@
 "lists": [],
 "snippet": "Hello everyone, My partner and I are reviewing our loan estimation sheet and I would love someone else to review. I see that the origination fees ...",
 "why": ""
-},
-{
-"id": "t3_1ywi602",
-"title": "$2 tenders $8 margs + trivia",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywi602/2_tenders_8_margs_trivia/",
-"t": 1798581999,
-"author": "",
-"lists": [],
-"snippet": "New here but wanted to promo my new trivia night at Wingbar on Bergen Ave if anyone's free tonight! We've got $2 tenders and $8 margs all night ...",
-"why": ""
-},
-{
-"id": "t3_1ywrx1s",
-"title": "Planning a Spring Break Trip with friends, Best Place to go?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywrx1s/planning_a_spring_break_trip_with_friends_best/",
-"t": 1798581995,
-"author": "",
-"lists": [],
-"snippet": "Me and my friends have been wanting to visit New Jersey for awhile. We've previously went on trips to Miami, Vegas, and Dallas. We're looking for\u2026",
-"why": ""
-},
-{
-"id": "t3_1ywnp7x",
-"title": "Crystal Lake stars at the real Friday the 13th diner in Blairstown",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywnp7x/crystal_lake_stars_at_the_real_friday_the_13th/",
-"t": 1798581995,
-"author": "",
-"lists": [],
-"snippet": "Joy Suprano and Cameron Scoggins from Crystal Lake visit the Blairstown Diner, the real diner from the original Friday the 13th, ...",
-"why": ""
-},
-{
-"id": "t3_1ywrarc",
-"title": "Wife jumps on attacker to save husband in N.J. train station stabbing",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywrarc/wife_jumps_on_attacker_to_save_husband_in_nj/",
-"t": 1798581995,
-"author": "",
-"lists": [],
-"snippet": "51 votes, 17 comments. A trip through Princeton Junction train station turned violent on Dec. 27, leaving a man with life-threatening stab wounds.",
-"why": ""
-},
-{
-"id": "t3_1ywr9mu",
-"title": "Left a sweater at EWR around gate C70 today - hoping for a miracle",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywr9mu/left_a_sweater_at_ewr_around_gate_c70_today/",
-"t": 1798581995,
-"author": "",
-"lists": [],
-"snippet": "78 votes, 16 comments. Tagged as dumbass because I feel like a huge dumbass. I left a gray pullover knit ladies sweater size medium petite at ...",
-"why": ""
-},
-{
-"id": "t3_1ywqyx3",
-"title": "Cape May this week?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywqyx3/cape_may_this_week/",
-"t": 1798581995,
-"author": "",
-"lists": [],
-"snippet": "Has anyone been to Cape May this time of year? I'm debating making a spur of the moment overnight trip with my kids this week!",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 113
+"checked_today": 116
 }
