@@ -1,5 +1,5 @@
 {
-"checked": 1798840755,
+"checked": 1798841656,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1966,16 +1966,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yuvvxb",
-"t": 1798391761,
-"topics": []
-},
-{
-"id": "t3_1yuv8wo",
-"t": 1798391761,
-"topics": []
-},
 {
 "id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7401158-madison-vs-sparta",
 "t": 1798340406,
@@ -6187,9 +6177,55 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yz334l",
+"t": 1798841610,
+"topics": []
+},
+{
+"id": "t3_1yz4ffh",
+"t": 1798841610,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yz4tk9",
+"title": "How to gauge neighbors?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yz4tk9/how_to_gauge_neighbors/",
+"t": 1798841614,
+"author": "",
+"lists": [],
+"snippet": "I'm going to be looking at a few houses this month with my buying agent. All of them are Rural which is what I prefer as I grew up in rural ...",
+"why": ""
+},
+{
+"id": "t3_1yz334l",
+"title": "Good vibes, live music",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yz334l/good_vibes_live_music/",
+"t": 1798841610,
+"author": "",
+"lists": [],
+"snippet": "Looking to leave my apt after being cooped up for the last few days reorganizing and getting my space clean for the new year. What's a lowkey and\u2026",
+"why": ""
+},
+{
+"id": "t3_1yz4ffh",
+"title": "Reposting: $10,000 reward for information leading to an arrest for break-in",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yz4ffh/reposting_10000_reward_for_information_leading_to/",
+"t": 1798841610,
+"author": "",
+"lists": [],
+"snippet": "These two individuals broke into Sacred Heart Church in Jersey City early January 1st and damaged a 105 year old historic copper screen in the\u2026",
+"why": ""
+},
 {
 "id": "t3_1yyvha3",
 "title": "Closed on our first home: $375K new build in DFW at 5.25%",
@@ -13353,44 +13389,8 @@
 "lists": [],
 "snippet": "Company is relocating me across the country, roommate and unfortunately have to break one of our fav NYC leases we've had. Massive 2bd/2br in\u2026",
 "why": ""
-},
-{
-"id": "t3_1ywtmgm",
-"title": "r/newjersey on Reddit: Can anyone recommend a strolling / close up magician I can hire to ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywtmgm/can_anyone_recommend_a_strolling_close_up/",
-"t": 1798589204,
-"author": "",
-"lists": [],
-"snippet": "Can anyone recommend a strolling / close up magician I can hire to perform during a wedding cocktail hour? Advice.",
-"why": ""
-},
-{
-"id": "t3_1ywubjt",
-"title": "Men's eyebrows central jersey",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywubjt/mens_eyebrows_central_jersey/",
-"t": 1798589204,
-"author": "",
-"lists": [],
-"snippet": "Does anyone have recommendations for threading & wax male eyebrows? Specifically in the middlesex or Monmouth county area.",
-"why": ""
-},
-{
-"id": "t3_1ywt8o6",
-"title": "Meanwhile in Wayne\u2026",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywt8o6/meanwhile_in_wayne/",
-"t": 1798589204,
-"author": "",
-"lists": [],
-"snippet": "Ryerson Ave area? Man, I don't miss Hoffman Grove and needing to monitor all those NWS/NOAA flood level website pages.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 113
+"checked_today": 109
 }
