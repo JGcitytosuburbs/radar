@@ -1,5 +1,5 @@
 {
-"checked": 1798821616,
+"checked": 1798824158,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1830,20 +1830,6 @@
 ],
 "snippet": "I am moving to Queens soon for work and trying to figure out which apps actually have real, up to date listings. I keep seeing Zillow and random\u2026",
 "why": ""
-},
-{
-"id": "t3_1yo00a0",
-"title": "Openstoop.com & pre-war buildings",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yo00a0/openstoopcom_prewar_buildings/",
-"t": 1797613699,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hello, My husband and I are looking for a 1br in a [relatively] quiet neighborhood 30-40min from midtown and <2.5hrs from Northwestern CT, where\u2026",
-"why": ""
 }
 ],
 "moves": [
@@ -1926,7 +1912,7 @@
 },
 {
 "key": "afford",
-"count": 30
+"count": 31
 },
 {
 "key": "commute",
@@ -1954,33 +1940,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yulnq2",
-"t": 1798357897,
-"topics": []
-},
-{
-"id": "t3_1yuhvrc",
-"t": 1798357897,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yuhon0",
-"t": 1798357897,
-"topics": []
-},
-{
-"id": "t3_1yuj9qg",
-"t": 1798357897,
-"topics": []
-},
-{
-"id": "t3_1yuicr3",
-"t": 1798357897,
-"topics": []
-},
 {
 "id": "t3_1yuhsgr",
 "t": 1798357897,
@@ -6171,9 +6130,122 @@
 "id": "t3_1yynzv2",
 "t": 1798821567,
 "topics": []
+},
+{
+"id": "t3_1yywogs",
+"t": 1798824108,
+"topics": [
+"family"
+]
+},
+{
+"id": "t3_1yyxetm",
+"t": 1798824108,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yyx8m3",
+"t": 1798824108,
+"topics": []
+},
+{
+"id": "t3_1yyva2o",
+"t": 1798824114,
+"topics": []
+},
+{
+"id": "t3_1yyyiq4",
+"t": 1798824119,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yyyiq4",
+"title": "How did you manage to rent your own apartment while between jobs?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yyyiq4/how_did_you_manage_to_rent_your_own_apartment/",
+"t": 1798824119,
+"author": "",
+"lists": [],
+"snippet": "For those of you who've managed to rent an apartment in NYC while between jobs and living off savings, how did you go about it? Did you have any ...",
+"why": ""
+},
+{
+"id": "t3_1yypj4i",
+"title": "We did it! Tbilisi. 134K$. 6.5%.",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yypj4i/we_did_it_tbilisi_134k_65/",
+"t": 1798824116,
+"author": "",
+"lists": [],
+"snippet": "175 votes, 15 comments. New Building in Isani District, 74m\u00b2, 2BR, incl new furniture.",
+"why": ""
+},
+{
+"id": "t3_1yyw0f0",
+"title": "Retaining wall issues reason to walk?",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yyw0f0/retaining_wall_issues_reason_to_walk/",
+"t": 1798824116,
+"author": "",
+"lists": [],
+"snippet": "I learned that their recently newly acquired insurance carrier requested an engineering assessment on retaining walls last year. The building sits on ...",
+"why": ""
+},
+{
+"id": "t3_1yyva2o",
+"title": "Moving to NYC with practically no money left. Anyone else been in this position?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yyva2o/moving_to_nyc_with_practically_no_money_left/",
+"t": 1798824114,
+"author": "",
+"lists": [],
+"snippet": "Hey y'all, just looking for some inspiration and advice. I'm an Army veteran, and I recently graduated from Berklee College of Music with my ...",
+"why": ""
+},
+{
+"id": "t3_1yywogs",
+"title": "Wayne Public Library card number, please please",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yywogs/wayne_public_library_card_number_please_please/",
+"t": 1798824108,
+"author": "",
+"lists": [],
+"snippet": "Might be a long shot and please don't get angry at me... I have been wanting to take my kids to library events in Wayne so bad, but we don't live\u2026",
+"why": ""
+},
+{
+"id": "t3_1yyxetm",
+"title": "NY, NJ tolls, EZ pass, and PATH fares to increase in 2027",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyxetm/ny_nj_tolls_ez_pass_and_path_fares_to_increase_in/",
+"t": 1798824108,
+"author": "",
+"lists": [],
+"snippet": "17 votes, 19 comments. Happy new year from the great affordable state of New Jersey. January 1, 2027, marks the sixth consecutive year of toll\u2026",
+"why": ""
+},
+{
+"id": "t3_1yyx8m3",
+"title": "Thinking of moving to South River",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyx8m3/thinking_of_moving_to_south_river/",
+"t": 1798824108,
+"author": "",
+"lists": [],
+"snippet": "So I'm a grad student trying to move out on my own, and I found a lovely little place in the walkable portion of South River.",
+"why": ""
+},
 {
 "id": "t3_1yywz1g",
 "title": "Agent recommended lender tried to screw us",
@@ -6355,6 +6427,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/tx/soccer/girls/match/eastern-hills-fort-worth-vs-mansfield-summit-arlington/1-7-2027/?c=82b22f78-a630-4913-9dad-937b08508ed8",
+"title": "Mansfield Summit vs Eastern Hills | Soccer | 01/07/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/tx/soccer/girls/match/eastern-hills-fort-worth-vs-mansfield-summit-arlington/1-7-2027/?c=82b22f78-a630-4913-9dad-937b08508ed8",
+"t": 1798809524,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Mansfield Summit (Arlington, TX) vs Eastern Hills (Fort Worth, TX) Non-Conference Soccer ...",
+"why": ""
+},
+{
 "id": "t3_1yyqnz5",
 "title": "Breaking lease w two other co-tenants",
 "sub": "NYCapartments",
@@ -6475,6 +6559,18 @@
 "why": ""
 },
 {
+"id": "https://www.si.com/high-school/stats/indiana/basketball/games/7365683-westfield-vs-columbus-north/preview",
+"title": "Preview - Westfield vs Columbus North Boys Basketball - Jan 1, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/indiana/basketball/games/7365683-westfield-vs-columbus-north/preview",
+"t": 1798799774,
+"author": "",
+"lists": [],
+"snippet": "View the preview from the Westfield vs Columbus North Indiana game on Jan 1, 2027.",
+"why": ""
+},
+{
 "id": "https://www.flohockey.tv/video/16733579-replay-away-2026-madison-vs-green-bay-dec-31-6-pm",
 "title": "Replay: Away - 2026 Madison vs Green Bay | Dec 31 @ 6 PM - FloHockey",
 "sub": "",
@@ -6487,6 +6583,18 @@
 "why": ""
 },
 {
+"id": "https://www.nfhsnetwork.com/events/mhsaa-mi/gamfef2448dee",
+"title": "Adrian Madison vs Onsted - Boys Varsity Basketball 01/22/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/mhsaa-mi/gamfef2448dee",
+"t": 1798799104,
+"author": "",
+"lists": [],
+"snippet": "Watch the Adrian Madison vs Onsted - Boys Varsity Basketball 01/22/2027 live and on demand online on the NFHS Network.",
+"why": ""
+},
+{
 "id": "https://www.maxpreps.com/nj/basketball/game/johnson-clark-vs-summit/1-7-2027/?c=74046903-bcf0-4edf-a4b1-95cecdbfaaeb",
 "title": "Summit vs Johnson | Basketball | 01/07/2027 - MaxPreps",
 "sub": "",
@@ -6496,6 +6604,30 @@
 "author": "",
 "lists": [],
 "snippet": "The Summit varsity basketball team has an away non-conference game @ Johnson (Clark, NJ) on Thursday, January 7 @ 7p.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/in/basketball/girls/game/charlestown-vs-madison/1-7-2027/?c=29ad5317-fde9-48f8-b97c-d8f1e9a51a40",
+"title": "Madison vs Charlestown | Basketball | 01/07/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/in/basketball/girls/game/charlestown-vs-madison/1-7-2027/?c=29ad5317-fde9-48f8-b97c-d8f1e9a51a40",
+"t": 1798798863,
+"author": "",
+"lists": [],
+"snippet": "The Madison varsity basketball team has an away conference game @ Charlestown (IN) on Thursday, January 7 @ 7:30p.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/in/basketball/girls/game/charlestown-vs-madison/jv/1-7-2027/?c=2ed70bd5-e219-4d40-b49f-8a607b138f9b",
+"title": "Madison vs Charlestown | Basketball | 01/07/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/in/basketball/girls/game/charlestown-vs-madison/jv/1-7-2027/?c=2ed70bd5-e219-4d40-b49f-8a607b138f9b",
+"t": 1798798862,
+"author": "",
+"lists": [],
+"snippet": "The Madison JV basketball team has an away non-conference game @ Charlestown (IN) on Thursday, January 7 @ 6p.",
 "why": ""
 },
 {
@@ -6520,6 +6652,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Westfield varsity ice hockey team has an away non-conference game @ Summit (NJ) on Thursday, January 7 @ 5:25p.",
+"why": ""
+},
+{
+"id": "https://www.fubo.tv/welcome/matches/40230787-8344-4759-a2b8-17325ab9db1a",
+"title": "Watch James Madison vs Troy - Fubo",
+"sub": "",
+"where": "fubo.tv",
+"url": "https://www.fubo.tv/welcome/matches/40230787-8344-4759-a2b8-17325ab9db1a",
+"t": 1798798577,
+"author": "",
+"lists": [],
+"snippet": "Watch the James Madison vs Troy game on Fubo live. Start your free trial today! Watch your local teams with Regional Sports Networks.",
 "why": ""
 },
 {
@@ -6760,6 +6904,30 @@
 "author": "",
 "lists": [],
 "snippet": "Westfield vs Longmeadow. Longmeadow leads 34-28-5 in 67 games since 1997-98. boysgirls. Westfield record. 28-34-5. Goals. 177-194. Current streak.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/tx/soccer/match/mansfield-summit-arlington-vs-vr-eaton-fort-worth/jv/1-7-2027/?c=fe76e357-b83b-41dc-b85b-e879709961cc",
+"title": "Mansfield Summit vs V.R. Eaton | Soccer | 01/07/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/tx/soccer/match/mansfield-summit-arlington-vs-vr-eaton-fort-worth/jv/1-7-2027/?c=fe76e357-b83b-41dc-b85b-e879709961cc",
+"t": 1798791455,
+"author": "",
+"lists": [],
+"snippet": "View pregame, in-game and post-game details from the Mansfield Summit (Arlington, TX) vs V.R. Eaton (Fort Worth, TX) Tournament Soccer Match on ...",
+"why": ""
+},
+{
+"id": "https://masshshockey.com/games/68140",
+"title": "Westfield vs King Philip 6-2, Jan 21, 2006 - Mass High School Hockey",
+"sub": "",
+"where": "masshshockey.com",
+"url": "https://masshshockey.com/games/68140",
+"t": 1798786845,
+"author": "",
+"lists": [],
+"snippet": "All-time series ... Westfield leads 2-1-1 in 4 meetings since 2005-06. ... Something wrong? A wrong score, date, time or rink: tell us and we will check ...",
 "why": ""
 },
 {
@@ -13193,188 +13361,8 @@
 "lists": [],
 "snippet": "Dirk Nowitzki Reflects on 1998 Hoop Summit vs USA Prospects. Summarized by AI from the post below. Stephen Jackson Stak5. 57m \u00b7 Public. Dirk Nowitzki ...",
 "why": ""
-},
-{
-"id": "t3_1ywoezo",
-"title": "Sublet apartment now to get a better deal, or wait until April?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ywoezo/sublet_apartment_now_to_get_a_better_deal_or_wait/",
-"t": 1798574620,
-"author": "",
-"lists": [],
-"snippet": "Hi all, Question is in title. My lease is up at the end of April and I'm debating whether to find a sublet (costs $300) for the remainder of the\u2026",
-"why": ""
-},
-{
-"id": "t3_1ywlfvq",
-"title": "[Looking] Furnished room or apartment in NYC | From early to mid Jan",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ywlfvq/looking_furnished_room_or_apartment_in_nyc_from/",
-"t": 1798574620,
-"author": "",
-"lists": [],
-"snippet": "I'm looking for a furnished room or a small apartment. Move-in: Second week of January 2027. Budget: Up to $2,000/month. Location: ...",
-"why": ""
-},
-{
-"id": "t3_1ywmbbw",
-"title": "Entire Bushwick 1-bed apt for $3,050 only 1 block from L train",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ywmbbw/entire_bushwick_1bed_apt_for_3050_only_1_block/",
-"t": 1798574620,
-"author": "",
-"lists": [],
-"snippet": "Available 1/1, end date is flexible** Entire furnished 1-bedroom apartment in Bushwick/Ridgewood border for $3050 Located directly on the L train\u2026",
-"why": ""
-},
-{
-"id": "t3_1ywmxh1",
-"title": "Help with lender and their fees.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywmxh1/help_with_lender_and_their_fees/",
-"t": 1798574617,
-"author": "",
-"lists": [],
-"snippet": "Hello everyone, I hope that I removed sensitive information and I am a first time home buyer and first generation home buyer and also new to this.",
-"why": ""
-},
-{
-"id": "t3_1ywjiin",
-"title": "Classic post of can i afford this house? Lol",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywjiin/classic_post_of_can_i_afford_this_house_lol/video/",
-"t": 1798574617,
-"author": "",
-"lists": [],
-"snippet": "10 votes, 35 comments. i live in a high cost of living area and was presented with an off market house from my realtor. here are the stats: 600k\u2026",
-"why": ""
-},
-{
-"id": "t3_1ywltp7",
-"title": "Got the keys! Dominican Republic - $255k - 11.9%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywltp7/got_the_keys_dominican_republic_255k_119/",
-"t": 1798574617,
-"author": "",
-"lists": [],
-"snippet": "115 votes, 21 comments. Happy to accomplish this big goal at 31yo - 70% downpayment, Brand new house 5 years full warranty 3 minutes away from ...",
-"why": ""
-},
-{
-"id": "t3_1ywlc3n",
-"title": "Got the keys! Dominican Republic, $255K - 11.9% 70%DP.",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywlc3n/got_the_keys_dominican_republic_255k_119_70dp/",
-"t": 1798574617,
-"author": "",
-"lists": [],
-"snippet": "Brand new house, 5 years full warranty, 3 minutes from the beach.",
-"why": ""
-},
-{
-"id": "t3_1ywoy9x",
-"title": "Seeking a staffing lead or recruiter in NYC (Agentic AI / AI Automation)",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ywoy9x/seeking_a_staffing_lead_or_recruiter_in_nyc/",
-"t": 1798574615,
-"author": "",
-"lists": [],
-"snippet": "Hello everyone, I hope you're doing well. I recently moved to New York and I'm looking for a job opportunity in NYC. I have IT experience and\u2026",
-"why": ""
-},
-{
-"id": "t3_1ywlkhm",
-"title": "How universal is 40x income requirement? Neighborhood suggestions for 1 bd under $2.5k?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ywlkhm/how_universal_is_40x_income_requirement/",
-"t": 1798574615,
-"author": "",
-"lists": [],
-"snippet": "Where I am currently located, the common rental income requirement is 3x monthly gross income, but I am seeing 40x for annual income come up a ...",
-"why": ""
-},
-{
-"id": "t3_1ywjstk",
-"title": "Solo holiday trip for a week",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1ywjstk/solo_holiday_trip_for_a_week/",
-"t": 1798574615,
-"author": "",
-"lists": [],
-"snippet": "Heading to New York for a week in Feb, need some recommendations/advice/things to do!",
-"why": ""
-},
-{
-"id": "t3_1ywkacz",
-"title": "Paris Baguette Opening December 31st",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywkacz/paris_baguette_opening_december_31st/",
-"t": 1798574613,
-"author": "",
-"lists": [],
-"snippet": "Reminder that locally owned & operated bakeries exist & are better (and cheaper) than this corporate (not even Parisian) slop.",
-"why": ""
-},
-{
-"id": "t3_1ywmkun",
-"title": "Request",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywmkun/request/",
-"t": 1798574613,
-"author": "",
-"lists": [],
-"snippet": "Hello. I'm homeless and the public libraries where I usually hang out are going to be closed both the 31st and 1st. Can anyone donate some cash so ...",
-"why": ""
-},
-{
-"id": "t3_1ywlopx",
-"title": "Meanwhile at SuperFresh and Hashi",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywlopx/meanwhile_at_superfresh_and_hashi/",
-"t": 1798574613,
-"author": "",
-"lists": [],
-"snippet": "Is it fraud if a tenant is able to show no movement on this project? Like if they could show they moved to one of these buildings partially for the ...",
-"why": ""
-},
-{
-"id": "t3_1ywi9y2",
-"title": "$2 Tenders, $8 Margs, and Trivia! - Hoboken",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ywi9y2/2_tenders_8_margs_and_trivia/",
-"t": 1798574611,
-"author": "",
-"lists": [],
-"snippet": "New here but wanted to promo my new trivia night at Wingbar on Bergen Ave in JC if anyone's free tonight! We've got $2 tenders and $8 margs all ...",
-"why": ""
-},
-{
-"id": "t3_1ywpby5",
-"title": "Does anybody know if the state of emergency is still in effect?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywpby5/does_anybody_know_if_the_state_of_emergency_is/",
-"t": 1798574608,
-"author": "",
-"lists": [],
-"snippet": "I need to get my car inspected and I know yesterday it was closed due to the state of emergency. Is the dmv still closed today?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 144
+"checked_today": 113
 }
