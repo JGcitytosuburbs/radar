@@ -1,5 +1,5 @@
 {
-"checked": 1798820311,
+"checked": 1798821616,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1954,21 +1954,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yujpvk",
-"t": 1798357897,
-"topics": []
-},
-{
-"id": "t3_1yujow4",
-"t": 1798357897,
-"topics": []
-},
-{
-"id": "t3_1yullxt",
-"t": 1798357897,
-"topics": []
-},
 {
 "id": "t3_1yulnq2",
 "t": 1798357897,
@@ -6171,9 +6156,72 @@
 "id": "t3_1yyvyfa",
 "t": 1798819257,
 "topics": []
+},
+{
+"id": "t3_1yynix4",
+"t": 1798821567,
+"topics": []
+},
+{
+"id": "t3_1yykd6e",
+"t": 1798821567,
+"topics": []
+},
+{
+"id": "t3_1yynzv2",
+"t": 1798821567,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yywz1g",
+"title": "Agent recommended lender tried to screw us",
+"sub": "RealEstate",
+"where": "r/RealEstate",
+"url": "https://www.reddit.com/r/RealEstate/comments/1yywz1g/agent_recommended_lender_tried_to_screw_us/",
+"t": 1798821578,
+"author": "",
+"lists": [],
+"snippet": "A lender that our agent recommended because they are \u201c so great\u201d. Really ticked me off the other day. Had a disclosure meeting. Wife and I have\u2026",
+"why": ""
+},
+{
+"id": "t3_1yynix4",
+"title": "Happy New Year All",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yynix4/happy_new_year_all/",
+"t": 1798821567,
+"author": "",
+"lists": [],
+"snippet": "Thanks all for the Hoboken community and let's have a great 2027. Upvote 47. Downvote 1 Go to comments. Share. Comments Section.",
+"why": ""
+},
+{
+"id": "t3_1yykd6e",
+"title": "Balcony repair recommendation",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yykd6e/balcony_repair_recommendation/",
+"t": 1798821567,
+"author": "",
+"lists": [],
+"snippet": "What material is the gate made of? Is it just the gate that needs replacing, or are the surrounding railings deteriorating as well?",
+"why": ""
+},
+{
+"id": "t3_1yynzv2",
+"title": "Missed Connection at O'Bagel!",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yynzv2/missed_connection_at_obagel/",
+"t": 1798821567,
+"author": "",
+"lists": [],
+"snippet": "If your name is Julie and you ordered an egg and cheese online at O'Bagel around 10:30am today then really regretted it when you got there and ...",
+"why": ""
+},
 {
 "id": "t3_1yyv2tf",
 "title": "Allentown",
@@ -13325,56 +13373,8 @@
 "lists": [],
 "snippet": "I need to get my car inspected and I know yesterday it was closed due to the state of emergency. Is the dmv still closed today?",
 "why": ""
-},
-{
-"id": "t3_1ywn8i3",
-"title": "Howard Johnson's in Ramsey, off rt. 17",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywn8i3/howard_johnsons_in_ramsey_off_rt_17/",
-"t": 1798574608,
-"author": "",
-"lists": [],
-"snippet": "Does anyone remember anything about the former Howard Johnson's in Ramsey, off rt. 17? I'm doing some research and looking for any info on this\u2026",
-"why": ""
-},
-{
-"id": "t3_1ywlb26",
-"title": "Another January is coming. The last one cost the average New Jersey home $436 in energy ...",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywlb26/another_january_is_coming_the_last_one_cost_the/",
-"t": 1798574608,
-"author": "",
-"lists": [],
-"snippet": "The orange part is gas. It goes from $30 in July to $210 in January, so January ends up costing more even though July has the bigger electric ...",
-"why": ""
-},
-{
-"id": "t3_1ywnju5",
-"title": "lost pacsun shopping bag during american dream incident 12/26",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywnju5/lost_pacsun_shopping_bag_during_american_dream/",
-"t": 1798574608,
-"author": "",
-"lists": [],
-"snippet": "hi, i lost a pacsun shopping bag during the incident and i remember somebody trying to hand it to me but got lost in the crowd. we were in an\u2026",
-"why": ""
-},
-{
-"id": "t3_1ywnrzb",
-"title": "A mystery production is coming to Red Bank, and we may know what it is",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywnrzb/a_mystery_production_is_coming_to_red_bank_and_we/",
-"t": 1798574608,
-"author": "",
-"lists": [],
-"snippet": "Considering all the stuff filming here lately, we may need a new flair for filming locations.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 141
+"checked_today": 144
 }
