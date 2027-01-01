@@ -1,5 +1,5 @@
 {
-"checked": 1798807521,
+"checked": 1798811649,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1969,21 +1969,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yue2r6",
-"t": 1798357888,
-"topics": []
-},
-{
-"id": "t3_1yuk6a9",
-"t": 1798357890,
-"topics": []
-},
-{
-"id": "t3_1yukah7",
-"t": 1798357890,
-"topics": []
-},
 {
 "id": "t3_1yujwxm",
 "t": 1798357890,
@@ -6184,9 +6169,60 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yyqtrt",
+"t": 1798811604,
+"topics": []
+},
+{
+"id": "t3_1yyoiec",
+"t": 1798811604,
+"topics": []
+},
+{
+"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam0d00463e53",
+"t": 1798771727,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1ywgp2l",
+"title": "Is 83k enough to move to NYC?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1ywgp2l/is_83k_enough_to_move_to_nyc/video/",
+"t": 1798811606,
+"author": "",
+"lists": [],
+"snippet": "99 votes, 345 comments. I'm 22 and graduating this June with a job offer in Manhattan for $83k base + a $3k relocation bonus. I'm completely fine\u2026",
+"why": ""
+},
+{
+"id": "t3_1yyqtrt",
+"title": "New parking system in light rail liberty state park in front of communipawn / Johnston Ave",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yyqtrt/new_parking_system_in_light_rail_liberty_state/",
+"t": 1798811604,
+"author": "",
+"lists": [],
+"snippet": "Does anyone know how it will work? I've tried to buy the monthly overnight parking and it is no longer possible\u2026 Seems it will be replaced by an ...",
+"why": ""
+},
+{
+"id": "t3_1yyoiec",
+"title": "Suggestions in JC",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yyoiec/suggestions_in_jc/",
+"t": 1798811604,
+"author": "",
+"lists": [],
+"snippet": "Central Ave is genuinely walkable for groceries, bakeries and coffee, Pershing Field and Riverview-Fisk give you park space, and it still feels like a ...",
+"why": ""
+},
 {
 "id": "t3_1yyqnz5",
 "title": "Breaking lease w two other co-tenants",
@@ -6572,6 +6608,18 @@
 "why": ""
 },
 {
+"id": "https://masshshockey.com/games/62274",
+"title": "Westfield vs Martha's Vineyard 5-6, Feb 18, 2001 - Mass High School Hockey",
+"sub": "",
+"where": "masshshockey.com",
+"url": "https://masshshockey.com/games/62274",
+"t": 1798786734,
+"author": "",
+"lists": [],
+"snippet": "All-time series ... Martha's Vineyard leads 2-0 in 2 meetings since 2000-01. ... Something wrong? A wrong score, date, time or rink: tell us and we will ...",
+"why": ""
+},
+{
 "id": "t3_1yymmpx",
 "title": "I am struggling to find a townhome I can afford in a somewhat decent area that doesn't end ...",
 "sub": "FirstTimeHomeBuyer",
@@ -6857,6 +6905,18 @@
 "author": "",
 "lists": [],
 "snippet": "Replay: Home - 2026 Madison vs Green Bay | Dec 31 @ 6 PM. 3:00:52. Replay: Home - 2026 Madison vs Green Bay | Dec 31 @ 6 PM \u00b7 Replay: Away - 2026 ...",
+"why": ""
+},
+{
+"id": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam0d00463e53",
+"title": "Montclair vs Morristown - Girls Junior Varsity Lacrosse 03/30/2027 | Live & On Demand",
+"sub": "",
+"where": "get.nfhsnetwork.com",
+"url": "https://get.nfhsnetwork.com/events/montclair-high-school-montclair-nj/gam0d00463e53",
+"t": 1798771727,
+"author": "",
+"lists": [],
+"snippet": "Montclair vs Morristown - Girls Junior Varsity Lacrosse 03/30/2027 ... Morristown vs. Montclair \u00b7 Mar 30, 2027 \u00b7 3:00 PM PDT. Google \u00b7 Outlook.",
 "why": ""
 },
 {
@@ -13326,68 +13386,8 @@
 "lists": [],
 "snippet": "I saw some reviews regarding elevator issues and water pipes bursting a few years back. Curious if there's any other issues I should be aware of.",
 "why": ""
-},
-{
-"id": "t3_1ywje96",
-"title": "[Room Available] Largest bedroom + private access to largest bathroom \u2013 Crown Heights",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ywje96/room_available_largest_bedroom_private_access_to/",
-"t": 1798563780,
-"author": "",
-"lists": [],
-"snippet": "Looking for someone to move in ASAP! We're offering the largest bedroom in our 3-bedroom Crown Heights apartment. It has private access to the\u2026",
-"why": ""
-},
-{
-"id": "t3_1ywjrjp",
-"title": "Simple question(United States)",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywjrjp/simple_questionunited_states/",
-"t": 1798563778,
-"author": "",
-"lists": [],
-"snippet": "I got pre approved for a loan that is over what I'm going to spend on a house. Do I need to look for other lenders to get pre approved, ...",
-"why": ""
-},
-{
-"id": "t3_1ywi0qx",
-"title": "What is your experience with TikTok Shop and Whatnot Auctions?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywi0qx/what_is_your_experience_with_tiktok_shop_and/",
-"t": 1798563769,
-"author": "",
-"lists": [],
-"snippet": "Hello, I'm Gavin Schweiger, a reporter with NJ.com and The Star-Ledger. I've recently become interested in the amount of TikTok Shop live ...",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/playlist?list=PLHXuVxH9ol_M",
-"title": "Trotwood-Madison vs Reynoldsburg | Basketball | 12/29/2026 - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/playlist?list=PLHXuVxH9ol_M",
-"t": 1798562221,
-"author": "",
-"lists": [],
-"snippet": "Trotwood-Madison vs Reynoldsburg | Basketball | 12/29/2026 \u00b7 (( LIVE STREAM )) HIGH SCHOOL BASKETBALL \u00b7 LaMelo Ball - \" ...",
-"why": ""
-},
-{
-"id": "t3_1ywhitu",
-"title": "I did it! Netherlands, 865k, 4.22% (circa 2.7% after-tax discount), 4-storey listed townhouse house",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywhitu/i_did_it_netherlands_865k_422_circa_27_aftertax/",
-"t": 1798561973,
-"author": "",
-"lists": [],
-"snippet": "698 votes, 110 comments. Beautiful looking house! And a very nice 2tone Datejust to go with it. Congrats on the big milestone.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 156
+"checked_today": 140
 }
