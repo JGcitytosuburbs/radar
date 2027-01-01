@@ -1,8 +1,36 @@
 {
-"checked": 1798838057,
+"checked": 1798838956,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yyl9m4",
+"title": "Suggestions for locations",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yyl9m4/suggestions_for_locations/",
+"t": 1798838946,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "We're a late thirties Asian American/Asian couple considering Jersey City, Hackensack or the Ft. Lee area, but would like some recommendations, ...",
+"why": ""
+},
+{
+"id": "t3_1yz0qwh",
+"title": "Indecisive",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yz0qwh/indecisive/",
+"t": 1798838946,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hello and Happy 2027 I live in WNY and my whole family has moved to NYC and overseas. Its a small family. I used to live in NYC so Im familiar but ...",
+"why": ""
+},
 {
 "id": "t3_1yz3v5a",
 "title": "Apartment hunting",
@@ -1828,35 +1856,6 @@
 ],
 "snippet": "Hi! My partner and I (early-mid 30s, both working professionals) are looking for our next place. We're in no rush and want the right fit, ...",
 "why": ""
-},
-{
-"id": "t3_1ynye25",
-"title": "Struggling to find a place in Montclair/Millburn with pets",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1ynye25/struggling_to_find_a_place_in_montclairmillburn/",
-"t": 1797629139,
-"author": "",
-"lists": [
-"best",
-"nj"
-],
-"snippet": "We are currently living in Brooklyn and trying to move to Montclair, Maplewood, Millburn, Summit. We have 3 pets- 2 cats and a medium dog.",
-"why": "Leaving the city"
-},
-{
-"id": "t3_1yo0u65",
-"title": "Help with Finding Carriage House or Cottage Rental near Somerset Hills",
-"sub": "MovingtoNewJersey",
-"where": "r/MovingtoNewJersey",
-"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yo0u65/help_with_finding_carriage_house_or_cottage/",
-"t": 1797629139,
-"author": "",
-"lists": [
-"nj"
-],
-"snippet": "Bit of a different post than what is usually posted here, but I've been smitten with the idea of living in a carriage house since I saw one listed ...",
-"why": ""
 }
 ],
 "moves": [
@@ -1967,26 +1966,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yuj852",
-"t": 1798390776,
-"topics": []
-},
-{
-"id": "t3_1yuud5x",
-"t": 1798390776,
-"topics": []
-},
-{
-"id": "t3_1yuvtgg",
-"t": 1798391752,
-"topics": []
-},
-{
-"id": "t3_1yuudcy",
-"t": 1798391754,
-"topics": []
-},
 {
 "id": "t3_1yulz28",
 "t": 1798391761,
@@ -6186,9 +6165,65 @@
 "id": "t3_1yyw3am",
 "t": 1798838011,
 "topics": []
+},
+{
+"id": "t3_1yz0akh",
+"t": 1798838908,
+"topics": []
+},
+{
+"id": "t3_1yz3wvf",
+"t": 1798838908,
+"topics": []
+},
+{
+"id": "t3_1yyl9m4",
+"t": 1798838946,
+"topics": []
+},
+{
+"id": "t3_1yz0qwh",
+"t": 1798838946,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yyvha3",
+"title": "Closed on our first home: $375K new build in DFW at 5.25%",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yyvha3/closed_on_our_first_home_375k_new_build_in_dfw_at/",
+"t": 1798838915,
+"author": "",
+"lists": [],
+"snippet": "15% down 30 yr fixed at 5.25%. Builder paid points to buy the rate down from ~6% Builder also covered a big chunk of closing costs.",
+"why": ""
+},
+{
+"id": "t3_1yz0akh",
+"title": "Cold season basketball",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yz0akh/cold_season_basketball/",
+"t": 1798838908,
+"author": "",
+"lists": [],
+"snippet": "The Multi-Service Center gym on Adams between 1st and 2nd is the main indoor court in town. ZogSports runs leagues out of there, ...",
+"why": ""
+},
+{
+"id": "t3_1yz3wvf",
+"title": "Cuba and 120th Congress Protests in Manhattan - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yz3wvf/cuba_and_120th_congress_protests_in_manhattan/",
+"t": 1798838908,
+"author": "",
+"lists": [],
+"snippet": "Just fyi, if you can attend. I am not able to attend, so I am printing these posters and mailing them to every new committee appointee for the ...",
+"why": ""
+},
 {
 "id": "t3_1yyybjy",
 "title": "Any cafes open today?",
@@ -12302,11 +12337,11 @@
 "title": "First right",
 "sub": "FirstTimeHomeBuyer",
 "where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yx4vx3/first_right/",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yx4vx3/first_right/video/",
 "t": 1798627777,
 "author": "",
 "lists": [],
-"snippet": "We saw a house on Zillow I liked but I let it go since it was pending, I randomly decided to send it to my realtor a couple weeks later asking if\u2026",
+"snippet": "11 votes, 23 comments. We saw a house on Zillow I liked but I let it go since it was pending, I randomly decided to send it to my realtor a ...",
 "why": ""
 },
 {
@@ -13352,44 +13387,8 @@
 "lists": [],
 "snippet": "Looking to rent a monthly parking spot near 1st & Bloomfield, ideally starting before Jan 7. SUV (Audi Q5), 24/7 access preferred. Garage, lot or\u2026",
 "why": ""
-},
-{
-"id": "https://www.maxpreps.com/il/basketball/game/ridgewood-norridge-vs-springfield-southeast/12-29-2026/?c=798be875-7711-4e3e-9cb0-09ff8f0f69fa",
-"title": "Ridgewood vs Springfield Southeast | Basketball | 12/29/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/il/basketball/game/ridgewood-norridge-vs-springfield-southeast/12-29-2026/?c=798be875-7711-4e3e-9cb0-09ff8f0f69fa",
-"t": 1798587085,
-"author": "",
-"lists": [],
-"snippet": "Ridgewood Boys Varsity Basketball vs. SSHS. Game Info. The Ridgewood varsity basketball team has a neutral tournament game vs. Springfield Southeast ( ...",
-"why": ""
-},
-{
-"id": "t3_1yuawgb",
-"title": "RIP Squirrels of Lincoln Park",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yuawgb/rip_squirrels_of_lincoln_park/video/",
-"t": 1798586514,
-"author": "",
-"lists": [],
-"snippet": "50 votes, 38 comments. Does anyone, who walks Lincoln Park with dogs or kids, notice a large amount of dead squirrels lying everywhere lately?",
-"why": ""
-},
-{
-"id": "t3_1yws5fb",
-"title": "Lease takeover: private room in renovated 2BR/1BA, Two Bridges/Chinatown, W/D in unit ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yws5fb/lease_takeover_private_room_in_renovated_2br1ba/",
-"t": 1798585605,
-"author": "",
-"lists": [],
-"snippet": "I'm moving out of my room in a 2 bed/1 bath on Catherine St near Henry St and looking for someone to take over my lease. I'm the current tenant, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 114
+"checked_today": 118
 }
