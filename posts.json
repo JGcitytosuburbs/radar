@@ -1,8 +1,22 @@
 {
-"checked": 1798835762,
+"checked": 1798836240,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yz3v5a",
+"title": "Apartment hunting",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yz3v5a/apartment_hunting/",
+"t": 1798836198,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi, I work as a nurse near Midtown Manhattan. I'm looking for a one bedroom apartment, I have a car and looking for laundry in unit or in ...",
+"why": ""
+},
 {
 "id": "t3_1yz2ijb",
 "title": "Rent Stabilized 1 Bedroom Long Island City (Queens Plaza)",
@@ -1924,12 +1938,12 @@
 "count": 35
 },
 {
-"key": "afford",
-"count": 29
+"key": "commute",
+"count": 28
 },
 {
-"key": "commute",
-"count": 27
+"key": "afford",
+"count": 28
 },
 {
 "key": "family",
@@ -1953,23 +1967,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yuoww4",
-"t": 1798387114,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yuv4xp",
-"t": 1798388945,
-"topics": []
-},
-{
-"id": "t3_1yut84n",
-"t": 1798388945,
-"topics": []
-},
 {
 "id": "t3_1yuuwxj",
 "t": 1798388947,
@@ -6172,9 +6169,50 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yz2ay5",
+"t": 1798836198,
+"topics": []
+},
+{
+"id": "t3_1yz390e",
+"t": 1798836198,
+"topics": []
+},
+{
+"id": "t3_1yz3v5a",
+"t": 1798836198,
+"topics": [
+"commute"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yz2ay5",
+"title": "Furnished room in Williamsburg, $2000/month, available January 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yz2ay5/furnished_room_in_williamsburg_2000month/",
+"t": 1798836198,
+"author": "",
+"lists": [],
+"snippet": "Rent: $2000/month \u2022 Utilities: electricity and WiFi, about $50\u2013100/month \u2022 Security deposit: one month's rent \u2022 Move-in: January 2027 (flexible) ...",
+"why": ""
+},
+{
+"id": "t3_1yz390e",
+"title": "1bd in Downtown Brooklyn, $3900, furnished or not",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yz390e/1bd_in_downtown_brooklyn_3900_furnished_or_not/",
+"t": 1798836198,
+"author": "",
+"lists": [],
+"snippet": "Hi all. I'm looking to break my lease. It expires August 31st 2027. Rent is $5100 with a concession making it $3900 until the end of the lease\u2026",
+"why": ""
+},
 {
 "id": "t3_1yz0vs0",
 "title": "We did it! Southeast PA, 685k, 6.8%",
@@ -6329,6 +6367,30 @@
 "author": "",
 "lists": [],
 "snippet": "Trying to make a huge county like Burlington walkable would be quite something haha.",
+"why": ""
+},
+{
+"id": "https://x.com/FranktonAthleti/status/2138984544376115393",
+"title": "Frankton Athletics on X: \"Event Reminder: (H) Basketball (Boys Varsity) vs Holiday Classic",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/FranktonAthleti/status/2138984544376115393",
+"t": 1798830344,
+"author": "",
+"lists": [],
+"snippet": "Event Reminder: (H) Basketball (Boys Varsity) vs Holiday Classic- Westfield vs Ft Wayne South - Frankton Jr-Sr High School 1/1/27 7:45 PM.",
+"why": ""
+},
+{
+"id": "https://betherosports.com/odds/basketball/james-madison-dukes-vs-troy-trojans/8qzYlx",
+"title": "James Madison vs Troy Odds, 2 Jan 2027 | NCAA - Bet Hero",
+"sub": "",
+"where": "betherosports.com",
+"url": "https://betherosports.com/odds/basketball/james-madison-dukes-vs-troy-trojans/8qzYlx",
+"t": 1798829331,
+"author": "",
+"lists": [],
+"snippet": "Compare James Madison vs Troy odds from 10 bookmakers and find the best price. Win chances: James Madison 80%, Troy 20%. NCAA, Saturday, January 2 ...",
 "why": ""
 },
 {
@@ -6773,6 +6835,18 @@
 "author": "",
 "lists": [],
 "snippet": "[Clinton Hill, Brooklyn] Looking for someone to take over my lease $1525/mo + utilities | Lease starts ASAP We just re-signed our lease in July\u2026",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/people/0DA9sNMAfiCGHaM5K-briena-fenton/videos",
+"title": "Briena Fenton - FloWrestling",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/people/0DA9sNMAfiCGHaM5K-briena-fenton/videos",
+"t": 1798816687,
+"author": "",
+"lists": [],
+"snippet": "120 lbs Semifinal - Briena Fenton, Fort Madison vs Martha Willard, Iowa City High \u00b7 120 lbs Quarterfinal - Briena Fenton, Fort Madison vs Macey ...",
 "why": ""
 },
 {
@@ -13314,68 +13388,8 @@
 "lists": [],
 "snippet": "Hi! Does anyone have a home inspector they would highly recommend in So Cal/Santa Clarita area? Similarly, any you would say to stay away from?",
 "why": ""
-},
-{
-"id": "t3_1ywt8j6",
-"title": "Recommendations for tennis coach",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywt8j6/recommendations_for_tennis_coach/",
-"t": 1798585598,
-"author": "",
-"lists": [],
-"snippet": "I recently moved to Jersey City and I am thinking about picking up tennis as an active hobby. Does anyone have recommendations for a tennis coach?",
-"why": ""
-},
-{
-"id": "t3_1ywt13v",
-"title": "When you get these awesome bike lanes on Gifford Avenue by \u201cAccident\u201d",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywt13v/when_you_get_these_awesome_bike_lanes_on_gifford/",
-"t": 1798585598,
-"author": "",
-"lists": [],
-"snippet": "They might not be perfect , but they are much better than having it on the same side as moving traffic. And it gives enough space . No need to\u2026",
-"why": ""
-},
-{
-"id": "t3_1ywtb3w",
-"title": "IT Roofing Inc.",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywtb3w/it_roofing_inc/",
-"t": 1798585598,
-"author": "",
-"lists": [],
-"snippet": "Did anyone of you homeowners used or received a quote from IT Roofing Inc? They said they are based in Hammonton, NJ. I couldn't find anything ...",
-"why": ""
-},
-{
-"id": "t3_1ywsz2q",
-"title": "The Well-Stocked Icebox \u2014 Jersey City Grocery Bargains -- Tuesday, December 29, 2026 ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywsz2q/the_wellstocked_icebox_jersey_city_grocery/",
-"t": 1798585598,
-"author": "",
-"lists": [],
-"snippet": "WHO THE HELL is reporting the icebox? Grow up. **Twice now, certain people have reported the icebox til it was hidden!! Can you believe it, folks?",
-"why": ""
-},
-{
-"id": "t3_1ywsw6g",
-"title": "IT Roofing Inc.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywsw6g/it_roofing_inc/",
-"t": 1798585594,
-"author": "",
-"lists": [],
-"snippet": "Did anyone of you homeowners used or received a quote from IT Roofing Inc? They said they are based in Hammonton, NJ. I couldn't find anything ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 108
+"checked_today": 111
 }
