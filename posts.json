@@ -1,5 +1,5 @@
 {
-"checked": 1798763330,
+"checked": 1798766751,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -228,7 +228,7 @@
 "best",
 "nj"
 ],
-"snippet": "Montclair is nicer i think, feels like a small town, & has a nice art scene. Bloomfield has a nice queer lgbt scene & is closer to the city, but feels ...",
+"snippet": "Comments Section ; Thoughts on South Orange? 6. 68 ; Black or mixed families who have recently moved to Montclair: What's your experience been? 8. 34 ...",
 "why": "Asking about South Orange"
 },
 {
@@ -1963,7 +1963,7 @@
 },
 {
 "key": "family",
-"count": 8
+"count": 7
 },
 {
 "key": "taxes",
@@ -1983,13 +1983,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yub4ua",
-"t": 1798326645,
-"topics": [
-"family"
-]
-},
 {
 "id": "t3_1yubpfu",
 "t": 1798327524,
@@ -6196,9 +6189,26 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yyfjac",
+"t": 1798766698,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yyfjac",
+"title": "Does my scar look like part of NJ",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyfjac/does_my_scar_look_like_part_of_nj/",
+"t": 1798766698,
+"author": "",
+"lists": [],
+"snippet": "I had a stent put in Tuesday via my wrist. My scar is changing daily. Today I think it has a NJ look!",
+"why": ""
+},
 {
 "id": "t3_1yygaec",
 "title": "West New York, NJ | Port Imperial 1BR lease takeover | Jan 15\u2013Jun 26, 2027",
@@ -13386,20 +13396,8 @@
 "lists": [],
 "snippet": "I'm a US citizen living overseas. I own a third of one house and half of another in Washington state. Both are mortgage-free. My brother lives in ...",
 "why": ""
-},
-{
-"id": "t3_1yw10xu",
-"title": "Closing date pushed back because estate heir is in prison",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1yw10xu/closing_date_pushed_back_because_estate_heir_is/",
-"t": 1798522217,
-"author": "",
-"lists": [],
-"snippet": "30 votes, 39 comments. Up until today, the process was going smoothly. We did our part and sent all paperwork and money as quickly as possible.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 185
+"checked_today": 186
 }
