@@ -1,8 +1,22 @@
 {
-"checked": 1798816322,
+"checked": 1798817226,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yyuhbg",
+"title": "Looking for 1bd or spacious studio",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yyuhbg/looking_for_1bd_or_spacious_studio/",
+"t": 1798817186,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hi everyone! I'm looking for a 1-bedroom apartment or spacious studio in Astoria, Sunnyside, Maspeth, Rego Park, or Richmond Hill.",
+"why": ""
+},
 {
 "id": "t3_1yybu22",
 "title": "Apartment Buildings near Path train stations",
@@ -1983,26 +1997,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yuhldy",
-"t": 1798357890,
-"topics": []
-},
-{
-"id": "t3_1yuhnt7",
-"t": 1798357890,
-"topics": []
-},
-{
-"id": "t3_1yuigmf",
-"t": 1798357890,
-"topics": []
-},
-{
-"id": "t3_1yuk7e6",
-"t": 1798357892,
-"topics": []
-},
 {
 "id": "t3_1yul67v",
 "t": 1798357892,
@@ -6200,9 +6194,65 @@
 "id": "t3_1yyutb4",
 "t": 1798816277,
 "topics": []
+},
+{
+"id": "t3_1yyv5i9",
+"t": 1798817186,
+"topics": []
+},
+{
+"id": "t3_1yyuj5n",
+"t": 1798817186,
+"topics": []
+},
+{
+"id": "t3_1yyuhbg",
+"t": 1798817186,
+"topics": []
+},
+{
+"id": "t3_1yyue4f",
+"t": 1798817186,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yyv5i9",
+"title": "How do I prevent pests?",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yyv5i9/how_do_i_prevent_pests/",
+"t": 1798817186,
+"author": "",
+"lists": [],
+"snippet": "I am relocating from MA and moving into an apartment today and I want to start on the right foot when it comes to pest prevention. What can I do to ...",
+"why": ""
+},
+{
+"id": "t3_1yyuj5n",
+"title": "Subleasing vs leasing",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yyuj5n/subleasing_vs_leasing/",
+"t": 1798817186,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I got an offer for an apartment from a broker that is helping current tenant find someone to sublease her apartment as she relocated ...",
+"why": ""
+},
+{
+"id": "t3_1yyue4f",
+"title": "Clinton Hill Lease Takeover",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yyue4f/clinton_hill_lease_takeover/",
+"t": 1798817186,
+"author": "",
+"lists": [],
+"snippet": "[Clinton Hill, Brooklyn] Looking for someone to take over my lease $1525/mo + utilities | Lease starts ASAP We just re-signed our lease in July\u2026",
+"why": ""
+},
 {
 "id": "t3_1yyutb4",
 "title": "Two (2nd Alarm) Fires to start of the new year for FDJC",
@@ -13366,44 +13416,8 @@
 "lists": [],
 "snippet": "Westfield vs. Northampton. Dec 30, 2026 | 2:30 PM PST. Northampton, MA \u00b7 Varsity Boys Basketball. Westfield High School logo Northampton High School ...",
 "why": ""
-},
-{
-"id": "https://www.youtube.com/watch?v=DuLETd2GrGA",
-"title": "LIVE Madison vs Yates | High School Girls Basketball - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/watch?v=DuLETd2GrGA",
-"t": 1798565963,
-"author": "",
-"lists": [],
-"snippet": "Madison Girls Varsity Basketball vs. Yates Madison vs Yates - 2026 Texas High School Girls Basketball LOCATION: Texas START: 1:30 PM HOME TEAM: ...",
-"why": ""
-},
-{
-"id": "t3_1ywg7uu",
-"title": "Best way to find a strong buyer's advocate/agent?",
-"sub": "RealEstate",
-"where": "r/RealEstate",
-"url": "https://www.reddit.com/r/RealEstate/comments/1ywg7uu/best_way_to_find_a_strong_buyers_advocateagent/",
-"t": 1798565586,
-"author": "",
-"lists": [],
-"snippet": "We recently had a deal that fell apart because our agent didn't get all of the disclosures from the seller in a timely manner.",
-"why": ""
-},
-{
-"id": "t3_1ywj44g",
-"title": "Signs Up",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywj44g/signs_up/",
-"t": 1798564674,
-"author": "",
-"lists": [],
-"snippet": "70 votes, 32 comments. Can't wait for the tote bag scalpers.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 136
+"checked_today": 138
 }
