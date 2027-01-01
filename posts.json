@@ -1,8 +1,50 @@
 {
-"checked": 1798831857,
+"checked": 1798833496,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yz2ijb",
+"title": "Rent Stabilized 1 Bedroom Long Island City (Queens Plaza)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yz2ijb/rent_stabilized_1_bedroom_long_island_city_queens/",
+"t": 1798833456,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "My girlfriend and I are moving to California and are looking for someone to take over our 1 bedroom apartment at Aurora LIC starting February 1\u2026",
+"why": ""
+},
+{
+"id": "t3_1yz0u79",
+"title": "Looking at options",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yz0u79/looking_at_options/",
+"t": 1798833452,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "I'm looking to move closer to family. They are in UWS but rents are too high. With my pension I can probably do $2500 a month. I own a small apt in ...",
+"why": ""
+},
+{
+"id": "t3_1yyr976",
+"title": "Moving without proof income?",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yyr976/moving_without_proof_income/",
+"t": 1798833452,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "Hello and happy new year! I am hoping to start 2027 off in a new apartment. I have been looking for sublets but no luck yet. I would love to just\u2026",
+"why": ""
+},
 {
 "id": "t3_1yyuhbg",
 "title": "Looking for 1bd or spacious studio",
@@ -1883,7 +1925,7 @@
 },
 {
 "key": "afford",
-"count": 30
+"count": 29
 },
 {
 "key": "commute",
@@ -1911,38 +1953,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yuu3io",
-"t": 1798385242,
-"topics": []
-},
-{
-"id": "t3_1yunl1u",
-"t": 1798387108,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yumg6h",
-"t": 1798387108,
-"topics": []
-},
-{
-"id": "t3_1yut3z4",
-"t": 1798387108,
-"topics": []
-},
-{
-"id": "t3_1yuo12p",
-"t": 1798387108,
-"topics": []
-},
-{
-"id": "t3_1yus845",
-"t": 1798387108,
-"topics": []
-},
 {
 "id": "t3_1ysvgm9",
 "t": 1798387108,
@@ -6130,9 +6140,75 @@
 "id": "t3_1yz1itr",
 "t": 1798831810,
 "topics": []
+},
+{
+"id": "t3_1yyxh2b",
+"t": 1798833446,
+"topics": []
+},
+{
+"id": "t3_1yz0u79",
+"t": 1798833452,
+"topics": []
+},
+{
+"id": "t3_1yyr976",
+"t": 1798833452,
+"topics": []
+},
+{
+"id": "t3_1yz1nfw",
+"t": 1798833456,
+"topics": []
+},
+{
+"id": "t3_1yz2ijb",
+"t": 1798833456,
+"topics": []
+},
+{
+"id": "t3_1yz293b",
+"t": 1798833456,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yz1nfw",
+"title": "So many 4-5k/month apartments are empty for months",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yz1nfw/so_many_45kmonth_apartments_are_empty_for_months/",
+"t": 1798833456,
+"author": "",
+"lists": [],
+"snippet": "I understand they need to maintain a high rent on paper to get more loans, and refinance, etc, even tho they are making LESS money overall. These ...",
+"why": ""
+},
+{
+"id": "t3_1yz293b",
+"title": "Spuyten Duyvil (Bronx) Apt for Lease, $1.8k, Studio",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yz293b/spuyten_duyvil_bronx_apt_for_lease_18k_studio/",
+"t": 1798833456,
+"author": "",
+"lists": [],
+"snippet": "Available Feb 1, 2027 Location: Johnson Avenue, Bronx Nearby transit: 1 train BxM1, BxM2 express buses, Bx7, Bx9, Bx10 buses Spuyten Duyvil Metro\u2026",
+"why": ""
+},
+{
+"id": "t3_1yyxh2b",
+"title": "Window repair",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyxh2b/window_repair/",
+"t": 1798833446,
+"author": "",
+"lists": [],
+"snippet": "Any recommendations for window repair in Bergen County? The windows are in good shape so they don't need replacing; we have two windows that open ...",
+"why": ""
+},
 {
 "id": "t3_1yyxaxl",
 "title": "We did it! Ilfov, Romania - \u20ac190k - 4.9%",
@@ -6407,6 +6483,18 @@
 "author": "",
 "lists": [],
 "snippet": "Goddamn that is cool. But idk if the danger of going over the falls themselves or the water pollution is more scary to me lol.",
+"why": ""
+},
+{
+"id": "https://x.com/RyanJamesMN/status/2139062000160317547/photo/1",
+"title": "Ryan James - X",
+"sub": "",
+"where": "x.com",
+"url": "https://x.com/RyanJamesMN/status/2139062000160317547/photo/1",
+"t": 1798827628,
+"author": "",
+"lists": [],
+"snippet": "\"The Daily Summit - It's Summit vs Little Colleges of America\" Its D1 vs D3/NAIA right now but these games have helped some players.",
 "why": ""
 },
 {
@@ -6851,6 +6939,18 @@
 "author": "",
 "lists": [],
 "snippet": "Watch the Away - 2026 Madison vs Green Bay replay on FloHockey, where every live and on-demand game is at your fingertips.",
+"why": ""
+},
+{
+"id": "https://www.zaleskisports.com/games/2027-02-04-westfield-at-nekoosa-boys-basketball",
+"title": "Westfield vs. Nekoosa \u2014 Boys Basketball | score & stream - Zaleski Sports",
+"sub": "",
+"where": "zaleskisports.com",
+"url": "https://www.zaleskisports.com/games/2027-02-04-westfield-at-nekoosa-boys-basketball",
+"t": 1798799681,
+"author": "",
+"lists": [],
+"snippet": "Westfield vs. Nekoosa (Boys Basketball) on Zaleski Sports \u2014 live score, stream, and replay from Wisconsin's high school sports network.",
 "why": ""
 },
 {
@@ -13272,68 +13372,8 @@
 "lists": [],
 "snippet": "144 lbs Cons. Round 1 - Joaquin Apple, Summit vs Ostap Korpan, Strongsville \u00b7 144 ...",
 "why": ""
-},
-{
-"id": "https://masshshockey.com/schools/194/vs/31?gender=boys",
-"title": "Westfield vs Dartmouth boys hockey rivalry - Mass High School Hockey",
-"sub": "",
-"where": "masshshockey.com",
-"url": "https://masshshockey.com/schools/194/vs/31?gender=boys",
-"t": 1798584128,
-"author": "",
-"lists": [],
-"snippet": "Westfield vs Dartmouth. Dartmouth leads 7-2-2 in 11 games since 2010-11. boysgirls. Westfield record. 2-7-2. Goals. 25-35. Current streak. Dartmouth 1 ...",
-"why": ""
-},
-{
-"id": "https://collegebasketballdata.com/games/211697/preview",
-"title": "James Madison vs. Coastal Carolina | CBBD - College Basketball Data",
-"sub": "",
-"where": "collegebasketballdata.com",
-"url": "https://collegebasketballdata.com/games/211697/preview",
-"t": 1798582438,
-"author": "",
-"lists": [],
-"snippet": "Game details \u00b7 2025\u201326. James Madison vs. Coastal Carolina. Final \u00b7 Checked Dec 29, 2026, 2:14 PM PST \u00b7 No live updates.",
-"why": ""
-},
-{
-"id": "t3_1ywrbio",
-"title": "A Graduate Student Moving - Renting vs. Leasing",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1ywrbio/a_graduate_student_moving_renting_vs_leasing/",
-"t": 1798582005,
-"author": "",
-"lists": [],
-"snippet": "Hello all, I'm a grad student and will be attending a university in NYC in fall 2027. I'm trying to decide if it would be more appropriate to join ...",
-"why": ""
-},
-{
-"id": "t3_1ywr1u4",
-"title": "Buying a condo and the engineering report flagged the basement. How worried should I be?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywr1u4/buying_a_condo_and_the_engineering_report_flagged/",
-"t": 1798582003,
-"author": "",
-"lists": [],
-"snippet": "I'm considering a second-floor unit in a three-story, six-unit condo building from around 1900 in the Northeast. A visual structural inspection ...",
-"why": ""
-},
-{
-"id": "t3_1ywrq2k",
-"title": "Estimation sheet review",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywrq2k/estimation_sheet_review/",
-"t": 1798582003,
-"author": "",
-"lists": [],
-"snippet": "Hello everyone, My partner and I are reviewing our loan estimation sheet and I would love someone else to review. I see that the origination fees ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 116
+"checked_today": 122
 }
