@@ -1,5 +1,5 @@
 {
-"checked": 1798760736,
+"checked": 1798763330,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1951,7 +1951,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 33
+"count": 34
 },
 {
 "key": "afford",
@@ -1983,16 +1983,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yuc84k",
-"t": 1798326607,
-"topics": []
-},
-{
-"id": "t3_1yuaiok",
-"t": 1798326610,
-"topics": []
-},
 {
 "id": "t3_1yub4ua",
 "t": 1798326645,
@@ -6194,9 +6184,45 @@
 "id": "t3_1yyerxb",
 "t": 1798760530,
 "topics": []
+},
+{
+"id": "t3_1yygaec",
+"t": 1798763291,
+"topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7478935-summit-vs-johnson",
+"t": 1798747377,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yygaec",
+"title": "West New York, NJ | Port Imperial 1BR lease takeover | Jan 15\u2013Jun 26, 2027",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yygaec/west_new_york_nj_port_imperial_1br_lease_takeover/",
+"t": 1798763291,
+"author": "",
+"lists": [],
+"snippet": "The lease rent is $3031/month. I'm offering a one-time $2000 move-in credit, which brings the average cost to about $2660/month effective over\u2026",
+"why": ""
+},
+{
+"id": "t3_1yygxzo",
+"title": "We did it! San Diego, CA - $600k - 6.6% - new built",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yygxzo/we_did_it_san_diego_ca_600k_66_new_built/",
+"t": 1798763289,
+"author": "",
+"lists": [],
+"snippet": "Got the keys right before Christmas. New-built, 3-storey townhome 10 minutes away from San Diego International Airport.",
+"why": ""
+},
 {
 "id": "t3_1yygfhl",
 "title": "Car keyed. Cameras near 528 Adams? - Hoboken",
@@ -6735,6 +6761,18 @@
 "author": "",
 "lists": [],
 "snippet": "James Madison vs Arkansas State prediction, best bets, picks against the spread, betting odds, over/under & moneyline for Dec. 31, March Madness.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7478935-summit-vs-johnson",
+"title": "Summit vs Johnson Girls Basketball - Jan 5, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/new-jersey/girls-basketball/games/7478935-summit-vs-johnson",
+"t": 1798747377,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Summit vs Johnson New Jersey game on Jan 5, 2027.",
 "why": ""
 },
 {
@@ -13360,44 +13398,8 @@
 "lists": [],
 "snippet": "30 votes, 39 comments. Up until today, the process was going smoothly. We did our part and sent all paperwork and money as quickly as possible.",
 "why": ""
-},
-{
-"id": "t3_1yw5p0r",
-"title": "Robongi",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yw5p0r/robongi/",
-"t": 1798522206,
-"author": "",
-"lists": [],
-"snippet": "This place used to be a vibe. They removed all the goofy shit off the walls. The good just doesn't slap anymore. The garlic broccoli used to be\u2026",
-"why": ""
-},
-{
-"id": "t3_1yw5xo0",
-"title": "Looking for gaming buddies/friends",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yw5xo0/looking_for_gaming_buddiesfriends/",
-"t": 1798522204,
-"author": "",
-"lists": [],
-"snippet": "32 M. looking for some people to connect with and game (or chill on discord, or whatever app) at night after work. Need to make new friends!",
-"why": ""
-},
-{
-"id": "t3_1yw7bqs",
-"title": "November 30th pics from Ventnor City",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yw7bqs/november_30th_pics_from_ventnor_city/",
-"t": 1798522204,
-"author": "",
-"lists": [],
-"snippet": "A true hidden gem. Drove 2 hours from North Jersey. Great views of Atlantic City to the North and to Ocean City to the South.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 184
+"checked_today": 185
 }
