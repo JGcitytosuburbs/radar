@@ -1,5 +1,5 @@
 {
-"checked": 1798897833,
+"checked": 1798898735,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -6213,6 +6213,18 @@
 ],
 "held": [
 {
+"id": "t3_1yx4vx3",
+"title": "First right",
+"sub": "FirstTimeHomeBuyer",
+"where": "r/FirstTimeHomeBuyer",
+"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yx4vx3/first_right/video/",
+"t": 1798898694,
+"author": "",
+"lists": [],
+"snippet": "11 votes, 23 comments. We saw a house on Zillow I liked but I let it go since it was pending, I randomly decided to send it to my realtor a ...",
+"why": ""
+},
+{
 "id": "t3_1yzgiub",
 "title": "LAST MINUTE 1,200\u20131,400$ apt hunting",
 "sub": "NYCapartments",
@@ -6429,6 +6441,18 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/ca/soccer/match/madison-san-diego-vs-ramona/1-8-2027/?c=53dbed4b-9b91-4677-b931-88e31f0f9b76",
+"title": "Madison vs Ramona | Soccer | 01/08/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ca/soccer/match/madison-san-diego-vs-ramona/1-8-2027/?c=53dbed4b-9b91-4677-b931-88e31f0f9b76",
+"t": 1798889302,
+"author": "",
+"lists": [],
+"snippet": "The Madison varsity soccer team has an away non-conference match @ Ramona (CA) on Friday, January 8 @ 6p. Valley. More league games.",
+"why": ""
+},
+{
 "id": "https://www.nfhsnetwork.com/events/claxon-communications/game0206f42a5",
 "title": "Ridgewood vs Hiland - Girls Varsity Basketball 01/02/2027 | Live & On Demand",
 "sub": "",
@@ -6510,6 +6534,30 @@
 "author": "",
 "lists": [],
 "snippet": "The Summit JV basketball team has an away non-conference game @ Clackamas (OR) on Friday, January 8 @ 4p. Scorekeeper. Clackamas. No Scorekeeper.",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/or/basketball/game/clackamas-vs-summit-bend/freshman/1-8-2027/?c=08ee0efa-e2a5-435f-bd54-4d6b18d60431",
+"title": "Summit vs Clackamas | Basketball | 01/08/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/or/basketball/game/clackamas-vs-summit-bend/freshman/1-8-2027/?c=08ee0efa-e2a5-435f-bd54-4d6b18d60431",
+"t": 1798884759,
+"author": "",
+"lists": [],
+"snippet": "The Summit freshman basketball team has an away non-conference game @ Clackamas (OR) on Friday, January 8 @ 4p.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/texas/girls-basketball/games/7557328-madison-vs-churchill/preview",
+"title": "Preview - Madison vs Churchill Girls Basketball - Jan 2, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/texas/girls-basketball/games/7557328-madison-vs-churchill/preview",
+"t": 1798884563,
+"author": "",
+"lists": [],
+"snippet": "View the preview from the Madison vs Churchill Texas game on Jan 2, 2027.",
 "why": ""
 },
 {
@@ -13363,56 +13411,8 @@
 "lists": [],
 "snippet": "we will not be taking public transportation so please don't suggest that. just want a head's up on the traffic situation if anyone has experience\u2026",
 "why": ""
-},
-{
-"id": "t3_1yx3i9c",
-"title": "Car going off by 12th And Willow",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yx3i9c/car_going_off_by_12th_and_willow/",
-"t": 1798648095,
-"author": "",
-"lists": [],
-"snippet": "Be the first to comment. Nobody's responded to this post yet. Add your thoughts and get the conversation going.",
-"why": ""
-},
-{
-"id": "t3_1yx3x4w",
-"title": "Window AC recommendations for a railroad-style apartment?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1yx3x4w/window_ac_recommendations_for_a_railroadstyle/",
-"t": 1798648095,
-"author": "",
-"lists": [],
-"snippet": "I'm moving into a top-floor, one-bedroom apartment in Hoboken (approximately 600 sq. ft.) with no central AC. It has a railroad-style layout, ...",
-"why": ""
-},
-{
-"id": "t3_1ywwvjj",
-"title": "Nye",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ywwvjj/nye/",
-"t": 1798648095,
-"author": "",
-"lists": [],
-"snippet": "How often will the path run nye/nyd? Upvote 0. Downvote 1 Go to comments. Share. Comments Section. Meat-Dimension.",
-"why": ""
-},
-{
-"id": "t3_1yxaapt",
-"title": "Got the keys! Turku, Finland. 287k 3.9%",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yxaapt/got_the_keys_turku_finland_287k_39/",
-"t": 1798647199,
-"author": "",
-"lists": [],
-"snippet": "Its been raining heavily past few days so the ground is soaked. 6000m2 plot, separate 2 car garage.",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 126
+"checked_today": 124
 }
