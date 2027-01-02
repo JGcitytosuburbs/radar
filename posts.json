@@ -1,5 +1,5 @@
 {
-"checked": 1798853917,
+"checked": 1798860730,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -1828,34 +1828,6 @@
 ],
 "snippet": "Safe is subjective. There are so many factors to consider. What are your fears? JCY is one of the best areas for cultural diversity.",
 "why": ""
-},
-{
-"id": "t3_1yo6tpn",
-"title": "St Albans inquiry",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yo6tpn/st_albans_inquiry/",
-"t": 1797648279,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "I have a friend who's thinking about moving into Queens and wanted to know what the St Albans area is like cause he found a good deal for a apt\u2026",
-"why": ""
-},
-{
-"id": "t3_1yo983b",
-"title": "Toured an apartment. What's on the floor?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yo983b/toured_an_apartment_whats_on_the_floor/",
-"t": 1797646585,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "What do you think this is? It's throughout the entire apt.",
-"why": ""
 }
 ],
 "moves": [
@@ -1934,11 +1906,11 @@
 "topics": [
 {
 "key": "schools",
-"count": 35
+"count": 36
 },
 {
 "key": "afford",
-"count": 28
+"count": 27
 },
 {
 "key": "commute",
@@ -1946,7 +1918,7 @@
 },
 {
 "key": "family",
-"count": 9
+"count": 8
 },
 {
 "key": "coop",
@@ -1966,65 +1938,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yu8arm",
-"t": 1798399126,
-"topics": []
-},
-{
-"id": "t3_1yuyp3o",
-"t": 1798399126,
-"topics": []
-},
-{
-"id": "t3_1yub5dg",
-"t": 1798399126,
-"topics": []
-},
-{
-"id": "t3_1yuyif6",
-"t": 1798399128,
-"topics": []
-},
-{
-"id": "t3_1yuyj10",
-"t": 1798399132,
-"topics": []
-},
-{
-"id": "t3_1yuwf9v",
-"t": 1798400339,
-"topics": []
-},
-{
-"id": "https://www.nj.com/galleries/ST7F6BP4PFDH7DLVLETUWTU5NI/",
-"t": 1798399161,
-"topics": []
-},
-{
-"id": "https://www.nj.com/highschoolsports/2026/12/boys-ice-hockey-photos-summit-vs-gov-livingstonnew-providence-outdoors-dec-27-2026.html",
-"t": 1798398788,
-"topics": []
-},
-{
-"id": "t3_1yuw7rb",
-"t": 1798390161,
-"topics": [
-"afford"
-]
-},
-{
-"id": "t3_1yv4wk3",
-"t": 1798413630,
-"topics": [
-"family"
-]
-},
-{
-"id": "t3_1yv3jj8",
-"t": 1798413630,
-"topics": []
-},
 {
 "id": "t3_1yv44wn",
 "t": 1798413630,
@@ -6181,9 +6094,186 @@
 "id": "t3_1yz9kkp",
 "t": 1798853876,
 "topics": []
+},
+{
+"id": "t3_1yz90r7",
+"t": 1798860681,
+"topics": []
+},
+{
+"id": "t3_1yz67gx",
+"t": 1798860681,
+"topics": []
+},
+{
+"id": "t3_1yyypwt",
+"t": 1798860681,
+"topics": []
+},
+{
+"id": "t3_1yz9bjt",
+"t": 1798860681,
+"topics": []
+},
+{
+"id": "t3_1yz9w9j",
+"t": 1798860681,
+"topics": []
+},
+{
+"id": "t3_1yz8z11",
+"t": 1798860681,
+"topics": []
+},
+{
+"id": "t3_1yyz72g",
+"t": 1798860681,
+"topics": []
+},
+{
+"id": "t3_1yz9jnd",
+"t": 1798860681,
+"topics": []
+},
+{
+"id": "t3_1yzassu",
+"t": 1798860681,
+"topics": []
+},
+{
+"id": "t3_1yz8t7z",
+"t": 1798860685,
+"topics": []
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7501619-ridgewood-vs-northern-highlands",
+"t": 1798837447,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yz8t7z",
+"title": "Happy New Year JC!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yz8t7z/happy_new_year_jc/",
+"t": 1798860685,
+"author": "",
+"lists": [],
+"snippet": "After living here for about 5 years, I finally managed to capture one of my dream shots of the skyline. Starting 2027 strong!",
+"why": ""
+},
+{
+"id": "t3_1yz90r7",
+"title": "Best chai - irani chai or masala chai recommendations in central Jersey.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz90r7/best_chai_irani_chai_or_masala_chai/",
+"t": 1798860681,
+"author": "",
+"lists": [],
+"snippet": "I am in Princeton area. 45 mins drive for me to get chai is not particular. Anything near Princeton? Llama_87. \u2022. in 2h. Shir chai on rt 1.",
+"why": ""
+},
+{
+"id": "t3_1yz67gx",
+"title": "NJ Beauty Laws Are Stuck in the Past\u2014Help Us Fix It",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz67gx/nj_beauty_laws_are_stuck_in_the_pasthelp_us_fix_it/",
+"t": 1798860681,
+"author": "",
+"lists": [],
+"snippet": "Licensed estheticians and lash artists across New Jersey can't legally offer services that clients constantly ask for and that beauty ...",
+"why": ""
+},
+{
+"id": "t3_1yyypwt",
+"title": "Happy birthday to the 54th governor of the great state of New Jersey from 2006 to 2010 Jon Corzine",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyypwt/happy_birthday_to_the_54th_governor_of_the_great/",
+"t": 1798860681,
+"author": "",
+"lists": [],
+"snippet": "What ever happened to Jim McGrevy?",
+"why": ""
+},
+{
+"id": "t3_1yz9bjt",
+"title": "Anyone in East Brunswick?",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz9bjt/anyone_in_east_brunswick/",
+"t": 1798860681,
+"author": "",
+"lists": [],
+"snippet": "I'm looking for a huge favor, I wonder if someone is willing to take a picture of the family plot in a cemetery there. It contains my great\u2026",
+"why": ""
+},
+{
+"id": "t3_1yz9w9j",
+"title": "Shoes to the Beach...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz9w9j/shoes_to_the_beach/",
+"t": 1798860681,
+"author": "",
+"lists": [],
+"snippet": "i don't even have a beach house and i just barefoot it from my car lol. i hate sand in my shoes and carrying the shoes, so i leave them behind lmao.",
+"why": ""
+},
+{
+"id": "t3_1yz8z11",
+"title": "I found nine Marvel characters from New Jersey.",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz8z11/i_found_nine_marvel_characters_from_new_jersey/",
+"t": 1798860681,
+"author": "",
+"lists": [],
+"snippet": "81 votes, 22 comments. Wasp (Janet Van Dyne) -Hero- Cresskill, New Jersey Wonder Man (Simon Williams) -Hero- Paterson, New Jersey Slapstick ...",
+"why": ""
+},
+{
+"id": "t3_1yyz72g",
+"title": "Indian, Mediterranean restaurants recommendations",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yyz72g/indian_mediterranean_restaurants_recommendations/",
+"t": 1798860681,
+"author": "",
+"lists": [],
+"snippet": "Hi, I have recently moved to Princeton. Can you please suggest some good biryani spots and indian restaurants? If you have recommendations for\u2026",
+"why": ""
+},
+{
+"id": "t3_1yz9jnd",
+"title": "Roxbury ICE Protest covered on News12",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz9jnd/roxbury_ice_protest_covered_on_news12/",
+"t": 1798860681,
+"author": "",
+"lists": [],
+"snippet": "Protesters rally against the proposed ICE facility in Roxbury, expressing concerns about its impact on the community and environment. Please go to ...",
+"why": ""
+},
+{
+"id": "t3_1yzassu",
+"title": "Abandoned Gingerbread Castle in Hamburg",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yzassu/abandoned_gingerbread_castle_in_hamburg/",
+"t": 1798860681,
+"author": "",
+"lists": [],
+"snippet": "An aerial view showcases a whimsical, colorful castle surrounded by nature and the ruins of industrial buildings.",
+"why": ""
+},
 {
 "id": "t3_1yz99ji",
 "title": "We will pay ur moving fees. Shot in the dark. SOS FML lol",
@@ -6518,6 +6608,18 @@
 "author": "",
 "lists": [],
 "snippet": "If you want to be technical, Quick Chek is actually based in NJ and Wawa is from PA. Wawa is an invasive species.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7501619-ridgewood-vs-northern-highlands",
+"title": "Ridgewood vs Northern Highlands Boys Basketball - Jan 12, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7501619-ridgewood-vs-northern-highlands",
+"t": 1798837447,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Ridgewood vs Northern Highlands New Jersey game on Jan 12, 2027.",
 "why": ""
 },
 {
@@ -7310,6 +7412,18 @@
 "author": "",
 "lists": [],
 "snippet": "Registration link for our event on January 28 in Bloomfield, 07003 https://www.eventbrite.com/e/2008227327998?aff=oddtdtcreator.",
+"why": ""
+},
+{
+"id": "https://www.flowrestling.org/people/0DpBmHUWSnmHjIc3v-sincere-wilson-8d4ad7dd4b9c/videos",
+"title": "sincere Wilson - FloWrestling",
+"sub": "",
+"where": "flowrestling.org",
+"url": "https://www.flowrestling.org/people/0DpBmHUWSnmHjIc3v-sincere-wilson-8d4ad7dd4b9c/videos",
+"t": 1798814323,
+"author": "",
+"lists": [],
+"snippet": "Round 3 - Mason Sieberg, Summit vs Sincere Wilson, Benedictine. 138 lbs Cons. Round 2 - Sincere Wilson, Benedictine vs Nate Sears, Elyria. 7:45. Dec ...",
 "why": ""
 },
 {
@@ -13239,152 +13353,8 @@
 "lists": [],
 "snippet": "I'm sorry I don't understand. Maybe shortcut means something other than what you think it means? Because taking a shortcut isn't a bad thing or a\u2026",
 "why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/nj/montclair/organization/1419/montclair-high-school/team/133884/girls-varsity-soccer/video",
-"title": "Girls' Varsity Soccer | Montclair High School | Video - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/nj/montclair/organization/1419/montclair-high-school/team/133884/girls-varsity-soccer/video",
-"t": 1798603081,
-"author": "",
-"lists": [],
-"snippet": "Montclair vs Ridgewood Game Highlights - Nov. 9, 2021. 225 Views. Thumbnail Image. Nov 5, 2021. 1:19. Montclair vs North Bergen Game Highlights - Nov.",
-"why": ""
-},
-{
-"id": "https://www.maxpreps.com/ca/basketball/game/madison-san-diego-vs-mater-dei-catholic-chula-vista/12-30-2026/?c=9feec499-f544-4860-90d9-8cb7da04707a",
-"title": "Madison vs Mater Dei Catholic | Basketball | 12/30/2026 - MaxPreps",
-"sub": "",
-"where": "maxpreps.com",
-"url": "https://www.maxpreps.com/ca/basketball/game/madison-san-diego-vs-mater-dei-catholic-chula-vista/12-30-2026/?c=9feec499-f544-4860-90d9-8cb7da04707a",
-"t": 1798602627,
-"author": "",
-"lists": [],
-"snippet": "The Madison varsity basketball team has a neutral tournament game vs. Mater Dei Catholic (Chula Vista, CA) today @ 10:35a.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/illinois/basketball/games/7473902-ridgewood-vs-springfield-southeast",
-"title": "Ridgewood vs Springfield Southeast Boys Basketball - Dec 29, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/illinois/basketball/games/7473902-ridgewood-vs-springfield-southeast",
-"t": 1798601669,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Ridgewood vs Springfield Southeast Illinois game on Dec 29, 2026.",
-"why": ""
-},
-{
-"id": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-troy-jan-02-2027/",
-"title": "James Madison vs Troy Women's College Basketball Prediction Market - Robinhood",
-"sub": "",
-"where": "robinhood.com",
-"url": "https://robinhood.com/us/en/prediction-markets/womens-college-basketball/events/james-madison-vs-troy-jan-02-2027/",
-"t": 1798600036,
-"author": "",
-"lists": [],
-"snippet": "Who will win the James Madison vs Troy women's college basketball game originally scheduled for Jan 2, 2027? Get paid $1 per contract when your ...",
-"why": ""
-},
-{
-"id": "t3_1ywyf2u",
-"title": "Pediatric Occupational Therapist Recommendation?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywyf2u/pediatric_occupational_therapist_recommendation/",
-"t": 1798600035,
-"author": "",
-"lists": [],
-"snippet": "Basically the title. Or if someone is a Speech/ Occupational Therapist or student willing to do a few hours a week with our 1-year-old, please\u2026",
-"why": ""
-},
-{
-"id": "t3_1ywvmcs",
-"title": "The pieces of glass under The Journal bldg",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywvmcs/the_pieces_of_glass_under_the_journal_bldg/",
-"t": 1798600035,
-"author": "",
-"lists": [],
-"snippet": "Calling someone out for spamming is one thing, but saying someone living in a basement is that? I knew someone who lived in a basement and was ...",
-"why": ""
-},
-{
-"id": "t3_1ywx8cd",
-"title": "Avoid 9 Homestead Pl & CMPND",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywx8cd/avoid_9_homestead_pl_cmpnd/",
-"t": 1798600035,
-"author": "",
-"lists": [],
-"snippet": "TLDR: Luxury prices for no luxury, from poor building quality to poor management. After living there for a year, I wholeheartedly regret moving ...",
-"why": ""
-},
-{
-"id": "t3_1ywtdiu",
-"title": "Scavenger Hunt for Shattered \"The Journal\" Windowpane Glass Bits (JSQ PATH Plaza)",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywtdiu/njj_weeknight_activty_scavenger_hunt_for/",
-"t": 1798600035,
-"author": "",
-"lists": [],
-"snippet": "Fun for all ages! Still plenty to be found! What? Scared of more windows falling? Not sure why you would be! It's all fine & being handled, ...",
-"why": ""
-},
-{
-"id": "t3_1ywxo7c",
-"title": "Is Bill Bozza Unstoppable? Top 20 ends tomorrow 12/31/26 10pm est",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywxo7c/is_bill_bozza_unstoppable_top_20_ends_tomorrow/",
-"t": 1798600031,
-"author": "",
-"lists": [],
-"snippet": "So between YOUR AWESOME SUPPORT \u2764\ufe0f\u270c\ufe0f. My ama went insane 426k !!! Over 100 messages of people thanking me \u2026\u2026. We're already in top 20 round ...",
-"why": ""
-},
-{
-"id": "t3_1ywxzk0",
-"title": "Perth Amboy in the Winter",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywxzk0/perth_amboy_in_the_winter/",
-"t": 1798600031,
-"author": "",
-"lists": [],
-"snippet": "I can hear the needles crunching & crushing under my flip flops.",
-"why": ""
-},
-{
-"id": "t3_1ywxg4b",
-"title": "Perona Farm feedback",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywxg4b/perona_farm_feedback/",
-"t": 1798600031,
-"author": "",
-"lists": [],
-"snippet": "Looking for feedback on Perona Farms (the Barn)! Thank you! Upvote 2. Downvote 0 Go to comments. Share. Comments Section. Snoo Wave.",
-"why": ""
-},
-{
-"id": "t3_1ywycyn",
-"title": "NJ Transit Customer Advocate",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1ywycyn/nj_transit_customer_advocate/",
-"t": 1798600031,
-"author": "",
-"lists": [],
-"snippet": "Dear New Jersey, To anyone who has had the unfortunate pleasure of experiencing Newark Penn Station and its waiting areas and bathrooms, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 110
+"checked_today": 120
 }
