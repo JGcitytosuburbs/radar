@@ -1,5 +1,5 @@
 {
-"checked": 1798909565,
+"checked": 1798910470,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2057,7 +2057,7 @@
 },
 {
 "key": "taxes",
-"count": 2
+"count": 3
 },
 {
 "key": "selling",
@@ -2065,11 +2065,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yv9jwi",
-"t": 1798456363,
-"topics": []
-},
 {
 "id": "t3_1yvf9ag",
 "t": 1798456365,
@@ -6268,9 +6263,28 @@
 "id": "t3_1yzr10t",
 "t": 1798909525,
 "topics": []
+},
+{
+"id": "t3_1yzr0m8",
+"t": 1798910420,
+"topics": [
+"taxes"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yzr0m8",
+"title": "Looking for a \"Free Delivery\" Restaurant",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzr0m8/looking_for_a_free_delivery_restaurant/",
+"t": 1798910420,
+"author": "",
+"lists": [],
+"snippet": "I'm getting tired of paying for different fees & taxes when ordering from apps. Is there any gluten-free restaurants that I can order through the\u2026",
+"why": ""
+},
 {
 "id": "t3_1yzqn4j",
 "title": "don't work with madehomenyc",
@@ -13458,20 +13472,8 @@
 "lists": [],
 "snippet": "Anyone have experience with this? We signed a lease about two weeks ago. We received the keys early from the landlord because he will be away ...",
 "why": ""
-},
-{
-"id": "t3_1yxeeeu",
-"title": "White Mana Burger",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yxeeeu/white_mana_burger/",
-"t": 1798653512,
-"author": "",
-"lists": [],
-"snippet": "I have a friend who swears by the one in Hackensack and says the JC mana sucks\u2026is this true?",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 133
+"checked_today": 134
 }
