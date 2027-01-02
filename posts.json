@@ -1,5 +1,5 @@
 {
-"checked": 1798905038,
+"checked": 1798905953,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2018,11 +2018,11 @@
 "topics": [
 {
 "key": "schools",
-"count": 38
+"count": 39
 },
 {
 "key": "commute",
-"count": 22
+"count": 23
 },
 {
 "key": "afford",
@@ -2050,21 +2050,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yvf2fk",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yvf230",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yvggej",
-"t": 1798456361,
-"topics": []
-},
 {
 "id": "t3_1yvduym",
 "t": 1798456361,
@@ -6249,9 +6234,52 @@
 "id": "t3_1yzmoqb",
 "t": 1798902314,
 "topics": []
+},
+{
+"id": "t3_1yzl8wv",
+"t": 1798905904,
+"topics": []
+},
+{
+"id": "t3_1yzovru",
+"t": 1798905914,
+"topics": [
+"commute"
+]
+},
+{
+"id": "https://www.si.com/high-school/stats/illinois/girls-basketball/games/7557563-ridgewood-vs-westmont",
+"t": 1798894972,
+"topics": [
+"schools"
+]
 }
 ],
 "held": [
+{
+"id": "t3_1yzovru",
+"title": "ISO 2 or 3 BDR, 2 bath in manhattan, Astoria or LIC. Max rent 5k/mo",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yzovru/iso_2_or_3_bdr_2_bath_in_manhattan_astoria_or_lic/",
+"t": 1798905914,
+"author": "",
+"lists": [],
+"snippet": "Looking to move for Feb 1, but could be flexible. UWS, Harlem, Midtown, Chelsea preferred. Realize we're looking for a unicorn, but just in case!",
+"why": ""
+},
+{
+"id": "t3_1yzl8wv",
+"title": "On this date in 1968, Newark police confiscated an entire shipment of John Lennon and ...",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yzl8wv/on_this_date_in_1968_newark_police_confiscated_an/",
+"t": 1798905904,
+"author": "",
+"lists": [],
+"snippet": "I'm not against nudity but nobody wants to see those two naked.",
+"why": ""
+},
 {
 "id": "t3_1yzmrnq",
 "title": "Lease started 1/1 still don't have keys",
@@ -6274,6 +6302,42 @@
 "author": "",
 "lists": [],
 "snippet": "Not sure if this is a thing or not. I'm in NY every week Monday to Wednesday - my company cover my travel but after two years it would be nice to\u2026",
+"why": ""
+},
+{
+"id": "https://www.maxpreps.com/ne/basketball/girls/game/madison-vs-twin-river-genoa/1-8-2027/?c=728adf5a-8a9c-4f23-abf0-f58e930d398c",
+"title": "Madison vs Twin River | Basketball | 01/08/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/ne/basketball/girls/game/madison-vs-twin-river-genoa/1-8-2027/?c=728adf5a-8a9c-4f23-abf0-f58e930d398c",
+"t": 1798901421,
+"author": "",
+"lists": [],
+"snippet": "The Madison varsity basketball team has an away non-conference game @ Twin River (Genoa, NE) on Friday, January 8 @ 6p.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/virginia/girls-basketball/games/7511033-westfield-vs-madison",
+"title": "Westfield vs Madison Girls Basketball - Jan 12, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/virginia/girls-basketball/games/7511033-westfield-vs-madison",
+"t": 1798899765,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Westfield vs Madison Virginia game on Jan 12, 2027.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/texas/girls-basketball/games/7586772-mansfield-summit-vs-joshua",
+"title": "Mansfield Summit vs Joshua Girls Basketball - Jan 19, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/texas/girls-basketball/games/7586772-mansfield-summit-vs-joshua",
+"t": 1798899606,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Mansfield Summit vs Joshua Texas game on Jan 19, 2027.",
 "why": ""
 },
 {
@@ -6505,6 +6569,30 @@
 "why": ""
 },
 {
+"id": "https://www.maxpreps.com/id/basketball/girls/game/madison-rexburg-vs-rigby/1-8-2027/?c=f4920b90-696f-4a20-a560-4904750762c2",
+"title": "Madison vs Rigby | Basketball | 01/08/2027 - MaxPreps",
+"sub": "",
+"where": "maxpreps.com",
+"url": "https://www.maxpreps.com/id/basketball/girls/game/madison-rexburg-vs-rigby/1-8-2027/?c=f4920b90-696f-4a20-a560-4904750762c2",
+"t": 1798896276,
+"author": "",
+"lists": [],
+"snippet": "The Madison varsity basketball team has an away conference game @ Rigby (ID) on Friday, January 8 @ 7:30p. Scorekeeper. Rigby.",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/illinois/girls-basketball/games/7557563-ridgewood-vs-westmont",
+"title": "Ridgewood vs Westmont Girls Basketball - Jan 5, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/illinois/girls-basketball/games/7557563-ridgewood-vs-westmont",
+"t": 1798894972,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Ridgewood vs Westmont Illinois game on Jan 5, 2027.",
+"why": ""
+},
+{
 "id": "t3_1yzea8m",
 "title": "housing...",
 "sub": "montclair",
@@ -6670,6 +6758,18 @@
 "author": "",
 "lists": [],
 "snippet": "The contest airs at 2 p.m. ET on ESPN+. The matchup has a point total of 145.5. James Madison vs. Troy Odds. James Madison odds to ...",
+"why": ""
+},
+{
+"id": "https://www.nfhsnetwork.com/events/james-madison-high-school-dallas-tx/gam3909895d26",
+"title": "James Madison vs A Plus - Girls Varsity Basketball 01/05/2027 | Live & On Demand",
+"sub": "",
+"where": "nfhsnetwork.com",
+"url": "https://www.nfhsnetwork.com/events/james-madison-high-school-dallas-tx/gam3909895d26",
+"t": 1798877402,
+"author": "",
+"lists": [],
+"snippet": "Watch the James Madison vs A Plus - Girls Varsity Basketball 01/05/2027 live and on demand online on the NFHS Network.",
 "why": ""
 },
 {
@@ -13354,102 +13454,6 @@
 "author": "",
 "lists": [],
 "snippet": "14 votes, 22 comments. I'm on day 19 and while I'm closer to 100% the lingering cough just won't go away and I'm still getting the occasional\u2026",
-"why": ""
-},
-{
-"id": "t3_1yxdeuz",
-"title": "Looking for Small Business and/or Local Vendors for Sunday Pop-Ups!",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxdeuz/looking_for_small_business_andor_local_vendors/",
-"t": 1798649896,
-"author": "",
-"lists": [],
-"snippet": "I work for a dispensary looking to support small businesses and give our customers a fun, unique shopping experience! Every Sunday, we're opening ...",
-"why": ""
-},
-{
-"id": "t3_1yxa45n",
-"title": "move to berlin",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxa45n/move_to_berlin/",
-"t": 1798649896,
-"author": "",
-"lists": [],
-"snippet": "Yes. I haven't been to Berlin, but Munich was the cleanest city major I've ever been in and I appreciated how nice Germans were compared to the French ...",
-"why": ""
-},
-{
-"id": "t3_1yxe08i",
-"title": "ISO rooftop at exchange place NYE ticket",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxe08i/iso_rooftop_at_exchange_place_nye_ticket/",
-"t": 1798649896,
-"author": "",
-"lists": [],
-"snippet": "hiii, does anyone have an extra standing room ticket for rooftop at exchange place tomorrow night that they're looking to sell? they're sold out ...",
-"why": ""
-},
-{
-"id": "t3_1yxd9iv",
-"title": "2 bed 1.5 bath in Cliffside get to nyc in 30 min with traffic",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxd9iv/2_bed_15_bath_in_cliffside_get_to_nyc_in_30_min/",
-"t": 1798649896,
-"author": "",
-"lists": [],
-"snippet": "Sure it's a comfy large space , yup it's got a free shuttle to the nyc ferry allowing you to skip traffic and head to nyc in 30min!",
-"why": ""
-},
-{
-"id": "t3_1yxbomz",
-"title": "Creansicle (l) and Little Smudge share a snug indoor bunk when it's cold outside.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxbomz/creansicle_l_and_little_smudge_share_a_snug/",
-"t": 1798649896,
-"author": "",
-"lists": [],
-"snippet": "Creamsicle was an abandoned pet found by a local cat lover by a commuter rail station. Creamsicle was brought to where community cats were cared ...",
-"why": ""
-},
-{
-"id": "t3_1yxcgca",
-"title": "West Orange Farms - nonpayment scam",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxcgca/west_orange_farms_nonpayment_scam/",
-"t": 1798649896,
-"author": "",
-"lists": [],
-"snippet": "West Orange Farms is a cannabis cultivation located in Jersey city and licensed by the NJ Cannabis Regulatory Commission. I enjoy working at WOF, ...",
-"why": ""
-},
-{
-"id": "t3_1yxcd6o",
-"title": "Online License upgrade to horizontal website conflicts",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxcd6o/online_license_upgrade_to_horizontal_website/",
-"t": 1798649896,
-"author": "",
-"lists": [],
-"snippet": "I would like to upgrade my license after turning 21 and the webpage are putting me in a loop. My theory is that the license duplicate page is\u2026",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/tennessee/girls-basketball/games/7469547-summit-vs-martin-luther-king-jr-magnet",
-"title": "Summit vs Martin Luther King Jr. Magnet Girls Basketball - Jan 28, 2027 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/tennessee/girls-basketball/games/7469547-summit-vs-martin-luther-king-jr-magnet",
-"t": 1798649789,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Summit vs Martin Luther King Jr. Magnet Tennessee game on Jan 28, 2027.",
 "why": ""
 }
 ],
