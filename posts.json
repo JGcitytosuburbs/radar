@@ -1,8 +1,36 @@
 {
-"checked": 1798900557,
+"checked": 1798901446,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yzakw2",
+"title": "What area of Northern NJ for my situation?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yzakw2/what_area_of_northern_nj_for_my_situation/",
+"t": 1798901391,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "Hello, I accepted a transfer for my job and will be working near Liberty State Park. I am in my early 30's, prefer suburban living (think garden\u2026",
+"why": ""
+},
+{
+"id": "t3_1yzabr2",
+"title": "Anyone have experience with JP Management or Cambridge Arms at 100 Polifly Rd?",
+"sub": "MovingtoNewJersey",
+"where": "r/MovingtoNewJersey",
+"url": "https://www.reddit.com/r/MovingtoNewJersey/comments/1yzabr2/anyone_have_experience_with_jp_management_or/",
+"t": 1798901391,
+"author": "",
+"lists": [
+"nj"
+],
+"snippet": "I'd love to hear from current or former residents about their experiences with management, maintenance, pest control, noise, cleanliness and rent ...",
+"why": ""
+},
 {
 "id": "t3_1yzgdk3",
 "title": "Looking for a shared apartment as a student. Manhatten",
@@ -1980,7 +2008,7 @@
 },
 {
 "key": "commute",
-"count": 25
+"count": 23
 },
 {
 "key": "afford",
@@ -1996,7 +2024,7 @@
 },
 {
 "key": "towns",
-"count": 3
+"count": 4
 },
 {
 "key": "taxes",
@@ -2008,20 +2036,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yv7ft0",
-"t": 1798423941,
-"topics": [
-"commute"
-]
-},
-{
-"id": "t3_1yv6ygp",
-"t": 1798423941,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1yv79c5",
 "t": 1798423941,
@@ -6208,6 +6222,18 @@
 {
 "id": "https://www.maxpreps.com/pa/basketball/game/erie-first-christian-academy-vs-maplewood-guys-mills/1-15-2027/?c=42fd2f91-6f51-4c9a-b2d7-46a6e7244324",
 "t": 1798868717,
+"topics": []
+},
+{
+"id": "t3_1yzakw2",
+"t": 1798901391,
+"topics": [
+"towns"
+]
+},
+{
+"id": "t3_1yzabr2",
+"t": 1798901391,
 "topics": []
 }
 ],
@@ -13414,5 +13440,5 @@
 }
 ],
 "checked_week": 800,
-"checked_today": 123
+"checked_today": 124
 }
