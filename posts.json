@@ -1,8 +1,22 @@
 {
-"checked": 1798901446,
+"checked": 1798902354,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yzmftc",
+"title": "Co-op permanently closing laundry room",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yzmftc/coop_permanently_closing_laundry_room/",
+"t": 1798902314,
+"author": "",
+"lists": [
+"nyc"
+],
+"snippet": "23 votes, 32 comments. Hi. Our co-op management company announced it is closing our laundry room permanently. We haven't been able to get ahold ...",
+"why": ""
+},
 {
 "id": "t3_1yzakw2",
 "title": "What area of Northern NJ for my situation?",
@@ -2008,7 +2022,7 @@
 },
 {
 "key": "commute",
-"count": 23
+"count": 22
 },
 {
 "key": "afford",
@@ -2020,7 +2034,7 @@
 },
 {
 "key": "coop",
-"count": 5
+"count": 6
 },
 {
 "key": "towns",
@@ -2036,23 +2050,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yv79c5",
-"t": 1798423941,
-"topics": []
-},
-{
-"id": "t3_1yv5njs",
-"t": 1798423948,
-"topics": []
-},
-{
-"id": "t3_1yv808n",
-"t": 1798422626,
-"topics": [
-"commute"
-]
-},
 {
 "id": "t3_1yvf2fk",
 "t": 1798456361,
@@ -6235,9 +6232,50 @@
 "id": "t3_1yzabr2",
 "t": 1798901391,
 "topics": []
+},
+{
+"id": "t3_1yzmrnq",
+"t": 1798902314,
+"topics": []
+},
+{
+"id": "t3_1yzmftc",
+"t": 1798902314,
+"topics": [
+"coop"
+]
+},
+{
+"id": "t3_1yzmoqb",
+"t": 1798902314,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yzmrnq",
+"title": "Lease started 1/1 still don't have keys",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yzmrnq/lease_started_11_still_dont_have_keys/",
+"t": 1798902314,
+"author": "",
+"lists": [],
+"snippet": "My lease started Jan 1st and I don't have my keys. I contacted the super earlier this week to remind him. Should I ask for a prorated rent for\u2026",
+"why": ""
+},
+{
+"id": "t3_1yzmoqb",
+"title": "Part time NYC housing needs - 2 nights a week",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yzmoqb/part_time_nyc_housing_needs_2_nights_a_week/",
+"t": 1798902314,
+"author": "",
+"lists": [],
+"snippet": "Not sure if this is a thing or not. I'm in NY every week Monday to Wednesday - my company cover my travel but after two years it would be nice to\u2026",
+"why": ""
+},
 {
 "id": "t3_1yx4vx3",
 "title": "First right",
@@ -13413,32 +13451,8 @@
 "lists": [],
 "snippet": "View pregame, live and post-game details from the Summit vs Martin Luther King Jr. Magnet Tennessee game on Jan 28, 2027.",
 "why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/tennessee/girls-basketball/games/7470494-maplewood-vs-humefogg",
-"title": "Maplewood vs Hume-Fogg Girls Basketball - Feb 2, 2027 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/tennessee/girls-basketball/games/7470494-maplewood-vs-humefogg",
-"t": 1798649171,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Maplewood vs Hume-Fogg Tennessee game on Feb 2, 2027.",
-"why": ""
-},
-{
-"id": "t3_1ywzy38",
-"title": "Best party nightclubs recommendations in Hoboken/NJ for a 25-year-old?",
-"sub": "Hoboken",
-"where": "r/Hoboken",
-"url": "https://www.reddit.com/r/Hoboken/comments/1ywzy38/best_party_nightclubs_recommendations_in/",
-"t": 1798648095,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone! Looking for recommendations for the best party spots in Hoboken or close by in jersey with a really good party vibe, great music, ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 124
+"checked_today": 127
 }
