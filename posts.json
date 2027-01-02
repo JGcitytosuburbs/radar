@@ -1,8 +1,22 @@
 {
-"checked": 1798845263,
+"checked": 1798849310,
 "groups_ok": 32,
 "errors": [],
 "posts": [
+{
+"id": "t3_1yz71bs",
+"title": "large balcony in Top-Floor 3BR Crown Heights Apt (Feb 1 Move-in)",
+"sub": "NYCapartments",
+"where": "r/NYCapartments",
+"url": "https://www.reddit.com/r/NYCapartments/comments/1yz71bs/1350mo_9x10_room_w_large_balcony_in_topfloor_3br/",
+"t": 1798849271,
+"author": "",
+"lists": [
+"rent"
+],
+"snippet": "One of our roommates is moving out, so we're looking for a third person to fill a room in our 3BR / 1BA top-floor apartment in Crown Heights ...",
+"why": ""
+},
 {
 "id": "t3_1yyl9m4",
 "title": "Suggestions for locations",
@@ -1842,20 +1856,6 @@
 ],
 "snippet": "What do you think this is? It's throughout the entire apt.",
 "why": ""
-},
-{
-"id": "t3_1yo6dnx",
-"title": "r/NYCapartments on Reddit: ISO: 1BR in East Village / West Village / Williamsburg / Flatiron ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yo6dnx/iso_1br_in_east_village_west_village_williamsburg/",
-"t": 1797637558,
-"author": "",
-"lists": [
-"rent"
-],
-"snippet": "Hi! My partner and I (early-mid 30s, both working professionals) are looking for our next place. We're in no rush and want the right fit, ...",
-"why": ""
 }
 ],
 "moves": [
@@ -1949,12 +1949,12 @@
 "count": 9
 },
 {
-"key": "taxes",
+"key": "coop",
 "count": 5
 },
 {
-"key": "coop",
-"count": 5
+"key": "taxes",
+"count": 4
 },
 {
 "key": "selling",
@@ -1966,40 +1966,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yuwz0u",
-"t": 1798395445,
-"topics": []
-},
-{
-"id": "t3_1yuworc",
-"t": 1798395447,
-"topics": []
-},
-{
-"id": "t3_1yuw3l0",
-"t": 1798395449,
-"topics": []
-},
-{
-"id": "t3_1yuwsfq",
-"t": 1798395449,
-"topics": [
-"taxes"
-]
-},
-{
-"id": "t3_1yux88c",
-"t": 1798395455,
-"topics": []
-},
-{
-"id": "https://www.si.com/high-school/stats/new-jersey/basketball/games/7427618-montclair-vs-plainfield/preview",
-"t": 1798389334,
-"topics": [
-"schools"
-]
-},
 {
 "id": "t3_1yuxsel",
 "t": 1798397320,
@@ -6183,9 +6149,101 @@
 "id": "t3_1yz6h6s",
 "t": 1798845224,
 "topics": []
+},
+{
+"id": "t3_1yz8apy",
+"t": 1798849260,
+"topics": []
+},
+{
+"id": "t3_1yz54cx",
+"t": 1798849262,
+"topics": []
+},
+{
+"id": "t3_1yyztvs",
+"t": 1798849262,
+"topics": []
+},
+{
+"id": "t3_1yz7rp2",
+"t": 1798849265,
+"topics": [
+"schools"
+]
+},
+{
+"id": "t3_1yz84ky",
+"t": 1798849267,
+"topics": []
+},
+{
+"id": "t3_1yz71bs",
+"t": 1798849271,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yz84ky",
+"title": "Want to move, but I have no idea how to go about this",
+"sub": "movingtoNYC",
+"where": "r/movingtoNYC",
+"url": "https://www.reddit.com/r/movingtoNYC/comments/1yz84ky/want_to_move_but_i_have_no_idea_how_to_go_about/",
+"t": 1798849267,
+"author": "",
+"lists": [],
+"snippet": "Living in NYC has been a dream of mine ever since I first visited the city when I was 8. Ever since, I just assumed that everyone would want to ...",
+"why": ""
+},
+{
+"id": "t3_1yz7rp2",
+"title": "Dental Hygiene Cleaning in Jersey City \u200d\u2642\ufe0f",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yz7rp2/dental_hygiene_cleaning_in_jersey_city/",
+"t": 1798849265,
+"author": "",
+"lists": [],
+"snippet": "Hi everyone! I'm Diana, a dental hygiene student currently seeing patients at my school clinic in Jersey City. I'm looking for patients who would\u2026",
+"why": ""
+},
+{
+"id": "t3_1yz54cx",
+"title": "r/Hoboken - Reposting: $10000 reward for information leading to an arrest for break-in",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yz54cx/reposting_10000_reward_for_information_leading_to/",
+"t": 1798849262,
+"author": "",
+"lists": [],
+"snippet": "Where did the church get this 10k from!?!?!?",
+"why": ""
+},
+{
+"id": "t3_1yyztvs",
+"title": "Missed connection on 1:30 AM 126 bus - Hoboken",
+"sub": "Hoboken",
+"where": "r/Hoboken",
+"url": "https://www.reddit.com/r/Hoboken/comments/1yyztvs/missed_connection_on_130_am_126_bus/",
+"t": 1798849262,
+"author": "",
+"lists": [],
+"snippet": "48 votes, 14 comments. You: cute guy in a leather jacket on the 1:30AM 126 bus last night (NYE). Me: shy gal in running attire. We were sitting\u2026",
+"why": ""
+},
+{
+"id": "t3_1yz8apy",
+"title": "NB to Bordentown on the D&R Canal State Trail by bike",
+"sub": "newjersey",
+"where": "r/newjersey",
+"url": "https://www.reddit.com/r/newjersey/comments/1yz8apy/nb_to_bordentown_on_the_dr_canal_state_trail_by/",
+"t": 1798849260,
+"author": "",
+"lists": [],
+"snippet": "I've been itching to go on another big bike ride, and this seems like my best bet in Jersey. Last year I biked the Badger State Trail from Madison ...",
+"why": ""
+},
 {
 "id": "t3_1yz6h6s",
 "title": "Mt. Swerve | The Reserve Tenant Union",
@@ -7372,6 +7430,18 @@
 "author": "",
 "lists": [],
 "snippet": "I grew up in Ridgefield during the 2000s and had a lovely upbringing and community life experience even with being part of the lower socioeconomic ...",
+"why": ""
+},
+{
+"id": "https://www.si.com/high-school/stats/illinois/basketball/games/7557491-madison-vs-waterloo",
+"title": "Madison vs Waterloo Boys Basketball - Jan 4, 2027 - High School On SI",
+"sub": "",
+"where": "si.com",
+"url": "https://www.si.com/high-school/stats/illinois/basketball/games/7557491-madison-vs-waterloo",
+"t": 1798805658,
+"author": "",
+"lists": [],
+"snippet": "View pregame, live and post-game details from the Madison vs Waterloo Illinois game on Jan 4, 2027.",
 "why": ""
 },
 {
@@ -13313,80 +13383,8 @@
 "lists": [],
 "snippet": "James Madison vs Arkansas St.: Spread. Arkansas St. wins by over 1.5 points0\u00a2. James Madison wins by over 12.5 points0\u00a2. James Madison wins by over ...",
 "why": ""
-},
-{
-"id": "https://fan.hudl.com/usa/mo/fenton/organization/7050/rockwood-summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjM0NWM0YTA2MGE2ZjA0YzA0NTNiYTY%3D&ot=TEAM&oi=94874",
-"title": "Rockwood Summit vs Hazelwood Central \u2022 Game Recap \u2022 Dec 29, 2026 - Hudl - Fan",
-"sub": "",
-"where": "fan.hudl.com",
-"url": "https://fan.hudl.com/usa/mo/fenton/organization/7050/rockwood-summit-high-school/watch?hr=SGlnaGxpZ2h0UmVlbFN1bW1hcnk2YjM0NWM0YTA2MGE2ZjA0YzA0NTNiYTY%3D&ot=TEAM&oi=94874",
-"t": 1798597106,
-"author": "",
-"lists": [],
-"snippet": "Watch - Rockwood Summit vs Hazelwood Central \u2022 Game Recap \u2022 Dec 29, 2026 on - Tue, Dec 29, 2026 @ 9:45 AM. Located in Fenton, MO.",
-"why": ""
-},
-{
-"id": "https://www.si.com/high-school/stats/california/soccer/games/6280617-montclair-vs-birmingham",
-"title": "Montclair vs Birmingham Boys Soccer - Dec 29, 2026 - High School On SI",
-"sub": "",
-"where": "si.com",
-"url": "https://www.si.com/high-school/stats/california/soccer/games/6280617-montclair-vs-birmingham",
-"t": 1798596611,
-"author": "",
-"lists": [],
-"snippet": "View pregame, live and post-game details from the Montclair vs Birmingham California game on Dec 29, 2026.",
-"why": ""
-},
-{
-"id": "t3_1ywukb1",
-"title": "What was the biggest sacrifice you made to buy your first home? Was it worth it?",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywukb1/what_was_the_biggest_sacrifice_you_made_to_buy/",
-"t": 1798595528,
-"author": "",
-"lists": [],
-"snippet": "My wife and I are closing on our first home in January, and I've made the difficult decision to sell my dream car, a 1999 BMW Z3 Coupe, ...",
-"why": ""
-},
-{
-"id": "t3_1ywtucu",
-"title": "Got the keys! Managua, Nicaragua- $93k Cash",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1ywtucu/got_the_keys_managua_nicaragua_93k_cash/",
-"t": 1798595528,
-"author": "",
-"lists": [],
-"snippet": "Years of saving has paid off! The house is 3 bedrooms, 2 bathrooms with an enclosed catio for my cats.",
-"why": ""
-},
-{
-"id": "t3_1ywurir",
-"title": "Jersey City shop owners, how much of the work was already lined up by the time you put ...",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywurir/jersey_city_shop_owners_how_much_of_the_work_was/",
-"t": 1798595524,
-"author": "",
-"lists": [],
-"snippet": "Hey everyone, I'm Yash. I'm based in NJ and I built ZoneLark to track commercial projects around the state. We only cover New Jersey right now.",
-"why": ""
-},
-{
-"id": "t3_1ywwssq",
-"title": "I built an app that shows what's up at Jersey City and Hoboken bars",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1ywwssq/i_built_an_app_that_shows_whats_up_at_jersey_city/",
-"t": 1798595524,
-"author": "",
-"lists": [],
-"snippet": "Hey r/jerseycity . I'm Matt. I live here in JC, after 7 years in Hoboken. My group chat used to have the same argument every week: \u201cis trivia at ...",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 108
+"checked_today": 110
 }
