@@ -1,5 +1,5 @@
 {
-"checked": 1798905953,
+"checked": 1798906859,
 "groups_ok": 32,
 "errors": [],
 "posts": [
@@ -2018,7 +2018,7 @@
 "topics": [
 {
 "key": "schools",
-"count": 39
+"count": 38
 },
 {
 "key": "commute",
@@ -2026,7 +2026,7 @@
 },
 {
 "key": "afford",
-"count": 22
+"count": 23
 },
 {
 "key": "family",
@@ -2050,68 +2050,6 @@
 }
 ],
 "seen": [
-{
-"id": "t3_1yvduym",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yvax7v",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yv8ucm",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yvbrzc",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yv901u",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yv94hl",
-"t": 1798456361,
-"topics": [
-"schools"
-]
-},
-{
-"id": "t3_1yvblad",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yvarv9",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yvbic0",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yvc7vb",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yv8h2r",
-"t": 1798456361,
-"topics": []
-},
-{
-"id": "t3_1yv8jjx",
-"t": 1798456361,
-"topics": []
-},
 {
 "id": "t3_1yvb09m",
 "t": 1798456363,
@@ -6253,9 +6191,203 @@
 "topics": [
 "schools"
 ]
+},
+{
+"id": "t3_1yzlx3c",
+"t": 1798906811,
+"topics": []
+},
+{
+"id": "t3_1yzhrz0",
+"t": 1798906811,
+"topics": [
+"afford"
+]
+},
+{
+"id": "t3_1yzds4z",
+"t": 1798906811,
+"topics": []
+},
+{
+"id": "t3_1yzikyx",
+"t": 1798906811,
+"topics": []
+},
+{
+"id": "t3_1yyzwe2",
+"t": 1798906811,
+"topics": []
+},
+{
+"id": "t3_1yzo9zo",
+"t": 1798906811,
+"topics": []
+},
+{
+"id": "t3_1yzndd4",
+"t": 1798906811,
+"topics": []
+},
+{
+"id": "t3_1yzky84",
+"t": 1798906811,
+"topics": []
+},
+{
+"id": "t3_1yzh3xa",
+"t": 1798906811,
+"topics": []
+},
+{
+"id": "t3_1yzpc4v",
+"t": 1798906811,
+"topics": []
+},
+{
+"id": "t3_1yzetzw",
+"t": 1798906811,
+"topics": []
+},
+{
+"id": "https://www.youtube.com/watch?v=w0cWrufwGsY",
+"t": 1798901049,
+"topics": []
 }
 ],
 "held": [
+{
+"id": "t3_1yzlx3c",
+"title": "Tom DeGise, longtime Hudson County executive, dies at 75 - New Jersey Globe",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzlx3c/tom_degise_longtime_hudson_county_executive_dies/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "Thomas DeGise, the affable former Hudson County executive and Jersey City council president who navigated the often-turbulent waters of Hudson ...",
+"why": ""
+},
+{
+"id": "t3_1yzhrz0",
+"title": "Accent coach",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzhrz0/accent_coach/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "Anyone who knows a really good and affordable American English accent coach in Jersey City or NYC ? Previous experience with movie ...",
+"why": ""
+},
+{
+"id": "t3_1yzds4z",
+"title": "What's with the \u201cI\u201d statements coming from the JC official government page?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzds4z/whats_with_the_i_statements_coming_from_the_jc/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "It irks me that the mayor acts like the whole government is his personal platform.",
+"why": ""
+},
+{
+"id": "t3_1yzikyx",
+"title": "\u201cOur Computers Don't Make Mistakes.\u201d",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzikyx/our_computers_dont_make_mistakes/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "Charlie Walsh just didn't have any luck. The only good thing about his last job \u2014 a messenger on Wall Street \u2014 was that it lasted long enough for ...",
+"why": ""
+},
+{
+"id": "t3_1yyzwe2",
+"title": "Lost Giraffe",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yyzwe2/lost_giraffe/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "I found this giraffe by the Shake Shack in downtown Jersey City. I will keep it safe until it finds its home! Looks very well loved so I would ...",
+"why": ""
+},
+{
+"id": "t3_1yzo9zo",
+"title": "I don't have electricity, need help navigating",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzo9zo/i_dont_have_electricity_need_help_navigating/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "Not sure which flare I can use but I live in a 4 story building & yesterday I left around 5pm yesterday and I had electricity. When I came back\u2026",
+"why": ""
+},
+{
+"id": "t3_1yzndd4",
+"title": "Injured Biker at Grove & Montgomery - Updates?",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzndd4/injured_biker_at_grove_montgomery_updates/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "Anyone have any updates about the biker who was hit just outside of Cool Vines at Grove & Montgomery? There was a large crowd when I walked past\u2026",
+"why": ""
+},
+{
+"id": "t3_1yzky84",
+"title": "r/jerseycity - This City Was Named the Most Likely to Become the 'Next Las Vegas'",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzky84/this_city_was_named_the_most_likely_to_become_the/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "At least Jersey City is in the running for Toon Town lol.",
+"why": ""
+},
+{
+"id": "t3_1yzh3xa",
+"title": "So many dead pigeons!",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzh3xa/so_many_dead_pigeons/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "I didn't get a photo of the pigeons because I thought they were isolated incidents but they started to appear more common that I just had to make ...",
+"why": ""
+},
+{
+"id": "t3_1yzpc4v",
+"title": "Love Letters to New Jersey",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzpc4v/love_letters_to_new_jersey/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "A small collection of aerial photographs from '26 and a few older ones. Mostly Jersey City + NJ Shore. Just showing some love to the place I call\u2026",
+"why": ""
+},
+{
+"id": "t3_1yzetzw",
+"title": "Cannel\u00e9",
+"sub": "jerseycity",
+"where": "r/jerseycity",
+"url": "https://www.reddit.com/r/jerseycity/comments/1yzetzw/cannel%C3%A9/",
+"t": 1798906811,
+"author": "",
+"lists": [],
+"snippet": "Hey!! Any bakery who sells cannel\u00e9s (French pastry) in jersey city ?",
+"why": ""
+},
 {
 "id": "t3_1yzovru",
 "title": "ISO 2 or 3 BDR, 2 bath in manhattan, Astoria or LIC. Max rent 5k/mo",
@@ -6314,6 +6446,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Madison varsity basketball team has an away non-conference game @ Twin River (Genoa, NE) on Friday, January 8 @ 6p.",
+"why": ""
+},
+{
+"id": "https://www.youtube.com/watch?v=w0cWrufwGsY",
+"title": "Today at 6:00 PM: Maplewood vs Kenwood Live Girls Basketball - YouTube",
+"sub": "",
+"where": "youtube.com",
+"url": "https://www.youtube.com/watch?v=w0cWrufwGsY",
+"t": 1798901049,
+"author": "",
+"lists": [],
+"snippet": "... dedication of these amazing players. Today at 6:00 PM: Maplewood vs Kenwood Live Girls Basketball. @S5LHe0J70W5n No likes 1 waiting. more.",
 "why": ""
 },
 {
@@ -6578,6 +6722,18 @@
 "author": "",
 "lists": [],
 "snippet": "The Madison varsity basketball team has an away conference game @ Rigby (ID) on Friday, January 8 @ 7:30p. Scorekeeper. Rigby.",
+"why": ""
+},
+{
+"id": "https://www.facebook.com/JMUMBasketball/posts/new-year-same-mission-troy-atlantic-union-bank-center-2-pm-espn-the-varsity-netw/1870231128090567/",
+"title": "James Madison vs Troy basketball game time Harrisonburg VA - Facebook",
+"sub": "",
+"where": "facebook.com",
+"url": "https://www.facebook.com/JMUMBasketball/posts/new-year-same-mission-troy-atlantic-union-bank-center-2-pm-espn-the-varsity-netw/1870231128090567/",
+"t": 1798895480,
+"author": "",
+"lists": [],
+"snippet": "James Madison vs Troy basketball game time Harrisonburg VA. Summarized ... James Madison vs Georgia State basketball in Harrisonburg VA. JMU ...",
 "why": ""
 },
 {
@@ -13299,164 +13455,8 @@
 "lists": [],
 "snippet": "US should do like China and have a prefecture system between county and state level. It could mean that most metro areas finally have a single\u2026",
 "why": ""
-},
-{
-"id": "t3_1yxfeq2",
-"title": "How does this work in NJ?",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxfeq2/how_does_this_work_in_nj/",
-"t": 1798652602,
-"author": "",
-"lists": [],
-"snippet": "Wow. Sound like restrictions you'd have on a golf cart along the beach... and the golf cart would be sooo much cooler.",
-"why": ""
-},
-{
-"id": "t3_1yxfdcs",
-"title": "Project was supposed to project Carteret, Woodbridge from floods. Feds stripped millions away.",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxfdcs/project_was_supposed_to_project_carteret/",
-"t": 1798652602,
-"author": "",
-"lists": [],
-"snippet": "The money has been reshuffled to a project in Florida, leaving the NJ project stalled indefinitely.",
-"why": ""
-},
-{
-"id": "https://www.youtube.com/playlist?list=PLIk4cpvVB4AQ",
-"title": "Madison vs Austin | Girls Basketball | 12/30/2026 - YouTube",
-"sub": "",
-"where": "youtube.com",
-"url": "https://www.youtube.com/playlist?list=PLIk4cpvVB4AQ",
-"t": 1798652501,
-"author": "",
-"lists": [],
-"snippet": "Madison vs Austin | Girls Basketball | 12/30/2026 \u00b7 (( LIVE STREAM )) HIGH SCHOOL BASKETBALL \u00b7 LaMelo Ball - \"Rolex\".",
-"why": ""
-},
-{
-"id": "t3_1yxdknj",
-"title": "We did it! Northern MI (USA) $340k, 7.1% VA",
-"sub": "FirstTimeHomeBuyer",
-"where": "r/FirstTimeHomeBuyer",
-"url": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1yxdknj/we_did_it_northern_mi_usa_340k_71_va/",
-"t": 1798651709,
-"author": "",
-"lists": [],
-"snippet": "242 votes, 19 comments. It's finally over! I was riddled with anxiety throughout the buying process. The home has a non-traditional architectural\u2026",
-"why": ""
-},
-{
-"id": "t3_1yxe7j2",
-"title": "JANUARY SUBLET | Sunny, Fully Furnished 1BR | Bed-Stuy, Brooklyn - REPOSTING- : r ...",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yxe7j2/january_sublet_sunny_fully_furnished_1br_bedstuy/",
-"t": 1798649908,
-"author": "",
-"lists": [],
-"snippet": "JANUARY SUBLET | Sunny, Fully Furnished 1BR | Bed-Stuy, Brooklyn - REPOSTING-.",
-"why": ""
-},
-{
-"id": "t3_1yxdhmc",
-"title": "Advice on renting out apartment in GP while traveling?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yxdhmc/advice_on_renting_out_apartment_in_gp_while/",
-"t": 1798649908,
-"author": "",
-"lists": [],
-"snippet": "Hi, everyone! My husband and I just bought our first apartment in Greenpoint and travel quite a bit, usually for a week to ten days at a time. We\u2026",
-"why": ""
-},
-{
-"id": "t3_1yxczc7",
-"title": "Any Experience with Venture NY Property Management?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yxczc7/any_experience_with_venture_ny_property_management/",
-"t": 1798649908,
-"author": "",
-"lists": [],
-"snippet": "Looking specifically for the perspective of board members. I'm a board member of a small condo building and we're looking for a new management\u2026",
-"why": ""
-},
-{
-"id": "t3_1yxd7sj",
-"title": "Roommate for the first time in years?",
-"sub": "NYCapartments",
-"where": "r/NYCapartments",
-"url": "https://www.reddit.com/r/NYCapartments/comments/1yxd7sj/roommate_for_the_first_time_in_years/video/",
-"t": 1798649908,
-"author": "",
-"lists": [],
-"snippet": "41 votes, 86 comments. I am a 35/F with an 11-year-old dog (she rules) considering a roommate for the first time in a decade; a 2bd2ba sounds ...",
-"why": ""
-},
-{
-"id": "t3_1yx5z2b",
-"title": "Moving to nyc in June with a 130k salary. Liabilities ~17k. Where would you recommend I live?",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yx5z2b/moving_to_nyc_in_june_with_a_130k_salary/",
-"t": 1798649903,
-"author": "",
-"lists": [],
-"snippet": "cheapest you can find (but safe and with a roommate) and pay off all your debt, then build your net worth. Me as someone earning your salary and ...",
-"why": ""
-},
-{
-"id": "t3_1yx6ty4",
-"title": "Humble me. Looking for something less than 2.5k a month on a 130k salary in Manhattan ...",
-"sub": "movingtoNYC",
-"where": "r/movingtoNYC",
-"url": "https://www.reddit.com/r/movingtoNYC/comments/1yx6ty4/humble_me_looking_for_something_less_than_25k_a/",
-"t": 1798649903,
-"author": "",
-"lists": [],
-"snippet": "In unit laundry, central air conditioning, Manhattan only, gym preferred, furnished preferred, doorman would be nice.",
-"why": ""
-},
-{
-"id": "t3_1yxdl8d",
-"title": "Daycare security guard with g*n?",
-"sub": "jerseycity",
-"where": "r/jerseycity",
-"url": "https://www.reddit.com/r/jerseycity/comments/1yxdl8d/daycare_security_guard_with_gn/",
-"t": 1798649901,
-"author": "",
-"lists": [],
-"snippet": "I live near Enos Jones park and every few days there has been a daycare group for very young children accompanied by an armed guard, ...",
-"why": ""
-},
-{
-"id": "t3_1yxbjzx",
-"title": "Best corned beef",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxbjzx/best_corned_beef/",
-"t": 1798649896,
-"author": "",
-"lists": [],
-"snippet": "On the search for the best corned beef hash.. The best I've had was from Cru Cafe in Newport RI.. it's outstanding. Big chunks of corned beef\u2026",
-"why": ""
-},
-{
-"id": "t3_1yxbydy",
-"title": "Anybody here still battling the mysterious winter illness that is not Covid or the Flu",
-"sub": "newjersey",
-"where": "r/newjersey",
-"url": "https://www.reddit.com/r/newjersey/comments/1yxbydy/anybody_here_still_battling_the_mysterious_winter/",
-"t": 1798649896,
-"author": "",
-"lists": [],
-"snippet": "14 votes, 22 comments. I'm on day 19 and while I'm closer to 100% the lingering cough just won't go away and I'm still getting the occasional\u2026",
-"why": ""
 }
 ],
 "checked_week": 800,
-"checked_today": 121
+"checked_today": 133
 }
